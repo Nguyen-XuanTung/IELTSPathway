@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "wt1-171",
+    "title": "Quy trình tái chế lon nhôm đã qua sử dụng",
+    "skill": "writing_task_1",
+    "topic": "aluminium_can_recycling",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả mạch lạc quy trình công nghiệp 7 bước biến lon nhôm phế liệu thành lon mới.",
+      "Sử dụng chính xác thì hiện tại đơn dạng bị động kết hợp các cụm phân từ chỉ trình tự.",
+      "Nhóm các giai đoạn thành hai thân bài cân đối: xử lý phế liệu và luyện đúc cán tấm."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn dạng bị động (is/are + V3/ed) cho toàn bộ quy trình tái chế công nghiệp vì các bước lặp lại theo quy chuẩn cố định.",
+    "promptEn": "The diagram below illustrates the stages involved in recycling used aluminium beverage cans into new cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Aluminium Can Recycling Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Collection",
+          "detail": "Gather used drink cans",
+          "x": 12,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Sorting & Cleaning",
+          "detail": "Remove steel and rinse",
+          "x": 37,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Shredding",
+          "detail": "Chop cans into small bits",
+          "x": 62,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "De-coating",
+          "detail": "Strip ink with hot air",
+          "x": 87,
+          "y": 22
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Melting & Casting",
+          "detail": "Melt at 700C into ingots",
+          "x": 87,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Rolling",
+          "detail": "Roll into 0.25mm sheets",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Can Forming",
+          "detail": "Press and fill new cans",
+          "x": 12,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình tuyến tính gồm 7 giai đoạn liên tiếp, chuyển hóa vỏ lon nhôm bỏ đi thành lon nước giải khát mới sẵn sàng tiêu thụ.",
+      "Các công đoạn chia thành hai pha rõ rệt: xử lý cơ học và tẩy sơn ở nhiệt độ vừa (bước 1 đến 4), tiếp theo là nung chảy ở 700 độ C, cán mỏng 0,25 mm và dập lon mới (bước 5 đến 7)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ minh họa các công đoạn tái chế lon nhôm đã qua sử dụng để sản xuất lon mới.",
+      "overview": "Khẳng định quy trình tuyến tính gồm 7 bước chính, bắt đầu từ khâu thu gom lon thải và kết thúc bằng việc dập tạo hình và chiết rót lon mới.",
+      "body1": "Mô tả 4 bước đầu: thu gom vỏ lon từ các điểm tái chế, phân loại tách tạp chất thép bằng nam châm rồi rửa sạch, băm nhỏ thành mảnh vụn và thổi khí nóng để tẩy lớp mực in.",
+      "body2": "Mô tả 3 bước sau: nung chảy vụn nhôm trong lò ở 700 độ C rồi đúc thành thỏi (ingots), cán ép thành cuộn lá nhôm mỏng 0,25 mm, cuối cùng dập khuôn tạo lon mới và đưa đi đóng đồ uống."
+    },
+    "hints": [
+      "Ở Overview, hãy tóm tắt hai nhóm công đoạn lớn: tiền xử lý cơ học (pre-treatment) và luyện đúc tạo hình (melting and remanufacturing).",
+      "Chia Body 1 từ bước 1 đến hết bước 4 (De-coating) và Body 2 cho 3 bước nhiệt luyện và tạo lon cuối cùng.",
+      "Đừng bỏ sót hai thông số kỹ thuật quan trọng trên sơ đồ là nhiệt độ nung 700 degrees Celsius và độ dày tấm nhôm 0.25 millimetres."
+    ],
+    "vietL1TrapsVi": [
+      "Nhầm danh từ không đếm được 'aluminium' (chia động từ số ít 'is melted') với danh từ đếm được 'cans' (chia số nhiều 'are collected').",
+      "Viết sai giới từ đi với nhiệt độ và kích thước, ví dụ dùng 'melt in 700C' thay vì 'melted at 700 degrees Celsius'."
+    ],
+    "modelBand75En": "The flow chart illustrates the industrial stages through which discarded aluminium beverage cans are recycled into new drink containers. Overall, this linear process comprises seven distinct steps, beginning with waste can collection and concluding with the forming and filling of brand-new cans. In the first phase, used cans are gathered from recycling banks and transported to a processing plant. There, magnets remove any stray steel items before the aluminium is thoroughly washed. Next, the clean cans are fed into a shredder that chops them into small metal scraps. These fragments then pass through a de-coating chamber, where hot air strips away paint and ink from the surface. In the second half of the sequence, the purified scraps enter a furnace and are melted at 700 degrees Celsius before being cast into solid ingots. Once cooled, the ingots are rolled under heavy pressure into thin sheets measuring 0.25 millimetres in thickness. Finally, these aluminium sheets are pressed into new can bodies, filled with beverages, and dispatched for retail sale.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ phân tách mạch lạc giữa pha tiền xử lý cơ học ở Body 1 và pha luyện kim, cán tấm ở Body 2. Người viết lồng ghép chính xác hai thông số 700 degrees Celsius và 0.25 millimetres với giới từ chuẩn xác, đồng thời chuyển đổi linh hoạt giữa câu bị động và mệnh đề quan hệ.",
+    "usefulExpressions": [
+      "discarded aluminium beverage cans",
+      "stray steel items",
+      "strips away paint and ink",
+      "cast into solid ingots",
+      "measuring 0.25 millimetres in thickness"
+    ]
+  },
+  {
+    "id": "wt1-172",
+    "title": "Vòng đời sinh trưởng của loài ong mật",
+    "skill": "writing_task_1",
+    "topic": "honeybee_life_cycle",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả trọn vẹn chu trình sinh học khép kín gồm 6 giai đoạn của ong mật.",
+      "Sử dụng chính xác thì hiện tại đơn chủ động cho sự phát triển tự nhiên của côn trùng.",
+      "Kết hợp linh hoạt các mốc thời gian phát triển từ trứng, ấu trùng, nhộng đến ong trưởng thành."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Vì là vòng đời tự nhiên, ưu tiên thì hiện tại đơn dạng chủ động ('eggs hatch', 'larvae grow', 'adult bees emerge'), chỉ dùng bị động khi nói ong thợ đắp nắp tổ hoặc nuôi ấu trùng.",
+    "promptEn": "The diagram below depicts the natural life cycle of the honeybee from egg laying to adulthood. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Honeybee Life Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Egg Laying",
+          "detail": "Queen lays eggs in cells",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Hatching",
+          "detail": "Eggs hatch after 3 days",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Larva Feeding",
+          "detail": "Grubs fed nectar & pollen",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Pupation",
+          "detail": "Seal cell and form pupa",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Emergence",
+          "detail": "Adult bee chews out",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Maturity & Mating",
+          "detail": "Forage and start new brood",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Next cycle" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Vòng đời ong mật là một chu trình tuần hoàn gồm 6 giai đoạn chính diễn ra bên trong và bên ngoài tổ ong.",
+      "Ong trải qua quá trình biến thái hoàn toàn từ trứng nở sau 3 ngày, qua giai đoạn ấu trùng (larva) và nhộng (pupa) trong ô sáp bịt kín, trước khi chui ra thành ong trưởng thành."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ minh họa vòng đời tự nhiên của loài ong mật từ lúc đẻ trứng đến khi trưởng thành.",
+      "overview": "Nhấn mạnh tính chất tuần hoàn khép kín gồm 6 giai đoạn, đánh dấu sự biến thái từ trứng, ấu trùng, nhộng đến ong trưởng thành có khả năng sinh sản và tiếp tục thế hệ mới.",
+      "body1": "Mô tả 3 bước đầu trong ô sáp: ong chúa đẻ trứng vào các ô lục giác, sau 3 ngày trứng nở thành ấu trùng nhỏ, và ấu trùng được ong thợ cho ăn mật hoa cùng phấn hoa để lớn nhanh.",
+      "body2": "Mô tả 3 bước sau: ô sáp được bịt kín bằng sáp để ấu trùng hóa nhộng, tiếp theo ong non hoàn chỉnh cắn lớp sáp chui ra ngoài, và cuối cùng ong trưởng thành đi kiếm ăn, giao phối để khởi đầu lứa trứng mới."
+    },
+    "hints": [
+      "Trong Overview, hãy nêu bật 4 hình thái sinh học chính (egg, larva, pupa, adult) trong chu trình khép kín 6 bước.",
+      "Tách Body 1 cho giai đoạn đầu trong ô tổ mở (bước 1 đến 3) và Body 2 từ khi đóng nắp hóa nhộng đến lúc ong trưởng thành sinh sản (bước 4 đến 6).",
+      "Chú ý sử dụng đúng danh từ số nhiều bất quy tắc 'larvae' (số ít 'larva') và 'pupae' (số ít 'pupa') nếu viết ở dạng số nhiều."
+    ],
+    "vietL1TrapsVi": [
+      "Chia bị động sai cho động từ nội động 'hatch' và 'emerge', viết nhầm 'eggs are hatched' hoặc 'bees are emerged' thay vì 'eggs hatch' và 'bees emerge'.",
+      "Thêm 's' thành 'larvas' hoặc 'pupas' thay cho dạng số nhiều chuẩn học thuật 'larvae' và 'pupae'."
+    ],
+    "modelBand75En": "The diagram illustrates the continuous biological life cycle of the honeybee from egg laying to reproductive maturity. Overall, this natural cycle encompasses six distinct stages, progressing through complete metamorphosis from an egg, larva, and pupa inside a wax cell to a fully developed adult insect. The cycle begins when a queen bee deposits individual eggs inside hexagonal wax cells within the hive. After an incubation period of 3 days, each egg hatches into a tiny white larva. During this larval phase, worker bees feed the growing grubs with nectar and pollen so that they gain size rapidly. Once the larva reaches full size, worker bees seal the cell with a wax cap, marking the onset of pupation. Inside this enclosed chamber, the pupa gradually develops wings, legs, and adult body parts. Eventually, the mature bee chews through the wax covering and emerges into the hive. After spending time foraging outside and maturing, adult bees mate and produce a new brood, restarting the cycle.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì kiểm soát chuẩn xác sự phân biệt giữa động từ chủ động ('deposits', 'hatches', 'chews', 'emerges') và bị động khi nói tác động của ong thợ ('worker bees seal the cell' hoặc 'are fed'). Thuật ngữ sinh học như 'hexagonal wax cells', 'complete metamorphosis', và mốc 3 days được đưa vào mạch lạc.",
+    "usefulExpressions": [
+      "complete metamorphosis",
+      "hexagonal wax cells",
+      "after an incubation period of 3 days",
+      "marking the onset of pupation",
+      "chews through the wax covering"
+    ]
+  },
+  {
+    "id": "wt1-173",
+    "title": "Quy trình sản xuất xi măng công nghiệp",
+    "skill": "writing_task_1",
+    "topic": "cement_production",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả tuần tự 6 công đoạn sản xuất xi măng từ đá vôi và đất sét đến bao thành phẩm.",
+      "Diễn đạt chính xác quá trình biến đổi nguyên liệu thành bột thô (raw meal) và clinker.",
+      "Sử dụng đúng giới từ kèm nhiệt độ cao 1,450 độ C và khối lượng đóng bao 50 kg."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn dạng bị động cho toàn bộ dây chuyền sản xuất công nghiệp ('limestone is crushed', 'powder is heated', 'cement is packed').",
+    "promptEn": "The flow chart below outlines the industrial process used to manufacture Portland cement from raw minerals. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Cement Manufacturing Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Crushing",
+          "detail": "Crush limestone and clay",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Mixing",
+          "detail": "Blend dry raw powder",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Pre-heating",
+          "detail": "Warm powder in cyclone",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Rotary Kiln",
+          "detail": "Heat to 1450C for clinker",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Cooling & Grinding",
+          "detail": "Cool and mill with gypsum",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Bagging",
+          "detail": "Pack cement in 50kg bags",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình sản xuất xi măng diễn ra theo đường thẳng gồm 6 công đoạn, biến đổi đá vôi và đất sét thô thành bột xi măng mịn đóng bao.",
+      "Hai điểm nhấn kỹ thuật quan trọng là giai đoạn nung ở 1.450 độ C tạo hạt clinker và công đoạn nghiền clinker cùng thạch cao (gypsum) để tạo thành phẩm."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ minh họa dây chuyền công nghiệp sản xuất xi măng từ nguyên liệu khoáng thô.",
+      "overview": "Nêu quy trình tuyến tính gồm 6 bước chính, bắt đầu từ nghiền trộn đá vôi và đất sét và kết thúc ở khâu đóng bao 50 kg sau quá trình nung nhiệt độ cao.",
+      "body1": "Mô tả 3 bước chuẩn bị nguyên liệu: nghiền nhỏ đá vôi và đất sét trong máy nghiền, trộn đều thành bột liệu khô đồng nhất, rồi gia nhiệt sơ bộ qua tháp trao đổi nhiệt xoáy (cyclone).",
+      "body2": "Mô tả 3 bước nhiệt luyện và hoàn thiện: đưa bột vào lò quay nung ở 1.450 độ C để tạo thành cục clinker, làm nguội rồi nghiền mịn cùng thạch cao (gypsum) thành xi măng, cuối cùng đóng vào các bao nặng 50 kg."
+    },
+    "hints": [
+      "Ở Overview, hãy nhắc tới hai pha rõ ràng: chuẩn bị bột liệu khô (preparing raw meal) và nung nghiền hóa học (kiln firing and finish grinding).",
+      "Nhóm bước 1, 2, 3 vào Body 1 (từ khoáng thô đến bột gia nhiệt) và bước 4, 5, 6 vào Body 2 (từ lò nung 1.450 độ C đến đóng bao).",
+      "Chú ý giải thích sự chuyển hóa chất liệu: bột khô vào lò quay biến thành clinker, rồi clinker nghiền với gypsum mới thành cement."
+    ],
+    "vietL1TrapsVi": [
+      "Gọi nhầm sản phẩm vừa ra khỏi lò quay là 'cement'; thực tế sau lò quay 1.450 độ C mới chỉ tạo ra 'clinker', phải nghiền thêm thạch cao mới thành xi măng.",
+      "Dùng sai danh từ số nhiều cho vật liệu rời như 'limestones', 'clays', 'cements', 'gypsums' thay vì giữ ở dạng không đếm được."
+    ],
+    "modelBand75En": "The flow chart details the six-stage industrial method used to produce Portland cement from natural raw materials. Overall, the linear manufacturing process starts with crushing limestone and clay, advances through intense thermal processing in a rotary kiln, and finishes with grinding and bagging the final powder. Initially, raw limestone and clay are fed into heavy crushers to break the rocks into small fragments. These crushed minerals are then blended together in precise proportions to form a uniform dry raw powder. Before entering the main furnace, the powder travels through a cyclone pre-heater, where rising exhaust gases warm it up. In the second phase, the pre-heated powder is transferred into a rotating kiln and fired at 1,450 degrees Celsius, causing chemical reactions that turn the mixture into hard lumps known as clinker. Afterward, the hot clinker is cooled and milled into a fine grey powder together with a small amount of gypsum. Finally, the finished cement is packed into 50-kilogram bags ready for construction distribution.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ làm rõ từng biến đổi vật liệu từ đá thô sang bột khô, sang hạt clinker ở 1,450 degrees Celsius và cuối cùng thành xi măng sau khi nghiền với gypsum. Toàn bộ danh từ vật liệu không đếm được đều chia động từ chính xác.",
+    "usefulExpressions": [
+      "blended together in precise proportions",
+      "cyclone pre-heater",
+      "fired at 1,450 degrees Celsius",
+      "hard lumps known as clinker",
+      "milled into a fine grey powder"
+    ]
+  },
+  {
+    "id": "wt1-174",
+    "title": "Chu trình tuần hoàn nitơ trong tự nhiên",
+    "skill": "writing_task_1",
+    "topic": "nitrogen_cycle",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả chính xác chu trình sinh địa hóa 6 bước của nitơ giữa khí quyển, đất và sinh vật.",
+      "Sử dụng đúng thuật ngữ khoa học (nitrogen fixation, nitrification, assimilation, denitrification).",
+      "Phân biệt rõ vai trò của vi khuẩn cố định đạm, thực vật và nấm phân hủy trong từng giai đoạn."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn dạng chủ động cho hoạt động của vi sinh vật và thực vật ('bacteria convert', 'plants absorb', 'fungi break down'), kết hợp bị động khi nói hợp chất nitơ được chuyển hóa.",
+    "promptEn": "The diagram below explains the natural nitrogen cycle operating between the atmosphere, soil, and living organisms. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Natural Nitrogen Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Atmospheric N2",
+          "detail": "Nitrogen gas in air (78%)",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Fixation",
+          "detail": "Bacteria fix N2 in roots",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Nitrification",
+          "detail": "Convert NH4 to nitrates",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Assimilation",
+          "detail": "Plants absorb nitrates",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Decomposition",
+          "detail": "Fungi break down waste",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Denitrification",
+          "detail": "Release N2 back to air",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "N2 returns" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Chu trình nitơ là một vòng lặp tự nhiên khép kín gồm 6 giai đoạn, chuyển hóa khí nitơ (chiếm 78% khí quyển) thành hợp chất hòa tan để sinh vật sử dụng rồi trả lại không khí.",
+      "Vi khuẩn đất và nấm giữ vai trò trung tâm ở hầu hết các bước chuyển hóa hóa học, từ cố định đạm, nitrat hóa, phân hủy hữu cơ đến khử nitrat."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ giải thích chu trình tuần hoàn tự nhiên của nitơ giữa khí quyển, đất và các loài sinh vật.",
+      "overview": "Nhấn mạnh đây là chu trình sinh hóa khép kín gồm 6 giai đoạn, biến đổi khí N2 trong không khí thành dạng muối khoáng nuôi cây rồi giải phóng ngược về khí quyển nhờ vi sinh vật.",
+      "body1": "Mô tả 3 bước đầu đưa nitơ từ không khí vào đất: khí N2 chiếm 78% bầu khí quyển được vi khuẩn ở rễ cây cố định thành amoni (NH4), sau đó vi khuẩn nitrat hóa chuyển amoni thành nitrat.",
+      "body2": "Mô tả 3 bước sau qua chuỗi sinh vật và hoàn lưu: rễ cây hấp thụ nitrat để tổng hợp chất dinh dưỡng (assimilation), khi sinh vật thải bỏ hoặc chết đi thì nấm và vi khuẩn phân hủy trả lại amoni vào đất, cuối cùng vi khuẩn khử nitrat giải phóng khí N2 trở lại khí quyển."
+    },
+    "hints": [
+      "Ở Overview, cần nêu rõ hai chiều dịch chuyển chính: từ không khí đi xuống đất (atmospheric uptake) và từ chất thải hữu cơ quay về không khí (atmospheric release).",
+      "Chia Body 1 cho quá trình chuyển hóa nitơ thành nitrat (bước 1 đến 3) và Body 2 cho quá trình cây hấp thụ, phân hủy và khử nitrat (bước 4 đến 6).",
+      "Lưu ý danh từ 'bacteria' là dạng số nhiều (số ít là 'bacterium'), nên luôn đi kèm động từ số nhiều như 'bacteria convert' hoặc 'bacteria release'."
+    ],
+    "vietL1TrapsVi": [
+      "Chia động từ số ít cho 'bacteria' (ví dụ viết 'bacteria fixes' là sai ngữ pháp; đúng phải là 'bacteria fix').",
+      "Nhầm lẫn tên hai bước ngược chiều nhau: 'nitrification' (tạo nitrat cho cây dùng) và 'denitrification' (khử nitrat trả khí N2 về không khí)."
+    ],
+    "modelBand75En": "The diagram illustrates the continuous biogeochemical nitrogen cycle connecting the atmosphere, soil, and living organisms. Overall, this self-sustaining natural loop consists of six main stages, driven largely by soil microorganisms that transform atmospheric nitrogen gas into plant-usable nitrates and eventually return it to the air. The cycle begins with atmospheric nitrogen, which accounts for 78% of the Earth's air yet cannot be absorbed directly by plants. Through nitrogen fixation, specialised bacteria living inside plant root nodules convert this gas into ammonium compounds. Next, during nitrification, aerobic soil bacteria oxidise ammonium into soluble nitrates. In the following stage of assimilation, plant roots take up these nitrates to build essential proteins, passing nitrogen along food chains when animals consume vegetation. Once plants and animals produce waste or die, decomposers such as fungi break down the decaying organic matter back into soil ammonium. Finally, denitrifying bacteria convert excess soil nitrates back into nitrogen gas during denitrification, releasing it into the atmosphere to complete the cycle.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ trình bày mạch lạc chuỗi biến đổi hóa học phức tạp bằng ngôn ngữ rõ ràng, tránh lặp cấu trúc. Danh từ số nhiều 'bacteria' và 'fungi' đều chia động từ chuẩn xác, đồng thời chi tiết 78% của khí quyển được lồng ghép tự nhiên.",
+    "usefulExpressions": [
+      "biogeochemical nitrogen cycle",
+      "accounts for 78% of the air",
+      "plant-usable nitrates",
+      "break down organic matter",
+      "complete the cycle"
+    ]
+  },
+  {
+    "id": "wt1-175",
+    "title": "Quy trình chiết xuất dầu ô-liu ép lạnh truyền thống",
+    "skill": "writing_task_1",
+    "topic": "olive_oil_extraction",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Miêu tả đầy đủ 7 công đoạn chiết xuất dầu ô-liu ép lạnh từ thu hoạch trên lưới đến đóng chai thủy tinh tối màu.",
+      "Nhấn mạnh điều kiện kiểm soát nhiệt độ dưới 27 độ C trong công đoạn nhào trộn (cold pressing).",
+      "Phân biệt chính xác sản phẩm dầu lỏng tinh khiết và bã rắn (pomace) sau khi gạn tách."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn dạng bị động cho các công đoạn sơ chế, nghiền đá và chiết tách ('olives are raked', 'leaves are blown away', 'paste is kneaded').",
+    "promptEn": "The diagram below shows the cold-press method used to extract extra-virgin olive oil from harvested fruit. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Cold-Press Olive Oil Extraction",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Harvesting",
+          "detail": "Rake ripe olives on nets",
+          "x": 12,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Leaf Blowing",
+          "detail": "Air-blow leaves and twigs",
+          "x": 37,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Washing",
+          "detail": "Rinse fruit in cold water",
+          "x": 62,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Stone Milling",
+          "detail": "Grind olives into paste",
+          "x": 87,
+          "y": 22
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Cold Pressing",
+          "detail": "Knead paste below 27C",
+          "x": 87,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Decanting",
+          "detail": "Separate oil and pomace",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Bottling",
+          "detail": "Seal in dark glass bottles",
+          "x": 12,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình ép lạnh diễn ra theo tuyến thẳng gồm 7 bước, đưa quả ô-liu chín từ vườn cây thành dầu đóng chai thủy tinh tối màu.",
+      "Điểm đặc trưng của phương pháp ép lạnh là duy trì nhiệt độ dưới 27 độ C khi nhào bột quả để bảo toàn hương vị, sau đó tách riêng dầu nguyên chất khỏi bã khô (pomace)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ mô tả quy trình ép lạnh để chiết xuất dầu ô-liu nguyên chất từ quả thu hoạch.",
+      "overview": "Khẳng định quy trình tuyến tính có 7 bước, đi từ thu gom làm sạch quả tươi, nghiền đá và nhào lạnh dưới 27 độ C đến gạn tách và đóng chai bảo quản.",
+      "body1": "Trình bày 4 bước đầu: dùng cào thu quả ô-liu chín rơi xuống tấm lưới dưới gốc cây, thổi sạch lá và cành vụn bằng luồng khí, rửa quả bằng nước lạnh rồi nghiền cả quả thành bột nhão bằng cối đá.",
+      "body2": "Trình bày 3 bước sau: nhào chậm khối bột quả ở mức nhiệt dưới 27 độ C để ép lạnh giải phóng dầu, đưa qua bộ gạn tách riêng dầu lỏng khỏi bã rắn (pomace) và nước dư, cuối cùng rót vào chai thủy tinh tối màu."
+    },
+    "hints": [
+      "Ở Overview, hãy nhấn mạnh yếu tố 'cold-press' dưới 27 degrees Celsius vì đây là nét khác biệt cốt lõi của quy trình này.",
+      "Chia Body 1 từ bước 1 đến bước 4 (từ thu hoạch đến nghiền thành bột nhão) và Body 2 cho 3 bước chiết tách và đóng chai cuối cùng.",
+      "Dùng đúng từ 'dark glass bottles' ở bước cuối và giải thích ngắn mục đích bảo quản dầu tránh ánh sáng."
+    ],
+    "vietL1TrapsVi": [
+      "Dịch sai 'below 27C' thành 'under than 27C' (dư chữ 'than'); cấu trúc đúng là 'below 27 degrees Celsius' hoặc 'at temperatures under 27 degrees Celsius'.",
+      "Nhầm nghĩa từ 'pomace' (bã quả ô-liu rắn sau ép) thành một loại dầu khác hoặc nước thải."
+    ],
+    "modelBand75En": "The diagram outlines the seven sequential stages involved in extracting extra-virgin olive oil through a cold-press technique. Overall, this linear production line begins with orchard harvesting and fruit cleaning, continues with mechanical stone milling and temperature-controlled extraction, and concludes with separation and dark-bottle packaging. First, ripe olives are raked from tree branches onto ground nets and gathered for immediate processing. At the mill, powerful air blowers clear away stray leaves and twigs before the fruit is thoroughly rinsed in cold water. Next, the cleaned olives are crushed under heavy stone rollers to form a coarse paste. In the subsequent extraction phase, this paste is slowly kneaded during cold pressing, with temperatures kept strictly below 27 degrees Celsius to preserve natural aroma and nutrients. The mixture is then transferred into a centrifugal decanter, which separates the pure liquid oil from residual water and solid pomace. Finally, the extracted oil is poured into dark glass bottles to shield it from light prior to retail sale.",
+    "explanationVi": "Bài viết kiểm soát mạch lạc rõ ràng nhờ nhóm phần làm sạch và nghiền thô vào Body 1, phần ép lạnh và tách bã vào Body 2. Các cụm từ giải thích mục đích như 'to preserve natural aroma' và 'to shield it from light' nâng tầm bài viết lên Band 7.5.",
+    "usefulExpressions": [
+      "temperature-controlled extraction",
+      "clear away stray leaves and twigs",
+      "crushed under heavy stone rollers",
+      "kept strictly below 27 degrees Celsius",
+      "shield it from light"
+    ]
+  },
+  {
+    "id": "wt1-176",
+    "title": "Quá trình biến thái và vòng đời của loài ếch",
+    "skill": "writing_task_1",
+    "topic": "frog_metamorphosis",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả đầy đủ chu trình biến thái tự nhiên gồm 6 giai đoạn từ trứng ếch đến ếch trưởng thành.",
+      "Theo dõi sự thay đổi cơ thể (mang, đuôi, chân sau, chân trước, phổi) và môi trường sống từ dưới nước lên cạn.",
+      "Sử dụng chính xác thì hiện tại đơn chủ động cho các giai đoạn sinh học."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn dạng chủ động ('females lay spawn', 'tadpoles develop legs', 'frogs breathe air') vì đây là quá trình phát triển tự nhiên của động vật lưỡng cư.",
+    "promptEn": "The diagram below illustrates the stages in the life cycle and metamorphosis of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Frog Metamorphosis Life Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Frogspawn",
+          "detail": "Lay egg mass in calm pond",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Tadpole Hatch",
+          "detail": "Hatch with gills and tail",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Hind Leg Growth",
+          "detail": "Sprout back legs at 6 wks",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Front Legs & Lungs",
+          "detail": "Grow front legs; lose tail",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Froglet",
+          "detail": "Breathe air near shore",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Adult Frog",
+          "detail": "Live on land and breed",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Spring breeding" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Vòng đời của ếch là chu trình khép kín gồm 6 giai đoạn, đánh dấu bước chuyển từ đời sống hoàn toàn dưới nước sang sinh sống trên cạn.",
+      "Cơ thể sinh vật biến đổi mạnh mẽ: nòng nọc mới nở thở bằng mang và bơi bằng đuôi, sau đó mọc chân sau ở tuần thứ 6, mọc chân trước, tiêu biến đuôi và phát triển phổi để lên bờ."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ minh họa các giai đoạn phát triển và biến thái trong vòng đời của loài ếch.",
+      "overview": "Khẳng định vòng đời tuần hoàn gồm 6 bước, chuyển từ trứng và nòng nọc sống dưới nước sang ếch con và ếch trưởng thành thở bằng phổi trên cạn trước khi quay lại ao đẻ trứng.",
+      "body1": "Mô tả 3 giai đoạn hoàn toàn dưới nước: ếch cái đẻ chùm trứng (frogspawn) trong ao nước tĩnh, trứng nở thành nòng nọc nhỏ có mang và đuôi dài, đến khoảng 6 tuần tuổi thì nòng nọc bắt đầu mọc đôi chân sau.",
+      "body2": "Mô tả 3 giai đoạn chuyển lên cạn và sinh sản: nòng nọc mọc thêm chân trước đồng thời hình thành phổi và thu ngắn đuôi, phát triển thành ếch non (froglet) thở không khí ven bờ, rồi trưởng thành sống trên cạn và quay lại ao sinh sản vào mùa xuân."
+    },
+    "hints": [
+      "Ở Overview, hãy nhấn mạnh hai sự thay đổi song song: thay đổi hình thái (metamorphosis: mất mang và đuôi, mọc bốn chân và phổi) và thay đổi môi trường (aquatic to terrestrial).",
+      "Chia Body 1 cho 3 bước đầu dưới nước (Frogspawn, Tadpole Hatch, Hind Leg Growth) và Body 2 cho 3 bước biến đổi lên cạn (bước 4 đến 6).",
+      "Nhớ đưa mốc 6 weeks vào câu mô tả sự xuất hiện của cặp chân sau."
+    ],
+    "vietL1TrapsVi": [
+      "Nhầm thứ tự mọc chân: ếch mọc chân sau ('hind legs') trước ở tuần thứ 6 rồi mới mọc chân trước ('front legs').",
+      "Dùng sai động từ 'born' cho trứng nở; phải dùng 'hatch from eggs' hoặc 'emerge from eggs', không dùng 'tadpoles are born from eggs'."
+    ],
+    "modelBand75En": "The diagram depicts the biological life cycle and physical metamorphosis of a frog. Overall, this continuous natural cycle comprises six main stages, marking a clear transition from an entirely aquatic early life with gills and a tail to air-breathing adulthood on land. The process begins in a calm pond, where an adult female lays a gelatinous mass of eggs known as frogspawn. After hatching, tiny tadpoles emerge and remain underwater, breathing through external gills and swimming with long tails. By 6 weeks of age, the growing tadpoles sprout a pair of hind legs while still living beneath the water surface. In the subsequent stage, front legs appear as internal lungs develop to replace the gills and the tail gradually shrinks. Now resembling a miniature adult, the young froglet moves near the pond edge to breathe atmospheric air. Finally, the fully grown adult frog lives on land and returns to freshwater during spring breeding to lay new eggs, restarting the cycle.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì làm nổi bật trục chuyển biến từ dưới nước lên cạn ngay ở Overview ('from an entirely aquatic early life ... to air-breathing adulthood on land'). Trình tự giải phẫu học chính xác (chân sau ở 6 weeks, rồi chân trước, phổi và tiêu đuôi) được diễn đạt tự nhiên.",
+    "usefulExpressions": [
+      "entirely aquatic early life",
+      "gelatinous mass of eggs",
+      "by 6 weeks of age",
+      "internal lungs develop to replace the gills",
+      "resembling a miniature adult"
+    ]
+  },
+  {
+    "id": "wt1-177",
+    "title": "Quy trình xe sợi len từ lông cừu",
+    "skill": "writing_task_1",
+    "topic": "woollen_yarn_spinning",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả tuần tự 7 bước biến đổi lông cừu thô thành cuộn sợi len thành phẩm.",
+      "Sử dụng chính xác các động từ chuyên ngành dệt sợi (shear, scour, card, spin, wind).",
+      "Phân biệt hai cụm công đoạn: làm sạch phân loại lông cừu và chải kéo thành sợi."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn dạng bị động cho hầu hết các công đoạn gia công dệt may ('fleece is shorn', 'wool is scoured', 'fibres are carded', 'yarn is wound').",
+    "promptEn": "The flow chart below illustrates the stages involved in processing raw sheep wool into spun yarn for knitting and weaving. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Woollen Yarn Spinning Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Shearing",
+          "detail": "Clip raw fleece from sheep",
+          "x": 12,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Scouring",
+          "detail": "Wash grease and dirt out",
+          "x": 37,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Drying & Sorting",
+          "detail": "Dry and grade by fibre",
+          "x": 62,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Carding",
+          "detail": "Comb wool into flat webs",
+          "x": 87,
+          "y": 22
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Roving",
+          "detail": "Twist webs into thick rope",
+          "x": 87,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Spinning",
+          "detail": "Spin roving into fine yarn",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Winding",
+          "detail": "Wind yarn onto cones",
+          "x": 12,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình kéo sợi len diễn ra theo đường thẳng gồm 7 bước, đi từ công đoạn xén lông cừu sống tới việc quấn sợi thành phẩm lên ống côn.",
+      "Ba bước đầu tập trung thu hoạch và làm sạch tạp chất tự nhiên như mỡ cừu (grease) và bụi đất, trong khi bốn bước sau định hướng sợi qua công đoạn chải thô, kéo thô và xe sợi mịn."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ mô tả quy trình chuyển hóa lông cừu thô thành sợi len phục vụ đan dệt.",
+      "overview": "Khẳng định quy trình tuyến tính gồm 7 bước chính, chia làm giai đoạn xén và tẩy rửa làm sạch lông và giai đoạn chải thẳng, xe sợi và quấn ống.",
+      "body1": "Mô tả 3 bước đầu: xén lấy lớp lông thô trên mình cừu (shearing), giặt rửa trong nước xà phòng để loại bỏ bùn đất và mỡ lông cừu (scouring), rồi sấy khô và phân loại theo chất lượng, độ dài sợi.",
+      "body2": "Mô tả 4 bước sau: chải bung và làm thẳng sợi thành màng mỏng phẳng (carding), xoắn nhẹ màng sợi thành dải sợi thô dày (roving), kéo giãn và xe chặt thành sợi len mảnh đều, cuối cùng quấn sợi lên các lõi hình nón (cones)."
+    },
+    "hints": [
+      "Ở Overview, hãy đối chiếu trạng thái nguyên liệu đầu vào (raw, greasy fleece) với đầu ra (clean, tightly spun yarn wound on cones).",
+      "Chia Body 1 cho 3 bước chuẩn bị nguyên liệu (Shearing, Scouring, Drying & Sorting) và Body 2 cho 4 bước gia công sợi (Carding, Roving, Spinning, Winding).",
+      "Chú ý dạng phân từ bất quy tắc của động từ 'wind' (quấn) là 'wound' (không phải 'winded'), và của 'spin' là 'spun'."
+    ],
+    "vietL1TrapsVi": [
+      "Chia sai quá khứ phân từ trong câu bị động cho các động từ bất quy tắc: 'wind' -> 'wound' (nhầm thành 'winded'), 'spin' -> 'spun' (nhầm thành 'spinned').",
+      "Thêm 's' cho danh từ tập hợp 'sheep' thành 'sheeps'; số nhiều của 'sheep' giữ nguyên là 'sheep'."
+    ],
+    "modelBand75En": "The flow chart outlines the sequential manufacturing steps required to turn raw sheep fleece into finished woollen yarn for textile production. Overall, this seven-stage linear process moves from shearing and chemical washing to mechanical combing, twisting, and final cone winding. At the outset, raw fleece is clipped from live sheep during shearing. Because unwashed wool contains heavy dirt and natural grease, it undergoes scouring in warm soapy water to strip away these impurities. Following this cleansing step, the clean wool is thoroughly dried and sorted into grades according to fibre length and fineness. In the second phase, the sorted wool passes through carding rollers fitted with fine wire teeth, which untangle and comb the fibres into thin, flat webs. These soft webs are then gently twisted into thick, loose strands known as roving. Next, spinning machines draw out and tightly twist the roving into strong, uniform yarn. Finally, the finished yarn is wound onto large cones for distribution to knitters and weavers.",
+    "explanationVi": "Bài mẫu xử lý chuẩn xác toàn bộ các động từ bất quy tắc ở thể bị động ('is clipped', 'is dried and sorted', 'is wound') cũng như danh từ 'sheep' và 'wool'. Hai giai đoạn tách biệt giữa làm sạch tạp chất (Body 1) và định hình cấu trúc sợi (Body 2) giúp mạch văn rõ ràng, đạt chuẩn Band 7.5.",
+    "usefulExpressions": [
+      "strip away these impurities",
+      "according to fibre length and fineness",
+      "untangle and comb the fibres",
+      "draw out and tightly twist",
+      "wound onto large cones"
+    ]
+  },
+  {
+    "id": "wt1-178",
+    "title": "Chu trình tuần hoàn nước trong tự nhiên",
+    "skill": "writing_task_1",
+    "topic": "water_cycle",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả đầy đủ chu trình tuần hoàn nước gồm 6 bước giữa đại dương, khí quyển và lục địa.",
+      "Xử lý tốt nhánh rẽ sau khi mưa rơi: dòng chảy mặt (surface runoff) và dòng thấm ngầm (groundwater flow).",
+      "Sử dụng chính xác động từ chuyển pha của nước (evaporate, condense, precipitate, infiltrate)."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn dạng chủ động cho chuyển động tự nhiên của nước ('ocean water evaporates', 'vapour condenses', 'rain falls', 'rivers flow').",
+    "promptEn": "The diagram below shows the continuous natural water cycle across oceans, the atmosphere, and land. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Natural Water Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Evaporation",
+          "detail": "Sun heats ocean water",
+          "x": 15,
+          "y": 50
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Condensation",
+          "detail": "Vapour cools into clouds",
+          "x": 38,
+          "y": 18
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Precipitation",
+          "detail": "Rain & snow fall on land",
+          "x": 65,
+          "y": 18
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Surface Runoff",
+          "detail": "Rivers carry water down",
+          "x": 85,
+          "y": 48
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Groundwater Flow",
+          "detail": "Soil absorbs & holds water",
+          "x": 62,
+          "y": 82
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Ocean Return",
+          "detail": "Water flows back to sea",
+          "x": 35,
+          "y": 82
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s3", "to": "s5" },
+        { "from": "s4", "to": "s6" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Cycle repeats" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Chu trình nước là một vòng tuần hoàn liên tục gồm 6 giai đoạn chính, luân chuyển nước qua đại dương, bầu khí quyển và bề mặt lục địa.",
+      "Nước bốc hơi lên không trung nhờ nhiệt mặt trời, ngưng tụ thành mây và rơi xuống đất dưới dạng mưa tuyết, sau đó tách thành hai nhánh chảy trên mặt đất và ngấm xuống tầng nước ngầm để quay về biển."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ minh họa chu trình tự nhiên liên tục của nước giữa đại dương, khí quyển và đất liền.",
+      "overview": "Nhấn mạnh đây là chu trình khép kín gồm 6 bước, gồm pha đi lên khí quyển (bốc hơi, ngưng tụ) và pha rơi xuống đất liền rồi tách hai đường quay lại biển.",
+      "body1": "Mô tả 3 bước trên biển và khí quyển: ánh nắng mặt trời làm nước biển bốc hơi thành hơi nước bay lên cao, hơi nước gặp lạnh ngưng tụ thành các đám mây, rồi gió thổi mây vào đất liền gây mưa hoặc tuyết rơi (precipitation).",
+      "body2": "Mô tả 3 bước trên đất liền và hồi lưu về biển: nước mưa tách làm hai hướng, một phần chảy trên bề mặt vào suối sông tạo dòng chảy mặt (surface runoff), phần còn lại thấm qua đất đá tạo mạch nước ngầm (groundwater flow), trước khi cả hai cùng đổ về đại dương."
+    },
+    "hints": [
+      "Ở Overview, đừng chỉ đếm 6 bước mà hãy nêu bật sự phân nhánh tại bước Precipitation: nước quay về biển theo cả đường sông trên mặt và dòng ngầm dưới đất.",
+      "Chia Body 1 từ Evaporation đến Precipitation (nước lên trời và rơi xuống đất) và Body 2 từ Surface Runoff, Groundwater Flow đến Ocean Return.",
+      "Dùng đúng danh từ không đếm được 'water' và 'vapour' với động từ chia số ít."
+    ],
+    "vietL1TrapsVi": [
+      "Viết sai câu bị động cho hiện tượng tự nhiên, như 'water is evaporated by itself' hoặc 'clouds are rained' thay cho 'water evaporates' và 'rain falls'.",
+      "Bỏ sót một trong hai nhánh chảy về biển (surface runoff hoặc groundwater flow) khiến mô tả thiếu dữ liệu quan trọng trên sơ đồ."
+    ],
+    "modelBand75En": "The diagram illustrates the continuous natural cycle through which water circulates between the oceans, the atmosphere, and land surfaces. Overall, the cycle comprises six primary stages, beginning with solar evaporation from the sea, moving through cloud formation and precipitation, and returning to the ocean via both surface rivers and underground pathways. Initially, heat from the sun warms ocean water, causing it to evaporate and rise into the atmosphere as invisible vapour. As this moist air ascends and cools, the water vapour undergoes condensation to form dense clouds. Driven inland by winds, these clouds release moisture onto mountains and land as precipitation in the form of rain or snow. Upon reaching the ground, the water splits into two routes. Part of it travels over the land as surface runoff, feeding streams and downhill rivers. Meanwhile, the remaining water infiltrates the soil and porous rock layers to form slow-moving groundwater flow. Ultimately, both rivers and underground channels discharge back into the ocean, completing the endless cycle.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 dù ở chủ đề nền tảng nhờ tổ chức đoạn rõ hai pha khí quyển và lục địa, đồng thời xử lý mượt mà nhánh rẽ bằng cụm 'splits into two routes' và cặp liên từ đối ứng 'Part of it ... Meanwhile, the remaining water ...'.",
+    "usefulExpressions": [
+      "solar evaporation from the sea",
+      "undergoes condensation",
+      "splits into two routes",
+      "infiltrates the soil and porous rock",
+      "discharge back into the ocean"
+    ]
+  },
+  {
+    "id": "wt1-179",
+    "title": "Nguyên lý hoạt động của máy nước nóng năng lượng mặt trời",
+    "skill": "writing_task_1",
+    "topic": "solar_water_heater",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả cấu tạo và nguyên lý làm nóng nước sinh hoạt của hệ thống năng lượng mặt trời qua 6 bước.",
+      "Phân biệt rõ dòng nước sinh hoạt (cold mains to hot tap) và vòng tuần hoàn chất tải nhiệt qua tấm thu năng lượng.",
+      "Giải thích chính xác vai trò của bộ trao đổi nhiệt (heat exchanger) và bộ gia nhiệt dự phòng."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Kết hợp thì hiện tại đơn chủ động cho dòng chảy và truyền nhiệt ('fluid absorbs heat', 'pump circulates') với bị động cho nước sinh hoạt được làm nóng và cấp ra vòi ('cold water is heated', 'hot water is supplied').",
+    "promptEn": "The diagram below explains how a domestic solar water heating system operates to supply hot water to a house. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Solar Water Heating System",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Cold Supply",
+          "detail": "Mains water enters tank",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Pump Circulation",
+          "detail": "Send fluid to roof panel",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Solar Collector",
+          "detail": "Sun heats fluid in pipes",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Heat Exchanger",
+          "detail": "Coil warms stored water",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Auxiliary Backup",
+          "detail": "Gas or electric top-up",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Hot Water Tap",
+          "detail": "Deliver hot water to taps",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Hệ thống gồm 6 bước hoạt động liên hoàn, biến nước lạnh cấp từ đường ống chính thành nước nóng phục vụ các vòi sinh hoạt trong nhà.",
+      "Cơ chế truyền nhiệt gián tiếp: dung dịch tải nhiệt được bơm lên tấm thu trên mái nhà hấp thụ bức xạ mặt trời rồi chạy qua cuộn ống trao đổi nhiệt trong bình chứa, kèm nguồn gia nhiệt phụ khi thiếu nắng."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ giải thích cách hệ thống máy nước nóng năng lượng mặt trời gia nhiệt và cung cấp nước nóng cho hộ gia đình.",
+      "overview": "Khẳng định hệ thống vận hành qua 6 giai đoạn từ đầu vào nước lạnh đến đầu ra nước nóng tại vòi, kết hợp thu nhiệt mặt trời trên mái với bộ gia nhiệt dự phòng bên trong bồn chứa.",
+      "body1": "Mô tả 3 bước đầu (cấp nước và thu nhiệt): nước lạnh từ đường ống chính chảy vào phần đáy bồn chứa cách nhiệt, đồng thời bơm đẩy dung dịch truyền nhiệt lên các ống đồng trong tấm thu năng lượng trên mái nhà để hấp thụ bức xạ mặt trời.",
+      "body2": "Mô tả 3 bước sau (truyền nhiệt và cấp nước): dung dịch nóng chảy xuống cuộn xoắn trao đổi nhiệt (heat exchanger coil) nằm trong bồn để làm nóng lượng nước tích trữ, nếu trời nhiều mây thì thanh gia nhiệt gas hoặc điện dự phòng sẽ bổ sung nhiệt, cuối cùng nước nóng ở đỉnh bồn được dẫn tới các vòi sử dụng."
+    },
+    "hints": [
+      "Ở Overview, hãy nêu rõ hệ thống không đun trực tiếp nước máy trên mái mà dùng mạch truyền nhiệt gián tiếp (heat exchanger) kèm bộ phận dự phòng (auxiliary backup).",
+      "Chia Body 1 cho phần cấp nước lạnh và thu nhiệt trên mái (bước 1 đến 3) và Body 2 cho phần trao đổi nhiệt, gia nhiệt phụ và cấp nước ra vòi (bước 4 đến 6).",
+      "Nhấn mạnh nước nóng nhẹ hơn nên nổi lên phần trên của bình chứa để chảy ra vòi, còn nước lạnh nằm ở đáy bình."
+    ],
+    "vietL1TrapsVi": [
+      "Nhầm tưởng nước máy sinh hoạt chảy trực tiếp lên tấm pin trên mái; thực tế trên mái là dung dịch truyền nhiệt (heat-transfer fluid) chạy qua ống trao đổi nhiệt để làm nóng nước trong bình.",
+      "Quên nhắc tới bộ phận gia nhiệt dự phòng (auxiliary backup) ở bước 5, làm thiếu giải thích cho trường hợp thời tiết ít nắng."
+    ],
+    "modelBand75En": "The diagram illustrates the operating mechanism of a domestic solar water heating system. Overall, the setup works through six interconnected stages that convert cold mains water into heated household supply by pairing a roof-mounted solar collector with an internal heat exchanger and a backup heater. Initially, cold water from the municipal supply enters the lower section of an insulated storage tank. At the same time, an electric pump circulates a special heat-transfer fluid upward to a solar collector panel installed on the house roof. Inside the panel's dark pipes, the fluid absorbs solar radiation and becomes hot before flowing back down into the tank. There, it passes through a coiled heat exchanger, transferring thermal energy into the surrounding stored water without mixing the two liquids. Whenever sunlight is insufficient, an auxiliary gas or electric element tops up the water temperature. Finally, because heated water naturally rises to the top of the tank, hot water is drawn from the upper outlet and piped directly to household taps.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì mô tả chính xác cơ chế truyền nhiệt gián tiếp ('without mixing the two liquids'), giải thích hợp lý vai trò của bộ gia nhiệt phụ ('Whenever sunlight is insufficient') và chi tiết vật lý đối lưu nhiệt tự nhiên ở đầu ra của bồn chứa.",
+    "usefulExpressions": [
+      "roof-mounted solar collector",
+      "heat-transfer fluid",
+      "without mixing the two liquids",
+      "tops up the water temperature",
+      "drawn from the upper outlet"
+    ]
+  },
+  {
+    "id": "wt1-180",
+    "title": "Vòng đời sinh trưởng và di cư của rùa biển",
+    "skill": "writing_task_1",
+    "topic": "sea_turtle_life_cycle",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả đầy đủ vòng đời 6 giai đoạn của rùa biển từ ổ trứng trên bãi cát đến đại dương và quay lại nơi sinh.",
+      "Theo dõi sự thay đổi môi trường sống giữa bãi biển, vùng nước khơi (pelagic zone) và rạn san hô ven bờ.",
+      "Kết hợp chính xác các động từ sinh học (nest, incubate, hatch, drift, forage, migrate)."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn dạng chủ động cho hành vi và quá trình lớn lên của rùa biển ('females dig nests', 'hatchlings crawl', 'adults migrate'), kết hợp bị động khi nói trứng được ấp dưới cát.",
+    "promptEn": "The diagram below illustrates the natural life cycle of the sea turtle across coastal beaches and ocean habitats. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Sea Turtle Life Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Nesting",
+          "detail": "Female lays eggs on beach",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Incubation",
+          "detail": "Eggs warm in sand 60 days",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Hatchling Rush",
+          "detail": "Babies crawl to the ocean",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Pelagic Years",
+          "detail": "Drift and feed in currents",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Subadult Feeding",
+          "detail": "Forage in coastal reefs",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Adult Migration",
+          "detail": "Return to natal beach",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Mate & nest" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Vòng đời rùa biển là một chu trình khép kín gồm 6 giai đoạn kéo dài qua nhiều vùng sinh thái khác nhau từ bãi cát ven biển ra đại dương xa bờ rồi quay về.",
+      "Trứng được ấp ấm trong cát khoảng 60 ngày trước khi rùa con bò xuống biển, trải qua giai đoạn trôi dạt ngoài khơi, kiếm ăn ở vùng rạn ven bờ và di cư trở lại đúng bãi biển nơi mình sinh ra để đẻ trứng."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ minh họa vòng đời tự nhiên của loài rùa biển qua môi trường bãi biển và đại dương.",
+      "overview": "Nhấn mạnh tính chất tuần hoàn gồm 6 giai đoạn, bắt đầu từ việc làm tổ trên bãi cát, chuyển sang nhiều năm sinh trưởng ngoài khơi và vùng rạn ven bờ trước khi rùa trưởng thành di cư quay lại bãi biển quê hương.",
+      "body1": "Mô tả 3 bước đầu trên bãi cát: rùa cái trưởng thành lên bờ đào tổ đẻ trứng rồi lấp cát, ổ trứng được ủ ấm tự nhiên dưới cát trong khoảng 60 ngày, sau đó rùa con nở ra và đồng loạt bò về phía sóng biển.",
+      "body2": "Mô tả 3 bước sau dưới đại dương: rùa con sống trôi dạt nhiều năm theo các dòng hải lưu ngoài khơi để tìm thức ăn, khi lớn hơn thành rùa bán trưởng thành thì di chuyển vào các rạn san hô và thảm cỏ biển ven bờ, cuối cùng rùa trưởng thành giao phối và bơi trở về đúng bãi biển ban đầu để bắt đầu thế hệ mới."
+    },
+    "hints": [
+      "Ở Overview, hãy tóm lược sự dịch chuyển không gian qua 3 vùng: bãi cát (sandy beach), đại dương khơi (open ocean currents) và vùng rạn ven bờ (coastal reefs).",
+      "Chia Body 1 cho 3 giai đoạn trên bãi biển (Nesting, Incubation, Hatchling Rush) và Body 2 cho 3 giai đoạn trên biển và quay về sinh sản (bước 4 đến 6).",
+      "Đừng quên chi tiết thời gian ấp trứng 60 days và khái niệm 'natal beach' (bãi biển nơi chúng được sinh ra) ở bước di cư cuối."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng nhầm từ 'born' thay cho 'hatch' khi nói rùa con nở từ trứng, hoặc dùng bị động sai 'hatchlings are crawled to the sea'.",
+      "Nhầm lẫn tên gọi giai đoạn 'subadult' thành một loài khác; đây là rùa chưa trưởng thành hẳn (rùa bán trưởng thành) sống ở vùng nước nông ven bờ."
+    ],
+    "modelBand75En": "The diagram outlines the natural life cycle of the sea turtle across coastal and marine habitats. Overall, this closed biological loop comprises six main stages, shifting from egg incubation on sandy shores through open-ocean and coastal feeding phases before mature adults return to their birthplace to reproduce. The cycle begins at night when an adult female crawls onto a sandy beach, digs a nest, and lays her eggs before covering them with sand. Over the following 60 days, the buried eggs incubate in the warm sand until the young turtles emerge. During this hatchling rush, the baby turtles scramble across the shore toward the breaking waves. Once in the water, they enter their pelagic years, drifting and feeding along distant ocean currents for safety and growth. As subadults, the turtles relocate to shallow coastal reefs and seagrass beds to forage. Finally, upon reaching adulthood, they mate and migrate long distances back to their natal beach to lay new eggs, restarting the cycle.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ dẫn dắt trôi chảy theo trục không gian từ bãi cát ra đại dương khơi rồi quay vào vùng ven bờ và bãi biển quê hương. Các động từ giàu hình ảnh chính xác ngữ cảnh sinh học như 'incubate', 'scramble', 'drift', 'forage' và mốc 60 days giúp bài viết thuyết phục.",
+    "usefulExpressions": [
+      "across coastal and marine habitats",
+      "over the following 60 days",
+      "scramble across the shore",
+      "drifting along distant ocean currents",
+      "migrate back to their natal beach"
+    ]
+  }
+]

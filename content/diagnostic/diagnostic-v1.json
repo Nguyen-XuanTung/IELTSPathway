@@ -1,0 +1,283 @@
+{
+  "id": "diagnostic-v1",
+  "title": "Kiểm tra chẩn đoán năng lực đầu vào (trình độ mục tiêu 5.5 lên 7.5+)",
+  "version": 1,
+  "readingPassage": {
+    "id": "diag-read-01",
+    "title": "Urban Heat Islands and Green Roof Infrastructure",
+    "subtitle": "How vegetated rooftops alter city microclimates and stormwater management",
+    "skill": "reading",
+    "topic": "urbanisation",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Đánh giá khả năng phân biệt True, False và Not Given",
+      "Đánh giá khả năng tìm từ paraphrase trong văn bản học thuật"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "recommendedMinutes": 10,
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Dense metropolitan areas routinely record daytime air temperatures between two and five degrees Celsius higher than surrounding rural farmland, a phenomenon known as the urban heat island effect. Dark asphalt roads and concrete roofs absorb incoming solar radiation throughout the afternoon and release that stored thermal energy slowly after sunset, driving up evening electricity demand for air conditioning."
+      },
+      {
+        "label": "B",
+        "text": "Municipal planners in several European and Asian cities have increasingly turned to vegetated rooftops, commonly called green roofs, to moderate building surface temperatures. Unlike bare bitumen surfaces that can exceed seventy degrees Celsius in midsummer, soil and plant layers reflect a larger share of sunlight and cool the surrounding air through evapotranspiration. In a three-year monitoring study in Basel, extensive green roofs covered with drought-tolerant sedum reduced peak roof membrane temperatures by more than thirty degrees Celsius."
+      },
+      {
+        "label": "C",
+        "text": "Beyond cooling, vegetated roofs slow down intense rainfall before it overwhelms municipal storm drains. Conventional flat roofs shed nearly all rainwater within minutes, whereas layered growing substrates retain between forty and seventy percent of light to moderate summer showers. However, structural engineers caution that older commercial buildings often require costly roof reinforcement before supporting saturated soil layers, which has limited widespread adoption in historic city centres."
+      }
+    ],
+    "questions": [
+      {
+        "id": "diag-rq-1",
+        "number": 1,
+        "type": "tfng",
+        "prompt": "Urban areas stay warmer at night partly because roads and roofs release heat gradually after dark.",
+        "acceptedAnswers": ["TRUE"],
+        "evidence": {
+          "paragraphLabel": "A",
+          "exactQuote": "Dark asphalt roads and concrete roofs absorb incoming solar radiation throughout the afternoon and release that stored thermal energy slowly after sunset",
+          "explanationVi": "Đoạn A nêu rõ mặt đường nhựa và mái bê tông hấp thụ bức xạ mặt trời rồi giải phóng nhiệt chậm sau khi mặt trời lặn.",
+          "paraphrasePairs": [
+            { "questionPhrase": "release heat gradually after dark", "passagePhrase": "release that stored thermal energy slowly after sunset" }
+          ],
+          "distractorNoteVi": "Không nhầm với việc ban ngày nhiệt độ cao hơn 2 đến 5 độ.",
+          "strategyTipVi": "Đối chiếu hành động (release slowly) và thời điểm (after sunset)."
+        }
+      },
+      {
+        "id": "diag-rq-2",
+        "number": 2,
+        "type": "tfng",
+        "prompt": "The Basel study found that green roofs increased peak roof membrane temperatures by more than thirty degrees Celsius.",
+        "acceptedAnswers": ["FALSE"],
+        "evidence": {
+          "paragraphLabel": "B",
+          "exactQuote": "extensive green roofs covered with drought-tolerant sedum reduced peak roof membrane temperatures by more than thirty degrees Celsius",
+          "explanationVi": "Đoạn B nêu rõ mái xanh đã làm giảm (reduced) chứ không phải làm tăng (increased) nhiệt độ đỉnh bề mặt mái hơn 30 độ C, nên câu nhận định sai trực tiếp (FALSE).",
+          "paraphrasePairs": [
+            { "questionPhrase": "Basel study", "passagePhrase": "monitoring study in Basel" }
+          ],
+          "distractorNoteVi": "Đọc kỹ động từ trái nghĩa giữa 'increased' trong câu hỏi và 'reduced' trong đoạn văn.",
+          "strategyTipVi": "Đối chiếu hướng tác động (tăng hay giảm) trước khi chọn TRUE hay FALSE."
+        }
+      },
+      {
+        "id": "diag-rq-3",
+        "number": 3,
+        "type": "tfng",
+        "prompt": "Basel municipal authorities provided financial subsidies to every building owner who installed a green roof.",
+        "acceptedAnswers": ["NOT GIVEN"],
+        "evidence": {
+          "paragraphLabel": "B",
+          "exactQuote": null,
+          "explanationVi": "Bài đọc chỉ nhắc đến nghiên cứu theo dõi 3 năm tại Basel và hiệu quả giảm nhiệt, hoàn toàn không đề cập chính sách trợ cấp tài chính.",
+          "paraphrasePairs": [],
+          "distractorNoteVi": "Người đọc hay suy đoán ngoài đời rằng chính quyền thành phố có trợ cấp, nhưng bài không viết.",
+          "strategyTipVi": "Chỉ dựa vào thông tin có mặt trong bài."
+        }
+      },
+      {
+        "id": "diag-rq-4",
+        "number": 4,
+        "type": "sentence_completion",
+        "prompt": "Older commercial buildings may need expensive ______ to carry the weight of wet soil on their roofs.",
+        "wordLimit": 2,
+        "acceptedAnswers": ["roof reinforcement", "reinforcement"],
+        "evidence": {
+          "paragraphLabel": "C",
+          "exactQuote": "older commercial buildings often require costly roof reinforcement before supporting saturated soil layers",
+          "explanationVi": "Đoạn C dùng 'require costly roof reinforcement', khớp nghĩa với 'need expensive ...' trong câu hỏi.",
+          "paraphrasePairs": [
+            { "questionPhrase": "expensive", "passagePhrase": "costly" },
+            { "questionPhrase": "wet soil", "passagePhrase": "saturated soil layers" }
+          ],
+          "distractorNoteVi": "Không điền thêm từ 'costly' vì 'expensive' đã có sẵn trước chỗ trống.",
+          "strategyTipVi": "Kiểm tra giới hạn tối đa 2 từ và ngữ pháp danh từ đi sau 'expensive'."
+        }
+      }
+    ]
+  },
+  "objectiveItems": [
+    {
+      "id": "diag-obj-1",
+      "subskill": "grammar_tenses",
+      "promptVi": "Chọn động từ chia đúng thì cho câu mô tả dữ liệu quá khứ (năm 2010 đến 2020):",
+      "stimulusEn": "Between 2010 and 2020, the proportion of renewable electricity ______ steadily from 14% to 29%.",
+      "options": ["increases", "increased", "has increased", "was increase"],
+      "correctAnswer": "increased",
+      "explanationVi": "Mốc thời gian 'Between 2010 and 2020' đã kết thúc hoàn toàn trong quá khứ nên bắt buộc dùng thì quá khứ đơn."
+    },
+    {
+      "id": "diag-obj-2",
+      "subskill": "grammar_tenses",
+      "promptVi": "Chọn phương án đúng về hòa hợp chủ vị:",
+      "stimulusEn": "The number of university graduates entering the technology sector ______ risen sharply over the past decade.",
+      "options": ["have", "has", "are", "were"],
+      "correctAnswer": "has",
+      "explanationVi": "Cụm 'The number of + danh từ số nhiều' đi với động từ chia số ít ('has')."
+    },
+    {
+      "id": "diag-obj-3",
+      "subskill": "grammar_articles",
+      "promptVi": "Chọn mạo từ phù hợp nhất:",
+      "stimulusEn": "Providing free public transport could be ______ effective way to reduce traffic congestion in large cities.",
+      "options": ["a", "an", "the", "không cần mạo từ"],
+      "correctAnswer": "an",
+      "explanationVi": "'way' là danh từ đếm được số ít chưa xác định, đứng trước tính từ 'effective' bắt đầu bằng nguyên âm nên dùng 'an'."
+    },
+    {
+      "id": "diag-obj-4",
+      "subskill": "grammar_articles",
+      "promptVi": "Chọn câu đúng ngữ pháp (không mắc lỗi danh từ không đếm được):",
+      "stimulusEn": "Which sentence is grammatically accurate in Academic Writing?",
+      "options": [
+        "Governments need reliable informations before changing education policy.",
+        "Governments need a reliable information before changing education policy.",
+        "Governments need reliable information before changing education policy.",
+        "Governments need many reliable information before changing education policy."
+      ],
+      "correctAnswer": "Governments need reliable information before changing education policy.",
+      "explanationVi": "'information' là danh từ không đếm được, không thêm 's', không đi với 'a' hoặc 'many'."
+    },
+    {
+      "id": "diag-obj-5",
+      "subskill": "grammar_clauses",
+      "promptVi": "Chọn câu không mắc lỗi lặp từ nối tiếng Việt:",
+      "stimulusEn": "Select the grammatically correct complex sentence.",
+      "options": [
+        "Although online courses are flexible, but many students still prefer classroom discussions.",
+        "Although online courses are flexible, many students still prefer classroom discussions.",
+        "Because online courses are flexible, so many students choose them.",
+        "Despite online courses are flexible, many students struggle with focus."
+      ],
+      "correctAnswer": "Although online courses are flexible, many students still prefer classroom discussions.",
+      "explanationVi": "Không dùng đồng thời 'Although' với 'but' và không dùng mệnh đề sau 'Despite'."
+    },
+    {
+      "id": "diag-obj-6",
+      "subskill": "grammar_clauses",
+      "promptVi": "Chọn đại từ quan hệ phù hợp cho mệnh đề bổ sung cả vế câu phía trước:",
+      "stimulusEn": "Commuters spend over an hour in traffic daily, ______ leaves them with less time for exercise.",
+      "options": ["that", "what", "which", "who"],
+      "correctAnswer": "which",
+      "explanationVi": "Mệnh đề quan hệ không xác định bổ sung ý cho cả mệnh đề đứng trước luôn dùng 'which' sau dấu phẩy."
+    },
+    {
+      "id": "diag-obj-7",
+      "subskill": "vocab_collocation",
+      "promptVi": "Chọn collocation tự nhiên nhất trong Writing Task 2:",
+      "stimulusEn": "Targeted investment in rural clinics can help ______ the gap in healthcare quality between cities and villages.",
+      "options": ["narrow", "drop", "shrink down", "break"],
+      "correctAnswer": "narrow",
+      "explanationVi": "Cụm tự nhiên trong tiếng Anh học thuật là 'narrow the gap' hoặc 'bridge the gap'."
+    },
+    {
+      "id": "diag-obj-8",
+      "subskill": "vocab_collocation",
+      "promptVi": "Chọn giới từ đúng khi diễn đạt phần trăm thay đổi trong Task 1:",
+      "stimulusEn": "Internet penetration rose from 40% to 55%, representing an increase of 15 ______.",
+      "options": ["percent", "percentage points", "percents", "ratios"],
+      "correctAnswer": "percentage points",
+      "explanationVi": "Chênh lệch giữa hai con số phần trăm (55% trừ 40%) phải gọi là 15 percentage points."
+    },
+    {
+      "id": "diag-obj-9",
+      "subskill": "reading_paraphrase",
+      "promptVi": "Tìm cụm từ paraphrase sát nghĩa nhất với 'deteriorating air quality':",
+      "stimulusEn": "Which phrase best paraphrases 'deteriorating air quality' in a Reading passage?",
+      "options": [
+        "worsening levels of atmospheric pollution",
+        "unexpected changes in seasonal rainfall",
+        "strict environmental regulations",
+        "higher demand for indoor heating"
+      ],
+      "correctAnswer": "worsening levels of atmospheric pollution",
+      "explanationVi": "'deteriorating' đồng nghĩa với 'worsening', và 'air quality' được diễn đạt lại thành 'atmospheric pollution'."
+    },
+    {
+      "id": "diag-obj-10",
+      "subskill": "reading_paraphrase",
+      "promptVi": "Tìm cụm paraphrase đúng nghĩa với 'a reluctance to adopt new methods':",
+      "stimulusEn": "Which phrase matches 'a reluctance to adopt new methods'?",
+      "options": [
+        "eagerness to test modern equipment",
+        "unwillingness to change traditional practices",
+        "rapid training of junior employees",
+        "lack of financial resources"
+      ],
+      "correctAnswer": "unwillingness to change traditional practices",
+      "explanationVi": "'reluctance' tương ứng với 'unwillingness', và 'adopt new methods' đối ứng với 'change traditional practices'."
+    },
+    {
+      "id": "diag-obj-11",
+      "subskill": "reading_tfng",
+      "promptVi": "Xác định trạng thái logic của cặp thông tin sau:",
+      "stimulusEn": "Passage: 'Public libraries in the district remained open until 9 p.m. on weekdays.' Statement: 'District libraries closed at 5 p.m. every weekday.'",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "correctAnswer": "FALSE",
+      "explanationVi": "Bài nói mở cửa đến 9 giờ tối còn nhận định nói đóng cửa lúc 5 giờ chiều nên mâu thuẫn trực tiếp (FALSE)."
+    },
+    {
+      "id": "diag-obj-12",
+      "subskill": "reading_tfng",
+      "promptVi": "Xác định trạng thái logic của cặp thông tin sau:",
+      "stimulusEn": "Passage: 'Solar panel installations doubled in 2022.' Statement: 'Residential households accounted for most of those new solar installations.'",
+      "options": ["TRUE", "FALSE", "NOT GIVEN"],
+      "correctAnswer": "NOT GIVEN",
+      "explanationVi": "Bài chỉ nói số lượng lắp đặt tăng gấp đôi, không nêu đối tượng nào lắp đặt nhiều nhất."
+    }
+  ],
+  "wt1OverviewPrompt": {
+    "promptEn": "The line graph below shows the percentage of households using three different types of internet connection in a European city between 2010 and 2020. Write a short Introduction and Overview (around 50 to 70 words).",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Household Internet Connections (2010 to 2020)",
+      "xLabel": "Year",
+      "yLabel": "Households",
+      "unit": "%",
+      "xCategories": ["2010", "2015", "2020"],
+      "series": [
+        { "name": "Fibre optic", "values": [12, 38, 76] },
+        { "name": "DSL copper", "values": [64, 42, 16] },
+        { "name": "Mobile hotspot", "values": [8, 20, 28] }
+      ]
+    },
+    "sampleOverviewEn": "The line graph illustrates the proportion of homes using fibre optic, DSL copper, and mobile hotspot connections from 2010 to 2020. Overall, while fibre optic and mobile hotspot usage grew markedly, DSL copper experienced a steep decline, losing its dominant position to fibre optic by 2020.",
+    "checklistVi": [
+      "Có câu Introduction paraphrase lại đề bài không chép nguyên văn.",
+      "Có từ báo hiệu Overview rõ ràng (ví dụ Overall).",
+      "Nêu được hai xu hướng trái ngược: Fibre optic và Mobile tăng, DSL giảm mạnh, không nhồi số liệu chi tiết."
+    ]
+  },
+  "wt2ParagraphPrompt": {
+    "promptEn": "Some people believe that governments should invest more in public railways than in expanding highways. To what extent do you agree or disagree?",
+    "instructionVi": "Hãy viết 1 đoạn thân bài hoàn chỉnh (khoảng 90 đến 130 từ) bảo vệ một luận điểm rõ ràng, có giải thích nguyên nhân hoặc hệ quả và một ví dụ minh họa phù hợp.",
+    "sampleParagraphEn": "Prioritising rail investment can significantly ease urban traffic congestion while lowering transport emissions. Unlike highway expansion, which frequently attracts more private cars onto the road and recreates bottlenecks within a few years, a reliable commuter train network can move thousands of passengers simultaneously along a single corridor. In major metropolitan areas such as Tokyo or Paris, frequent suburban rail services allow residents to commute without owning a car, thereby reducing both roadside air pollution and pressure on city-centre parking."
+  },
+  "speakingPrompts": [
+    {
+      "id": "diag-sp-1",
+      "part": "part_1",
+      "questionEn": "Do you prefer studying or working in the morning or in the evening, and why?",
+      "guideVi": "Trả lời trực tiếp lựa chọn, nêu 1 lý do cụ thể và 1 thói quen ngắn (khoảng 30 đến 50 từ)."
+    },
+    {
+      "id": "diag-sp-2",
+      "part": "part_2",
+      "questionEn": "Describe a skill you found difficult to learn at first but managed to improve.",
+      "guideVi": "Nêu tên kỹ năng, khó khăn ban đầu, cách bạn luyện tập và cảm nhận sau khi tiến bộ."
+    },
+    {
+      "id": "diag-sp-3",
+      "part": "part_3",
+      "questionEn": "Why do you think some adults hesitate to learn new digital skills compared to younger generations?",
+      "guideVi": "Giải thích 2 nguyên nhân rõ ràng và so sánh ngắn gọn hai thế hệ."
+    }
+  ]
+}

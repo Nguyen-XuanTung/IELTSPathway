@@ -1,0 +1,1123 @@
+[
+  {
+    "id": "wt1-091",
+    "title": "Quy trình tái chế giấy đã qua sử dụng",
+    "skill": "writing_task_1",
+    "topic": "recycling_paper",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả trọn vẹn quy trình tuần hoàn khép kín gồm 6 bước từ thu gom đến tái sử dụng giấy.",
+      "Sử dụng thành thạo thì hiện tại đơn bị động và các từ nối trình tự tự nhiên.",
+      "Nhóm các giai đoạn thành hai thân bài hợp lý: xử lý thô và hoàn thiện sản phẩm mới."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn dạng bị động (is/are + V3/ed) cho các bước sản xuất công nghiệp vì quy trình lặp đi lặp lại thường xuyên và người thực hiện không quan trọng.",
+    "promptEn": "The diagram below illustrates the stages involved in recycling used paper into new paper products. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Paper Recycling Process",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Collection",
+          "detail": "Gather used waste paper",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Sorting",
+          "detail": "Sort and bale by grade",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Pulping",
+          "detail": "Mix with water into pulp",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "De-inking",
+          "detail": "Wash out ink and glue",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Pressing",
+          "detail": "Roll and dry into sheets",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Distribution",
+          "detail": "Print and use new paper",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Discarded" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đây là một chu trình khép kín gồm 6 bước chính, bắt đầu từ việc thu gom giấy thải và quay lại điểm xuất phát sau khi người tiêu dùng sử dụng xong.",
+      "Quy trình chia làm hai pha rõ rệt: giai đoạn chuẩn bị và làm sạch bột giấy (bước 1 đến 4) và giai đoạn ép sấy tạo giấy mới đưa ra thị trường (bước 5 và 6)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ minh họa chu trình tái chế giấy đã qua sử dụng để tạo ra sản phẩm giấy mới.",
+      "overview": "Nêu tổng số bước (6 bước), tính chất tuần hoàn (cyclical process), bắt đầu từ khâu thu gom giấy thải và kết thúc bằng việc phân phối sản phẩm trước khi vòng lặp tiếp tục.",
+      "body1": "Mô tả 3 bước đầu: thu gom giấy vụn từ hộ gia đình và văn phòng, phân loại rồi đóng kiện theo chất lượng, sau đó nghiền cùng nước để tạo thành bột giấy.",
+      "body2": "Mô tả 3 bước còn lại: tẩy mực và keo dính, đưa bột qua hệ thống trục lăn ép và sấy khô thành tấm giấy mới, cuối cùng in ấn, phân phối và tái thu gom sau khi dùng."
+    },
+    "hints": [
+      "Ở Overview, hãy nhắc rõ đây là một chu trình tuần hoàn (cyclical) gồm 6 giai đoạn từ giấy thải đến sản phẩm hoàn chỉnh rồi quay lại khâu thu gom.",
+      "Chia thân bài ngay sau bước tạo bột giấy (pulping) hoặc sau bước tẩy mực (de-inking) để hai đoạn có độ dài cân đối.",
+      "Đừng chỉ liệt kê tên bước trên hộp, hãy diễn đạt hành động cụ thể như 'mixed with water', 'ink and adhesive are removed' và 'pressed through rollers'."
+    ],
+    "vietL1TrapsVi": [
+      "Người học Việt hay quên động từ to be trong câu bị động, ví dụ viết 'Used paper collected and sorted' thay vì 'Used paper is collected and sorted'.",
+      "Dùng lặp đi lặp lại 'Next, ... Then, ... After that, ...' ở đầu mọi câu thay vì kết hợp linh hoạt với mệnh đề quan hệ ('which is then...') hoặc cụm phân từ ('Once sorted, ...')."
+    ],
+    "modelBand75En": "The flow chart illustrates the continuous cycle through which discarded paper is processed and converted into usable new paper products. Overall, the recycling system consists of six main stages, beginning with the collection of waste paper and ending with the distribution of finished sheets before the material re-enters the loop. At the initial stage, used paper from homes and offices is gathered and transported to a sorting facility. Here, the collected material is separated according to grade and compressed into large bales. Following this, the sorted paper is fed into a pulping machine, where it is soaked and shredded in water to form a thick fibrous mixture. Next, the pulp undergoes a de-inking treatment to remove ink, staples, and glue residues. Once cleaned, the purified pulp is pressed between heated rollers to squeeze out excess moisture and dried into smooth paper sheets. Finally, these recycled sheets are printed, packaged, and distributed to consumers, after which discarded paper is collected again to restart the cycle.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì mở đầu paraphrase tự nhiên, đoạn Overview tóm tắt đúng bản chất tuần hoàn và số giai đoạn chính. Ngữ pháp bị động được kiểm soát chuẩn xác ('is gathered', 'is separated', 'is pressed') kết hợp cấu trúc đa dạng như mệnh đề quan hệ ('through which', 'where it is soaked') và phân từ rút gọn ('Once cleaned'). Từ vựng chuyên ngành dùng chính xác mà không gượng ép ('fibrous mixture', 'de-inking treatment', 'heated rollers').",
+    "usefulExpressions": [
+      "undergoes a de-inking treatment",
+      "is separated according to grade",
+      "compressed into large bales",
+      "re-enters the loop",
+      "squeeze out excess moisture"
+    ]
+  },
+  {
+    "id": "wt1-092",
+    "title": "Quy trình sản xuất gạch nung xây dựng",
+    "skill": "writing_task_1",
+    "topic": "brick_manufacturing",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Miêu tả quy trình tuyến tính 7 bước từ khai thác đất sét đến đóng gói gạch thành phẩm.",
+      "Diễn đạt chính xác các mốc nhiệt độ và thời gian trong giai đoạn sấy và nung.",
+      "Kết hợp trơn tru câu bị động đơn giản với các liên từ chỉ trình tự."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn dạng bị động xuyên suốt toàn bài vì đây là quy trình sản xuất công nghiệp mang tính quy chuẩn, không gắn với mốc thời gian quá khứ.",
+    "promptEn": "The diagram shows the process by which bricks are manufactured for the building industry. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Brick Manufacturing Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Excavation",
+          "detail": "Dig raw clay from ground",
+          "x": 12,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Crushing",
+          "detail": "Break clay on metal grid",
+          "x": 37,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Mixing",
+          "detail": "Blend with sand and water",
+          "x": 62,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Shaping",
+          "detail": "Mould or wire-cut bricks",
+          "x": 87,
+          "y": 22
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Drying",
+          "detail": "Dry in oven 24 to 48 hrs",
+          "x": 87,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Firing",
+          "detail": "Bake in kiln up to 1300C",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Packaging",
+          "detail": "Cool and pack on pallets",
+          "x": 12,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình diễn ra theo đường thẳng gồm 7 giai đoạn liên tiếp, đi từ nguyên liệu thô là đất sét cho tới gạch hoàn chỉnh đặt trên pallet.",
+      "Hai giai đoạn biến đổi vật lý quan trọng nhất là tạo hình (bằng khuôn hoặc cắt dây) và xử lý nhiệt (sấy khô rồi nung ở nhiệt độ cao tới 1300 độ C)."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại đề bài bằng từ vựng khác: sơ đồ mô tả các công đoạn sản xuất gạch phục vụ ngành xây dựng.",
+      "overview": "Khẳng định quy trình tuyến tính có 7 bước, bắt đầu bằng việc đào đất sét và kết thúc ở khâu làm nguội, đóng gói để vận chuyển.",
+      "body1": "Trình bày 4 bước đầu: đào đất sét bằng máy xúc, nghiền nhỏ qua lưới kim loại, trộn thêm cát và nước, rồi tạo hình viên gạch bằng khuôn hoặc máy cắt dây.",
+      "body2": "Trình bày 3 bước xử lý nhiệt và hoàn thiện: sấy trong lò 24 đến 48 giờ, nung trong lò nung ở mức nhiệt cao đến 1300 độ C, cuối cùng làm nguội và xếp lên pallet."
+    },
+    "hints": [
+      "Ở Overview, cần nêu rõ điểm đầu (digging clay) và điểm cuối (packaging) cùng tính chất tuyến tính (linear process).",
+      "Chia Body 1 từ bước 1 đến hết bước tạo hình (Shaping), còn Body 2 gom toàn bộ các bước nhiệt (Drying, Firing) và đóng gói.",
+      "Chú ý ghi chính xác thông số 24 to 48 hours và 1,300 degrees Celsius, kèm giới từ đúng như 'for 24 to 48 hours' và 'at temperatures up to'."
+    ],
+    "vietL1TrapsVi": [
+      "Viết sai giới từ đi kèm thời gian và nhiệt độ, ví dụ 'dry during 24 hours' thay vì 'dry for 24 to 48 hours', hoặc 'heat in 1300C' thay vì 'at up to 1,300 degrees Celsius'.",
+      "Nhầm lẫn giữa 'brick' (danh từ đếm được) cần số nhiều 'bricks' khi nói chung với 'clay' (danh từ không đếm được) đi với động từ chia số ít 'is'."
+    ],
+    "modelBand75En": "The diagram outlines the sequential stages involved in manufacturing bricks for construction use. Overall, the linear process comprises seven distinct steps, starting with the excavation of raw clay and concluding with the cooling and packaging of finished bricks for delivery. In the first phase, clay is dug from the ground using heavy machinery and placed onto a metal grid, where it is broken down into smaller pieces. This crushed clay is then combined with sand and water to achieve a uniform mixture. Subsequently, the damp clay is shaped into individual bricks either by pressing it into moulds or by slicing it with a wire cutter. In the second half of the production line, the shaped bricks undergo thermal treatment. First, they are placed in a drying oven for 24 to 48 hours to remove excess moisture. Afterward, the dried bricks are transferred to a high-temperature kiln and fired at temperatures reaching up to 1,300 degrees Celsius. Finally, the baked bricks are left to cool before being stacked onto pallets for storage and distribution.",
+    "explanationVi": "Bài viết kiểm soát tốt tính mạch lạc khi tách rõ pha tạo hình (Body 1) và pha xử lý nhiệt (Body 2). Người viết xử lý khéo léo hai lựa chọn tạo hình bằng cặp 'either ... or ...' và dùng đúng danh từ không đếm được 'clay is dug' bên cạnh số nhiều 'bricks are transferred'. Mọi số liệu về thời gian và nhiệt độ đều được đưa vào tự nhiên, đúng ngữ pháp.",
+    "usefulExpressions": [
+      "comprises seven distinct steps",
+      "achieve a uniform mixture",
+      "either by pressing ... or by slicing",
+      "undergo thermal treatment",
+      "stacked onto pallets"
+    ]
+  },
+  {
+    "id": "wt1-093",
+    "title": "Quy trình chế biến sô-cô-la từ hạt ca cao",
+    "skill": "writing_task_1",
+    "topic": "chocolate_production",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Phân biệt được giai đoạn nông nghiệp tại vườn và giai đoạn chế biến trong nhà máy.",
+      "Sử dụng từ nối chỉ thời gian để liên kết 7 công đoạn chế biến thực phẩm.",
+      "Mô tả chính xác sự biến đổi trạng thái nguyên liệu từ quả tươi sang hạt khô, hỗn hợp lỏng và thanh rắn."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn dạng bị động cho toàn bộ quy trình chế biến thực phẩm nhằm nhấn mạnh sự chuyển hóa của nguyên liệu qua từng công đoạn.",
+    "promptEn": "The diagram below details the stages in the production of chocolate bars from cacao pods. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Chocolate Production Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Harvesting",
+          "detail": "Pick ripe cacao pods",
+          "x": 12,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Fermenting",
+          "detail": "Ferment and dry beans",
+          "x": 37,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Roasting",
+          "detail": "Roast at 120 to 150C",
+          "x": 62,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Winnowing",
+          "detail": "Crush and remove shells",
+          "x": 87,
+          "y": 22
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Grinding",
+          "detail": "Mill nibs to cocoa paste",
+          "x": 87,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Conching",
+          "detail": "Blend sugar and butter",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Moulding",
+          "detail": "Temper and wrap bars",
+          "x": 12,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình kéo dài qua 7 bước tuyến tính, chuyển hóa quả ca cao thô thành những thanh sô-cô-la đóng gói hoàn chỉnh.",
+      "Hai bước đầu diễn ra tại nông trại để thu hoạch và xử lý hạt thô, trong khi năm bước sau thực hiện trong nhà máy qua rang, tách vỏ, nghiền, trộn và đổ khuôn."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ trình bày các bước chế biến thanh sô-cô-la từ quả ca cao.",
+      "overview": "Chỉ ra quy trình tuyến tính gồm 7 bước, chia thành hai giai đoạn chính: sơ chế tại vườn và tinh chế công nghiệp thành thanh sô-cô-la.",
+      "body1": "Viết về bước 1 đến 4: hái quả ca cao chín, lên men rồi phơi khô hạt, rang ở nhiệt độ 120 đến 150 độ C và tách bỏ vỏ ngoài để lấy nhân hạt (nibs).",
+      "body2": "Viết về bước 5 đến 7: nghiền nhân hạt thành hỗn hợp sệt, trộn đều với đường và bơ ca cao trong công đoạn conching, cuối cùng làm nguội ổn định, đổ khuôn và bọc giấy."
+    },
+    "hints": [
+      "Nhấn mạnh sự phân chia giữa khâu sơ chế nông sản (thu hoạch, lên men, phơi) và khâu chế biến trong nhà máy ở phần Overview.",
+      "Gom bước 1 đến 4 (đều xử lý ở dạng quả và hạt khô) vào Body 1, rồi dành Body 2 cho bước 5 đến 7 (từ lúc nghiền thành chất sệt đến thành phẩm).",
+      "Chú ý sử dụng đúng dải nhiệt độ 'between 120 and 150 degrees Celsius' và giữ đúng thứ tự hành động khi vỏ hạt bị loại bỏ trước khi nghiền."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai động từ cho trạng thái nguyên liệu, ví dụ dùng 'fry' hoặc 'cook' thay cho 'roast' (rang hạt) hay 'grind/mill' (nghiền mịn).",
+      "Viết thiếu tân ngữ hoặc dùng bị động sai với 'temper' và 'blend', chẳng hạn viết 'sugar is blended' mà quên nhắc trộn cùng 'cocoa paste'."
+    ],
+    "modelBand75En": "The flow chart depicts the manufacturing sequence used to turn raw cacao pods into finished chocolate bars. Overall, this linear process spans seven main stages, shifting from initial agricultural harvesting and drying to industrial roasting, grinding, and moulding. Initially, ripe cacao pods are harvested by hand and split open so the beans can be fermented and dried under the sun. Once their moisture level is reduced, the dried beans are roasted in industrial ovens at temperatures between 120 and 150 degrees Celsius. The roasted beans are then crushed and winnowed to separate the outer husks from the inner cocoa nibs. In the subsequent factory stages, these clean nibs are finely ground into a rich, thick cocoa paste. During the conching phase, this paste is continuously stirred and blended with sugar and cocoa butter until a smooth texture is achieved. Finally, the liquid chocolate undergoes tempering to stabilise its crystals before being poured into moulds, cooled into solid bars, and wrapped for retail sale.",
+    "explanationVi": "Bài mẫu giải thích rõ sự chuyển đổi trạng thái vật chất qua từng bước, từ 'ripe pods' sang 'dried beans', 'inner cocoa nibs', 'thick cocoa paste' và cuối cùng là 'solid bars'. Các cụm chuyển tiếp như 'Once their moisture level is reduced', 'In the subsequent factory stages' giúp mạch văn liền lạc, đạt điểm cao ở tiêu chí Coherence and Cohesion.",
+    "usefulExpressions": [
+      "spans seven main stages",
+      "separate the outer husks from",
+      "finely ground into a rich paste",
+      "until a smooth texture is achieved",
+      "wrapped for retail sale"
+    ]
+  },
+  {
+    "id": "wt1-094",
+    "title": "Nguyên lý phát điện của đập thủy điện",
+    "skill": "writing_task_1",
+    "topic": "hydroelectric_power",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả cơ chế chuyển đổi thế năng dòng nước thành điện năng qua 6 bộ phận của đập thủy điện.",
+      "Sử dụng chính xác các động từ chỉ chuyển động cơ học và truyền tải năng lượng.",
+      "Phân tách rõ phần dẫn nước từ hồ chứa và phần chuyển hóa điện năng truyền lên lưới điện."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Kết hợp hiện tại đơn chủ động cho dòng chảy tự nhiên của nước ('water flows', 'pressure spins') và hiện tại đơn bị động cho hoạt động vận hành thiết bị ('water is stored', 'electricity is generated').",
+    "promptEn": "The diagram illustrates how a hydroelectric dam generates electricity from stored river water. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Hydroelectric Dam Power Generation",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Reservoir",
+          "detail": "Store river water high up",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Intake Gate",
+          "detail": "Open sluice for flow",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Penstock",
+          "detail": "Channel water downhill",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Turbine",
+          "detail": "Spin blades by pressure",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Generator",
+          "detail": "Convert spin to power",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Power Grid",
+          "detail": "Step up and send voltage",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Hệ thống vận hành qua 6 khâu liên hoàn, biến thế năng của khối nước tích trữ ở độ cao lớn thành điện năng truyền tải đi xa.",
+      "Nửa đầu quy trình kiểm soát và dẫn dòng chảy xuống dốc qua cửa xả và ống áp lực, còn nửa sau chuyển đổi cơ năng quay thành dòng điện cao thế."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại câu hỏi: sơ đồ minh họa cơ chế một nhà máy thủy điện tạo ra điện năng từ nguồn nước sông tích trữ.",
+      "overview": "Tóm tắt 6 bước tuyến tính từ hồ chứa trên cao đến mạng lưới điện quốc gia, nhấn mạnh vai trò của áp lực nước làm quay tuabin và máy phát.",
+      "body1": "Mô tả 3 bước dẫn nước: nước sông được giữ lại phía sau thân đập trong hồ chứa trên cao, đi qua cửa nhận nước có kiểm soát và lao xuống đường ống áp lực dốc.",
+      "body2": "Mô tả 3 bước phát điện: dòng nước áp lực mạnh làm quay cánh quạt tuabin nối trục với máy phát điện, dòng điện sinh ra được tăng áp trước khi đưa lên đường dây truyền tải."
+    },
+    "hints": [
+      "Trong Overview, hãy nêu bật sự chuyển hóa năng lượng (from water pressure to mechanical rotation and electrical power) thay vì chỉ đếm số hộp.",
+      "Chia Body 1 cho hành trình của dòng nước (Reservoir, Intake Gate, Penstock) và Body 2 cho cụm máy phát điện (Turbine, Generator, Power Grid).",
+      "Phân biệt rõ tên bộ phận trên hình ('intake gate', 'penstock', 'turbine', 'generator') và giữ đúng chiều nước chảy xuống dốc (downhill)."
+    ],
+    "vietL1TrapsVi": [
+      "Chia bị động máy móc cho dòng nước chảy, ví dụ viết 'Water is flowed down' thay vì 'Water flows down' vì 'flow' là nội động từ.",
+      "Nhầm nghĩa giữa 'electricity' (điện năng, không đếm được) và 'electric' (tính từ), dẫn đến lỗi viết 'produce electrics' thay vì 'generate electricity'."
+    ],
+    "modelBand75En": "The diagram demonstrates the mechanism by which a hydroelectric dam converts the energy of stored river water into electrical power. Overall, the system operates across six connected stages, transforming gravitational water flow from an elevated reservoir into high-voltage electricity supplied to the power grid. At the beginning of the process, river water is held back by a large dam wall to form a deep reservoir at a high elevation. When electricity is required, an intake gate opens to allow water to enter a steep underground pipe known as a penstock. Driven by gravity, the water rushes downhill at considerable pressure toward the powerhouse below. Upon reaching the bottom, this high-pressure stream strikes the blades of a large turbine, causing it to spin rapidly. Because the turbine is directly linked to a generator, its rotational movement is converted into electrical energy. Finally, the generated electricity passes through a transformer to step up its voltage before being transmitted along overhead power lines to homes and businesses.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ kết hợp tự nhiên giữa bị động ('is held back', 'is converted', 'being transmitted') và chủ động với nội động từ ('opens', 'rushes downhill', 'passes through'). Cụm giới từ 'Upon reaching the bottom' và mệnh đề nguyên nhân 'Because the turbine is directly linked to...' giúp giải thích cơ chế kỹ thuật rõ ràng, mạch lạc.",
+    "usefulExpressions": [
+      "held back by a large dam wall",
+      "driven by gravity",
+      "rushes downhill at considerable pressure",
+      "strikes the blades of a large turbine",
+      "step up its voltage"
+    ]
+  },
+  {
+    "id": "wt1-095",
+    "title": "Vòng đời sinh trưởng của cá hồi",
+    "skill": "writing_task_1",
+    "topic": "salmon_life_cycle",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Viết bài mô tả chu trình sinh học tự nhiên sử dụng thì hiện tại đơn chủ động chuẩn xác.",
+      "Theo dõi sự thay đổi môi trường sống của cá hồi từ nước ngọt sang nước lợ rồi đại dương và ngược lại.",
+      "Sử dụng từ vựng học thuật chỉ các giai đoạn phát triển sinh học (spawn, hatch, mature, migrate)."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Vì đây là vòng đời tự nhiên của sinh vật, chủ yếu dùng thì hiện tại đơn dạng CHỦ ĐỘNG ('eggs hatch', 'young salmon swim', 'adults return'), chỉ dùng bị động khi nói trứng được đẻ hoặc cá chịu tác động bên ngoài.",
+    "promptEn": "The diagram below depicts the natural life cycle of the salmon across freshwater and marine habitats. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Salmon Life Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Egg Laying",
+          "detail": "Spawn in calm gravel beds",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Alevin & Fry",
+          "detail": "Grow in shallow freshwater",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Smolt Stage",
+          "detail": "Adapt in brackish estuary",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Adult Ocean",
+          "detail": "Feed and grow at sea",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Migration",
+          "detail": "Swim upstream past rapids",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Breeding Pair",
+          "detail": "Reach birthplace to mate",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "New cycle" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Vòng đời cá hồi là một chu trình khép kín gồm 6 giai đoạn kéo dài qua hai môi trường nước ngọt ở sông và nước mặn ngoài đại dương.",
+      "Cá con lớn lên ở thượng nguồn và cửa sông trước khi ra biển trưởng thành, sau đó cá trưởng thành bơi ngược dòng về đúng nơi sinh ra để đẻ trứng và tiếp nối thế hệ mới."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ minh họa vòng đời tự nhiên của loài cá hồi qua các vùng nước ngọt và nước mặn.",
+      "overview": "Nhấn mạnh đây là chu kỳ sinh học tuần hoàn gồm 6 giai đoạn, chuyển dịch môi trường sống từ thượng nguồn sông ra đại dương rồi quay trở về sông.",
+      "body1": "Mô tả 3 giai đoạn đầu đời: trứng được đẻ ở đáy sỏi yên tĩnh, nở thành cá bột (alevin và fry) sống ở vùng nước ngọt nông, rồi phát triển thành cá smolt tại cửa sông nước lợ để thích nghi với độ mặn.",
+      "body2": "Mô tả 3 giai đoạn trưởng thành và sinh sản: cá trưởng thành kiếm ăn ngoài biển khơi, sau đó thực hiện hành trình bơi ngược dòng vượt thác ghềnh trở về nơi sinh để giao phối và đẻ trứng."
+    },
+    "hints": [
+      "Trong Overview, đừng quên nêu sự chuyển đổi môi trường sống (freshwater -> brackish estuary -> open ocean -> back to upper river) vì đó là điểm nổi bật nhất của vòng đời cá hồi.",
+      "Tách Body 1 cho 3 bước đầu (từ lúc đẻ trứng đến giai đoạn cửa sông) và Body 2 cho 3 bước sau (sống ngoài biển và di cư ngược dòng).",
+      "Dùng đúng các thuật ngữ sinh học trên sơ đồ ('alevin', 'fry', 'smolt') và viết dạng số ít/số nhiều nhất quán cho 'salmon' (danh từ 'salmon' giữ nguyên dạng ở cả số ít và số nhiều)."
+    ],
+    "vietL1TrapsVi": [
+      "Thêm 's' thành 'salmons' là sai ngữ pháp tiếng Anh học thuật; số nhiều của 'salmon' vẫn là 'salmon'.",
+      "Lạm dụng bị động kiểu 'Eggs are hatched' hoặc 'Salmon are migrated' thay cho động từ chủ động 'Eggs hatch' và 'Adult salmon migrate'."
+    ],
+    "modelBand75En": "The diagram illustrates the continuous biological life cycle of the salmon as it moves between river and ocean environments. Overall, this natural cycle comprises six distinct stages, starting with egg laying in freshwater gravel beds, progressing through marine adulthood, and culminating in an upstream return to reproduce. The cycle begins in the upper river, where adult females deposit thousands of eggs among calm gravel beds. Once the eggs hatch, the young fish emerge as tiny alevin and develop into fry, feeding and growing in shallow freshwater streams. As they gain strength, they become smolt and swim downstream to brackish estuaries, where their bodies gradually adapt to salty conditions. Upon entering the open ocean, the salmon spend their adult phase feeding heavily on marine prey and reaching full maturity. Eventually, mature salmon leave the sea and migrate upstream against strong river currents and rapids. After returning to their original birthplace, breeding pairs mate and lay fresh eggs, thereby initiating the next generation of the cycle.",
+    "explanationVi": "Bài mẫu nắm bắt rất tốt đặc thù của quy trình tự nhiên khi ưu tiên câu chủ động ('deposit eggs', 'eggs hatch', 'swim downstream', 'migrate upstream'). Từ nối theo trình tự sinh học ('Once the eggs hatch', 'Upon entering the open ocean', 'Eventually') tạo nhịp văn tự nhiên, chuẩn xác về ngữ pháp với danh từ 'salmon' đi cùng động từ số nhiều.",
+    "usefulExpressions": [
+      "continuous biological life cycle",
+      "deposit eggs in calm gravel beds",
+      "adapt to salty conditions",
+      "migrate upstream against strong currents",
+      "initiating the next generation"
+    ]
+  },
+  {
+    "id": "wt1-096",
+    "title": "Quy trình sản xuất dầu ô-liu nguyên chất",
+    "skill": "writing_task_1",
+    "topic": "olive_oil_production",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả mạch lạc quy trình 6 bước ép dầu ô-liu từ vườn cây đến chai thành phẩm.",
+      "Sử dụng chính xác các động từ mô tả thao tác cơ học (crush, stir, spin, filter).",
+      "Phân biệt hai cụm giai đoạn: xử lý trái tươi và tách chiết dầu bằng máy ly tâm."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn dạng bị động cho các công đoạn chế biến công nghiệp ('olives are picked', 'paste is stirred', 'oil is bottled').",
+    "promptEn": "The flow chart below outlines the manufacturing stages used to produce extra virgin olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Olive Oil Production Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Harvesting",
+          "detail": "Pick olives from trees",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Washing",
+          "detail": "Remove leaves and rinse",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Crushing",
+          "detail": "Mill fruit into raw paste",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Malaxation",
+          "detail": "Stir paste to free oil",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Separating",
+          "detail": "Spin oil via centrifuge",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Bottling",
+          "detail": "Filter and seal in bottles",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình sản xuất dầu ô-liu gồm 6 bước nối tiếp nhau theo đường thẳng, từ hái quả trên cây đến lọc và đóng chai hoàn chỉnh.",
+      "Ba bước đầu tập trung vào thu hái, làm sạch và nghiền quả thành bột nhão, còn ba bước sau dùng lực khuấy và ly tâm để tách dầu tinh khiết khỏi bã và nước."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại đề bài: sơ đồ minh họa các bước trong quy trình sản xuất dầu ô-liu nguyên chất.",
+      "overview": "Nêu quy trình tuyến tính 6 bước, bắt đầu từ thu hoạch quả ô-liu tươi và kết thúc bằng khâu lọc sạch, đóng chai.",
+      "body1": "Trình bày bước 1 đến 3: thu hái quả ô-liu chín, loại bỏ cành lá rồi rửa sạch bằng nước, sau đó đưa vào máy nghiền cả thịt và hạt thành hỗn hợp bột nhão.",
+      "body2": "Trình bày bước 4 đến 6: khuấy đều bột nhão trong công đoạn malaxation để các giọt dầu nhỏ kết tụ lại, quay ly tâm tách riêng dầu ra khỏi nước và bã rắn, rồi lọc lại và đóng chai kín."
+    },
+    "hints": [
+      "Trong Overview, tóm tắt rõ hai mục tiêu chính của quy trình: chuẩn bị phần bột quả (preparing the olive paste) và chiết tách, đóng chai dầu thành phẩm.",
+      "Nhóm bước 1, 2, 3 vào Body 1 (từ quả đến bột nhão) và bước 4, 5, 6 vào Body 2 (từ bột nhão đến dầu đóng chai).",
+      "Giải thích ngắn gọn mục đích của từng công đoạn kỹ thuật như 'malaxation' (khuấy để giải phóng giọt dầu) và 'centrifuge' (quay tốc độ cao để tách dầu khỏi nước và bã)."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai động từ 'wash' cho dầu ở bước cuối; lọc dầu phải dùng 'filter' hoặc 'refine', còn 'wash' chỉ dùng để rửa quả ở bước 2.",
+      "Dịch sát chữ 'tách dầu' thành 'divide oil' thay vì động từ chính xác 'separate' hoặc 'extract oil from'."
+    ],
+    "modelBand75En": "The flow chart outlines the step-by-step industrial method used to produce extra virgin olive oil. Overall, this linear process consists of six key stages, moving from harvesting and cleaning fresh olives to mechanical extraction, filtration, and final bottling. At the start of production, ripe olives are gathered from orchard trees and delivered to a processing plant. There, stray leaves and twigs are removed before the fruit is thoroughly washed with clean water. Next, the cleaned olives are crushed in a mill to form a coarse, thick paste. In the second half of the sequence, this olive paste enters the malaxation stage, where it is slowly stirred so that tiny oil droplets merge together. Subsequently, the mixture is fed into a high-speed centrifuge, which spins rapidly to separate the pure oil from residual water and solid waste. Finally, the extracted liquid oil passes through fine filters to eliminate any remaining sediment before being poured into glass bottles and sealed for distribution.",
+    "explanationVi": "Bài mẫu diễn đạt mượt mà nhờ kết hợp động từ chỉ mục đích ('so that tiny oil droplets merge together', 'to eliminate any remaining sediment') giúp câu không bị khô khan kiểu liệt kê máy móc. Sự đối chiếu giữa dạng rắn ('coarse, thick paste', 'solid waste') và dạng lỏng ('extracted liquid oil') làm bài viết sáng rõ và giàu từ vựng.",
+    "usefulExpressions": [
+      "step-by-step industrial method",
+      "mechanical extraction",
+      "form a coarse, thick paste",
+      "separate the pure oil from residual water",
+      "eliminate any remaining sediment"
+    ]
+  },
+  {
+    "id": "wt1-097",
+    "title": "Hệ thống thu gom và lọc nước mưa sinh hoạt",
+    "skill": "writing_task_1",
+    "topic": "rainwater_harvesting",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả cách một hệ thống hộ gia đình thu gom, lọc sơ bộ, tích trữ và xử lý nước mưa.",
+      "Sử dụng từ vựng kỹ thuật về đường ống và thiết bị lọc (gutter, diverter, storage tank, UV filter).",
+      "Làm nổi bật vai trò của bộ tách nước mưa đợt đầu (first-flush diverter) trong quy trình."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn chủ động cho dòng nước ('rainwater runs off', 'water passes through') kết hợp bị động cho chức năng xử lý của thiết bị ('leaves are trapped', 'water is purified').",
+    "promptEn": "The diagram below shows how a domestic rainwater harvesting system collects, filters, and supplies water for household use. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Domestic Rainwater Harvesting System",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Catchment",
+          "detail": "Collect rain on roof",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Gutter Screen",
+          "detail": "Filter out leaves and grit",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "First Flush",
+          "detail": "Divert dirty initial run",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Storage Tank",
+          "detail": "Hold clean rainwater",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Purification",
+          "detail": "Pass UV and carbon filter",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Home Supply",
+          "detail": "Pump to taps and garden",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Hệ thống gồm 6 bước liên hoàn biến nước mưa trên mái nhà thành nguồn nước sạch phục vụ vòi sinh hoạt và tưới vườn.",
+      "Điểm nổi bật là quy trình lọc hai tầng: lọc thô và tách dòng nước bẩn ban đầu trước khi vào bồn chứa, sau đó lọc tinh bằng than hoạt tính và tia UV trước khi cấp vào nhà."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: sơ đồ mô tả quy trình một hệ thống gia đình thu gom, làm sạch và phân phối nước mưa để sử dụng trong nhà.",
+      "overview": "Khẳng định hệ thống có 6 bước tuyến tính từ mái hứng nước mưa đến vòi sử dụng, nhấn mạnh hai giai đoạn lọc trước và sau khi lưu trữ.",
+      "body1": "Mô tả 3 bước đầu (thu gom và tiền xử lý): nước mưa rơi xuống mái nhà chảy vào máng xối có lưới chắn lá và sỏi cát, sau đó thiết bị first-flush tách bỏ dòng nước bẩn đầu trận mưa.",
+      "body2": "Mô tả 3 bước sau (lưu trữ, khử trùng và cấp nước): nước mưa sạch đi vào bồn chứa chính, tiếp tục được bơm qua lõi lọc than hoạt tính và đèn UV để diệt khuẩn rồi dẫn tới vòi nước trong nhà và sân vườn."
+    },
+    "hints": [
+      "Ở Overview, hãy nhấn mạnh cấu trúc hai tầng lọc (pre-storage screening and post-storage purification) để câu nhận xét mang tính khái quát cao.",
+      "Chia Body 1 cho các bước trước khi nước vào bồn chứa (Catchment, Gutter Screen, First Flush) và Body 2 từ bồn chứa đến đầu ra (Storage Tank, Purification, Home Supply).",
+      "Nhớ nêu đúng chức năng riêng biệt của hai loại bộ lọc: lưới máng xối chặn rác thô (leaves and grit), còn lõi carbon và UV xử lý tạp chất mịn và vi khuẩn."
+    ],
+    "vietL1TrapsVi": [
+      "Viết 'rainwaters' ở dạng số nhiều; 'rainwater' là danh từ không đếm được nên luôn chia động từ số ít.",
+      "Nhầm lẫn chức năng của bộ tách 'first-flush diverter', viết thành giữ lại nước sạch thay vì tách bỏ lượng nước bẩn đầu tiên rửa trôi từ mái nhà."
+    ],
+    "modelBand75En": "The diagram illustrates the structure and operation of a household rainwater harvesting system. Overall, the setup comprises six sequential stages that capture roof runoff, remove physical debris and chemical contaminants through two distinct filtration phases, and deliver clean water for domestic consumption. Initially, rainfall lands on the sloped house roof, which acts as a catchment surface, and flows down into a gutter fitted with a protective mesh screen. This screen blocks coarse debris such as fallen leaves, twigs, and grit. Before reaching the main tank, the water passes a first-flush diverter that redirects the dirty initial runoff away from the main supply line. Once the cleanest water enters the storage tank, it is safely held until needed by the household. In the final stage of treatment, an electric pump draws stored water through an activated carbon filter and an ultraviolet purification unit to remove fine particles and neutralise harmful bacteria. Consequently, safe, treated water is supplied directly to indoor taps and outdoor garden hoses.",
+    "explanationVi": "Bài viết thể hiện tư duy phân tích sắc bén ngay từ Overview khi gom thành hai pha lọc trước và sau bồn chứa. Ngữ pháp kết hợp nhuần nhuyễn giữa động từ chủ động ('lands', 'flows', 'blocks', 'redirects') và bị động ('is held', 'is supplied'). Các từ vựng kỹ thuật như 'catchment surface', 'coarse debris', 'neutralise bacteria' dùng chính xác theo ngữ cảnh.",
+    "usefulExpressions": [
+      "two distinct filtration phases",
+      "acts as a catchment surface",
+      "blocks coarse debris",
+      "redirects the dirty initial runoff",
+      "neutralise bacteria"
+    ]
+  },
+  {
+    "id": "wt1-098",
+    "title": "Quy trình vận hành nhà máy điện địa nhiệt",
+    "skill": "writing_task_1",
+    "topic": "geothermal_energy",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả chính xác chu trình khép kín dưới lòng đất và trên mặt đất của nhà máy điện địa nhiệt.",
+      "Chú ý hướng di chuyển lên xuống của nước lạnh, nước nóng và hơi nước qua giếng bơm và giếng khai thác.",
+      "Kết hợp ngôn ngữ kỹ thuật về trao đổi nhiệt, hóa hơi và ngưng tụ ở mức Band 7.5."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn dạng bị động cho các thao tác bơm, đun nóng và ngưng tụ ('cold water is pumped down', 'steam is condensed'), kết hợp chủ động cho hoạt động của tuabin.",
+    "promptEn": "The diagram below explains how a geothermal power plant produces electricity using underground heat. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Geothermal Power Plant Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Cold Injection",
+          "detail": "Pump water 4.5 km deep",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Rock Heating",
+          "detail": "Heat water via hot rocks",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Production Well",
+          "detail": "Draw hot water up surface",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Steam Chamber",
+          "detail": "Flash hot water to steam",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Turbine & Power",
+          "detail": "Spin generator for grid",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Condenser",
+          "detail": "Cool steam back to water",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Recycled water" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đây là một chu trình khép kín gồm 6 bước diễn ra cả dưới lòng đất sâu 4,5 km lẫn tại nhà máy trên mặt đất.",
+      "Nước đóng vai trò chất truyền nhiệt tuần hoàn: được bơm xuống tầng đá nóng để làm nóng, bốc hơi làm quay tuabin phát điện rồi ngưng tụ thành nước mát quay lại giếng bơm."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ giải thích cách nhà máy điện địa nhiệt khai thác nhiệt lượng dưới lòng đất để phát điện.",
+      "overview": "Nhấn mạnh tính chất tuần hoàn khép kín gồm 6 giai đoạn, chia rõ phần gia nhiệt dưới lòng đất (underground heating) và phần phát điện, ngưng tụ trên mặt đất (surface generation).",
+      "body1": "Mô tả 3 bước dưới lòng đất: bơm nước lạnh qua giếng bơm xuống độ sâu 4,5 km, nước thấm qua tầng đá nóng để hấp thụ nhiệt rồi được hút ngược lên mặt đất qua giếng khai thác.",
+      "body2": "Mô tả 3 bước trên mặt đất: nước siêu nóng đi vào buồng hóa hơi để tạo hơi nước áp suất cao, làm quay tuabin gắn máy phát điện đưa ra lưới, còn hơi nước thải được dẫn vào bình ngưng làm mát thành nước để tái bơm xuống giếng."
+    },
+    "hints": [
+      "Ở Overview, hãy phân biệt rõ hai không gian hoạt động của chu trình: dưới lòng đất (underground geothermal zone) và trên mặt đất (surface power station).",
+      "Chia Body 1 cho hành trình dưới lòng đất (bước 1 đến 3) và Body 2 cho cụm phát điện và tái tuần hoàn trên mặt đất (bước 4 đến 6).",
+      "Đừng bỏ sót chi tiết độ sâu 4.5 km và mũi tên hoàn lưu từ bình ngưng (condenser) quay về giếng bơm lạnh (cold injection)."
+    ],
+    "vietL1TrapsVi": [
+      "Bỏ sót hướng chuyển động lên/xuống ('pumped down', 'drawn up'), khiến người đọc không hình dung được chiều thẳng đứng giữa mặt đất và tầng đá sâu 4,5 km.",
+      "Dùng nhầm từ 'heat' làm danh từ đếm được hoặc chia sai bị động 'is hot' thay vì 'is heated by hot rocks'."
+    ],
+    "modelBand75En": "The diagram illustrates the closed-loop process through which a geothermal power station generates electricity using natural subterranean heat. Overall, the cycle comprises six main stages divided equally between underground thermal heating and surface electricity generation, with water continuously recycled throughout the entire system. Initially, cold water is pumped down an injection well to a depth of 4.5 kilometres beneath the Earth's surface. At this deep level, the water passes through a porous zone of hot underground rocks, absorbing intense thermal energy. Once heated, the hot water is drawn back up to the surface via a separate production well. In the surface phase, the pressurised hot water enters a steam chamber, where it rapidly flashes into high-pressure steam. This steam then drives a turbine connected to a generator, producing electricity that is fed directly into the local power grid. Finally, the spent steam flows into a condenser, where it cools and turns back into liquid water before being returned to the injection well to repeat the cycle.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ cấu trúc song hành rất gọn ở Overview ('underground thermal heating and surface electricity generation') và bám sát cả yếu tố không gian lẫn chu trình khép kín. Các động từ chuyển pha ('flashes into high-pressure steam', 'cools and turns back into liquid water') và thông số độ sâu 4.5 kilometres được lồng ghép chuẩn xác.",
+    "usefulExpressions": [
+      "closed-loop process",
+      "subterranean heat",
+      "to a depth of 4.5 kilometres",
+      "flashes into high-pressure steam",
+      "spent steam flows into a condenser"
+    ]
+  },
+  {
+    "id": "wt1-099",
+    "title": "Quy trình chế biến lá trà đen thương mại",
+    "skill": "writing_task_1",
+    "topic": "tea_processing",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Trình bày tuần tự 6 công đoạn biến búp trà tươi thành trà khô phân loại theo kích cỡ.",
+      "Diễn đạt chính xác các thuật ngữ chuyên ngành sản xuất trà (plucking, withering, rolling, oxidation, firing).",
+      "Liên kết các bước bằng cụm phân từ và mệnh đề chỉ kết quả thay vì lặp từ nối đơn điệu."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn dạng bị động cho toàn bộ quy trình chế biến ('leaves are plucked', 'moisture is reduced', 'tea is graded').",
+    "promptEn": "The diagram below shows the stages involved in processing fresh tea leaves into packaged black tea. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Black Tea Processing Stages",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Plucking",
+          "detail": "Pick two leaves and a bud",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Withering",
+          "detail": "Dry leaves on mesh racks",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Rolling",
+          "detail": "Bruise leaves to free sap",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Oxidation",
+          "detail": "Ferment leaves till dark",
+          "x": 84,
+          "y": 78
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Firing",
+          "detail": "Bake in hot-air dryer",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Grading",
+          "detail": "Sort by size and pack",
+          "x": 16,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình chế biến trà đen đi theo đường thẳng gồm 6 bước, biến búp chè non tươi thành trà khô đóng gói sẵn sàng tiêu thụ.",
+      "Các công đoạn tập trung vào làm héo và vò dập lá để giải phóng dịch tế bào cho quá trình oxy hóa, sau đó sấy khô bằng khí nóng để hãm men và phân loại theo kích thước."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại câu hỏi: sơ đồ minh họa các bước chuyển hóa lá trà tươi thành trà đen đóng gói.",
+      "overview": "Nêu quy trình tuyến tính có 6 bước, từ khâu hái búp non ngoài đồi chè đến khâu phân hạng và đóng gói sản phẩm khô.",
+      "body1": "Mô tả 3 bước đầu: hái thủ công hai lá non và một tôm (two leaves and a bud), trải lên giàn lưới để làm héo giảm ẩm, rồi đưa vào máy vò để làm dập lá và tiết nhựa trà.",
+      "body2": "Mô tả 3 bước cuối: ủ cho lá oxy hóa đến khi chuyển màu sẫm, sấy qua buồng khí nóng để làm khô hẳn và ngừng quá trình lên men, cuối cùng sàng lọc phân loại theo kích cỡ và đóng hộp."
+    },
+    "hints": [
+      "Ở Overview, hãy nhấn mạnh sự thay đổi độ ẩm và màu sắc của lá trà qua 6 giai đoạn tuyến tính từ lá tươi đến trà khô phân loại.",
+      "Body 1 mô tả 3 bước chuẩn bị lá (Plucking, Withering, Rolling); Body 2 mô tả 3 bước biến đổi hóa học và hoàn thiện (Oxidation, Firing, Grading).",
+      "Ghi đầy đủ chi tiết 'two leaves and a bud' ở bước 1 và giải thích ngắn mục đích của bước Rolling (giải phóng nhựa lá để chuẩn bị cho quá trình oxy hóa)."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng nhầm 'leafs' thay vì dạng số nhiều bất quy tắc 'leaves'.",
+      "Nhầm nghĩa hai bước làm khô: bước 2 'withering' chỉ làm héo mềm lá trên giàn lưới, còn bước 5 'firing' mới là sấy khô hẳn bằng lò khí nóng."
+    ],
+    "modelBand75En": "The flow chart depicts the linear sequence through which fresh tea leaves are converted into packaged black tea. Overall, the production method involves six distinct stages, starting with selective hand-picking at the plantation and ending with size grading and packaging after biochemical oxidation and drying. In the initial stage, workers pluck only the top two leaves and a bud from each tea bush. These fresh leaves are then spread across mesh racks for withering, allowing excess moisture to evaporate so the foliage becomes soft and pliable. Once withered, the leaves are fed into rolling machines that twist and bruise them, releasing natural sap onto the leaf surface. In the subsequent phase, the bruised leaves undergo oxidation in controlled humid rooms until they turn a rich dark colour and develop flavour. To halt fermentation, the tea is moved to a hot-air dryer for firing, which removes remaining moisture. Finally, the dried tea leaves are sorted by particle size during grading and packed for commercial distribution.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì làm rõ được mối quan hệ nhân quả giữa các bước, chẳng hạn làm héo để lá mềm ('becomes soft and pliable'), vò để tiết nhựa ('releasing natural sap'), và sấy để chặn lên men ('To halt fermentation'). Cách viết dạng số nhiều bất quy tắc 'leaves' và cấu trúc rút gọn 'Once withered' rất chắc tay.",
+    "usefulExpressions": [
+      "selective hand-picking",
+      "becomes soft and pliable",
+      "releasing natural sap",
+      "to halt fermentation",
+      "sorted by particle size"
+    ]
+  },
+  {
+    "id": "wt1-100",
+    "title": "Quy trình tái chế chai nhựa PET thành chai mới",
+    "skill": "writing_task_1",
+    "topic": "plastic_recycling",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả đầy đủ chu trình tuần hoàn 7 bước tái chế chai nhựa PET từ thu gom đến thổi chai mới.",
+      "Phân biệt rõ các trạng thái vật liệu: chai nguyên, mảnh nhựa (flakes), hạt nhựa (pellets) và chai thành phẩm.",
+      "Sử dụng chính xác các cấu trúc bị động kép và liên từ chuyển giai đoạn."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn dạng bị động cho cả chu trình tái chế khép kín ('bottles are collected', 'flakes are washed', 'pellets are moulded').",
+    "promptEn": "The diagram below illustrates the closed-loop recycling process for plastic PET bottles. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "PET Plastic Bottle Recycling Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Collection",
+          "detail": "Gather used PET bottles",
+          "x": 12,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Sorting",
+          "detail": "Separate by resin and tint",
+          "x": 37,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Shredding",
+          "detail": "Chop bottles into flakes",
+          "x": 62,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Washing",
+          "detail": "Clean labels and residue",
+          "x": 87,
+          "y": 22
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Pelletising",
+          "detail": "Melt flakes into pellets",
+          "x": 87,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Moulding",
+          "detail": "Blow pellets into bottles",
+          "x": 50,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Retail & Use",
+          "detail": "Sell drinks to consumers",
+          "x": 12,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" },
+        { "from": "s7", "to": "s1", "label": "Recycled" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đây là chu trình tuần hoàn khép kín gồm 7 bước, đưa chai nhựa PET đã qua sử dụng quay trở lại thành chai đựng đồ uống mới cho người tiêu dùng.",
+      "Bốn bước đầu xử lý cơ học và làm sạch (thu gom, phân loại, băm nhỏ, tẩy rửa), còn ba bước sau gia nhiệt tái tạo hình dáng (nấu chảy tạo hạt nhựa, thổi khuôn chai và phân phối ra thị trường)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ minh họa chu trình tái chế khép kín biến chai nhựa PET cũ thành sản phẩm chai mới.",
+      "overview": "Khẳng định quy trình có tính chất lặp lại gồm 7 giai đoạn chính, bắt đầu từ thu gom chai thải, trải qua băm rửa và nấu tạo hạt, trước khi đúc thành chai mới quay lại tay người tiêu dùng.",
+      "body1": "Mô tả 4 bước đầu: thu gom chai nhựa đã dùng, phân loại theo loại nhựa và màu sắc, đưa vào máy băm thành các mảnh vụn nhỏ (flakes), rồi rửa sạch nhãn giấy và cặn bẩn.",
+      "body2": "Mô tả 3 bước sau: nung chảy mảnh nhựa sạch và ép thành hạt nhựa (pellets), gia nhiệt thổi khuôn thành chai nhựa mới, cuối cùng đóng đồ uống bán lẻ cho khách hàng trước khi chai rỗng tiếp tục được thu hồi."
+    },
+    "hints": [
+      "Ở Overview, cần nêu rõ đây là chu trình khép kín (circular/closed-loop process) gồm 7 bước và nêu điểm chuyển biến từ chai cũ sang mảnh nhựa, hạt nhựa rồi thành chai mới.",
+      "Chia Body 1 từ bước 1 đến 4 (làm sạch và băm nhỏ nhựa) và Body 2 từ bước 5 đến 7 (tái chế nhiệt và quay lại thị trường).",
+      "Phân biệt hai thuật ngữ dễ nhầm trên hình: 'flakes' (mảnh nhựa băm thô) và 'pellets' (hạt nhựa đồng đều sau khi nấu chảy)."
+    ],
+    "vietL1TrapsVi": [
+      "Dịch sai động từ 'shred' thành 'cut into pieces' quá chung chung hoặc viết sai 'melted' thành chủ động 'flakes melt into pellets' khi nói về gia công công nghiệp.",
+      "Quên nhắc đến vòng lặp quay lại bước 1 ở cuối Body 2, làm mất tính chất 'cyclic' của sơ đồ."
+    ],
+    "modelBand75En": "The flow chart outlines the circular system used to recycle discarded PET plastic bottles into new beverage containers. Overall, the process forms a continuous loop consisting of seven stages, beginning with waste bottle collection, moving through mechanical shredding and thermal reprocessing, and ending with retail consumption before the cycle repeats. First, used plastic bottles are gathered from household recycling bins and transported to a sorting centre, where they are separated by resin type and colour tint. Following this, the sorted bottles are fed into industrial shredding machines that chop them into tiny plastic flakes. These flakes are then thoroughly washed to strip away paper labels, adhesives, and leftover beverage residue. In the second phase, the clean flakes are melted down at high heat and extruded into uniform plastic pellets. Next, the pellets are reheated and blow-moulded into brand-new bottles. Finally, the newly manufactured containers are filled with drinks and sold in retail stores, after which empty bottles are collected again to restart the recycling loop.",
+    "explanationVi": "Bài mẫu bám sát cấu trúc song song giữa pha xử lý cơ học ('mechanical shredding') và pha tái chế nhiệt ('thermal reprocessing') ngay trong Overview. Sự chuyển biến vật liệu từ 'used bottles' sang 'tiny plastic flakes', 'uniform plastic pellets' và 'brand-new bottles' được diễn đạt tự nhiên cùng câu kết quay lại điểm xuất phát.",
+    "usefulExpressions": [
+      "separated by resin type and colour tint",
+      "chop them into tiny plastic flakes",
+      "strip away paper labels",
+      "melted down and extruded into",
+      "blow-moulded into brand-new bottles"
+    ]
+  }
+]

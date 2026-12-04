@@ -1,0 +1,618 @@
+[
+  {
+    "id": "wt1-021",
+    "title": "Chi tiêu cho nghiên cứu và phát triển theo tỷ lệ GDP",
+    "skill": "writing_task_1",
+    "topic": "research-development-spending",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh số liệu giữa hai mốc thời gian quá khứ trên biểu đồ cột ghép",
+      "Sử dụng cấu trúc chỉ thứ hạng và mức tăng trưởng tương đối chính xác"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) vì cả hai mốc 2010 và 2020 đều đã kết thúc trong quá khứ. Có thể dùng quá khứ hoàn thành (had climbed) khi nhấn mạnh kết quả tính đến năm 2020.",
+    "promptEn": "The bar chart below compares the percentage of GDP spent on research and development in five countries in 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Research and development expenditure as a share of GDP (2010 and 2020)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Country",
+      "yLabel": "R&D expenditure",
+      "unit": "% of GDP",
+      "categories": ["South Korea", "Germany", "USA", "UK", "Brazil"],
+      "series": [
+        { "name": "2010", "values": [3.5, 2.7, 2.7, 1.7, 1.2] },
+        { "name": "2020", "values": [4.8, 3.1, 3.4, 2.9, 1.1] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Hàn Quốc dẫn đầu ở cả hai mốc thời gian và tăng mạnh nhất về giá trị tuyệt đối.",
+      "Bốn trên năm quốc gia tăng tỷ lệ chi tiêu, trong khi Brazil là nước duy nhất giảm nhẹ.",
+      "Mỹ vượt qua Đức vào năm 2020 dù hai nước bằng nhau ở mức 2.7% vào năm 2010."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: biểu đồ cột so sánh tỷ trọng GDP chi cho R&D tại năm quốc gia vào hai năm 2010 và 2020.",
+      "overview": "Nêu hai ý bao quát: phần lớn các nước đều tăng đầu tư cho R&D, Hàn Quốc giữ vị trí cao nhất suốt giai đoạn, còn Brazil giảm nhẹ ở cuối bảng.",
+      "body1": "Phân tích nhóm chi tiêu cao gồm Hàn Quốc, Mỹ và Đức, nhấn mạnh việc Mỹ và Đức khởi đầu ngang nhau rồi Mỹ vượt lên vào năm 2020.",
+      "body2": "Phân tích hai nước chi tiêu thấp hơn là Anh (tăng tương đối nhanh nhất) và Brazil (giảm nhẹ từ 1.2% xuống 1.1%)."
+    },
+    "hints": [
+      "Ở phần overview, đừng vội trích số liệu; hãy gom xu hướng chung (4 nước tăng, 1 nước giảm) và nêu nước dẫn đầu.",
+      "Nên chia thân bài thành nhóm chi tiêu cao (South Korea, USA, Germany) và nhóm thấp hơn (UK, Brazil) để dễ so sánh sự đổi ngôi giữa USA và Germany.",
+      "Nhớ ghi rõ đơn vị '% of GDP' ở câu mở đầu hoặc khi trích số đầu tiên để tránh người đọc hiểu nhầm là tỷ USD hay phần trăm ngân sách nhà nước."
+    ],
+    "vietL1TrapsVi": [
+      "Người học Việt Nam hay viết nhầm 'spend money for' thay vì 'spend/allocate money on' hoặc 'invest in'.",
+      "Nhiều bạn quên đổi đơn vị thành '% of GDP' và chỉ viết '3.5%', dễ gây hiểu sai bản chất số liệu."
+    ],
+    "modelBand75En": "The bar chart compares the proportion of gross domestic product allocated to research and development across five nations in 2010 and 2020.\n\nOverall, R&D expenditure rose in four of the five surveyed countries over the decade, with South Korea maintaining the highest spending rate throughout both years. By contrast, Brazil consistently recorded the lowest share and was the only nation to experience a slight decline.\n\nIn 2010, South Korea invested 3.5% of its GDP in research and development, well ahead of Germany and the USA, which stood level at 2.7%. By 2020, South Korean funding had climbed to 4.8%, widening its lead over every other country on the chart. The USA also increased its commitment noticeably to 3.4%, overtaking Germany at 3.1%.\n\nAmong the lower spenders, the UK registered the steepest relative growth, jumping from 1.7% in 2010 to 2.9% a decade later. Conversely, Brazil saw its allocation edge down marginally from 1.2% to 1.1% over the same ten-year period.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ phần overview tóm tắt trọn vẹn cả xu hướng (4 tăng, 1 giảm) lẫn cực trị (Hàn Quốc cao nhất, Brazil thấp nhất). Cách chia nhóm thân bài theo mức độ chi tiêu giúp làm nổi bật chi tiết Mỹ vượt Đức từ thế cân bằng 2.7%. Ngôn ngữ học thuật đa dạng ('allocated to', 'stood level at', 'widening its lead', 'registered the steepest relative growth') và trích dẫn đầy đủ toàn bộ số liệu chính xác.",
+    "usefulExpressions": [
+      "allocate a proportion of GDP to",
+      "stand level at [figure]",
+      "widen one's lead over",
+      "register the steepest relative growth",
+      "edge down from ... to ..."
+    ]
+  },
+  {
+    "id": "wt1-022",
+    "title": "Thời gian giải trí hàng tuần theo nhóm tuổi",
+    "skill": "writing_task_1",
+    "topic": "weekly-leisure-hours",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Đọc và cộng tổng các đoạn trong biểu đồ cột chồng ngang",
+      "So sánh cấu trúc phân bổ thời gian rảnh giữa các nhóm tuổi"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) vì dữ liệu thu thập từ cuộc khảo sát năm 2023 đã qua.",
+    "promptEn": "The horizontal stacked bar chart shows the average number of weekly hours people in four age groups spent on three leisure activities in a European city in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Average weekly leisure hours by age group in a European city (2023)",
+      "orientation": "horizontal",
+      "stacked": true,
+      "xLabel": "Age group",
+      "yLabel": "Weekly leisure time",
+      "unit": "hours/week",
+      "categories": ["18-29", "30-44", "45-59", "60+"],
+      "series": [
+        { "name": "Screen media", "values": [18, 12, 11, 15] },
+        { "name": "Outdoor exercise", "values": [6, 5, 4, 3] },
+        { "name": "Socialising", "values": [9, 6, 7, 10] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Nhóm trẻ (18-29) và nhóm cao tuổi (60+) có tổng số giờ rảnh cao hơn hẳn hai nhóm trung niên.",
+      "Sử dụng thiết bị màn hình (screen media) chiếm nhiều giờ nhất ở mọi độ tuổi.",
+      "Vận động ngoài trời luôn chiếm ít thời gian nhất và giảm dần theo tuổi."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại đề bài bằng từ ngữ khác: biểu đồ cột chồng ngang trình bày số giờ rảnh trung bình mỗi tuần cho ba hoạt động của bốn nhóm tuổi tại một thành phố châu Âu năm 2023.",
+      "overview": "Nhấn mạnh tổng thời gian rảnh cao nhất ở hai đầu độ tuổi (18-29 và 60+), đồng thời chỉ ra hoạt động chiếm nhiều giờ nhất (screen media) và ít giờ nhất (outdoor exercise).",
+      "body1": "Mô tả hai nhóm có tổng giờ rảnh cao là 18-29 (tổng 33 giờ) và 60+ (tổng 28 giờ), nêu chi tiết từng phần chồng.",
+      "body2": "Mô tả hai nhóm trung niên 30-44 (23 giờ) và 45-59 (22 giờ), so sánh mức độ tương đồng về thời gian dùng màn hình và vận động ngoài trời."
+    },
+    "hints": [
+      "Với biểu đồ cột chồng có tổng khác nhau, bạn cần nêu cả tổng của từng thanh cột (ví dụ 33 giờ, 28 giờ) lẫn thành phần bên trong ở phần overview và thân bài.",
+      "Hãy ghép nhóm 18-29 và 60+ vào một đoạn vì cùng có tổng giờ rảnh lớn, còn 30-44 và 45-59 vào đoạn còn lại.",
+      "Kiểm tra phép cộng từng thành phần trước khi viết tổng: 18 + 6 + 9 = 33; 15 + 3 + 10 = 28; 12 + 5 + 6 = 23; 11 + 4 + 7 = 22."
+    ],
+    "vietL1TrapsVi": [
+      "Nhiều bạn dịch từng chữ 'people aged 18-29' thành 'the 18-29 age', đây là cụm sai ngữ pháp; cần viết 'residents aged 18 to 29' hoặc 'the 18-29 age group'.",
+      "Lỗi quên danh từ số nhiều 'hours' sau số lượng lớn hơn 1 hoặc dùng sai giới từ trong 'spend time on/doing something'."
+    ],
+    "modelBand75En": "The horizontal stacked bar chart breaks down the average weekly hours devoted to three leisure activities across four age brackets in a European city in 2023.\n\nOverall, residents aged 18 to 29 and those aged 60 or over enjoyed substantially more free time than middle-aged adults. Across every demographic, screen media accounted for the largest share of leisure hours, whereas outdoor exercise consistently occupied the smallest portion.\n\nYoung adults between 18 and 29 recorded the highest combined leisure total at 33 hours per week, comprising 18 hours on screen media, 9 hours socialising, and 6 hours exercising outdoors. Similarly, the 60+ group accumulated 28 weekly hours, driven by 15 hours of screen use and a peak of 10 hours spent socialising, despite logging just 3 hours of outdoor exercise.\n\nBy comparison, people aged 30 to 44 and 45 to 59 had tighter schedules, totalling 23 and 22 hours respectively. Both middle-aged cohorts allocated 12 and 11 hours to screens and 6 and 7 hours to socialising, while outdoor exercise stood at 5 and 4 hours.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ xử lý đúng bản chất biểu đồ cột chồng có tổng thay đổi: nêu tổng cộng từng nhóm tuổi trước rồi tách nhỏ từng hoạt động bên trong. Cách ghép cặp 18-29 với 60+ và 30-44 với 45-59 tạo mạch so sánh tự nhiên, tránh liệt kê rời rạc. Từ vựng về nhân khẩu học ('age brackets', 'demographic', 'middle-aged cohorts') chính xác và tự nhiên.",
+    "usefulExpressions": [
+      "devote weekly hours to",
+      "account for the largest share of",
+      "record a combined total of",
+      "accumulate [number] weekly hours",
+      "middle-aged cohorts"
+    ]
+  },
+  {
+    "id": "wt1-023",
+    "title": "Phương tiện đi làm hàng ngày tại bốn thành phố",
+    "skill": "writing_task_1",
+    "topic": "commuting-transport-modes",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Miêu tả biểu đồ cột chồng 100% so sánh cơ cấu phương tiện giữa các thành phố",
+      "Sử dụng linh hoạt các cụm từ chỉ tỷ lệ và sự đối lập giữa các đô thị"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) vì dữ liệu đi lại phản ánh kết quả khảo sát năm 2019.",
+    "promptEn": "The stacked bar graph illustrates the proportion of daily commuters using three modes of transport in Tokyo, London, Toronto, and Sydney in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Mode of daily commuting in four major cities (2019)",
+      "orientation": "vertical",
+      "stacked": true,
+      "xLabel": "City",
+      "yLabel": "Share of commuters",
+      "unit": "%",
+      "categories": ["Tokyo", "London", "Toronto", "Sydney"],
+      "series": [
+        { "name": "Public transit", "values": [58, 44, 32, 26] },
+        { "name": "Private car", "values": [20, 34, 56, 61] },
+        { "name": "Cycling and walking", "values": [22, 22, 12, 13] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tokyo và London có tỷ lệ dùng giao thông công cộng cao nhất, đặc biệt Tokyo đạt hơn một nửa (58%).",
+      "Ngược lại, xe hơi cá nhân chiếm đa số ở Toronto và Sydney.",
+      "Đi bộ và đạp xe luôn là nhóm nhỏ nhất ở cả bốn thành phố, dù tại Tokyo tỷ lệ này vẫn nhỉnh hơn xe hơi một chút."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng thể hiện cơ cấu phần trăm người đi làm hàng ngày theo ba loại hình di chuyển tại bốn thành phố lớn năm 2019.",
+      "overview": "Chỉ ra sự tương phản rõ rệt: giao thông công cộng chiếm ưu thế tại Tokyo và London, trong khi ô tô cá nhân áp đảo ở Toronto và Sydney; di chuyển chủ động (đi bộ/đạp xe) nhìn chung ít phổ biến nhất.",
+      "body1": "Trình bày số liệu của Tokyo và London, chú ý chi tiết tỷ lệ đi bộ/đạp xe bằng nhau (22%) ở cả hai thành phố.",
+      "body2": "Trình bày số liệu của Toronto và Sydney, đối chiếu mức độ phụ thuộc vào xe cá nhân (56% và 61%) với tỷ lệ đi phương tiện công cộng thấp hơn hẳn."
+    },
+    "hints": [
+      "Với biểu đồ cột chồng 100%, bạn không cần nói 'tổng bằng 100%', mà hãy tập trung vào thành phần chiếm đa số ở mỗi cột.",
+      "Gom Tokyo và London vào Body 1 (nhóm ưu tiên giao thông công cộng), còn Toronto và Sydney vào Body 2 (nhóm phụ thuộc ô tô).",
+      "Chú ý chi tiết nhỏ nhưng đắt giá: ở Tokyo, tỷ lệ đạp xe và đi bộ (22%) còn cao hơn cả ô tô cá nhân (20%)."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi nhầm giữa danh từ chỉ phương tiện ('public transport') và người đi lại ('commuters'); không viết '58% of public transit travelled'.",
+      "Tránh lặp từ 'percentage' quá nhiều; hãy thay bằng 'proportion', 'share', 'figure', hoặc cấu trúc 'account for X%'."
+    ],
+    "modelBand75En": "The stacked bar graph illustrates the percentage distribution of daily commuters across three transport categories in Tokyo, London, Toronto, and Sydney in 2019.\n\nOverall, commuting patterns diverged sharply between the four cities: Tokyo and London relied most heavily on public transit, whereas private cars dominated in Toronto and Sydney. Active travel consistently accounted for a minority of journeys in every location.\n\nIn Tokyo, 58% of commuters travelled by public transit, comfortably surpassing the figure for private cars at 20%. Active modes such as cycling and walking made up the remaining 22%, marginally outnumbering car use. London displayed a more balanced distribution, with public transport drawing 44% of workers compared with 34% for cars and an identical 22% for cycling and walking.\n\nConversely, car dependency was pronounced in the remaining two cities. Private vehicles carried 61% of Sydney commuters and 56% of those in Toronto. Public transit served only 26% and 32% respectively, while cycling and walking represented 13% in Sydney and 12% in Toronto.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ cấu trúc đối lập hai cặp thành phố cực kỳ mạch lạc. Chi tiết 'marginally outnumbering car use' ở Tokyo cho thấy khả năng quan sát tinh tế chứ không chỉ đọc số máy móc. Việc thay đổi linh hoạt chủ ngữ ('58% of commuters', 'active modes', 'private vehicles', 'public transit') giúp đoạn văn trôi chảy và giữ đúng nghĩa thống kê.",
+    "usefulExpressions": [
+      "diverge sharply between",
+      "rely heavily on",
+      "comfortably surpass the figure for",
+      "marginally outnumber",
+      "display a more balanced distribution"
+    ]
+  },
+  {
+    "id": "wt1-024",
+    "title": "Doanh thu xuất khẩu nông sản qua hai năm",
+    "skill": "writing_task_1",
+    "topic": "agricultural-export-revenues",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh giá trị tuyệt đối và tốc độ tăng trưởng tương đối trên biểu đồ cột ngang",
+      "Diễn đạt chính xác đơn vị tiền tệ tỷ USD và phép so sánh gấp đôi"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) cho cả hai mốc thời gian 2015 và 2022 vì đều là các năm đã qua.",
+    "promptEn": "The horizontal bar chart compares export earnings from five agricultural products in a Southeast Asian country in 2015 and 2022, measured in billions of US dollars. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Agricultural export earnings by commodity (2015 vs 2022)",
+      "orientation": "horizontal",
+      "stacked": false,
+      "xLabel": "Commodity",
+      "yLabel": "Export revenue",
+      "unit": "USD billion",
+      "categories": ["Seafood", "Coffee", "Rice", "Tropical fruit", "Cashew nuts"],
+      "series": [
+        { "name": "2015", "values": [6.6, 2.7, 2.8, 1.8, 2.4] },
+        { "name": "2022", "values": [10.9, 4.1, 3.5, 3.4, 3.1] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tất cả năm mặt hàng đều tăng kim ngạch xuất khẩu từ năm 2015 đến năm 2022.",
+      "Thủy sản giữ vững vị trí dẫn đầu với khoảng cách vượt trội ở cả hai năm.",
+      "Cà phê vượt gạo để đứng thứ hai vào năm 2022, trong khi trái cây nhiệt đới tăng gần gấp đôi."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột ngang đối chiếu doanh thu xuất khẩu của năm mặt hàng nông sản tại một nước Đông Nam Á vào năm 2015 và 2022.",
+      "overview": "Khẳng định xu hướng tăng đồng loạt ở cả năm mặt hàng, nhấn mạnh vị thế áp đảo của thủy sản và mức tăng trưởng nhanh nhất thuộc về trái cây nhiệt đới.",
+      "body1": "Phân tích ba mặt hàng có doanh thu lớn nhất (thủy sản, cà phê, gạo), lưu ý việc cà phê vượt qua gạo vào năm 2022.",
+      "body2": "Phân tích hai nhóm còn lại là trái cây nhiệt đới (tăng gần gấp đôi từ 1.8 lên 3.4 tỷ USD) và hạt điều (tăng chậm hơn và đứng cuối bảng năm 2022)."
+    },
+    "hints": [
+      "Ở overview, đừng quên nhắc đến tốc độ tăng nhanh nhất (trái cây nhiệt đới gần như tăng gấp đôi) bên cạnh giá trị tuyệt đối lớn nhất (thủy sản).",
+      "Chia nhóm ba mặt hàng đứng đầu vào Body 1 và hai mặt hàng nhỏ hơn vào Body 2 giúp giữ nhịp so sánh rõ ràng.",
+      "Khi viết số thập phân bằng tiếng Anh, dùng dấu chấm thập phân (6.6 billion dollars) chứ không dùng dấu phẩy theo thói quen tiếng Việt."
+    ],
+    "vietL1TrapsVi": [
+      "Rất nhiều bạn viết '6,6 billion' theo thói quen dấu phẩy của tiếng Việt hoặc thêm 's' vào 'billion' khi đứng trước danh từ ('6.6 billions dollars' là sai; đúng là '6.6 billion dollars').",
+      "Cẩn thận khi dùng 'double': từ 1.8 lên 3.4 là gần gấp đôi ('nearly doubled'), không viết là 'doubled'."
+    ],
+    "modelBand75En": "The horizontal bar chart compares export earnings from five agricultural commodities in a Southeast Asian nation between 2015 and 2022, measured in billions of US dollars.\n\nOverall, all five categories generated higher revenues in 2022 than in 2015, with seafood remaining the dominant export earner by a wide margin. Notably, tropical fruit experienced the fastest proportional expansion over the seven-year span.\n\nSeafood led all sectors throughout the period, climbing from 6.6 billion dollars in 2015 to 10.9 billion dollars in 2022. Coffee climbed into second place by 2022 after increasing from 2.7 billion to 4.1 billion dollars, overtaking rice, which grew more modestly from 2.8 billion to 3.5 billion dollars.\n\nAmong the smaller export streams, tropical fruit nearly doubled in value, rising from 1.8 billion dollars in 2015 to 3.4 billion dollars in 2022. Cashew nuts grew at a steadier pace, advancing from 2.4 billion to 3.1 billion dollars over the same timeframe, leaving it as the lowest-earning category at the end.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì nắm bắt chính xác cả thay đổi thứ hạng (cà phê vượt gạo, trái cây nhiệt đới vượt hạt điều) lẫn tốc độ tăng trưởng tương đối ('nearly doubled'). Cách diễn đạt đơn vị tiền tệ chuẩn xác ('6.6 billion dollars') và sử dụng từ vựng thương mại tự nhiên ('export earnings', 'dominant export earner', 'proportional expansion').",
+    "usefulExpressions": [
+      "dominant export earner",
+      "by a wide margin",
+      "experience the fastest proportional expansion",
+      "overtake [category] to claim second place",
+      "nearly double in value"
+    ]
+  },
+  {
+    "id": "wt1-025",
+    "title": "Số lượng học sinh và sinh viên học ngoại ngữ",
+    "skill": "writing_task_1",
+    "topic": "foreign-language-learners",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh hai nhóm người học trên biểu đồ cột đôi theo năm ngôn ngữ",
+      "Tránh lỗi thiếu đơn vị 'thousand' khi trích dẫn số liệu lớn"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) vì số liệu ghi nhận lượng người học trong năm 2021.",
+    "promptEn": "The bar chart below gives information about the number of high school and university students learning five foreign languages in a surveyed region in 2021. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Foreign language learners by educational level (2021)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Language",
+      "yLabel": "Number of learners",
+      "unit": "thousand students",
+      "categories": ["English", "Spanish", "Mandarin", "French", "Japanese"],
+      "series": [
+        { "name": "High school", "values": [84, 46, 18, 29, 14] },
+        { "name": "University", "values": [52, 24, 31, 19, 22] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tiếng Anh là ngôn ngữ phổ biến nhất ở cả bậc trung học phổ thông lẫn đại học.",
+      "Số học sinh trung học nhiều hơn sinh viên đại học ở tiếng Anh, Tây Ban Nha và Pháp.",
+      "Ngược lại, tiếng Quan Thoại (Mandarin) và tiếng Nhật thu hút nhiều sinh viên đại học hơn học sinh phổ thông."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại câu mở đầu: biểu đồ cột so sánh lượng học sinh trung học và sinh viên đại học theo học năm ngoại ngữ tại một khu vực năm 2021.",
+      "overview": "Nêu điểm chung là tiếng Anh áp đảo ở cả hai cấp học, đồng thời chỉ ra sự đảo chiều giữa hai nhóm ngôn ngữ (3 ngôn ngữ châu Âu đông ở cấp 3 hơn, còn 2 ngôn ngữ châu Á đông ở bậc đại học hơn).",
+      "body1": "Báo cáo số liệu bậc trung học phổ thông từ cao xuống thấp: English (84 nghìn), Spanish (46 nghìn), French (29 nghìn), Mandarin (18 nghìn) và Japanese (14 nghìn).",
+      "body2": "Báo cáo số liệu bậc đại học và so sánh trực tiếp với bậc phổ thông, làm rõ việc Mandarin vượt Spanish lên vị trí thứ hai ở đại học."
+    },
+    "hints": [
+      "Câu overview sẽ rất sáng giá nếu bạn nhận ra ba ngôn ngữ phương Tây đông hơn ở trung học, còn hai ngôn ngữ châu Á đông hơn ở đại học.",
+      "Với người học band 5.5-6.0, chia mỗi đoạn thân bài cho một cấp học (Body 1: High school, Body 2: University) là cách dễ kiểm soát số liệu nhất nhưng vẫn phải lồng câu so sánh giữa hai đoạn.",
+      "Luôn kèm chữ 'thousand' sau mỗi con số (ví dụ 84 thousand), không viết cộc lốc là '84 students'."
+    ],
+    "vietL1TrapsVi": [
+      "Rất hay bỏ sót đơn vị 'thousand' trên trục tung, dẫn đến sai hoàn toàn quy mô số liệu (84 sinh viên khác hẳn 84 nghìn sinh viên).",
+      "Không thêm 's' vào 'thousand' khi đi sau một con số cụ thể ('84 thousand learners', không viết '84 thousands learners')."
+    ],
+    "modelBand75En": "The chart compares the number of high school and university students studying five foreign languages in a surveyed region in 2021, measured in thousands.\n\nOverall, English was by far the most widely studied language at both educational levels. While high school enrolments exceeded university figures for English, Spanish, and French, the opposite pattern was observed for Mandarin and Japanese.\n\nIn high schools, English attracted 84 thousand learners, nearly double the total for second-placed Spanish at 46 thousand. French followed in third place with 29 thousand pupils, whereas Mandarin and Japanese recorded substantially smaller cohorts of 18 thousand and 14 thousand respectively.\n\nAt university level, English still maintained a decisive lead with 52 thousand learners, although this figure was considerably lower than in secondary schools. Notably, Mandarin overtook Spanish to become the second most popular choice among undergraduates, reaching 31 thousand compared with 24 thousand for Spanish. Japanese and French completed the university figures at 22 thousand and 19 thousand students respectively.",
+    "explanationVi": "Bài viết đạt Band 7.5 dù sử dụng bố cục tách từng cấp học vì đã lồng ghép so sánh liên tục giữa hai bậc học ở Body 2 ('considerably lower than in secondary schools', 'overtook Spanish'). Lượng từ vựng học thuật thay thế cho 'students' như 'learners', 'pupils', 'undergraduates', 'cohorts' rất chuẩn xác.",
+    "usefulExpressions": [
+      "by far the most widely studied",
+      "the opposite pattern was observed for",
+      "nearly double the total for",
+      "maintain a decisive lead",
+      "complete the figures at"
+    ]
+  },
+  {
+    "id": "wt1-026",
+    "title": "Số lượng giường bệnh trên một nghìn dân",
+    "skill": "writing_task_1",
+    "topic": "hospital-bed-capacity",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Phối hợp thì quá khứ đơn cho số liệu thực tế và cấu trúc dự đoán cho tương lai",
+      "So sánh dữ liệu ba chuỗi thời gian trên biểu đồ cột ngang"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) cho năm 2010 và 2020; dùng cấu trúc dự đoán ở hiện tại ('is projected to', 'is forecast to', 'is expected to') cho năm 2030.",
+    "promptEn": "The horizontal bar chart shows the number of hospital beds per 1,000 inhabitants in five developed nations in 2010 and 2020, with projections for 2030. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Hospital bed density in five developed countries (2010, 2020, and 2030 projected)",
+      "orientation": "horizontal",
+      "stacked": false,
+      "xLabel": "Country",
+      "yLabel": "Hospital beds",
+      "unit": "beds per 1,000 people",
+      "categories": ["Japan", "Germany", "France", "Australia", "Canada"],
+      "series": [
+        { "name": "2010", "values": [13.4, 8.3, 6.4, 3.8, 2.8] },
+        { "name": "2020", "values": [12.6, 7.8, 5.7, 3.8, 2.5] },
+        { "name": "2030 (projected)", "values": [11.5, 7.2, 5.1, 4.1, 2.9] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Nhật Bản có mật độ giường bệnh cao vượt trội ở cả ba mốc, trong khi Canada luôn đứng cuối bảng.",
+      "Ba nước đứng đầu (Nhật Bản, Đức, Pháp) đều giảm liên tục qua các mốc và dự kiến tiếp tục giảm vào năm 2030.",
+      "Ngược lại, Úc và Canada được dự báo sẽ tăng nhẹ vào năm 2030."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột ngang minh họa số giường bệnh trên 1,000 dân tại năm quốc gia phát triển vào năm 2010, 2020 và dự báo cho năm 2030.",
+      "overview": "Nêu thứ hạng cao nhất/thấp nhất (Nhật Bản và Canada), đồng thời tách hai xu hướng trái ngược: ba nước top đầu giảm dần, hai nước cuối bảng dự kiến tăng nhẹ vào năm 2030.",
+      "body1": "Trình bày xu hướng giảm đều đặn của Nhật Bản, Đức và Pháp qua ba mốc 2010, 2020 và dự báo 2030.",
+      "body2": "Trình bày diễn biến của Úc (giữ nguyên 3.8 rồi dự kiến tăng lên 4.1) và Canada (giảm từ 2.8 xuống 2.5 trước khi dự báo hồi phục lên 2.9)."
+    },
+    "hints": [
+      "Khi biểu đồ có cả năm quá khứ và năm tương lai, phần overview bắt buộc phải nhắc đến cả xu hướng đã qua lẫn dự báo sắp tới.",
+      "Gom 3 nước giảm (Japan, Germany, France) vào Body 1 và 2 nước tăng dự kiến vào Body 2 giúp chia nhóm cực kỳ logic.",
+      "Tránh dùng 'will' đơn thuần liên tục cho năm 2030; hãy dùng 'is projected to', 'is forecast to', hoặc 'an anticipated recovery to' để đúng văn phong dự báo."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi quên đổi thì khi chuyển từ số liệu 2020 sang dự báo 2030 (viết 'in 2030 it fell to' thay vì 'is projected to fall to').",
+      "Lỗi viết sai đơn vị tỷ lệ: dùng 'beds per 1,000 people/inhabitants', tránh viết 'beds of 1,000 people'."
+    ],
+    "modelBand75En": "The horizontal bar chart details the density of hospital beds per 1,000 residents across five developed nations in 2010 and 2020, alongside projections for 2030.\n\nOverall, Japan consistently provided the highest bed capacity relative to population, whereas Canada recorded the lowest figures throughout. Availability declined in the three highest-ranking countries between 2010 and 2020 and is forecast to fall further by 2030, while Australia and Canada are expected to see modest increases.\n\nIn 2010, Japan offered 13.4 beds per 1,000 inhabitants, well above Germany at 8.3 and France at 6.4. By 2020, ratios in all three nations had edged downward to 12.6, 7.8, and 5.7 respectively, with projections pointing to continued reductions to 11.5, 7.2, and 5.1 by 2030.\n\nBy contrast, Australia maintained a steady rate of 3.8 beds per 1,000 people across 2010 and 2020 and is projected to rise to 4.1 in 2030. Canada dipped from 2.8 in 2010 to 2.5 in 2020 before an anticipated recovery to 2.9.",
+    "explanationVi": "Bài mẫu xử lý mượt mà sự chuyển đổi thì giữa quá khứ thực tế ('offered', 'had edged downward', 'maintained') và dự báo tương lai ('is forecast to', 'projections pointing to', 'is projected to', 'an anticipated recovery'). Nhóm số liệu theo hai xu hướng ngược nhau giúp câu văn gọn gàng mà vẫn báo cáo đủ toàn bộ 15 con số trên biểu đồ.",
+    "usefulExpressions": [
+      "relative to population",
+      "is forecast to fall further by [year]",
+      "edge downward to",
+      "projections pointing to continued reductions",
+      "an anticipated recovery to"
+    ]
+  },
+  {
+    "id": "wt1-027",
+    "title": "Thời lượng ngủ trung bình theo nhóm ngành nghề",
+    "skill": "writing_task_1",
+    "topic": "daily-sleep-duration",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Phân tích biểu đồ cột chồng 100% về phân bố thời lượng ngủ",
+      "Sử dụng từ vựng chỉ tỷ trọng và đối chiếu các nhóm nghề nghiệp"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) vì đây là kết quả khảo sát thực hiện trong năm 2024.",
+    "promptEn": "The stacked bar chart presents the findings of a 2024 survey on nightly sleep duration among employees in four industries, grouped into three time brackets. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Nightly sleep duration among workers by industry (2024)",
+      "orientation": "vertical",
+      "stacked": true,
+      "xLabel": "Industry",
+      "yLabel": "Percentage of workers",
+      "unit": "%",
+      "categories": ["Healthcare", "Finance", "Education", "Logistics"],
+      "series": [
+        { "name": "Under 6 hours", "values": [38, 29, 18, 34] },
+        { "name": "6 to 8 hours", "values": [54, 61, 69, 57] },
+        { "name": "Over 8 hours", "values": [8, 10, 13, 9] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Nhóm ngủ từ 6 đến 8 tiếng mỗi đêm chiếm đa số ở cả bốn ngành nghề.",
+      "Tỷ lệ ngủ trên 8 tiếng luôn rất thấp, chỉ từ 8% đến 13%.",
+      "Nhân viên ngành y tế và hậu cần bị thiếu ngủ (dưới 6 tiếng) nhiều nhất, trong khi ngành giáo dục có tỷ lệ ngủ đủ tốt nhất."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng cho biết kết quả khảo sát năm 2024 về thời lượng ngủ mỗi đêm của người lao động thuộc bốn lĩnh vực.",
+      "overview": "Nhấn mạnh mức ngủ 6 đến 8 tiếng là phổ biến nhất, ngủ trên 8 tiếng hiếm gặp nhất, và chỉ ra sự đối lập giữa ngành giáo dục (ngủ tốt nhất) với y tế, hậu cần (thiếu ngủ nhiều nhất).",
+      "body1": "Phân tích hai ngành có giấc ngủ ổn định hơn là Education (69% ngủ 6-8 tiếng, chỉ 18% dưới 6 tiếng) và Finance (61% ngủ 6-8 tiếng, 29% dưới 6 tiếng).",
+      "body2": "Phân tích hai ngành có tỷ lệ thiếu ngủ cao là Healthcare (38% dưới 6 tiếng) và Logistics (34% dưới 6 tiếng), cùng tỷ lệ ngủ trên 8 tiếng thấp ở mức 8% và 9%."
+    },
+    "hints": [
+      "Đừng lặp đi lặp lại cụm '6 to 8 hours' ở mỗi câu; hãy đổi sang 'the middle bracket', 'the recommended range', hoặc 'this category'.",
+      "Nhóm Education với Finance vào một đoạn và Healthcare với Logistics vào đoạn còn lại để làm rõ hai bức tranh đối lập.",
+      "Kiểm tra kỹ dấu chấm câu và số liệu: mỗi cột cộng lại đúng 100%, nên khi đã nêu hai phần chính có thể dùng 'leaving X% in the shortest bracket' để câu văn tự nhiên hơn."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi viết sai cấu trúc danh từ ghép chỉ khoảng thời gian: phải viết '6 to 8 hours' (khi đứng sau động từ) hoặc '6-to-8-hour sleep' (khi đứng trước danh từ, không có 's' ở hour).",
+      "Nhiều bạn dùng 'sleepless' cho nhóm 'under 6 hours', nhưng 'sleepless' nghĩa là thức trắng chứ không phải ngủ ít; nên dùng 'short sleep' hoặc 'sleep deprivation'."
+    ],
+    "modelBand75En": "The stacked bar chart presents survey results on nightly sleep duration among employees across four industries in 2024, divided into three duration bands.\n\nOverall, sleeping between 6 and 8 hours per night was the norm across all four sectors, whereas sleeping more than 8 hours was consistently uncommon. Education staff appeared the best rested overall, while healthcare and logistics workers reported the highest incidence of short sleep.\n\nEducation employees achieved the healthiest sleep profile, with 69% obtaining 6 to 8 hours nightly and 13% resting for over 8 hours; only 18% slept for under 6 hours. Finance staff followed a broadly similar pattern, as 61% slept 6 to 8 hours and 10% exceeded 8 hours, leaving 29% in the shortest bracket.\n\nIn contrast, short sleep was noticeably more widespread in shift-based fields. Some 38% of healthcare staff and 34% of logistics workers slept fewer than 6 hours per night. Correspondingly, the 6 to 8 hour share fell to 54% and 57%, while over 8 hours comprised just 8% and 9%.",
+    "explanationVi": "Bài mẫu giữ được mạch so sánh rất tốt nhờ chia hai nhóm ngành rõ ràng và sử dụng các cụm từ miêu tả nhóm số liệu chính xác ('the norm', 'the healthiest sleep profile', 'the shortest bracket', 'incidence of short sleep'). Mười hai con số từ biểu đồ đều được đưa vào đầy đủ, không bị liệt kê thô cứng.",
+    "usefulExpressions": [
+      "was the norm across all four sectors",
+      "report the highest incidence of",
+      "achieve the healthiest sleep profile",
+      "leaving [X%] in the shortest bracket",
+      "correspondingly, the share fell to"
+    ]
+  },
+  {
+    "id": "wt1-028",
+    "title": "Lượng khách tham quan bảo tàng trong năm 2018",
+    "skill": "writing_task_1",
+    "topic": "museum-visitor-demographics",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh hai nhóm khách (nội địa và quốc tế) tại bốn bảo tàng trên biểu đồ cột đôi",
+      "Tính và lồng ghép tổng lượng khách một cách tự nhiên để làm rõ quy mô từng bảo tàng"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) vì số liệu khách tham quan được thống kê cho năm 2018.",
+    "promptEn": "The bar graph compares the annual number of local residents and overseas tourists visiting four national museums in 2018. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Annual visitors to four national museums by origin (2018)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Museum",
+      "yLabel": "Annual visitors",
+      "unit": "million visitors",
+      "categories": ["History", "Art", "Science", "Maritime"],
+      "series": [
+        { "name": "Local residents", "values": [2.4, 1.9, 2.8, 0.9] },
+        { "name": "Overseas tourists", "values": [3.6, 3.2, 1.5, 1.4] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Bảo tàng Lịch sử (History) thu hút đông khách nhất nói chung, còn bảo tàng Hàng hải (Maritime) ít khách nhất ở cả hai nhóm.",
+      "Khách quốc tế áp đảo tại bảo tàng Lịch sử và Nghệ thuật, cũng như nhỉnh hơn tại bảo tàng Hàng hải.",
+      "Bảo tàng Khoa học (Science) là điểm đến duy nhất có lượng khách địa phương cao hơn hẳn khách nước ngoài."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại đề bài: biểu đồ cột đối chiếu số lượt khách địa phương và du khách nước ngoài tới bốn bảo tàng quốc gia trong năm 2018 (tính theo triệu lượt).",
+      "overview": "Nêu điểm nổi bật về ngoại lệ: khách quốc tế đông hơn ở 3 bảo tàng (đặc biệt History và Art), còn Science là nơi duy nhất khách nội địa dẫn đầu; ngoài ra nêu nơi đông nhất (History) và vắng nhất (Maritime).",
+      "body1": "Mô tả hai bảo tàng thiên về khách quốc tế là History (3.6 triệu khách ngoại so với 2.4 triệu khách nội địa) và Art (3.2 triệu so với 1.9 triệu).",
+      "body2": "Mô tả bảo tàng Science (ngược chiều với 2.8 triệu khách nội địa và 1.5 triệu khách ngoại) và bảo tàng Maritime (thấp nhất với 1.4 triệu và 0.9 triệu)."
+    },
+    "hints": [
+      "Ở phần overview, tìm 'ngoại lệ' (Science là nơi duy nhất khách nội địa đông hơn khách quốc tế) sẽ giúp bài viết ghi điểm cao ở tiêu chí Task Achievement.",
+      "Gom History và Art vào Body 1 vì cả hai cùng có lượng khách nước ngoài vượt trội và tổng khách lớn nhất.",
+      "Chú ý đơn vị 'million' đứng sau số lượng không thêm 's' ('3.6 million visitors'), nhưng khi dùng cụm 'millions of visits' không có số đứng trước thì có 's'."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi viết '3.6 millions tourists' do dịch từ chữ 'triệu' kèm danh từ số nhiều; đúng phải là '3.6 million tourists'.",
+      "Lỗi nhầm giữa 'visitors' (khách tham quan nói chung) và 'tourists' (khách du lịch); khi nói về 'local residents', không gọi họ là 'local tourists'."
+    ],
+    "modelBand75En": "The bar graph compares annual attendance by domestic residents and international tourists at four national museums in 2018, measured in millions of visits.\n\nOverall, overseas tourists outnumbered local visitors at three of the four venues, most notably at the History and Art museums, whereas the Science museum stood out by attracting predominantly domestic guests. In total, the History museum drew the largest crowd, while the Maritime museum recorded the lowest turnout.\n\nThe History museum led international popularity with 3.6 million overseas tourists alongside 2.4 million local visits, yielding a combined total of 6 million. The Art museum exhibited a comparable tourist skew, welcoming 3.2 million foreign guests compared with 1.9 million local residents.\n\nConversely, the Science museum proved the clear favourite among local residents, who accounted for 2.8 million visits against only 1.5 million from overseas tourists. Finally, the Maritime museum registered the smallest attendance across both groups, receiving 1.4 million international visitors and 0.9 million domestic attendees over the year.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ xác định trúng ngoại lệ quan trọng nhất ngay trong overview (Science là bảo tàng duy nhất thiên về khách nội địa) và biết cộng tổng hợp lý ở điểm cao nhất (6 triệu lượt ở bảo tàng Lịch sử). Cách phân biệt rõ 'domestic residents/attendees' với 'international/foreign tourists' tránh được lỗi diễn đạt gượng gạo.",
+    "usefulExpressions": [
+      "outnumber [group] at three of the four venues",
+      "stand out by attracting predominantly",
+      "record the lowest turnout",
+      "exhibit a comparable skew",
+      "prove the clear favourite among"
+    ]
+  },
+  {
+    "id": "wt1-029",
+    "title": "Cơ cấu loại hình nhà ở tại bốn vùng địa lý",
+    "skill": "writing_task_1",
+    "topic": "urban-housing-types",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng thì hiện tại đơn chuẩn xác khi biểu đồ không ghi mốc thời gian quá khứ",
+      "So sánh cấu trúc nhà ở theo vùng trên biểu đồ cột chồng ngang 100%"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn (present simple) vì đề bài và biểu đồ không nêu năm cụ thể trong quá khứ, phản ánh cơ cấu nhà ở hiện tại của các vùng.",
+    "promptEn": "The horizontal stacked bar chart depicts the percentage breakdown of residential dwellings across four regions of a country, categorised into apartments, terraced houses, and detached homes. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Distribution of residential housing types across four regions",
+      "orientation": "horizontal",
+      "stacked": true,
+      "xLabel": "Region",
+      "yLabel": "Share of dwellings",
+      "unit": "%",
+      "categories": ["North", "Central", "South", "Coastal"],
+      "series": [
+        { "name": "Apartments", "values": [52, 41, 28, 63] },
+        { "name": "Terraced houses", "values": [27, 34, 33, 21] },
+        { "name": "Detached homes", "values": [21, 25, 39, 16] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Căn hộ chung cư (apartments) là loại hình phổ biến nhất ở vùng Duyên hải (Coastal), miền Bắc (North) và miền Trung (Central).",
+      "Miền Nam (South) là vùng duy nhất mà nhà đơn lập (detached homes) chiếm tỷ trọng lớn nhất.",
+      "Nhà liền kề (terraced houses) luôn đứng ở vị trí thứ hai tại cả bốn khu vực."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng ngang mô tả tỷ trọng ba loại hình nhà ở tại bốn khu vực của một quốc gia.",
+      "overview": "Nhấn mạnh sự thống trị của căn hộ ở ba vùng (cao nhất tại Coastal), sự khác biệt của miền Nam (nhà đơn lập dẫn đầu), và vị trí trung gian ổn định của nhà liền kề.",
+      "body1": "Phân tích hai vùng có tỷ lệ căn hộ vượt quá 50% là Coastal (63%) và North (52%), đối chiếu với phần còn lại là nhà liền kề và nhà đơn lập.",
+      "body2": "Phân tích hai vùng có cơ cấu cân bằng hoặc đảo chiều: Central (căn hộ 41%, liền kề 34%, đơn lập 25%) và South (nhà đơn lập dẫn đầu 39%, liền kề 33%, căn hộ 28%)."
+    },
+    "hints": [
+      "Kiểm tra kỹ xem biểu đồ có ghi năm hay không: vì không có năm, toàn bài phải dùng thì hiện tại đơn chứ không được quen tay chia quá khứ.",
+      "Chi tiết cực hay cho phần overview là 'terraced houses' luôn đứng thứ hai ở cả 4 vùng (không bao giờ cao nhất và cũng không bao giờ thấp nhất).",
+      "Dùng các động từ biến thiên không gian thay cho từ tăng giảm theo thời gian: đừng viết 'apartments drop in the South' theo kiểu chuỗi thời gian nếu dễ gây hiểu lầm; hãy viết 'apartments represent a smaller share at 28%' hoặc 'account for only 28%'."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi cực phổ biến ở học viên Việt Nam là tự ý chia quá khứ đơn ('accounted for', 'was') dù đề bài không hề có năm quá khứ.",
+      "Tránh dùng động từ xu hướng theo thời gian như 'increased/decreased' khi so sánh giữa các vùng địa lý trên biểu đồ tĩnh."
+    ],
+    "modelBand75En": "The horizontal stacked bar chart depicts the percentage breakdown of residential housing across four regions of a country, categorised into apartments, terraced houses, and detached homes.\n\nOverall, apartments constitute the primary dwelling type in the Coastal, North, and Central regions, whereas detached homes hold the largest share in the South. Notably, terraced houses occupy the middle rank across every single area.\n\nApartments are most prevalent in the Coastal zone, accounting for 63% of all residential housing stock, while terraced houses and detached properties represent 21% and 16% respectively. A similar hierarchy appears in the North, where apartments comprise 52% of local dwellings, followed by terraced houses at 27% and detached homes at 21%.\n\nIn the Central region, the three housing types are distributed noticeably more evenly, with apartments at 41%, terraced houses at 34%, and detached homes at 25%. The South displays the reverse profile: detached homes lead at 39%, ahead of terraced housing at 33%, while apartments make up only 28%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ giữ vững thì hiện tại đơn xuyên suốt bài viết và tránh hoàn toàn ngôn ngữ xu hướng thời gian trên biểu đồ tĩnh. Nhận xét rằng nhà liền kề luôn đứng ở vị trí thứ hai ('occupy the middle rank in every single area') cho thấy tư duy tổng hợp dữ liệu rất sắc bén. Từ vựng về nhà ở đa dạng ('residential housing', 'housing stock', 'detached properties', 'dwellings').",
+    "usefulExpressions": [
+      "constitute the primary dwelling type",
+      "occupy the middle rank in",
+      "account for [X%] of all housing stock",
+      "are distributed more evenly",
+      "display the reverse profile"
+    ]
+  },
+  {
+    "id": "wt1-030",
+    "title": "Xử lý rác thải bao bì nhựa theo bốn ngành hàng",
+    "skill": "writing_task_1",
+    "topic": "plastic-packaging-waste",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả biểu đồ cột ngang gồm ba chuỗi dữ liệu theo bốn ngành công nghiệp",
+      "Kết hợp so sánh theo quy mô ngành và theo thứ tự ưu tiên phương pháp xử lý"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (past simple) vì toàn bộ khối lượng rác thải nhựa được ghi nhận trong năm 2022.",
+    "promptEn": "The horizontal bar chart compares the volume of plastic packaging waste managed via three disposal methods across four commercial sectors in 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Plastic packaging waste by sector and disposal method (2022)",
+      "orientation": "horizontal",
+      "stacked": false,
+      "xLabel": "Commercial sector",
+      "yLabel": "Waste volume",
+      "unit": "million tonnes",
+      "categories": ["Food & drink", "E-commerce", "Personal care", "Electronics"],
+      "series": [
+        { "name": "Recycled", "values": [5.4, 2.1, 1.3, 0.8] },
+        { "name": "Landfilled", "values": [7.2, 4.6, 2.9, 1.7] },
+        { "name": "Incinerated", "values": [3.4, 2.3, 1.5, 1.1] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Ngành thực phẩm và đồ uống (Food & drink) thải ra lượng bao bì nhựa lớn nhất ở cả ba phương pháp xử lý.",
+      "Chôn lấp (landfilled) là phương pháp phổ biến nhất ở mọi ngành hàng.",
+      "Đốt rác (incinerated) nhiều hơn tái chế (recycled) ở ba ngành sau, nhưng riêng ngành thực phẩm và đồ uống thì tái chế lại cao hơn đốt."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột ngang đối chiếu khối lượng rác thải bao bì nhựa theo ba hình thức xử lý tại bốn ngành thương mại năm 2022 (đơn vị triệu tấn).",
+      "overview": "Nhấn mạnh ngành Food & drink dẫn đầu tuyệt đối về lượng rác, chôn lấp là phương án phổ biến nhất ở cả bốn ngành, đồng thời chỉ ra sự khác biệt nhỏ giữa tái chế và đốt rác.",
+      "body1": "Trình bày hai ngành phát sinh rác lớn nhất là Food & drink (7.2 triệu tấn chôn lấp, 5.4 tái chế, 3.4 đốt) và E-commerce (4.6 triệu chôn lấp, 2.3 đốt, 2.1 tái chế).",
+      "body2": "Trình bày hai ngành có quy mô nhỏ hơn là Personal care (2.9 chôn lấp, 1.5 đốt, 1.3 tái chế) và Electronics (1.7 chôn lấp, 1.1 đốt, 0.8 tái chế)."
+    },
+    "hints": [
+      "Khi biểu đồ có tới 12 thanh cột (4 ngành x 3 phương pháp), tuyệt đối không liệt kê ngẫu nhiên; hãy xếp theo thứ tự tổng lượng rác từ lớn nhất đến nhỏ nhất.",
+      "Ở Body 1, chỉ ra điểm tinh tế: Food & drink tái chế (5.4) nhiều hơn đốt (3.4), trong khi ở ba ngành còn lại lượng tái chế đều thấp hơn lượng đốt.",
+      "Dùng luân phiên động từ chỉ xử lý rác thải như 'sent to landfill', 'incinerated', 'recycled', 'discarded' để tránh lặp chữ 'was'."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi đếm sai danh từ không đếm được: 'waste' và 'packaging' là danh từ không đếm được, không thêm 's' thành 'wastes' hay 'packagings'.",
+      "Nhiều bạn bỏ quên từ 'million' khi đọc sang cột thứ hai, chỉ viết '2.3 tonnes' thay vì '2.3 million tonnes'."
+    ],
+    "modelBand75En": "The horizontal bar chart compares the volume of plastic packaging waste handled through three disposal methods across four commercial sectors in 2022, measured in million tonnes.\n\nOverall, the food and drink sector generated substantially more plastic waste than any other industry across every category. In all four sectors, landfilling remained the primary disposal route, whereas recycling lagged behind incineration everywhere except in food and drink.\n\nFood and drink packaging produced the largest waste volumes by far, with 7.2 million tonnes sent to landfill, 5.4 million tonnes recycled, and 3.4 million tonnes incinerated. E-commerce ranked second overall, sending 4.6 million tonnes to landfills while incinerating 2.3 million tonnes and recycling only 2.1 million tonnes.\n\nWaste quantities were considerably smaller in personal care and electronics, yet both followed the same ranking of methods. Personal care discarded 2.9 million tonnes in landfills compared with 1.5 million tonnes incinerated and 1.3 million recycled. Electronics recorded the lowest figures throughout, at 1.7 million tonnes landfilled, 1.1 million incinerated, and 0.8 million recycled.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ nhìn ra quy luật ẩn đằng sau 12 số liệu: chôn lấp luôn đứng đầu, và Food & drink là ngành duy nhất có lượng tái chế cao hơn đốt rác. Cách nhóm hai ngành lớn vào Body 1 và hai ngành nhỏ vào Body 2 giúp trình bày đủ 12 con số một cách rõ ràng, mạch lạc với vốn từ vựng môi trường chuẩn xác.",
+    "usefulExpressions": [
+      "the primary disposal route",
+      "lag behind [method] everywhere except in",
+      "sent to landfill",
+      "followed the same ranking of methods",
+      "record the lowest figures throughout"
+    ]
+  }
+]

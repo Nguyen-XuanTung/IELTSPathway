@@ -1,0 +1,546 @@
+[
+  {
+    "profileId": "weak_writing",
+    "labelVi": "Học viên yếu Writing Task 1 & Task 2 (60 phút/ngày)",
+    "horizons": [
+      {
+        "horizonDays": 30,
+        "activeStudyDays": 29,
+        "peakDueBacklog": 21,
+        "daysThrottled": 3,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 165,
+        "vocabTrulyMastered": 62,
+        "errorsLogged": 20,
+        "errorsResolved": 19,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 60,
+        "activeStudyDays": 58,
+        "peakDueBacklog": 32,
+        "daysThrottled": 13,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 309,
+        "vocabTrulyMastered": 203,
+        "errorsLogged": 34,
+        "errorsResolved": 34,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 90,
+        "activeStudyDays": 85,
+        "peakDueBacklog": 36,
+        "daysThrottled": 29,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 420,
+        "vocabTrulyMastered": 335,
+        "errorsLogged": 48,
+        "errorsResolved": 47,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 180,
+        "activeStudyDays": 171,
+        "peakDueBacklog": 50,
+        "daysThrottled": 89,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 747,
+        "vocabTrulyMastered": 670,
+        "errorsLogged": 101,
+        "errorsResolved": 100,
+        "recoveryDaysAfterHiatus": 0
+      }
+    ],
+    "invariants": {
+      "workloadBounded": true,
+      "throttledWhenBacklogged": true,
+      "hiatusRecoveryClean": true
+    },
+    "disclaimerVi": "Mô phỏng phần mềm kiểm chứng logic lịch học FSRS, kiểm soát quá tải và phục hồi sau gián đoạn; kết quả mô phỏng không chứng minh hiệu quả học tập trên người thật."
+  },
+  {
+    "profileId": "weak_speaking",
+    "labelVi": "Học viên yếu phản xạ Speaking (60 phút/ngày)",
+    "horizons": [
+      {
+        "horizonDays": 30,
+        "activeStudyDays": 25,
+        "peakDueBacklog": 24,
+        "daysThrottled": 3,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 141,
+        "vocabTrulyMastered": 51,
+        "errorsLogged": 8,
+        "errorsResolved": 7,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 60,
+        "activeStudyDays": 54,
+        "peakDueBacklog": 27,
+        "daysThrottled": 14,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 282,
+        "vocabTrulyMastered": 183,
+        "errorsLogged": 23,
+        "errorsResolved": 23,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 90,
+        "activeStudyDays": 84,
+        "peakDueBacklog": 27,
+        "daysThrottled": 32,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 408,
+        "vocabTrulyMastered": 314,
+        "errorsLogged": 35,
+        "errorsResolved": 34,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 180,
+        "activeStudyDays": 164,
+        "peakDueBacklog": 47,
+        "daysThrottled": 92,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 684,
+        "vocabTrulyMastered": 602,
+        "errorsLogged": 74,
+        "errorsResolved": 73,
+        "recoveryDaysAfterHiatus": 0
+      }
+    ],
+    "invariants": {
+      "workloadBounded": true,
+      "throttledWhenBacklogged": true,
+      "hiatusRecoveryClean": true
+    },
+    "disclaimerVi": "Mô phỏng phần mềm kiểm chứng logic lịch học FSRS, kiểm soát quá tải và phục hồi sau gián đoạn; kết quả mô phỏng không chứng minh hiệu quả học tập trên người thật."
+  },
+  {
+    "profileId": "slow_reader",
+    "labelVi": "Học viên đọc chậm, yếu TFNG và Paraphrase (60 phút/ngày)",
+    "horizons": [
+      {
+        "horizonDays": 30,
+        "activeStudyDays": 30,
+        "peakDueBacklog": 20,
+        "daysThrottled": 3,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 171,
+        "vocabTrulyMastered": 75,
+        "errorsLogged": 12,
+        "errorsResolved": 11,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 60,
+        "activeStudyDays": 58,
+        "peakDueBacklog": 37,
+        "daysThrottled": 12,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 309,
+        "vocabTrulyMastered": 207,
+        "errorsLogged": 22,
+        "errorsResolved": 22,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 90,
+        "activeStudyDays": 87,
+        "peakDueBacklog": 37,
+        "daysThrottled": 24,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 447,
+        "vocabTrulyMastered": 338,
+        "errorsLogged": 34,
+        "errorsResolved": 34,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 180,
+        "activeStudyDays": 173,
+        "peakDueBacklog": 46,
+        "daysThrottled": 80,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 780,
+        "vocabTrulyMastered": 700,
+        "errorsLogged": 66,
+        "errorsResolved": 65,
+        "recoveryDaysAfterHiatus": 0
+      }
+    ],
+    "invariants": {
+      "workloadBounded": true,
+      "throttledWhenBacklogged": true,
+      "hiatusRecoveryClean": true
+    },
+    "disclaimerVi": "Mô phỏng phần mềm kiểm chứng logic lịch học FSRS, kiểm soát quá tải và phục hồi sau gián đoạn; kết quả mô phỏng không chứng minh hiệu quả học tập trên người thật."
+  },
+  {
+    "profileId": "forgetful_vocab",
+    "labelVi": "Học viên hay quên từ vựng (tỷ lệ quên 42%)",
+    "horizons": [
+      {
+        "horizonDays": 30,
+        "activeStudyDays": 26,
+        "peakDueBacklog": 35,
+        "daysThrottled": 12,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 117,
+        "vocabTrulyMastered": 41,
+        "errorsLogged": 17,
+        "errorsResolved": 17,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 60,
+        "activeStudyDays": 51,
+        "peakDueBacklog": 46,
+        "daysThrottled": 37,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 174,
+        "vocabTrulyMastered": 95,
+        "errorsLogged": 29,
+        "errorsResolved": 29,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 90,
+        "activeStudyDays": 76,
+        "peakDueBacklog": 50,
+        "daysThrottled": 62,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 219,
+        "vocabTrulyMastered": 138,
+        "errorsLogged": 41,
+        "errorsResolved": 40,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 180,
+        "activeStudyDays": 152,
+        "peakDueBacklog": 65,
+        "daysThrottled": 137,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 276,
+        "vocabTrulyMastered": 216,
+        "errorsLogged": 70,
+        "errorsResolved": 69,
+        "recoveryDaysAfterHiatus": 0
+      }
+    ],
+    "invariants": {
+      "workloadBounded": true,
+      "throttledWhenBacklogged": true,
+      "hiatusRecoveryClean": true
+    },
+    "disclaimerVi": "Mô phỏng phần mềm kiểm chứng logic lịch học FSRS, kiểm soát quá tải và phục hồi sau gián đoạn; kết quả mô phỏng không chứng minh hiệu quả học tập trên người thật."
+  },
+  {
+    "profileId": "irregular_schedule",
+    "labelVi": "Học viên học không đều (bỏ khoảng 32% số ngày)",
+    "horizons": [
+      {
+        "horizonDays": 30,
+        "activeStudyDays": 20,
+        "peakDueBacklog": 24,
+        "daysThrottled": 4,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 108,
+        "vocabTrulyMastered": 35,
+        "errorsLogged": 11,
+        "errorsResolved": 11,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 60,
+        "activeStudyDays": 40,
+        "peakDueBacklog": 42,
+        "daysThrottled": 13,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 198,
+        "vocabTrulyMastered": 138,
+        "errorsLogged": 21,
+        "errorsResolved": 20,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 90,
+        "activeStudyDays": 56,
+        "peakDueBacklog": 54,
+        "daysThrottled": 21,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 261,
+        "vocabTrulyMastered": 197,
+        "errorsLogged": 28,
+        "errorsResolved": 27,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 180,
+        "activeStudyDays": 118,
+        "peakDueBacklog": 59,
+        "daysThrottled": 61,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 477,
+        "vocabTrulyMastered": 417,
+        "errorsLogged": 51,
+        "errorsResolved": 51,
+        "recoveryDaysAfterHiatus": 0
+      }
+    ],
+    "invariants": {
+      "workloadBounded": true,
+      "throttledWhenBacklogged": true,
+      "hiatusRecoveryClean": true
+    },
+    "disclaimerVi": "Mô phỏng phần mềm kiểm chứng logic lịch học FSRS, kiểm soát quá tải và phục hồi sau gián đoạn; kết quả mô phỏng không chứng minh hiệu quả học tập trên người thật."
+  },
+  {
+    "profileId": "hiatus_recovery",
+    "labelVi": "Học viên nghỉ liền nhiều ngày rồi quay lại (ngày 21-28 và 90-96)",
+    "horizons": [
+      {
+        "horizonDays": 30,
+        "activeStudyDays": 22,
+        "peakDueBacklog": 63,
+        "daysThrottled": 3,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 117,
+        "vocabTrulyMastered": 59,
+        "errorsLogged": 12,
+        "errorsResolved": 12,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 60,
+        "activeStudyDays": 50,
+        "peakDueBacklog": 63,
+        "daysThrottled": 13,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 255,
+        "vocabTrulyMastered": 160,
+        "errorsLogged": 22,
+        "errorsResolved": 21,
+        "recoveryDaysAfterHiatus": 4
+      },
+      {
+        "horizonDays": 90,
+        "activeStudyDays": 75,
+        "peakDueBacklog": 63,
+        "daysThrottled": 30,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 348,
+        "vocabTrulyMastered": 261,
+        "errorsLogged": 33,
+        "errorsResolved": 33,
+        "recoveryDaysAfterHiatus": 4
+      },
+      {
+        "horizonDays": 180,
+        "activeStudyDays": 156,
+        "peakDueBacklog": 77,
+        "daysThrottled": 91,
+        "avgPlannedMinutes": 60,
+        "maxPlannedMinutes": 60,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 636,
+        "vocabTrulyMastered": 540,
+        "errorsLogged": 69,
+        "errorsResolved": 68,
+        "recoveryDaysAfterHiatus": 4
+      }
+    ],
+    "invariants": {
+      "workloadBounded": true,
+      "throttledWhenBacklogged": true,
+      "hiatusRecoveryClean": true
+    },
+    "disclaimerVi": "Mô phỏng phần mềm kiểm chứng logic lịch học FSRS, kiểm soát quá tải và phục hồi sau gián đoạn; kết quả mô phỏng không chứng minh hiệu quả học tập trên người thật."
+  },
+  {
+    "profileId": "changing_study_time",
+    "labelVi": "Học viên đổi thời lượng học (30 -> 90 -> 60 -> 30 phút)",
+    "horizons": [
+      {
+        "horizonDays": 30,
+        "activeStudyDays": 26,
+        "peakDueBacklog": 18,
+        "daysThrottled": 10,
+        "avgPlannedMinutes": 30,
+        "maxPlannedMinutes": 30,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 114,
+        "vocabTrulyMastered": 57,
+        "errorsLogged": 8,
+        "errorsResolved": 8,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 60,
+        "activeStudyDays": 55,
+        "peakDueBacklog": 39,
+        "daysThrottled": 26,
+        "avgPlannedMinutes": 62,
+        "maxPlannedMinutes": 90,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 286,
+        "vocabTrulyMastered": 174,
+        "errorsLogged": 17,
+        "errorsResolved": 17,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 90,
+        "activeStudyDays": 83,
+        "peakDueBacklog": 54,
+        "daysThrottled": 43,
+        "avgPlannedMinutes": 66,
+        "maxPlannedMinutes": 90,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 418,
+        "vocabTrulyMastered": 316,
+        "errorsLogged": 26,
+        "errorsResolved": 26,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 180,
+        "activeStudyDays": 168,
+        "peakDueBacklog": 54,
+        "daysThrottled": 114,
+        "avgPlannedMinutes": 54,
+        "maxPlannedMinutes": 90,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 637,
+        "vocabTrulyMastered": 597,
+        "errorsLogged": 60,
+        "errorsResolved": 60,
+        "recoveryDaysAfterHiatus": 0
+      }
+    ],
+    "invariants": {
+      "workloadBounded": true,
+      "throttledWhenBacklogged": true,
+      "hiatusRecoveryClean": true
+    },
+    "disclaimerVi": "Mô phỏng phần mềm kiểm chứng logic lịch học FSRS, kiểm soát quá tải và phục hồi sau gián đoạn; kết quả mô phỏng không chứng minh hiệu quả học tập trên người thật."
+  },
+  {
+    "profileId": "plateau_65",
+    "labelVi": "Học viên chững band 6.5 (nhiều lỗi lặp cần chuyển hóa)",
+    "horizons": [
+      {
+        "horizonDays": 30,
+        "activeStudyDays": 29,
+        "peakDueBacklog": 25,
+        "daysThrottled": 8,
+        "avgPlannedMinutes": 90,
+        "maxPlannedMinutes": 90,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 234,
+        "vocabTrulyMastered": 93,
+        "errorsLogged": 21,
+        "errorsResolved": 20,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 60,
+        "activeStudyDays": 59,
+        "peakDueBacklog": 31,
+        "daysThrottled": 27,
+        "avgPlannedMinutes": 90,
+        "maxPlannedMinutes": 90,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 401,
+        "vocabTrulyMastered": 283,
+        "errorsLogged": 46,
+        "errorsResolved": 45,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 90,
+        "activeStudyDays": 88,
+        "peakDueBacklog": 61,
+        "daysThrottled": 48,
+        "avgPlannedMinutes": 90,
+        "maxPlannedMinutes": 90,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 538,
+        "vocabTrulyMastered": 439,
+        "errorsLogged": 66,
+        "errorsResolved": 65,
+        "recoveryDaysAfterHiatus": 0
+      },
+      {
+        "horizonDays": 180,
+        "activeStudyDays": 176,
+        "peakDueBacklog": 61,
+        "daysThrottled": 119,
+        "avgPlannedMinutes": 90,
+        "maxPlannedMinutes": 90,
+        "dailyMinutesLimitExceeded": false,
+        "totalVocabStudied": 897,
+        "vocabTrulyMastered": 816,
+        "errorsLogged": 128,
+        "errorsResolved": 128,
+        "recoveryDaysAfterHiatus": 0
+      }
+    ],
+    "invariants": {
+      "workloadBounded": true,
+      "throttledWhenBacklogged": true,
+      "hiatusRecoveryClean": true
+    },
+    "disclaimerVi": "Mô phỏng phần mềm kiểm chứng logic lịch học FSRS, kiểm soát quá tải và phục hồi sau gián đoạn; kết quả mô phỏng không chứng minh hiệu quả học tập trên người thật."
+  }
+]

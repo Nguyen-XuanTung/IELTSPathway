@@ -1,0 +1,627 @@
+[
+  {
+    "id": "wt1-111",
+    "title": "Thời lượng ngủ trung bình theo nghề nghiệp",
+    "skill": "writing_task_1",
+    "topic": "sleep-hours-by-occupation",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng thì hiện tại đơn cho biểu đồ cột ngang tĩnh không gắn mốc thời gian quá khứ",
+      "So sánh thời lượng ngủ ngày làm việc và ngày nghỉ giữa năm nhóm nghề nghiệp",
+      "Chỉ ra nghề có thời lượng ngủ cao nhất, thấp nhất và khoảng cách chênh lệch lớn nhất"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Biểu đồ tĩnh không nêu năm cụ thể trong quá khứ mà phản ánh thói quen ngủ hiện tại theo nghề nghiệp, nên dùng thì hiện tại đơn (present simple) xuyên suốt bài.",
+    "promptEn": "The horizontal bar chart compares the average number of hours of sleep per night on workdays and days off across five occupations. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Average nightly sleep duration by occupation",
+      "orientation": "horizontal",
+      "stacked": false,
+      "xLabel": "Occupation",
+      "yLabel": "Average sleep duration",
+      "unit": "hours/night",
+      "categories": ["Teachers", "Office clerks", "Software engineers", "Retail staff", "Hospital nurses"],
+      "series": [
+        { "name": "Workdays", "values": [7.1, 6.8, 6.5, 6.3, 5.8] },
+        { "name": "Days off", "values": [8.3, 8.1, 7.9, 7.6, 7.4] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Cả năm nhóm nghề đều ngủ nhiều hơn đáng kể vào ngày nghỉ so với ngày làm việc.",
+      "Giáo viên có thời lượng ngủ dài nhất ở cả hai thời điểm (7.1 giờ ngày thường và 8.3 giờ ngày nghỉ), trong khi y tá bệnh viện ngủ ít nhất (5.8 giờ và 7.4 giờ).",
+      "Khoảng chênh lệch giữa ngày làm việc và ngày nghỉ lớn nhất thuộc về y tá bệnh viện (1.6 giờ)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: biểu đồ cột ngang đối chiếu số giờ ngủ trung bình mỗi đêm vào ngày đi làm và ngày nghỉ của năm nhóm nghề nghiệp.",
+      "overview": "Nêu hai điểm chính không kèm số liệu: mọi nhóm nghề đều ngủ bù vào ngày nghỉ, giáo viên ngủ nhiều nhất còn y tá ngủ ít nhất nhưng có mức chênh lệch lớn nhất giữa hai loại ngày.",
+      "body1": "Báo cáo số liệu của ba nhóm ngủ nhiều hơn: giáo viên (7.1 và 8.3 giờ), nhân viên văn phòng (6.8 và 8.1 giờ) và kỹ sư phần mềm (6.5 và 7.9 giờ).",
+      "body2": "Báo cáo và so sánh hai nhóm ngủ ít nhất là nhân viên bán lẻ (6.3 và 7.6 giờ) và y tá bệnh viện (5.8 và 7.4 giờ), nhấn mạnh khoảng cách 1.6 giờ của y tá."
+    },
+    "hints": [
+      "Không thấy năm quá khứ trên biểu đồ thì tuyệt đối dùng thì hiện tại đơn ('sleep', 'average', 'record').",
+      "Sắp xếp báo cáo theo thứ tự từ nhóm ngủ nhiều nhất đến ít nhất để người đọc dễ theo dõi.",
+      "Nhớ tính nhẩm độ chênh lệch ngày nghỉ so với ngày làm việc (ví dụ 7.4 - 5.8 = 1.6 hours) để tạo điểm nhấn so sánh."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi quen tay chia thì quá khứ đơn ('slept', 'was') dù biểu đồ hoàn toàn không ghi năm quá khứ.",
+      "Dùng sai dấu phẩy thập phân theo tiếng Việt ('7,1 hours') thay vì dấu chấm thập phân ('7.1 hours')."
+    ],
+    "modelBand75En": "The horizontal bar chart compares average nightly sleep duration on workdays and days off among workers in five occupations.\n\nOverall, employees across all five professions sleep noticeably longer on days off than on workdays. Teachers enjoy the most rest under both schedules, whereas hospital nurses sleep the fewest hours while exhibiting the widest gap between working days and rest days.\n\nTeachers top the chart, averaging 7.1 hours per night on workdays and 8.3 hours on days off. Office clerks follow closely behind, sleeping 6.8 hours during the working week and 8.1 hours when off duty. Software engineers rank third, logging 6.5 hours on workdays before increasing to 7.9 hours on days off.\n\nShorter sleep durations appear in shift-heavy roles. Retail staff average 6.3 hours on workdays and 7.6 hours on days off, a rise of 1.3 hours. Hospital nurses record the lowest figures overall at 5.8 hours on workdays and 7.4 hours on rest days, representing a 1.6-hour difference, the largest recovery margin of any group.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ giữ chuẩn thì hiện tại đơn từ đầu đến cuối và chọn cách sắp xếp giảm dần mạch lạc qua hai đoạn thân bài. Việc lồng thêm mức chênh lệch ('a rise of 1.3 hours', 'a 1.6-hour difference') biến danh sách số liệu thành phép so sánh giàu thông tin. Cụm từ 'recovery margin' và 'shift-heavy roles' diễn đạt tự nhiên, chính xác.",
+    "usefulExpressions": [
+      "average [number] hours per night",
+      "follow closely behind",
+      "exhibit the widest gap between",
+      "represent a [number]-hour difference",
+      "the largest recovery margin"
+    ]
+  },
+  {
+    "id": "wt1-112",
+    "title": "Phân bố hộ gia đình theo nhóm thu nhập qua các năm",
+    "skill": "writing_task_1",
+    "topic": "household-income-brackets",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả sự dịch chuyển cơ cấu 100% theo thời gian trên biểu đồ cột chồng dọc",
+      "Kết hợp ngôn ngữ xu hướng theo năm với ngôn ngữ tỷ trọng phần trăm",
+      "Nêu bật điểm đảo chiều giữa nhóm thu nhập cao và thu nhập thấp"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Chuỗi bốn mốc thời gian từ 2005 đến 2020 nằm hoàn toàn trong quá khứ, nên dùng thì quá khứ đơn (past simple) để tường thuật xu hướng.",
+    "promptEn": "The stacked bar chart shows the percentage distribution of households across three income brackets in a metropolitan area in 2005, 2010, 2015, and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Household distribution by income bracket (2005 to 2020)",
+      "orientation": "vertical",
+      "stacked": true,
+      "xLabel": "Year",
+      "yLabel": "Share of households",
+      "unit": "%",
+      "categories": ["2005", "2010", "2015", "2020"],
+      "series": [
+        { "name": "Low income", "values": [34, 31, 26, 22] },
+        { "name": "Middle income", "values": [48, 49, 47, 45] },
+        { "name": "High income", "values": [18, 20, 27, 33] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Nhóm thu nhập trung bình luôn chiếm tỷ trọng lớn nhất ở cả bốn mốc thời gian, dao động quanh mức 45% đến 49%.",
+      "Tỷ lệ hộ thu nhập cao tăng đều và mạnh nhất, gần gấp đôi từ 18% năm 2005 lên 33% năm 2020.",
+      "Tỷ lệ hộ thu nhập thấp giảm liên tục từ 34% xuống 22% và bị nhóm thu nhập cao vượt qua từ năm 2015."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng thể hiện cơ cấu phần trăm hộ gia đình theo ba mức thu nhập tại một khu đô thị qua bốn năm từ 2005 đến 2020.",
+      "overview": "Nhấn mạnh nhóm trung bình luôn dẫn đầu, đồng thời nêu xu hướng đối lập rõ rệt giữa nhóm thu nhập cao (tăng mạnh và vượt lên thứ hai) và nhóm thu nhập thấp (giảm dần).",
+      "body1": "Mô tả nhóm thu nhập trung bình (đạt đỉnh 49% năm 2010 rồi giảm nhẹ còn 45% năm 2020) và nhóm thu nhập cao (tăng từ 18% lên 33%).",
+      "body2": "Mô tả sự thu hẹp của nhóm thu nhập thấp (từ 34% xuống 22%) và nhấn mạnh mốc giao cắt năm 2015 khi nhóm thu nhập cao (27%) vượt nhóm thu nhập thấp (26%)."
+    },
+    "hints": [
+      "Với cột chồng theo năm, nên gom hai nhóm có diễn biến đối lập (thu nhập cao và thu nhập thấp) để so sánh trực tiếp điểm đổi ngôi ở năm 2015.",
+      "Đừng lặp lại '48%, 49%, 47%, 45%' kiểu liệt kê khô khan; hãy nêu điểm đỉnh 49% và điểm cuối 45% để câu văn gọn hơn.",
+      "Nhấn mạnh phép so sánh tương đối cho nhóm thu nhập cao ('nearly doubled from 18% to 33%')."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi viết 'the middle income increased to 49% and then decreased to 45%' thiếu danh từ sau tính từ ('the middle-income bracket/group').",
+      "Nhầm lẫn giữa 'percentage' và 'percentage points': từ 18% lên 33% là tăng 15 điểm phần trăm ('15 percentage points'), không phải tăng 15%."
+    ],
+    "modelBand75En": "The stacked bar chart illustrates the proportion of households in three income brackets within a metropolitan area across four selected years from 2005 to 2020.\n\nOverall, middle-income households remained the largest group throughout the period despite a slight contraction after 2010. Meanwhile, the high-income bracket expanded steadily to overtake the low-income segment, which declined continuously over the fifteen-year span.\n\nMiddle-income earners consistently represented nearly half of all households, edging up from 48% in 2005 to a peak of 49% in 2010 before easing gradually to 45% by 2020. By contrast, affluent households recorded substantial growth. Starting as the smallest tier at 18% in 2005 and rising modestly to 20% in 2010, the high-income share jumped to 27% in 2015 and reached 33% in 2020, nearly doubling over the period.\n\nConversely, the proportion of low-income households shrank steadily. Accounting for 34% in 2005 and 31% in 2010, this bracket fell to 26% in 2015, slipping marginally behind high-income households, and ended the period lowest at 22%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ xác định đúng ba ý cốt lõi: nhóm trung bình tương đối ổn định quanh 45-49%, nhóm thu nhập cao tăng gần gấp đôi và sự đổi ngôi rõ ràng vào năm 2015. Các từ thay thế cho 'income bracket' như 'segment', 'tier', 'affluent households' giúp tránh lặp từ hiệu quả.",
+    "usefulExpressions": [
+      "despite a slight contraction after",
+      "edge up to a peak of",
+      "ease gradually to",
+      "slip marginally behind",
+      "nearly double over the period"
+    ]
+  },
+  {
+    "id": "wt1-113",
+    "title": "Tỷ lệ tham quan bảo tàng theo nhóm tuổi",
+    "skill": "writing_task_1",
+    "topic": "museum-visits-by-age",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Phân biệt nhóm tăng và nhóm giảm khi so sánh hai năm trên biểu đồ cột đôi",
+      "Sử dụng chính xác đơn vị điểm phần trăm (percentage points) khi nêu mức tăng",
+      "Diễn đạt nhóm tuổi đa dạng bằng tiếng Anh học thuật"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Cả hai mốc khảo sát năm 2013 và 2023 đều đã kết thúc trong quá khứ, nên dùng thì quá khứ đơn (past simple) trong toàn bài.",
+    "promptEn": "The bar chart compares the percentage of residents in five age groups who visited a museum at least once during the year in 2013 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Museum attendance rate by age group (2013 vs 2023)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Age group",
+      "yLabel": "Attendance rate",
+      "unit": "%",
+      "categories": ["18-24", "25-34", "35-49", "50-64", "65+"],
+      "series": [
+        { "name": "2013", "values": [28, 36, 44, 49, 41] },
+        { "name": "2023", "values": [39, 47, 46, 52, 35] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Nhóm tuổi 50-64 có tỷ lệ đi bảo tàng cao nhất ở cả hai năm (49% năm 2013 và 52% năm 2023).",
+      "Bốn nhóm tuổi dưới 65 đều tăng tỷ lệ tham quan sau mười năm, trong đó hai nhóm trẻ nhất (18-24 và 25-34) tăng mạnh nhất (cùng tăng 11 điểm phần trăm).",
+      "Nhóm từ 65 tuổi trở lên là nhóm duy nhất giảm tỷ lệ tham quan, từ 41% xuống còn 35%."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại đề bài: biểu đồ cột đối chiếu tỷ lệ người dân thuộc năm nhóm tuổi đi bảo tàng ít nhất một lần trong hai năm 2013 và 2023.",
+      "overview": "Nêu xu hướng chung: tỷ lệ tham quan tăng ở bốn nhóm dưới 65 tuổi (mạnh nhất ở người trẻ) và chỉ giảm ở nhóm 65+; nhóm 50-64 luôn dẫn đầu.",
+      "body1": "Trình bày hai nhóm tuổi trẻ có mức tăng bứt phá (18-24 tăng từ 28% lên 39%; 25-34 tăng từ 36% lên 47%) và nhóm 35-49 tăng nhẹ (44% lên 46%).",
+      "body2": "Trình bày nhóm dẫn đầu 50-64 (49% lên 52%) và đối chiếu trực tiếp với xu hướng đi xuống của nhóm 65+ (41% xuống 35%, tụt xuống vị trí thấp nhất năm 2023)."
+    },
+    "hints": [
+      "Tìm ngay điểm ngoại lệ cho Overview: bốn nhóm đầu đều tăng, duy nhất nhóm 65+ đi xuống.",
+      "Chú ý sự hoán đổi vị trí cuối bảng: năm 2013 nhóm 18-24 thấp nhất (28%), nhưng đến năm 2023 nhóm 65+ lại thấp nhất (35%).",
+      "Thay đổi cách gọi nhóm tuổi để tránh lặp: 'young adults aged 18 to 24', 'the 25-34 bracket', 'over-65s', 'seniors'."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi viết 'the 18-24 age' hoặc 'people at 18-24 age'; đúng phải là 'people aged 18 to 24' hoặc 'the 18-24 age group'.",
+      "Nhầm lẫn khi nói mức tăng từ 28% lên 39%: phải viết 'rose by 11 percentage points', không viết 'rose by 11%'."
+    ],
+    "modelBand75En": "The bar chart compares the proportion of residents across five age brackets who visited a museum at least once during the year in 2013 and 2023.\n\nOverall, museum attendance rose across all four age groups under 65 over the decade, with young adults experiencing the sharpest gains, whereas people aged 65 and over were the only cohort to record a decline. Residents aged 50 to 64 consistently maintained the highest participation rate in both surveyed years.\n\nIn 2013, the 18-24 group posted the lowest attendance at 28%, while 36% of 25-to-34-year-olds visited a museum. By 2023, both younger cohorts had climbed by 11 percentage points, reaching 39% and 47% respectively. Attendance among middle-aged adults aged 35 to 49 rose far more modestly, edging up from 44% to 46%.\n\nThe 50-64 bracket led participation throughout, growing slightly from 49% in 2013 to 52% a decade later. Conversely, over-65s saw their visiting rate drop from 41% to 35%, leaving them as the least frequent museum-goers by 2023.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ cấu trúc mạch lạc theo chiều tăng dần của độ tuổi kết hợp nêu bật hai chi tiết đắt giá: hai nhóm trẻ cùng tăng 11 điểm phần trăm và nhóm 65+ từ vị trí giữa bảng (41%) tụt xuống thấp nhất (35%). Ngôn ngữ chỉ nhóm tuổi đa dạng ('younger cohorts', 'over-65s', '25-to-34-year-olds').",
+    "usefulExpressions": [
+      "experience the sharpest gains",
+      "climb by [number] percentage points",
+      "the only cohort to record a decline",
+      "edge up from ... to ...",
+      "the least frequent museum-goers"
+    ]
+  },
+  {
+    "id": "wt1-114",
+    "title": "Ngân sách chi tiêu cho thư viện công cộng qua ba mốc thời gian",
+    "skill": "writing_task_1",
+    "topic": "public-library-spending",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Kết hợp thì quá khứ đơn cho số liệu thực tế và cấu trúc dự báo cho tương lai",
+      "Xử lý biểu đồ cột chồng ngang có tổng ngân sách tăng dần qua các mốc thời gian",
+      "So sánh sự thay đổi tỷ trọng tương đối giữa sách in và tài nguyên số"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Biểu đồ kết hợp số liệu quá khứ (2010, 2020) và dự báo tương lai (2030): dùng quá khứ đơn cho giai đoạn 2010-2020 và cấu trúc dự đoán ('is projected to', 'is forecast to') cho năm 2030.",
+    "promptEn": "The horizontal stacked bar chart illustrates public library expenditure in a national network across three categories in 2010 and 2020, along with projections for 2030. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Public library spending by category (2010, 2020, and 2030 projected)",
+      "orientation": "horizontal",
+      "stacked": true,
+      "xLabel": "Year",
+      "yLabel": "Annual expenditure",
+      "unit": "USD million",
+      "categories": ["2010", "2020", "2030 (projected)"],
+      "series": [
+        { "name": "Print books", "values": [18, 12, 7] },
+        { "name": "Digital media", "values": [4, 15, 24] },
+        { "name": "Staff & facilities", "values": [22, 25, 27] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tổng ngân sách thư viện tăng từ 44 triệu USD năm 2010 lên 52 triệu năm 2020 và dự kiến đạt 58 triệu USD vào năm 2030.",
+      "Chi phí nhân sự và cơ sở vật chất luôn chiếm tỷ trọng lớn nhất ở cả ba mốc.",
+      "Chi tiêu cho tài nguyên số tăng vọt từ 4 triệu lên 15 triệu và dự báo đạt 24 triệu USD, trong khi chi cho sách in giảm liên tục từ 18 triệu xuống còn 7 triệu USD."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng ngang trình bày chi tiêu hàng năm của mạng lưới thư viện công cộng theo ba hạng mục vào năm 2010, 2020 và dự báo năm 2030 (đơn vị triệu USD).",
+      "overview": "Nêu xu hướng tăng của tổng chi tiêu, vị trí dẫn đầu ổn định của nhân sự và cơ sở vật chất, cùng sự dịch chuyển rõ rệt từ sách in sang tài nguyên số.",
+      "body1": "Báo cáo tổng ngân sách ở mỗi mốc (44, 52 và dự kiến 58 triệu USD) cùng chi phí nhân sự và cơ sở vật chất (22, 25 và 27 triệu USD).",
+      "body2": "Đối chiếu trực tiếp sự trái chiều giữa tài nguyên số (tăng từ 4 lên 15 triệu, dự kiến đạt 24 triệu USD) và sách in (giảm từ 18 xuống 12 triệu và dự báo còn 7 triệu USD)."
+    },
+    "hints": [
+      "Cộng tổng từng thanh cột trước khi viết (2010: 18+4+22=44; 2020: 12+15+25=52; 2030: 7+24+27=58) để bài phân tích có chiều sâu.",
+      "Khi chuyển sang số liệu 2030, luôn dùng cụm từ dự báo như 'is forecast to', 'is projected to', 'expected to reach' thay vì thì quá khứ.",
+      "Nhấn mạnh điểm đảo chiều năm 2020: lần đầu tiên tài nguyên số (15 triệu) vượt sách in (12 triệu)."
+    ],
+    "vietL1TrapsVi": [
+      "Quên chuyển thì khi sang mốc 2030 (viết 'in 2030 it rose to 24 million' thay vì 'is projected to reach 24 million').",
+      "Thêm 's' vào 'million' khi đứng sau số cụ thể ('24 millions dollars' là sai; phải viết '24 million dollars')."
+    ],
+    "modelBand75En": "The horizontal stacked bar chart breaks down annual public library spending across three budget areas in 2010 and 2020, with forecasts for 2030, measured in millions of US dollars.\n\nOverall, total expenditure grew between 2010 and 2020 and is projected to expand further by 2030. While staff and facilities consistently absorbed the largest allocation, funding priorities shifted markedly from print collections toward digital media.\n\nCombined spending rose from 44 million dollars in 2010 to 52 million dollars in 2020, and is forecast to reach 58 million dollars in 2030. Staff and facilities accounted for 22 million dollars in 2010 before climbing to 25 million in 2020, with a further rise to 27 million expected by 2030.\n\nDigital and print budgets moved in opposite directions. Digital media spending surged from 4 million dollars in 2010 to 15 million in 2020, overtaking print books, and is projected to reach 24 million by 2030. Conversely, print book funding dropped from 18 million to 12 million dollars and is anticipated to fall to 7 million.",
+    "explanationVi": "Bài viết đạt Band 7.5 vì kết hợp nhuần nhuyễn phép cộng tổng thanh cột chồng (44, 52, 58 triệu USD) với sự chuyển đổi thì chuẩn xác giữa quá khứ và dự báo tương lai. Việc làm nổi bật mốc chuyển giao năm 2020 (tài nguyên số vượt sách in) giúp đoạn thân bài thứ hai có trọng tâm rõ rệt.",
+    "usefulExpressions": [
+      "absorb the largest allocation",
+      "shift markedly from ... toward ...",
+      "move in opposite directions",
+      "is projected to climb to",
+      "is anticipated to fall to"
+    ]
+  },
+  {
+    "id": "wt1-115",
+    "title": "Việc làm năng lượng tái tạo theo phân ngành tại năm quốc gia",
+    "skill": "writing_task_1",
+    "topic": "renewable-energy-jobs",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Đọc và so sánh cả tổng quy mô việc làm lẫn cơ cấu từng phân ngành trên biểu đồ cột chồng ngang",
+      "Sử dụng chính xác đơn vị nghìn việc làm (thousand jobs) không thêm 's'",
+      "Nhận diện quốc gia ngoại lệ về phân ngành dẫn đầu"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Biểu đồ ghi nhận số lượng việc làm trong năm 2023 đã qua, nên dùng thì quá khứ đơn (past simple) xuyên suốt bài viết.",
+    "promptEn": "The horizontal stacked bar chart shows employment in three renewable energy subsectors across five countries in 2023, measured in thousands of jobs. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Renewable energy employment by subsector in five countries (2023)",
+      "orientation": "horizontal",
+      "stacked": true,
+      "xLabel": "Country",
+      "yLabel": "Employment",
+      "unit": "thousand jobs",
+      "categories": ["Brazil", "India", "USA", "Germany", "Japan"],
+      "series": [
+        { "name": "Solar power", "values": [260, 420, 340, 120, 210] },
+        { "name": "Wind power", "values": [110, 85, 195, 165, 35] },
+        { "name": "Bioenergy & hydro", "values": [530, 245, 145, 75, 55] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Brazil có tổng số việc làm năng lượng tái tạo cao nhất (900 nghìn việc làm), trong khi Nhật Bản thấp nhất (300 nghìn).",
+      "Điện mặt trời (solar power) là nguồn tạo việc làm lớn nhất tại Ấn Độ, Mỹ và Nhật Bản.",
+      "Brazil phụ thuộc áp đảo vào năng lượng sinh học và thủy điện (530 nghìn), còn Đức là nước duy nhất có điện gió dẫn đầu (165 nghìn)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng ngang thể hiện quy mô việc làm trong ba phân ngành năng lượng tái tạo tại năm quốc gia vào năm 2023 (tính theo nghìn việc làm).",
+      "overview": "Nêu thứ hạng tổng việc làm cao nhất (Brazil) và thấp nhất (Nhật Bản), đồng thời chỉ ra điện mặt trời dẫn đầu ở ba nước, riêng Brazil nghiêng về sinh học và thủy điện còn Đức dẫn đầu bằng điện gió.",
+      "body1": "Phân tích ba nước có tổng lực lượng lao động lớn nhất: Brazil (tổng 900 nghìn, trong đó sinh học và thủy điện chiếm 530 nghìn), Ấn Độ (750 nghìn, điện mặt trời 420 nghìn) và Mỹ (680 nghìn, điện mặt trời 340 nghìn).",
+      "body2": "Phân tích hai nước quy mô nhỏ hơn là Đức (360 nghìn, điện gió cao nhất ở mức 165 nghìn) và Nhật Bản (300 nghìn, điện mặt trời chiếm 210 nghìn trong khi điện gió chỉ 35 nghìn)."
+    },
+    "hints": [
+      "Cộng chính xác tổng từng nước (Brazil 900, India 750, USA 680, Germany 360, Japan 300) để nêu tổng quy mô trước khi bóc tách từng phân ngành.",
+      "Trong Overview, đừng bỏ qua điểm đặc biệt của Đức (nước duy nhất điện gió đứng đầu) và Brazil (sinh học & thủy điện chiếm hơn một nửa).",
+      "Nhóm 3 nước lớn (Brazil, India, USA) vào Body 1 và 2 nước nhỏ (Germany, Japan) vào Body 2 giúp bài viết cân đối."
+    ],
+    "vietL1TrapsVi": [
+      "Quên đơn vị 'thousand' khi trích số liệu từ trục, viết thành '260 jobs' thay vì '260 thousand jobs' (hoặc '260,000 jobs').",
+      "Lỗi viết 'Brazil was the highest jobs'; cần dùng đúng chủ ngữ và động từ như 'Brazil generated the largest renewable workforce'."
+    ],
+    "modelBand75En": "The horizontal stacked bar chart details renewable energy jobs across three subsectors in five countries in 2023, measured in thousands.\n\nOverall, Brazil sustained the largest workforce, whereas Japan recorded the smallest. Solar power led employment in India, the USA, and Japan, while bioenergy and hydro dominated in Brazil and wind led only in Germany.\n\nBrazil led with 900 thousand jobs, comprising 530 thousand in bioenergy and hydro alongside 260 thousand in solar and 110 thousand in wind. India ranked second at 750 thousand, over half from solar (420 thousand), followed by bioenergy and hydro (245 thousand) and wind (85 thousand). In the USA, employment totalled 680 thousand, led by 340 thousand solar roles versus 195 thousand in wind and 145 thousand in bioenergy and hydro.\n\nTotals were considerably smaller in Germany and Japan, at 360 thousand and 300 thousand respectively. Germany relied mainly on wind (165 thousand), ahead of solar (120 thousand) and bioenergy and hydro (75 thousand), whereas Japan concentrated 210 thousand jobs in solar against 55 thousand in bioenergy and hydro and 35 thousand in wind.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ xử lý trọn vẹn 15 con số thành phần cộng thêm 5 con số tổng một cách gọn ghẽ, dễ đọc. Overview bao quát cả thứ hạng tổng lẫn sự khác biệt về phân ngành chủ lực tại từng nước. Cấu trúc 'over half of which came from' và 'concentrated X jobs in' nâng cao chất lượng ngữ pháp.",
+    "usefulExpressions": [
+      "sustain the largest total workforce",
+      "was the primary employer in",
+      "over half of which came from",
+      "rely most heavily on",
+      "concentrate [number] jobs in"
+    ]
+  },
+  {
+    "id": "wt1-116",
+    "title": "Lượng cà phê tiêu thụ bình quân đầu người theo hình thức",
+    "skill": "writing_task_1",
+    "topic": "coffee-consumption-by-country",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng thì hiện tại đơn cho biểu đồ cột đôi tĩnh về mức tiêu thụ hàng năm",
+      "So sánh lượng tiêu thụ tại nhà và ngoài quán giữa năm quốc gia châu Âu và Bắc Mỹ",
+      "Lồng ghép phép cộng tổng để chỉ ra hai nước có tổng mức tiêu thụ ngang nhau"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Biểu đồ tĩnh không ghi mốc năm quá khứ, phản ánh mức tiêu thụ cà phê bình quân hàng năm hiện nay, do đó dùng thì hiện tại đơn (present simple).",
+    "promptEn": "The bar chart compares average annual coffee consumption per person at home and out of home in five countries, measured in kilograms. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Annual per capita coffee consumption by setting (kg)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Country",
+      "yLabel": "Consumption per person",
+      "unit": "kg per person",
+      "categories": ["Finland", "Norway", "Netherlands", "Germany", "Canada"],
+      "series": [
+        { "name": "At home", "values": [8.4, 7.1, 5.2, 4.3, 3.6] },
+        { "name": "Out of home", "values": [3.6, 2.8, 3.1, 2.2, 2.9] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Phần Lan tiêu thụ nhiều cà phê nhất trên đầu người (tổng 12.0 kg/năm), theo sau là Na Uy (9.9 kg).",
+      "Ở cả năm quốc gia, lượng cà phê uống tại nhà đều cao hơn lượng uống bên ngoài (quán cà phê, văn phòng).",
+      "Đức và Canada có tổng lượng tiêu thụ ngang nhau (6.5 kg), nhưng người Canada uống ngoài quán nhiều hơn người Đức."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột so sánh lượng cà phê tiêu thụ trung bình mỗi người một năm tại nhà và bên ngoài ở năm quốc gia (đơn vị kilôgam).",
+      "overview": "Nêu hai ý nổi bật: uống cà phê tại nhà luôn phổ biến hơn uống ngoài quán ở mọi nước, và các nước Bắc Âu (Phần Lan, Na Uy) dẫn đầu về tổng mức tiêu thụ.",
+      "body1": "Báo cáo ba quốc gia đứng đầu: Phần Lan (8.4 kg tại nhà và 3.6 kg bên ngoài, tổng 12.0 kg), Na Uy (7.1 kg và 2.8 kg) và Hà Lan (5.2 kg và 3.1 kg).",
+      "body2": "So sánh Đức và Canada: cả hai cùng đạt tổng 6.5 kg mỗi người, nhưng Đức uống tại nhà nhiều hơn (4.3 kg so với 3.6 kg của Canada) trong khi Canada uống ngoài quán cao hơn (2.9 kg so với 2.2 kg)."
+    },
+    "hints": [
+      "Cẩn thận với phép cộng tổng của Đức (4.3 + 2.2 = 6.5) và Canada (3.6 + 2.9 = 6.5): phát hiện hai nước bằng nhau về tổng nhưng ngược về tỷ lệ tại nhà/ngoài quán giúp bài viết nổi bật hẳn.",
+      "Giữ thì hiện tại đơn ('consume', 'drink', 'total') vì biểu đồ không ghi năm cụ thể.",
+      "Dùng luân phiên đơn vị 'kilograms per person' và 'kg' để câu văn tự nhiên."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi viết 'Finland drinks the most coffee' (nhân hóa tên quốc gia với động từ 'drink'); nên viết 'Finns drink...' hoặc 'Finland records the highest coffee consumption'.",
+      "Quên giữ nguyên dạng số nhiều hoặc không chia động từ ngôi thứ ba số ít ('consume' vs 'consumes') khi viết ở thì hiện tại đơn."
+    ],
+    "modelBand75En": "The bar chart compares average annual per capita coffee consumption at home and out of home across five nations, measured in kilograms.\n\nOverall, home consumption exceeds out-of-home drinking in all five countries. Finland leads total intake by a clear margin, followed by Norway, while Germany and Canada record the lowest combined figures.\n\nFinland tops both categories, with residents consuming 8.4 kilograms of coffee per person at home and 3.6 kilograms outside, totalling 12.0 kilograms annually. Norway ranks second overall at 9.9 kilograms per capita, split between 7.1 kilograms at home and 2.8 kilograms out of home. The Netherlands takes third place in combined consumption at 8.3 kilograms, comprising 5.2 kilograms at home and 3.1 kilograms in external venues.\n\nGermany and Canada share an identical combined total of 6.5 kilograms per person, yet their habits diverge slightly. Germans consume more coffee at home than Canadians (4.3 versus 3.6 kilograms), whereas out-of-home intake is higher in Canada at 2.9 kilograms compared with Germany's 2.2 kilograms.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 với lối viết chặt chẽ ở thì hiện tại đơn. Việc tính tổng 12.0 kg, 9.9 kg, 8.3 kg và đặc biệt là phát hiện Đức và Canada cùng đạt 6.5 kg cho thấy khả năng phân tích dữ liệu tốt. Các động từ như 'exceeds', 'totalling', 'split between', 'diverge slightly' rất phù hợp với văn phong Task 1.",
+    "usefulExpressions": [
+      "lead total intake by a clear margin",
+      "split between ... and ...",
+      "share an identical combined total of",
+      "average annual per capita consumption",
+      "habits diverge slightly"
+    ]
+  },
+  {
+    "id": "wt1-117",
+    "title": "Cơ cấu nguồn tài trợ đại học tại bốn quốc gia",
+    "skill": "writing_task_1",
+    "topic": "university-funding-sources",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Phân tích biểu đồ cột chồng 100% tĩnh bằng thì hiện tại đơn và ngôn ngữ tỷ trọng",
+      "Tránh tuyệt đối từ ngữ diễn tả xu hướng theo thời gian trên biểu đồ so sánh vùng lãnh thổ",
+      "So sánh sự tương phản giữa mô hình tài trợ công (Đức) và mô hình học phí (Anh, Mỹ, Nhật)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Biểu đồ tĩnh mô tả cơ cấu nguồn vốn hiện hành tại bốn quốc gia mà không gắn năm quá khứ, nên dùng thì hiện tại đơn (present simple) xuyên suốt bài.",
+    "promptEn": "The stacked bar chart shows the percentage breakdown of university funding by source across four countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Sources of university funding in four countries (%)",
+      "orientation": "vertical",
+      "stacked": true,
+      "xLabel": "Country",
+      "yLabel": "Share of total funding",
+      "unit": "%",
+      "categories": ["Germany", "UK", "USA", "Japan"],
+      "series": [
+        { "name": "Government grants", "values": [78, 29, 34, 42] },
+        { "name": "Tuition fees", "values": [6, 52, 43, 46] },
+        { "name": "Private research & donations", "values": [16, 19, 23, 12] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đức có mô hình tài trợ khác biệt hoàn toàn khi ngân sách nhà nước chiếm tới 78%, còn học phí chỉ chiếm 6%.",
+      "Ngược lại, học phí là nguồn thu lớn nhất tại Anh (52%), Nhật Bản (46%) và Mỹ (43%).",
+      "Tài trợ nghiên cứu tư nhân và quyên góp luôn chiếm tỷ trọng nhỏ nhất ở cả bốn nước, cao nhất tại Mỹ (23%) và thấp nhất tại Nhật Bản (12%)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng thể hiện tỷ lệ đóng góp từ ba nguồn tài chính vào ngân sách đại học ở Đức, Anh, Mỹ và Nhật Bản.",
+      "overview": "Nhấn mạnh sự đối lập giữa Đức (phụ thuộc chủ yếu vào trợ cấp chính phủ) và ba nước còn lại (học phí chiếm phần lớn nhất); đồng thời chỉ ra nguồn tư nhân và quyên góp luôn nhỏ nhất ở mọi nước.",
+      "body1": "Phân tích trường hợp nổi bật của Đức (78% trợ cấp công, 16% nghiên cứu tư nhân và quyên góp, chỉ 6% học phí) và đối chiếu nhanh với Anh (52% học phí, 29% trợ cấp nhà nước, 19% nguồn tư nhân).",
+      "body2": "Phân tích Mỹ và Nhật Bản: học phí vẫn dẫn đầu (43% và 46%), trợ cấp chính phủ đứng thứ hai (34% và 42%), và nhấn mạnh Mỹ có tỷ trọng nguồn tư nhân cao nhất (23%) so với Nhật Bản thấp nhất (12%)."
+    },
+    "hints": [
+      "Đừng viết 'tuition fees dropped to 6% in Germany' vì đây không phải biểu đồ theo thời gian; hãy viết 'tuition fees account for only 6% in Germany'.",
+      "Đưa sự tương phản rõ nhất (Đức 78% ngân sách công đối lập với Anh 52% học phí) lên Body 1 để tạo ấn tượng mạnh.",
+      "Kiểm tra tổng mỗi cột bằng 100% và không lặp lại từ 'funding' quá ba lần trong một đoạn bằng cách thay bằng 'revenue', 'income', 'budget', 'financial support'."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng động từ xu hướng ('increase', 'fall', 'rise') khi chuyển từ nước này sang nước khác trên trục hoành không phải thời gian.",
+      "Lỗi sai giới từ với 'account for' hoặc 'rely on' (viết nhầm 'account 78%' hoặc 'rely in government grants')."
+    ],
+    "modelBand75En": "The stacked bar chart presents the percentage breakdown of university revenue across three funding streams in Germany, the UK, the USA, and Japan.\n\nOverall, Germany relies overwhelmingly on public subsidies, whereas tuition fees constitute the single largest income stream in the UK, Japan, and the USA. Private research and donations form the smallest share in every nation.\n\nGermany exhibits the most state-backed profile, with government grants supplying 78% of university budgets. Private research and donations contribute a further 16%, leaving tuition fees at a minimal 6%. By contrast, the UK draws over half of its higher education funding from student fees at 52%, while public grants cover just 29% and private sources make up the remaining 19%.\n\nTuition charges also lead in Japan and the USA, though less prominently, accounting for 46% and 43% respectively. Government support ranks second in both nations, representing 42% in Japan compared with 34% in the USA. Notably, American universities secure the highest proportion from private research and donations at 23%, nearly double Japan's 12%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ tránh hoàn toàn lỗi dùng ngôn ngữ xu hướng trên biểu đồ tĩnh, giữ vững thì hiện tại đơn và đối chiếu sắc nét mô hình công lập của Đức với mô hình dựa vào học phí ở Anh, Mỹ, Nhật. Chi tiết so sánh tỷ lệ nguồn tư nhân ở Mỹ (23%) gần gấp đôi Nhật Bản (12%) tạo cái kết rất giàu giá trị thông tin.",
+    "usefulExpressions": [
+      "rely overwhelmingly on public subsidies",
+      "constitute the single largest income stream",
+      "draw over half of its funding from",
+      "account for [X%] respectively",
+      "secure the highest proportion from"
+    ]
+  },
+  {
+    "id": "wt1-118",
+    "title": "Phân bố thời gian đi làm một chiều tại bốn đô thị",
+    "skill": "writing_task_1",
+    "topic": "commute-durations",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Miêu tả biểu đồ cột chồng ngang 100% về phân bố thời gian di chuyển",
+      "Sắp xếp bốn thành phố theo chiều tăng dần thời gian đi làm để so sánh mạch lạc",
+      "Sử dụng chính xác cấu trúc tính từ ghép chỉ thời lượng (30-to-60-minute commute)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dữ liệu phản ánh khảo sát giao thông đô thị thực hiện năm 2024 đã qua, nên dùng thì quá khứ đơn (past simple) cho toàn bài.",
+    "promptEn": "The horizontal stacked bar chart illustrates the percentage of commuters by one-way travel duration across four cities in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "One-way commute duration across four cities (2024)",
+      "orientation": "horizontal",
+      "stacked": true,
+      "xLabel": "City",
+      "yLabel": "Share of commuters",
+      "unit": "%",
+      "categories": ["Amsterdam", "Melbourne", "Toronto", "Jakarta"],
+      "series": [
+        { "name": "Under 30 mins", "values": [56, 38, 29, 18] },
+        { "name": "30 to 60 mins", "values": [34, 44, 46, 41] },
+        { "name": "Over 60 mins", "values": [10, 18, 25, 41] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Amsterdam có thời gian đi làm ngắn nhất khi hơn một nửa số người (56%) chỉ mất dưới 30 phút và chỉ 10% đi quá 60 phút.",
+      "Jakarta có tỷ lệ đi làm dài nhất: 41% người lao động mất trên 60 phút mỗi lượt và chỉ 18% đi dưới 30 phút.",
+      "Nhóm thời gian trung bình (30 đến 60 phút) chiếm tỷ trọng lớn nhất tại Melbourne (44%) và Toronto (46%)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng ngang cho thấy tỷ lệ người đi làm theo ba khung thời gian di chuyển một chiều tại bốn thành phố vào năm 2024.",
+      "overview": "Chỉ ra sự đối lập giữa hai đầu bảng: Amsterdam có hành trình ngắn nhất (đa số dưới 30 phút), Jakarta có hành trình dài nhất, còn Melbourne và Toronto tập trung ở mức trung bình 30 đến 60 phút.",
+      "body1": "Báo cáo Amsterdam (56% dưới 30 phút, 34% từ 30-60 phút, 10% trên 60 phút) và đối chiếu với Jakarta ở cực đối diện (chỉ 18% dưới 30 phút, trong khi hai khung còn lại cùng ở mức 41%).",
+      "body2": "Báo cáo hai thành phố ở giữa là Melbourne (38% dưới 30 phút, 44% từ 30-60 phút, 18% trên 60 phút) và Toronto (29%, 46% và 25%)."
+    },
+    "hints": [
+      "Chú ý chi tiết đặc biệt ở Jakarta: cả nhóm 30-60 phút lẫn nhóm trên 60 phút đều chiếm bằng nhau (41%).",
+      "Nên ghép hai cực đối lập (Amsterdam và Jakarta) vào một đoạn hoặc đi theo thang thời gian từ ngắn đến dài để tạo mạch so sánh tự nhiên.",
+      "Đa dạng cách diễn đạt ba khung giờ: 'under half an hour', 'between 30 and 60 minutes', 'exceeding an hour'."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi thêm 's' vào danh từ trong cụm tính từ ghép trước danh từ ('a 30-minutes commute' là sai; đúng phải là 'a 30-minute commute').",
+      "Nhầm lẫn giữa 'commute' (hành trình đi làm) và 'commuters' (người đi làm) khi chọn chủ ngữ cho tỷ lệ phần trăm."
+    ],
+    "modelBand75En": "The horizontal stacked bar chart compares the proportion of workers in four cities according to their one-way commuting duration in 2024.\n\nOverall, Amsterdam recorded the shortest daily journeys, with most commuters travelling under half an hour, whereas Jakarta had the highest share of long-distance commutes exceeding an hour. In Melbourne and Toronto, journeys lasting 30 to 60 minutes formed the largest category.\n\nAmsterdam stood apart for its brief travel times, as 56% of workers reached their workplace in under 30 minutes and 34% spent 30 to 60 minutes, leaving just 10% commuting for over an hour. Jakarta displayed the reverse pattern: only 18% completed their trip within 30 minutes, while the 30-to-60-minute and over-60-minute brackets accounted for an identical 41% each.\n\nCommute profiles in Melbourne and Toronto fell between these extremes. Medium-length trips of 30 to 60 minutes led in both cities at 44% in Melbourne and 46% in Toronto. Short commutes under 30 minutes comprised 38% in Melbourne compared with 29% in Toronto, whereas journeys surpassing 60 minutes represented 18% and 25% respectively.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ ghép cặp đối lập Amsterdam và Jakarta vào Body 1, giúp người đọc thấy ngay sự tương phản cực độ trước khi chuyển sang hai thành phố trung bình là Melbourne và Toronto. Cách xử lý 'an identical 41% each' ở Jakarta ngắn gọn và chính xác tuyệt đối.",
+    "usefulExpressions": [
+      "stand apart for its brief travel times",
+      "display the reverse pattern",
+      "account for an identical [X%] each",
+      "fall between these extremes",
+      "journeys surpassing 60 minutes"
+    ]
+  },
+  {
+    "id": "wt1-119",
+    "title": "Tỷ lệ tham gia năm môn thể thao theo giới tính",
+    "skill": "writing_task_1",
+    "topic": "sports-participation-gender",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh sự chênh lệch giới tính ở năm môn thể thao trên biểu đồ cột ngang đôi",
+      "Chia nhóm các môn cân bằng giới tính và các môn thiên lệch về một giới",
+      "Dùng đúng thì hiện tại đơn cho dữ liệu khảo sát tổng quát không gắn năm"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Biểu đồ không nêu mốc năm quá khứ cụ thể, trình bày mức độ tham gia thể thao phổ biến hiện nay của nam và nữ, nên dùng thì hiện tại đơn (present simple).",
+    "promptEn": "The horizontal bar chart compares the percentage of men and women participating regularly in five sports. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Regular participation in five sports by gender (%)",
+      "orientation": "horizontal",
+      "stacked": false,
+      "xLabel": "Sport",
+      "yLabel": "Participation rate",
+      "unit": "%",
+      "categories": ["Swimming", "Running", "Cycling", "Football", "Yoga & pilates"],
+      "series": [
+        { "name": "Men", "values": [28, 31, 26, 34, 9] },
+        { "name": "Women", "values": [33, 27, 15, 8, 29] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Bóng đá là môn phổ biến nhất ở nam giới (34%) nhưng ít phổ biến nhất ở nữ giới (8%), tạo ra chênh lệch giới tính lớn nhất.",
+      "Ngược lại, yoga và pilates thu hút tỷ lệ nữ cao (29%) nhưng thấp nhất ở nam (9%).",
+      "Bơi lội (33% nữ, 28% nam) và chạy bộ (31% nam, 27% nữ) có sự tham gia tương đối cân bằng và phổ biến rộng rãi ở cả hai giới."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột ngang đối chiếu tỷ lệ nam và nữ tham gia thường xuyên năm môn thể thao khác nhau.",
+      "overview": "Nêu sự phân hóa rõ rệt: bóng đá và đạp xe nghiêng mạnh về nam, yoga và pilates nghiêng mạnh về nữ, trong khi bơi lội và chạy bộ được cả hai giới ưa chuộng khá đồng đều.",
+      "body1": "Mô tả hai môn thể thao cân bằng và có tỷ lệ cao chung là bơi lội (nữ dẫn đầu 33% so với 28% ở nam) và chạy bộ (nam 31%, nữ 27%), kèm đạp xe (nam 26%, nữ 15%).",
+      "body2": "Đối chiếu hai môn có độ lệch giới tính lớn nhất: bóng đá (34% nam so với chỉ 8% nữ) và yoga & pilates (29% nữ so với chỉ 9% nam)."
+    },
+    "hints": [
+      "Chia theo mức độ chênh lệch giới tính (Body 1: nhóm phổ biến cả hai giới/lệch vừa; Body 2: hai môn lệch cực mạnh) sẽ hay hơn nhiều so với liệt kê từ trên xuống dưới.",
+      "Chỉ rõ môn đứng đầu mỗi giới: 'football' ở nam (34%) và 'swimming' ở nữ (33%).",
+      "Chú ý dùng 'men/women' hoặc 'male/female participants' tự nhiên, không biến tính từ 'male' thành danh từ đếm nhiều kiểu 'the males'."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi viết 'the males' và 'the females' nghe giống văn phong sinh học/động vật; trong IELTS Task 1 về người nên viết 'men', 'women', hoặc 'male/female respondents'.",
+      "Dùng sai giới từ sau 'participate': phải là 'participate in', không viết 'participate on' hay 'join in' thiếu tự nhiên."
+    ],
+    "modelBand75En": "The horizontal bar chart compares the proportion of men and women who regularly take part in five sporting activities.\n\nOverall, football and yoga and pilates exhibit the sharpest gender divides, with football attracting mostly men and yoga and pilates favoured predominantly by women. By contrast, swimming and running enjoy broad appeal across both sexes.\n\nAmong the widely shared activities, swimming is the most popular sport for women at 33% and draws 28% of men. Running displays a slight reversal, engaging 31% of male participants compared with 27% of women. Cycling also attracts both genders, though men participate at a noticeably higher rate (26%) than women (15%).\n\nGender preferences diverge dramatically in the remaining two categories. Football ranks as the leading sport among men at 34%, more than four times the female participation rate of 8%, making it the least popular choice for women. Conversely, yoga and pilates appeals to 29% of women, second only to swimming, whereas merely 9% of men take part, placing it lowest among male participants.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ nhóm hai môn đối lập mạnh (football và yoga & pilates) vào cùng một đoạn để làm nổi bật phép so sánh gấp hơn bốn lần ('more than four times the female participation rate') và sự đối xứng giữa vị trí cao nhất và thấp nhất ở từng giới. Thì hiện tại đơn được dùng nhất quán và chuẩn xác.",
+    "usefulExpressions": [
+      "exhibit the sharpest gender divides",
+      "enjoy broad appeal across both sexes",
+      "display a slight reversal",
+      "more than four times the rate of",
+      "place it lowest among"
+    ]
+  },
+  {
+    "id": "wt1-120",
+    "title": "Lượng thực phẩm lãng phí theo từng công đoạn bán lẻ",
+    "skill": "writing_task_1",
+    "topic": "food-waste-retail-stage",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh sự thay đổi khối lượng lãng phí thực phẩm giữa năm 2015 và 2024 trên biểu đồ cột đôi",
+      "Nhận diện công đoạn duy nhất đi ngược xu hướng giảm chung của chuỗi bán lẻ",
+      "Sử dụng chính xác đơn vị nghìn tấn (thousand tonnes) và cấu trúc chỉ sự hoán đổi thứ hạng"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Hai mốc thời gian 2015 và 2024 đều đã qua trong quá khứ, nên sử dụng thì quá khứ đơn (past simple) xuyên suốt bài viết.",
+    "promptEn": "The bar chart compares the volume of food wasted across four stages of the retail supply chain in a country in 2015 and 2024, measured in thousand tonnes. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Retail food waste by supply stage (2015 vs 2024)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Retail stage",
+      "yLabel": "Food waste volume",
+      "unit": "thousand tonnes",
+      "categories": ["Wholesale storage", "Transport & handling", "Supermarket display", "Bakery & deli"],
+      "series": [
+        { "name": "2015", "values": [145, 92, 210, 118] },
+        { "name": "2024", "values": [110, 74, 165, 134] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quầy trưng bày siêu thị (supermarket display) là khâu lãng phí thực phẩm nhiều nhất ở cả hai năm, dù đã giảm từ 210 xuống 165 nghìn tấn.",
+      "Ba trong bốn công đoạn (lưu kho bán buôn, vận chuyển và trưng bày siêu thị) đều giảm đáng kể lượng lãng phí.",
+      "Riêng quầy bánh và đồ nguội (bakery & deli) đi ngược xu hướng khi tăng từ 118 lên 134 nghìn tấn, vượt qua khâu lưu kho bán buôn để đứng thứ hai năm 2024."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột so sánh khối lượng thực phẩm bị lãng phí qua bốn công đoạn của chuỗi cung ứng bán lẻ tại một quốc gia vào năm 2015 và 2024 (đơn vị nghìn tấn).",
+      "overview": "Nêu xu hướng giảm ở ba công đoạn đầu (trong đó trưng bày siêu thị luôn đứng đầu về lượng thải bỏ) và điểm ngoại lệ tăng ở quầy bánh và đồ nguội.",
+      "body1": "Báo cáo hai công đoạn dẫn đầu và biến động đáng chú ý nhất: trưng bày siêu thị (giảm từ 210 xuống 165 nghìn tấn) và đối chiếu quầy bánh/đồ nguội (tăng từ 118 lên 134 nghìn tấn, vượt lên vị trí thứ hai).",
+      "body2": "Báo cáo hai công đoạn còn lại đều giảm: lưu kho bán buôn (giảm từ 145 xuống 110 nghìn tấn, tụt từ thứ hai xuống thứ ba) và vận chuyển bốc dỡ (luôn thấp nhất, giảm từ 92 xuống 74 nghìn tấn)."
+    },
+    "hints": [
+      "Nhìn kỹ sự đổi ngôi ở vị trí thứ hai: năm 2015 lưu kho bán buôn (145) đứng trên quầy bánh & đồ nguội (118), nhưng đến 2024 quầy bánh (134) vượt lưu kho (110).",
+      "Tránh thêm 's' vào 'food' hoặc 'waste' khi nói đến khối lượng thực phẩm bỏ đi.",
+      "Nhấn mạnh cả đơn vị 'thousand tonnes' ngay câu đầu thân bài để không bị trừ điểm thiếu đơn vị."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi đếm sai danh từ không đếm được: viết 'food wastes' hoặc 'foods wasted' thay vì 'food waste' hoặc 'wasted food'.",
+      "Thêm 's' vào 'thousand' trước danh từ ('165 thousands tonnes' là sai; đúng là '165 thousand tonnes')."
+    ],
+    "modelBand75En": "The bar chart compares the quantity of food wasted at four stages of a country's retail supply chain in 2015 and 2024, measured in thousand tonnes.\n\nOverall, waste volumes fell noticeably in three of the four stages over the nine-year period, though supermarket display remained the largest source of food loss in both years. Bakery and deli counters bucked this downward trend, rising to become the second largest contributor by 2024.\n\nSupermarket display accounted for the greatest volume of discarded food, despite dropping by 45 thousand tonnes from 210 thousand in 2015 to 165 thousand in 2024. Wholesale storage also achieved a substantial reduction, falling from 145 thousand to 110 thousand tonnes. Transport and handling consistently generated the least waste, declining from 92 thousand to 74 thousand tonnes.\n\nIn sharp contrast, bakery and deli waste rose from 118 thousand tonnes in 2015 to 134 thousand in 2024. Because wholesale storage fell over the same period, bakery and deli counters overtook it to claim second place.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ tách ba công đoạn giảm vào Body 1 và dành riêng Body 2 cho công đoạn ngoại lệ tăng (bakery & deli), làm nổi bật ngay sự đổi ngôi ở vị trí thứ hai. Cách trích số liệu kèm phép tính mức giảm ('dropping by 45 thousand tonnes') và dùng từ vựng chủ đề chuẩn xác ('discarded food', 'bucked this downward trend') rất thuyết phục.",
+    "usefulExpressions": [
+      "buck this downward trend",
+      "the largest source of food loss",
+      "achieve a substantial reduction",
+      "consistently generate the least waste",
+      "overtake [stage] to claim second place"
+    ]
+  }
+]

@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "vsp-051",
+    "title": "Asking for train platform directions / Hỏi đường ra sân ga tàu",
+    "theme": "dialogue",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Traveler with suitcase", "role": "person", "x": 24, "y": 60 },
+      { "label": "Station attendant", "role": "person", "x": 58, "y": 58 },
+      { "label": "Departure board", "role": "sign", "x": 45, "y": 18 },
+      { "label": "Platform tunnel entrance", "role": "setting", "x": 82, "y": 46 }
+    ],
+    "altText": "A traveler holding a rolling suitcase asks a station attendant for directions beneath an electronic departure board near a platform entrance.",
+    "situationVi": "Bạn đang đứng ở sảnh ga tàu đông người và sắp trễ chuyến vì chưa thấy cổng lên tàu. Hãy nhìn vào nhân viên nhà ga và bảng điện tử để tập mở lời hỏi đường thật lịch sự, ngắn gọn. Mẹo nhỏ cho band 5.5 là dùng câu hỏi gián tiếp nhẹ nhàng như Excuse me, could you tell me... rồi nhắc lại số sân ga để chắc chắn mình nghe đúng.",
+    "guidedQuestionsEn": [
+      "How would you politely get the station attendant's attention?",
+      "What key details on your ticket do you need to mention?",
+      "How can you confirm the platform number before walking away?"
+    ],
+    "usefulPhrases": [
+      "Excuse me, could you tell me where Platform 4 is?",
+      "My train leaves in ten minutes.",
+      "Just to double-check, is it down the stairs on the left?"
+    ],
+    "recoveryPhrasesEn": [
+      "Sorry, let me say that more clearly.",
+      "Wait, I mean the express train to Oxford, not the local one."
+    ],
+    "modelResponseEn": "Excuse me, sorry to bother you, could you point me toward Platform 4? My train leaves in about ten minutes and I cannot see it on the main board. Oh, through that tunnel on the left and up the escalator? Got it. Just to double-check, is this the fast train to Oxford? Thank you so much for your help, I really appreciate it.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-052",
+    "title": "Ordering coffee with dietary preferences / Gọi cà phê theo yêu cầu riêng",
+    "theme": "dialogue",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Customer at counter", "role": "person", "x": 28, "y": 62 },
+      { "label": "Barista taking order", "role": "person", "x": 66, "y": 56 },
+      { "label": "Menu chalkboard", "role": "sign", "x": 72, "y": 20 },
+      { "label": "Espresso machine", "role": "object", "x": 50, "y": 48 }
+    ],
+    "altText": "A customer stands at a cafe counter ordering a drink from a barista in front of an espresso machine and a menu chalkboard.",
+    "situationVi": "Bạn bước vào quán cà phê buổi sáng để gọi đồ uống mang đi, nhưng bạn không uống được sữa bò và muốn giảm đường. Thay vì chỉ nói tên món, hãy tập ghép thêm yêu cầu phụ bằng những từ quen thuộc như oat milk và less ice. Cách nói rõ từng ý một sẽ giúp bạn nghe tự nhiên và tránh bị ngập ngừng giữa câu.",
+    "guidedQuestionsEn": [
+      "How do you greet the barista and state your drink size?",
+      "How do you ask to swap regular milk for a plant-based option?",
+      "What would you say if the barista asks whether you are staying in?"
+    ],
+    "usefulPhrases": [
+      "Can I get a medium iced latte, please?",
+      "Could you make that with oat milk instead?",
+      "To go, please, and just a little bit of sugar."
+    ],
+    "recoveryPhrasesEn": [
+      "Actually, sorry, can I change that to a hot one?",
+      "What I meant was half sweet, please."
+    ],
+    "modelResponseEn": "Hi there! Could I please get a medium iced latte to go? Oh, and I am lactose intolerant, so could you swap the regular milk for oat milk? Actually, sorry, could you also make it half sweet with less ice? Let me check if I have my reusable cup, yes, here it is. Thanks a lot, I will wait by the pickup corner.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-053",
+    "title": "Returning a faulty item at a shop / Đổi trả món đồ bị lỗi tại cửa hàng",
+    "theme": "dialogue",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Customer holding box", "role": "person", "x": 25, "y": 60 },
+      { "label": "Store clerk", "role": "person", "x": 70, "y": 58 },
+      { "label": "Paper receipt", "role": "object", "x": 47, "y": 68 },
+      { "label": "Customer service desk", "role": "setting", "x": 55, "y": 40 }
+    ],
+    "altText": "A customer places a boxed kettle and a paper receipt on a store service desk while speaking to a clerk.",
+    "situationVi": "Bạn mới mua một chiếc ấm siêu tốc hôm qua nhưng về nhà cắm điện thì máy không hoạt động. Khi mang ra quầy dịch vụ khách hàng để đổi, điều quan trọng là bạn trình bày vấn đề bình tĩnh và nêu rõ mình muốn đổi cái mới hay hoàn tiền. Hãy dùng thì quá khứ đơn để kể lại lúc mua và hiện tại đơn để nói lỗi đang gặp.",
+    "guidedQuestionsEn": [
+      "When did you buy the item and what went wrong?",
+      "What proof of purchase are you showing the clerk?",
+      "Would you prefer an exchange or a full refund?"
+    ],
+    "usefulPhrases": [
+      "I bought this kettle here yesterday, but it does not turn on.",
+      "I still have the original receipt right here.",
+      "Would it be possible to exchange it for a working one?"
+    ],
+    "recoveryPhrasesEn": [
+      "Hold on, let me explain what happened when I plugged it in.",
+      "I mean the power light flickered once and then stopped."
+    ],
+    "modelResponseEn": "Hello, I bought this electric kettle here yesterday afternoon, and unfortunately it does not work at all. Hold on, let me explain what happened when I plugged it in at home: the indicator light flickered once and then stayed completely off. I still have the original receipt and box with me. Could I exchange it for a new one, or get a refund if you are out of stock?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-054",
+    "title": "Booking a dental appointment at reception / Đặt lịch khám răng tại quầy lễ tân",
+    "theme": "dialogue",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Patient speaking", "role": "person", "x": 30, "y": 64 },
+      { "label": "Clinic receptionist", "role": "person", "x": 68, "y": 56 },
+      { "label": "Appointment calendar", "role": "object", "x": 58, "y": 66 },
+      { "label": "Dental clinic lobby", "role": "setting", "x": 50, "y": 24 }
+    ],
+    "altText": "A patient speaks with a dental clinic receptionist who is checking an appointment calendar at the front desk.",
+    "situationVi": "Bạn bị ê răng nhẹ từ cuối tuần và muốn đặt lịch khám vào buổi chiều sau giờ học. Hãy nhìn cô lễ tân và lịch hẹn trên màn hình để tập cách nêu khung giờ rảnh của mình. Nếu giờ đầu tiên không còn trống, bạn đừng lúng túng mà hãy hỏi tiếp khung giờ khác trong tuần bằng những mẫu câu đơn giản.",
+    "guidedQuestionsEn": [
+      "Why do you need to see the dentist this week?",
+      "Which days or times fit your schedule best?",
+      "What details should you confirm before leaving the desk?"
+    ],
+    "usefulPhrases": [
+      "I would like to book a checkup sometime this week.",
+      "I am only free after four in the afternoon.",
+      "Does Thursday at four thirty work for the doctor?"
+    ],
+    "recoveryPhrasesEn": [
+      "Wait a second, let me check my class schedule first.",
+      "Sorry, I meant this coming Thursday, not tomorrow."
+    ],
+    "modelResponseEn": "Good morning, I would like to book a dental checkup this week because one of my back teeth has been a bit sensitive. Wait a second, let me check my class schedule first. I am usually free on weekdays after four in the afternoon. Do you have anything open on Thursday around four thirty? Great, and do I need to bring my insurance card when I arrive?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-055",
+    "title": "Negotiating quiet hours with a flatmate / Thỏa thuận giờ yên tĩnh với bạn cùng phòng",
+    "theme": "dialogue",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Flatmate with headphones", "role": "person", "x": 72, "y": 58 },
+      { "label": "Tired student", "role": "person", "x": 28, "y": 62 },
+      { "label": "Wall clock at 11 PM", "role": "object", "x": 50, "y": 20 },
+      { "label": "Shared living room", "role": "setting", "x": 50, "y": 42 }
+    ],
+    "altText": "Two flatmates talk in a shared living room beneath a wall clock showing eleven at night while one holds a pair of headphones.",
+    "situationVi": "Bạn cùng phòng hay bật nhạc hoặc nói chuyện điện thoại khá to sau 11 giờ đêm khiến bạn khó ngủ trước giờ thi. Khi góp ý với người ở chung, giọng điệu thân thiện và đưa ra giải pháp đôi bên cùng có lợi sẽ dễ thuyết phục hơn là trách móc. Hãy thử mở đầu bằng việc hỏi thăm rồi nhẹ nhàng đề xuất khung giờ yên tĩnh.",
+    "guidedQuestionsEn": [
+      "How can you bring up the noise issue without sounding angry?",
+      "What specific quiet hours would help you sleep better?",
+      "What compromise could you suggest to your flatmate?"
+    ],
+    "usefulPhrases": [
+      "Hey, do you have a quick minute to talk about house rules?",
+      "I have early lectures this month, so I need to sleep by eleven.",
+      "Could we keep the volume down after ten thirty on weeknights?"
+    ],
+    "recoveryPhrasesEn": [
+      "Please do not get me wrong, I really enjoy living with you.",
+      "Let me phrase that better so it does not sound strict."
+    ],
+    "modelResponseEn": "Hey, do you have a quick minute to chat? Please do not get me wrong, I really enjoy sharing the flat with you, and I know you relax late at night after work. However, I have eight o'clock classes all month, and the noise from video calls carries through the wall. Would you mind using headphones and keeping things quiet after eleven on weeknights? On weekends I totally do not mind.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-056",
+    "title": "Explaining a late assignment to a lecturer / Giải thích việc nộp bài muộn với giảng viên",
+    "theme": "dialogue",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Student holding laptop", "role": "person", "x": 30, "y": 60 },
+      { "label": "University lecturer", "role": "person", "x": 68, "y": 54 },
+      { "label": "Office desk with folders", "role": "object", "x": 58, "y": 68 },
+      { "label": "Faculty office", "role": "setting", "x": 45, "y": 24 }
+    ],
+    "altText": "A student holding a laptop stands beside a lecturer's office desk covered with folders to discuss an assignment deadline.",
+    "situationVi": "Máy tính của bạn gặp sự cố ngay tối hôm trước hạn nộp bài luận, nên bạn đến phòng làm việc của giảng viên để xin nộp trễ một ngày. Trong tình huống học thuật thế này, bạn cần nhận trách nhiệm rõ ràng, đưa bằng chứng ngắn gọn và cam kết thời gian nộp cụ thể. Tập nói mạch lạc với từ nối như unfortunately và as a result để câu nghe chín chắn hơn.",
+    "guidedQuestionsEn": [
+      "How do you apologize and explain the technical problem concisely?",
+      "What proof can you show that most of the essay is already written?",
+      "When exactly do you promise to submit the finished file?"
+    ],
+    "usefulPhrases": [
+      "I sincerely apologize for missing yesterday's deadline.",
+      "My laptop crashed while I was formatting the bibliography.",
+      "I can upload the final draft by five o'clock today."
+    ],
+    "recoveryPhrasesEn": [
+      "To be completely honest, I should have backed up the file earlier.",
+      "Let me show you my rough notes so you know it is nearly done."
+    ],
+    "modelResponseEn": "Good afternoon, Professor Lin. I sincerely apologize for missing the essay deadline last night. My laptop unexpectedly crashed while I was saving the final references, and I lost two hours of edits. To be completely honest, I should have backed up the file to the cloud earlier. I already have ninety percent of the draft on my USB drive, so could I submit the finished version by five today?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-057",
+    "title": "Asking a librarian for research help / Nhờ thủ thư hướng dẫn tìm tài liệu",
+    "theme": "dialogue",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Learner with notebook", "role": "person", "x": 26, "y": 60 },
+      { "label": "Helpful librarian", "role": "person", "x": 66, "y": 54 },
+      { "label": "Information desk sign", "role": "sign", "x": 50, "y": 25 },
+      { "label": "Rows of bookshelves", "role": "setting", "x": 80, "y": 42 }
+    ],
+    "altText": "A student holding a notebook asks a librarian at an information desk for help locating books among tall library shelves.",
+    "situationVi": "Bạn cần tìm vài cuốn sách về lịch sử kiến trúc cho bài thuyết trình nhưng không biết khu vực nào trên giá sách có chủ đề này. Đừng ngại lại gần bàn thông tin và nhờ thủ thư chỉ giúp. Bạn chỉ cần nói rõ chủ đề mình đang tìm và hỏi xem sách nằm ở tầng nào hoặc có bản điện tử không.",
+    "guidedQuestionsEn": [
+      "What topic are you researching for your assignment?",
+      "How do you ask where that section is located in the library?",
+      "What follow-up question can you ask about borrowing rules?"
+    ],
+    "usefulPhrases": [
+      "Excuse me, I am looking for books on modern architecture.",
+      "Could you show me how to check the catalog number?",
+      "How many days am I allowed to borrow these reference books?"
+    ],
+    "recoveryPhrasesEn": [
+      "Sorry, I am still new to this library system.",
+      "Wait, do you mean the third floor on the east side?"
+    ],
+    "modelResponseEn": "Excuse me, could you help me find a few books on modern urban architecture? Sorry, I am still new to this library system and I could not locate the call numbers on my own. Oh, they are on the third floor in the east wing? Wait, do you mean I can also read some of those chapters online? That would be super helpful, thank you for showing me.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-058",
+    "title": "Checking into a hotel with an early request / Làm thủ tục nhận phòng khách sạn sớm",
+    "theme": "dialogue",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Guest with backpack", "role": "person", "x": 28, "y": 62 },
+      { "label": "Hotel receptionist", "role": "person", "x": 68, "y": 54 },
+      { "label": "Passport and booking slip", "role": "object", "x": 48, "y": 68 },
+      { "label": "Hotel lobby counter", "role": "setting", "x": 52, "y": 38 }
+    ],
+    "altText": "A tired traveler places a passport on a hotel lobby counter while speaking to a receptionist about an early check-in.",
+    "situationVi": "Chuyến bay đêm đưa bạn tới khách sạn lúc 10 giờ sáng, sớm hơn giờ nhận phòng chuẩn là 2 giờ chiều. Bạn muốn hỏi xem có phòng trống để vào nghỉ sớm không, hoặc ít nhất có thể gửi hành lý ở quầy lễ tân. Khi tập nói tình huống này, hãy dùng câu điều kiện nhẹ nhàng như If my room is not ready yet... để nghe lịch sự và linh hoạt.",
+    "guidedQuestionsEn": [
+      "How do you greet the receptionist and give your reservation name?",
+      "How do you ask politely about early check-in?",
+      "What will you ask to do with your bags if the room is not ready?"
+    ],
+    "usefulPhrases": [
+      "I have a reservation under the name Minh Nguyen.",
+      "I know check-in is at two, but is there any chance a room is ready?",
+      "If not, could I leave my luggage here until this afternoon?"
+    ],
+    "recoveryPhrasesEn": [
+      "No problem at all if I need to wait a few hours.",
+      "What I am hoping for is just somewhere safe to store my bag."
+    ],
+    "modelResponseEn": "Good morning! I have a reservation for three nights under Minh Nguyen, and here is my passport. I know standard check-in starts at two, but my flight landed early, so is there any chance a room is already clean? No problem at all if I need to wait a few hours. What I am hoping for is just somewhere safe to store my suitcase while I grab lunch nearby.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-059",
+    "title": "Resolving a billing mistake at a restaurant / Xử lý hóa đơn tính nhầm tại nhà hàng",
+    "theme": "dialogue",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Diner pointing at bill", "role": "person", "x": 32, "y": 60 },
+      { "label": "Waiter listening", "role": "person", "x": 66, "y": 54 },
+      { "label": "Printed receipt", "role": "object", "x": 48, "y": 66 },
+      { "label": "Restaurant dining table", "role": "setting", "x": 45, "y": 76 }
+    ],
+    "altText": "A diner sitting at a restaurant table points to an item on a printed bill while speaking calmly with a waiter.",
+    "situationVi": "Sau bữa tối cùng bạn bè, bạn xem lại hóa đơn và thấy có một món đồ uống mình không hề gọi bị tính thêm vào. Tình huống này rất hay dùng để luyện cách phản hồi nhẹ nhàng mà rõ ràng, không gây căng thẳng. Bạn hãy chỉ vào dòng tính nhầm, nhắc lại những món bàn mình đã gọi và nhờ nhân viên kiểm tra lại giúp.",
+    "guidedQuestionsEn": [
+      "How do you call the waiter over politely?",
+      "Which extra item on the bill did your table not order?",
+      "How do you thank the waiter once the bill is corrected?"
+    ],
+    "usefulPhrases": [
+      "Excuse me, I think there might be a small mistake on our bill.",
+      "We ordered two sparkling waters, not three.",
+      "Could you please check this line and reprint the receipt?"
+    ],
+    "recoveryPhrasesEn": [
+      "Actually, let me check with my friend to be completely sure.",
+      "Sorry, I did not mean the dessert, just the extra drink at the bottom."
+    ],
+    "modelResponseEn": "Excuse me, when you have a moment, I think there might be a small mix-up on our bill. Actually, let me check with my friend to be completely sure, yes, we only ordered two iced teas, not the extra fruit juice listed at the bottom. Sorry, I did not mean the pasta, that part is right. Could you please check with the counter and update the total for us?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-060",
+    "title": "Asking a pharmacist about cold medicine / Hỏi dược sĩ về thuốc cảm",
+    "theme": "dialogue",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Customer with sore throat", "role": "person", "x": 28, "y": 60 },
+      { "label": "Pharmacist in white coat", "role": "person", "x": 68, "y": 56 },
+      { "label": "Medicine boxes on shelf", "role": "object", "x": 82, "y": 35 },
+      { "label": "Pharmacy counter", "role": "setting", "x": 50, "y": 46 }
+    ],
+    "altText": "A customer describes cold symptoms to a pharmacist standing behind a counter in front of shelves stocked with medicine boxes.",
+    "situationVi": "Bạn bị đau họng và nghẹt mũi hai ngày nay, nhưng chiều nay vẫn phải đi làm nên cần loại thuốc không gây buồn ngủ. Khi nói chuyện với dược sĩ, bạn cần mô tả 2 đến 3 triệu chứng ngắn gọn rồi hỏi rõ cách dùng thuốc. Hãy dùng những từ đơn giản như sore throat, blocked nose và drowsy để người nghe nắm ngay nhu cầu của bạn.",
+    "guidedQuestionsEn": [
+      "What symptoms have you been experiencing and for how long?",
+      "Why do you need a non-drowsy medicine today?",
+      "What dosage question should you ask before paying?"
+    ],
+    "usefulPhrases": [
+      "I have had a sore throat and a blocked nose since Monday.",
+      "Could you recommend something that will not make me drowsy?",
+      "Should I take these tablets before or after meals?"
+    ],
+    "recoveryPhrasesEn": [
+      "Wait, I forgot to mention that I am allergic to aspirin.",
+      "Let me double-check how many hours I should wait between doses."
+    ],
+    "modelResponseEn": "Hello, could you recommend something for a mild cold? I have had a sore throat and a blocked nose since Monday, and I still have to drive to work this afternoon, so I need a non-drowsy option. Wait, I forgot to mention that I am allergic to aspirin, just in case. Also, let me double-check how many tablets I should take after meals and whether I should avoid coffee.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-061",
+    "title": "Giving constructive feedback in a study group / Góp ý xây dựng trong nhóm học",
+    "theme": "dialogue",
+    "difficulty": "7.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Two classmates reviewing slides", "role": "person", "x": 36, "y": 60 },
+      { "label": "Laptop showing presentation", "role": "object", "x": 54, "y": 64 },
+      { "label": "Pointing at dense text", "role": "action", "x": 48, "y": 56 },
+      { "label": "Campus study booth", "role": "setting", "x": 50, "y": 26 }
+    ],
+    "altText": "Two students sit in a campus study booth looking at a presentation on a laptop while one points out dense text on a slide.",
+    "situationVi": "Bạn và bạn cùng nhóm đang rà soát bài thuyết trình trước buổi báo cáo, nhưng phần slide của bạn ấy có quá nhiều chữ nhỏ khiến khán giả khó đọc. Ở mức band 6.5 đến 7.0, kỹ năng khen trước rồi mới góp ý nhẹ nhàng rất có giá trị trong giao tiếp. Hãy khen ý tưởng rõ ràng trước, sau đó đề xuất rút gọn chữ và thêm biểu đồ minh họa.",
+    "guidedQuestionsEn": [
+      "What positive point about your classmate's slides can you praise first?",
+      "How do you gently suggest reducing the amount of text?",
+      "How can you offer to help redesign the slides together?"
+    ],
+    "usefulPhrases": [
+      "Your research data is really solid and easy to follow.",
+      "One small tweak might make the slides even clearer for the audience.",
+      "What if we turn those long paragraphs into three short bullet points?"
+    ],
+    "recoveryPhrasesEn": [
+      "To put it another way, the content is great, it is just the layout that feels crowded.",
+      "Hope that makes sense, I only suggest this so people read your points faster."
+    ],
+    "modelResponseEn": "I really like how thorough your research is, especially the case study examples on slide four. One small adjustment could make it even easier for the class to follow, though. To put it another way, the content is great, it is just the layout that feels a bit crowded on the big screen. What if we turn the paragraphs into three bullet points and move the extra notes to your cue cards? I am happy to help format them.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-062",
+    "title": "Buying a monthly bus pass / Mua vé xe buýt tháng tại quầy",
+    "theme": "dialogue",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Student holding ID card", "role": "person", "x": 28, "y": 62 },
+      { "label": "Ticket kiosk clerk", "role": "person", "x": 68, "y": 56 },
+      { "label": "Student discount poster", "role": "sign", "x": 76, "y": 24 },
+      { "label": "Transit ticket booth", "role": "setting", "x": 52, "y": 42 }
+    ],
+    "altText": "A student shows an ID card to a clerk at a transit ticket booth next to a poster advertising student bus discounts.",
+    "situationVi": "Bạn muốn mua vé tháng xe buýt cho sinh viên để đi học hàng ngày cho tiết kiệm. Hãy nhìn tấm áp phích giảm giá và thẻ sinh viên trên tay để tập hỏi xem mình có đủ điều kiện giảm giá không, vé dùng được từ ngày nào và nạp thêm tiền ở đâu. Câu ngắn, rõ thông tin sẽ giúp bạn trả lời trôi chảy ngay.",
+    "guidedQuestionsEn": [
+      "Which type of transit pass do you want to purchase?",
+      "What card are you showing to get a student discount?",
+      "What practical question do you have about renewing the card next month?"
+    ],
+    "usefulPhrases": [
+      "Hi, I would like to buy a monthly bus pass.",
+      "Do you offer a student discount if I show my university ID?",
+      "Can I top it up online next month, or only at this booth?"
+    ],
+    "recoveryPhrasesEn": [
+      "Sorry, I meant the pass that covers zones one and two.",
+      "Wait, let me grab my student card out of my wallet."
+    ],
+    "modelResponseEn": "Hi there, I would like to get a monthly bus pass starting today. Wait, let me grab my student card out of my wallet so I can check if I qualify for the student discount. Sorry, I meant the pass that covers zones one and two, because my campus is just outside the center. Once it expires next month, can I renew it through the mobile app or do I have to come back here?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-063",
+    "title": "Politely declining an extra weekend shift / Từ chối lịch làm thêm cuối tuần khéo léo",
+    "theme": "dialogue",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Part-time worker", "role": "person", "x": 30, "y": 60 },
+      { "label": "Cafe manager", "role": "person", "x": 66, "y": 54 },
+      { "label": "Weekly shift roster", "role": "sign", "x": 78, "y": 30 },
+      { "label": "Back office doorway", "role": "setting", "x": 48, "y": 40 }
+    ],
+    "altText": "A part-time worker speaks with a manager near a wall-mounted weekly shift roster inside a cafe back office.",
+    "situationVi": "Quản lý nhờ bạn làm thêm một ca vào Chủ nhật tuần này vì một đồng nghiệp bị ốm, nhưng bạn đã hẹn về thăm gia đình từ lâu. Trong giao tiếp công việc, bạn vừa phải giữ thái độ hợp tác, vừa từ chối dứt khoát để không bị nhận lịch ngoài ý muốn. Hãy cảm ơn sự tin tưởng, nêu lý do ngắn gọn và gợi ý một phương án hỗ trợ khác nếu có thể.",
+    "guidedQuestionsEn": [
+      "How do you show appreciation before saying no to the shift?",
+      "What brief reason explains why you cannot work on Sunday?",
+      "What alternative day or help could you offer instead?"
+    ],
+    "usefulPhrases": [
+      "I really appreciate you asking me first.",
+      "Unfortunately, I have a family commitment out of town this Sunday.",
+      "I could cover an extra evening shift next Wednesday if that helps."
+    ],
+    "recoveryPhrasesEn": [
+      "If my plans were flexible I would gladly step in, honestly.",
+      "What I can do instead is stay two hours late on Friday."
+    ],
+    "modelResponseEn": "Thanks for asking me first, Sam. If my plans were flexible I would gladly step in, honestly, because I know we are short-staffed this weekend. Unfortunately, I already booked train tickets to visit my parents out of town on Sunday, so I cannot take that shift. What I can do instead is stay two hours late on Friday evening or cover an extra shift next Wednesday if you still need someone.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-064",
+    "title": "Reporting a lost backpack at the station / Báo mất ba lô tại phòng đồ thất lạc",
+    "theme": "dialogue",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Worried passenger", "role": "person", "x": 28, "y": 60 },
+      { "label": "Lost property officer", "role": "person", "x": 68, "y": 56 },
+      { "label": "Lost and found sign", "role": "sign", "x": 52, "y": 20 },
+      { "label": "Incident report form", "role": "object", "x": 50, "y": 66 }
+    ],
+    "altText": "A worried passenger fills out an incident report form with an officer beneath a Lost and Found sign at a transit station.",
+    "situationVi": "Bạn để quên chiếc ba lô trên chuyến tàu vừa cập bến cách đây 20 phút và đang đứng ở phòng đồ thất lạc. Để nhân viên tìm giúp nhanh, bạn cần mô tả rõ ba chi tiết: màu sắc hoặc kích cỡ ba lô, thời gian chuyến tàu đến và bên trong có đồ gì nổi bật. Hãy giữ bình tĩnh và sắp xếp thông tin theo trình tự thời gian.",
+    "guidedQuestionsEn": [
+      "Which train line and arrival time did you take?",
+      "What does your backpack look like from the outside?",
+      "How can the staff contact you if it turns up later today?"
+    ],
+    "usefulPhrases": [
+      "I left my navy blue backpack on the 9:15 train.",
+      "It has a yellow luggage tag tied to the top handle.",
+      "Here is my phone number in case someone hands it in."
+    ],
+    "recoveryPhrasesEn": [
+      "Let me think back for a second about which carriage I sat in.",
+      "Actually, it is more of a dark grey color than black."
+    ],
+    "modelResponseEn": "Excuse me, I accidentally left my backpack on the nine fifteen train from Central Station about twenty minutes ago. Let me think back for a second about which carriage I sat in: I believe it was the third car from the front. Actually, the bag is dark grey rather than black, and it has a bright yellow tag on the handle. Inside is just a notebook and a water bottle. Can I leave my phone number here?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-065",
+    "title": "Discussing recycling rules with a neighbor / Trao đổi quy định phân loại rác với hàng xóm",
+    "theme": "dialogue",
+    "difficulty": "7.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Two neighbors chatting", "role": "person", "x": 38, "y": 58 },
+      { "label": "Color-coded recycling bins", "role": "object", "x": 74, "y": 64 },
+      { "label": "Apartment notice board", "role": "sign", "x": 52, "y": 22 },
+      { "label": "Courtyard waste area", "role": "setting", "x": 55, "y": 42 }
+    ],
+    "altText": "Two neighbors stand near color-coded recycling bins and a building notice board while discussing new waste sorting rules.",
+    "situationVi": "Ban quản lý chung cư vừa dán thông báo mới về việc tách riêng chai nhựa và hộp giấy trước khi bỏ vào thùng phân loại. Bạn gặp bác hàng xóm ở sân chung và cùng trao đổi về quy định mới này. Đây là dịp tốt để luyện nói chủ đề môi trường theo hướng đời thường: vừa giải thích lý do quy định có ích, vừa thừa nhận lúc đầu hơi mất công một chút.",
+    "guidedQuestionsEn": [
+      "What changed in the building's recycling notice this week?",
+      "Why do you think rinsing containers before sorting helps?",
+      "How can neighbors remind each other without making it awkward?"
+    ],
+    "usefulPhrases": [
+      "Did you see the new sorting notice by the elevator?",
+      "They are asking everyone to rinse plastic bottles before tossing them in.",
+      "It takes an extra minute, yet it keeps the whole batch from being rejected."
+    ],
+    "recoveryPhrasesEn": [
+      "What I mean is, dirty food cartons can ruin the clean paper bin.",
+      "At first I got confused between the blue and green lids too."
+    ],
+    "modelResponseEn": "Morning, Mrs. Tran! Did you see the new recycling notice near the courtyard? At first I got confused between the blue and green lids too, especially for milk cartons. Apparently the collection crew asked everyone to rinse plastic containers and flatten cardboard boxes from this week on. What I mean is, one greasy box can spoil a whole bin of clean paper. It takes thirty seconds, yet it makes a real difference for the building.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-066",
+    "title": "Asking a gym trainer about a treadmill / Hỏi huấn luyện viên cách dùng máy chạy bộ",
+    "theme": "dialogue",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "New gym member", "role": "person", "x": 32, "y": 60 },
+      { "label": "Fitness instructor", "role": "person", "x": 66, "y": 56 },
+      { "label": "Treadmill control panel", "role": "object", "x": 48, "y": 54 },
+      { "label": "Bright gym floor", "role": "setting", "x": 50, "y": 24 }
+    ],
+    "altText": "A new gym member stands beside a treadmill asking a fitness instructor how to operate the digital control panel.",
+    "situationVi": "Hôm nay là buổi đầu bạn đi tập phòng gym và chưa quen chỉnh tốc độ hay độ dốc trên máy chạy bộ. Bạn đừng ngại hỏi huấn luyện viên đang trực gần đó. Hãy tập hỏi từng bước rõ ràng: nút khởi động ở đâu, chỉnh tốc độ chậm như thế nào và kẹp dây an toàn dùng để làm gì.",
+    "guidedQuestionsEn": [
+      "How do you tell the trainer it is your first time using the machine?",
+      "Which two settings do you want to understand before starting?",
+      "Why is it smart to ask about the safety clip?"
+    ],
+    "usefulPhrases": [
+      "Excuse me, it is my first day here. Could you show me how this works?",
+      "How do I lower the speed if it feels too fast?",
+      "Where am I supposed to attach this red safety clip?"
+    ],
+    "recoveryPhrasesEn": [
+      "Wait, could you show me that button one more time?",
+      "Sorry, I want to start with a brisk walk rather than running."
+    ],
+    "modelResponseEn": "Excuse me, it is actually my first day at this gym, so could you show me how to start this treadmill safely? Sorry, I want to start with a brisk walk rather than running right away. Wait, could you show me that speed button one more time? Got it, the arrows on the right adjust the pace and the left side changes the slope. And I should clip this red cord onto my shirt, right?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-067",
+    "title": "Inviting a classmate to a cultural festival / Rủ bạn cùng lớp đi lễ hội văn hóa",
+    "theme": "dialogue",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Two students talking", "role": "person", "x": 36, "y": 60 },
+      { "label": "Festival flyer in hand", "role": "object", "x": 48, "y": 54 },
+      { "label": "Lantern festival poster", "role": "sign", "x": 78, "y": 28 },
+      { "label": "University hallway", "role": "setting", "x": 55, "y": 36 }
+    ],
+    "altText": "Two students chat in a university hallway while one holds a flyer next to a poster for a weekend lantern festival.",
+    "situationVi": "Cuối tuần này trong công viên thành phố có lễ hội đèn lồng và ẩm thực đường phố vào cửa miễn phí. Bạn muốn rủ một người bạn mới quen cùng lớp đi cùng cho vui. Khi mời ai đó bằng tiếng Anh, hãy nêu rõ thời gian, địa điểm và một điểm hấp dẫn của sự kiện, rồi hỏi xem bạn ấy có rảnh không.",
+    "guidedQuestionsEn": [
+      "What kind of festival is happening this weekend?",
+      "What activities or food stalls might interest your classmate?",
+      "How do you suggest a time and meeting point?"
+    ],
+    "usefulPhrases": [
+      "Are you free at all this Saturday evening?",
+      "There is an outdoor lantern festival with live music and street food.",
+      "We could meet near the main gate around six if you fancy going."
+    ],
+    "recoveryPhrasesEn": [
+      "No pressure at all if you already have plans.",
+      "Actually, let me double-check whether it starts at five or six."
+    ],
+    "modelResponseEn": "Hey Alex, are you free at all this Saturday evening? A few of us are heading to the outdoor lantern festival by the river, and entry is completely free. There will be live acoustic bands, craft booths, and lots of regional street food. Actually, let me double-check whether it starts at five or six, yes, the lanterns light up at six. No pressure at all if you already have plans, though!",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-068",
+    "title": "Clarifying project deadlines with a team leader / Làm rõ hạn nộp dự án với trưởng nhóm",
+    "theme": "dialogue",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Junior team member", "role": "person", "x": 30, "y": 60 },
+      { "label": "Team leader with tablet", "role": "person", "x": 66, "y": 56 },
+      { "label": "Project timeline whiteboard", "role": "sign", "x": 52, "y": 22 },
+      { "label": "Meeting corner", "role": "setting", "x": 48, "y": 42 }
+    ],
+    "altText": "A junior team member and a team leader holding a tablet review dates on a project timeline whiteboard in a meeting corner.",
+    "situationVi": "Trong cuộc họp nhanh đầu tuần, trưởng nhóm vừa nhắc đến hai mốc thời gian cho bản nháp và bản chính thức khiến bạn hơi bối rối. Thay vì đoán mò rồi làm sai tiến độ, bạn hãy chủ động hỏi lại để xác nhận mốc nào cần xong trước. Cách dùng câu tóm tắt lại ý như So if I understand correctly... giúp bạn ghi điểm rất tốt về sự chuyên nghiệp.",
+    "guidedQuestionsEn": [
+      "Which two deadlines are you trying to tell apart?",
+      "How do you summarize what you understood so your leader can confirm?",
+      "What priority task will you focus on first this afternoon?"
+    ],
+    "usefulPhrases": [
+      "Before we wrap up, could I clarify the timeline for the draft?",
+      "So if I understand correctly, the rough outline is due Wednesday.",
+      "Should I prioritize the survey charts before writing the summary?"
+    ],
+    "recoveryPhrasesEn": [
+      "Let me make sure I wrote the right date down in my notes.",
+      "Just to be on the same page, Wednesday at noon, right?"
+    ],
+    "modelResponseEn": "Before we wrap up, could I quickly clarify two dates on the whiteboard? Let me make sure I wrote the right date down in my notes. So if I understand correctly, you want the rough survey charts by Wednesday at noon, while the full written report is not due until Friday afternoon. Just to be on the same page, should I prioritize the budget table first before polishing the slides?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-069",
+    "title": "Asking a street vendor about local dishes / Hỏi người bán hàng về món ăn địa phương",
+    "theme": "dialogue",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Curious visitor", "role": "person", "x": 28, "y": 62 },
+      { "label": "Friendly food vendor", "role": "person", "x": 68, "y": 56 },
+      { "label": "Steaming noodle pot", "role": "object", "x": 50, "y": 64 },
+      { "label": "Street food stall", "role": "setting", "x": 55, "y": 32 }
+    ],
+    "altText": "A curious visitor leans near a street food stall asking a smiling vendor about dishes cooking in a steaming pot.",
+    "situationVi": "Bạn đi du lịch ở một thành phố mới và ghé một quầy đồ ăn vỉa hè rất thơm nhưng chưa biết tên món cũng như nguyên liệu bên trong. Hãy tập hỏi người bán xem món bán chạy nhất là gì, món đó có cay hay có đậu phộng không, rồi gọi thử một phần nhỏ. Câu hỏi ngắn, tự nhiên sẽ giúp bạn phản xạ tốt khi đi du lịch thực tế.",
+    "guidedQuestionsEn": [
+      "How do you ask what the stall's most popular dish is?",
+      "What ingredients or spice level should you check before ordering?",
+      "How do you order one portion to eat right there?"
+    ],
+    "usefulPhrases": [
+      "That smells amazing! What is your most popular dish here?",
+      "Is it very spicy, or can you make it mild?",
+      "I will try one small bowl, please."
+    ],
+    "recoveryPhrasesEn": [
+      "Sorry, I did not catch the name of that herb.",
+      "Actually, a small portion is plenty for me right now."
+    ],
+    "modelResponseEn": "Hello! Everything here smells amazing. What is the dish you are cooking in that big pot, and is it your most popular item? Oh, rice noodles with grilled pork and fresh herbs! Sorry, I did not catch the name of that green sauce, is it very spicy? Mild sounds great. Actually, a small bowl is plenty for me right now, and I will eat right here at the side table.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-070",
+    "title": "Requesting a seat change on a long flight / Xin đổi chỗ ngồi trên chuyến bay dài",
+    "theme": "dialogue",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Passenger with boarding pass", "role": "person", "x": 34, "y": 62 },
+      { "label": "Flight attendant", "role": "person", "x": 66, "y": 54 },
+      { "label": "Empty aisle seat", "role": "object", "x": 78, "y": 72 },
+      { "label": "Airplane cabin aisle", "role": "setting", "x": 50, "y": 30 }
+    ],
+    "altText": "A passenger holding a boarding pass speaks politely to a flight attendant in the cabin aisle near an empty seat.",
+    "situationVi": "Bạn sắp bay một chặng dài 8 tiếng nhưng ghế giữa hơi chật, và bạn để ý thấy hàng sau vẫn còn một ghế sát lối đi trống sau khi cửa máy bay đóng lại. Hãy hỏi tiếp viên hàng không thật lịch sự xem có thể chuyển sang ghế đó sau khi cất cánh không. Mẹo hay là luôn nói rõ bạn sẵn sàng đợi sau khi máy bay ổn định độ cao.",
+    "guidedQuestionsEn": [
+      "When is the most polite moment to ask for a seat change?",
+      "Why would an aisle seat help you on a long flight?",
+      "How do you show that you respect the crew's timing?"
+    ],
+    "usefulPhrases": [
+      "Whenever you have a free moment after takeoff, could I ask a quick favor?",
+      "I noticed an empty aisle seat two rows behind me.",
+      "I need to stretch my legs occasionally on an eight-hour flight."
+    ],
+    "recoveryPhrasesEn": [
+      "Of course, if that seat is reserved for someone else, I completely understand.",
+      "Let me stay in my assigned seat until the seatbelt sign turns off."
+    ],
+    "modelResponseEn": "Excuse me, whenever you have a free moment after boarding finishes, could I ask a quick favor? I am in a middle seat right now, and I noticed an empty aisle seat two rows behind me. Since this is an eight-hour flight, having extra room to stretch my legs would really help. Of course, if that seat is reserved or needed for crew, I completely understand, and I will wait until the seatbelt sign goes off.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-071",
+    "title": "Mediating a disagreement over a shared kitchen / Hòa giải bất đồng về việc dọn bếp chung",
+    "theme": "dialogue",
+    "difficulty": "7.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Housemate holding sponge", "role": "person", "x": 26, "y": 60 },
+      { "label": "Two debating roommates", "role": "person", "x": 66, "y": 58 },
+      { "label": "Sink with unwashed pans", "role": "object", "x": 46, "y": 72 },
+      { "label": "Shared apartment kitchen", "role": "setting", "x": 50, "y": 24 }
+    ],
+    "altText": "Three housemates stand in a shared kitchen near a sink with unwashed pans as one tries to calm a disagreement between the other two.",
+    "situationVi": "Hai người bạn cùng nhà đang tranh luận căng thẳng vì nồi chảo bẩn hay bị để qua đêm trong bồn rửa chung. Bạn đóng vai người đứng giữa giúp cả hai hạ nhiệt và thống nhất một lịch dọn đơn giản. Ở band 7.0, hãy dùng ngôn ngữ trung lập như I see both sides và đề xuất quy tắc rõ ràng thay vì chỉ trích ai đúng ai sai.",
+    "guidedQuestionsEn": [
+      "How do you acknowledge both roommates' frustration fairly?",
+      "What simple rule for washing dishes would prevent future arguments?",
+      "How can you wrap up the chat on a cooperative note?"
+    ],
+    "usefulPhrases": [
+      "Hold on, let us take a breath because I can see both points here.",
+      "Nobody likes cooking around a full sink in the morning.",
+      "Why do we not agree that pans get washed before midnight?"
+    ],
+    "recoveryPhrasesEn": [
+      "I am not taking sides; I just want the kitchen to work for all three of us.",
+      "To put it simply, clear expectations will save us this headache next week."
+    ],
+    "modelResponseEn": "Hold on, guys, let us pause for a second because I can see both points here. I am not taking sides; I just want the kitchen to work smoothly for all three of us. Nobody wants to cook breakfast around a full sink, yet after a late shift it is hard to scrub pans immediately. Why do we not agree that plates are rinsed right away and everything is cleared before we go to sleep?",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-072",
+    "title": "Calling a landlord about a leaking tap / Gọi chủ nhà báo vòi nước bị rò rỉ",
+    "theme": "dialogue",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Tenant on phone", "role": "person", "x": 28, "y": 58 },
+      { "label": "Dripping bathroom tap", "role": "object", "x": 66, "y": 64 },
+      { "label": "Bucket catching water", "role": "object", "x": 66, "y": 82 },
+      { "label": "Bathroom sink area", "role": "setting", "x": 64, "y": 40 }
+    ],
+    "altText": "A tenant speaks on a mobile phone next to a bathroom sink where a dripping tap fills a small plastic bucket below.",
+    "situationVi": "Vòi nước bồn rửa mặt trong phòng trọ bị rỉ nước liên tục từ tối qua, bạn đã đặt xô hứng tạm và đang gọi điện báo cho chủ nhà. Khi báo sự cố qua điện thoại, bạn nên nói rõ vấn đề xảy ra ở phòng nào, mức độ nặng nhẹ ra sao và hẹn khung giờ có thể mở cửa cho thợ sửa ống nước vào kiểm tra.",
+    "guidedQuestionsEn": [
+      "How do you describe the leak clearly over the phone?",
+      "What temporary step have you taken to prevent water damage?",
+      "When can a plumber visit while you are at home?"
+    ],
+    "usefulPhrases": [
+      "Hi, I am calling from Apartment 3B about a leaking bathroom tap.",
+      "Water is dripping steadily even when I turn the handle tight.",
+      "I can let a plumber in any time tomorrow morning before eleven."
+    ],
+    "recoveryPhrasesEn": [
+      "Sorry, it is the cold tap in the bathroom, not the kitchen sink.",
+      "I can send you a quick video on chat so you can see how fast it drips."
+    ],
+    "modelResponseEn": "Hi Mr. Davis, this is Linh in Apartment 3B. I am calling to let you know the bathroom sink started leaking last night. Sorry, it is the cold tap in the bathroom, not the kitchen sink. Water keeps dripping steadily even when I shut it tight, so I put a bucket underneath to protect the cabinet. I can send you a quick photo right now, and I am home tomorrow morning before eleven if a plumber can drop by.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-073",
+    "title": "Asking an interviewer about career growth / Hỏi nhà tuyển dụng về cơ hội phát triển",
+    "theme": "dialogue",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Job candidate", "role": "person", "x": 30, "y": 60 },
+      { "label": "Hiring manager", "role": "person", "x": 70, "y": 58 },
+      { "label": "Resume and notepad", "role": "object", "x": 50, "y": 68 },
+      { "label": "Bright interview room", "role": "setting", "x": 50, "y": 24 }
+    ],
+    "altText": "A job candidate sits across from a hiring manager in a bright interview room with a resume and notepad on the table.",
+    "situationVi": "Cuối buổi phỏng vấn, nhà tuyển dụng hỏi bạn có câu hỏi nào dành cho công ty không. Đây là cơ hội vàng để bạn thể hiện sự cầu tiến thay vì chỉ nói Không có. Hãy tập đặt một câu hỏi rõ ràng về lộ trình đào tạo trong 6 tháng đầu hoặc điều gì làm nên một nhân viên xuất sắc ở vị trí này.",
+    "guidedQuestionsEn": [
+      "Why is asking about training in the first six months a strong choice?",
+      "How do you connect your question to wanting to contribute to the team?",
+      "How do you close the conversation confidently?"
+    ],
+    "usefulPhrases": [
+      "Yes, I do have one question about training and growth here.",
+      "What does success look like in the first three months of this role?",
+      "Are there mentorship opportunities for junior staff?"
+    ],
+    "recoveryPhrasesEn": [
+      "Let me rephrase that slightly so I focus on the team goals first.",
+      "What I am curious about is how new hires receive feedback early on."
+    ],
+    "modelResponseEn": "Yes, thank you, I actually have one question about growth in this role. What I am curious about is how new hires receive feedback and training during their first three to six months. Let me rephrase that slightly so I am clear: what habits or skills separate someone who merely meets expectations from someone who really helps the team succeed? Knowing that would help me prepare well if I am lucky enough to join.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-074",
+    "title": "Borrowing a charger from a coworker / Mượn dây sạc từ đồng nghiệp ở văn phòng",
+    "theme": "dialogue",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Colleague holding low-battery phone", "role": "person", "x": 30, "y": 60 },
+      { "label": "Desk neighbor", "role": "person", "x": 68, "y": 58 },
+      { "label": "USB-C cable on desk", "role": "object", "x": 56, "y": 68 },
+      { "label": "Open-plan office", "role": "setting", "x": 50, "y": 24 }
+    ],
+    "altText": "An office worker holding a phone approaches a desk neighbor in an open-plan office where a USB-C charging cable rests on the desk.",
+    "situationVi": "Điện thoại của bạn chỉ còn 3 phần trăm pin mà bạn lại quên dây sạc ở nhà trong khi sắp có cuộc gọi công việc quan trọng. Hãy quay sang bàn bên cạnh để mượn dây sạc của đồng nghiệp một cách tự nhiên. Nhớ hỏi rõ xem đầu cắm có hợp máy mình không và hứa sẽ trả lại ngay sau một tiếng.",
+    "guidedQuestionsEn": [
+      "How do you interrupt your colleague politely while they are at their desk?",
+      "Which cable type do you need to ask for?",
+      "When will you give the charger back?"
+    ],
+    "usefulPhrases": [
+      "Sorry to interrupt, do you happen to have a spare USB-C charger?",
+      "My phone is down to three percent and I left mine at home.",
+      "I will bring it right back to your desk after my two o'clock call."
+    ],
+    "recoveryPhrasesEn": [
+      "If you are using it right now, no worries at all.",
+      "Wait, let me check if my phone takes USB-C or the older plug."
+    ],
+    "modelResponseEn": "Hey Maya, sorry to interrupt while you are working. Do you happen to have a spare USB-C charger I could borrow for an hour? My phone is down to three percent and I left my cable on my kitchen table this morning. Wait, let me check the port, yes, it is USB-C. If you are using it right now, no worries at all. Otherwise, I will bring it straight back right after my two o'clock call.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-075",
+    "title": "Persuading a friend to try public cycling / Thuyết phục bạn thử đi xe đạp công cộng",
+    "theme": "dialogue",
+    "difficulty": "7.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Enthusiastic cyclist", "role": "person", "x": 32, "y": 58 },
+      { "label": "Hesitant friend", "role": "person", "x": 64, "y": 60 },
+      { "label": "Shared city bike rack", "role": "object", "x": 78, "y": 68 },
+      { "label": "Tree-lined bike path", "role": "setting", "x": 45, "y": 32 }
+    ],
+    "altText": "Two friends stand beside a public bike sharing rack along a tree-lined path as one encourages the other to try riding.",
+    "situationVi": "Bạn và người bạn thân chuẩn bị đi quãng đường ngắn 2 cây số ra thư viện. Bạn ấy định gọi xe công nghệ cho nhanh, còn bạn muốn rủ bạn ấy thử đạp xe công cộng ven đường cây xanh. Hãy tập đưa ra hai lý do thuyết phục nhẹ nhàng (tiết kiệm tiền, không kẹt xe, dễ trả xe ở trạm gần đó) và lắng nghe xem bạn ấy lo ngại điều gì.",
+    "guidedQuestionsEn": [
+      "What advantages of shared bikes can you mention over a taxi?",
+      "How do you reassure a friend who worries about traffic or parking?",
+      "What easy trial ride can you propose right now?"
+    ],
+    "usefulPhrases": [
+      "Why do we not take the city bikes instead of sitting in traffic?",
+      "There is a dedicated bike lane all the way to the library.",
+      "If you hate it, we can dock them at the next corner and catch a bus."
+    ],
+    "recoveryPhrasesEn": [
+      "Look, I get why the afternoon sun feels warm, though the path is shaded.",
+      "What I am saying is, it only takes ten minutes and costs almost nothing."
+    ],
+    "modelResponseEn": "Before you book a cab, why do we not grab two city bikes from that rack? Look, I get why the afternoon sun feels warm, though that route has tall shade trees and a separate bike lane the whole way. What I am saying is, it only takes ten minutes and costs almost nothing. And if you get tired halfway, we can simply dock them at any corner and hop on a bus.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-076",
+    "title": "A quiet riverside park at sunrise / Công viên ven sông yên tĩnh lúc bình minh",
+    "theme": "place",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Jogger on paved trail", "role": "person", "x": 28, "y": 64 },
+      { "label": "Calm morning river", "role": "setting", "x": 68, "y": 44 },
+      { "label": "Wooden park bench", "role": "object", "x": 46, "y": 70 },
+      { "label": "Early golden sunlight", "role": "setting", "x": 78, "y": 18 }
+    ],
+    "altText": "A jogger runs along a paved trail beside a calm river under soft sunrise light with an empty wooden bench in the foreground.",
+    "situationVi": "Đây là khung cảnh rất quen thuộc trong đề IELTS Speaking Part 1 và Part 2 về một địa điểm yêu thích để thư giãn. Khi miêu tả nơi chốn, bạn đừng chỉ kể có cây và nước; hãy kết hợp thêm cảm giác của bản thân như không khí mát mẻ, tiếng chim hót hay cảm giác đầu óc nhẹ nhõm trước khi bắt đầu ngày mới.",
+    "guidedQuestionsEn": [
+      "Where is this kind of park usually located and who visits it early?",
+      "What sounds or sights make the morning atmosphere peaceful?",
+      "Why do people enjoy coming here before work or school?"
+    ],
+    "usefulPhrases": [
+      "My favorite spot to unwind is a small park along the river.",
+      "Early in the morning, the air feels crisp and refreshing.",
+      "Watching the sunlight reflect on the water clears my head."
+    ],
+    "recoveryPhrasesEn": [
+      "How should I describe it, it feels worlds away from the noisy main road.",
+      "I mean, even ten minutes sitting on a bench there helps."
+    ],
+    "modelResponseEn": "One peaceful place I love visiting is the riverside park near my neighborhood, especially right after sunrise. At that hour, the paved path is quiet except for a few joggers and older people stretching by the benches. How should I describe it, it feels worlds away from the noisy traffic just two streets over. The air smells fresh, and watching the early sunlight reflect on the calm water always helps me start the day with a clear head.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-077",
+    "title": "A bustling night market street / Khu chợ đêm nhộn nhịp ánh đèn",
+    "theme": "place",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Crowds browsing stalls", "role": "person", "x": 45, "y": 64 },
+      { "label": "Hanging string lights", "role": "object", "x": 50, "y": 18 },
+      { "label": "Food and craft booths", "role": "setting", "x": 20, "y": 54 },
+      { "label": "Grilling street skewers", "role": "action", "x": 76, "y": 60 }
+    ],
+    "altText": "Evening crowds walk beneath glowing string lights between food and craft booths where vendors grill skewers at a lively night market.",
+    "situationVi": "Chợ đêm là một chủ đề rất sinh động khi nói về quê hương hoặc nơi du lịch nổi tiếng. Để nói tự nhiên ở band 5.5 trở lên, bạn hãy chọn 2 giác quan để miêu tả: ánh sáng rực rỡ của dây đèn và mùi đồ nướng thơm lừng, rồi giải thích vì sao cả khách du lịch lẫn người dân địa phương đều thích tụ tập ở đây vào cuối tuần.",
+    "guidedQuestionsEn": [
+      "What makes this night market look and smell so lively?",
+      "What kinds of things can visitors buy or eat there?",
+      "Why are night markets popular with young people and tourists?"
+    ],
+    "usefulPhrases": [
+      "The whole street comes alive as soon as the sun sets.",
+      "Rows of string lights hang above dozens of colorful stalls.",
+      "It is a great place to sample cheap local snacks with friends."
+    ],
+    "recoveryPhrasesEn": [
+      "Let me think of the right word, the atmosphere is really energetic.",
+      "Even if you do not buy anything, walking around is fun."
+    ],
+    "modelResponseEn": "A lively place in my city is the weekend night market near the old quarter. As soon as it gets dark, warm string lights switch on and the street fills with families and students. Let me think of the right word, the atmosphere is really energetic, with vendors calling out prices and grilled skewers smelling amazing. Even if you do not plan to shop, grabbing an iced tea and wandering past the stalls is fun.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-078",
+    "title": "A sunlit university library reading room / Phòng đọc thư viện đại học nhiều nắng",
+    "theme": "place",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Students studying silently", "role": "person", "x": 44, "y": 64 },
+      { "label": "Tall arched windows", "role": "setting", "x": 76, "y": 30 },
+      { "label": "Oak study tables and lamps", "role": "object", "x": 48, "y": 72 },
+      { "label": "Quiet zone sign", "role": "sign", "x": 20, "y": 24 }
+    ],
+    "altText": "Students study quietly at long wooden tables with green desk lamps beside tall sunlit windows under a quiet zone sign.",
+    "situationVi": "Đề bài Part 2 rất hay hỏi về một nơi bạn thích học tập hoặc đọc sách. Ở phòng đọc thư viện này, bạn có thể miêu tả cửa sổ cao đón ánh sáng tự nhiên và những chiếc bàn gỗ dài có đèn riêng. Hãy giải thích thêm lý do việc nhìn thấy người khác chăm chú học tập cũng giúp bạn tập trung hơn hẳn so với học ở nhà.",
+    "guidedQuestionsEn": [
+      "What architectural features make this reading room comfortable?",
+      "How does studying here compare with studying in your bedroom?",
+      "Who usually uses this space during exam season?"
+    ],
+    "usefulPhrases": [
+      "Tall windows let in plenty of natural daylight without feeling glaring.",
+      "Having individual desk lamps creates a cozy focus bubble.",
+      "Seeing everyone else concentrate motivates me to stay off my phone."
+    ],
+    "recoveryPhrasesEn": [
+      "Wait, I do not mean it feels strict or gloomy, quite the opposite.",
+      "To put it simply, it is the easiest place for me to get real work done."
+    ],
+    "modelResponseEn": "My favorite place to study is the main reading room on the second floor of our university library. Huge arched windows let in soft afternoon sunlight, lighting up long oak tables and green desk lamps. Wait, I do not mean it feels strict or gloomy, quite the opposite: it feels warm and welcoming. Simply seeing dozens of students quietly reading motivates me to put my phone away and finish assignments faster than at home.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-079",
+    "title": "A cozy neighborhood corner bakery / Tiệm bánh nhỏ ấm cúng ở góc phố",
+    "theme": "place",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Baker arranging croissants", "role": "person", "x": 64, "y": 54 },
+      { "label": "Glass pastry display case", "role": "object", "x": 48, "y": 64 },
+      { "label": "Small bistro tables", "role": "setting", "x": 24, "y": 70 },
+      { "label": "Fresh bread chalkboard", "role": "sign", "x": 30, "y": 24 }
+    ],
+    "altText": "A baker arranges warm croissants inside a glass display case in a cozy corner bakery with two small bistro tables by the window.",
+    "situationVi": "Tiệm bánh đầu ngõ là chủ đề gần gũi giúp bạn luyện cách kể về thói quen hàng ngày và một cửa hàng quen thuộc. Thay vì chỉ nói bánh ngon, bạn hãy tả mùi bơ nướng lan ra ngoài cửa, tủ kính gọn gàng và cảm giác thân quen khi người bán nhớ luôn món bạn hay mua. Những chi tiết nhỏ đó làm câu trả lời rất thật.",
+    "guidedQuestionsEn": [
+      "What draws people into this bakery from the sidewalk?",
+      "What pastries or drinks are displayed inside?",
+      "Why do neighborhood shops feel warmer than big chain cafes?"
+    ],
+    "usefulPhrases": [
+      "You can smell warm butter and baked bread from half a block away.",
+      "The glass counter is lined with golden croissants and fruit tarts.",
+      "It only seats eight people, which makes it feel very personal."
+    ],
+    "recoveryPhrasesEn": [
+      "Sorry, I forget the French name for that pastry, the flaky crescent one.",
+      "Anyway, the best part is chatting briefly with the owner every morning."
+    ],
+    "modelResponseEn": "Just around the corner from my apartment is a tiny family-run bakery that I stop by almost every Saturday. You can smell fresh bread and roasted coffee from half a block away before you even push the door open. Inside, a bright glass case holds golden croissants, cinnamon rolls, and simple sandwiches. Anyway, the best part is sitting at the two window tables and chatting briefly with the owner, who already knows I always want a warm sesame bun.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-080",
+    "title": "A restored historic train station / Nhà ga xe lửa cổ được trùng tu",
+    "theme": "place",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Commuters crossing main hall", "role": "person", "x": 46, "y": 72 },
+      { "label": "High vaulted glass roof", "role": "setting", "x": 50, "y": 16 },
+      { "label": "Vintage brass station clock", "role": "object", "x": 50, "y": 36 },
+      { "label": "Brick archway entrance", "role": "setting", "x": 18, "y": 48 }
+    ],
+    "altText": "Commuters walk beneath a high vaulted glass ceiling and a large vintage brass clock inside a restored brick train station.",
+    "situationVi": "Trong IELTS Part 2 và Part 3, chủ đề về các tòa nhà cổ được bảo tồn hoặc kết hợp nét cũ và mới xuất hiện rất thường xuyên. Khi nhìn nhà ga cổ có mái kính và đồng hồ đồng lớn này, bạn hãy so sánh hai yếu tố: vẻ đẹp lịch sử của tường gạch cổ và sự tiện lợi của bảng điện tử hiện đại bên dưới.",
+    "guidedQuestionsEn": [
+      "Which historic details have been kept inside the station?",
+      "How does the building blend old architecture with modern travel needs?",
+      "Why is it worth preserving old public buildings instead of tearing them down?"
+    ],
+    "usefulPhrases": [
+      "The high vaulted ceiling gives the main hall a grand sense of space.",
+      "They preserved the original red brick walls and huge brass clock.",
+      "Keeping historic landmarks gives a city its own unique character."
+    ],
+    "recoveryPhrasesEn": [
+      "What I am trying to highlight is how functional it still feels today.",
+      "In other words, it is both a museum piece and a busy transit hub."
+    ],
+    "modelResponseEn": "One historic building I find impressive is our central train station, built over a century ago and recently restored. Walking through the brick archways, you look up at a soaring glass roof and a giant brass clock in the center. What I want to highlight is how practical it still feels: they added sleek digital boards and ticket gates without spoiling the old charm. Preserving places like this keeps a city's character alive.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-081",
+    "title": "A modern rooftop community garden / Vườn cộng đồng trên sân thượng tòa nhà",
+    "theme": "place",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Neighbors watering raised beds", "role": "person", "x": 36, "y": 62 },
+      { "label": "Wooden planter boxes", "role": "object", "x": 58, "y": 68 },
+      { "label": "City skyline backdrop", "role": "setting", "x": 76, "y": 24 },
+      { "label": "Watering cans and tools", "role": "object", "x": 20, "y": 74 }
+    ],
+    "altText": "Several neighbors water herbs and vegetables growing in wooden planter boxes on a sunny rooftop garden overlooking a city skyline.",
+    "situationVi": "Khu vườn trên sân thượng vừa gắn với chủ đề thiên nhiên ở thành phố, vừa gắn với lối sống cộng đồng. Bạn hãy miêu tả sự tương phản thú vị: xung quanh là các tòa nhà cao tầng bằng bê tông, nhưng ngay dưới chân lại là những luống rau xanh trong thùng gỗ và mọi người hàng xóm cùng chăm sóc cây.",
+    "guidedQuestionsEn": [
+      "What makes a rooftop garden surprising in the middle of a crowded city?",
+      "What kinds of plants or vegetables do residents grow there?",
+      "How does sharing a garden bring apartment neighbors closer together?"
+    ],
+    "usefulPhrases": [
+      "It turns an unused concrete roof into a bright green space.",
+      "Residents grow tomatoes, herbs, and flowers in wooden planter boxes.",
+      "Gardening side by side gives busy neighbors a chance to chat."
+    ],
+    "recoveryPhrasesEn": [
+      "Actually, it also helps cool down the top floor during summer.",
+      "I guess what makes it special is the teamwork behind it."
+    ],
+    "modelResponseEn": "A really creative place in my district is a community garden built on top of an apartment building. Instead of empty gray concrete, the roof is now filled with wooden planter boxes growing herbs, cherry tomatoes, and sunflowers against the city skyline. Actually, it also helps cool down the building during hot summers. I guess what makes it special is the teamwork behind it, because neighbors who rarely spoke in the elevator now swap gardening tips up there every Sunday.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-082",
+    "title": "A breezy coastal boardwalk in the afternoon / Lối đi bộ ven biển lộng gió buổi chiều",
+    "theme": "place",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Friends walking together", "role": "person", "x": 38, "y": 60 },
+      { "label": "Wooden boardwalk railing", "role": "object", "x": 55, "y": 68 },
+      { "label": "Ocean waves and beach", "role": "setting", "x": 78, "y": 46 },
+      { "label": "Sea breeze and gulls", "role": "setting", "x": 65, "y": 18 }
+    ],
+    "altText": "Friends stroll along a wooden coastal boardwalk beside rolling ocean waves while seagulls glide in the late afternoon sky.",
+    "situationVi": "Đi dạo ven biển là hình ảnh rất dễ nói nhưng người mới học hay lặp đi lặp lại chữ beautiful. Bạn thử thay bằng những cụm cụ thể hơn như wooden boardwalk, cool sea breeze và gentle waves. Khi nói, hãy tưởng tượng mình đang đi cùng bạn bè vào cuối tuần, vừa đi vừa nói chuyện cho đỡ mệt.",
+    "guidedQuestionsEn": [
+      "What can you see and feel along this wooden boardwalk?",
+      "Who usually walks here in the late afternoon?",
+      "Why is walking by the sea good for relieving stress?"
+    ],
+    "usefulPhrases": [
+      "A long wooden boardwalk runs right along the sandy shoreline.",
+      "You get a steady, cool sea breeze that takes away the afternoon heat.",
+      "Listening to the waves helps everyone slow down and unwind."
+    ],
+    "recoveryPhrasesEn": [
+      "Wait, let me picture the view clearly: there are fishing boats far out on the horizon.",
+      "More than anything, it is a great spot for an easy walk with friends."
+    ],
+    "modelResponseEn": "Whenever I visit a coastal town, my favorite place for a late afternoon walk is the wooden boardwalk beside the beach. You feel a cool sea breeze and hear gentle waves hitting the sand below. Wait, let me picture the view clearly: there are usually a few fishing boats on the horizon and seagulls overhead. More than anything, it is an easy, relaxing spot to walk slowly and catch up with friends.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-083",
+    "title": "A contemporary art gallery hall / Sảnh trưng bày nghệ thuật đương đại",
+    "theme": "place",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Visitors admiring artwork", "role": "person", "x": 36, "y": 64 },
+      { "label": "Large abstract canvas", "role": "object", "x": 62, "y": 38 },
+      { "label": "Minimalist sculpture pedestal", "role": "object", "x": 78, "y": 66 },
+      { "label": "White gallery hall", "role": "setting", "x": 45, "y": 22 }
+    ],
+    "altText": "Two visitors stand in a spacious white art gallery hall looking up at a large abstract painting near a minimalist sculpture pedestal.",
+    "situationVi": "Chủ đề bảo tàng và phòng tranh thỉnh thoảng khiến bạn band 5.5 ngại nói vì sợ thiếu từ vựng nghệ thuật. Thật ra bạn không cần dùng từ quá hàn lâm; chỉ cần tả không gian trắng rộng rãi, ánh đèn rọi vào bức tranh lớn và cảm giác yên tĩnh khiến người xem suy nghĩ chậm lại. Hãy thử chia sẻ góc nhìn chân thật rằng đôi khi bạn không hiểu hết tác phẩm nhưng vẫn thấy thú vị.",
+    "guidedQuestionsEn": [
+      "How is the lighting and layout inside this modern gallery designed?",
+      "What kinds of artworks are placed in the hall?",
+      "How do quiet gallery spaces encourage people to pause and think?"
+    ],
+    "usefulPhrases": [
+      "The pure white walls and high ceilings keep your attention on the art.",
+      "Soft spotlights highlight a huge abstract painting in the center.",
+      "Even when a piece feels puzzling, it sparks great conversations afterwards."
+    ],
+    "recoveryPhrasesEn": [
+      "I am no art expert, to be honest, so I mostly focus on the colors and mood.",
+      "What I mean is, the empty space around each piece lets it breathe."
+    ],
+    "modelResponseEn": "Last month I visited a contemporary art gallery downtown, and the main hall really impressed me. Because the walls are pure white and the ceilings are high, soft spotlights draw your eyes straight to each large canvas and stone sculpture. I am no art expert, so I mostly focus on the bold colors and mood rather than hidden meanings. What I mean is, the calm, open room lets you slow down and notice small details.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-084",
+    "title": "A lively weekend farmers' market / Chợ nông sản cuối tuần đầy màu sắc",
+    "theme": "place",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Farmer selling fresh greens", "role": "person", "x": 64, "y": 56 },
+      { "label": "Shopper with canvas tote", "role": "person", "x": 30, "y": 62 },
+      { "label": "Crates of seasonal fruit", "role": "object", "x": 50, "y": 72 },
+      { "label": "White canvas tent stalls", "role": "setting", "x": 45, "y": 24 }
+    ],
+    "altText": "A shopper carrying a canvas tote selects vegetables from wooden crates beneath white tent stalls at a weekend farmers' market.",
+    "situationVi": "Chợ nông sản cuối tuần là đề tài rất hay để nói về thực phẩm sạch, thói quen mua sắm và ủng hộ người nông dân địa phương. Hãy mô tả những dãy lều vải trắng, rổ trái cây tươi theo mùa và túi vải mọi người mang theo. Bạn có thể giải thích thêm vì sao mua trực tiếp từ người trồng lại thú vị hơn đi siêu thị thông thường.",
+    "guidedQuestionsEn": [
+      "What fresh items fill the wooden crates at this market?",
+      "Why do shoppers enjoy talking directly to the local growers?",
+      "How do weekend markets help reduce plastic packaging?"
+    ],
+    "usefulPhrases": [
+      "Rows of white tents pop up in the park every Sunday morning.",
+      "Shoppers bring reusable canvas totes to fill with seasonal fruit.",
+      "You can ask the farmers directly how the vegetables were grown."
+    ],
+    "recoveryPhrasesEn": [
+      "Actually, the prices are not always cheaper than a supermarket, but the quality is fresher.",
+      "Let me add that many people go just for the friendly weekend vibe."
+    ],
+    "modelResponseEn": "Every Sunday morning, a colorful farmers' market opens under white canvas tents in our neighborhood square. Wooden crates hold bright tomatoes, leafy greens, and jars of honey, while shoppers carry reusable cloth bags. Actually, prices are not always cheaper than a supermarket, yet everything tastes fresher because it was picked the day before. Let me add that many people go simply to chat with growers and enjoy the friendly weekend mood.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-085",
+    "title": "An old botanical conservatory with glass domes / Nhà kính thực vật cổ mái vòm thủy tinh",
+    "theme": "place",
+    "difficulty": "7.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Curved iron and glass dome", "role": "setting", "x": 50, "y": 18 },
+      { "label": "Tall tropical palm trees", "role": "object", "x": 34, "y": 48 },
+      { "label": "Winding stone footpath", "role": "setting", "x": 52, "y": 76 },
+      { "label": "Visitor taking photos", "role": "person", "x": 68, "y": 64 }
+    ],
+    "altText": "A visitor walks along a winding stone path beneath towering palms inside an ornate iron and glass botanical conservatory.",
+    "situationVi": "Nhà kính thực vật cổ kết hợp cả vẻ đẹp kiến trúc lẫn thiên nhiên nhiệt đới, rất phù hợp khi luyện tả một nơi ấn tượng hoặc công viên nổi tiếng. Ở band 6.5 đến 7.0, bạn có thể miêu tả khung sắt uốn cong cùng mái vòm kính, không khí hơi ẩm ấm bên trong và cảm giác như bước sang một vùng khí hậu khác ngay giữa mùa đông.",
+    "guidedQuestionsEn": [
+      "What makes the glass dome structure visually striking?",
+      "How does the temperature inside differ from the weather outside?",
+      "What educational role do botanical conservatories serve for city residents?"
+    ],
+    "usefulPhrases": [
+      "Sunlight filters through thousands of curved glass panels overhead.",
+      "Stepping inside feels like entering a warm tropical rainforest.",
+      "Winding stone paths lead past rare ferns and towering palms."
+    ],
+    "recoveryPhrasesEn": [
+      "To put it another way, it acts like a living library of rare plants.",
+      "What strikes me most is the contrast between delicate iron frames and huge leaves."
+    ],
+    "modelResponseEn": "One unforgettable place I visited is a Victorian botanical conservatory inside a city park. From outside it looks like a glass palace, and stepping in feels like entering a warm tropical forest. Sunlight filters through curved iron frames onto tall palms, ferns, and orchids along a winding stone path. What strikes me most is how peaceful it stays inside, like a living plant library where city residents can escape cold weather.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-086",
+    "title": "A small lakeside wooden pier / Bến gỗ nhỏ bên hồ nước tĩnh lặng",
+    "theme": "place",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Weathered wooden pier", "role": "setting", "x": 45, "y": 68 },
+      { "label": "Person sitting with legs dangling", "role": "person", "x": 52, "y": 54 },
+      { "label": "Still lake reflecting hills", "role": "setting", "x": 68, "y": 34 },
+      { "label": "Small tied rowboat", "role": "object", "x": 24, "y": 72 }
+    ],
+    "altText": "A person sits quietly at the end of a weathered wooden pier next to a small rowboat on a still lake reflecting distant hills.",
+    "situationVi": "Bến gỗ nhỏ bên hồ nước là hình ảnh đơn giản nhưng giúp bạn luyện tả không gian yên tĩnh rất hiệu quả. Bạn có thể bắt đầu bằng việc giới thiệu cái cầu gỗ cũ vươn ra mặt hồ phẳng lặng, có chiếc thuyền chèo buộc bên cạnh. Sau đó hãy nói xem bạn thích ngồi ở đây để làm gì: đọc sách, ngắm mặt nước hay trò chuyện riêng với một người bạn.",
+    "guidedQuestionsEn": [
+      "What objects can you see on and beside the wooden pier?",
+      "What does the surface of the lake look like on a calm day?",
+      "What quiet activity would you enjoy doing here?"
+    ],
+    "usefulPhrases": [
+      "A narrow wooden pier stretches out over the calm lake.",
+      "The water is so still that you can see the hills reflected on it.",
+      "It is an ideal spot to sit quietly and read or clear your mind."
+    ],
+    "recoveryPhrasesEn": [
+      "I mean, there is nothing fancy there, just wood, water, and fresh air.",
+      "Let me think, I usually stay until the sky turns pink."
+    ],
+    "modelResponseEn": "Near my uncle's town there is a small wooden pier that stretches out into a quiet freshwater lake. Tied to the side is an old green rowboat, and on calm afternoons the water is so flat that it mirrors the hills across the shore. I mean, there is nothing fancy there, just weathered wood, water, and clean country air. Whenever I visit, I like to sit at the edge with a book or just listen to gentle ripples until sunset.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-087",
+    "title": "A busy downtown pedestrian square / Quảng trường đi bộ sầm uất giữa trung tâm",
+    "theme": "place",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Street guitarist performing", "role": "person", "x": 34, "y": 60 },
+      { "label": "Stone water fountain", "role": "object", "x": 62, "y": 54 },
+      { "label": "Sidewalk cafe umbrellas", "role": "setting", "x": 82, "y": 48 },
+      { "label": "Pedestrians gathering", "role": "person", "x": 48, "y": 68 }
+    ],
+    "altText": "Pedestrians gather around a street guitarist near a stone fountain and shaded cafe umbrellas in a car-free downtown square.",
+    "situationVi": "Quảng trường đi bộ không có xe cộ là điểm nhấn quen thuộc khi nói về cuộc sống đô thị hiện đại. Hãy miêu tả sự kết hợp giữa nghệ sĩ đường phố chơi đàn, đài phun nước ở giữa và các quán cà phê ngoài trời xung quanh. Sau đó, hãy nêu ý kiến ngắn gọn tại sao việc cấm ô tô ở trung tâm lại giúp người dân giao lưu thoải mái hơn.",
+    "guidedQuestionsEn": [
+      "What kinds of activities happen around the fountain in this square?",
+      "Why is a car-free plaza safer and nicer for families?",
+      "Would you rather meet friends here or inside a shopping mall?"
+    ],
+    "usefulPhrases": [
+      "Because cars are banned here, people can stroll freely across the square.",
+      "A street musician often draws a small crowd near the stone fountain.",
+      "Outdoor cafe tables give the downtown area a welcoming pulse."
+    ],
+    "recoveryPhrasesEn": [
+      "Actually, it gets quite crowded on Friday nights, though in a fun way.",
+      "What I like most is watching different age groups share one open space."
+    ],
+    "modelResponseEn": "Right in the heart of our downtown is a wide pedestrian square paved in gray stone where cars are completely banned. In the middle stands a tiered fountain, and you often find a street guitarist playing acoustic songs under the trees while cafe patrons watch from umbrella-shaded tables. Actually, it gets quite crowded on Friday nights, though in a cheerful way. What I like most is seeing families, teenagers, and office workers all sharing one lively open space.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-088",
+    "title": "A hillside tea plantation in mist / Đồi chè trên sườn núi trong làn sương sớm",
+    "theme": "place",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Curved green tea terraces", "role": "setting", "x": 48, "y": 56 },
+      { "label": "Tea pickers with baskets", "role": "person", "x": 36, "y": 62 },
+      { "label": "Low morning mountain mist", "role": "setting", "x": 65, "y": 24 },
+      { "label": "Narrow dirt trail", "role": "setting", "x": 76, "y": 74 }
+    ],
+    "altText": "Workers carrying woven baskets pick leaves along curved green tea terraces as thin morning mist drifts across the hillside.",
+    "situationVi": "Đồi chè vùng cao mang lại nhiều ý tưởng hay khi nói về du lịch sinh thái hoặc cảnh đẹp vùng nông thôn. Bạn hãy tả những luống chè xanh uốn lượn theo sườn đồi như bậc thang, lớp sương mỏng vắt ngang đỉnh núi và hình ảnh người hái chè đeo gùi. Hãy chia sẻ thêm cảm giác mát dịu và bình yên khi hít thở không khí vùng cao.",
+    "guidedQuestionsEn": [
+      "How are the tea bushes arranged across the hillside?",
+      "What does the morning mist add to the scenery?",
+      "Why are highland farms becoming popular weekend destinations?"
+    ],
+    "usefulPhrases": [
+      "Neat rows of bright green tea bushes curve around the hillside.",
+      "Thin ribbons of morning mist hover just above the slopes.",
+      "City visitors come here to breathe clean air and learn how tea is picked."
+    ],
+    "recoveryPhrasesEn": [
+      "How can I explain it, the whole valley looks like soft green waves.",
+      "I should mention that it gets chilly early in the morning, so you need a jacket."
+    ],
+    "modelResponseEn": "Last autumn I visited a highland tea plantation about three hours from the city, and the scenery took my breath away. Neat rows of bright green bushes curve smoothly around the hills while thin ribbons of morning mist float over the slopes. How can I explain it, the whole valley looks like soft green waves. I should mention that it feels quite chilly at dawn, yet watching workers fill their woven baskets while sipping hot tea is unforgettable.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-089",
+    "title": "A bright co-working hub with shared tables / Không gian làm việc chung sáng sủa",
+    "theme": "place",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Remote workers on laptops", "role": "person", "x": 42, "y": 60 },
+      { "label": "Long communal worktable", "role": "object", "x": 50, "y": 72 },
+      { "label": "Glass phone booth pod", "role": "setting", "x": 80, "y": 46 },
+      { "label": "Indoor potted plants", "role": "object", "x": 20, "y": 44 }
+    ],
+    "altText": "Freelancers work on laptops at a long communal wooden table surrounded by potted plants and a glass phone booth in a bright co-working space.",
+    "situationVi": "Chủ đề làm việc từ xa và không gian làm việc chung rất phù hợp với IELTS hiện nay. Khi tả không gian này, bạn có thể nhắc đến bàn gỗ dài cho mọi người ngồi chung, cây xanh tạo cảm giác dễ chịu và buồng kính nhỏ để gọi điện thoại mà không làm phiền người khác. Hãy so sánh nhẹ giữa làm ở nhà một mình và đến không gian chung này.",
+    "guidedQuestionsEn": [
+      "What facilities make this co-working space practical for laptop users?",
+      "Why are small glass booths helpful in an open workroom?",
+      "Why do freelancers pay to work here instead of staying at home?"
+    ],
+    "usefulPhrases": [
+      "The room combines long shared desks with plenty of power outlets.",
+      "Soundproof glass pods let people take video calls in private.",
+      "Working around other focused people prevents that lonely home-office feeling."
+    ],
+    "recoveryPhrasesEn": [
+      "To be clear, it is quieter than a coffee shop yet livelier than a library.",
+      "What I mean is, you get structure without having a strict boss watching."
+    ],
+    "modelResponseEn": "Whenever I have a full day of independent projects, I like going to a bright co-working hub near my station. It has long wooden desks with built-in power sockets, leafy indoor plants, and small glass booths where you can step inside for video calls. To be clear, it is quieter than a coffee shop yet livelier than a silent library. What I mean is, seeing other people type away keeps me productive without feeling isolated at home.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-090",
+    "title": "A traditional courtyard museum / Bảo tàng kiến trúc sân trong truyền thống",
+    "theme": "place",
+    "difficulty": "7.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Tiled wooden roof eaves", "role": "setting", "x": 50, "y": 20 },
+      { "label": "Stone courtyard with lotus pond", "role": "setting", "x": 50, "y": 64 },
+      { "label": "Carved wooden pillars", "role": "object", "x": 22, "y": 48 },
+      { "label": "Guide speaking to visitors", "role": "person", "x": 72, "y": 58 }
+    ],
+    "altText": "A museum guide speaks to visitors beside carved wooden pillars overlooking a stone courtyard with a lotus pond under tiled eaves.",
+    "situationVi": "Bảo tàng mang kiến trúc sân trong truyền thống là ví dụ rất đắt giá khi nói về di sản văn hóa hoặc nơi yên tĩnh ở đô thị. Ở band 7.0, hãy chú ý tả bố cục không gian mở ở giữa đón gió và ánh sáng tự nhiên, hàng cột gỗ chạm khắc xung quanh và cảm giác bước qua cổng là tách biệt hoàn toàn khỏi tiếng ồn phố thị.",
+    "guidedQuestionsEn": [
+      "How is a traditional courtyard layout designed around light and air?",
+      "What traditional materials or craftsmanship can visitors notice?",
+      "Why do historic courtyard museums feel more immersive than modern glass boxes?"
+    ],
+    "usefulPhrases": [
+      "Wooden galleries wrap around an open stone courtyard in the center.",
+      "Curved clay roof tiles and carved pillars show traditional craftsmanship.",
+      "The building itself teaches you about history before you read a single sign."
+    ],
+    "recoveryPhrasesEn": [
+      "In other words, the architecture is part of the exhibition.",
+      "Let me put it this way: stepping through the wooden gate slows your pace down."
+    ],
+    "modelResponseEn": "One cultural landmark I always recommend is our local courtyard museum, set inside a nineteenth-century wooden residence. Four low wings with curved clay roofs wrap around a stone courtyard and a lotus pond that cools the rooms naturally. In other words, the building itself is part of the exhibition before you read any sign. Stepping through that wooden gate slows your pace and connects you with how past generations lived.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-091",
+    "title": "A shaded suburban bicycle lane / Làn đường xe đạp rợp bóng cây ngoại ô",
+    "theme": "place",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Parent and child cycling", "role": "person", "x": 42, "y": 62 },
+      { "label": "Painted green bike lane", "role": "setting", "x": 50, "y": 78 },
+      { "label": "Overhanging green trees", "role": "object", "x": 30, "y": 24 },
+      { "label": "Bicycle route sign", "role": "sign", "x": 76, "y": 38 }
+    ],
+    "altText": "A parent and child ride bicycles along a painted green suburban bike lane shaded by overhanging trees near a bike route sign.",
+    "situationVi": "Con đường đạp xe rợp bóng cây rất dễ gắn với chủ đề sức khỏe, giao thông xanh hoặc khu dân cư ngoại ô. Bạn hãy tả rõ mặt đường sơn màu riêng tách biệt với xe hơi, hàng cây che nắng và hình ảnh phụ huynh cùng trẻ nhỏ đạp xe an toàn vào cuối tuần. Câu chữ đơn giản, rõ ràng là đủ để đạt điểm tốt ở độ khó này.",
+    "guidedQuestionsEn": [
+      "What separates this bicycle lane from regular car traffic?",
+      "Who feels comfortable riding along a shaded path like this?",
+      "How do safe bike lanes encourage healthier daily habits?"
+    ],
+    "usefulPhrases": [
+      "A bright green cycle track runs separately from the main road.",
+      "Tall trees form a cool green canopy overhead.",
+      "When paths feel safe, even young kids can ride to school."
+    ],
+    "recoveryPhrasesEn": [
+      "Sorry, I mean it runs alongside the sidewalk, not in the middle of cars.",
+      "Actually, it is only two kilometers long, yet people use it every day."
+    ],
+    "modelResponseEn": "Near my aunt's house in the suburbs, there is a shaded bicycle lane that I love riding along on weekends. Sorry, I mean it runs separately beside the sidewalk, painted bright green so drivers never cross into it. Tall trees arch over the path and block the midday sun, making it cool and pleasant. Actually, it is only two kilometers long, yet seeing parents and young kids cycle safely together shows how much good paths encourage active habits.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-092",
+    "title": "An underground metro concourse during off-peak hours / Sảnh ga tàu điện ngầm lúc vắng khách",
+    "theme": "place",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Single commuter walking", "role": "person", "x": 34, "y": 64 },
+      { "label": "Row of ticket barriers", "role": "object", "x": 62, "y": 68 },
+      { "label": "Illuminated route map", "role": "sign", "x": 78, "y": 36 },
+      { "label": "Clean tiled underground hall", "role": "setting", "x": 50, "y": 24 }
+    ],
+    "altText": "A single commuter walks past ticket barriers and an illuminated transit map in a clean, brightly lit underground metro concourse.",
+    "situationVi": "Ga tàu điện ngầm lúc thấp điểm rất khác với hình ảnh chen chúc giờ đi làm, giúp bạn luyện tả sự tương phản thời gian trong câu trả lời Speaking. Bạn hãy miêu tả sàn gạch sáng bóng, hàng cổng soát vé tự động và bản đồ tuyến đường phát sáng rõ ràng. Sau đó hãy nói về cảm giác dễ chịu, có trật tự khi đi lại vào giữa buổi sáng.",
+    "guidedQuestionsEn": [
+      "How does an underground station look and sound outside rush hour?",
+      "What clear signs help first-time travelers find their line?",
+      "Why do reliable metro systems improve city life?"
+    ],
+    "usefulPhrases": [
+      "Outside rush hour, the underground concourse feels surprisingly calm and spotless.",
+      "Color-coded route maps make transfers easy even for tourists.",
+      "You only hear your footsteps and the gentle beep of ticket gates."
+    ],
+    "recoveryPhrasesEn": [
+      "What I am getting at is the huge contrast with five o'clock evening crowds.",
+      "Wait, by off-peak I mean around ten in the morning or after eight at night."
+    ],
+    "modelResponseEn": "Most people think of metro stations as noisy and packed, yet visiting the underground concourse during off-peak hours feels surprisingly peaceful. Wait, by off-peak I mean around ten in the morning, when the tiled floor looks spotless and you mostly hear the soft beep of ticket gates. Large illuminated route maps make changing lines effortless even for visitors. What I am getting at is how smoothly a city runs when public transit is clean, safe, and easy to navigate.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-093",
+    "title": "A community sports center basketball court / Sân bóng rổ tại trung tâm thể thao cộng đồng",
+    "theme": "place",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Teenagers playing pickup game", "role": "person", "x": 46, "y": 62 },
+      { "label": "Basketball hoop and backboard", "role": "object", "x": 76, "y": 28 },
+      { "label": "Painted court lines", "role": "setting", "x": 50, "y": 78 },
+      { "label": "Fence and spectator bench", "role": "object", "x": 20, "y": 66 }
+    ],
+    "altText": "Teenagers play a casual basketball game on a fenced outdoor court with freshly painted lines and a spectator bench along the side.",
+    "situationVi": "Sân thể thao khu phố là chủ đề quen thuộc khi nói về hoạt động giải trí cuối tuần hoặc nơi thanh thiếu niên hay tụ tập. Hãy miêu tả mặt sân kẻ vạch rõ nét, rổ bóng và băng ghế ngồi chờ bên lề sân. Đừng quên nhắc đến không khí vui vẻ khi các bạn trẻ chia đội chơi giao hữu sau giờ học mà không cần tốn nhiều chi phí.",
+    "guidedQuestionsEn": [
+      "What happens at this neighborhood court after school hours?",
+      "Why are free public courts valuable for teenagers?",
+      "Do you prefer playing team sports or watching from the bench?"
+    ],
+    "usefulPhrases": [
+      "After four o'clock, teenagers gather here for friendly pickup games.",
+      "The freshly painted court lines and sturdy hoops are free for everyone.",
+      "Sports centers give young people a healthy outlet away from screens."
+    ],
+    "recoveryPhrasesEn": [
+      "Even if I am terrible at shooting hoops, I still enjoy watching from the bench.",
+      "Actually, neighbors of all ages cheer from outside the fence."
+    ],
+    "modelResponseEn": "Two blocks from my school is an outdoor basketball court at the community sports center that stays busy every late afternoon. The city recently repainted the court lines and replaced the nets, and anyone can walk in and play for free. After four o'clock, high school students team up for lively pickup games while friends wait on the side bench. Even if I am terrible at shooting hoops, sitting there and cheering keeps you active and off your phone.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-094",
+    "title": "A mountainous viewpoint overlooking a valley / Điểm ngắm cảnh trên núi nhìn xuống thung lũng",
+    "theme": "place",
+    "difficulty": "7.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Hikers at wooden guardrail", "role": "person", "x": 36, "y": 60 },
+      { "label": "Winding valley river below", "role": "setting", "x": 68, "y": 54 },
+      { "label": "Distant layered mountain peaks", "role": "setting", "x": 54, "y": 22 },
+      { "label": "Trail map signboard", "role": "sign", "x": 20, "y": 68 }
+    ],
+    "altText": "Hikers pause at a wooden guardrail beside a trail map to look out over a winding river valley and layered mountain peaks.",
+    "situationVi": "Đứng trên đỉnh núi nhìn xuống thung lũng là cảnh đẹp kinh điển cho đề Part 2 về một chuyến đi bộ đường dài hoặc nơi có phong cảnh ngoạn mục. Ở mức band 7.0, bạn hãy miêu tả chiều sâu của cảnh vật: gần là lan can gỗ và tấm bản đồ đường mòn, xa hơn là dòng sông uốn lượn dưới thung lũng và những dãy núi xếp lớp mờ dần về chân trời.",
+    "guidedQuestionsEn": [
+      "What can hikers see from the foreground to the far horizon?",
+      "Why does reaching a summit viewpoint feel rewarding after a steep climb?",
+      "What simple safety features help visitors at mountain overlooks?"
+    ],
+    "usefulPhrases": [
+      "Layered mountain ridges fade into pale blue toward the horizon.",
+      "Far below in the valley, a silver river winds past tiny rooftops.",
+      "Reaching the wooden overlook makes the steep two-hour hike worthwhile."
+    ],
+    "recoveryPhrasesEn": [
+      "I do not think photos ever capture the true scale of that valley.",
+      "Let me put it simply: the wind up there clears every worry away."
+    ],
+    "modelResponseEn": "The most breathtaking viewpoint I have ever reached sits atop a ridge trail in northern Vietnam. After a steep two-hour climb, you step up to a wooden guardrail beside a trail map overlooking a deep green valley. Far below, a silver river winds past tiny villages while layered mountains fade into blue mist. I do not think photos capture that scale, and the cool mountain wind makes every tired step worthwhile.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-095",
+    "title": "A quiet second-hand bookstore / Hiệu sách cũ yên tĩnh với kệ gỗ cao",
+    "theme": "place",
+    "difficulty": "5.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Browser flipping through paperback", "role": "person", "x": 34, "y": 60 },
+      { "label": "Floor-to-ceiling wooden shelves", "role": "object", "x": 66, "y": 40 },
+      { "label": "Stacks of vintage books", "role": "object", "x": 52, "y": 74 },
+      { "label": "Handwritten genre signs", "role": "sign", "x": 72, "y": 22 }
+    ],
+    "altText": "A reader flips through a paperback surrounded by tall wooden shelves, handwritten genre signs, and neat stacks of used books.",
+    "situationVi": "Hiệu sách cũ là đề tài rất giàu cảm xúc cho người học ở mức band 5.5 vì từ vựng đơn giản mà hình ảnh lại sinh động. Bạn chỉ cần tả những kệ sách gỗ cao chạm trần, các chồng sách cũ xếp gọn trên sàn và biển tên thể loại viết tay. Hãy nói thêm lý do bạn thích tìm sách cũ: giá rẻ hơn và đôi khi tìm được cuốn sách hay bất ngờ.",
+    "guidedQuestionsEn": [
+      "What does the inside of a second-hand bookstore look and smell like?",
+      "Why do some readers prefer browsing used bookshops over buying online?",
+      "What kind of book would you look for on those tall shelves?"
+    ],
+    "usefulPhrases": [
+      "Wooden shelves packed with old paperbacks reach all the way to the ceiling.",
+      "Handwritten signs help you browse history, fiction, and travel sections.",
+      "You never know what hidden treasure you might find for half price."
+    ],
+    "recoveryPhrasesEn": [
+      "Wait, I love new books too, of course, just used shops feel cozier.",
+      "How can I say it, old paper has a warm, comforting smell."
+    ],
+    "modelResponseEn": "Hidden down a quiet alley near my high school is a tiny second-hand bookstore I still visit monthly. Tall wooden shelves packed with worn paperbacks reach the ceiling, with handwritten signs pointing to history, novels, and travel guides. Wait, I love modern bookshops too, just this place feels much cozier. How can I say it, old paper has a warm smell, and finding a rare book for half price feels like treasure.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-096",
+    "title": "An outdoor amphitheater in a city park / Sân khấu ngoài trời trong công viên",
+    "theme": "place",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Semicircular stone seating steps", "role": "setting", "x": 42, "y": 64 },
+      { "label": "Acoustic stage platform", "role": "setting", "x": 72, "y": 54 },
+      { "label": "Audience listening under dusk sky", "role": "person", "x": 34, "y": 56 },
+      { "label": "Warm stage floodlights", "role": "object", "x": 70, "y": 24 }
+    ],
+    "altText": "An evening audience sits on semicircular stone steps in a park watching performers on a warmly lit outdoor stage.",
+    "situationVi": "Sân khấu ngoài trời hình bán nguyệt là không gian văn hóa cộng đồng rất thú vị trong các thành phố hiện đại. Bạn hãy tả hàng ghế đá xếp vòng cung tự nhiên trên sườn cỏ, sân khấu đơn giản phía dưới và ánh đèn vàng ấm áp lúc chạng vạng. Hãy nói thêm về lợi ích của các buổi diễn miễn phí ngoài trời giúp nghệ thuật đến gần với mọi gia đình.",
+    "guidedQuestionsEn": [
+      "How is the seating arranged around the outdoor stage?",
+      "What events work best in a park amphitheater on warm evenings?",
+      "Why are free outdoor performances great for local communities?"
+    ],
+    "usefulPhrases": [
+      "Curved stone steps form natural seating facing a low wooden stage.",
+      "Warm lights glow against the evening sky as families bring picnic blankets.",
+      "Free concerts make live music accessible to everyone, regardless of budget."
+    ],
+    "recoveryPhrasesEn": [
+      "Of course, outdoor venues depend on dry weather, which is the only catch.",
+      "To put it another way, it turns an ordinary lawn into a shared theater."
+    ],
+    "modelResponseEn": "In the center of our main city park sits an open-air amphitheater built into a gentle grassy slope. Semicircular stone steps form natural seating facing a simple stage, where local bands and student drama clubs perform on summer weekends. Families spread blankets along the top grass under warm evening lights. Of course, outdoor venues depend on dry weather, which is the only catch, yet when the sky stays clear, free concerts bring live culture within everyone's reach.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-097",
+    "title": "A riverside floating flower market / Chợ hoa nổi ven sông buổi sáng sớm",
+    "theme": "place",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Wooden boats filled with marigolds", "role": "object", "x": 54, "y": 66 },
+      { "label": "Boat vendor handing bouquet", "role": "person", "x": 42, "y": 54 },
+      { "label": "Buyers on stone riverbank", "role": "person", "x": 20, "y": 62 },
+      { "label": "Early morning river channel", "role": "setting", "x": 76, "y": 40 }
+    ],
+    "altText": "Wooden boats overflowing with bright yellow marigolds and pink flowers pull up along a stone riverbank as vendors hand bouquets to buyers.",
+    "situationVi": "Chợ hoa ven sông vào dịp cuối năm hoặc sáng sớm là hình ảnh mang đậm nét văn hóa Việt Nam rất dễ ghi điểm trong bài thi nói. Hãy tả màu sắc rực rỡ của những chiếc thuyền gỗ chở đầy cúc vàng và hoa giấy, người bán chuyển hoa lên bờ đá và không khí rộn ràng từ lúc trời mới hửng sáng. Nhớ kể cảm xúc hào hứng của bạn khi đi dạo chọn hoa.",
+    "guidedQuestionsEn": [
+      "What colors and flowers stand out along the riverfront?",
+      "How do vendors and shoppers pass flowers between boats and the bank?",
+      "Why do local traditions like floating flower markets still attract young people?"
+    ],
+    "usefulPhrases": [
+      "Dozens of wooden boats sit packed with bright yellow marigolds and potted blossoms.",
+      "From the water, the river looks like a moving ribbon of color.",
+      "Visiting before seven in the morning lets you catch the liveliest trading."
+    ],
+    "recoveryPhrasesEn": [
+      "Let me clarify, buyers walk along the stone bank while sellers stay on the boats.",
+      "Honestly, half the crowd goes just to take photos and soak in the festive mood."
+    ],
+    "modelResponseEn": "Every year before Lunar New Year, a traditional floating flower market gathers along the canal near my grandmother's district. Wooden boats arrive before dawn loaded with bright yellow marigolds, pink peach blossoms, and small citrus trees. Let me clarify, buyers walk along the stone bank while sellers stay on the water and pass potted plants up by hand. Honestly, half the visitors go just to breathe in the floral scent and soak in that cheerful, colorful morning mood.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-098",
+    "title": "A sustainable eco-lodge surrounded by bamboo / Khu nghỉ dưỡng sinh thái giữa rừng tre",
+    "theme": "place",
+    "difficulty": "7.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Bamboo and thatch cabin", "role": "setting", "x": 52, "y": 50 },
+      { "label": "Rooftop solar panels", "role": "object", "x": 56, "y": 30 },
+      { "label": "Tall green bamboo grove", "role": "setting", "x": 20, "y": 42 },
+      { "label": "Guest relaxing on veranda", "role": "person", "x": 44, "y": 64 }
+    ],
+    "altText": "A guest relaxes on the porch of a bamboo cabin topped with solar panels surrounded by a tall green bamboo grove.",
+    "situationVi": "Du lịch bền vững và kiến trúc thân thiện với môi trường là chủ đề nâng cao rất hay gặp trong IELTS Part 2 và Part 3. Khi miêu tả khu nghỉ dưỡng sinh thái này, bạn hãy kết hợp hai chi tiết: vật liệu địa phương như tre nứa giúp nhà mát tự nhiên, và pin mặt trời trên mái giúp giảm điện lưới. Hãy nói thêm vì sao du khách hiện đại ngày càng thích kiểu lưu trú gần thiên nhiên này.",
+    "guidedQuestionsEn": [
+      "Which natural and clean-energy features appear in this eco-lodge?",
+      "How does staying among bamboo differ from a standard concrete hotel?",
+      "Why should tourism businesses invest in eco-friendly design?"
+    ],
+    "usefulPhrases": [
+      "The cabins are crafted from local bamboo with wide shaded verandas.",
+      "Discreet solar panels on the roof supply clean electricity for lighting.",
+      "Travelers increasingly prefer peaceful retreats that protect local nature."
+    ],
+    "recoveryPhrasesEn": [
+      "What I mean by sustainable is that it leaves a very light footprint on the land.",
+      "To put it briefly, comfort does not always require marble lobbies or air conditioning."
+    ],
+    "modelResponseEn": "During a weekend trip last spring, I stayed at a small eco-lodge tucked inside a quiet bamboo grove. The cabins were built from treated bamboo with breezy verandas and discreet solar panels on the roofs for hot water and lighting. What I mean by sustainable is that it leaves a light footprint while keeping guests comfortable without heavy air conditioning. Waking up to rustling bamboo feels far more restorative than a concrete hotel.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-099",
+    "title": "A brightly lit 24-hour convenience store / Cửa hàng tiện lợi sáng đèn suốt đêm",
+    "theme": "place",
+    "difficulty": "6.0",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Glowing glass storefront", "role": "setting", "x": 50, "y": 42 },
+      { "label": "Neat snack and drink aisles", "role": "object", "x": 64, "y": 56 },
+      { "label": "Night shift clerk at register", "role": "person", "x": 30, "y": 58 },
+      { "label": "Open 24 hours neon sign", "role": "sign", "x": 24, "y": 24 }
+    ],
+    "altText": "A brightly lit 24-hour convenience store glows at night, showing neat snack aisles and a clerk behind the front counter through glass windows.",
+    "situationVi": "Cửa hàng tiện lợi mở 24 giờ là hình ảnh quen thuộc với sinh viên và người làm việc muộn ở thành phố. Bạn hãy miêu tả ánh đèn sáng ấm rọi ra vỉa hè tối, các kệ đồ ăn nhanh gọn gàng và nhân viên trực quầy thu ngân. Sau đó, hãy nêu lý do những cửa hàng nhỏ này mang lại cảm giác an toàn và tiện lợi cho người đi học hoặc đi làm về khuya.",
+    "guidedQuestionsEn": [
+      "How does a 24-hour convenience store stand out on a dark street?",
+      "Who relies on these stores late at night?",
+      "Besides buying snacks, what other practical services do they offer?"
+    ],
+    "usefulPhrases": [
+      "Its bright glass windows glow like a beacon on a quiet street at night.",
+      "Inside, you find hot coffee, microwave meals, and basic toiletries.",
+      "Having a well-lit store open all night makes walking home feel safer."
+    ],
+    "recoveryPhrasesEn": [
+      "Actually, I try not to snack late at night, though it is handy during exam week.",
+      "What I appreciate is that everything is quick and clearly priced."
+    ],
+    "modelResponseEn": "On the corner near my dorm stands a 24-hour convenience store whose bright glass windows glow like a friendly lantern after midnight. Inside, neat aisles hold hot coffee, steamed buns, notebooks, and basic medicine, with a polite clerk always at the front counter. Actually, I try not to eat late snacks too often, though during exam week it is a lifesaver. Even better, having a well-lit place open all night makes the whole street feel much safer.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "vsp-100",
+    "title": "A renovated industrial warehouse food hall / Khu ẩm thực cải tạo từ nhà kho cũ",
+    "theme": "place",
+    "difficulty": "6.5",
+    "isOfficialIeltsFormat": false,
+    "disclaimerVi": "Hoạt động luyện phản xạ nói qua hình ảnh tình huống (không phải dạng đề mô tả tranh trong kỳ thi IELTS chính thức).",
+    "sceneElements": [
+      { "label": "Exposed steel roof beams", "role": "setting", "x": 50, "y": 18 },
+      { "label": "Row of indie food kitchens", "role": "setting", "x": 72, "y": 48 },
+      { "label": "Long shared picnic tables", "role": "object", "x": 42, "y": 72 },
+      { "label": "Groups of friends dining", "role": "person", "x": 48, "y": 62 }
+    ],
+    "altText": "Groups of friends eat together at long shared wooden tables inside a renovated brick warehouse lined with independent food stalls under steel beams.",
+    "situationVi": "Xu hướng cải tạo nhà kho hoặc nhà máy cũ thành khu ẩm thực, không gian sáng tạo rất hay được nhắc đến trong IELTS về quy hoạch đô thị. Hãy miêu tả trần nhà cao với xà thép lộ thiên, tường gạch cũ kết hợp cùng các quầy ăn nhỏ đa dạng món và dãy bàn chung dài. Hãy giải thích vì sao kiểu khu ẩm thực này giải quyết tốt chuyện nhóm bạn mỗi người thích ăn một món khác nhau.",
+    "guidedQuestionsEn": [
+      "What industrial features remain visible inside this renovated hall?",
+      "Why are food halls ideal when a large group of friends cannot agree on one cuisine?",
+      "How does reusing old warehouses benefit a changing neighborhood?"
+    ],
+    "usefulPhrases": [
+      "They turned a former brick warehouse into a lively indoor food hall.",
+      "High steel beams overhead give the dining space an airy, industrial look.",
+      "Everyone in a group can order from a different stall and still sit together."
+    ],
+    "recoveryPhrasesEn": [
+      "To clarify, it is not a noisy factory anymore, just keeps that cool brick style.",
+      "In short, it rescues an empty building and helps small food chefs start out."
+    ],
+    "modelResponseEn": "A popular hangout spot near the port is a food hall inside a renovated brick warehouse. To clarify, it is not a noisy factory anymore; it simply keeps the high steel roof beams and huge windows while housing fifteen small independent kitchens. Everyone in a group of friends can pick a different dish, from tacos to noodle soup, and still eat together at shared wooden tables. It turns an old building into a lively hub.",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  }
+]

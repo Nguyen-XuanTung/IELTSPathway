@@ -1,0 +1,737 @@
+[
+  {
+    "id": "wt1-191",
+    "title": "Cơ cấu năng lượng tái tạo và tỷ trọng điện sạch tại ba quốc gia",
+    "skill": "writing_task_1",
+    "topic": "three-country-renewable-mix",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Kết hợp mô tả biểu đồ cột chồng tĩnh (100% cơ cấu nguồn tái tạo) với biểu đồ đường biến thiên theo thời gian",
+      "Đối chiếu nguồn điện sạch chủ lực khác nhau giữa ba quốc gia trong cùng một phân tích",
+      "Trình bày số liệu chính xác mà không nhầm lẫn giữa tỷ trọng trong nhóm tái tạo và tỷ trọng trong tổng sản lượng điện"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (supplied, dominated, climbed, surged) cho cả biểu đồ cột chồng năm 2023 và biểu đồ đường giai đoạn 2005 đến 2023 vì mọi mốc thời gian đều đã kết thúc trong quá khứ.",
+    "promptEn": "The stacked bar chart compares the renewable energy mix by source in Denmark, Costa Rica, and Uruguay in 2023, while the line graph shows the share of total electricity generated from renewables in these three countries between 2005 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Renewable Energy Mix (2023) and Renewable Share of Electricity (2005 to 2023)",
+      "primary": {
+        "kind": "bar",
+        "title": "Renewable Electricity Mix by Source (2023)",
+        "orientation": "vertical",
+        "stacked": true,
+        "xLabel": "Country",
+        "yLabel": "Share of renewable electricity (%)",
+        "unit": "%",
+        "categories": ["Denmark", "Costa Rica", "Uruguay"],
+        "series": [
+          { "name": "Wind", "values": [68, 14, 42] },
+          { "name": "Hydropower", "values": [2, 74, 46] },
+          { "name": "Solar", "values": [12, 5, 6] },
+          { "name": "Bioenergy", "values": [18, 7, 6] }
+        ]
+      },
+      "secondary": {
+        "kind": "line",
+        "title": "Renewable Share of Total Electricity Generation (2005 to 2023)",
+        "xLabel": "Year",
+        "yLabel": "Share of total electricity (%)",
+        "unit": "%",
+        "xCategories": ["2005", "2011", "2017", "2023"],
+        "series": [
+          { "name": "Denmark", "values": [27, 41, 67, 82] },
+          { "name": "Costa Rica", "values": [84, 89, 96, 98] },
+          { "name": "Uruguay", "values": [52, 61, 88, 94] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Mỗi quốc gia có cấu trúc năng lượng tái tạo riêng biệt vào năm 2023: Đan Mạch phụ thuộc chủ yếu vào điện gió (68%), Costa Rica dựa vào thủy điện (74%), còn Uruguay cân bằng giữa thủy điện (46%) và điện gió (42%).",
+      "Cả ba quốc gia đều tăng mạnh tỷ trọng điện tái tạo trong tổng sản lượng điện từ 2005 đến 2023, trong đó Đan Mạch có bước nhảy vọt lớn nhất (từ 27% lên 82%) còn Costa Rica luôn dẫn đầu (84% lên 98%)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng so sánh cơ cấu nguồn điện tái tạo tại Đan Mạch, Costa Rica và Uruguay năm 2023, còn biểu đồ đường theo dõi tỷ trọng điện tái tạo trên tổng điện năng từ 2005 đến 2023.",
+      "overview": "Nêu hai điểm khái quát: cả ba nước đều mở rộng đáng kể tỷ trọng điện sạch, và mỗi nước dựa vào nguồn chủ lực khác nhau (gió ở Đan Mạch, thủy điện ở Costa Rica, kết hợp cả hai ở Uruguay).",
+      "body1": "Phân tích biểu đồ cột chồng năm 2023: Đan Mạch dẫn đầu về gió (68%), bioenergy (18%) và mặt trời (12%), thủy điện chỉ 2%; Costa Rica đạt 74% thủy điện và 14% gió; Uruguay có 46% thủy điện và 42% gió.",
+      "body2": "Phân tích biểu đồ đường (2005 đến 2023): Costa Rica dẫn đầu suốt kỳ (84% lên 98%), Uruguay tăng mạnh (52% lên 94%), còn Đan Mạch tăng nhanh nhất từ 27% lên 82%."
+    },
+    "hints": [
+      "Phân biệt rạch ròi hai mẫu số: biểu đồ cột chồng tính phần trăm trong nhóm điện tái tạo, còn biểu đồ đường tính phần trăm trên toàn bộ điện năng quốc gia.",
+      "Trong phần Overview, hãy nêu sự khác biệt về nguồn chủ lực ở biểu đồ cột và xu hướng tăng chung ở biểu đồ đường mà chưa cần chèn con số.",
+      "Nhóm các nguồn nhỏ như mặt trời và sinh khối của Uruguay (cùng 6%) vào một cụm từ gọn để tiết kiệm số từ."
+    ],
+    "vietL1TrapsVi": [
+      "Nhầm lẫn diễn đạt '68% of Denmark's total electricity came from wind' thay vì '68% of Denmark's renewable electricity came from wind'.",
+      "Thiếu giới từ đúng khi nêu điểm đầu và điểm cuối trên biểu đồ đường, ví dụ viết nhầm 'surged 82%' thay vì 'surged from 27% to 82%'."
+    ],
+    "modelBand75En": "The stacked bar chart illustrates the composition of renewable electricity across Denmark, Costa Rica, and Uruguay in 2023, while the line graph tracks the proportion of total power derived from renewables from 2005 to 2023.\n\nOverall, all three nations substantially expanded their renewable electricity shares, with Costa Rica and Uruguay surpassing 90% by 2023. Regarding the 2023 energy mix, each country relied on a distinct dominant profile: wind in Denmark, hydropower in Costa Rica, and a near-equal balance of both in Uruguay.\n\nIn the 2023 breakdown, wind power supplied 68% of Denmark's renewable output, ahead of bioenergy at 18% and solar at 12%, while hydro contributed just 2%. Conversely, hydropower dominated Costa Rica's mix at 74%, with wind providing 14%, bioenergy 7%, and solar 5%. Uruguay exhibited a dual structure, combining 46% hydropower with 42% wind and 6% each from solar and bioenergy.\n\nBetween 2005 and 2023, Costa Rica led consistently, climbing from 84% to 98%. Uruguay rose sharply from 52% to 94%, whereas Denmark recorded the steepest expansion, surging from 27% to 82%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ tách bạch rõ hai đơn vị đo khác nhau ở hai biểu đồ, trình bày đầy đủ 100% cơ cấu của từng nước một cách súc tích ('6% each from solar and bioenergy') và nêu bật được cả nước dẫn đầu tuyệt đối (Costa Rica) lẫn nước có tốc độ tăng nhanh nhất (Đan Mạch).",
+    "usefulExpressions": [
+      "derived from renewables",
+      "relied on a distinct dominant profile",
+      "exhibited a dual structure",
+      "recorded the steepest expansion"
+    ]
+  },
+  {
+    "id": "wt1-192",
+    "title": "Biến động tỷ suất sinh và chi phí giữ trẻ qua bốn thập kỷ",
+    "skill": "writing_task_1",
+    "topic": "fertility-rate-childcare-cost",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả xu hướng nghịch biến kéo dài 40 năm giữa tỷ suất sinh và gánh nặng chi phí nuôi trẻ",
+      "So sánh song song khu vực đô thị và nông thôn trên cả hai biểu đồ có đơn vị khác nhau",
+      "Sử dụng chính xác số thập phân cho tỷ suất sinh và phần trăm thu nhập cho chi phí giữ trẻ"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Sử dụng thì quá khứ đơn (stood at, declined, rose, reached) vì toàn bộ chuỗi số liệu bốn thập kỷ từ 1985 đến 2025 đã hoàn tất.",
+    "promptEn": "The line graph shows the total fertility rate (average births per woman) in urban and rural areas of an industrialised nation across four decades from 1985 to 2025, while the bar chart illustrates average annual childcare costs as a percentage of median household income over the same period. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Fertility Rate and Childcare Cost Burden (1985 to 2025)",
+      "primary": {
+        "kind": "line",
+        "title": "Total Fertility Rate by Area (1985 to 2025)",
+        "xLabel": "Year",
+        "yLabel": "Average births per woman",
+        "unit": "births per woman",
+        "xCategories": ["1985", "1995", "2005", "2015", "2025"],
+        "series": [
+          { "name": "Urban areas", "values": [1.8, 1.5, 1.3, 1.1, 0.9] },
+          { "name": "Rural areas", "values": [2.5, 2.2, 1.9, 1.6, 1.4] }
+        ]
+      },
+      "secondary": {
+        "kind": "bar",
+        "title": "Annual Childcare Cost as Share of Household Income",
+        "orientation": "vertical",
+        "stacked": false,
+        "xLabel": "Year",
+        "yLabel": "Percentage of household income (%)",
+        "unit": "% of income",
+        "categories": ["1985", "1995", "2005", "2015", "2025"],
+        "series": [
+          { "name": "Urban areas", "values": [11, 15, 21, 27, 32] },
+          { "name": "Rural areas", "values": [7, 10, 14, 18, 22] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Tỷ suất sinh giảm đều đặn ở cả hai khu vực suốt 40 năm, với khu vực đô thị xuống dưới mức 1.0 (còn 0.9 con/phụ nữ) vào năm 2025.",
+      "Chi phí giữ trẻ tính theo phần trăm thu nhập hộ gia đình tăng gần gấp ba ở đô thị (11% lên 32%) và hơn gấp ba ở nông thôn (7% lên 22%), tạo ra bức tranh nghịch chiều rõ rệt."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ đường theo dõi tỷ suất sinh (số con trung bình mỗi phụ nữ) và biểu đồ cột thể hiện gánh nặng chi phí giữ trẻ (% thu nhập hộ gia đình) tại vùng đô thị và nông thôn từ 1985 đến 2025.",
+      "overview": "Nhấn mạnh mối quan hệ trái chiều rõ rệt: tỷ suất sinh giảm liên tục ở cả hai nơi trong khi chi phí giữ trẻ tăng mạnh; vùng đô thị luôn có mức sinh thấp hơn và chi phí đắt đỏ hơn nông thôn.",
+      "body1": "Trình bày biểu đồ đường: năm 1985, tỷ suất sinh ở đô thị là 1.8 và nông thôn là 2.5; cả hai giảm đều qua từng thập kỷ, lần lượt còn 1.3 và 1.9 năm 2005 trước khi chạm 0.9 và 1.4 năm 2025.",
+      "body2": "Trình bày biểu đồ cột: chi phí giữ trẻ ở đô thị tăng gần gấp ba từ 11% lên 32% thu nhập, trong khi nông thôn tăng từ 7% lên 22%, thu hẹp phần nào chênh lệch tỷ lệ nhưng vẫn thấp hơn đáng kể."
+    },
+    "hints": [
+      "Không suy diễn nguyên nhân ngoài biểu đồ như 'vì kinh tế khó khăn nên người dân không sinh con'; chỉ mô tả xu hướng nghịch biến trực tiếp trên số liệu.",
+      "Giữ đúng đơn vị 'births per woman' cho biểu đồ đường và '% of median household income' cho biểu đồ cột.",
+      "Chú ý khoảng cách giữa đô thị và nông thôn: ở chi phí giữ trẻ, khoảng cách tăng từ 4 điểm phần trăm (1985) lên 10 điểm phần trăm (2025)."
+    ],
+    "vietL1TrapsVi": [
+      "Viết nhầm 'fertility rate fell by 0.9%' khi đơn vị thực tế là số con trung bình trên mỗi phụ nữ (births per woman), không phải phần trăm.",
+      "Nhầm 'gấp ba' thành 'increased three times to 32%' thay vì 'nearly tripled from 11% to 32%'."
+    ],
+    "modelBand75En": "The line graph tracks total fertility rates across urban and rural areas of an industrialised country from 1985 to 2025, while the bar chart compares annual childcare costs as a proportion of median household income over the same four decades.\n\nOverall, fertility fell continuously in both settings as childcare affordability worsened markedly. Throughout the 40-year period, rural areas maintained higher birth rates and lower childcare cost burdens than cities.\n\nIn 1985, urban fertility stood at 1.8 births per woman, noticeably below the rural average of 2.5. Both figures declined steadily each decade, reaching 1.3 and 1.9 respectively in 2005. By 2025, urban fertility had halved to 0.9 births per woman, whereas rural areas fell to 1.4.\n\nConversely, childcare expenses consumed a rapidly growing share of household income. Urban costs nearly tripled from 11% in 1985 to 21% in 2005 and 32% in 2025. Rural expenses followed a parallel upward path, more than tripling from 7% to 22%, though the urban-rural gap widened from 4 to 10 percentage points.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì kiểm soát rất tốt hai hệ đơn vị khác nhau, dùng phép tính chính xác ('halved to 0.9', 'nearly tripled from 11%', 'widened from 4 to 10 percentage points') và giữ giọng văn khách quan chuẩn IELTS Academic khi ghép hai xu hướng đối nghịch.",
+    "usefulExpressions": [
+      "childcare affordability worsened markedly",
+      "followed a parallel upward path",
+      "had halved to",
+      "widened from 4 to 10 percentage points"
+    ]
+  },
+  {
+    "id": "wt1-193",
+    "title": "Giá nhà trung vị, thu nhập hộ gia đình và khả năng chi trả theo vùng năm 2024",
+    "skill": "writing_task_1",
+    "topic": "regional-housing-affordability",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Liên kết biểu đồ cột ghép (giá nhà và thu nhập) với bảng chỉ số (tỷ lệ giá/thu nhập và tỷ lệ sở hữu nhà)",
+      "Diễn đạt ngôn ngữ so sánh tĩnh cho dữ liệu một năm (không dùng động từ tăng giảm thời gian)",
+      "Trích dẫn chính xác nhiều loại đơn vị: nghìn USD, hệ số tỷ lệ và phần trăm"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (recorded, stood at, registered, reached) vì toàn bộ dữ liệu phản ánh một năm cố định trong quá khứ (2024). Tuyệt đối tránh dùng từ chỉ biến đổi theo thời gian như rose hay declined.",
+    "promptEn": "The bar chart compares median house prices and median annual household incomes across five regions of a country in 2024 (in thousand USD), while the table provides the corresponding price-to-income ratios and homeownership rates. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Regional Housing Prices, Household Income, and Ownership Indicators (2024)",
+      "primary": {
+        "kind": "bar",
+        "title": "Median House Price vs Median Annual Income by Region (2024)",
+        "orientation": "vertical",
+        "stacked": false,
+        "xLabel": "Region",
+        "yLabel": "Amount (thousand USD)",
+        "unit": "thousand USD",
+        "categories": ["Metro Coast", "Capital District", "Northern Belt", "Central Plains", "Southern Hills"],
+        "series": [
+          { "name": "Median house price", "values": [640, 520, 340, 270, 210] },
+          { "name": "Median annual income", "values": [80, 74, 62, 54, 48] }
+        ]
+      },
+      "secondary": {
+        "kind": "table",
+        "title": "Housing Affordability and Homeownership Rate (2024)",
+        "unitNote": "Price-to-income ratio (multiple) and Homeownership rate (%)",
+        "columns": ["Price-to-income ratio", "Homeownership rate (%)"],
+        "rows": [
+          { "label": "Metro Coast", "cells": [8.0, 51] },
+          { "label": "Capital District", "cells": [7.0, 56] },
+          { "label": "Northern Belt", "cells": [5.5, 66] },
+          { "label": "Central Plains", "cells": [5.0, 71] },
+          { "label": "Southern Hills", "cells": [4.4, 76] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Giá nhà chênh lệch rất lớn giữa các vùng (Metro Coast đắt gấp hơn ba lần Southern Hills), trong khi chênh lệch thu nhập lại hẹp hơn nhiều.",
+      "Vùng có giá nhà và tỷ số giá trên thu nhập càng cao thì tỷ lệ sở hữu nhà càng thấp (Metro Coast tỷ số 8.0 nhưng chỉ 51% sở hữu nhà, ngược lại Southern Hills tỷ số 4.4 đạt 76%)."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải đề bài: biểu đồ cột đối chiếu giá nhà trung vị và thu nhập hộ gia đình hằng năm (nghìn USD) tại 5 vùng năm 2024, còn bảng số liệu cung cấp tỷ số giá/thu nhập và tỷ lệ sở hữu nhà.",
+      "overview": "Nêu quy luật nghịch đảo giữa khả năng chi trả và quyền sở hữu: giá nhà chênh lệch mạnh hơn thu nhập rất nhiều, khiến các vùng đắt đỏ nhất có tỷ lệ sở hữu nhà thấp nhất.",
+      "body1": "Mô tả biểu đồ cột: Metro Coast dẫn đầu giá nhà (640 nghìn USD) và thu nhập (80 nghìn USD), kế tiếp là Capital District (520 và 74 nghìn USD); ba vùng còn lại có giá nhà thấp hơn hẳn từ 340 xuống 210 nghìn USD với thu nhập 62 xuống 48 nghìn USD.",
+      "body2": "Mô tả bảng chỉ số: tỷ số giá/thu nhập giảm dần từ 8.0 ở Metro Coast và 7.0 ở Capital District xuống 4.4 ở Southern Hills, kéo theo tỷ lệ sở hữu nhà tăng ngược từ 51% lên 76%."
+    },
+    "hints": [
+      "Đây là biểu đồ tĩnh một năm (2024), nên dùng cụm như 'was highest in', 'ranked lowest at', 'ranged from ... to ...' thay cho 'increased' hay 'dropped'.",
+      "Nhấn mạnh phép so sánh độ rộng khoảng cách: giá nhà cao nhất gấp hơn 3 lần nơi thấp nhất (640 so với 210), nhưng thu nhập cao nhất chưa tới gấp đôi nơi thấp nhất (80 so với 48).",
+      "Phân biệt rõ '8.0 times annual income' (hệ số) với '51%' (tỷ lệ sở hữu nhà)."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng động từ biến thiên thời gian cho bảng xếp hạng theo vùng (ví dụ viết 'homeownership increased from Metro Coast to Southern Hills').",
+      "Quên ghi đơn vị 'thousand USD' hoặc nhầm 640 thành 640 dollars."
+    ],
+    "modelBand75En": "The bar chart compares median house prices and annual household incomes across five regions in 2024, while the table presents price-to-income ratios and homeownership rates.\n\nOverall, property prices varied far more sharply across regions than household incomes. Consequently, regions with the least affordable housing recorded the lowest homeownership rates, whereas more affordable areas achieved substantially higher ownership.\n\nMetro Coast was the costliest market, with median housing at 640 thousand USD and income at 80 thousand USD. Capital District followed at 520 thousand USD for housing and 74 thousand USD for income. By contrast, Northern Belt, Central Plains, and Southern Hills recorded much lower house prices of 340, 270, and 210 thousand USD respectively, while incomes ranged more narrowly from 62 to 48 thousand USD.\n\nThe table reflects this gap: Metro Coast had the highest price-to-income ratio at 8.0 and the lowest ownership rate at 51%, whereas Capital District posted 7.0 and 56%. Conversely, Southern Hills combined a ratio of 4.4 with a 76% ownership rate, ahead of Central Plains at 71% and Northern Belt at 66%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì nắm trúng trọng tâm phân tích (giá nhà phân hóa mạnh hơn thu nhập nên quyết định tỷ lệ sở hữu nhà), sử dụng chuẩn ngôn ngữ so sánh tĩnh không mắc lỗi thời gian và trích dẫn chính xác cả ba loại đơn vị.",
+    "usefulExpressions": [
+      "varied far more sharply",
+      "with the least affordable housing",
+      "ranged more narrowly from",
+      "the table reflects this gap"
+    ]
+  },
+  {
+    "id": "wt1-194",
+    "title": "Doanh thu quảng cáo truyền thông số và báo in giai đoạn 2010 đến 2030",
+    "skill": "writing_task_1",
+    "topic": "digital-print-ad-revenue",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Xử lý thành thạo biểu đồ đường nhiều chuỗi có cả số liệu quá khứ và dự báo tương lai",
+      "Nhóm năm kênh truyền thông theo hai xu hướng đối lập: tăng trưởng số và suy thoái báo in",
+      "Sử dụng chính xác thì quá khứ đơn cho giai đoạn 2010 đến 2024 và ngôn ngữ dự báo cho năm 2030"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Biểu đồ kết hợp quá khứ và tương lai (Mixed time): dùng thì quá khứ đơn (led, overtook, fell, reached) cho giai đoạn 2010 đến 2024, và dùng các cấu trúc dự báo (is projected to, is forecast to, will decline to) cho mốc 2030.",
+    "promptEn": "The line graph illustrates global advertising revenue across five digital and print media channels from 2010 to 2024, with projections for 2030 (in billion USD). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Global Advertising Revenue by Media Channel (2010 to 2030 Projected)",
+      "xLabel": "Year",
+      "yLabel": "Advertising revenue (billion USD)",
+      "unit": "billion USD",
+      "xCategories": ["2010", "2015", "2020", "2024", "2030"],
+      "series": [
+        { "name": "Search ads", "values": [32, 68, 134, 210, 295] },
+        { "name": "Social video ads", "values": [5, 24, 88, 165, 260] },
+        { "name": "Digital display", "values": [18, 41, 76, 112, 155] },
+        { "name": "Print newspapers", "values": [96, 68, 39, 26, 15] },
+        { "name": "Print magazines", "values": [44, 34, 21, 14, 9] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Có sự đảo ngược hoàn toàn vị thế thị trường: báo in dẫn đầu vào năm 2010 (96 tỷ USD) nhưng tụt xuống nhóm thấp nhất, trong khi quảng cáo tìm kiếm và video mạng xã hội vươn lên thống trị.",
+      "Tất cả ba kênh số được dự báo tiếp tục tăng mạnh tới năm 2030 (Search đạt 295 tỷ USD, Social video 260 tỷ USD), còn cả hai kênh báo in đều tiếp tục thu hẹp."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ đường theo dõi doanh thu quảng cáo toàn cầu (tỷ USD) trên 5 kênh số và báo in từ 2010 đến 2024, kèm dự báo cho năm 2030.",
+      "overview": "Nêu bức tranh tương phản rõ rệt: ba kênh kỹ thuật số tăng mạnh xuyên suốt và được dự báo tiếp tục mở rộng tới 2030, trong khi báo và tạp chí in suy giảm liên tục sau khi từng dẫn đầu vào năm 2010.",
+      "body1": "Nhóm ba kênh kỹ thuật số: Search tăng từ 32 tỷ (2010) lên 210 tỷ (2024) và dự báo chạm 295 tỷ năm 2030; Social video bứt phá mạnh nhất từ 5 tỷ lên 165 tỷ (2024) và dự kiến 260 tỷ (2030); Digital display tăng đều từ 18 lên 112 tỷ rồi 155 tỷ.",
+      "body2": "Nhóm hai kênh báo in: Print newspapers dẫn đầu ở 96 tỷ năm 2010, bằng mức Search ở 68 tỷ năm 2015, giảm còn 26 tỷ (2024) và dự báo còn 15 tỷ (2030); Print magazines giảm liên tục từ 44 xuống 14 tỷ và dự kiến chỉ còn 9 tỷ."
+    },
+    "hints": [
+      "Luôn tách biệt quá khứ đã xảy ra (đến 2024) và dự báo (2030) bằng cụm từ như 'is projected to reach' hoặc 'is expected to drop to'.",
+      "Điểm giao cắt năm 2015 rất đáng chú ý: doanh thu Search ads và Print newspapers gặp nhau cùng ở mốc 68 tỷ USD.",
+      "Gom 3 đường tăng vào Body 1 và 2 đường giảm vào Body 2 giúp bài viết không bị rối khi biểu đồ có tới 5 đường."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng thì quá khứ đơn cho cả mốc tương lai 2030 (ví dụ viết 'Search ads reached 295 billion in 2030'), mất điểm ngữ pháp nghiêm trọng.",
+      "Liệt kê rời rạc cả 5 mốc cho từng đường khiến bài vượt quá 220 từ và thiếu trọng tâm."
+    ],
+    "modelBand75En": "The line graph depicts global advertising revenue across three digital channels and two print formats between 2010 and 2024, along with projections for 2030.\n\nOverall, digital advertising expanded rapidly and is forecast to grow further by 2030, whereas print media declined continuously after initially dominating the market. Search advertising and social video are projected to remain the two largest revenue generators.\n\nSearch ads rose from 32 billion USD in 2010 to 134 billion in 2020 and 210 billion in 2024, and are projected to reach 295 billion USD by 2030. Social video surged fastest, jumping from 5 billion USD in 2010 to 165 billion in 2024, with 260 billion expected in 2030. Digital display grew steadily from 18 to 112 billion USD, reaching a forecast 155 billion USD.\n\nConversely, print newspapers led at 96 billion USD in 2010, matched search at 68 billion in 2015, and fell to 26 billion in 2024, before a projected 15 billion in 2030. Print magazines shrank from 44 to 14 billion USD and are forecast at 9 billion.",
+    "explanationVi": "Bài viết kiểm soát xuất sắc thì động từ hỗn hợp (quá khứ đơn cho 2010-2024 và cấu trúc dự báo bị động cho 2030), chọn đúng điểm giao cắt năm 2015 (68 tỷ USD) và phân nhóm 3 kênh tăng đối lập 2 kênh giảm rất mạch lạc.",
+    "usefulExpressions": [
+      "is projected to reach",
+      "saw the fastest relative surge",
+      "matched search at",
+      "are forecast to reach"
+    ]
+  },
+  {
+    "id": "wt1-195",
+    "title": "Tỷ lệ người trưởng thành tham gia tình nguyện theo độ tuổi và giới tính",
+    "skill": "writing_task_1",
+    "topic": "adult-volunteering-demographics",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh biểu đồ cột kép theo nhóm tuổi và giới tính trong một năm khảo sát",
+      "Nhận diện điểm trũng (25 đến 34 tuổi), điểm đỉnh (trung niên) và điểm đảo chiều ở nhóm cao tuổi (65+)",
+      "Diễn đạt chính xác khoảng cách điểm phần trăm giữa nam và nữ qua từng độ tuổi"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (volunteered, participated, outpaced, dipped) vì số liệu khảo sát thuộc năm 2023. Lưu ý tránh dùng ngôn ngữ biến đổi theo thời gian vì trục ngang biểu diễn các nhóm tuổi khác nhau cùng năm.",
+    "promptEn": "The bar chart compares the percentage of men and women participating in regular community volunteering across six age groups in Canada in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Regular Adult Volunteering by Age Group and Gender in Canada (2023)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Age group (years)",
+      "yLabel": "Participation rate (%)",
+      "unit": "%",
+      "categories": ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"],
+      "series": [
+        { "name": "Women", "values": [31, 27, 42, 46, 44, 38] },
+        { "name": "Men", "values": [25, 23, 35, 39, 41, 43] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Phụ nữ có tỷ lệ tham gia tình nguyện cao hơn nam giới ở năm nhóm tuổi đầu tiên (18 đến 64), đạt đỉnh ở nhóm 45 đến 54 tuổi (46% so với 39%).",
+      "Nam giới chỉ vượt phụ nữ ở nhóm cao tuổi nhất 65+ (43% so với 38%), đồng thời tỷ lệ của cả hai giới đều chạm mức thấp nhất ở nhóm 25 đến 34 tuổi."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột so sánh tỷ lệ nam và nữ tham gia tình nguyện cộng đồng thường xuyên theo sáu nhóm tuổi tại Canada năm 2023.",
+      "overview": "Nêu hai đặc điểm bao quát: phụ nữ tham gia nhiều hơn nam ở hầu hết các độ tuổi ngoại trừ nhóm 65+, và tỷ lệ tham gia của hai giới đều thấp hơn ở người trẻ so với nhóm trung niên trở lên.",
+      "body1": "Tập trung vào ba nhóm tuổi đầu (18-24, 25-34, 35-44): cả hai giới giảm nhẹ xuống đáy ở 25-34 (27% nữ, 23% nam) rồi bật tăng mạnh ở 35-44 (42% nữ, 35% nam), nơi phụ nữ luôn dẫn trước từ 4 đến 7 điểm phần trăm.",
+      "body2": "Phân tích ba nhóm lớn tuổi hơn (45-54, 55-64, 65+): phụ nữ đạt đỉnh 46% ở tuổi 45-54 rồi hạ xuống 44% và 38%, trong khi nam giới tiếp tục tăng đều từ 39% lên 41% và đạt đỉnh 43% ở nhóm 65+, vượt qua nữ giới."
+    },
+    "hints": [
+      "Chia thân bài tại ngưỡng tuổi 45 hoặc giữa nhóm trẻ (18-34) và trung niên/cao tuổi (35+) để làm nổi bật điểm trũng và điểm đảo chiều.",
+      "Khi nói về chênh lệch giữa hai con số phần trăm (ví dụ 42% và 35%), hãy dùng '7 percentage points' chứ không dùng '7%'.",
+      "Nhớ đối chiếu sự trái ngược ở cuối biểu đồ: nữ giảm từ 46% xuống 38% trong khi nam tiếp tục tăng lên đỉnh 43%."
+    ],
+    "vietL1TrapsVi": [
+      "Viết 'volunteering increased with age' một cách tuyệt đối mà bỏ qua hai điểm gãy quan trọng (giảm ở tuổi 25-34 và nữ giảm từ tuổi 55 trở đi).",
+      "Lặp từ 'percentage' quá nhiều lần; nên thay bằng 'participation rate', 'proportion', 'share' hoặc 'figure'."
+    ],
+    "modelBand75En": "The bar chart compares the proportion of Canadian men and women who engaged in regular community volunteering across six age brackets in 2023.\n\nOverall, women volunteered at higher rates than men in every bracket under 65, whereas men overtook women in the oldest cohort. Participation was lowest among adults aged 25 to 34 for both genders before rising substantially in middle age.\n\nAmong younger adults, 31% of women aged 18 to 24 volunteered regularly, compared with 25% of men. Both figures dipped to their lowest points in the 25-34 group, at 27% for women and 23% for men. Rates then climbed sharply in the 35-44 bracket, with female participation reaching 42%, seven percentage points above the male rate of 35%.\n\nIn the older cohorts, women peaked at 46% between ages 45 and 54 before easing to 44% at 55 to 64 and declining to 38% among those aged 65 and over. By contrast, male volunteering continued rising steadily from 39% at 45-54 to 41% at 55-64, eventually peaking at 43% in the 65+ group.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì chỉ ra chính xác cả ba đặc điểm cấu trúc của biểu đồ (điểm trũng 25-34, đỉnh của nữ ở 45-54 và sự đảo chiều của nam ở 65+), dùng chuẩn 'percentage points' và tránh được lối kể rời rạc từng cột.",
+    "usefulExpressions": [
+      "engaged in regular community volunteering",
+      "dipped to their lowest points",
+      "seven percentage points above",
+      "before easing to ... and declining to"
+    ]
+  },
+  {
+    "id": "wt1-196",
+    "title": "Bảng số liệu giường bệnh, chi tiêu y tế và tuổi thọ tại sáu quốc gia",
+    "skill": "writing_task_1",
+    "topic": "hospital-beds-life-expectancy",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Xử lý bảng số liệu phức tạp gồm 6 quốc gia, 3 chỉ số khác đơn vị và 2 mốc thời gian (2002 và 2022)",
+      "Chọn lọc số liệu tiêu biểu và ngoại lệ nổi bật thay vì chép lại toàn bộ 36 ô số liệu",
+      "So sánh hiệu quả tương đối giữa nguồn lực đầu vào (giường bệnh, chi tiêu % GDP) và tuổi thọ trung bình"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (fell, rose, recorded, achieved) cho cả mốc 2002 và 2022 cũng như biến động giữa hai năm này vì cả hai mốc đều nằm trong quá khứ.",
+    "promptEn": "The table below compares six countries in terms of hospital beds per 1,000 residents, public and private health spending as a percentage of GDP, and life expectancy at birth in 2002 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Hospital Capacity, Health Spending, and Life Expectancy (2002 vs 2022)",
+      "unitNote": "Hospital beds per 1,000 people; Health spending in % of GDP; Life expectancy in years",
+      "columns": [
+        "Beds 2002",
+        "Beds 2022",
+        "Spending 2002 (% GDP)",
+        "Spending 2022 (% GDP)",
+        "Life exp. 2002 (yrs)",
+        "Life exp. 2022 (yrs)"
+      ],
+      "rows": [
+        { "label": "Japan", "cells": [14.2, 12.6, 7.6, 11.1, 81.8, 84.5] },
+        { "label": "Germany", "cells": [8.9, 7.7, 10.1, 12.7, 78.5, 81.2] },
+        { "label": "France", "cells": [7.8, 5.7, 9.8, 12.1, 79.4, 82.9] },
+        { "label": "United Kingdom", "cells": [3.9, 2.4, 7.2, 11.3, 78.3, 81.0] },
+        { "label": "Singapore", "cells": [3.2, 2.5, 3.6, 5.6, 78.9, 83.7] },
+        { "label": "Brazil", "cells": [2.6, 2.1, 7.1, 9.5, 70.9, 75.8] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Cả sáu quốc gia đều giảm mật độ giường bệnh từ năm 2002 đến 2022, nhưng đồng thời tăng tỷ lệ chi tiêu y tế trên GDP và kéo dài tuổi thọ trung bình.",
+      "Nhật Bản dẫn đầu cả về số giường bệnh (12.6 năm 2022) lẫn tuổi thọ (84.5 năm), trong khi Singapore đạt tuổi thọ cao thứ hai (83.7 năm) dù có mật độ giường bệnh và mức chi tiêu y tế (% GDP) thấp nhất nhóm phát triển."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: bảng thống kê số giường bệnh trên 1.000 dân, chi tiêu y tế (% GDP) và tuổi thọ khi sinh tại sáu quốc gia vào hai năm 2002 và 2022.",
+      "overview": "Nêu xu hướng chung trên cả ba cột: giường bệnh giảm ở mọi nước trong khi chi tiêu y tế và tuổi thọ đều tăng; làm nổi bật vị thế dẫn đầu của Nhật Bản và hiệu quả đặc biệt của Singapore.",
+      "body1": "Tập trung vào hai chỉ số nguồn lực (giường bệnh và chi tiêu y tế): Nhật Bản dẫn đầu giường bệnh (14.2 xuống 12.6), Đức và Pháp đứng tiếp theo; Anh, Singapore và Brazil ở nhóm thấp (dưới 4 giường năm 2002 và còn 2.1 đến 2.5 năm 2022). Ngược lại, chi tiêu y tế tăng ở mọi nước, cao nhất là Đức (12.7% GDP) và Pháp (12.1%), thấp nhất là Singapore (3.6% lên 5.6%).",
+      "body2": "Tập trung vào tuổi thọ trung bình: Nhật Bản cao nhất (81.8 lên 84.5 tuổi), Singapore tăng mạnh từ 78.9 lên 83.7 tuổi, Pháp đạt 82.9, Đức và Anh lần lượt 81.2 và 81.0; Brazil có mức tăng lớn nhất (+4.9 năm, từ 70.9 lên 75.8) nhưng vẫn thấp nhất bảng."
+    },
+    "hints": [
+      "Với bảng 36 con số, giám khảo không muốn bạn liệt kê hết tất cả; hãy ưu tiên giá trị cao nhất, thấp nhất, biên độ thay đổi lớn nhất và các trường hợp ngoại lệ.",
+      "Nhóm thân bài theo loại chỉ số (Body 1: nguồn lực giường bệnh và chi tiêu; Body 2: kết quả tuổi thọ) sẽ dễ theo dõi hơn đi từng nước từ trên xuống dưới.",
+      "Lưu ý ghi rõ đơn vị sau mỗi con số (beds per 1,000 residents, % of GDP, years)."
+    ],
+    "vietL1TrapsVi": [
+      "Cố nhồi nhét tất cả 36 số liệu vào bài khiến đoạn văn dài lê thê và mất cấu trúc chọn lọc.",
+      "Nhầm lẫn đơn vị giữa giường bệnh trên 1.000 dân với tổng số giường bệnh của cả nước."
+    ],
+    "modelBand75En": "The table compares hospital bed density, health expenditure as a share of GDP, and life expectancy at birth across six countries in 2002 and 2022.\n\nOverall, every nation reduced its hospital bed ratio over the 20-year span while increasing health spending and longevity. Japan consistently recorded the highest bed capacity and life expectancy, whereas Singapore achieved the second-highest longevity despite spending the smallest share of GDP.\n\nIn terms of capacity, Japan led by a wide margin despite a drop from 14.2 to 12.6 beds per 1,000 residents. Germany and France also saw reductions, falling from 8.9 and 7.8 to 7.7 and 5.7 respectively, while the United Kingdom, Singapore, and Brazil dropped to between 2.1 and 2.5 beds by 2022. Conversely, health spending rose everywhere, reaching 12.7% of GDP in Germany and 12.1% in France, compared with just 5.6% in Singapore.\n\nLife expectancy increased across all six countries. Japan remained highest, rising from 81.8 to 84.5 years, closely followed by Singapore at 83.7 years in 2022. France, Germany, and the UK exceeded 81 years, while Brazil posted the largest gain from 70.9 to 75.8 years.",
+    "explanationVi": "Bài mẫu gói gọn bảng dữ liệu 36 ô vào 184 từ súc tích bằng cách chọn lọc các mốc cực trị và gom nhóm hợp lý ('between 2.1 and 2.5 beds', 'exceeded 81 years'), đồng thời làm nổi bật nghịch lý thú vị giữa Singapore và các nước châu Âu.",
+    "usefulExpressions": [
+      "led by a wide margin",
+      "hospital bed density",
+      "achieved the second-highest longevity",
+      "posted the largest gain"
+    ]
+  },
+  {
+    "id": "wt1-197",
+    "title": "Vận tải hàng hóa đường sắt và đường bộ kèm cơ cấu mặt hàng",
+    "skill": "writing_task_1",
+    "topic": "freight-rail-road-shift",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả biến động khối lượng vận tải theo chuỗi thời gian kết hợp với hai biểu đồ tròn phân tích mặt hàng",
+      "Nhận diện đáy suy giảm năm 2009 trên biểu đồ đường và sự phục hồi sau đó của cả hai phương thức",
+      "Đối chiếu chức năng hàng hóa đặc thù của đường bộ (hàng tiêu dùng, thực phẩm) và đường sắt (khoáng sản, container)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Sử dụng thì quá khứ đơn (moved, dipped, recovered, accounted for) cho cả giai đoạn 1995 đến 2023 và hai biểu đồ tròn năm 2023 vì toàn bộ dữ liệu thuộc về quá khứ.",
+    "promptEn": "The line graph compares domestic freight volumes moved by road and rail in a European economy between 1995 and 2023 (in billion tonne-kilometres), while the pie charts show the commodity breakdown carried by each mode in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Domestic Freight Volume (1995 to 2023) and Commodity Breakdown by Mode (2023)",
+      "primary": {
+        "kind": "line",
+        "title": "Domestic Freight Volume by Mode (1995 to 2023)",
+        "xLabel": "Year",
+        "yLabel": "Freight volume (billion tonne-km)",
+        "unit": "billion tonne-km",
+        "xCategories": ["1995", "2002", "2009", "2016", "2023"],
+        "series": [
+          { "name": "Road freight", "values": [165, 205, 192, 224, 240] },
+          { "name": "Rail freight", "values": [72, 68, 61, 78, 96] }
+        ]
+      },
+      "secondary": {
+        "kind": "pie",
+        "title": "Commodity Composition by Transport Mode (2023)",
+        "unit": "%",
+        "panels": [
+          {
+            "label": "Road (2023)",
+            "slices": [
+              { "name": "Consumer goods", "value": 42 },
+              { "name": "Food & agriculture", "value": 26 },
+              { "name": "Construction materials", "value": 20 },
+              { "name": "Machinery & parts", "value": 12 }
+            ]
+          },
+          {
+            "label": "Rail (2023)",
+            "slices": [
+              { "name": "Bulk minerals & coal", "value": 38 },
+              { "name": "Containers & intermodal", "value": 34 },
+              { "name": "Chemicals & metals", "value": 18 },
+              { "name": "Timber & grain", "value": 10 }
+            ]
+          }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Đường bộ luôn vận chuyển khối lượng hàng hóa vượt trội so với đường sắt (240 so với 96 tỷ tấn-km năm 2023), dù cả hai phương thức đều sụt giảm nhẹ quanh mốc 2009 trước khi tăng trở lại.",
+      "Hai phương thức phục vụ nhóm hàng hóa hoàn toàn khác nhau: đường bộ tập trung vào hàng tiêu dùng và thực phẩm (tổng 68%), còn đường sắt chuyên chở khoáng sản rời và hàng container (tổng 72%)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ đường theo dõi khối lượng hàng hóa nội địa vận chuyển bằng đường bộ và đường sắt (tỷ tấn-km) từ 1995 đến 2023, còn hai biểu đồ tròn phân tích cơ cấu mặt hàng năm 2023.",
+      "overview": "Nêu hai điểm lớn: đường bộ duy trì ưu thế áp đảo suốt giai đoạn nhưng đường sắt tăng trưởng trở lại mạnh mẽ sau năm 2009; cơ cấu mặt hàng giữa hai phương thức phân tách rõ rệt theo tính chất hàng hóa.",
+      "body1": "Phân tích biểu đồ đường: đường bộ tăng từ 165 lên 205 tỷ tấn-km (2002), giảm nhẹ xuống 192 (2009) rồi leo lên 240 (2023). Đường sắt giảm từ 72 xuống đáy 61 (2009) trước khi phục hồi mạnh lên 96 tỷ tấn-km (2023).",
+      "body2": "Phân tích hai biểu đồ tròn năm 2023: đường bộ chủ yếu chở hàng tiêu dùng (42%) và thực phẩm nông sản (26%), kế tiếp là vật liệu xây dựng (20%) và máy móc (12%). Đường sắt tập trung vào khoáng sản rời (38%) và container (34%), bên cạnh hóa chất kim loại (18%) và gỗ ngũ cốc (10%)."
+    },
+    "hints": [
+      "Nhớ nêu rõ đơn vị kép 'billion tonne-kilometres' cho biểu đồ đường thay vì viết tắt thành 'billion tonnes'.",
+      "Ở Body 2, so sánh sự phân công tự nhiên giữa hai phương thức: hàng tiêu dùng/thực phẩm ở đường bộ đối lập với hàng công nghiệp nặng/container ở đường sắt.",
+      "Điểm rơi năm 2009 là mốc quan trọng chung của cả hai đường nên cần nhắc rõ khi mô tả xu hướng."
+    ],
+    "vietL1TrapsVi": [
+      "Đọc nhầm đơn vị 'tonne-kilometres' thành 'tonnes', làm sai bản chất đo lường khối lượng nhân quãng đường.",
+      "Liệt kê rời rạc 8 miếng bánh của hai biểu đồ tròn mà không nhóm hai hạng mục lớn nhất của mỗi biểu đồ."
+    ],
+    "modelBand75En": "The line graph tracks domestic freight volumes carried by road and rail in a European country from 1995 to 2023, while the pie charts compare the commodity mix of each transport mode in 2023.\n\nOverall, road transport carried more than double the freight volume of rail throughout the period, although both modes recovered strongly after dipping in 2009. In 2023, road haulage primarily served retail and food distribution, whereas rail specialized in heavy bulk goods and intermodal containers.\n\nIn 1995, road freight stood at 165 billion tonne-kilometres, rising to 205 in 2002 before easing to 192 in 2009 and climbing to 240 in 2023. Rail freight initially fell from 72 billion tonne-kilometres in 1995 to a low of 61 in 2009, after which it rebounded sharply to reach 96 in 2023.\n\nRegarding the 2023 commodity breakdown, consumer goods led road haulage at 42%, followed by food and agriculture at 26%, construction materials at 20%, and machinery at 12%. Conversely, bulk minerals and coal formed 38% of rail cargo, closely followed by containers at 34%, chemicals and metals at 18%, and timber and grain at 10%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ giữ chuẩn đơn vị 'billion tonne-kilometres', phân tích đúng nhịp điệu giảm năm 2009 rồi phục hồi ở cả hai đường, đồng thời tóm tắt gọn gàng toàn bộ 8 phân khúc của hai biểu đồ tròn mà vẫn giữ văn phong mạch lạc.",
+    "usefulExpressions": [
+      "carried more than double the freight volume",
+      "recovered strongly after dipping in",
+      "rebounded sharply to reach",
+      "specialized in heavy bulk goods"
+    ]
+  },
+  {
+    "id": "wt1-198",
+    "title": "Cơ cấu phương pháp tiết kiệm nước đô thị qua ba khu vực",
+    "skill": "writing_task_1",
+    "topic": "water-conservation-methods",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh song song ba biểu đồ tròn tĩnh gồm năm hạng mục giống nhau trên ba vùng khí hậu",
+      "Sử dụng chính xác thì hiện tại đơn cho dữ liệu hiện hành không gắn mốc năm cụ thể",
+      "Sắp xếp dữ liệu theo phương pháp chủ lực của từng vùng khí hậu thay vì mô tả tuần tự từng biểu đồ"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "pie",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn (accounts for, relies on, represents, generates) vì đây là biểu đồ tĩnh không có năm cụ thể trong quá khứ, diễn tả cơ cấu tiết kiệm nước hiện tại của ba vùng khí hậu.",
+    "promptEn": "The pie charts below show the current distribution of urban water conservation methods by volume of water saved across three climatic regions: arid coastal cities, temperate inland cities, and tropical metro areas. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "pie",
+      "title": "Share of Urban Water Saved by Conservation Method Across Three Regions",
+      "unit": "%",
+      "panels": [
+        {
+          "label": "Arid coastal",
+          "slices": [
+            { "name": "Greywater recycling", "value": 36 },
+            { "name": "Low-flow fixtures", "value": 28 },
+            { "name": "Smart leak sensors", "value": 21 },
+            { "name": "Drip landscaping", "value": 11 },
+            { "name": "Rainwater harvesting", "value": 4 }
+          ]
+        },
+        {
+          "label": "Temperate inland",
+          "slices": [
+            { "name": "Low-flow fixtures", "value": 38 },
+            { "name": "Smart leak sensors", "value": 27 },
+            { "name": "Rainwater harvesting", "value": 18 },
+            { "name": "Greywater recycling", "value": 12 },
+            { "name": "Drip landscaping", "value": 5 }
+          ]
+        },
+        {
+          "label": "Tropical metro",
+          "slices": [
+            { "name": "Rainwater harvesting", "value": 44 },
+            { "name": "Low-flow fixtures", "value": 25 },
+            { "name": "Smart leak sensors", "value": 19 },
+            { "name": "Greywater recycling", "value": 8 },
+            { "name": "Drip landscaping", "value": 4 }
+          ]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Mỗi vùng khí hậu có một giải pháp tiết kiệm nước chủ đạo khác nhau: tái sử dụng nước xám dẫn đầu ở vùng khô hạn ven biển (36%), thiết bị tiết kiệm dòng chảy dẫn đầu ở vùng ôn đới (38%) và thu gom nước mưa áp đảo ở vùng nhiệt đới (44%).",
+      "Thiết bị lưu lượng thấp và cảm biến rò rỉ thông minh đóng góp ổn định ở cả ba vùng (chiếm tổng cộng từ 44% đến 65%), trong khi tưới nhỏ giọt cảnh quan luôn ở nhóm thấp nhất."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: ba biểu đồ tròn minh họa tỷ trọng lượng nước tiết kiệm được nhờ năm giải pháp tại các đô thị ven biển khô hạn, nội địa ôn đới và đô thị nhiệt đới hiện nay.",
+      "overview": "Nêu sự khác biệt theo khí hậu: tái chế nước xám thống trị vùng khô hạn, thu nước mưa dẫn đầu vùng nhiệt đới và thiết bị tiết kiệm dòng chảy đứng đầu vùng ôn đới, còn cảm biến rò rỉ duy trì tỷ trọng lớn ở cả ba nơi.",
+      "body1": "Tập trung vào hai phương pháp nhạy cảm nhất với khí hậu là thu gom nước mưa (44% ở nhiệt đới, 18% ở ôn đới, chỉ 4% ở vùng khô hạn) và tái chế nước xám (36% ở vùng khô hạn so với 12% ở ôn đới và 8% ở nhiệt đới).",
+      "body2": "Phân tích ba phương pháp còn lại: thiết bị lưu lượng thấp (38% ôn đới, 28% khô hạn, 25% nhiệt đới), cảm biến rò rỉ (19% đến 27%) và tưới nhỏ giọt cảnh quan (11% ở khô hạn so với 5% và 4% ở hai vùng kia)."
+    },
+    "hints": [
+      "Thay vì tả hết biểu đồ 1 rồi sang biểu đồ 2 và 3, hãy nhóm theo từng phương pháp (Body 1: nước mưa & nước xám; Body 2: thiết bị dòng chảy, cảm biến & tưới nhỏ giọt) để tạo phép so sánh tự nhiên.",
+      "Giữ xuyên suốt thì hiện tại đơn vì đề bài nói 'current distribution' và không nêu năm quá khứ.",
+      "Gộp hai con số nhỏ hoặc gần nhau (như tưới nhỏ giọt 5% và 4%) để bài không bị vụn."
+    ],
+    "vietL1TrapsVi": [
+      "Thói quen dùng thì quá khứ đơn cho mọi bài Task 1 khiến học viên chia nhầm sang quá khứ dù biểu đồ dùng 'current'.",
+      "Viết tách ba đoạn thân bài theo ba hình tròn, làm bài bị lặp cấu trúc và thiếu đối chiếu trực tiếp giữa các vùng."
+    ],
+    "modelBand75En": "The three pie charts compare the proportion of urban water savings achieved through five conservation methods across arid coastal, temperate inland, and tropical metropolitan cities.\n\nOverall, each climate zone relies on a distinct leading strategy: greywater recycling dominates in arid cities, low-flow fixtures lead in temperate areas, and rainwater harvesting accounts for the largest share in tropical regions. Meanwhile, drip landscaping consistently contributes the smallest savings.\n\nMethods tied closely to rainfall show the sharpest regional contrasts. Rainwater harvesting supplies 44% of water savings in tropical metros and 18% in temperate inland cities, but represents just 4% in arid coastal zones. Conversely, arid cities derive 36% of their savings from greywater recycling, triple the 12% recorded in temperate regions and more than four times the 8% seen in tropical areas.\n\nIn contrast, low-flow fixtures and smart leak sensors remain major contributors everywhere. Low-flow fixtures lead in temperate cities at 38%, compared with 28% in arid cities and 25% in tropical cities. Smart sensors provide 27%, 21%, and 19% respectively, while drip landscaping accounts for 11% in arid areas versus 5% and 4% elsewhere.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì sử dụng thì hiện tại đơn chính xác cho biểu đồ hiện hành, tổ chức hai đoạn thân bài theo từng nhóm giải pháp thay vì liệt kê từng hình tròn, và tận dụng phép nhân tỷ lệ tự nhiên ('triple the 12%', 'more than four times the 8%').",
+    "usefulExpressions": [
+      "relies on a distinct leading strategy",
+      "show the sharpest regional contrasts",
+      "derive ... of their savings from",
+      "remain major contributors everywhere"
+    ]
+  },
+  {
+    "id": "wt1-199",
+    "title": "Mức lương khởi điểm của sinh viên tốt nghiệp theo ngành học và bậc bằng",
+    "skill": "writing_task_1",
+    "topic": "graduate-starting-salaries",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh biểu đồ cột ngang ba chuỗi dữ liệu (Cử nhân, Thạc sĩ, Tiến sĩ) qua sáu nhóm ngành",
+      "Nhận diện chênh lệch thu nhập giữa nhóm ngành công nghệ kỹ thuật và nhóm nhân văn",
+      "Tính toán và diễn đạt chính xác phần thưởng học vấn (chênh lệch lương giữa các bậc bằng)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (earned, commanded, received, ranged) vì số liệu lương khởi điểm được khảo sát cho lứa sinh viên tốt nghiệp năm 2024.",
+    "promptEn": "The horizontal bar chart compares the median annual starting salaries of university graduates across six academic disciplines in 2024, broken down by bachelor's, master's, and doctoral degree holders (in thousand USD). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Median Graduate Starting Salaries by Discipline and Degree Level (2024)",
+      "orientation": "horizontal",
+      "stacked": false,
+      "xLabel": "Academic discipline",
+      "yLabel": "Median starting salary (thousand USD)",
+      "unit": "thousand USD",
+      "categories": [
+        "Computer Science",
+        "Engineering",
+        "Finance & Economics",
+        "Nursing & Health",
+        "Business Management",
+        "Humanities & Arts"
+      ],
+      "series": [
+        { "name": "Bachelor's", "values": [74, 68, 62, 58, 51, 39] },
+        { "name": "Master's", "values": [92, 81, 78, 71, 64, 46] },
+        { "name": "Doctorate", "values": [112, 95, 89, 79, 72, 54] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Ở cả sáu ngành học, bậc học càng cao thì mức lương khởi điểm trung vị càng lớn, với khoảng cách rõ nét nhất nằm ở ngành Khoa học máy tính (từ 74 lên 112 nghìn USD).",
+      "Khoa học máy tính và Kỹ thuật dẫn đầu ở mọi bậc bằng, còn Nhân văn và Nghệ thuật luôn thấp nhất (tiến sĩ ngành này chỉ đạt 54 nghìn USD, thấp hơn cả cử nhân bốn ngành đứng đầu)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột ngang so sánh mức lương khởi điểm trung vị hằng năm (nghìn USD) của sinh viên tốt nghiệp sáu ngành theo ba bậc cử nhân, thạc sĩ và tiến sĩ trong năm 2024.",
+      "overview": "Nêu hai xu hướng chung: bằng cấp cao hơn luôn mang lại lương khởi điểm cao hơn ở mọi lĩnh vực, và nhóm ngành công nghệ tài chính vượt xa ngành nhân văn; đáng chú ý là tiến sĩ nhân văn vẫn nhận lương thấp hơn cử nhân hầu hết các ngành khác.",
+      "body1": "Tập trung vào ba ngành lương cao nhất (Computer Science, Engineering, Finance & Economics): Computer Science đứng đầu ở cả ba bậc (74, 92 và 112 nghìn USD), theo sau là Engineering (68, 81 và 95) và Finance & Economics (62, 78 và 89).",
+      "body2": "Phân tích ba ngành còn lại (Nursing & Health, Business Management, Humanities & Arts): Nursing đạt 58 đến 79 nghìn USD, Business từ 51 đến 72 nghìn USD, còn Humanities & Arts thấp nhất ở cả ba bậc (39, 46 và 54 nghìn USD)."
+    },
+    "hints": [
+      "Chi tiết đối chiếu chéo cực hay ở biểu đồ này: một tiến sĩ ngành Humanities & Arts (54 nghìn USD) kiếm ít hơn cử nhân ngành Nursing & Health (58 nghìn USD) hay Computer Science (74 nghìn USD).",
+      "Gom 3 ngành đứng đầu vào Body 1 và 3 ngành đứng cuối vào Body 2 theo đúng thứ tự giảm dần trên biểu đồ.",
+      "Chú ý dùng đúng đơn vị 'thousand USD' (hoặc '$74,000') nhất quán trong toàn bài."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi viết sở hữu cách thiếu hoặc sai ở 'bachelor's degree' và 'master's degree' (hay viết nhầm thành 'bachelor degree').",
+      "Quên từ 'median' khi diễn giải, dẫn đến viết nhầm thành 'average maximum salary'."
+    ],
+    "modelBand75En": "The horizontal bar chart compares median annual starting salaries across six academic fields for bachelor's, master's, and doctoral graduates in 2024.\n\nOverall, higher academic qualifications consistently corresponded to higher starting pay in every discipline. Computer science and engineering commanded the top salaries across all degree levels, whereas humanities and arts ranked lowest, with doctoral graduates in that field earning less than bachelor's holders in four other disciplines.\n\nIn the three highest-paying fields, computer science led all categories, offering 74 thousand USD for bachelor's graduates, 92 thousand USD for master's holders, and 112 thousand USD for doctorates. Engineering ranked second at 68, 81, and 95 thousand USD respectively, while finance and economics followed closely at 62, 78, and 89 thousand USD.\n\nAmong the remaining disciplines, nursing and health graduates earned 58 thousand USD with a bachelor's degree, rising to 71 thousand USD with a master's and 79 thousand USD with a doctorate. Business management trailed behind at 51, 64, and 72 thousand USD, while humanities and arts recorded the lowest figures across every tier at 39, 46, and 54 thousand USD.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ cấu trúc phân nhóm hai đoạn rõ ràng theo thứ hạng thu nhập, đưa ra nhận xét đối chiếu chéo đắt giá ở đoạn Overview và giữ chính xác 18 trên 18 số liệu kèm đơn vị 'thousand USD' mà không gây cảm giác liệt kê nặng nề.",
+    "usefulExpressions": [
+      "commanded the top salaries",
+      "consistently corresponded to",
+      "across every tier",
+      "followed closely at"
+    ]
+  },
+  {
+    "id": "wt1-200",
+    "title": "Mức độ hài lòng với giao thông công cộng theo tiêu chí và tỷ lệ sử dụng",
+    "skill": "writing_task_1",
+    "topic": "public-transit-satisfaction",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Kết hợp biểu đồ cột chồng ngang đánh giá 4 khía cạnh dịch vụ với bảng số liệu 4 loại hình vận tải",
+      "Diễn đạt chính xác mức độ phân cực thái độ (hài lòng, trung lập, không hài lòng) tổng bằng 100%",
+      "So sánh điểm hài lòng cao của các loại hình ít khách (phà, tàu điện nhẹ) với hai phương tiện chủ lực (tàu điện ngầm, xe buýt)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (reported, rated, accounted for, expressed) vì dữ liệu khảo sát và thị phần hành khách được thu thập trong năm 2024.",
+    "promptEn": "The stacked bar chart shows commuter satisfaction ratings across four service dimensions of a metropolitan public transit network in 2024, while the table details overall satisfaction scores and daily ridership shares across the city's four transit modes. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Public Transit Service Satisfaction and Mode Performance (2024)",
+      "primary": {
+        "kind": "bar",
+        "title": "Commuter Ratings by Service Dimension (2024)",
+        "orientation": "horizontal",
+        "stacked": true,
+        "xLabel": "Service dimension",
+        "yLabel": "Share of respondents (%)",
+        "unit": "%",
+        "categories": ["Punctuality", "Cleanliness", "Ticket affordability", "Peak crowding"],
+        "series": [
+          { "name": "Satisfied", "values": [72, 66, 54, 31] },
+          { "name": "Neutral", "values": [16, 20, 22, 24] },
+          { "name": "Dissatisfied", "values": [12, 14, 24, 45] }
+        ]
+      },
+      "secondary": {
+        "kind": "table",
+        "title": "Overall Satisfaction and Daily Ridership Share by Mode (2024)",
+        "unitNote": "All figures in percentages (%)",
+        "columns": ["Overall satisfied (%)", "Daily ridership share (%)"],
+        "rows": [
+          { "label": "Metro rail", "cells": [81, 46] },
+          { "label": "Electric bus", "cells": [64, 33] },
+          { "label": "Light tram", "cells": [76, 14] },
+          { "label": "Ferry", "cells": [84, 7] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Độ đúng giờ (72%) và độ sạch sẽ (66%) nhận phản hồi tích cực cao nhất, trái ngược với tình trạng đông đúc giờ cao điểm khi có tới 45% hành khách không hài lòng.",
+      "Tàu điện ngầm và xe buýt điện gánh gần 80% lượng khách hằng ngày (46% và 33%), nhưng xe buýt điện có tỷ lệ hài lòng thấp nhất (64%) trong khi phà đạt hài lòng cao nhất (84%) dù chỉ phục vụ 7% hành khách."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng ngang thể hiện đánh giá của người đi làm theo bốn khía cạnh dịch vụ giao thông công cộng năm 2024, còn bảng số liệu trình bày mức hài lòng chung và thị phần lượt đi của bốn phương tiện.",
+      "overview": "Nêu hai điểm chính: hành khách hài lòng nhất với độ đúng giờ và sạch sẽ nhưng bức xúc rõ rệt về quá tải giờ cao điểm; trên bảng, tàu điện ngầm kết hợp hài lòng cao với thị phần lớn nhất, trong khi xe buýt điện có điểm hài lòng thấp nhất dù gánh một phần ba lưu lượng.",
+      "body1": "Mô tả biểu đồ cột chồng: Punctuality đạt 72% hài lòng (16% trung lập, 12% bất mãn) và Cleanliness đạt 66% (20% và 14%); Ticket affordability chia rẽ hơn với 54% hài lòng và 24% bất mãn; Peak crowding bị chê nhiều nhất với 45% không hài lòng so với chỉ 31% hài lòng.",
+      "body2": "Mô tả bảng theo phương tiện: Metro rail phục vụ 46% lượt đi và đạt 81% hài lòng; Electric bus chiếm 33% lưu lượng nhưng chỉ đạt 64% hài lòng; ngược lại Ferry và Light tram có tỷ phần nhỏ (7% và 14%) nhưng điểm hài lòng rất cao (84% và 76%)."
+    },
+    "hints": [
+      "Nhớ báo cáo cả nhóm trung lập (Neutral) hoặc nhóm bất mãn (Dissatisfied) một cách chọn lọc để thể hiện rõ tổng cơ cấu 100%.",
+      "Ở Body 2, so sánh đối lập giữa lượng khách và mức hài lòng sẽ giúp đoạn văn sắc bén hơn hẳn việc chép từng hàng.",
+      "Dùng đa dạng cách diễn đạt sự không hài lòng như 'dissatisfied', 'expressed dissatisfaction', 'negative ratings' để tránh lặp từ."
+    ],
+    "vietL1TrapsVi": [
+      "Nhầm lẫn giữa 'tỷ lệ người hài lòng với tàu điện ngầm là 81%' và '81% hành khách đi tàu điện ngầm' (thực tế tàu điện ngầm chiếm 46% lượt đi).",
+      "Quên nhắc nhóm trung lập khiến người đọc tưởng hai phần hài lòng và bất mãn cộng lại bằng 100%."
+    ],
+    "modelBand75En": "The stacked bar chart illustrates commuter satisfaction across four aspects of a city's public transit network in 2024, while the table compares overall satisfaction and daily ridership shares across four transport modes.\n\nOverall, commuters were most positive about punctuality and cleanliness, whereas peak crowding generated the strongest dissatisfaction. By mode, metro rail combined high satisfaction with the largest ridership share, while electric buses scored lowest despite carrying one-third of passengers.\n\nIn the service breakdown, punctuality achieved 72% satisfaction alongside 16% neutral and 12% dissatisfied responses. Cleanliness performed similarly, with 66% satisfied, 20% neutral, and 14% dissatisfied. Opinions on ticket affordability were more divided, with 54% satisfied against 24% dissatisfied and 22% neutral. Peak crowding drew the poorest evaluation, as 45% of respondents were dissatisfied compared with only 31% satisfied.\n\nTurning to the table, metro rail accounted for 46% of daily trips and recorded an 81% satisfaction score. Electric buses carried 33% of riders yet posted the lowest satisfaction at 64%. Conversely, ferries and light trams served smaller shares of 7% and 14%, but attained high satisfaction ratings of 84% and 76%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì bao quát trọn vẹn cả ba nhóm phản hồi ở biểu đồ cột chồng, phân biệt rạch ròi giữa điểm hài lòng và thị phần hành khách trong bảng, đồng thời sử dụng ngôn ngữ đánh giá đa dạng ('drew the poorest evaluation', 'more divided', 'attained high satisfaction ratings').",
+    "usefulExpressions": [
+      "generated the strongest dissatisfaction",
+      "drew the poorest evaluation",
+      "opinions ... were more divided",
+      "attained high satisfaction ratings"
+    ]
+  }
+]

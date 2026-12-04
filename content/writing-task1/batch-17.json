@@ -1,0 +1,720 @@
+[
+  {
+    "id": "wt1-161",
+    "title": "Bản đồ tái quy hoạch khu nhà kho ven sông từ năm 1995 đến năm 2020",
+    "skill": "writing_task_1",
+    "topic": "riverside-warehouse-district",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả được sự chuyển đổi khu nhà kho công nghiệp ven sông sang khu dân cư và giải trí bằng thì quá khứ đơn bị động.",
+      "Chia bố cục bản đồ theo trục bắc và nam dọc theo tuyến đường chính và bờ sông.",
+      "Phân biệt chính xác giữa công trình được cải tạo giữ khung (repurposed) và công trình bị phá bỏ xây mới (demolished)."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Cả hai mốc 1995 và 2020 đều nằm hoàn toàn trong quá khứ, nên cần dùng thì quá khứ đơn bị động (was/were + V3) để mô tả mọi thay đổi và quá khứ đơn chủ động/bị động cho trạng thái cũ.",
+    "promptEn": "The maps below show the redevelopment of a riverside warehouse district in Millford between 1995 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Millford Riverside Warehouse District: 1995 vs 2020",
+      "compassDirection": "N",
+      "beforeLabel": "1995",
+      "afterLabel": "2020",
+      "beforeNodes": [
+        { "id": "b1", "label": "Freight Road", "x": 5, "y": 4, "w": 90, "h": 8, "category": "road" },
+        { "id": "b2", "label": "Warehouse A", "x": 6, "y": 18, "w": 26, "h": 30, "category": "building" },
+        { "id": "b3", "label": "Warehouse B", "x": 37, "y": 18, "w": 26, "h": 30, "category": "building" },
+        { "id": "b4", "label": "Timber Yard", "x": 68, "y": 18, "w": 26, "h": 30, "category": "facility" },
+        { "id": "b5", "label": "Loading Bay", "x": 6, "y": 54, "w": 57, "h": 14, "category": "facility" },
+        { "id": "b6", "label": "Scrubland", "x": 68, "y": 54, "w": 26, "h": 14, "category": "green" },
+        { "id": "b7", "label": "River Mill", "x": 5, "y": 76, "w": 90, "h": 20, "category": "water" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Cycle Boulevard", "x": 5, "y": 4, "w": 90, "h": 8, "category": "road" },
+        { "id": "a2", "label": "Loft Flats", "x": 6, "y": 18, "w": 26, "h": 30, "category": "building" },
+        { "id": "a3", "label": "Art Gallery", "x": 37, "y": 18, "w": 26, "h": 30, "category": "landmark" },
+        { "id": "a4", "label": "Office Hub", "x": 68, "y": 18, "w": 26, "h": 30, "category": "building" },
+        { "id": "a5", "label": "River Promenade", "x": 6, "y": 54, "w": 57, "h": 14, "category": "green" },
+        { "id": "a6", "label": "Marina Cafe", "x": 68, "y": 54, "w": 26, "h": 14, "category": "facility" },
+        { "id": "a7", "label": "River Mill", "x": 5, "y": 76, "w": 90, "h": 20, "category": "water" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Khu kho bãi công nghiệp nặng dọc sông Mill đã chuyển hoàn toàn sang không gian nhà ở, văn hóa và dịch vụ.",
+      "Hai nhà kho cũ được giữ lại cấu trúc để cải tạo thành căn hộ và phòng trưng bày nghệ thuật, trong khi bãi gỗ và bến bốc hàng bị dỡ bỏ.",
+      "Tuyến đường chở hàng phía bắc được nâng cấp thành đại lộ xe đạp, còn bờ sông phía nam trở thành lối đi dạo xanh và quán cà phê."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ minh họa sự tái thiết khu nhà kho ven sông ở Millford từ năm 1995 đến năm 2020.",
+      "overview": "Nêu xu hướng tổng thể: khu công nghiệp lưu trữ hàng hóa biến mất hoàn toàn, nhường chỗ cho căn hộ, văn phòng, không gian nghệ thuật và tiện ích ven sông.",
+      "body1": "Tả tuyến đường phía bắc và dãy công trình trung tâm từ tây sang đông: đường chở hàng thành đại lộ xe đạp; Warehouse A thành căn hộ gác xép; Warehouse B thành phòng tranh; bãi gỗ phía đông thành khu văn phòng.",
+      "body2": "Tả dải đất sát sông Mill ở phía nam: bến bốc hàng rộng lớn biến thành lối đi dạo ven sông, còn bãi đất hoang ở góc đông nam được thay bằng quán cà phê bến thuyền."
+    },
+    "hints": [
+      "Overview: Hãy nhấn mạnh sự chuyển dịch từ công năng công nghiệp (industrial storage) sang dân cư và giải trí (residential and cultural use).",
+      "Grouping: Gom tuyến đường phía bắc cùng ba khối nhà chính ở giữa vào Body 1, và dải đất ven sông phía nam vào Body 2.",
+      "Precision: Phân biệt rõ Warehouse A và B được cải tạo lại (repurposed/converted), còn Timber Yard và Loading Bay bị dỡ bỏ hoàn toàn (cleared/replaced)."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai giới từ phương hướng như 'in the north of the river' khi muốn nói 'ngay phía bắc con sông' (phải dùng 'to the north of the river' hoặc 'along the northern bank').",
+      "Quên chia bị động ở quá khứ đơn, viết 'Warehouse A converted into flats' thay vì 'Warehouse A was converted into flats'."
+    ],
+    "modelBand75En": "The two maps illustrate the transformation of a riverside warehouse district in Millford between 1995 and 2020. Overall, the area shifted from a heavy industrial storage zone into a modern residential, cultural, and leisure quarter, while the river along the southern edge remained unchanged. In the northern and central parts of the district, the former freight road running across the top was upgraded into a cycle boulevard. Directly south of this route, the two brick warehouses were retained and repurposed rather than demolished: Warehouse A on the western side became loft flats, while the adjacent Warehouse B was converted into an art gallery. At the eastern end of this row, the open timber yard was cleared to make way for a new office hub. Closer to River Mill in the south, the industrial waterfront underwent complete redevelopment. The long loading bay that previously stretched along the western and central riverbank was replaced by a green river promenade, and the scrubland in the south-eastern corner was developed into a marina cafe.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ xác định rõ xu hướng thương mại hóa và dân cư hóa ngay trong Overview, đồng thời nhắc đến yếu tố giữ nguyên là dòng sông. Cách phân đoạn theo dải bắc-trung tâm và dải ven sông phía nam giúp người đọc dễ đối chiếu từng hạng mục. Từ vựng tái thiết đô thị như 'repurposed rather than demolished', 'cleared to make way for' và 'underwent complete redevelopment' tự nhiên và chính xác.",
+    "usefulExpressions": [
+      "retained and repurposed rather than demolished",
+      "cleared to make way for",
+      "underwent complete redevelopment",
+      "stretched along the western and central riverbank"
+    ]
+  },
+  {
+    "id": "wt1-162",
+    "title": "Bản đồ nâng cấp nhà ga xe lửa nông thôn từ năm 2000 đến hiện tại",
+    "skill": "writing_task_1",
+    "topic": "rural-train-station",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng chính xác thì hiện tại hoàn thành bị động (has been + V3) và hiện tại đơn khi đối chiếu mốc năm 2000 với hiện tại.",
+      "Nhận diện và diễn đạt các công trình giữ nguyên (đường ray, sảnh vé) so với các hạng mục bổ sung mới.",
+      "Sắp xếp thông tin theo trục phía bắc đường ray và phía nam đường ray một cách mạch lạc."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Bản đồ đối chiếu năm 2000 với hiện tại (Present), vì vậy cần dùng hiện tại hoàn thành bị động (has been built, has been replaced) cho các thay đổi và hiện tại đơn (remains, sits) cho chi tiết giữ nguyên.",
+    "promptEn": "The diagrams compare the layout of Oakham rural train station in 2000 with its present-day design. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Oakham Rural Train Station: 2000 vs Present",
+      "compassDirection": "N",
+      "beforeLabel": "2000",
+      "afterLabel": "Present",
+      "beforeNodes": [
+        { "id": "b1", "label": "Country Lane", "x": 5, "y": 4, "w": 90, "h": 8, "category": "road" },
+        { "id": "b2", "label": "Bike Rack", "x": 6, "y": 18, "w": 22, "h": 22, "category": "facility" },
+        { "id": "b3", "label": "Ticket Office", "x": 34, "y": 18, "w": 30, "h": 24, "category": "building" },
+        { "id": "b4", "label": "Gravel Lot", "x": 70, "y": 18, "w": 24, "h": 24, "category": "facility" },
+        { "id": "b5", "label": "Single Track", "x": 5, "y": 48, "w": 90, "h": 10, "category": "road" },
+        { "id": "b6", "label": "Old Platform", "x": 10, "y": 62, "w": 56, "h": 12, "category": "landmark" },
+        { "id": "b7", "label": "Open Meadow", "x": 6, "y": 78, "w": 88, "h": 18, "category": "green" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Station Road", "x": 5, "y": 4, "w": 90, "h": 8, "category": "road" },
+        { "id": "a2", "label": "Bus Bay", "x": 6, "y": 18, "w": 22, "h": 22, "category": "facility" },
+        { "id": "a3", "label": "Ticket Office", "x": 34, "y": 18, "w": 30, "h": 24, "category": "building" },
+        { "id": "a4", "label": "Paved Car Park", "x": 70, "y": 18, "w": 24, "h": 24, "category": "facility" },
+        { "id": "a5", "label": "Double Track", "x": 5, "y": 48, "w": 90, "h": 10, "category": "road" },
+        { "id": "a6", "label": "Footbridge", "x": 70, "y": 44, "w": 16, "h": 30, "category": "landmark" },
+        { "id": "a7", "label": "South Platform", "x": 10, "y": 62, "w": 56, "h": 12, "category": "landmark" },
+        { "id": "a8", "label": "Cafe & Garden", "x": 6, "y": 78, "w": 88, "h": 18, "category": "green" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Nhà ga nông thôn được hiện đại hóa đáng kể với đường ray đôi, cầu vượt bộ hành và tiện ích kết nối xe buýt.",
+      "Phòng vé trung tâm ở phía bắc giữ nguyên vị trí, trong khi bãi sỏi và giá để xe đạp được nâng cấp thành bãi đỗ xe lát nhựa và bến xe buýt.",
+      "Đồng cỏ trống phía nam đường ray được cải tạo thành quán cà phê kết hợp vườn hoa phục vụ hành khách."
+    ],
+    "outlineVi": {
+      "introduction": "Giới thiệu hai sơ đồ đối chiếu nhà ga nông thôn Oakham năm 2000 và thiết kế hiện tại.",
+      "overview": "Nhấn mạnh việc mở rộng năng lực vận tải (đường ray đôi, bến xe buýt, cầu vượt) và bổ sung dịch vụ hành khách trong khi vẫn giữ phòng vé chính.",
+      "body1": "Tả khu vực phía bắc đường ray: đường làng nâng cấp thành Station Road; phòng vé ở giữa giữ nguyên; giá xe đạp phía tây thành bến xe buýt; bãi sỏi phía đông được lát thành bãi đỗ xe.",
+      "body2": "Tả tuyến đường sắt và khu vực phía nam: đường ray đơn thành đường ray đôi kèm cầu vượt bộ hành nối hai bên; sân ga cũ thành South Platform; đồng cỏ phía nam biến thành quán cà phê và khu vườn."
+    },
+    "hints": [
+      "Overview: Nêu bật hai trục chính là nâng cấp giao thông công cộng (double track, bus bay) và thêm tiện ích cho khách.",
+      "Grouping: Dùng tuyến đường ray ở giữa làm đường chia giữa Body 1 (phía bắc) và Body 2 (đường ray và phía nam).",
+      "Precision: Nhớ dùng thì hiện tại hoàn thành 'has been widened/added' vì mốc thứ hai là Present."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng toàn bộ thì quá khứ đơn ('was replaced', 'was built') cho mốc Present khiến bài mất điểm ngữ pháp.",
+      "Dịch sai 'Footbridge' thành 'bridge for foot' thay vì dùng đúng danh từ ghép 'pedestrian footbridge'."
+    ],
+    "modelBand75En": "The two diagrams compare the layout of Oakham rural train station in 2000 with its present-day configuration. Overall, the station has been significantly modernised to handle higher passenger volumes, gaining a double railway track, public transit links, and leisure amenities, while the original ticket office remains intact. To the north of the railway line, the narrow country lane running along the northern border has been widened into Station Road. Just below it, the central ticket office stays in its original location. However, the facilities flanking it have changed: the small bike rack to the west has been replaced by a bus bay, and the gravel lot to the east has been upgraded into a paved car park. Across the central corridor and to the south, the single track has been expanded into a double track, and a new pedestrian footbridge now connects the northern and southern sides near the eastern end. Finally, the old platform has been renamed the South Platform, and the open meadow behind it has been transformed into a cafe and garden.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ kiểm soát thì cực chuẩn (hiện tại đơn cho 'remains intact', 'stays', 'now connects' và hiện tại hoàn thành bị động cho các thay đổi). Bố cục chia hai bên bắc nam của đường ray rất rõ ràng, giúp người đọc hình dung ngay vị trí của cầu vượt mới và các hạng mục xung quanh phòng vé.",
+    "usefulExpressions": [
+      "present-day configuration",
+      "remains intact",
+      "the facilities flanking it",
+      "has been upgraded into"
+    ]
+  },
+  {
+    "id": "wt1-163",
+    "title": "Bản đồ kế hoạch cải tạo một vườn bách thảo từ hiện tại đến tương lai",
+    "skill": "writing_task_1",
+    "topic": "botanical-garden",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng thành thạo thì tương lai bị động (will be + V3) và cấu trúc dự kiến (is planned to be, is set to replace) cho bản đồ quy hoạch.",
+      "Miêu tả được các khu vực sinh thái và công trình kính trong vườn bách thảo.",
+      "Liên kết chặt chẽ giữa phần trung tâm, phía tây và phía đông của khu vườn."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Bản đồ so sánh hiện tại (Present) với bản thiết kế tương lai (Future Plan), vì vậy phải dùng thì hiện tại đơn cho trạng thái đang có và thì tương lai đơn bị động (will be + V3 / is planned to be + V3) cho các thay đổi dự kiến.",
+    "promptEn": "The maps below show the current layout of Fernwood Botanical Garden and a proposed redevelopment plan for the future. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Fernwood Botanical Garden: Present vs Future Plan",
+      "compassDirection": "N",
+      "beforeLabel": "Present",
+      "afterLabel": "Future Plan",
+      "beforeNodes": [
+        { "id": "b1", "label": "Rose Beds", "x": 6, "y": 8, "w": 26, "h": 24, "category": "green" },
+        { "id": "b2", "label": "Old Greenhouse", "x": 38, "y": 8, "w": 24, "h": 26, "category": "building" },
+        { "id": "b3", "label": "Pine Grove", "x": 68, "y": 8, "w": 26, "h": 24, "category": "green" },
+        { "id": "b4", "label": "Lily Pond", "x": 36, "y": 40, "w": 28, "h": 22, "category": "water" },
+        { "id": "b5", "label": "Storage Shed", "x": 6, "y": 42, "w": 24, "h": 22, "category": "facility" },
+        { "id": "b6", "label": "Herb Lawn", "x": 68, "y": 42, "w": 26, "h": 22, "category": "green" },
+        { "id": "b7", "label": "Gravel Entry", "x": 20, "y": 74, "w": 60, "h": 18, "category": "road" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Rose Beds", "x": 6, "y": 8, "w": 26, "h": 24, "category": "green" },
+        { "id": "a2", "label": "Tropical Dome", "x": 36, "y": 6, "w": 28, "h": 28, "category": "landmark" },
+        { "id": "a3", "label": "Canopy Walk", "x": 68, "y": 8, "w": 26, "h": 24, "category": "green" },
+        { "id": "a4", "label": "Lily Pond", "x": 36, "y": 40, "w": 28, "h": 22, "category": "water" },
+        { "id": "a5", "label": "Visitor Centre", "x": 6, "y": 42, "w": 24, "h": 22, "category": "building" },
+        { "id": "a6", "label": "Sensory Garden", "x": 68, "y": 42, "w": 26, "h": 22, "category": "green" },
+        { "id": "a7", "label": "Eco Plaza", "x": 20, "y": 74, "w": 60, "h": 18, "category": "road" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Vườn bách thảo sẽ được nâng cấp theo hướng trải nghiệm giáo dục và tương tác sinh thái thay vì chỉ trưng bày cây truyền thống.",
+      "Vườn hoa hồng ở tây bắc và hồ hoa súng ở chính giữa sẽ được giữ nguyên hoàn toàn.",
+      "Nhà kính cũ được thay bằng vòm nhiệt đới lớn hơn, nhà kho thành trung tâm du khách, và lối vào trải sỏi thành quảng trường sinh thái."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ đối chiếu mặt bằng hiện tại của Vườn Bách thảo Fernwood với kế hoạch tái thiết trong tương lai.",
+      "overview": "Nhấn mạnh vườn sẽ trở nên hiện đại và hướng tới khách tham quan hơn, trong khi vẫn bảo tồn vườn hoa hồng và hồ hoa súng trung tâm.",
+      "body1": "Tả trục giữa và khu vực phía tây: lối vào rải sỏi phía nam sẽ thành Eco Plaza; hồ hoa súng giữ nguyên; nhà kính cũ phía bắc mở rộng thành Tropical Dome; vườn hồng tây bắc giữ nguyên nhưng nhà kho phía tây nam thành Visitor Centre.",
+      "body2": "Tả nửa phía đông: rừng thông đông bắc sẽ có thêm tuyến đi bộ trên cao (Canopy Walk), còn thảm cỏ thảo mộc phía đông nam được quy hoạch thành vườn giác quan (Sensory Garden)."
+    },
+    "hints": [
+      "Overview: Hãy đề cập cả yếu tố không đổi (rose beds, lily pond) và định hướng tương lai (visitor-oriented, interactive attractions).",
+      "Grouping: Gom lối vào, trục giữa và phía tây vào Body 1; toàn bộ nửa phía đông vào Body 2.",
+      "Precision: Tuyệt đối không dùng thì quá khứ cho bản đồ Future Plan; hãy đa dạng hóa bằng 'will be', 'is set to be', 'is scheduled to become'."
+    ],
+    "vietL1TrapsVi": [
+      "Nhầm lẫn dùng thì quá khứ 'was replaced' theo thói quen làm bài map quá khứ dù bản đồ ghi rõ 'Future Plan'.",
+      "Dùng 'will replace by' thiếu trợ động từ 'be' thay vì cấu trúc bị động chuẩn 'will be replaced by'."
+    ],
+    "modelBand75En": "The two maps compare the existing layout of Fernwood Botanical Garden with a proposed redevelopment plan for the future. Overall, the site is set to become significantly more interactive and visitor-oriented, while two core natural features, the rose beds and the central lily pond, will remain preserved. Looking at the southern entrance and the central to western zones, the current gravel entry at the bottom of the map will be paved over to create an eco plaza. Directly north of it, the lily pond will stay in its central position, whereas the old greenhouse at the northern edge is planned to be demolished and replaced by a larger tropical dome. On the western side, the rose beds in the north-west corner will remain untouched, while the storage shed to their south will be converted into a visitor centre. Across the eastern half of the garden, two ecological upgrades are scheduled. The pine grove in the north-east will incorporate an elevated canopy walk, and the herb lawn in the south-east will be redesigned as a sensory garden.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ dùng đúng hoàn toàn hệ thống thì tương lai và cấu trúc dự kiến ('is set to become', 'will remain preserved', 'is planned to be demolished', 'are scheduled'). Việc nhóm thông tin theo trục trung tâm-tây và cánh đông giúp mô tả hết tất cả các nút bản đồ một cách tự nhiên, không bỏ sót chi tiết.",
+    "usefulExpressions": [
+      "is set to become",
+      "will remain preserved",
+      "is planned to be demolished",
+      "will incorporate an elevated canopy walk"
+    ]
+  },
+  {
+    "id": "wt1-164",
+    "title": "Bản đồ mở rộng trung tâm thể thao cộng đồng giai đoạn 2005 đến 2025",
+    "skill": "writing_task_1",
+    "topic": "community-sports-centre",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả được bản đồ phức hợp trong nhà và ngoài trời của một trung tâm thể thao.",
+      "Diễn đạt chính xác sự thu hẹp hoặc xóa bỏ sân ngoài trời để nhường chỗ cho tiện ích trong nhà.",
+      "Sử dụng từ vựng chuyên ngành thể thao và quy hoạch như indoor pool, fitness studio, courts."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Cả hai mốc 2005 và 2025 đều đã kết thúc trong quá khứ, do đó dùng thì quá khứ đơn bị động (was expanded, were replaced) xuyên suốt bài.",
+    "promptEn": "The plans illustrate the changes made to Maplewood Community Sports Centre between 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Maplewood Community Sports Centre: 2005 vs 2025",
+      "compassDirection": "N",
+      "beforeLabel": "2005",
+      "afterLabel": "2025",
+      "beforeNodes": [
+        { "id": "b1", "label": "Outdoor Courts", "x": 6, "y": 8, "w": 26, "h": 42, "category": "facility" },
+        { "id": "b2", "label": "25m Pool", "x": 38, "y": 8, "w": 26, "h": 34, "category": "water" },
+        { "id": "b3", "label": "Main Hall", "x": 38, "y": 48, "w": 26, "h": 28, "category": "building" },
+        { "id": "b4", "label": "Reception", "x": 38, "y": 80, "w": 26, "h": 14, "category": "building" },
+        { "id": "b5", "label": "Lawn Area", "x": 70, "y": 8, "w": 24, "h": 42, "category": "green" },
+        { "id": "b6", "label": "Small Gym", "x": 70, "y": 56, "w": 24, "h": 38, "category": "building" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Fitness Studio", "x": 6, "y": 8, "w": 26, "h": 22, "category": "building" },
+        { "id": "a2", "label": "Climbing Wall", "x": 6, "y": 34, "w": 26, "h": 22, "category": "landmark" },
+        { "id": "a3", "label": "Sports Cafe", "x": 6, "y": 60, "w": 26, "h": 34, "category": "facility" },
+        { "id": "a4", "label": "25m Pool", "x": 38, "y": 8, "w": 26, "h": 34, "category": "water" },
+        { "id": "a5", "label": "Main Hall", "x": 38, "y": 48, "w": 26, "h": 28, "category": "building" },
+        { "id": "a6", "label": "Reception", "x": 38, "y": 80, "w": 26, "h": 14, "category": "building" },
+        { "id": "a7", "label": "50m Indoor Pool", "x": 70, "y": 8, "w": 24, "h": 42, "category": "water" },
+        { "id": "a8", "label": "Expanded Gym", "x": 70, "y": 56, "w": 24, "h": 38, "category": "building" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Trung tâm thể thao được mở rộng thành tổ hợp đa năng trong nhà hoàn toàn, loại bỏ toàn bộ sân bãi và thảm cỏ ngoài trời.",
+      "Toàn bộ dải lõi trung tâm gồm bể bơi 25m, sảnh thể thao chính và quầy lễ tân được giữ nguyên vị trí.",
+      "Cánh tây được chia thành ba tiện ích mới (phòng tập fitness, tường leo núi, quán cà phê), trong khi cánh đông có thêm bể bơi 50m trong nhà và phòng gym mở rộng."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại đề bài: hai sơ đồ mô tả những thay đổi tại Trung tâm Thể thao Cộng đồng Maplewood từ năm 2005 đến năm 2025.",
+      "overview": "Nhấn mạnh sự mở rộng các tiện ích trong nhà chuyên biệt và việc loại bỏ hoàn toàn khu ngoài trời, trong khi trục trung tâm giữ nguyên.",
+      "body1": "Tả trục giữa (không đổi) và cánh tây (thay đổi lớn): lễ tân, sảnh chính và bể bơi 25m ở giữa không đổi; phía tây dỡ bỏ sân ngoài trời để xây phòng fitness, tường leo núi và quán cà phê.",
+      "body2": "Tả cánh đông: thảm cỏ ở đông bắc nhường chỗ cho bể bơi trong nhà 50m, còn phòng gym nhỏ ở đông nam được mở rộng thành phòng gym quy mô lớn hơn."
+    },
+    "hints": [
+      "Overview: Nêu rõ tính chất thay đổi là chuyển từ mô hình nửa ngoài trời sang tổ hợp thể thao trong nhà đa dạng.",
+      "Grouping: Trình bày trục trung tâm giữ nguyên trước hoặc lồng vào Body 1 cùng cánh tây, rồi dành Body 2 cho cánh đông.",
+      "Precision: Nhớ nêu chính xác kích thước bể bơi 25m (cũ) và 50m (mới) để tăng độ chi tiết cho bài."
+    ],
+    "vietL1TrapsVi": [
+      "Bỏ sót thông tin cả ba phần ở cột giữa (Reception, Main Hall, 25m Pool) đều không thay đổi.",
+      "Dùng sai 'expanded into a bigger gym' gây lặp nghĩa (từ 'expanded' đã mang nghĩa lớn hơn)."
+    ],
+    "modelBand75En": "The two plans illustrate the redevelopment of Maplewood Community Sports Centre between 2005 and 2025. Overall, the facility expanded into a fully indoor, multi-purpose complex by replacing all outdoor spaces with new specialised venues, while the central core of the building remained unchanged. Along the central axis from south to north, the reception area, the main sports hall, and the 25m swimming pool all stayed in their original positions throughout the twenty-year period. By contrast, the western wing underwent a complete overhaul. The outdoor courts that previously occupied the north-western section were removed, and the entire western strip was redeveloped into three distinct indoor facilities: a fitness studio in the north-west, a climbing wall in the middle, and a sports cafe extending down to the south-western corner. Significant additions also occurred on the eastern side of the centre. In the north-east, the open lawn area was built over to construct a new 50m indoor pool, while in the south-east, the original small gym was upgraded into an expanded gym.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ cấu trúc ba cột rõ ràng (cột giữa giữ nguyên, cột tây xây mới ba khu, cột đông nâng cấp). Việc giữ số liệu 25m và 50m trong bài giúp mô tả chính xác bản đồ mà không bị chung chung.",
+    "usefulExpressions": [
+      "a fully indoor, multi-purpose complex",
+      "underwent a complete overhaul",
+      "extending down to the south-western corner",
+      "was built over to construct"
+    ]
+  },
+  {
+    "id": "wt1-165",
+    "title": "Bản đồ phát triển cảng cá ven biển từ năm 1980 đến năm 2015",
+    "skill": "writing_task_1",
+    "topic": "coastal-fishing-harbour",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Diễn tả quá trình hiện đại hóa một cảng cá truyền thống sang cảng du lịch và thương mại biển.",
+      "Sử dụng chính xác các động từ mở rộng bờ biển như extend, construct, erect, relocate.",
+      "Mô tả rõ sự thay đổi trên bờ và dưới mặt vịnh (bến tàu, đê chắn sóng)."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Giai đoạn 1980 đến 2015 nằm hoàn toàn trong quá khứ, do đó dùng thì quá khứ đơn bị động (was constructed, were replaced) và quá khứ đơn để đối chiếu hai bản đồ.",
+    "promptEn": "The maps below show the development of a coastal fishing harbour in Shelbourne between 1980 and 2015. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Shelbourne Fishing Harbour: 1980 vs 2015",
+      "compassDirection": "N",
+      "beforeLabel": "1980",
+      "afterLabel": "2015",
+      "beforeNodes": [
+        { "id": "b1", "label": "Sand Dunes", "x": 6, "y": 6, "w": 36, "h": 20, "category": "green" },
+        { "id": "b2", "label": "Boat Sheds", "x": 48, "y": 6, "w": 22, "h": 20, "category": "building" },
+        { "id": "b3", "label": "Lighthouse", "x": 78, "y": 6, "w": 16, "h": 20, "category": "landmark" },
+        { "id": "b4", "label": "Harbour Road", "x": 5, "y": 32, "w": 90, "h": 8, "category": "road" },
+        { "id": "b5", "label": "Fish Wharf", "x": 10, "y": 46, "w": 38, "h": 14, "category": "facility" },
+        { "id": "b6", "label": "Fishing Pier", "x": 56, "y": 46, "w": 14, "h": 24, "category": "landmark" },
+        { "id": "b7", "label": "Shelbourne Bay", "x": 5, "y": 72, "w": 90, "h": 24, "category": "water" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Resort Villas", "x": 6, "y": 6, "w": 36, "h": 20, "category": "building" },
+        { "id": "a2", "label": "Seafood Market", "x": 48, "y": 6, "w": 22, "h": 20, "category": "facility" },
+        { "id": "a3", "label": "Lighthouse", "x": 78, "y": 6, "w": 16, "h": 20, "category": "landmark" },
+        { "id": "a4", "label": "Coastal Drive", "x": 5, "y": 32, "w": 90, "h": 8, "category": "road" },
+        { "id": "a5", "label": "Ferry Terminal", "x": 10, "y": 46, "w": 38, "h": 14, "category": "facility" },
+        { "id": "a6", "label": "Yacht Pier", "x": 56, "y": 46, "w": 14, "h": 24, "category": "landmark" },
+        { "id": "a7", "label": "Breakwater", "x": 74, "y": 54, "w": 20, "h": 12, "category": "landmark" },
+        { "id": "a8", "label": "Shelbourne Bay", "x": 5, "y": 72, "w": 90, "h": 24, "category": "water" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Cảng cá nhỏ truyền thống được chuyển đổi thành cảng du lịch và bến phà hiện đại, thu hẹp hoàn toàn không gian tự nhiên phía tây bắc.",
+      "Ngọn hải đăng ở góc đông bắc và vịnh Shelbourne ở phía nam giữ nguyên hiện trạng.",
+      "Bờ vịnh được bổ sung đê chắn sóng mới ở phía đông và cầu tàu câu cá được nâng cấp thành bến du thuyền."
+    ],
+    "outlineVi": {
+      "introduction": "Giới thiệu hai bản đồ cho thấy sự phát triển của cảng cá ven biển Shelbourne từ năm 1980 đến năm 2015.",
+      "overview": "Khẳng định cảng đã chuyển từ đánh bắt thủ công sang phục vụ du lịch, lưu trú và hành khách đường thủy, chỉ giữ lại ngọn hải đăng lịch sử.",
+      "body1": "Tả khu vực đất liền phía bắc con đường: cồn cát tự nhiên phía tây bắc bị san phẳng xây biệt thự nghỉ dưỡng; các nhà chứa thuyền thành chợ hải sản; ngọn hải đăng đông bắc giữ nguyên; con đường nâng cấp thành Coastal Drive.",
+      "body2": "Tả khu vực giáp vịnh phía nam con đường: bến cá cũ thành bến phà hành khách; cầu tàu gỗ thành cầu tàu du thuyền; một đê chắn sóng mới được xây thêm ở phía đông bảo vệ vùng vịnh."
+    },
+    "hints": [
+      "Overview: Chú ý sự biến mất của cồn cát tự nhiên (sand dunes) và hoạt động đánh cá thuần túy để nhường chỗ cho du lịch.",
+      "Grouping: Tách rõ phần đất liền phía bắc đường ven biển (Body 1) và phần hạ tầng cảng sát vịnh phía nam (Body 2).",
+      "Precision: Nhớ tả thêm đê chắn sóng (breakwater) mới xuất hiện ở góc đông nam vì đây là công trình xây mới hoàn toàn, không thay thế công trình nào trước đó."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai cấu trúc 'was appeared a breakwater' (động từ appear là nội động từ, không chia bị động; phải dùng 'a breakwater was built/added').",
+      "Nhầm vị trí chợ hải sản mới (thay thế boat sheds ở phía bắc đường, không phải thay thế fish wharf ở phía nam đường)."
+    ],
+    "modelBand75En": "The two maps depict how the coastal fishing harbour of Shelbourne developed between 1980 and 2015. Overall, the area transitioned from a traditional fishing settlement into a tourist and passenger port, losing its natural sand dunes while retaining the historic lighthouse and the bay itself. North of the main east-west road, substantial land redevelopment took place. The sand dunes in the north-west were cleared to make room for resort villas, while the neighbouring boat sheds were converted into a seafood market. At the north-eastern tip, however, the lighthouse remained unchanged. Running directly south of these structures, the original harbour road was upgraded and renamed Coastal Drive. Along the waterfront overlooking Shelbourne Bay, all marine infrastructure was modernised for leisure and passenger use. The old fish wharf on the western side was replaced by a ferry terminal, and the fishing pier beside it was turned into a yacht pier. In addition, a new breakwater was constructed off the eastern side of the bay to shelter the expanded harbour.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì phân tách mạch lạc giữa phần đất liền phía bắc Coastal Drive và phần cầu cảng sát mặt nước phía nam. Việc dùng từ vựng chính xác cho hạ tầng biển ('marine infrastructure', 'breakwater', 'shelter the expanded harbour') và câu bị động chuẩn xác giúp bài viết đạt độ tự nhiên cao.",
+    "usefulExpressions": [
+      "transitioned from a traditional fishing settlement into",
+      "substantial land redevelopment took place",
+      "along the waterfront overlooking",
+      "to shelter the expanded harbour"
+    ]
+  },
+  {
+    "id": "wt1-166",
+    "title": "Bản đồ mở rộng khuôn viên công viên khoa học từ năm 2010 đến hiện tại",
+    "skill": "writing_task_1",
+    "topic": "science-park-campus",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng chính xác thì hiện tại hoàn thành bị động để mô tả sự mở rộng một khu công nghệ cao từ 2010 tới hiện nay.",
+      "Miêu tả sự bổ sung các hạng mục năng lượng xanh (solar farm) và hạ tầng giao thông công cộng.",
+      "Tổ chức các khối tòa nhà nghiên cứu theo góc phần tư đông tây nam bắc một cách rõ ràng."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Đề bài đối chiếu năm 2010 với hiện tại (Present), do đó cần dùng thì hiện tại hoàn thành bị động (has been constructed, have been replaced) cho mọi thay đổi còn hiệu lực đến nay, và hiện tại đơn cho trạng thái giữ nguyên.",
+    "promptEn": "The maps compare the layout of Northgate Science Park in 2010 with its current layout. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Northgate Science Park: 2010 vs Present",
+      "compassDirection": "N",
+      "beforeLabel": "2010",
+      "afterLabel": "Present",
+      "beforeNodes": [
+        { "id": "b1", "label": "Woodland", "x": 6, "y": 6, "w": 26, "h": 24, "category": "green" },
+        { "id": "b2", "label": "Research Lab A", "x": 38, "y": 6, "w": 24, "h": 24, "category": "building" },
+        { "id": "b3", "label": "Open Field", "x": 68, "y": 6, "w": 26, "h": 24, "category": "green" },
+        { "id": "b4", "label": "Ring Road", "x": 34, "y": 36, "w": 32, "h": 26, "category": "road" },
+        { "id": "b5", "label": "Tech Incubator", "x": 6, "y": 38, "w": 22, "h": 24, "category": "building" },
+        { "id": "b6", "label": "Data Centre", "x": 72, "y": 38, "w": 22, "h": 24, "category": "building" },
+        { "id": "b7", "label": "Surface Parking", "x": 20, "y": 72, "w": 60, "h": 20, "category": "facility" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Solar Farm", "x": 6, "y": 6, "w": 26, "h": 24, "category": "facility" },
+        { "id": "a2", "label": "Research Lab A", "x": 38, "y": 6, "w": 24, "h": 24, "category": "building" },
+        { "id": "a3", "label": "Biotech Wing", "x": 68, "y": 6, "w": 26, "h": 24, "category": "building" },
+        { "id": "a4", "label": "Campus Plaza", "x": 34, "y": 36, "w": 32, "h": 26, "category": "green" },
+        { "id": "a5", "label": "Tech Incubator", "x": 6, "y": 38, "w": 22, "h": 24, "category": "building" },
+        { "id": "a6", "label": "Data Centre", "x": 72, "y": 38, "w": 22, "h": 24, "category": "building" },
+        { "id": "a7", "label": "Tram Stop", "x": 14, "y": 72, "w": 26, "h": 20, "category": "facility" },
+        { "id": "a8", "label": "Multi-storey Park", "x": 46, "y": 72, "w": 40, "h": 20, "category": "building" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Khu công viên khoa học trở nên dày đặc hơn với các tòa nhà công nghệ mới, đồng thời chuyển sang sử dụng năng lượng mặt trời và giao thông đường sắt nhẹ.",
+      "Ba tòa nhà cốt lõi (Research Lab A, Tech Incubator và Data Centre) giữ nguyên vị trí ban đầu.",
+      "Đường vành đai ở trung tâm được thay bằng quảng trường xanh cho người đi bộ, còn bãi đỗ xe lớn phía nam được chia thành trạm xe điện và nhà để xe nhiều tầng."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai sơ đồ so sánh mặt bằng Công viên Khoa học Northgate vào năm 2010 và hiện tại.",
+      "overview": "Nhấn mạnh việc mở rộng quy mô nghiên cứu và hiện đại hóa hạ tầng xanh (năng lượng mặt trời, trạm xe điện, quảng trường đi bộ), trong khi ba cơ sở cốt lõi giữ nguyên.",
+      "body1": "Tả nửa phía bắc: Research Lab A ở giữa bắc giữ nguyên; khu rừng tây bắc bị dỡ để làm trang trại điện mặt trời; bãi cỏ trống đông bắc xây mới Biotech Wing.",
+      "body2": "Tả khu vực trung tâm và phía nam: Tech Incubator (tây) và Data Centre (đông) giữ nguyên; vòng xoay đường bộ ở giữa thành Campus Plaza xanh; bãi đỗ xe mặt đất phía nam chia đôi thành trạm xe điện và bãi đỗ nhiều tầng."
+    },
+    "hints": [
+      "Overview: Hãy nhấn mạnh đồng thời hai xu hướng: mở rộng công trình nghiên cứu và chuyển đổi sang giao thông/năng lượng bền vững.",
+      "Grouping: Gom hàng phía bắc vào Body 1, còn khu trung tâm (bao gồm hai tòa nhà hai bên) và rìa nam vào Body 2.",
+      "Precision: Chú ý bãi đỗ xe phía nam không biến mất mà bị thu hẹp lại thành nhà để xe nhiều tầng ở phía đông nam để nhường phần tây nam cho trạm xe điện."
+    ],
+    "vietL1TrapsVi": [
+      "Viết sai từ vựng về công trình giữ nguyên, ví dụ 'the three buildings were kept unchanged' nghe thiếu tự nhiên hơn 'have remained unchanged'.",
+      "Nhầm lẫn dùng 'multi-stories car park' (số nhiều) thay vì tính từ ghép đúng 'multi-storey car park'."
+    ],
+    "modelBand75En": "The two maps compare the layout of Northgate Science Park in 2010 with its current design. Overall, the campus has expanded its research capacity and adopted greener infrastructure, replacing open land and surface vehicle routes with a biotech wing, a solar farm, pedestrian space, and public transit, while three core buildings remain unchanged. Across the northern section, Research Lab A in the centre-north stays in its original position. However, the natural woodland in the north-west corner has been cleared to install a solar farm, and the open field in the north-east has been built upon to house a new biotech wing. In the central and southern parts of the park, both the tech incubator on the western edge and the data centre on the eastern side have been preserved without alteration. Between them, the central ring road has been removed and landscaped into a green campus plaza. Finally, the expansive surface parking along the southern boundary has been split into a tram stop on the south-west side and a multi-storey car park to the south-east.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ dùng thì hiện tại hoàn thành nhất quán và chính xác ('has expanded', 'has been cleared', 'have been preserved'). Các cụm từ mô tả quy hoạch như 'built upon to house', 'preserved without alteration' và 'landscaped into' giúp nâng tầm từ vựng Task 1.",
+    "usefulExpressions": [
+      "adopted greener infrastructure",
+      "has been built upon to house",
+      "preserved without alteration",
+      "has been split into"
+    ]
+  },
+  {
+    "id": "wt1-167",
+    "title": "Bản đồ cải tạo quảng trường chợ thị trấn từ năm 1990 đến năm 2020",
+    "skill": "writing_task_1",
+    "topic": "town-market-square",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Diễn đạt được quá trình phố đi bộ hóa (pedestrianisation) một quảng trường trung tâm thị trấn.",
+      "Mô tả chính xác sự thay thế các quầy hàng lộ thiên và đường giao thông bằng không gian văn hóa, ẩm thực.",
+      "Dùng đúng các cụm từ chỉ vị trí tương đối quanh trung tâm quảng trường."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Cả hai năm 1990 và 2020 đều nằm trong quá khứ, do vậy bài viết sử dụng thì quá khứ đơn bị động (was pedestrianised, were replaced) và quá khứ đơn cho toàn bộ mô tả.",
+    "promptEn": "The plans show how the central market square in Ashford changed between 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Ashford Market Square: 1990 vs 2020",
+      "compassDirection": "N",
+      "beforeLabel": "1990",
+      "afterLabel": "2020",
+      "beforeNodes": [
+        { "id": "b1", "label": "Town Hall", "x": 32, "y": 6, "w": 36, "h": 18, "category": "landmark" },
+        { "id": "b2", "label": "Bakeries", "x": 6, "y": 30, "w": 20, "h": 36, "category": "building" },
+        { "id": "b3", "label": "Open Stalls", "x": 32, "y": 32, "w": 36, "h": 32, "category": "facility" },
+        { "id": "b4", "label": "Hardware Shop", "x": 74, "y": 30, "w": 20, "h": 36, "category": "building" },
+        { "id": "b5", "label": "Through Road", "x": 5, "y": 72, "w": 90, "h": 10, "category": "road" },
+        { "id": "b6", "label": "Bus Shelter", "x": 34, "y": 86, "w": 32, "h": 10, "category": "facility" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Town Hall", "x": 32, "y": 6, "w": 36, "h": 18, "category": "landmark" },
+        { "id": "a2", "label": "Boutique Shops", "x": 6, "y": 30, "w": 20, "h": 36, "category": "building" },
+        { "id": "a3", "label": "Fountain Plaza", "x": 32, "y": 30, "w": 36, "h": 22, "category": "landmark" },
+        { "id": "a4", "label": "Outdoor Seating", "x": 32, "y": 54, "w": 36, "h": 14, "category": "green" },
+        { "id": "a5", "label": "Food Hall", "x": 74, "y": 30, "w": 20, "h": 36, "category": "facility" },
+        { "id": "a6", "label": "Pedestrian Way", "x": 5, "y": 72, "w": 90, "h": 10, "category": "road" },
+        { "id": "a7", "label": "Taxi Rank", "x": 34, "y": 86, "w": 32, "h": 10, "category": "facility" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quảng trường chợ cũ được phố đi bộ hóa hoàn toàn, biến không gian buôn bán truyền thống thành khu giải trí và ẩm thực đô thị.",
+      "Tòa thị chính ở phía bắc là công trình duy nhất giữ nguyên nguyên trạng.",
+      "Các sạp hàng ngoài trời ở giữa được thay bằng quảng trường đài phun nước và khu ngồi ngoài trời, còn các cửa hàng hai bên chuyển thành cửa hiệu thời trang và khu ẩm thực."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ minh họa sự thay đổi tại quảng trường chợ trung tâm ở Ashford từ năm 1990 đến năm 2020.",
+      "overview": "Nhấn mạnh xu hướng phố đi bộ hóa và thương mại hiện đại hóa, khi quầy chợ và đường xe chạy biến mất trong khi tòa thị chính giữ nguyên.",
+      "body1": "Tả khu vực trung tâm và phía bắc: tòa thị chính ở bắc giữ nguyên; khu sạp hàng lộ thiên ở chính giữa được chia thành quảng trường đài phun nước ở nửa trên và khu bàn ghế ngoài trời ở nửa dưới.",
+      "body2": "Tả hai cánh đông tây và rìa nam: dãy tiệm bánh phía tây thành cửa hàng boutique; cửa hàng đồ kim khí phía đông thành khu ẩm thực (Food Hall); đường giao thông phía nam thành phố đi bộ và trạm chờ xe buýt thành bãi đón taxi."
+    },
+    "hints": [
+      "Overview: Dùng các từ khóa đắt giá như 'pedestrianised' hoặc 'repurposed for dining and leisure' để khái quát sự thay đổi.",
+      "Grouping: Gom trục bắc và lõi trung tâm vào Body 1; hai cánh thương mại đông-tây cùng dải giao thông phía nam vào Body 2.",
+      "Precision: Nhớ mô tả rõ khu Open Stalls trước đây được chia làm hai phần (Fountain Plaza và Outdoor Seating) chứ không chỉ thành một hạng mục."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai 'pedestrian street' thay vì 'pedestrianised zone' hoặc 'pedestrian walkway'.",
+      "Quên miêu tả sự chuyển đổi của trạm chờ xe buýt ở cực nam thành bãi đậu taxi."
+    ],
+    "modelBand75En": "The two plans illustrate the redevelopment of Ashford's central market square between 1990 and 2020. Overall, the square was pedestrianised and modernised into a leisure and dining hub, with only the historic town hall at the northern end surviving unchanged. In the northern and central areas, the town hall retained its original footprint throughout the thirty-year period. Directly to its south, however, the open market stalls that once dominated the middle of the square were completely removed. By 2020, this central space had been divided into two distinct zones: a fountain plaza in the northern half and an outdoor seating area below it. Significant changes also affected the flanking retail units and southern access route. Along the western edge, the row of traditional bakeries was converted into boutique shops, while the hardware shop on the opposite eastern side was transformed into a food hall. Finally, the through road running across the southern boundary was closed to traffic and turned into a pedestrian way, and the bus shelter beneath it was replaced by a taxi rank.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ miêu tả trọn vẹn quá trình phố đi bộ hóa và phân chia không gian lõi trung tâm ('divided into two distinct zones'). Việc kết hợp quá khứ đơn bị động và quá khứ hoàn thành ('had been divided into') giúp câu văn uyển chuyển, đạt điểm cao ở tiêu chí Grammatical Range.",
+    "usefulExpressions": [
+      "surviving unchanged",
+      "retained its original footprint",
+      "had been divided into two distinct zones",
+      "closed to traffic and turned into"
+    ]
+  },
+  {
+    "id": "wt1-168",
+    "title": "Bản đồ mặt bằng tòa nhà thư viện lịch sử từ năm 1998 đến hiện tại",
+    "skill": "writing_task_1",
+    "topic": "historic-library-building",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả mặt bằng nội thất (floorplan) một tòa nhà lịch sử với độ chính xác cao về phương hướng và vị trí phòng.",
+      "Kết hợp chuẩn xác hiện tại hoàn thành bị động và hiện tại đơn cho mốc đối chiếu từ quá khứ đến hiện tại.",
+      "Diễn đạt sự chuyển đổi từ lưu trữ sách giấy truyền thống sang không gian công nghệ số và làm việc nhóm."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Đề bài đối chiếu mặt bằng năm 1998 với hiện tại (Present), nên cần dùng thì hiện tại hoàn thành bị động (has been converted, have been added) cho các hạng mục cải tạo và hiện tại đơn cho các phòng giữ nguyên.",
+    "promptEn": "The floorplans compare the ground floor of a historic library building in 1998 and its current layout. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Historic Library Building: 1998 vs Present",
+      "compassDirection": "N",
+      "beforeLabel": "1998",
+      "afterLabel": "Present",
+      "beforeNodes": [
+        { "id": "b1", "label": "Reference Stacks", "x": 6, "y": 6, "w": 42, "h": 26, "category": "building" },
+        { "id": "b2", "label": "Periodicals Room", "x": 54, "y": 6, "w": 40, "h": 26, "category": "building" },
+        { "id": "b3", "label": "Reading Hall", "x": 6, "y": 38, "w": 56, "h": 32, "category": "landmark" },
+        { "id": "b4", "label": "Staff Office", "x": 68, "y": 38, "w": 26, "h": 32, "category": "facility" },
+        { "id": "b5", "label": "Card Catalogue", "x": 6, "y": 76, "w": 30, "h": 18, "category": "facility" },
+        { "id": "b6", "label": "Issue Desk", "x": 42, "y": 76, "w": 52, "h": 18, "category": "facility" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Digital Media Zone", "x": 6, "y": 6, "w": 42, "h": 26, "category": "facility" },
+        { "id": "a2", "label": "Study Pods", "x": 54, "y": 6, "w": 40, "h": 26, "category": "building" },
+        { "id": "a3", "label": "Reading Hall", "x": 6, "y": 38, "w": 56, "h": 32, "category": "landmark" },
+        { "id": "a4", "label": "Library Cafe", "x": 68, "y": 38, "w": 26, "h": 32, "category": "facility" },
+        { "id": "a5", "label": "Self-Check Kiosks", "x": 6, "y": 76, "w": 30, "h": 18, "category": "facility" },
+        { "id": "a6", "label": "Welcome Lounge", "x": 42, "y": 76, "w": 52, "h": 18, "category": "building" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Thư viện lịch sử được hiện đại hóa theo hướng số hóa và thân thiện với người học hiện đại thay cho mô hình lưu trữ sách báo truyền thống.",
+      "Phòng đọc chính (Reading Hall) ở khu vực trung tâm-tây là không gian duy nhất giữ nguyên vẹn công năng và diện tích.",
+      "Dãy phía bắc trở thành khu truyền thông số và phòng học nhóm; khu phía nam bỏ bàn mượn sách và tủ thẻ mục lục để lắp máy tự mượn và sảnh tiếp đón."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai sơ đồ mặt bằng so sánh tầng trệt của một tòa nhà thư viện lịch sử vào năm 1998 và hiện nay.",
+      "overview": "Nêu xu hướng chính: thư viện giữ lại phòng đọc trung tâm nhưng thay đổi hầu hết các phòng còn lại để phục vụ học nhóm, công nghệ số và tự phục vụ.",
+      "body1": "Tả nửa phía bắc: kho sách tra cứu góc tây bắc chuyển thành khu truyền thông số (Digital Media Zone); phòng báo tạp chí góc đông bắc được chia thành các buồng học cá nhân/nhóm (Study Pods).",
+      "body2": "Tả khu vực giữa và rìa nam: phòng đọc chính (Reading Hall) giữ nguyên; văn phòng nhân viên phía đông trở thành quán cà phê thư viện; ở phía nam, tủ mục lục thẻ được thay bằng ki-ốt tự quét và quầy mượn trả biến thành sảnh đón tiếp."
+    },
+    "hints": [
+      "Overview: Hãy khái quát sự dịch chuyển từ lưu trữ sách truyền thống (print-focused) sang công nghệ số và tự phục vụ (digital and collaborative spaces).",
+      "Grouping: Gom hai phòng lớn phía bắc vào Body 1, và hai tầng ngang ở giữa và phía nam vào Body 2.",
+      "Precision: Nhớ dùng các từ chỉ mặt bằng trong nhà như 'to the rear', 'along the eastern wing', 'near the front entrance' kết hợp phương hướng la bàn."
+    ],
+    "vietL1TrapsVi": [
+      "Dịch sát nghĩa 'Card Catalogue' thành 'book list box' thay vì giữ thuật ngữ gốc trên bản đồ.",
+      "Nhầm lẫn giữa thì quá khứ đơn và hiện tại hoàn thành khi viết mô tả mặt bằng 'Present'."
+    ],
+    "modelBand75En": "The two floorplans compare the ground floor of a historic library building in 1998 with its current layout. Overall, the building has transitioned from a traditional print-focused facility into a modern digital and collaborative learning space, while preserving its central reading hall intact. Along the northern rear of the building, both main rooms have been completely repurposed. The reference stacks that formerly occupied the north-western section have been replaced by a digital media zone, while the periodicals room in the north-east has been converted into study pods. In the middle and southern sections, the large reading hall on the western side remains unchanged in both size and function. Directly to its east, however, the former staff office has been turned into a library cafe for visitors. Along the southern front of the ground floor, traditional manual services have been modernised: the old card catalogue in the south-west corner has been replaced by self-check kiosks, and the long issue desk extending across the south-east has been transformed into a welcome lounge.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ diễn đạt rõ nét bản chất chuyển đổi từ 'print-focused facility' sang 'digital and collaborative learning space'. Sự kết hợp nhuần nhuyễn các cụm vị trí mặt bằng ('northern rear', 'southern front') và thì hiện tại hoàn thành bị động giúp bài viết rất học thuật và chính xác.",
+    "usefulExpressions": [
+      "print-focused facility",
+      "preserving its central reading hall intact",
+      "along the northern rear",
+      "traditional manual services have been modernised"
+    ]
+  },
+  {
+    "id": "wt1-169",
+    "title": "Bản đồ đề xuất mở rộng khu nghỉ dưỡng sinh thái vùng núi đến năm 2030",
+    "skill": "writing_task_1",
+    "topic": "mountain-eco-lodge",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng linh hoạt các cấu trúc dự báo tương lai cho năm 2030 (will be replaced, is projected to, is proposed to).",
+      "Mô tả bản đồ địa hình tự nhiên có yếu tố độ cao và mặt nước (rừng thông, đường mòn, suối núi).",
+      "Phân biệt rõ hạng mục bảo tồn tự nhiên với hạng mục mở rộng lưu trú và năng lượng tái tạo."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Đề bài đối chiếu hiện tại (Present) với bản đề xuất năm 2030 (2030 Proposal), nên dùng thì hiện tại đơn cho trạng thái hiện tại và thì tương lai đơn bị động / cấu trúc đề xuất (will be + V3, is proposed to be + V3) cho năm 2030.",
+    "promptEn": "The maps illustrate the current layout of Pinecrest Mountain Eco-Lodge and proposed changes planned for 2030. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Pinecrest Mountain Eco-Lodge: Present vs 2030 Proposal",
+      "compassDirection": "N",
+      "beforeLabel": "Present",
+      "afterLabel": "2030 Proposal",
+      "beforeNodes": [
+        { "id": "b1", "label": "Pine Forest", "x": 6, "y": 6, "w": 42, "h": 24, "category": "green" },
+        { "id": "b2", "label": "Lookout Point", "x": 56, "y": 6, "w": 38, "h": 24, "category": "landmark" },
+        { "id": "b3", "label": "Mountain Stream", "x": 5, "y": 36, "w": 90, "h": 10, "category": "water" },
+        { "id": "b4", "label": "Timber Cabins", "x": 6, "y": 52, "w": 32, "h": 26, "category": "building" },
+        { "id": "b5", "label": "Campground", "x": 44, "y": 52, "w": 24, "h": 26, "category": "green" },
+        { "id": "b6", "label": "Gravel Track", "x": 74, "y": 52, "w": 20, "h": 26, "category": "road" },
+        { "id": "b7", "label": "Main Lodge", "x": 24, "y": 82, "w": 52, "h": 14, "category": "building" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Pine Forest", "x": 6, "y": 6, "w": 42, "h": 24, "category": "green" },
+        { "id": "a2", "label": "Solar Microgrid", "x": 56, "y": 6, "w": 38, "h": 24, "category": "facility" },
+        { "id": "a3", "label": "Mountain Stream", "x": 5, "y": 36, "w": 90, "h": 10, "category": "water" },
+        { "id": "a4", "label": "Timber Cabins", "x": 6, "y": 52, "w": 32, "h": 26, "category": "building" },
+        { "id": "a5", "label": "Spa & Sauna", "x": 44, "y": 52, "w": 24, "h": 26, "category": "facility" },
+        { "id": "a6", "label": "Shuttle Bay", "x": 74, "y": 52, "w": 20, "h": 26, "category": "road" },
+        { "id": "a7", "label": "Expanded Lodge", "x": 18, "y": 82, "w": 64, "h": 14, "category": "building" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Khu nghỉ dưỡng sinh thái sẽ được nâng cấp tiện nghi cao cấp hơn với khu spa, trạm xe điện trung chuyển và lưới điện mặt trời.",
+      "Rừng thông phía tây bắc, dòng suối núi chia đôi khu vực và cụm nhà gỗ phía tây nam được bảo tồn nguyên vẹn.",
+      "Tòa nhà chính (Main Lodge) ở phía nam sẽ được mở rộng quy mô, trong khi khu cắm trại nhường chỗ cho khu spa và xông hơi."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ mô tả mặt bằng hiện tại của khu nghỉ dưỡng sinh thái núi Pinecrest và các thay đổi dự kiến cho năm 2030.",
+      "overview": "Nhấn mạnh việc nâng cấp cơ sở lưu trú, chăm sóc sức khỏe và năng lượng sạch trong khi giữ nguyên rừng thông, suối núi và các căn nhà gỗ hiện hữu.",
+      "body1": "Tả khu vực phía bắc dòng suối: rừng thông tây bắc và dòng suối núi chạy ngang giữ nguyên; điểm ngắm cảnh ở đông bắc được thay bằng lưới điện mặt trời (Solar Microgrid).",
+      "body2": "Tả khu vực phía nam dòng suối: cụm nhà gỗ phía tây giữ nguyên; bãi cắm trại ở giữa thành khu Spa & Sauna; đường sỏi phía đông thành bến xe trung chuyển (Shuttle Bay); tòa nhà chính ở cực nam mở rộng sang hai bên."
+    },
+    "hints": [
+      "Overview: Hãy cân bằng giữa các yếu tố bảo tồn thiên nhiên (pine forest, mountain stream, cabins) và các nâng cấp tiện ích nghỉ dưỡng.",
+      "Grouping: Lấy dòng suối núi (Mountain Stream) làm ranh giới tự nhiên chia Body 1 (phía bắc suối) và Body 2 (phía nam suối).",
+      "Precision: Chú ý Main Lodge ở phía nam không bị phá bỏ mà được mở rộng chiều ngang thành Expanded Lodge."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng nhầm thì quá khứ cho bản đồ đề xuất 2030.",
+      "Bỏ sót chi tiết mở rộng kích thước của Main Lodge vì chỉ nhìn vào tên gọi tương tự."
+    ],
+    "modelBand75En": "The two maps compare the present-day layout of Pinecrest Mountain Eco-Lodge with proposed developments scheduled for 2030. Overall, the retreat is set to be upgraded with wellness, clean-energy, and electric transit amenities, while its core natural assets, namely the pine forest, mountain stream, and timber cabins, will be preserved. North of the mountain stream that bisects the site from west to east, minimal structural change is planned on the western side, where the pine forest will remain intact. By contrast, the lookout point occupying the north-eastern corner is proposed to be replaced by a solar microgrid to supply renewable power. More extensive alterations are scheduled south of the stream. Although the existing timber cabins on the western flank will stay unchanged, the adjacent central campground will be cleared to build a spa and sauna facility. Further east, the current gravel track will be paved and converted into a shuttle bay. Finally, along the southern edge, the main lodge is set to be widened horizontally into an expanded lodge.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ cấu trúc câu học thuật cao ('that bisects the site', 'namely the pine forest...', 'is proposed to be replaced by') và độ chính xác tuyệt đối về hình học bản đồ khi nhận ra Main Lodge được mở rộng theo chiều ngang. Cách chia hai đoạn theo ranh giới dòng suối rất trực quan.",
+    "usefulExpressions": [
+      "that bisects the site from west to east",
+      "is proposed to be replaced by",
+      "on the western flank",
+      "widened horizontally into"
+    ]
+  },
+  {
+    "id": "wt1-170",
+    "title": "Bản đồ tái cấu trúc khu mua sắm ngoại ô giai đoạn 2002 đến 2022",
+    "skill": "writing_task_1",
+    "topic": "suburban-shopping-precinct",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả được sự chuyển đổi của một khu mua sắm ngoại ô truyền thống sang tổ hợp bán lẻ, ẩm thực và không gian công cộng.",
+      "Vận dụng linh hoạt các động từ thay thế, mở rộng và hợp nhất mặt bằng (merged into, converted into, relocated).",
+      "Trình bày mạch lạc các thay đổi ở dãy cửa hàng, bãi đỗ xe và trục đường tiếp cận."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Cả hai mốc 2002 và 2022 đều thuộc quá khứ, nên dùng thì quá khứ đơn bị động (was converted, were replaced) và quá khứ đơn xuyên suốt bài.",
+    "promptEn": "The plans show the redevelopment of a suburban shopping precinct in Westbridge between 2002 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Westbridge Shopping Precinct: 2002 vs 2022",
+      "compassDirection": "N",
+      "beforeLabel": "2002",
+      "afterLabel": "2022",
+      "beforeNodes": [
+        { "id": "b1", "label": "Supermarket", "x": 6, "y": 6, "w": 38, "h": 28, "category": "building" },
+        { "id": "b2", "label": "Bank Branch", "x": 50, "y": 6, "w": 20, "h": 28, "category": "building" },
+        { "id": "b3", "label": "Post Office", "x": 74, "y": 6, "w": 20, "h": 28, "category": "facility" },
+        { "id": "b4", "label": "Access Road", "x": 5, "y": 40, "w": 90, "h": 10, "category": "road" },
+        { "id": "b5", "label": "Small Shops", "x": 6, "y": 56, "w": 30, "h": 36, "category": "building" },
+        { "id": "b6", "label": "Open Car Park", "x": 42, "y": 56, "w": 52, "h": 36, "category": "facility" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Supermarket", "x": 6, "y": 6, "w": 38, "h": 28, "category": "building" },
+        { "id": "a2", "label": "Cinema Complex", "x": 50, "y": 6, "w": 44, "h": 28, "category": "landmark" },
+        { "id": "a3", "label": "Pedestrian Mall", "x": 5, "y": 40, "w": 90, "h": 10, "category": "road" },
+        { "id": "a4", "label": "Dining Terrace", "x": 6, "y": 56, "w": 30, "h": 36, "category": "facility" },
+        { "id": "a5", "label": "Town Garden", "x": 42, "y": 56, "w": 24, "h": 36, "category": "green" },
+        { "id": "a6", "label": "Parking Deck", "x": 70, "y": 56, "w": 24, "h": 36, "category": "building" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Khu mua sắm ngoại ô chuyển từ mô hình dịch vụ thiết yếu và phụ thuộc ô tô sang tổ hợp giải trí, ăn uống và không gian xanh đi bộ.",
+      "Siêu thị lớn ở góc tây bắc là công trình duy nhất được giữ nguyên vị trí và quy mô.",
+      "Chi nhánh ngân hàng và bưu điện ở đông bắc được hợp nhất thành cụm rạp chiếu phim, trong khi bãi đỗ xe mặt đất rộng lớn phía nam bị thu gọn thành nhà để xe để nhường chỗ cho vườn thị trấn."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai sơ đồ mô tả quá trình tái phát triển khu mua sắm ngoại ô ở Westbridge từ năm 2002 đến năm 2022.",
+      "overview": "Nêu bật sự chuyển hướng sang ẩm thực, giải trí và không gian xanh đi bộ trong khi vẫn giữ lại siêu thị chính ở phía tây bắc.",
+      "body1": "Tả khu vực phía bắc trục đường giữa: siêu thị phía tây bắc giữ nguyên; chi nhánh ngân hàng và bưu điện ở góc đông bắc bị phá bỏ và hợp nhất mặt bằng thành tổ hợp rạp chiếu phim; trục đường xe chạy ở giữa trở thành phố đi bộ.",
+      "body2": "Tả khu vực phía nam trục đường giữa: dãy cửa hàng nhỏ góc tây nam thành khu ẩm thực ngoài trời (Dining Terrace); bãi đỗ xe lớn góc đông nam được chia đôi thành vườn thị trấn (Town Garden) ở giữa và nhà để xe nhiều tầng (Parking Deck) ở rìa đông."
+    },
+    "hints": [
+      "Overview: Hãy chú ý động thái 'gộp hai tòa nhà thành một' (cinema complex) và 'chia bãi đỗ xe thành hai' (garden + parking deck).",
+      "Grouping: Dùng chính trục đường chạy ngang ở giữa để chia Body 1 (phía bắc + trục đường) và Body 2 (phía nam).",
+      "Precision: Diễn đạt rõ từ 'merged into' hoặc 'combined into' cho Bank Branch và Post Office thay vì chỉ viết 'replaced' chung chung."
+    ],
+    "vietL1TrapsVi": [
+      "Diễn đạt 'the bank and post office were replaced by cinema' thiếu mạo từ 'a' trước 'cinema complex'.",
+      "Quên nhắc rằng bãi đỗ xe không biến mất hoàn toàn mà được nén lại thành Parking Deck ở góc đông nam."
+    ],
+    "modelBand75En": "The two plans depict the transformation of a suburban shopping precinct in Westbridge between 2002 and 2022. Overall, the precinct shifted from a car-dependent retail and errand centre into a pedestrian-friendly leisure and dining destination, while retaining its anchor supermarket. In the northern half and along the central spine, the large supermarket in the north-west corner remained unaltered over the twenty-year span. To its east, however, the adjacent bank branch and post office were demolished and merged into a single cinema complex occupying the entire north-eastern block. Running directly beneath these buildings, the central access road was closed to vehicles and converted into a pedestrian mall. South of this central walkway, every space was reconfigured. The cluster of small shops in the south-western corner was replaced by a dining terrace. Meanwhile, the expansive open car park across the south-east was split into two distinct areas: its western half was landscaped into a green town garden, while the eastern edge was rebuilt as a compact parking deck.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ nắm bắt cực tốt hai thao tác tái cấu trúc trái ngược nhau trên bản đồ: hợp nhất hai tòa nhà phía đông bắc ('demolished and merged into') và tách đôi bãi đỗ xe phía đông nam ('split into two distinct areas'). Từ vựng thương mại như 'car-dependent', 'anchor supermarket' và 'compact parking deck' rất chuẩn xác.",
+    "usefulExpressions": [
+      "a car-dependent retail and errand centre",
+      "retaining its anchor supermarket",
+      "demolished and merged into",
+      "was rebuilt as a compact parking deck"
+    ]
+  }
+]

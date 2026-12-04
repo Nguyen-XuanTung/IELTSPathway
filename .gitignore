@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+dist/
+.vite/
+
+# Local databases and server secrets
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/.secrets.json
+.env
+.env.local
+
+# Test & coverage artifacts
+coverage/
+playwright-report/
+test-results/
+.auth/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+*.log

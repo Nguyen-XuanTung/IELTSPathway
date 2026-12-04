@@ -1,0 +1,637 @@
+[
+  {
+    "id": "rskill-01",
+    "skillKey": "skimming",
+    "title": "Đọc lướt nắm bức tranh tổng thể (Skimming)",
+    "explanationVi": "Skimming là đọc thật nhanh trong vài giây để biết đoạn văn đang bàn về chuyện gì, không dừng lại dịch từng từ mới. Bạn chỉ cần lướt mắt qua câu mở đầu, câu kết đoạn và những danh từ lặp lại nhiều lần để vẽ ra bản đồ ý trong đầu trước khi làm câu hỏi.",
+    "pitfallVi": "Dừng lại tra hoặc đoán nghĩa từng từ học thuật khó ngay ở lần đọc đầu tiên, khiến mất 3 đến 4 phút chỉ cho một đoạn và quên mất mạch chính của cả bài.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "In many coastal cities, rising sea levels are forcing engineers to rethink traditional concrete seawalls. While thick barriers block high tides temporarily, they often accelerate erosion along neighboring beaches and destroy tidal habitats. Consequently, several municipal planners are now testing salt marshes and oyster reefs as flexible coastal buffers that absorb wave energy naturally while supporting marine biodiversity.",
+        "questionPrompt": "Đọc lướt trong 15 giây: Mục đích chính của đoạn văn này là gì?",
+        "options": [
+          "So sánh chi phí xây tường bê tông ở các quốc gia ven biển",
+          "Giải thích lý do các thành phố ven biển chuyển sang giải pháp tự nhiên thay thế tường chắn sóng",
+          "Chứng minh loài hàu đang bị tuyệt chủng do nước biển dâng"
+        ],
+        "acceptedAnswers": [
+          "Giải thích lý do các thành phố ven biển chuyển sang giải pháp tự nhiên thay thế tường chắn sóng"
+        ],
+        "explanationVi": "Chỉ cần nhìn câu đầu ('rethink traditional concrete seawalls') và chữ 'Consequently' ở câu cuối ('testing salt marshes and oyster reefs as flexible coastal buffers') là thấy ngay trọng tâm: chuyển từ tường bê tông sang giải pháp tự nhiên."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "Before the nineteenth century, European clockmakers produced timepieces mostly by hand for wealthy patrons, making each gear uniquely sized and difficult to repair. Once American factories introduced standardized interchangeable parts in the 1850s, production speed multiplied and retail prices dropped sharply. Ordinary railway workers and factory clerks could suddenly afford reliable pocket watches, transforming punctuality into an everyday expectation.",
+        "questionPrompt": "Đoạn văn trên nói về sự thay đổi lớn nào?",
+        "options": [
+          "Việc sản xuất đồng hồ hàng loạt giúp đồng hồ trở nên rẻ và phổ biến hơn",
+          "Thợ làm đồng hồ châu Âu từ chối sử dụng máy móc vào thế kỷ 19",
+          "Ngành đường sắt Mỹ phát minh ra đồng hồ đeo tay đầu tiên"
+        ],
+        "acceptedAnswers": [
+          "Việc sản xuất đồng hồ hàng loạt giúp đồng hồ trở nên rẻ và phổ biến hơn"
+        ],
+        "explanationVi": "Câu đầu nói về thời làm thủ công đắt đỏ ('by hand for wealthy patrons'), câu giữa nói về phụ tùng chuẩn hóa làm giá giảm mạnh ('prices dropped sharply'), câu cuối cho thấy công nhân bình thường cũng mua được."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "Although urban parks are commonly viewed as spaces for leisure, recent thermal imaging surveys reveal their cooling effect on surrounding streets. Tree canopies shade dark asphalt surfaces, and leaf evaporation lowers daytime air temperatures by up to three degrees Celsius. Urban meteorologists therefore argue that expanding neighborhood greenery offers a practical defense against intensifying summer heatwaves.",
+        "questionPrompt": "Chức năng chính của công viên đô thị được nhấn mạnh trong đoạn này là gì?",
+        "options": [
+          "Thu hút khách du lịch đến các thành phố lớn vào mùa hè",
+          "Giúp hạ nhiệt độ không khí cho các khu phố xung quanh",
+          "Thay thế hoàn toàn nhu cầu dùng điều hòa trong nhà"
+        ],
+        "acceptedAnswers": [
+          "Giúp hạ nhiệt độ không khí cho các khu phố xung quanh"
+        ],
+        "explanationVi": "Ngay câu đầu có 'cooling effect', câu giữa nhắc 'lowers daytime air temperatures', và câu cuối chốt lại bằng 'defense against intensifying summer heatwaves'. Cả đoạn xoay quanh tác dụng làm mát."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "Early studies on bilingual children often warned that learning two languages simultaneously would confuse young minds and delay reading fluency. However, modern neuroimaging experiments show that switching between linguistic systems actually strengthens executive control in the brain. Bilingual learners consistently perform better on tasks requiring focused attention and mental flexibility, overturning decades of cautious educational advice.",
+        "questionPrompt": "Xu hướng chung của đoạn văn là gì?",
+        "options": [
+          "Khuyên phụ huynh chỉ nên dạy trẻ một ngôn ngữ trước khi vào tiểu học",
+          "Cho thấy quan điểm khoa học đã đảo ngược, khẳng định lợi ích của việc học song ngữ",
+          "Mô tả cấu tạo máy chụp não thế hệ mới dùng trong trường học"
+        ],
+        "acceptedAnswers": [
+          "Cho thấy quan điểm khoa học đã đảo ngược, khẳng định lợi ích của việc học song ngữ"
+        ],
+        "explanationVi": "Từ nối 'However' ở câu hai báo hiệu bước ngoặt so với quan điểm cũ ('Early studies... warned'). Cụm 'overturning decades of cautious educational advice' xác nhận sự đảo ngược nhận định."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-02",
+    "skillKey": "scanning",
+    "title": "Đọc quét tìm nhanh chi tiết cụ thể (Scanning)",
+    "explanationVi": "Scanning giống như việc bạn tìm tên một người bạn trong danh bạ điện thoại: mắt lướt nhanh theo đường chéo hoặc zích-zắc để bắt các mốc dễ thấy như con số, năm tháng, tên riêng viết hoa hoặc thuật ngữ chuyên ngành. Khi làm bài đọc IELTS, bạn không đọc hiểu cả câu mà chỉ săn đúng điểm neo rồi mới dừng lại đọc kỹ quanh điểm neo đó.",
+    "pitfallVi": "Đọc từ đầu đến cuối từng dòng theo kiểu đọc truyện, hoặc thấy đúng con số trong câu hỏi xuất hiện là chọn ngay mà không kiểm tra xem nó thuộc về đối tượng nào.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "Constructed across northern England under Emperor Hadrian starting in 122 CE, the stone frontier stretched roughly 117 kilometers from coast to coast. Garrisoned by auxiliary soldiers from across the Roman Empire, its turrets stood at intervals of one Roman mile. Excavations at Vindolanda in 1973 uncovered hundreds of wooden writing tablets, revealing daily supply lists and personal letters.",
+        "questionPrompt": "Tìm nhanh trong đoạn: Các tấm bảng viết bằng gỗ ở Vindolanda được khai quật vào năm nào? (Chỉ ghi năm)",
+        "acceptedAnswers": [
+          "1973"
+        ],
+        "explanationVi": "Bạn quét mắt tìm các con số có 4 chữ số: 122 CE là năm khởi công tường thành, 117 là chiều dài (km), còn năm khai quật tại Vindolanda nằm ở câu cuối: 1973."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "Deep-sea hydrothermal vents, first observed near the Galapagos Rift in 1977, release mineral-rich water heated above 350 degrees Celsius. Rather than relying on sunlight, local tubeworms survive through symbiotic bacteria that convert hydrogen sulfide into usable nutrients. Marine biologists at the Woods Hole Oceanographic Institution estimate that over four hundred vent-specific species thrive in these lightless ecosystems.",
+        "questionPrompt": "Quét tên riêng: Tổ chức nghiên cứu biển nào được nhắc tới trong đoạn? (Viết đúng tên tiếng Anh trong bài)",
+        "acceptedAnswers": [
+          "Woods Hole Oceanographic Institution",
+          "the Woods Hole Oceanographic Institution"
+        ],
+        "explanationVi": "Lướt mắt tìm cụm viết hoa ở nửa sau đoạn văn, ta bắt gặp ngay 'Woods Hole Oceanographic Institution' đi sau cụm 'Marine biologists at'."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "Commercial cultivation of vanilla orchids demands intensive manual labor because natural pollination by Melipona bees occurs almost exclusively in southern Mexico. Outside that region, growers in Madagascar and Tahiti must hand-pollinate each blossom within a brief twelve-hour window after opening. As a result, pure vanilla extract remains one of the world's most expensive agricultural flavorings, second only to saffron.",
+        "questionPrompt": "Tìm mốc thời gian: Hoa vani ở Madagascar phải được thụ phấn thủ công trong vòng bao nhiêu giờ? (Ghi số hoặc cụm chỉ thời gian trong bài)",
+        "acceptedAnswers": [
+          "12",
+          "twelve",
+          "twelve-hour",
+          "twelve hours",
+          "12 hours"
+        ],
+        "explanationVi": "Quét từ khóa 'Madagascar' ở câu thứ hai rồi đọc tiếp sang phải, bạn sẽ thấy giới hạn thời gian 'a brief twelve-hour window'."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "Between 1960 and 2020, global aquaculture expanded dramatically, rising from under two million metric tons to more than eighty-seven million metric tons annually. While freshwater carp farms in Asia account for the largest share by weight, Norwegian salmon producers lead in high-value cold-water exports. Critics note, however, that coastal shrimp ponds have replaced nearly thirty-five percent of mangrove forests in several tropical deltas.",
+        "questionPrompt": "Tìm tỷ lệ phần trăm: Ao nuôi tôm ven biển đã thay thế gần bao nhiêu phần trăm rừng ngập mặn ở một số vùng châu thổ nhiệt đới?",
+        "acceptedAnswers": [
+          "35%",
+          "35",
+          "thirty-five percent",
+          "thirty-five"
+        ],
+        "explanationVi": "Quét nhanh từ khóa 'percent' hoặc 'shrimp' ở cuối đoạn, bạn thấy ngay cụm 'nearly thirty-five percent of mangrove forests'."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-03",
+    "skillKey": "main_ideas",
+    "title": "Xác định ý chính của đoạn (Main ideas)",
+    "explanationVi": "Dạng Matching Headings luôn đòi hỏi bạn tóm được ý bao trùm cả đoạn chứ không phải một ví dụ nhỏ bên trong. Hãy tự hỏi: nếu phải đặt một cái tên cho đoạn này để người khác hiểu toàn bộ nội dung của nó, cái tên đó là gì? Thường ý chính nằm ở sự kết hợp giữa câu chủ đề và kết luận của đoạn.",
+    "pitfallVi": "Thấy một danh từ nổi bật xuất hiện trong ví dụ ở giữa đoạn trùng với từ trong tiêu đề đáp án là chọn luôn, mà không kiểm tra xem cả đoạn có nói về điều đó không.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "To reduce traffic congestion, several European capitals have redesigned central avenues by removing curbside parking lanes and widening bicycle paths. Initially, small shopkeepers worried that fewer cars would hurt daily sales. Yet post-renovation surveys in Madrid and Copenhagen showed higher pedestrian footfall and a noticeable rise in retail turnover, largely because cyclists and walkers stopped more frequently at local storefronts.",
+        "questionPrompt": "Tiêu đề nào bao quát đúng nhất ý chính của cả đoạn?",
+        "options": [
+          "Lợi ích bất ngờ cho cửa hàng địa phương khi giảm làn xe hơi",
+          "Lý do người dân Madrid thích đi xe đạp hơn người dân Copenhagen",
+          "Cách thiết kế bãi đỗ xe ngầm ở các thủ đô châu Âu"
+        ],
+        "acceptedAnswers": [
+          "Lợi ích bất ngờ cho cửa hàng địa phương khi giảm làn xe hơi"
+        ],
+        "explanationVi": "Đoạn bắt đầu bằng nỗi lo của chủ tiệm nhỏ ('worried that fewer cars would hurt daily sales') nhưng đảo chiều bằng 'Yet' để chứng minh doanh thu thực tế lại tăng ('rise in retail turnover'). Hai phương án kia chỉ là chi tiết bịa hoặc lệch trọng tâm."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "Medieval illuminated manuscripts owed their vivid colors to surprisingly global trade networks. Ultramarine blue pigment was ground from lapis lazuli mined in northeastern Afghanistan, while bright crimson dyes arrived from Mediterranean scale insects. Even modest monastery workshops relied on merchant caravans and port cities to supply gold leaf, parchment, and mineral binders needed to preserve sacred texts for centuries.",
+        "questionPrompt": "Chọn câu tóm tắt chính xác nhất ý chính của đoạn:",
+        "options": [
+          "Màu sắc rực rỡ của sách cổ thời trung cổ phụ thuộc vào mạng lưới giao thương đường dài",
+          "Các tu viện châu Âu tự khai thác đá quý để làm mực viết",
+          "Giấy da thời trung cổ dễ hỏng hơn giấy hiện đại"
+        ],
+        "acceptedAnswers": [
+          "Màu sắc rực rỡ của sách cổ thời trung cổ phụ thuộc vào mạng lưới giao thương đường dài"
+        ],
+        "explanationVi": "Câu đầu nêu trực diện luận điểm ('owed their vivid colors to surprisingly global trade networks'), các câu sau đưa dẫn chứng từ Afghanistan và Địa Trung Hải để minh họa cho luận điểm đó."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "Sleep deprivation does far more than cause daytime drowsiness; it also distorts how the brain stores new memories. During deep slow-wave sleep, neural connections formed while studying are replayed and transferred from the hippocampus to long-term cortical storage. Students who pull all-nighters before exams therefore lose crucial consolidation time, even if they review lecture notes until dawn.",
+        "questionPrompt": "Ý chính của đoạn văn này tập trung vào điều gì?",
+        "options": [
+          "Vai trò của giấc ngủ sâu trong việc củng cố trí nhớ dài hạn",
+          "Số giờ ngủ lý tưởng cho sinh viên đại học mỗi đêm",
+          "Tác hại của việc đọc giáo trình vào ban đêm bằng đèn bàn"
+        ],
+        "acceptedAnswers": [
+          "Vai trò của giấc ngủ sâu trong việc củng cố trí nhớ dài hạn"
+        ],
+        "explanationVi": "Từ câu đầu ('distorts how the brain stores new memories') đến cơ chế truyền ký ức ở câu hai và ví dụ sinh viên thức trắng ở câu ba đều chứng minh vai trò của giấc ngủ sâu đối với trí nhớ."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "Desalination plants turn seawater into drinking water, offering arid coastal nations a dependable drought buffer. However, forcing water through high-pressure membranes consumes vast amounts of electricity and leaves behind concentrated salty brine. When pumped back into shallow bays without dilution, this dense brine sinks to the seabed, lowering oxygen levels and threatening bottom-dwelling marine organisms.",
+        "questionPrompt": "Tiêu đề phù hợp nhất cho đoạn văn là gì?",
+        "options": [
+          "Những cái giá về năng lượng và môi trường của công nghệ khử mặn",
+          "Lịch sử ra đời nhà máy lọc nước biển đầu tiên",
+          "Giải pháp thay thế điện lưới bằng năng lượng mặt trời ở vùng khô hạn"
+        ],
+        "acceptedAnswers": [
+          "Những cái giá về năng lượng và môi trường của công nghệ khử mặn"
+        ],
+        "explanationVi": "Sau câu mở đầu nêu lợi ích ngắn gọn, từ 'However' mở ra hai vấn đề chính chiếm 2/3 đoạn: tốn điện ('vast amounts of electricity') và nước muối thải làm hại sinh vật đáy biển ('threatening bottom-dwelling marine organisms')."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-04",
+    "skillKey": "locating_evidence",
+    "title": "Định vị câu chứa bằng chứng (Locating evidence)",
+    "explanationVi": "Để không đoán mò ở các câu True / False / Not Given hay trắc nghiệm, bạn phải chỉ tay được đúng một câu trong bài đọc làm bằng chứng cho đáp án. Quy tắc vàng: nếu bạn không gạch chân được câu nào chứng minh cho lựa chọn của mình thì lựa chọn đó rất dễ bị sai hoặc rơi vào bẫy suy diễn.",
+    "pitfallVi": "Dựa vào kiến thức ngoài đời hoặc cảm giác quen quen từ mấy đoạn trước để chọn đáp án mà không quay lại xác nhận đúng từng câu chứa chứng cứ.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "(A) Desert beetles in Namibia survive without rainfall by harvesting early-morning coastal fog. (B) Each insect climbs a sand dune before sunrise and tilts its textured wing covers toward the ocean breeze. (C) Microscopic water droplets condense on waxy bumps and roll down tiny channels straight into its mouth. (D) Engineers are now copying this shell geometry to build fog-catching mesh nets for dry villages.",
+        "questionPrompt": "Câu nào (A, B, C hay D) chứa bằng chứng cho nhận định: 'Cơ chế tự nhiên của loài bọ đang được ứng dụng để cấp nước cho con người'? (Chỉ ghi 1 chữ cái)",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "acceptedAnswers": [
+          "D"
+        ],
+        "explanationVi": "Các câu A, B, C chỉ mô tả hành vi và cấu tạo cơ thể bọ cánh cứng. Chỉ có câu D nhắc tới việc kỹ sư sao chép cấu tạo vỏ bọ để làm lưới hứng sương cho các ngôi làng khô hạn ('dry villages')."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "(A) Coffee trees originally grew wild in the highland forests of Ethiopia centuries before reaching European cafes. (B) In the fifteenth century, Sufi monasteries in Yemen began roasting the beans to stay alert during late-night prayers. (C) From Yemeni ports such as Mocha, traders shipped roasted coffee across Egypt, Syria, and Anatolia. (D) European travelers later carried the beverage home in the early seventeenth century.",
+        "questionPrompt": "Nhận định: 'Thức uống từ hạt cà phê rang được dùng nhằm mục đích giữ tỉnh táo vào ban đêm.' Câu nào chứng minh ý này?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "acceptedAnswers": [
+          "B"
+        ],
+        "explanationVi": "Câu B nêu rõ các tu viện ở Yemen rang hạt cà phê 'to stay alert during late-night prayers' (giữ tỉnh táo trong buổi cầu nguyện đêm khuya)."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "(A) Many homeowners assume that washing dishes by hand always saves more water than running a machine. (B) Controlled kitchen trials, however, show that a modern certified dishwasher uses about twelve liters per full cycle. (C) By contrast, rinsing plates under a continuously running tap for ten minutes can easily waste over sixty liters. (D) Regular filter cleaning also keeps older machines running efficiently for years.",
+        "questionPrompt": "Câu nào là bằng chứng trực tiếp bác bỏ suy nghĩ phổ biến của nhiều chủ nhà ở câu A?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "acceptedAnswers": [
+          "C"
+        ],
+        "explanationVi": "Câu B chỉ đưa ra con số của máy rửa bát (12 lít), nhưng phải đến câu C có chữ 'By contrast' mới đưa ra con số đối chứng của rửa tay dưới vòi nước (trên 60 lít) để bác bỏ hoàn toàn giả định ở câu A."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "(A) Library quiet zones were traditionally enforced by strict staff patrols and warning signs. (B) Today, acoustic architects design open reading halls using sound-absorbing felt panels and soft carpeting. (C) Rather than eliminating all noise, some universities introduce gentle background water features to mask distracting whispers. (D) Surveys indicate that students concentrate longer when harsh echoes are softened.",
+        "questionPrompt": "Câu nào chứa bằng chứng cho ý: 'Một số trường dùng âm thanh nhẹ có chủ đích để che bớt tiếng ồn gây mất tập trung'?",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "acceptedAnswers": [
+          "C"
+        ],
+        "explanationVi": "Câu C mô tả trực tiếp việc dùng tiểu cảnh nước tạo âm nền nhẹ ('gentle background water features') để che lấp tiếng thì thầm gây xao nhãng ('mask distracting whispers')."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-05",
+    "skillKey": "recognising_paraphrase",
+    "title": "Nhận diện cách diễn đạt lại (Paraphrase)",
+    "explanationVi": "Trong IELTS Reading, câu hỏi rất hiếm khi lặp nguyên văn từ khóa trong bài đọc mà thường thay bằng từ đồng nghĩa, đổi từ loại (danh từ thành động từ) hoặc đảo cấu trúc chủ động sang bị động. Khi luyện, bạn cần ghép theo nghĩa tổng thể của cụm từ chứ đừng tìm kiếm khớp chữ y hệt.",
+    "pitfallVi": "Chỉ chăm chăm tìm đúng từ vựng xuất hiện trong câu hỏi; khi không thấy từ đó trong bài liền vội kết luận là Not Given hoặc bỏ qua câu chứa đáp án thật.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "Archaeological digs near ancient copper mines reveal that early metalworkers suffered severe respiratory illnesses from inhaling furnace smoke over many seasons. Because timber fuel grew scarce around settled valleys, smelters had to haul charcoal from distant mountain forests, driving up production costs across neighboring Bronze Age settlements and limiting household tool ownership.",
+        "questionPrompt": "Cụm từ nào trong bài đọc tương đương nghĩa với 'breathing in toxic fumes' (hít phải khói độc)?",
+        "options": [
+          "inhaling furnace smoke",
+          "hauling charcoal from distant mountain forests",
+          "driving up production costs"
+        ],
+        "acceptedAnswers": [
+          "inhaling furnace smoke"
+        ],
+        "explanationVi": "'breathing in' được paraphrase thành 'inhaling', còn 'toxic fumes' ứng với 'furnace smoke' (khói lò luyện kim)."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "When supermarkets display seasonal vegetables near the main entrance at eye level, shoppers purchase significantly more fresh produce without needing price discounts. Behavioral economists attribute this shift to visual convenience: customers frequently pick items they encounter first before their shopping baskets fill up with packaged snacks.",
+        "questionPrompt": "Cụm từ 'without needing price discounts' trong bài là cách diễn đạt khác của ý nào sau đây?",
+        "options": [
+          "even when products are not reduced in cost",
+          "only after supermarkets lower prices by half",
+          "when shoppers bring reusable bags from home"
+        ],
+        "acceptedAnswers": [
+          "even when products are not reduced in cost"
+        ],
+        "explanationVi": "'without needing price discounts' (không cần giảm giá) đồng nghĩa với 'even when products are not reduced in cost' (ngay cả khi sản phẩm không được hạ giá)."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "Unlike solitary tigers, African wild dogs coordinate hunts through subtle sneezing rituals before setting off across the savanna at dusk. Researchers tracking packs in Botswana noticed that hunts are far more likely to begin once dominant adults initiate several sharp sneezes, functioning like an informal group vote that aligns everyone's timing.",
+        "questionPrompt": "Ý 'make a collective decision before starting an activity' được paraphrase bằng cụm nào trong đoạn?",
+        "options": [
+          "coordinate hunts through subtle sneezing rituals",
+          "unlike solitary tigers",
+          "tracking packs in Botswana"
+        ],
+        "acceptedAnswers": [
+          "coordinate hunts through subtle sneezing rituals"
+        ],
+        "explanationVi": "Cả đoạn giải thích nghi thức hắt hơi giống như một cuộc bỏ phiếu nhóm ('informal group vote') để phối hợp đi săn ('coordinate hunts')."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "Although electric scooters promise cleaner short trips across busy centers, poorly parked fleets frequently obstruct narrow sidewalks and endanger pedestrians with visual impairments. Several municipal councils have therefore mandated designated docking bays and strict speed caps inside crowded historic districts, requiring rental companies to share live location data with city transport inspectors.",
+        "questionPrompt": "Động từ 'mandated' (bắt buộc thực hiện) trong câu cuối tương đương với cách diễn đạt nào?",
+        "options": [
+          "made it a legal requirement to have",
+          "completely banned all residents from using",
+          "offered free financial rewards for"
+        ],
+        "acceptedAnswers": [
+          "made it a legal requirement to have"
+        ],
+        "explanationVi": "'mandated' (ra lệnh bắt buộc) đồng nghĩa với 'made it a legal requirement to have', tức là hội đồng thành phố buộc phải có bãi đỗ quy định và giới hạn tốc độ chứ không cấm hoàn toàn."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-06",
+    "skillKey": "reference_words",
+    "title": "Theo dấu từ quy chiếu (Reference words)",
+    "explanationVi": "Những từ nhỏ như it, they, this, those, such, former, latter là sợi dây nối các câu trong đoạn học thuật. Nếu không lần ngược lại xem 'this phenomenon' hay 'they' thay thế cho danh từ nào ở câu trước, bạn rất dễ hiểu nhầm chủ thể hành động khi đọc câu dài.",
+    "pitfallVi": "Thấy danh từ gần đại từ nhất là gán luôn làm đáp án mà không kiểm tra số ít/số nhiều và logic nghĩa của cả câu.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "Migratory songbirds navigate thousands of kilometers at night using both star patterns and Earth's magnetic field. Young birds flying south for the first time rely mainly on an inherited magnetic compass to stay on course. However, bright city streetlights often disorient them during overcast autumn nights when starlight disappears behind low clouds.",
+        "questionPrompt": "Từ 'them' ở câu cuối chỉ đối tượng nào?",
+        "options": [
+          "Young birds",
+          "Star patterns",
+          "Bright city streetlights"
+        ],
+        "acceptedAnswers": [
+          "Young birds"
+        ],
+        "explanationVi": "Động từ 'disorient' (làm mất phương hướng) phải tác động lên sinh vật sống đang bay. Câu liền trước có chủ ngữ là 'Young birds flying south', nên 'them' quy chiếu về 'Young birds'."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "Urban planners distinguish between gray infrastructure, such as concrete storm drains, and green infrastructure, such as permeable park lawns and planted bioswales. While the former channels rainwater quickly away from paved streets, it often overwhelms downstream rivers during heavy storms and leaves nearby groundwater reserves largely unreplenished throughout dry summer months.",
+        "questionPrompt": "Cụm 'the former' ở câu thứ hai chỉ loại hạ tầng nào? (Ghi cụm tiếng Anh trong bài)",
+        "acceptedAnswers": [
+          "gray infrastructure",
+          "concrete storm drains"
+        ],
+        "explanationVi": "Trong cặp 'A ... and B', 'the former' luôn chỉ đối tượng đứng trước (A), tức là 'gray infrastructure' (hệ thống cống bê tông)."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "Polystyrene foam protects fragile electronics during long ocean shipments because it is remarkably lightweight and shock-absorbent inside cardboard crates. Unfortunately, this synthetic material takes centuries to break down in municipal landfills and easily fragments into tiny microplastics along windy coastlines, prompting several manufacturers to test molded mushroom fibers as protective packaging.",
+        "questionPrompt": "Cụm 'this synthetic material' thay thế cho chất liệu nào được nhắc ở câu đầu?",
+        "acceptedAnswers": [
+          "Polystyrene foam",
+          "polystyrene"
+        ],
+        "explanationVi": "'Polystyrene foam' là vật liệu tổng hợp được giới thiệu ở đầu câu 1, nên 'this synthetic material' ở câu 2 chính là xốp polystyrene."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "Museum conservators store ancient oil paintings inside galleries with tightly controlled humidity levels throughout every season. Rapid fluctuations cause wooden backing panels to swell and shrink repeatedly, and such dimensional shifts gradually crack brittle paint layers on the surface, forcing restoration teams to stabilize canvas tension before minor flaking spreads across portraits.",
+        "questionPrompt": "Cụm 'such dimensional shifts' quy chiếu tới hiện tượng nào vừa mô tả?",
+        "options": [
+          "Wooden backing panels swelling and shrinking repeatedly",
+          "Tightly controlled humidity levels in museums",
+          "Brittle paint layers cracking on the surface"
+        ],
+        "acceptedAnswers": [
+          "Wooden backing panels swelling and shrinking repeatedly"
+        ],
+        "explanationVi": "'dimensional shifts' (sự thay đổi kích thước) tóm tắt lại cụm 'wooden backing panels to swell and shrink repeatedly' (tấm gỗ nền nở ra và co lại liên tục) ngay trước chữ 'and'."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-07",
+    "skillKey": "inference",
+    "title": "Suy luận hợp lý từ dữ kiện (Inference)",
+    "explanationVi": "Suy luận trong IELTS Reading không phải là tưởng tượng tự do, mà là ghép hai dữ kiện có thật trong bài lại để rút ra điều chắc chắn đúng dù tác giả không viết toẹt ra. Mọi suy luận hợp lệ đều phải bám sát chữ nghĩa trên trang giấy.",
+    "pitfallVi": "Dùng suy nghĩ cá nhân hoặc kiến thức nền bên ngoài để suy diễn quá xa những gì đoạn văn thực sự chứng minh.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "When a regional railway line reopened between two rural towns after thirty years without passenger service, ticket sales in the first winter exceeded annual projections within ten weeks. Notably, over seventy percent of morning passengers held monthly commuter passes rather than single tourist tickets, surprising local transport officials who expected mostly weekend riders.",
+        "questionPrompt": "Có thể suy ra điều gì chắc chắn nhất từ số liệu trên?",
+        "options": [
+          "Tuyến tàu được người dân địa phương dùng để đi làm hằng ngày nhiều hơn là khách du lịch",
+          "Giá vé tháng của tuyến tàu rẻ hơn nhiều so với vé xe buýt",
+          "Chính quyền địa phương sắp đóng cửa các tuyến đường cao tốc"
+        ],
+        "acceptedAnswers": [
+          "Tuyến tàu được người dân địa phương dùng để đi làm hằng ngày nhiều hơn là khách du lịch"
+        ],
+        "explanationVi": "Hơn 70% hành khách buổi sáng mua vé tháng đi lại hằng ngày ('monthly commuter passes') thay vì vé lẻ du lịch ('single tourist tickets'). Hai phương án kia không hề có dữ kiện về giá vé hay cao tốc."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "In a blinded taste test hosted by food psychologists, diners rated identical bowls of tomato soup noticeably richer and more satisfying when served in heavy ceramic bowls instead of lightweight plastic ones. Interestingly, none of the participants mentioned bowl weight when asked why the ceramic-bowl soup tasted better during post-meal interviews.",
+        "questionPrompt": "Điều gì có thể suy ra về cách cảm nhận hương vị của người tham gia?",
+        "options": [
+          "Trọng lượng bát ăn ảnh hưởng đến cảm giác ngon miệng mà người ăn không hề nhận ra",
+          "Bát nhựa làm thay đổi thành phần hóa học của súp cà chua",
+          "Người tham gia có thể nhìn thấy nhãn hiệu đắt tiền dưới đáy bát gốm"
+        ],
+        "acceptedAnswers": [
+          "Trọng lượng bát ăn ảnh hưởng đến cảm giác ngon miệng mà người ăn không hề nhận ra"
+        ],
+        "explanationVi": "Hai bát đựng súp giống hệt nhau ('identical bowls'), nhưng bát gốm nặng được chấm đậm đà hơn và không ai nhắc tới trọng lượng bát. Suy ra tác động diễn ra ở mức vô thức."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "Prior to 1980, regional weather forecasts beyond three days were barely more accurate than long-term seasonal averages. Today, five-day forecasts match the reliability that one-day predictions achieved forty years ago, largely because orbital satellite sensors measure ocean surface temperatures and atmospheric moisture across remote marine regions every single hour.",
+        "questionPrompt": "Nhận định nào sau đây được suy ra hợp lý từ đoạn văn?",
+        "options": [
+          "Dữ liệu nhiệt độ mặt biển từ vệ tinh đóng vai trò lớn giúp cải thiện dự báo thời tiết",
+          "Dự báo thời tiết hiện nay chính xác tuyệt đối 100% trong vòng năm ngày",
+          "Trước năm 1980, con người chưa phóng bất kỳ vệ tinh nào lên quỹ đạo"
+        ],
+        "acceptedAnswers": [
+          "Dữ liệu nhiệt độ mặt biển từ vệ tinh đóng vai trò lớn giúp cải thiện dự báo thời tiết"
+        ],
+        "explanationVi": "Đoạn văn nói độ tin cậy dự báo 5 ngày hiện nay ngang bằng dự báo 1 ngày cách đây 40 năm, phần lớn nhờ ('largely because') vệ tinh đo nhiệt độ mặt biển. Hai phương án kia đều cực đoan quá mức."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "Many historic stone bridges in northern Italy have survived severe autumn floods for five centuries without any internal steel reinforcement. Masons placed wedge-shaped arch stones tightly together so that downward traffic weight pushes neighboring blocks inward, actually locking the stone arch more firmly under heavy loads instead of pulling joints apart.",
+        "questionPrompt": "Có thể suy ra điều gì về thiết kế vòm đá của những cây cầu này?",
+        "options": [
+          "Áp lực nặng từ phía trên giúp kết cấu vòm đá tự siết chặt và vững chắc hơn",
+          "Các cây cầu này không cho phép xe cộ đi qua từ thế kỷ 16",
+          "Thợ xây thời đó đã trộn thêm thanh thép ẩn bên trong các phiến đá"
+        ],
+        "acceptedAnswers": [
+          "Áp lực nặng từ phía trên giúp kết cấu vòm đá tự siết chặt và vững chắc hơn"
+        ],
+        "explanationVi": "Câu cuối giải thích trọng lực đi xuống ('downward traffic weight') ép các khối đá vào nhau, giúp vòm khóa chặt hơn khi chịu tải nặng ('locking the arch more firmly under heavy loads')."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-08",
+    "skillKey": "authors_opinion",
+    "title": "Nhận biết thái độ và quan điểm tác giả (Author's opinion)",
+    "explanationVi": "Dạng Yes / No / Not Given kiểm tra xem bạn có phân biệt được lời kể trung lập (fact), lời trích dẫn ý kiến người khác, và quan điểm thật sự của chính tác giả bài viết hay không. Hãy chú ý các từ bộc lộ đánh giá như unfortunately, promising, flawed, overstated, skeptical.",
+    "pitfallVi": "Thấy bài đọc trích lời một chuyên gia nói điều gì đó rồi nhầm tưởng đó chính là quan điểm đồng tình của tác giả bài viết.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "Supporters of four-day school weeks claim that shorter schedules cut bus fuel bills and teacher burnout. Yet independent test records across three states show measurable declines in rural mathematics scores, particularly among younger pupils. Without funded tutoring on the fifth day, shifting to shorter weeks risks widening existing learning gaps.",
+        "questionPrompt": "Thái độ của tác giả đối với việc áp dụng tuần học bốn ngày là gì?",
+        "options": [
+          "Hoài nghi và cảnh báo rủi ro tụt hậu học tập",
+          "Ủng hộ nhiệt tình vì tiết kiệm chi phí xe buýt",
+          "Hoàn toàn trung lập, không nêu nhận xét"
+        ],
+        "acceptedAnswers": [
+          "Hoài nghi và cảnh báo rủi ro tụt hậu học tập"
+        ],
+        "explanationVi": "Tác giả dẫn ý kiến người ủng hộ ở câu đầu nhưng lập tức phản biện bằng 'Yet' (điểm toán giảm) và kết luận cảnh báo 'risks widening existing learning gaps'."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "Several tech startups advertise brain-training phone games as scientifically proven shields against age-related memory decline. While players certainly improve at the specific puzzles inside each app, large-scale clinical reviews find little persuasive evidence that those gains carry over into everyday tasks like remembering appointments or managing household finances.",
+        "questionPrompt": "Quan điểm của tác giả về tác dụng thực tế của các ứng dụng rèn não là gì?",
+        "options": [
+          "Chưa đủ bằng chứng thuyết phục rằng chúng cải thiện trí nhớ ngoài đời thực",
+          "Chúng hiệu quả hơn cả việc đọc sách hoặc giao tiếp xã hội",
+          "Người lớn tuổi không nên sử dụng điện thoại thông minh vì lý do sức khỏe"
+        ],
+        "acceptedAnswers": [
+          "Chưa đủ bằng chứng thuyết phục rằng chúng cải thiện trí nhớ ngoài đời thực"
+        ],
+        "explanationVi": "Cụm 'little persuasive evidence that those gains carry over into everyday tasks' thể hiện rõ thái độ không tin vào lời quảng cáo của tác giả."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "Restoring peatlands may sound unglamorous compared with launching expensive carbon-capture satellites, yet intact bogs quietly lock away twice as much carbon per hectare as tropical rainforests. Protecting these waterlogged landscapes is one of the most cost-effective climate investments governments currently overlook while funding high-profile engineering projects elsewhere.",
+        "questionPrompt": "Tác giả đánh giá như thế nào về việc bảo vệ vùng đất than bùn (peatlands)?",
+        "options": [
+          "Đây là giải pháp khí hậu rất hiệu quả về chi phí nhưng đang bị xem nhẹ",
+          "Đây là việc làm tốn kém hơn phóng vệ tinh thu giữ carbon",
+          "Đất than bùn chỉ phù hợp để trồng rừng nhiệt đới"
+        ],
+        "acceptedAnswers": [
+          "Đây là giải pháp khí hậu rất hiệu quả về chi phí nhưng đang bị xem nhẹ"
+        ],
+        "explanationVi": "Các cụm từ đánh giá 'most cost-effective climate investments' (đầu tư khí hậu hiệu quả nhất về chi phí) và 'governments currently overlook' (đang bị chính phủ bỏ sót) nói rõ quan điểm của tác giả."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "Critics often dismiss comic books as light entertainment that discourages serious reading habits among teenagers. Classroom reading logs, however, tell a far more encouraging story: graphic novels frequently pull reluctant readers into complex historical narratives and build visual literacy skills that traditional textbooks rarely nurture.",
+        "questionPrompt": "Nhận định: 'Tác giả đồng tình với quan điểm của những người chỉ trích truyện tranh.' Đúng hay sai theo quan điểm tác giả? (YES, NO hay NOT GIVEN)",
+        "options": [
+          "YES",
+          "NO",
+          "NOT GIVEN"
+        ],
+        "acceptedAnswers": [
+          "NO"
+        ],
+        "explanationVi": "Tác giả dùng 'however' và 'far more encouraging story' để bác bỏ ý kiến của giới phê bình, khẳng định truyện tranh giúp kéo người lười đọc vào câu chuyện lịch sử phức tạp."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-09",
+    "skillKey": "word_limits",
+    "title": "Tuân thủ giới hạn từ khi điền đáp án (Word limits)",
+    "explanationVi": "Rất nhiều thí sinh hiểu đúng 100% bài đọc nhưng vẫn mất điểm oan ở dạng điền từ vì viết thừa mạo từ 'a/the', viết thừa tính từ bổ sung, hoặc chép sai số từ tối đa cho phép như 'ONE WORD ONLY' hay 'NO MORE THAN TWO WORDS AND/OR A NUMBER'. Luôn đếm lại số từ trước khi chốt câu trả lời.",
+    "pitfallVi": "Chép cả cụm 'the solar panels' khi đề yêu cầu 'NO MORE THAN TWO WORDS', hoặc tự biến đổi từ loại khiến câu điền vào sai ngữ pháp.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "To keep museum textiles from fading under exhibition spotlights, curators install ultraviolet filters over glass display cases and rotate delicate silk robes into dark climate vaults every three months. Visitors can still enjoy rich historical embroidery patterns in bright galleries without exposing fragile natural threads to permanent photochemical damage.",
+        "questionPrompt": "Yêu cầu: ONE WORD ONLY. Điền từ đúng từ bài đọc vào chỗ trống: Delicate silk clothes are moved periodically to dark climate ______ to prevent fading.",
+        "acceptedAnswers": [
+          "vaults"
+        ],
+        "explanationVi": "Bài đọc viết 'dark climate vaults'. Đề đã có sẵn 'dark climate' và yêu cầu tối đa MỘT từ, nên bạn chỉ điền đúng danh từ số nhiều 'vaults'."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "During the 1930s, Australian sugar cane farmers imported cane toads from Hawaii to eat destructive beetles attacking young crops. Unfortunately, the toxic amphibians ignored the high-flying beetles and multiplied rapidly across tropical wetland habitats, poisoning native reptiles and marsupials that tried to prey on them during dry seasons.",
+        "questionPrompt": "Yêu cầu: NO MORE THAN TWO WORDS. Điền từ vào chỗ trống: Cane toads were originally brought to Australia from ______ to control agricultural pests.",
+        "acceptedAnswers": [
+          "Hawaii"
+        ],
+        "explanationVi": "Thông tin là 'imported cane toads from Hawaii'. Chỉ cần một từ là 'Hawaii', hoàn toàn đạt giới hạn tối đa hai từ."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "Modern wind turbines generate electricity most steadily offshore, where open ocean breezes encounter no hills or tall apartment buildings. However, constant saltwater corrosion and rough winter waves force maintenance crews to use specialized helicopters and heavy jack-up vessels for routine gearbox inspections along distant North Sea wind farms.",
+        "questionPrompt": "Yêu cầu: NO MORE THAN TWO WORDS. Điền cụm từ vào chỗ trống: Workers rely on helicopters and special ships to carry out regular ______ on offshore turbines.",
+        "acceptedAnswers": [
+          "gearbox inspections"
+        ],
+        "explanationVi": "'regular' tương đương 'routine' trong bài ('routine gearbox inspections'). Không được chép thêm chữ 'routine' vào vì chỗ trống đã có 'regular', và giới hạn là tối đa 2 từ: 'gearbox inspections'."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "In steep terraced rice fields across northern Luzon, farming villagers still repair stone irrigation walls together after annual monsoon storms. Each household contributes physical labor in proportion to the plot area it farms, preserving a shared mountain water-distribution system carefully documented in local records for over four centuries.",
+        "questionPrompt": "Yêu cầu: ONE WORD AND/OR A NUMBER. Điền đáp án đúng: This cooperative irrigation network has been recorded for more than ______ centuries.",
+        "acceptedAnswers": [
+          "4",
+          "four"
+        ],
+        "explanationVi": "Cụm trong bài là 'for over four centuries', đề đã có 'for more than' và 'centuries', nên chỉ điền '4' hoặc 'four' (đáp ứng chuẩn ONE WORD AND/OR A NUMBER)."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "rskill-10",
+    "skillKey": "time_management",
+    "title": "Phân bổ thời gian thông minh (Time management)",
+    "explanationVi": "Bài thi Academic Reading có 40 câu trong 60 phút, không có thời gian chép đáp án riêng. Bạn chỉ có trung bình 1,5 phút cho mỗi câu, và Passage 3 thường khó hơn Passage 1 rất nhiều. Chiến lược an toàn cho mục tiêu band 6.5 đến 7.0 là giải nhanh Passage 1 trong khoảng 15 phút, Passage 2 trong 20 phút và dành 25 phút cho Passage 3, biết buông đúng lúc câu quá kẹt.",
+    "pitfallVi": "Sa lầy 8 đến 10 phút cố cãi nhau với một câu Not Given khó ở Passage 1 hoặc Passage 2, dẫn đến mất sạch thời gian làm 13 câu cuối cùng.",
+    "items": [
+      {
+        "id": "rs-1",
+        "miniTextEn": "Candidate A spends 26 minutes finishing Passage 1 because she checks every single True/False/Not Given statement twice and translates unfamiliar adjectives mentally. By the time she reaches Passage 3, only 14 minutes remain on the clock for fourteen dense questions, forcing her to guess the final eight items blindly.",
+        "questionPrompt": "Nếu mục tiêu của bạn là tối đa hóa điểm số trên toàn bài 60 phút, bạn nên chia thời gian cho 3 Passage theo tỷ lệ nào hợp lý nhất?",
+        "options": [
+          "15 phút (Passage 1) - 20 phút (Passage 2) - 25 phút (Passage 3)",
+          "25 phút (Passage 1) - 20 phút (Passage 2) - 15 phút (Passage 3)",
+          "20 phút cố định cho mỗi Passage bất kể độ khó"
+        ],
+        "acceptedAnswers": [
+          "15 phút (Passage 1) - 20 phút (Passage 2) - 25 phút (Passage 3)"
+        ],
+        "explanationVi": "Độ khó văn bản tăng dần từ Passage 1 lên Passage 3. Chiếm 15 phút cho Passage 1 giúp bạn dư quỹ thời gian cho Passage 3 dài và nhiều câu suy luận hơn."
+      },
+      {
+        "id": "rs-2",
+        "miniTextEn": "While working on Question 18 in Passage 2, you narrow the answer down to two close options in a dense paragraph. Two minutes have already passed, and you still feel unsure. Twelve questions in Passage 3 are waiting ahead, including straightforward table-completion items that follow text order.",
+        "questionPrompt": "Quyết định xử lý thông minh nhất ngay tại giây phút này là gì?",
+        "options": [
+          "Đánh dấu tạm một phương án hợp lý nhất, ghi chú số câu để quay lại sau nếu dư giờ, rồi đi tiếp ngay",
+          "Đọc lại toàn bộ Passage 2 từ đầu đến cuối thêm một lần nữa cho chắc ăn",
+          "Dừng lại thêm 5 phút phân tích ngữ pháp từng câu trong đoạn đó"
+        ],
+        "acceptedAnswers": [
+          "Đánh dấu tạm một phương án hợp lý nhất, ghi chú số câu để quay lại sau nếu dư giờ, rồi đi tiếp ngay"
+        ],
+        "explanationVi": "Mọi câu hỏi Reading đều có giá trị 1 điểm như nhau. Bỏ lỡ các câu điền bảng dễ ăn điểm ở cuối chỉ vì cố giữ một câu khó ở giữa là sai lầm chiến thuật phổ biến nhất."
+      },
+      {
+        "id": "rs-3",
+        "miniTextEn": "A test-taker sits the paper-based IELTS Reading exam. She writes all 40 answers neatly on the question booklet first, planning to copy them onto the official answer sheet once she finishes Question 40. When the invigilator announces 'Pens down' at minute 60, half of her answer sheet is still blank.",
+        "questionPrompt": "Bài học bắt buộc về quản lý thao tác thi Reading trên giấy là gì?",
+        "options": [
+          "Chuyển đáp án sang phiếu trả lời ngay sau khi làm xong từng đoạn hoặc từng nhóm câu hỏi",
+          "Chỉ viết bằng bút mực để khỏi mất công tẩy xóa",
+          "Xin giám thị thêm 10 phút giống như phần thi Listening"
+        ],
+        "acceptedAnswers": [
+          "Chuyển đáp án sang phiếu trả lời ngay sau khi làm xong từng đoạn hoặc từng nhóm câu hỏi"
+        ],
+        "explanationVi": "Khác với Listening (có 10 phút chuyển đáp án trên giấy), phần thi Reading KHÔNG có thời gian phụ để chép đáp án. Làm xong nhóm câu nào phải điền ngay sang Answer Sheet nhóm đó."
+      },
+      {
+        "id": "rs-4",
+        "miniTextEn": "Passage 3 contains three question sets: Summary Completion (Questions 27-31), Matching Researchers (Questions 32-36), and Multiple Choice (Questions 37-40). Summary Completion follows the chronological order of the text and uses clear proper nouns nearby, whereas Matching Researchers requires scanning scattered paragraphs across the whole article.",
+        "questionPrompt": "Để giữ nhịp độ tốt ở Passage 3, bạn nên giải nhóm câu hỏi nào trước nhằm vừa ăn điểm chắc vừa nắm luôn cấu trúc bài?",
+        "options": [
+          "Summary Completion (27-31) trước vì câu hỏi đi theo thứ tự bài đọc",
+          "Matching Researchers (32-36) trước bằng cách đoán tên nhà nghiên cứu",
+          "Đọc thuộc lòng toàn bộ Passage 3 trong 8 phút rồi mới nhìn câu hỏi"
+        ],
+        "acceptedAnswers": [
+          "Summary Completion (27-31) trước vì câu hỏi đi theo thứ tự bài đọc"
+        ],
+        "explanationVi": "Các dạng đi theo thứ tự bài (Summary Completion, TFNG) giúp bạn đi dọc văn bản một lượt mà vẫn làm quen vị trí thông tin cho dạng đảo lộn thứ tự như Matching Researchers."
+      }
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  }
+]

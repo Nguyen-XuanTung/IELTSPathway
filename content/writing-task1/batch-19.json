@@ -1,0 +1,945 @@
+[
+  {
+    "id": "wt1-181",
+    "title": "Bản đồ phát triển một hòn đảo hoang thành khu nghỉ dưỡng du lịch",
+    "skill": "writing_task_1",
+    "topic": "island-resort-development",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả được quá trình chuyển đổi từ đảo tự nhiên sang khu nghỉ dưỡng bằng thì quá khứ đơn bị động.",
+      "Nhóm chi tiết bản đồ mạch lạc theo từng khu vực phương hướng đông, tây, bắc và nam.",
+      "Phân biệt chính xác các yếu tố tự nhiên được giữ nguyên với công trình du lịch xây mới."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Cả hai bản đồ đều thể hiện giai đoạn quá khứ (1995 và 2020), do đó toàn bộ bài viết cần sử dụng thì quá khứ đơn, chủ yếu ở thể bị động (was/were + V3) cho các hạng mục xây dựng và cải tạo.",
+    "promptEn": "The two maps below show an island before and after its development into a tourist resort between 1995 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Island Resort Development: 1995 vs 2020",
+      "compassDirection": "N",
+      "beforeLabel": "1995",
+      "afterLabel": "2020",
+      "beforeNodes": [
+        { "id": "b1", "label": "Sandy Beach", "x": 6, "y": 14, "w": 14, "h": 60, "category": "landmark" },
+        { "id": "b2", "label": "Palm Forest", "x": 24, "y": 12, "w": 30, "h": 42, "category": "green" },
+        { "id": "b3", "label": "Rocky Cliffs", "x": 62, "y": 10, "w": 30, "h": 24, "category": "landmark" },
+        { "id": "b4", "label": "Grassland", "x": 58, "y": 40, "w": 34, "h": 30, "category": "green" },
+        { "id": "b5", "label": "Fishing Jetty", "x": 70, "y": 72, "w": 16, "h": 12, "category": "facility" },
+        { "id": "b6", "label": "Surrounding Sea", "x": 5, "y": 84, "w": 90, "h": 14, "category": "water" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Sandy Beach", "x": 6, "y": 14, "w": 14, "h": 60, "category": "landmark" },
+        { "id": "a2", "label": "Beach Villas", "x": 24, "y": 16, "w": 22, "h": 38, "category": "building" },
+        { "id": "a3", "label": "Swimming Pool", "x": 48, "y": 12, "w": 16, "h": 18, "category": "facility" },
+        { "id": "a4", "label": "Spa & Viewpoint", "x": 68, "y": 10, "w": 24, "h": 22, "category": "facility" },
+        { "id": "a5", "label": "Reception & Restaurant", "x": 48, "y": 38, "w": 26, "h": 24, "category": "building" },
+        { "id": "a6", "label": "Footpaths", "x": 24, "y": 62, "w": 52, "h": 8, "category": "road" },
+        { "id": "a7", "label": "Passenger Pier", "x": 70, "y": 72, "w": 16, "h": 12, "category": "landmark" },
+        { "id": "a8", "label": "Surrounding Sea", "x": 5, "y": 84, "w": 90, "h": 14, "category": "water" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Hòn đảo chuyển từ trạng thái hoang sơ với rừng dừa và đồng cỏ sang khu nghỉ dưỡng du lịch có hạ tầng kết nối đầy đủ.",
+      "Bãi cát phía tây và vùng biển bao quanh được giữ nguyên, trong khi bến thuyền đánh cá cũ được nâng cấp thành cầu tàu đón khách."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ minh họa sự thay đổi của một hòn đảo từ năm 1995 đến khi trở thành khu nghỉ dưỡng năm 2020.",
+      "overview": "Khái quát bức tranh chung: phần lớn thảm thực vật tự nhiên nhường chỗ cho phòng nghỉ, tiện ích giải trí và lối đi bộ, dù bãi biển phía tây vẫn được bảo tồn.",
+      "body1": "Mô tả phía tây và khu trung tâm: bãi cát phía tây giữ nguyên; rừng dừa bị thu hẹp để xây các biệt thự biển, bể bơi, khu lễ tân và nhà hàng ở trung tâm.",
+      "body2": "Mô tả phía đông và hệ thống kết nối: vách đá đông bắc thành khu spa ngắm cảnh; đồng cỏ nhường chỗ cho lối đi bộ lát đá nối ra cầu tàu hành khách mới ở đông nam."
+    },
+    "hints": [
+      "Trong Overview, hãy nhấn mạnh sự đối lập giữa cảnh quan tự nhiên ban đầu và mạng lưới tiện ích du lịch sau quy hoạch.",
+      "Chia hai đoạn thân bài theo trục tây và trung tâm (Body 1) đối chiếu với trục đông và hạ tầng giao thông (Body 2).",
+      "Tránh lặp từ 'built' liên tục; hãy thay bằng constructed, erected, established, hoặc replaced."
+    ],
+    "vietL1TrapsVi": [
+      "Hay dùng 'the island was become a resort' thay vì 'the island was transformed into a resort' hoặc 'became a resort'.",
+      "Nhầm lẫn giới từ phương hướng khi viết 'in the west of the island' (bên trong phía tây) với 'to the west of' (nằm ngoài phía tây)."
+    ],
+    "modelBand75En": "The two maps illustrate the transformation of an undeveloped island into a commercial tourist resort between 1995 and 2020. Overall, the island underwent extensive construction, with most of its natural vegetation replaced by visitor accommodation, leisure facilities, and pedestrian links, while the western coastline remained intact. In 1995, the western side consisted of a long sandy beach bordered by dense palm forest. By 2020, although the beach itself was preserved, much of the palm woodland had been cleared to construct beach villas. Just east of these villas, a swimming pool was added in the northern section, alongside a central building housing a reception and restaurant. Turning to the eastern half, the rocky cliffs in the north-east were converted into a spa and cliff viewpoint. Further south, the open grassland disappeared to make way for paved footpaths linking all resort zones. Finally, the old wooden fishing jetty on the south-eastern shore was upgraded into a modern passenger pier extending into the surrounding sea.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ xác định rõ xu hướng cốt lõi ở Overview là thay thế thảm thực vật tự nhiên bằng hạ tầng nghỉ dưỡng nhưng vẫn giữ nguyên bãi biển. Cách phân chia thân bài theo trục tây, trung tâm và đông giúp người đọc hình dung trực quan vị trí từng hạng mục. Ngữ pháp bị động quá khứ đơn và quá khứ hoàn thành ('had been cleared') kết hợp tự nhiên với cụm chỉ vị trí chính xác.",
+    "usefulExpressions": [
+      "underwent extensive construction",
+      "remained intact",
+      "make way for",
+      "extending into the surrounding sea",
+      "were converted into"
+    ]
+  },
+  {
+    "id": "wt1-182",
+    "title": "Bản đồ mở rộng khuôn viên một bệnh viện khu vực giai đoạn 2005 đến 2025",
+    "skill": "writing_task_1",
+    "topic": "hospital-campus-expansion",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Trình bày rõ ràng các công trình y tế mới bổ sung và các khu vực được nâng cấp công suất.",
+      "Sử dụng chính xác cấu trúc mô tả công trình giữ nguyên vị trí như remained unchanged hoặc was retained.",
+      "Tổ chức thông tin theo khối trung tâm và vùng ngoại vi giáp đường lớn."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Cả hai mốc thời gian 2005 và 2025 đều đã hoàn thành tính đến hiện tại (cuối năm 2026), nên bạn sử dụng thì quá khứ đơn bị động cho các thay đổi đã diễn ra và có thể dùng quá khứ hoàn thành khi đối chiếu.",
+    "promptEn": "The maps below show the layout of Northfield Regional Hospital in 2005 and after a major expansion completed in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Northfield Regional Hospital: 2005 vs 2025",
+      "compassDirection": "N",
+      "beforeLabel": "2005",
+      "afterLabel": "2025",
+      "beforeNodes": [
+        { "id": "b1", "label": "Emergency Wing", "x": 8, "y": 10, "w": 26, "h": 22, "category": "building" },
+        { "id": "b2", "label": "Main Hospital Building", "x": 38, "y": 16, "w": 28, "h": 34, "category": "building" },
+        { "id": "b3", "label": "Hospital Garden", "x": 70, "y": 14, "w": 24, "h": 42, "category": "green" },
+        { "id": "b4", "label": "Staff Car Park", "x": 8, "y": 38, "w": 24, "h": 28, "category": "facility" },
+        { "id": "b5", "label": "Pharmacy", "x": 38, "y": 56, "w": 22, "h": 16, "category": "building" },
+        { "id": "b6", "label": "Bus Stop", "x": 68, "y": 64, "w": 24, "h": 10, "category": "facility" },
+        { "id": "b7", "label": "Station Road", "x": 5, "y": 80, "w": 90, "h": 12, "category": "road" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Expanded Emergency Wing", "x": 8, "y": 10, "w": 30, "h": 24, "category": "building" },
+        { "id": "a2", "label": "Main Hospital Building", "x": 40, "y": 16, "w": 24, "h": 34, "category": "building" },
+        { "id": "a3", "label": "Helipad", "x": 72, "y": 8, "w": 20, "h": 16, "category": "landmark" },
+        { "id": "a4", "label": "Specialist Care Centre", "x": 68, "y": 28, "w": 26, "h": 28, "category": "building" },
+        { "id": "a5", "label": "Multi-storey Car Park", "x": 8, "y": 38, "w": 24, "h": 28, "category": "facility" },
+        { "id": "a6", "label": "Outpatient Clinic", "x": 38, "y": 56, "w": 24, "h": 16, "category": "building" },
+        { "id": "a7", "label": "Bus & Ambulance Bay", "x": 66, "y": 62, "w": 28, "h": 12, "category": "facility" },
+        { "id": "a8", "label": "Station Road", "x": 5, "y": 80, "w": 90, "h": 12, "category": "road" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Khuôn viên bệnh viện được mở rộng mạnh về công suất tiếp nhận bệnh nhân, đánh đổi bằng việc xóa bỏ hoàn toàn khu vườn xanh phía đông.",
+      "Tòa nhà bệnh viện chính và tuyến đường Station Road ở phía nam giữ nguyên vị trí, trong khi các tiện ích giao thông và cấp cứu đều được nâng cấp."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai sơ đồ mô tả quy hoạch của Bệnh viện Khu vực Northfield năm 2005 và sau đợt mở rộng hoàn tất năm 2025.",
+      "overview": "Khái quát: bệnh viện tăng đáng kể quy mô điều trị và khả năng tiếp cận y tế khẩn cấp nhờ xây thêm trung tâm chuyên khoa, bãi đáp trực thăng và nhà xe nhiều tầng, làm mất đi không gian xanh.",
+      "body1": "Khu vực phía tây và trung tâm: tòa nhà chính giữ nguyên ở giữa; khu cấp cứu ở tây bắc được mở rộng; bãi đỗ xe nhân viên phía tây nâng cấp thành bãi xe nhiều tầng.",
+      "body2": "Khu vực phía đông và dọc Station Road: vườn cây phía đông bị thay bằng trung tâm chăm sóc chuyên khoa và bãi đáp trực thăng; hiệu thuốc nhường chỗ cho phòng khám ngoại trú, còn trạm xe buýt mở rộng thành bến xe buýt và xe cứu thương."
+    },
+    "hints": [
+      "Nhớ chỉ rõ các hạng mục không đổi (tòa nhà chính và Station Road) để chứng tỏ khả năng đối chiếu hai bản đồ.",
+      "Dùng các động từ chuyên biệt cho nâng cấp hạ tầng như enlarged, redeveloped into multi-storey, và supplemented by.",
+      "Nhóm các chi tiết phía đông và phía nam vào Body 2 vì chúng cùng gắn với việc mất mảng xanh và nâng cấp cổng vào."
+    ],
+    "vietL1TrapsVi": [
+      "Viết sai chính tả hoặc dùng sai từ loại của 'multi-storey' (hay viết nhầm thành 'many floors car park').",
+      "Dùng sai mạo từ và giới từ khi viết 'opposite with Station Road' thay vì 'along Station Road' hoặc 'facing Station Road'."
+    ],
+    "modelBand75En": "The two maps compare the layout of Northfield Regional Hospital in 2005 and following its redevelopment in 2025. Overall, the campus became considerably more intensive and specialised, gaining new medical and transport facilities at the expense of its eastern green space, while the central building and southern road remained unchanged. At the heart of the site, the main hospital building stayed in its original position throughout the twenty-year period. To the north-west, however, the emergency wing was substantially enlarged to handle greater patient volume. Directly south of this wing, the open-air staff car park on the western boundary was replaced by a multi-storey car park. Major additions also reshaped the eastern and southern sections. The large hospital garden in the east was completely cleared to accommodate a new specialist care centre, with a helipad constructed in the north-eastern corner above it. Along Station Road to the south, the former pharmacy was converted into an outpatient clinic, whereas the original bus stop in the south-east was expanded into a combined bus and ambulance bay.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ câu Overview chỉ ra đúng sự đánh đổi giữa mở rộng chuyên môn hóa y tế và việc mất không gian xanh, đồng thời nhắc đến hai yếu tố giữ nguyên. Bố cục hai thân bài tách bạch giữa nửa tây/trung tâm và nửa đông/nam, giúp người chấm dễ theo dõi mà không bị nhảy cóc vị trí.",
+    "usefulExpressions": [
+      "at the expense of",
+      "stayed in its original position",
+      "substantially enlarged",
+      "to accommodate a new",
+      "converted into an outpatient clinic"
+    ]
+  },
+  {
+    "id": "wt1-183",
+    "title": "Bản đồ cải tạo sân chơi trường tiểu học hiện tại và kế hoạch tương lai",
+    "skill": "writing_task_1",
+    "topic": "school-playground-upgrade",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng thành thạo thì tương lai đơn bị động và các cấu trúc dự kiến (is planned to, will be replaced) cho bản đồ quy hoạch tương lai.",
+      "Đối chiếu rõ khu vực giữ nguyên (tòa nhà trường học, cổng chính) với các hạng mục sân chơi được làm mới.",
+      "Miêu tả vị trí các khu vực sân chơi nhỏ bằng giới từ không gian chính xác."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Bản đồ so sánh hiện trạng (Present) với kế hoạch năm 2030 (Planned 2030). Khi tả hiện trạng dùng thì hiện tại đơn (currently occupies, is located), còn khi tả thay đổi dự kiến dùng thì tương lai đơn bị động (will be replaced, is set to be built).",
+    "promptEn": "The two diagrams illustrate the current layout of Oakwood Primary School playground and the proposed changes planned for 2030. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Oakwood Primary School Playground: Present vs Planned 2030",
+      "compassDirection": "N",
+      "beforeLabel": "Present",
+      "afterLabel": "Planned 2030",
+      "beforeNodes": [
+        { "id": "b1", "label": "School Building", "x": 8, "y": 6, "w": 84, "h": 16, "category": "building" },
+        { "id": "b2", "label": "Old Swings", "x": 8, "y": 28, "w": 20, "h": 26, "category": "facility" },
+        { "id": "b3", "label": "Asphalt Courtyard", "x": 32, "y": 28, "w": 36, "h": 34, "category": "facility" },
+        { "id": "b4", "label": "Bicycle Shed", "x": 72, "y": 28, "w": 20, "h": 24, "category": "building" },
+        { "id": "b5", "label": "Sandpit", "x": 8, "y": 60, "w": 22, "h": 20, "category": "facility" },
+        { "id": "b6", "label": "Grass Lawn", "x": 36, "y": 66, "w": 56, "h": 20, "category": "green" },
+        { "id": "b7", "label": "Main Gate", "x": 10, "y": 86, "w": 18, "h": 10, "category": "landmark" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "School Building", "x": 8, "y": 6, "w": 84, "h": 16, "category": "building" },
+        { "id": "a2", "label": "Climbing Frame", "x": 8, "y": 28, "w": 20, "h": 26, "category": "facility" },
+        { "id": "a3", "label": "Soft-surface Play Zone", "x": 32, "y": 28, "w": 36, "h": 34, "category": "facility" },
+        { "id": "a4", "label": "Covered Cycle Hub", "x": 72, "y": 28, "w": 20, "h": 24, "category": "facility" },
+        { "id": "a5", "label": "Sensory Garden", "x": 8, "y": 60, "w": 22, "h": 20, "category": "green" },
+        { "id": "a6", "label": "Outdoor Classroom", "x": 62, "y": 66, "w": 30, "h": 20, "category": "building" },
+        { "id": "a7", "label": "Grass Lawn", "x": 34, "y": 66, "w": 24, "h": 20, "category": "green" },
+        { "id": "a8", "label": "Main Gate", "x": 10, "y": 86, "w": 18, "h": 10, "category": "landmark" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Khu sân chơi chuyển từ bề mặt nhựa đường đơn giản sang các khu vui chơi an toàn, đa dạng và thân thiện với học tập ngoài trời.",
+      "Tòa nhà trường học ở phía bắc và cổng chính ở góc tây nam vẫn được giữ nguyên vị trí."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai sơ đồ trình bày bố cục hiện tại của sân chơi Trường Tiểu học Oakwood và phương án cải tạo dự kiến vào năm 2030.",
+      "overview": "Khái quát: khu vực này sẽ hiện đại hóa và xanh hơn nhờ bổ sung khu vui chơi mặt mềm, vườn giác quan và lớp học ngoài trời, trong khi tòa nhà chính và cổng vào giữ nguyên.",
+      "body1": "Khu vực phía bắc và trung tâm: dãy phòng học phía bắc không đổi; khu xích đu cũ ở phía tây thành giàn leo; sân nhựa đường ở giữa được lát lại thành khu vui chơi bề mặt mềm; nhà xe đạp phía đông nâng cấp thành trạm xe đạp có mái che.",
+      "body2": "Khu vực phía nam: cổng chính ở tây nam giữ nguyên; hố cát phía trên cổng được chuyển thành vườn giác quan; một phần bãi cỏ phía đông nam dành để xây lớp học ngoài trời."
+    },
+    "hints": [
+      "Tránh dùng thì quá khứ cho bản đồ kế hoạch tương lai; luôn kiểm tra các động từ như will be, is scheduled to be, is proposed to.",
+      "Lưu ý bãi cỏ phía nam không bị xóa bỏ hoàn toàn mà chỉ thu hẹp để nhường một phần cho lớp học ngoài trời.",
+      "Tận dụng mốc cố định là School Building ở phía bắc và Main Gate ở phía nam làm điểm tựa mô tả."
+    ],
+    "vietL1TrapsVi": [
+      "Quên dấu hiệu tương lai và viết nhầm sang quá khứ như 'the sandpit was replaced by a sensory garden' cho bản đồ năm 2030.",
+      "Dùng thiếu tự nhiên cụm 'is going to build' ở thể chủ động thay cho 'is scheduled to be built' ở thể bị động."
+    ],
+    "modelBand75En": "The two maps compare the existing layout of Oakwood Primary School playground with a redevelopment plan scheduled for 2030. Overall, the site is set to become safer and more multifunctional, replacing outdated equipment and hard asphalt with soft play surfaces and outdoor learning areas, while retaining the main school building and entrance gate. Along the northern edge, the school building will remain completely unchanged. However, the central asphalt courtyard directly south of it is planned to be resurfaced as a soft-surface play zone. To the west of this central space, the old swings will be removed to make room for a climbing frame, while on the opposite eastern side, the existing bicycle shed will be upgraded into a covered cycle hub. In the southern section, the main gate in the south-western corner will stay in place. Just north of this entrance, the sandpit is slated to become a sensory garden. Finally, although part of the grass lawn in the south will be preserved, its eastern half will be used to build a new outdoor classroom.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì kiểm soát nhất quán hệ thống thì tương lai và ngôn ngữ quy hoạch ('scheduled for', 'is set to become', 'is planned to be', 'is slated to become'). Tác giả cũng mô tả chính xác việc bãi cỏ phía nam chỉ bị thu hẹp một nửa chứ không biến mất hoàn toàn, thể hiện độ chính xác cao khi đọc bản đồ.",
+    "usefulExpressions": [
+      "is set to become",
+      "is planned to be resurfaced as",
+      "to make room for",
+      "is slated to become",
+      "stay in place"
+    ]
+  },
+  {
+    "id": "wt1-184",
+    "title": "Bản đồ tái quy hoạch khu vực bờ sông thành phố từ năm 2000 đến nay",
+    "skill": "writing_task_1",
+    "topic": "city-waterfront-redevelopment",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Vận dụng linh hoạt thì hiện tại hoàn thành bị động (has been transformed) cho bản đồ chuyển biến từ quá khứ đến hiện tại.",
+      "Miêu tả được quá trình phi công nghiệp hóa bờ sông thành khu dân cư, văn hóa và giải trí.",
+      "Liên kết chặt chẽ các thay đổi dọc theo tuyến đường trung tâm và bờ sông phía nam."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Bản đồ đối chiếu năm 2000 với hiện tại (Present). Bạn nên kết hợp quá khứ đơn khi nhắc hiện trạng năm 2000 (stood, operated) và hiện tại hoàn thành bị động (has been converted, has been replaced) để nhấn mạnh kết quả còn lưu giữ đến hôm nay.",
+    "promptEn": "The maps below show the changes that have occurred along a section of the River Avon waterfront in a city between 2000 and the present day. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "River Avon City Waterfront: 2000 vs Present",
+      "compassDirection": "N",
+      "beforeLabel": "2000",
+      "afterLabel": "Present",
+      "beforeNodes": [
+        { "id": "b1", "label": "Old Warehouses", "x": 6, "y": 10, "w": 36, "h": 26, "category": "building" },
+        { "id": "b2", "label": "Railway Sidings", "x": 48, "y": 10, "w": 46, "h": 18, "category": "road" },
+        { "id": "b3", "label": "Coal Yard", "x": 54, "y": 30, "w": 40, "h": 14, "category": "facility" },
+        { "id": "b4", "label": "Harbour Road", "x": 5, "y": 48, "w": 90, "h": 8, "category": "road" },
+        { "id": "b5", "label": "Cargo Docks", "x": 6, "y": 60, "w": 46, "h": 18, "category": "facility" },
+        { "id": "b6", "label": "Pedestrian Ferry", "x": 64, "y": 64, "w": 24, "h": 14, "category": "landmark" },
+        { "id": "b7", "label": "River Avon", "x": 5, "y": 82, "w": 90, "h": 16, "category": "water" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Loft Apartments", "x": 6, "y": 10, "w": 36, "h": 26, "category": "building" },
+        { "id": "a2", "label": "Cultural Museum", "x": 48, "y": 10, "w": 38, "h": 20, "category": "building" },
+        { "id": "a3", "label": "Riverside Park", "x": 52, "y": 32, "w": 42, "h": 14, "category": "green" },
+        { "id": "a4", "label": "Tramway Boulevard", "x": 5, "y": 48, "w": 90, "h": 8, "category": "road" },
+        { "id": "a5", "label": "Waterfront Promenade", "x": 6, "y": 60, "w": 48, "h": 18, "category": "road" },
+        { "id": "a6", "label": "Marina & Footbridge", "x": 62, "y": 62, "w": 30, "h": 18, "category": "landmark" },
+        { "id": "a7", "label": "River Avon", "x": 5, "y": 82, "w": 90, "h": 16, "category": "water" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Toàn bộ khu bến bãi công nghiệp và vận tải hàng hóa ven sông năm 2000 đã được tái thiết thành khu căn hộ, bảo tàng, công viên và lối dạo bộ.",
+      "Tuyến đường trung tâm chạy theo hướng đông tây được nâng cấp thành đại lộ tàu điện, còn phà bộ hành được thay bằng bến du thuyền và cầu đi bộ."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ minh họa sự biến đổi của khu bờ sông Avon từ năm 2000 đến hiện tại.",
+      "overview": "Nêu xu hướng chủ đạo: khu công nghiệp cảng sông nặng nề đã chuyển hoàn toàn sang không gian đô thị hiện đại phục vụ cư dân, văn hóa và du lịch.",
+      "body1": "Tả nửa phía bắc con đường trung tâm: nhà kho cũ ở tây bắc được cải tạo thành căn hộ gác xép; đường ray tàu hỏa ở đông bắc nhường chỗ cho bảo tàng văn hóa; bãi than phía dưới biến thành công viên ven sông.",
+      "body2": "Tả trục đường giữa và bờ sông phía nam: đường Harbour Road thành đại lộ tàu điện; bến tàu hàng phía tây nam thành lối đi dạo ven sông; dịch vụ phà được thay bằng bến du thuyền kết hợp cầu đi bộ bắc qua sông Avon."
+    },
+    "hints": [
+      "Khi thấy nhãn thời gian là 'Present', hãy ưu tiên thì hiện tại hoàn thành bị động ('has been redeveloped', 'have given way to').",
+      "Chú ý sự chuyển đổi chức năng của nhà kho cũ thành căn hộ ('converted into loft apartments') thay vì phá bỏ hoàn toàn nếu khung tòa nhà vẫn nằm đúng vị trí đó.",
+      "Lấy tuyến đường ngang ở giữa làm ranh giới tự nhiên để chia đều thông tin cho hai đoạn thân bài."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng lẫn lộn thì quá khứ đơn và hiện tại đơn mà quên mất thì hiện tại hoàn thành khi bản đồ kéo dài tới 'Present'.",
+      "Dịch sát nghĩa 'bến cảng biến mất' thành 'the cargo docks were disappeared' (lỗi chia bị động cho nội động từ disappear)."
+    ],
+    "modelBand75En": "The two maps illustrate how a stretch of the River Avon waterfront has changed between 2000 and the present day. Overall, the area has undergone complete deindustrialisation, shifting from a working cargo port with rail and coal facilities into a modern residential, cultural, and recreational district. North of the central road, the old warehouses in the north-western quarter have been renovated into loft apartments. Across to the north-east, the former railway sidings have been dismantled to make way for a cultural museum, while the adjacent coal yard directly south of the tracks has been replaced by a landscaped riverside park. Further changes are evident along the central corridor and southern riverbank. Harbour Road, which bisected the district from west to east, has been upgraded into a tramway boulevard. Along the River Avon to the south, the industrial cargo docks in the south-west have been cleared to create a wide waterfront promenade. Meanwhile, the old pedestrian ferry landing in the south-east has been superseded by a yacht marina connected to a new footbridge.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ dùng chuẩn xác thì hiện tại hoàn thành bị động ('has undergone', 'have been renovated', 'have been dismantled') phù hợp với mốc Present. Từ vựng học thuật gắn đúng ngữ cảnh tái quy hoạch đô thị như 'deindustrialisation', 'bisected', 'landscaped', và 'has been superseded by'.",
+    "usefulExpressions": [
+      "undergone complete deindustrialisation",
+      "have been renovated into",
+      "adjacent coal yard",
+      "bisected the district",
+      "has been superseded by"
+    ]
+  },
+  {
+    "id": "wt1-185",
+    "title": "Bản đồ chuyển đổi khu công nghiệp cũ thành khu công nghệ và dân cư",
+    "skill": "writing_task_1",
+    "topic": "industrial-estate-conversion",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Xử lý thành thạo dạng bản đồ thời gian hỗn hợp quá khứ (2010) và quy hoạch tương lai (2035).",
+      "Diễn đạt rõ sự chuyển dịch từ công nghiệp nặng gây ô nhiễm sang khu công nghệ sạch và sinh thái.",
+      "Sử dụng cấu trúc ngữ pháp đa dạng (mệnh đề quan hệ, cụm phân từ, cấu trúc dự kiến) ở mức Band 7.5+."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Bản đồ đối chiếu mốc quá khứ (2010) với đề án tương lai (Planned 2035). Dùng quá khứ đơn để mô tả bố cục năm 2010 (stood, housed, contained) và dùng thì tương lai bị động hoặc cấu trúc dự án (is projected to be replaced, will give way to) cho các hạng mục năm 2035.",
+    "promptEn": "The maps below show the layout of an industrial estate in 2010 and the planned redevelopment of the same site for 2035. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Industrial Estate Conversion: 2010 vs Planned 2035",
+      "compassDirection": "N",
+      "beforeLabel": "2010",
+      "afterLabel": "Planned 2035",
+      "beforeNodes": [
+        { "id": "b1", "label": "Ring Road", "x": 4, "y": 6, "w": 10, "h": 88, "category": "road" },
+        { "id": "b2", "label": "Steel Foundry", "x": 18, "y": 10, "w": 36, "h": 30, "category": "building" },
+        { "id": "b3", "label": "Chemical Storage", "x": 60, "y": 10, "w": 32, "h": 30, "category": "facility" },
+        { "id": "b4", "label": "Access Lane", "x": 14, "y": 46, "w": 78, "h": 8, "category": "road" },
+        { "id": "b5", "label": "Lorry Depot", "x": 18, "y": 60, "w": 36, "h": 30, "category": "facility" },
+        { "id": "b6", "label": "Waste Pond", "x": 60, "y": 60, "w": 32, "h": 30, "category": "water" }
+      ],
+      "afterNodes": [
+        { "id": "a1", "label": "Ring Road", "x": 4, "y": 6, "w": 10, "h": 88, "category": "road" },
+        { "id": "a2", "label": "Tech Innovation Hub", "x": 18, "y": 10, "w": 36, "h": 30, "category": "building" },
+        { "id": "a3", "label": "Solar Research Park", "x": 60, "y": 10, "w": 32, "h": 30, "category": "facility" },
+        { "id": "a4", "label": "Green Cycleway", "x": 14, "y": 46, "w": 78, "h": 8, "category": "road" },
+        { "id": "a5", "label": "Residential Quarter", "x": 18, "y": 60, "w": 36, "h": 30, "category": "building" },
+        { "id": "a6", "label": "Eco Lake & Wetlands", "x": 60, "y": 60, "w": 32, "h": 30, "category": "water" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Khu công nghiệp nặng năm 2010 sẽ được xóa sổ hoàn toàn vào năm 2035 để chuyển thành khu tổ hợp công nghệ sạch, nhà ở và hồ sinh thái.",
+      "Tuyến đường vành đai Ring Road chạy dọc rìa tây giữ nguyên, trong khi đường nội bộ ở giữa chuyển thành đường xe đạp xanh."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ so sánh hiện trạng khu công nghiệp năm 2010 với quy hoạch tái phát triển dự kiến năm 2035.",
+      "overview": "Khái quát: toàn bộ cơ sở sản xuất nặng và kho vận ô nhiễm sẽ bị thay thế bởi trung tâm công nghệ, năng lượng mặt trời, khu dân cư và vùng đất ngập nước sinh thái, chỉ giữ lại đường vành đai phía tây.",
+      "body1": "Khu vực phía bắc đường nội bộ: năm 2010 có xưởng luyện thép và kho hóa chất; tới 2035, hai hạng mục này lần lượt được thay bằng trung tâm đổi mới công nghệ và công viên nghiên cứu năng lượng mặt trời.",
+      "body2": "Trục giao thông và khu vực phía nam: đường Ring Road phía tây không đổi; lối đi nội bộ ở giữa chuyển thành đường xe đạp xanh; bãi đỗ xe tải ở tây nam thành khu dân cư, còn hồ nước thải ở đông nam được phục hồi thành hồ sinh thái."
+    },
+    "hints": [
+      "Với đề 2010 vs 2035, hãy tách rõ câu quá khứ cho dữ liệu 2010 và câu tương lai cho kế hoạch 2035 để tránh rối thì.",
+      "Có thể dùng cụm 'where X stood in 2010, Y will be erected by 2035' để nối hai mốc thời gian gọn gàng trong một câu.",
+      "Nhấn mạnh tính chất phục hồi môi trường (remediation) khi hồ thải hóa chất trở thành hồ sinh thái."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai thì hiện tại hoàn thành cho kế hoạch chưa xảy ra năm 2035 ('has been built in 2035').",
+      "Lạm dụng động từ 'change' ở thể bị động hoặc chủ động thiếu tự nhiên thay vì dùng remediate, supersede, convert, redevelop."
+    ],
+    "modelBand75En": "The two maps contrast the layout of a heavy industrial estate in 2010 with its proposed redevelopment scheduled for 2035. Overall, the entire polluting industrial complex is set to be replaced by clean technology facilities, housing, and restored natural habitats, leaving only the western ring road intact. In 2010, the northern half of the estate was occupied by a large steel foundry in the centre-west and a chemical storage facility to the east. Under the 2035 blueprint, both structures will be demolished, with a tech innovation hub taking over the foundry site and a solar research park occupying the north-eastern plot. In the southern section and along the transport corridors, equally comprehensive changes are planned. While the north-south ring road along the western border will remain unaltered, the central access lane that branched eastward from it is projected to become a green cycleway. South of this route, the lorry depot adjacent to the ring road will give way to a residential quarter, whereas the industrial waste pond in the south-east is slated for environmental remediation into an eco lake and wetlands.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ xử lý xuất sắc sự chuyển thì giữa mốc quá khứ 2010 ('was occupied') và quy hoạch tương lai 2035 ('is set to be replaced', 'will be demolished', 'is projected to become', 'is slated for'). Câu mở đầu Overview nêu bật sự chuyển dịch bản chất từ công nghiệp nặng sang công nghệ sạch và sinh thái.",
+    "usefulExpressions": [
+      "under the 2035 blueprint",
+      "taking over the foundry site",
+      "will remain unaltered",
+      "will give way to",
+      "is slated for environmental remediation"
+    ]
+  },
+  {
+    "id": "wt1-186",
+    "title": "Quy trình sản xuất khí sinh học từ chất thải hữu cơ",
+    "skill": "writing_task_1",
+    "topic": "biogas-production",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả chính xác quy trình có nhánh phân tách sản phẩm đầu ra (khí metan và phân bón hữu cơ).",
+      "Sử dụng chuẩn xác thì hiện tại đơn bị động kết hợp các thông số kỹ thuật (nhiệt độ 37 độ C).",
+      "Tổ chức thân bài theo hai pha: xử lý nguyên liệu và lên men (Body 1) rồi tinh lọc khí và tận dụng bã thải (Body 2)."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Đây là quy trình công nghiệp sinh học diễn ra thường xuyên và lặp lại ổn định, nên cần dùng thì hiện tại đơn bị động (is collected, are shredded, is fermented, is purified) cho các bước kỹ thuật.",
+    "promptEn": "The diagram below illustrates how biogas and organic fertiliser are produced from agricultural and food waste. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Biogas Production Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Waste Collection",
+          "detail": "Gather farm manure and food scraps",
+          "x": 14,
+          "y": 24
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Shredding & Mixing",
+          "detail": "Chop solids and blend with water",
+          "x": 38,
+          "y": 24
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Anaerobic Digestion",
+          "detail": "Ferment in sealed tank at 37 C",
+          "x": 62,
+          "y": 24
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Gas Separation",
+          "detail": "Capture raw biogas from tank top",
+          "x": 86,
+          "y": 24
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Purification",
+          "detail": "Remove hydrogen sulfide and CO2",
+          "x": 86,
+          "y": 74
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Energy Generation",
+          "detail": "Power turbines or heat homes",
+          "x": 54,
+          "y": 74
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Fertiliser Output",
+          "detail": "Spread remaining digestate on fields",
+          "x": 22,
+          "y": 74
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4", "label": "Gas rises" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s3", "to": "s7", "label": "Solid residue" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình gồm 7 bước chính, khởi đầu từ thu gom chất thải hữu cơ và rẽ nhánh tại bể phân hủy kỵ khí (bước 3) để tạo ra hai sản phẩm hữu ích.",
+      "Nhánh khí đi lên qua khâu tách và tinh lọc để phát điện hoặc sưởi ấm, trong khi bã rắn còn lại được tận dụng làm phân bón nông nghiệp."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ minh họa quy trình sản xuất khí sinh học và phân bón hữu cơ từ chất thải nông nghiệp và thực phẩm.",
+      "overview": "Khái quát: quy trình tuyến tính 7 giai đoạn này chuyển hóa rác thải hữu cơ thành cả năng lượng sạch lẫn phân bón thông qua quá trình lên men kỵ khí ở bước trung tâm.",
+      "body1": "Mô tả từ bước 1 đến bước 3: thu gom phân gia súc và thức ăn thừa, băm nhỏ rồi trộn với nước, sau đó đưa vào bể kín lên men yếm khí ở 37 độ C.",
+      "body2": "Mô tả hai nhánh đầu ra (bước 4 đến 7): khí thô bốc lên đỉnh bể được thu lại, lọc bỏ khí H2S và CO2 rồi dùng chạy tua-bin điện hoặc sưởi ấm; đồng thời phần bã đặc còn lại được rút ra rải xuống đồng ruộng làm phân bón."
+    },
+    "hints": [
+      "Khi gặp sơ đồ phân nhánh tại bước 3, nhớ nêu rõ điểm rẽ nhánh này ngay trong câu Overview.",
+      "Sử dụng từ nối đối lập song song như 'meanwhile' hoặc 'at the same time' khi chuyển từ nhánh khí sang nhánh phân bón.",
+      "Đừng bỏ sót số liệu nhiệt độ 37 độ C và tên hóa chất cần lọc bỏ (hydrogen sulfide, CO2) vì đó là chi tiết phân biệt bài Band cao."
+    ],
+    "vietL1TrapsVi": [
+      "Mô tả theo thứ tự bước 1-2-3-4-5-6-7 một cách máy móc khiến người đọc hiểu nhầm rằng phân bón (bước 7) được tạo ra sau khi phát điện (bước 6).",
+      "Chia sai động từ 'ferment' thành dạng bị động thiếu logic hoặc viết nhầm 'collects' (chủ động) cho chất thải vô tri."
+    ],
+    "modelBand75En": "The flow chart illustrates the process by which agricultural and food waste is converted into biogas and organic fertiliser. Overall, the seven-stage system begins with raw waste collection and splits at the anaerobic digestion tank into two distinct output streams: purified gas for energy generation and nutrient-rich residue for farming. Initially, farm manure and food scraps are gathered and fed into a mechanical unit, where the solid waste is shredded and blended with water to create a uniform slurry. This mixture is then pumped into a sealed anaerobic digester and fermented at a controlled temperature of 37 degrees Celsius. From this central chamber, the process branches in two directions. Raw biogas rises to the top of the tank, where it is captured and transferred to a purification unit to strip out hydrogen sulfide and carbon dioxide. The resulting clean gas is subsequently burned to power electricity turbines or provide domestic heating. Meanwhile, the remaining solid digestate is extracted from the tank and spread directly onto agricultural fields as organic fertiliser.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ xử lý khéo léo điểm phân nhánh ở bể lên men thay vì kể tuần tự máy móc từ 1 đến 7. Từ vựng kỹ thuật tự nhiên ('uniform slurry', 'anaerobic digester', 'strip out', 'digestate') kết hợp câu phức và mệnh đề quan hệ ('where it is captured', 'by which') giúp mạch văn trôi chảy.",
+    "usefulExpressions": [
+      "splits at the anaerobic digestion tank",
+      "two distinct output streams",
+      "at a controlled temperature of",
+      "strip out",
+      "the remaining solid digestate"
+    ]
+  },
+  {
+    "id": "wt1-187",
+    "title": "Quy trình rang và chế biến hạt cà phê thương mại",
+    "skill": "writing_task_1",
+    "topic": "coffee-bean-roasting",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Trình bày đầy đủ chuỗi 7 bước tuyến tính từ làm sạch hạt cà phê xanh đến đóng gói thành phẩm.",
+      "Lồng ghép chính xác các thông số nhiệt độ (200 đến 220 độ C) và thời gian (12 phút) vào câu bị động.",
+      "Tránh lặp từ nối đơn điệu bằng cách dùng cụm phân từ và giới từ chỉ trình tự."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Quy trình chế biến cà phê công nghiệp luôn dùng thì hiện tại đơn ở thể bị động (are cleaned, are roasted, are cooled, are ground) vì trọng tâm nằm ở hạt cà phê chứ không phải công nhân vận hành.",
+    "promptEn": "The diagram below shows the industrial process used to roast and package commercial coffee beans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Coffee Bean Roasting Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Cleaning",
+          "detail": "Sieve green beans to remove debris",
+          "x": 14,
+          "y": 24
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Pre-heating",
+          "detail": "Load beans into rotating drum",
+          "x": 40,
+          "y": 24
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Roasting",
+          "detail": "Heat at 200 to 220 C for 12 mins",
+          "x": 66,
+          "y": 24
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Cooling",
+          "detail": "Drop onto perforated air tray",
+          "x": 88,
+          "y": 24
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Degassing",
+          "detail": "Rest in silos to release CO2",
+          "x": 74,
+          "y": 74
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Grinding",
+          "detail": "Mill roasted beans to target size",
+          "x": 46,
+          "y": 74
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Packaging",
+          "detail": "Seal in valve bags for retail",
+          "x": 18,
+          "y": 74
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đây là quy trình tuyến tính gồm 7 giai đoạn liên tiếp, biến hạt cà phê xanh thô thành sản phẩm rang xay đóng túi bán lẻ.",
+      "Giai đoạn gia nhiệt (bước 2 đến 4) là khâu biến đổi quan trọng nhất khi hạt được rang ở 200 đến 220 độ C trong 12 phút trước khi làm nguội tức thì."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ minh họa các công đoạn chính trong quy trình rang và đóng gói hạt cà phê thương mại.",
+      "overview": "Khái quát: gồm 7 bước tuần tự theo đường thẳng, bắt đầu bằng khâu sàng lọc tạp chất ở hạt xanh và kết thúc bằng việc đóng túi có van thoát khí để bán lẻ.",
+      "body1": "Mô tả 4 bước đầu: sàng lọc bụi đá khỏi hạt cà phê xanh, nạp vào trống quay làm nóng sơ bộ, rang ở 200 đến 220 độ C trong 12 phút, rồi đổ xuống khay đục lỗ thổi khí làm nguội nhanh.",
+      "body2": "Mô tả 3 bước cuối: cho hạt nghỉ trong xi-lô để thoát khí CO2 dư, xay mịn theo kích cỡ yêu cầu và cuối cùng đóng kín vào túi có van một chiều phục vụ bán lẻ."
+    },
+    "hints": [
+      "Chú ý chia số nhiều cho danh từ 'coffee beans' nên động từ bị động phải là 'are' chứ không phải 'is' (are sieved, are roasted).",
+      "Gộp bước 2 và bước 3 mượt mà để tránh câu ngắn vụn vặt, ví dụ 'loaded into a rotating drum where they are roasted'.",
+      "Ở bước 7, giải thích ngắn vai trò đóng gói bán lẻ để câu kết tự nhiên."
+    ],
+    "vietL1TrapsVi": [
+      "Chia sai số ít 'the beans is roasted' hoặc 'the bean are ground' do không thống nhất danh từ số nhiều 'beans'.",
+      "Nhầm quá khứ phân từ của động từ 'grind' thành 'grinded' thay vì dạng bất quy tắc đúng là 'ground'."
+    ],
+    "modelBand75En": "The diagram outlines the commercial manufacturing process through which raw green coffee beans are roasted and prepared for retail sale. Overall, this linear operation comprises seven sequential stages, progressing from initial cleaning and high-temperature roasting to degassing, milling, and final packaging. In the first phase, green coffee beans are sieved mechanically to remove stones and unwanted debris. Once cleaned, the beans are loaded into a rotating drum for pre-heating before undergoing the core roasting stage, during which they are heated at between 200 and 220 degrees Celsius for approximately 12 minutes. Immediately afterwards, the hot roasted beans are dropped onto a perforated tray where cool air is blown through them to halt the cooking process. During the second half of production, the cooled beans are stored temporarily in silos to rest and release excess carbon dioxide. Following this degassing period, they are transferred to industrial mills and ground into particles of the desired fineness. Finally, the ground coffee is sealed inside specialised valve bags ready for commercial distribution.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 với cấu trúc rõ ràng, chia hợp lý sau bước làm nguội. Tác giả tránh lỗi chia động từ số ít/số nhiều, dùng đúng phân từ 'ground' của động từ 'grind', và lồng ghép đầy đủ thông số nhiệt độ, thời gian một cách mượt mà.",
+    "usefulExpressions": [
+      "comprises seven sequential stages",
+      "remove stones and unwanted debris",
+      "undergoing the core roasting stage",
+      "halt the cooking process",
+      "of the desired fineness"
+    ]
+  },
+  {
+    "id": "wt1-188",
+    "title": "Quy trình sản xuất và dệt vải lụa truyền thống",
+    "skill": "writing_task_1",
+    "topic": "silk-fabric-weaving",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Diễn đạt chính xác quy trình dệt may từ nguyên liệu kén tằm thô đến tấm vải lụa hoàn chỉnh.",
+      "Phân biệt và sử dụng linh hoạt các cấu trúc bị động nâng cao như 'having been boiled', 'before being spun'.",
+      "Nhóm các bước theo hai pha: tách và xe sợi (bước 1 đến 4) và nhuộm, dệt, hoàn thiện (bước 5 đến 7)."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Sử dụng thì hiện tại đơn bị động xuyên suốt bài để mô tả các công đoạn sản xuất hàng dệt may mang tính quy chuẩn (are selected, are boiled, are unwound, are woven).",
+    "promptEn": "The diagram below shows the stages involved in producing woven silk fabric from silkworm cocoons. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Silk Fabric Production Process",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Cocoon Sorting",
+          "detail": "Select undamaged silkworm cocoons",
+          "x": 14,
+          "y": 24
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Boiling",
+          "detail": "Soften sericin gum in hot water",
+          "x": 40,
+          "y": 24
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Reeling",
+          "detail": "Unwind filaments into raw threads",
+          "x": 66,
+          "y": 24
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Twisting",
+          "detail": "Spin multiple strands for strength",
+          "x": 88,
+          "y": 24
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Dyeing",
+          "detail": "Immerse yarn in pigment baths",
+          "x": 74,
+          "y": 74
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Weaving",
+          "detail": "Interlace warp and weft on looms",
+          "x": 46,
+          "y": 74
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Finishing",
+          "detail": "Wash, press, and inspect fabric",
+          "x": 18,
+          "y": 74
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình tuyến tính gồm 7 bước chuyển hóa kén tằm tự nhiên thành vải lụa hoàn thiện.",
+      "Bốn bước đầu tập trung vào sơ chế kén và tạo sợi bền chắc, trong khi ba bước cuối xử lý màu sắc, dệt thành tấm và kiểm tra chất lượng."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ trình bày các công đoạn sản xuất vải lụa dệt từ kén tằm.",
+      "overview": "Khái quát: quy trình gồm 7 bước nối tiếp, chia làm hai phần chính là tạo sợi tơ (bước 1 đến 4) và nhuộm dệt hoàn thiện vải (bước 5 đến 7).",
+      "body1": "Mô tả giai đoạn tạo sợi: chọn lọc kén nguyên vẹn, luộc trong nước nóng để làm mềm keo sericin, rút tơ thành sợi thô rồi xe nhiều sợi lại để tăng độ bền.",
+      "body2": "Mô tả giai đoạn hoàn thiện vải: nhúng sợi vào bể thuốc nhuộm màu, dệt đan xen sợi dọc và sợi ngang trên khung cửi, cuối cùng giặt, ép phẳng và kiểm định thành phẩm."
+    },
+    "hints": [
+      "Giải thích mục đích của từng bước (ví dụ: luộc để làm mềm keo sericin, xe sợi để tăng độ bền) giúp bài viết tự nhiên và giàu nội dung.",
+      "Dùng đúng quá khứ phân từ bất quy tắc như 'unwound' (từ unwind), 'spun' (từ spin) và 'woven' (từ weave).",
+      "Mệnh đề rút gọn bị động như 'Once unwound, ...' giúp giảm lặp cấu trúc chủ ngữ."
+    ],
+    "vietL1TrapsVi": [
+      "Chia sai quá khứ phân từ thành 'unwinded', 'spinned', hoặc 'weaved' thay vì 'unwound', 'spun', và 'woven'.",
+      "Nhầm giới từ 'dye' thành 'die' (chết) hoặc viết thiếu chữ e khi thêm hậu tố thành 'dying' thay vì 'dyeing'."
+    ],
+    "modelBand75En": "The flow chart depicts the seven-stage process involved in manufacturing woven silk fabric from raw silkworm cocoons. Overall, this linear sequence can be divided into two main phases: extracting and strengthening silk yarn from cocoons, followed by dyeing, weaving, and finishing the final cloth. Production begins with cocoon sorting, during which only undamaged silkworm cocoons are selected. These chosen cocoons are then boiled in hot water to soften the natural sericin gum holding the fibres together. Once softened, individual filaments are carefully unwound in a reeling stage to form continuous raw threads. Several of these delicate strands are subsequently twisted and spun together to produce stronger, thicker yarn. In the second half of the process, the twisted yarn is immersed in pigment baths to achieve the desired colour. After dyeing, the coloured threads are mounted on looms, where warp and weft yarns are interlaced to weave the fabric. Finally, the newly woven silk undergoes washing, pressing, and quality inspection before distribution.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì kiểm soát chính xác hàng loạt động từ bất quy tắc khó của ngành dệt ('unwound', 'spun', 'woven') và chính tả chuẩn của 'dyeing'. Cách nhóm bài thành hai pha rõ rệt giúp đoạn Overview và hai đoạn thân bài liên kết logic chặt chẽ.",
+    "usefulExpressions": [
+      "can be divided into two main phases",
+      "holding the fibres together",
+      "are carefully unwound",
+      "is immersed in pigment baths",
+      "interlaced to weave"
+    ]
+  },
+  {
+    "id": "wt1-189",
+    "title": "Vòng đời sinh trưởng tự nhiên của loài bướm chúa",
+    "skill": "writing_task_1",
+    "topic": "monarch-butterfly-cycle",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Phân biệt quy trình tự nhiên dùng thì hiện tại đơn chủ động (lays, hatches, sheds, emerges) với quy trình công nghiệp dùng bị động.",
+      "Diễn đạt trọn vẹn bản chất chu trình khép kín gồm 6 giai đoạn của vòng đời côn trùng.",
+      "Đưa chính xác các mốc thời gian và số lần lột xác (4 ngày, 5 lần, 10 đến 14 ngày) vào bài mô tả."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Khác với sản xuất công nghiệp, đây là chu trình sinh học tự nhiên nên chủ thể là sinh vật tự thực hiện hành động. Bạn cần ưu tiên thì hiện tại đơn thể chủ động (lays eggs, hatches, feeds, forms, emerges) và chỉ dùng bị động khi nói về sự bảo vệ hoặc biến đổi.",
+    "promptEn": "The diagram below illustrates the natural life cycle of the monarch butterfly. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Monarch Butterfly Life Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Egg Laying",
+          "detail": "Female deposits eggs on milkweed",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Hatching",
+          "detail": "Tiny larva emerges after 4 days",
+          "x": 50,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Caterpillar Growth",
+          "detail": "Feeds on leaves and moults 5 times",
+          "x": 84,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Pupation",
+          "detail": "Forms protective green chrysalis",
+          "x": 84,
+          "y": 76
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Metamorphosis",
+          "detail": "Transforms inside over 10 to 14 days",
+          "x": 50,
+          "y": 76
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Adult Emergence",
+          "detail": "Butterfly dries wings and migrates",
+          "x": 16,
+          "y": 76
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Reproduction" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đây là chu trình sinh học khép kín gồm 6 giai đoạn chính, bắt đầu từ trứng và kết thúc khi bướm trưởng thành sinh sản để mở vòng đời mới.",
+      "Ấu trùng trải qua giai đoạn phát triển nhanh với 5 lần lột xác trước khi bước vào trạng thái nhộng biến thái hoàn toàn trong 10 đến 14 ngày."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ minh họa vòng đời tự nhiên của loài bướm chúa qua các giai đoạn phát triển khác nhau.",
+      "overview": "Khái quát: đây là vòng tuần hoàn liên tục gồm 6 bước, biến đổi hoàn toàn từ trứng nhỏ thành bướm trưởng thành có khả năng di cư và sinh sản.",
+      "body1": "Giai đoạn đầu (bước 1 đến 3): bướm cái đẻ trứng trên cây bông tai (milkweed); sau 4 ngày ấu trùng nở ra, ăn lá cây liên tục và lột xác 5 lần trong giai đoạn sâu bướm.",
+      "body2": "Giai đoạn biến thái và trưởng thành (bước 4 đến 6): sâu tạo kén xanh (chrysalis) bảo vệ, trải qua quá trình biến thái trong 10 đến 14 ngày, sau đó chui ra thành bướm trưởng thành, hong khô cánh rồi di cư và đẻ trứng tiếp nối chu kỳ."
+    },
+    "hints": [
+      "Chú ý sử dụng động từ chủ động ở hiện tại đơn ngôi thứ ba số ít: 'lays', 'hatches', 'feeds', 'moults', 'emerges'.",
+      "Nhớ nêu rõ vòng lặp quay lại bước 1 (reproduction) ở cuối Body 2 để nhấn mạnh tính tuần hoàn.",
+      "Kết hợp các mốc thời gian (after four days, between 10 and 14 days) để tăng độ chính xác."
+    ],
+    "vietL1TrapsVi": [
+      "Lạm dụng thói quen viết bị động từ bài quy trình nhà máy sang vòng đời động vật, ví dụ viết sai 'the larva is hatched' hoặc 'the butterfly is migrated'.",
+      "Quên thêm 's/es' cho động từ chủ động ở hiện tại đơn khi chủ ngữ là 'a female butterfly' hoặc 'the caterpillar'."
+    ],
+    "modelBand75En": "The diagram depicts the natural life cycle of the monarch butterfly from egg to mature adult. Overall, this continuous biological cycle comprises six distinct stages, during which the insect undergoes complete metamorphosis from a tiny egg into a migratory adult capable of reproduction. The cycle begins when an adult female butterfly deposits its eggs on milkweed plants. After approximately four days, each egg hatches into a tiny larva. This young caterpillar immediately begins feeding on milkweed leaves to support rapid growth, moulting five times as it outgrows its skin. Once fully grown, the caterpillar enters the pupation phase by attaching itself to a surface and forming a protective green chrysalis. Inside this casing, metamorphosis takes place over a period of 10 to 14 days as the larval body transforms into a butterfly. At the final stage, the adult monarch emerges from the chrysalis, waits for its wings to dry and harden, and then migrates before reproducing to start the cycle anew.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ chọn đúng thì hiện tại đơn chủ động cho chủ thể sinh vật ('deposits', 'hatches', 'feeds', 'emerges', 'migrates') thay vì ép buộc dùng bị động. Từ vựng sinh học chính xác ('complete metamorphosis', 'larva', 'moulting', 'chrysalis', 'start the cycle anew') và số liệu được lồng ghép tự nhiên.",
+    "usefulExpressions": [
+      "undergoes complete metamorphosis",
+      "deposits its eggs on",
+      "as it outgrows its skin",
+      "takes place over a period of",
+      "start the cycle anew"
+    ]
+  },
+  {
+    "id": "wt1-190",
+    "title": "Quy trình ủ phân hữu cơ quy mô đô thị từ rác thải sinh hoạt",
+    "skill": "writing_task_1",
+    "topic": "municipal-composting",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Miêu tả trôi chảy quy trình tái chế tuần hoàn quy mô đô thị gồm 7 công đoạn xử lý rác sinh học.",
+      "Sử dụng chính xác cấu trúc phức tạp (mệnh đề quan hệ không xác định, phân từ quá khứ) cho bài quy trình Band 7.5.",
+      "Thể hiện rõ vòng lặp khép kín khi phân bón quay lại nuôi dưỡng cây xanh đô thị để tạo nguồn rác thải mới."
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "process",
+    "timeTenseNoteVi": "Dùng thì hiện tại đơn bị động cho các công đoạn thu gom và xử lý công nghiệp (is collected, are screened out, is shredded, is cured), kết hợp động từ chủ động nhẹ khi mô tả nhiệt độ giảm hoặc cây xanh sinh trưởng tạo nguồn thải mới.",
+    "promptEn": "The diagram below illustrates the municipal composting cycle through which urban organic waste is turned into soil improver. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Municipal Composting Cycle",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Kerbside Collection",
+          "detail": "Gather garden and kitchen waste",
+          "x": 14,
+          "y": 24
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Contaminant Removal",
+          "detail": "Screen out plastics and metals",
+          "x": 40,
+          "y": 24
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Shredding",
+          "detail": "Crush material into uniform chips",
+          "x": 66,
+          "y": 24
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Active Composting",
+          "detail": "Pile in windrows and turn weekly",
+          "x": 88,
+          "y": 24
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Maturation",
+          "detail": "Cure for 8 weeks as temp drops",
+          "x": 74,
+          "y": 76
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Fine Screening",
+          "detail": "Sift out oversized woody particles",
+          "x": 46,
+          "y": 76
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Urban Reuse",
+          "detail": "Apply compost to parks and farms",
+          "x": 18,
+          "y": 76
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" },
+        { "from": "s7", "to": "s1", "label": "New plant waste" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đây là chu trình tuần hoàn khép kín gồm 7 bước, đưa rác thải hữu cơ đô thị trở lại làm chất cải tạo đất cho công viên và trang trại.",
+      "Quá trình xử lý sinh học đòi hỏi nhiều tuần, gồm bước ủ luống đảo trộn hàng tuần và bước ủ chín kéo dài 8 tuần khi nhiệt độ hạ dần."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: sơ đồ minh họa chu trình ủ phân hữu cơ cấp đô thị biến rác sinh hoạt thành chất cải tạo đất.",
+      "overview": "Khái quát: vòng lặp 7 giai đoạn khép kín chia làm khâu phân loại sơ chế (bước 1 đến 3) và khâu ủ sinh học, sàng tinh rồi tái sử dụng trong đô thị (bước 4 đến 7).",
+      "body1": "Mô tả giai đoạn chuẩn bị (bước 1 đến 3): thu gom rác vườn và rác bếp tại lề đường, loại bỏ tạp chất nhựa và kim loại, rồi nghiền thành mảnh đồng đều.",
+      "body2": "Mô tả giai đoạn ủ và tái sử dụng (bước 4 đến 7): chất thành luống ủ và đảo mỗi tuần; tiếp đó ủ chín trong 8 tuần khi nhiệt độ giảm; sàng lọc bỏ mẩu gỗ lớn và bón cho công viên, nông trại, nơi phát sinh rác thực vật mới quay về vòng lặp."
+    },
+    "hints": [
+      "Chú ý danh từ không đếm được 'organic waste' luôn đi với động từ chia số ít ('is collected', 'is shredded').",
+      "Trong Body 2, nhớ giải thích mối liên hệ khép kín giữa bước 7 (parks and farms) và bước 1 (new plant waste).",
+      "Tận dụng các trạng từ và cụm từ chỉ tần suất/thời gian trên sơ đồ như 'on a weekly basis' và 'over an eight-week period'."
+    ],
+    "vietL1TrapsVi": [
+      "Viết sai thành số nhiều 'wastes are collected' thay vì danh từ không đếm được 'waste is collected'.",
+      "Bỏ sót chi tiết mũi tên quay ngược từ Urban Reuse về Kerbside Collection khiến bài mất điểm tính chất tuần hoàn (cyclic)."
+    ],
+    "modelBand75En": "The flow chart illustrates the closed-loop municipal system by which urban organic waste is converted into compost for soil improvement. Overall, this cyclical process encompasses seven main stages, progressing from waste collection and sorting to biological decomposition, refinement, and eventual reuse in parks and farms that generate new plant waste. Initially, garden trimmings and kitchen scraps are gathered through kerbside collection. At the sorting stage, non-organic contaminants such as plastics and metals are screened out before the remaining biodegradable matter is shredded into uniform chips. These chips are then stacked into long windrows for active composting, during which the piles are turned on a weekly basis to aerate the material. Subsequently, the compost enters an eight-week maturation phase, allowing it to cure gradually as internal temperatures decline. Once matured, the material undergoes fine screening to sift out oversized woody fragments. In the final stage, the finished compost is applied to urban parks and agricultural land, fostering new plant growth whose trimmings eventually return to the collection loop.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ kiểm soát tốt danh từ không đếm được ('organic waste is', 'biodegradable matter is') và diễn đạt mạch lạc vòng lặp khép kín từ công viên quay về thu gom. Cách nâng cấp cụm từ như 'weekly' thành 'on a weekly basis' hay '8 weeks' thành 'an eight-week maturation phase' giúp điểm Lexical Resource nổi bật.",
+    "usefulExpressions": [
+      "closed-loop municipal system",
+      "non-organic contaminants",
+      "are screened out",
+      "on a weekly basis",
+      "return to the collection loop"
+    ]
+  }
+]

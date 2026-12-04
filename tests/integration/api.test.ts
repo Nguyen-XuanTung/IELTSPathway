@@ -1,0 +1,456 @@
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { openAppDatabase, exportUserBackup, importUserBackup } from "../../server/db/sqlite.js";
+import { ContentRepository } from "../../server/db/contentRepository.js";
+import { createApiApp } from "../../server/app.js";
+import { GeminiApiProvider } from "../../server/ai/geminiProvider.js";
+
+function makeTempDbPath() {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "ielts-int-"));
+  return path.join(dir, "test.db");
+}
+
+describe("Backend API & SQLite Integration", () => {
+  const cleanups: (() => void)[] = [];
+
+  afterEach(() => {
+    while (cleanups.length) {
+      cleanups.pop()?.();
+    }
+  });
+
+  it("runs diagnostic -> generates study plan -> saves writing draft -> imports Manual Gemini Ultra -> auto-captures errors -> exports & restores backup", async () => {
+    const dbPath = makeTempDbPath();
+    const db = openAppDatabase(dbPath);
+    cleanups.push(() => {
+      db.close();
+      fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
+    });
+
+    const contentRepo = new ContentRepository();
+    const app = createApiApp({ db, contentRepo });
+
+    // 1. Health check
+    const healthRes = await app.request("/api/health");
+    expect(healthRes.status).toBe(200);
+
+    // 2. Submit diagnostic
+    const diagRes = await app.request("/api/diagnostic/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        readingAnswers: { "diag-rq-1": "TRUE", "diag-rq-2": "TRUE" },
+        objectiveAnswers: { "diag-obj-1": "increases", "diag-obj-3": "an" },
+        wt1OverviewText: "The chart shows internet usage.",
+        wt2ParagraphText: "In my opinion, railways help cities reduce traffic jams.",
+        speakingTranscript: "I prefer studying in the morning because my mind is fresh.",
+      }),
+    });
+    expect(diagRes.status).toBe(200);
+    const diagJson = (await diagRes.json()) as {
+      result: { isEstimated: boolean; objectiveTotal: number };
+      plan: { weeks: unknown[]; todayQueue: unknown[] };
+    };
+    expect(diagJson.result.isEstimated).toBe(true);
+    expect(diagJson.plan.weeks).toHaveLength(24);
+    expect(diagJson.plan.todayQueue.length).toBeGreaterThan(0);
+
+    // 3. Save manual listening score & update profile
+    const lisRes = await app.request("/api/user/listening-score", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ band: 6.5, sourceNote: "Cam self practice" }),
+    });
+    expect(lisRes.status).toBe(200);
+
+    // 4. Writing draft + manual Gemini Ultra import
+    const draftRes = await app.request("/api/writing/draft", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        taskId: "wt1-test-01",
+        taskType: "writing_task_1",
+        mode: "study",
+        text: "The line graph illustrates energy consumption from 2010 to 2020. Overall, solar rose sharply.",
+        saveRevision: true,
+      }),
+    });
+    const draftJson = (await draftRes.json()) as { draftId: string };
+    expect(draftJson.draftId).toBeTruthy();
+
+    const ultraRes = await app.request("/api/writing/manual-ultra/import", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        draftId: draftJson.draftId,
+        taskId: "wt1-test-01",
+        taskType: "writing_task_1",
+        confirmSave: true,
+        rawResponse:
+          "Task Achievement: 6.5\nCoherence and Cohesion: 6.5\nLexical Resource: 6.0\nGrammatical Range and Accuracy: 6.0\nOverall: 6.5\nTop Errors:\n- Thiếu số liệu minh họa ở thân bài.\nMinimal Fix:\nThe line graph illustrates energy consumption.",
+      }),
+    });
+    expect(ultraRes.status).toBe(200);
+
+    // 5. Verify Error Notebook captured errors and remediation drill works
+    const errRes = await app.request("/api/errors");
+    const errJson = (await errRes.json()) as { items: { id: string }[] };
+    expect(errJson.items.length).toBeGreaterThan(0);
+
+    // 6. Speaking offline mode NEVER fakes Fluency, Lexical, Grammar, or Pronunciation scores
+    const spRes = await app.request("/api/speaking/evaluate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        promptId: "sp1-01-q1",
+        part: "part_1",
+        mode: "study",
+        questionEn: "Do you like reading?",
+        transcript: "Yes, I read science articles every evening because it helps me unwind.",
+      }),
+    });
+    const spJson = (await spRes.json()) as {
+      review: {
+        analysisMode: string;
+        estimatedBand: number | null;
+        pronunciationAssessed: boolean;
+        criteria: {
+          fluencyCoherence: number | null;
+          lexicalResource: number | null;
+          grammaticalRange: number | null;
+          pronunciation: number | null;
+        };
+      };
+    };
+    expect(spJson.review.analysisMode).toBe("offline_rules_only");
+    expect(spJson.review.estimatedBand).toBeNull();
+    expect(spJson.review.pronunciationAssessed).toBe(false);
+    expect(spJson.review.criteria.fluencyCoherence).toBeNull();
+    expect(spJson.review.criteria.lexicalResource).toBeNull();
+    expect(spJson.review.criteria.grammaticalRange).toBeNull();
+    expect(spJson.review.criteria.pronunciation).toBeNull();
+
+    // 7. Backup export & restore round-trip
+    const bundle = exportUserBackup(db);
+    const db2Path = makeTempDbPath();
+    const db2 = openAppDatabase(db2Path);
+    cleanups.push(() => {
+      db2.close();
+      fs.rmSync(path.dirname(db2Path), { recursive: true, force: true });
+    });
+    const restored = importUserBackup(db2, bundle);
+    expect(restored.restoredRows).toBeGreaterThan(0);
+    const profile2 = db2.prepare("SELECT manual_listening_band FROM learner_profile WHERE id = 'default'").get() as {
+      manual_listening_band: number;
+    };
+    expect(profile2.manual_listening_band).toBe(6.5);
+  });
+
+  it("enforces Gemini API retry, caching, budget cap, and server-side key isolation", async () => {
+    const dbPath = makeTempDbPath();
+    const db = openAppDatabase(dbPath);
+    cleanups.push(() => {
+      db.close();
+      fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
+      delete process.env.GEMINI_API_KEY;
+    });
+
+    process.env.GEMINI_API_KEY = "AIzaTestFakeServerOnlyKey123456";
+    db.prepare("UPDATE learner_profile SET ai_live_enabled = 1, ai_budget_monthly_usd = 1.0 WHERE id = 'default'").run();
+
+    let callCount = 0;
+    const mockFetch = vi.fn(async () => {
+      callCount++;
+      if (callCount === 1) {
+        return new Response("rate limited", { status: 429 });
+      }
+      return new Response(
+        JSON.stringify({
+          candidates: [{ content: { parts: [{ text: "Giải thích ngắn gọn từ Gemini." }] } }],
+          usageMetadata: { promptTokenCount: 100, candidatesTokenCount: 50 },
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      );
+    }) as unknown as typeof fetch;
+
+    const provider = new GeminiApiProvider({
+      db,
+      minIntervalMs: 0,
+      maxRetries: 2,
+      fetchImpl: mockFetch,
+    });
+
+    // First call retries after 429 and succeeds
+    const r1 = await provider.complete("sys", "user prompt", "simplify");
+    expect(r1.text).toContain("Giải thích ngắn gọn");
+    expect(r1.cached).toBe(false);
+    expect(callCount).toBe(2);
+
+    // Identical second call hits SQLite cache without network call
+    const r2 = await provider.complete("sys", "user prompt", "simplify");
+    expect(r2.cached).toBe(true);
+    expect(callCount).toBe(2);
+
+    // Budget cap blocks further uncached calls
+    db.prepare("UPDATE learner_profile SET ai_budget_monthly_usd = 0.0 WHERE id = 'default'").run();
+    await expect(provider.complete("sys", "new prompt", "simplify")).rejects.toThrow(/ngân sách/);
+
+    // Verify /api/user/profile never leaks the raw API key
+    const contentRepo = new ContentRepository();
+    const app = createApiApp({ db, contentRepo, geminiProvider: provider });
+    const profRes = await app.request("/api/user/profile");
+    const profText = await profRes.text();
+    expect(profText).not.toContain("AIzaTestFakeServerOnlyKey123456");
+  });
+
+  it("supports Smart Review transfer cards, Band Improvement bottlenecks, Speaking Stories, Sentence Lab, and A4 PDF Workbook export", async () => {
+    const dbPath = makeTempDbPath();
+    const db = openAppDatabase(dbPath);
+    cleanups.push(() => {
+      db.close();
+      fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
+    });
+
+    const contentRepo = new ContentRepository();
+    const app = createApiApp({ db, contentRepo });
+
+    // Seed an active error and sync Smart Review
+    await app.request("/api/errors", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        originalText: "Sales was increased sharply in 2020.",
+        category: "tense_error",
+        correction: "Sales increased sharply in 2020.",
+        explanationVi: "Increase là động từ tự xảy ra, không chia bị động.",
+        context: "WT1 test",
+        skill: "writing_task_1",
+        severity: "high",
+      }),
+    });
+
+    const syncRes = await app.request("/api/smart-review/sync", { method: "POST" });
+    expect(syncRes.status).toBe(200);
+    const dueRes = await app.request("/api/smart-review/due?domain=all");
+    expect(dueRes.status).toBe(200);
+    const dueJson = (await dueRes.json()) as { domains: string[]; items: { id: string; acceptedAnswers: string[] }[] };
+    expect(dueJson.domains.length).toBe(10);
+    expect(dueJson.items.length).toBeGreaterThan(0);
+
+    const submitSmart = await app.request(`/api/smart-review/${dueJson.items[0]!.id}/submit`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ answerText: dueJson.items[0]!.acceptedAnswers[0] }),
+    });
+    expect(submitSmart.status).toBe(200);
+
+    // Band Improvement endpoint
+    const bandRes = await app.request("/api/learning/band-improvement");
+    expect(bandRes.status).toBe(200);
+    const bandJson = (await bandRes.json()) as { stages: unknown[]; bottlenecks: unknown[] };
+    expect(bandJson.stages).toHaveLength(5);
+
+    // Speaking Stories CRUD
+    const stCreate = await app.request("/api/speaking/stories", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        category: "person",
+        title: "Chuyến đi Hội An cùng thầy giáo cũ",
+        storyNotesVi: "Kể về kỷ niệm lạc đường và được người dân chỉ đường tận tình.",
+        englishKeywords: ["lantern town", "lost way", "generous local"],
+        linkedCueCards: ["A person who helped you"],
+      }),
+    });
+    expect(stCreate.status).toBe(200);
+    const stCreated = (await stCreate.json()) as { id: string };
+    const stList = await app.request("/api/speaking/stories");
+    expect((await stList.json() as { items: unknown[] }).items.length).toBe(1);
+    const stDel = await app.request(`/api/speaking/stories/${stCreated.id}`, { method: "DELETE" });
+    expect(stDel.status).toBe(200);
+
+    // Sentence Lab attempt
+    const slabRes = await app.request("/api/writing/sentence-lab/attempt", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        exerciseId: "slab-001",
+        exerciseType: "simple_sentence",
+        userText: "Public investment reduces urban congestion.",
+        passed: true,
+      }),
+    });
+    expect(slabRes.status).toBe(200);
+
+    // Printable Workbook HTML Preview + real Playwright A4 PDF export
+    const prevRes = await app.request("/api/workbook/preview", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ skills: ["grammar", "writing_task_1"], count: 4 }),
+    });
+    expect(prevRes.status).toBe(200);
+    const prevHtml = await prevRes.text();
+    expect(prevHtml).toContain("Phiếu bài tập in A4");
+
+    const pdfRes = await app.request("/api/workbook/pdf", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ skills: ["grammar", "vocabulary"], count: 4 }),
+    });
+    expect(pdfRes.status).toBe(200);
+    expect(pdfRes.headers.get("content-type")).toContain("application/pdf");
+    const pdfBytes = new Uint8Array(await pdfRes.arrayBuffer());
+    expect(pdfBytes.byteLength).toBeGreaterThan(2000);
+    const header = new TextDecoder().decode(pdfBytes.slice(0, 5));
+    expect(header).toBe("%PDF-");
+  }, 20_000);
+
+  it("serves Unseen 40Q Reading without answer leaks, computes Readiness, builds Daily English, throttles FSRS backlog & restores v1 backups", async () => {
+    const dbPath = makeTempDbPath();
+    const db = openAppDatabase(dbPath);
+    cleanups.push(() => {
+      db.close();
+      fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
+    });
+
+    const contentRepo = new ContentRepository();
+    const app = createApiApp({ db, contentRepo });
+
+    // 1. Unseen Reading endpoint omits acceptedAnswers and evidence while active
+    const unseenRes = await app.request("/api/reading/unseen");
+    expect(unseenRes.status).toBe(200);
+    const unseenJson = (await unseenRes.json()) as {
+      passages: { questions: Record<string, unknown>[] }[];
+      test: { totalQuestions: number };
+    };
+    expect(unseenJson.test.totalQuestions).toBe(40);
+    expect(unseenJson.passages).toHaveLength(3);
+    const q1 = unseenJson.passages[0]!.questions[0]!;
+    expect(q1.acceptedAnswers).toBeUndefined();
+    expect(q1.evidence).toBeUndefined();
+
+    // Submit unseen reading answers
+    const unseenSubmit = await app.request("/api/reading/unseen/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        answers: {
+          "unseen-rd-01-q1": "TRUE",
+          "unseen-rd-01-q2": "FALSE",
+          "unseen-rd-01-q5": "too many extra words exceeding limit",
+        },
+        mode: "exam",
+      }),
+    });
+    expect(unseenSubmit.status).toBe(200);
+    const subJson = (await unseenSubmit.json()) as {
+      rawScore: number;
+      totalQuestions: number;
+      isUnseenAssessment: boolean;
+      breakdown: { questionId: string; wordLimitExceeded: boolean }[];
+    };
+    expect(subJson.totalQuestions).toBe(40);
+    expect(subJson.isUnseenAssessment).toBe(true);
+    expect(subJson.rawScore).toBeGreaterThanOrEqual(2);
+    expect(subJson.breakdown.find((b) => b.questionId === "unseen-rd-01-q5")?.wordLimitExceeded).toBe(true);
+
+    // 2. Daily English topic-unified session respects dailyMinutes
+    const dailyRes = await app.request("/api/learning/daily-session");
+    expect(dailyRes.status).toBe(200);
+    const dailyJson = (await dailyRes.json()) as {
+      session: { plannedMinutes: number; dailyMinutesCap: number; steps: unknown[] };
+    };
+    expect(dailyJson.session.plannedMinutes).toBeLessThanOrEqual(dailyJson.session.dailyMinutesCap);
+    expect(dailyJson.session.steps.length).toBeGreaterThanOrEqual(4);
+
+    // 3. Readiness endpoint reflects unseen attempt & reports honest missing skills
+    const readyRes = await app.request("/api/learning/readiness");
+    expect(readyRes.status).toBe(200);
+    const readyJson = (await readyRes.json()) as {
+      readiness: { skills: { readingUnseen: number | null }; missingSkillsVi: string[]; disclaimerVi: string };
+    };
+    expect(readyJson.readiness.skills.readingUnseen).not.toBeNull();
+    expect(readyJson.readiness.missingSkillsVi.length).toBeGreaterThan(0);
+    expect(readyJson.readiness.disclaimerVi).toContain("không bảo đảm");
+
+    // 4. 7-dimension memory tracking + backlog throttling under heavy overdue queue
+    const pastIso = new Date(Date.now() - 3 * 86400000).toISOString();
+    const insertDue = db.prepare(
+      `INSERT INTO fsrs_cards (card_key, vocab_id, mode, stability, difficulty, elapsed_days, scheduled_days, reps, lapses, state, last_review_at, due_at)
+       VALUES (?, ?, 'active', 2.0, 5.0, 1, 1, 1, 0, 'review', ?, ?)`,
+    );
+    const vocabSlice = contentRepo.getBank().vocabulary.slice(0, 36);
+    for (const v of vocabSlice) {
+      insertDue.run(`${v.id}::active`, v.id, pastIso, pastIso);
+    }
+
+    const dueHeavyRes = await app.request("/api/vocabulary/due?mode=active");
+    const dueHeavy = (await dueHeavyRes.json()) as {
+      throttle: { throttled: boolean; level: string; maxNewVocab: number };
+    };
+    expect(dueHeavy.throttle.throttled).toBe(true);
+    expect(dueHeavy.throttle.level).toBe("heavy");
+    expect(dueHeavy.throttle.maxNewVocab).toBe(0);
+
+    const revRes = await app.request("/api/vocabulary/review", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        vocabId: vocabSlice[0]!.id,
+        mode: "active",
+        rating: 3,
+        dimension: "collocation",
+        productionText: "Urban green corridors help mitigate summer heat.",
+      }),
+    });
+    expect(revRes.status).toBe(200);
+    const revJson = (await revRes.json()) as {
+      trulyMastered: boolean;
+      dimensions: { collocationHits: number; sentenceProductionHits: number };
+    };
+    expect(revJson.dimensions.collocationHits).toBeGreaterThanOrEqual(1);
+    expect(revJson.dimensions.sentenceProductionHits).toBeGreaterThanOrEqual(1);
+    expect(revJson.trulyMastered).toBe(false); // requires >= 3 reps and >= 2 distinct days
+
+    // 5. Legacy v1 backup (without v2/dimension tables) restores cleanly
+    const v1LegacyBackup = {
+      schemaVersion: 1,
+      exportedAt: new Date().toISOString(),
+      tables: {
+        learner_profile: [
+          {
+            id: "default",
+            display_name: "Legacy V1 User",
+            target_overall_band: 7.5,
+            daily_minutes: 60,
+            theme: "light",
+            manual_listening_band: 7.0,
+            target_exam_date: null,
+            ai_budget_monthly_usd: 5,
+            ai_live_enabled: 0,
+            updated_at: new Date().toISOString(),
+          },
+        ],
+        diagnostic_attempts: [],
+        study_plans: [],
+        daily_logs: [],
+        lesson_progress: [],
+        writing_drafts: [],
+        writing_revisions: [],
+        writing_reviews: [],
+        reading_attempts: [],
+        speaking_attempts: [],
+        fsrs_cards: [],
+        error_notebook: [],
+        mock_attempts: [],
+        listening_scores: [],
+        bookmarks: [],
+        personal_notes: [],
+      },
+    };
+    const v1Restore = importUserBackup(db, v1LegacyBackup);
+    expect(v1Restore.restoredRows).toBe(1);
+  });
+});

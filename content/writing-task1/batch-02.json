@@ -1,0 +1,712 @@
+[
+  {
+    "id": "wt1-011",
+    "title": "Biểu đồ đường về lượng nước tiêu thụ theo lĩnh vực",
+    "skill": "writing_task_1",
+    "topic": "water-usage",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả xu hướng tăng trưởng dài hạn qua 5 mốc thời gian bằng thì quá khứ đơn",
+      "So sánh mức độ chênh lệch lớn giữa lĩnh vực dẫn đầu và hai lĩnh vực còn lại",
+      "Chọn lọc số liệu đầu kỳ, giữa kỳ và cuối kỳ để tránh liệt kê từng năm một cách máy móc"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Toàn bộ các mốc thời gian đều nằm trong quá khứ (từ 1980 đến 2020), nên dùng thì quá khứ đơn xuyên suốt bài viết. Với phần Overview, vẫn giữ quá khứ đơn khi tổng kết xu hướng đã hoàn tất.",
+    "promptEn": "The line graph below shows global freshwater consumption in three sectors from 1980 to 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Global Freshwater Consumption by Sector (1980 to 2020)",
+      "xLabel": "Year",
+      "yLabel": "Billion cubic meters",
+      "unit": "billion m3",
+      "xCategories": ["1980", "1990", "2000", "2010", "2020"],
+      "series": [
+        {
+          "name": "Agriculture",
+          "values": [1800, 2100, 2450, 2650, 2800]
+        },
+        {
+          "name": "Industry",
+          "values": [450, 620, 780, 910, 950]
+        },
+        {
+          "name": "Domestic",
+          "values": [180, 240, 320, 410, 520]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Cả ba lĩnh vực đều tăng đều đặn lượng nước tiêu thụ trong suốt giai đoạn 40 năm từ 1980 đến 2020.",
+      "Nông nghiệp luôn chiếm áp đảo, tiêu thụ nhiều nước hơn cả công nghiệp và sinh hoạt cộng lại ở mọi mốc thời gian.",
+      "Sinh hoạt có mức tiêu thụ thấp nhất nhưng lại có tốc độ tăng theo tỷ lệ cao nhất (gần gấp ba lần từ 180 lên 520 tỷ m3)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase lại đề bài: biểu đồ đường minh họa lượng nước ngọt sử dụng trên toàn cầu (đơn vị tỷ mét khối) ở ba lĩnh vực nông nghiệp, công nghiệp và sinh hoạt từ năm 1980 đến năm 2020.",
+      "overview": "Nêu hai ý chính không kèm số liệu: tổng lượng nước dùng ở cả ba nhóm đều tăng liên tục, và nông nghiệp luôn là lĩnh vực tiêu thụ nhiều nhất với khoảng cách rất xa so với công nghiệp và sinh hoạt.",
+      "body1": "Tập trung vào nông nghiệp: bắt đầu ở mức 1,800 tỷ m3 năm 1980, tăng mạnh nhất trong giai đoạn đến năm 2000 (2,450 tỷ m3), sau đó tăng chậm lại và đạt 2,800 tỷ m3 vào năm 2020.",
+      "body2": "Nhóm công nghiệp và sinh hoạt vào cùng một đoạn để so sánh: công nghiệp tăng từ 450 lên 950 tỷ m3 (tăng hơn gấp đôi, chậm lại sau năm 2010), trong khi sinh hoạt tăng từ 180 lên 520 tỷ m3."
+    },
+    "hints": [
+      "Trong Overview, đừng đưa số 1,800 hay 2,800 vào; hãy nhấn mạnh xu hướng tăng chung và vị trí áp đảo của nông nghiệp.",
+      "Nên tách riêng đoạn 1 cho nông nghiệp vì quy mô số liệu của nó lớn gấp nhiều lần hai đường còn lại, còn đoạn 2 gộp công nghiệp và sinh hoạt.",
+      "Nhớ ghi rõ đơn vị 'billion cubic meters' khi trích số liệu lần đầu để tránh lỗi thiếu đơn vị đo lường."
+    ],
+    "vietL1TrapsVi": [
+      "Dịch thẳng từ tiếng Việt thành 'Agricultural water had a strong increase of 1,000' mà quên ghi đơn vị tỷ mét khối, khiến người đọc không rõ 1,000 là gì.",
+      "Dùng thì hiện tại hoàn thành ('has increased from 1980 to 2020') cho giai đoạn đã khép lại năm 2020; với chuỗi thời gian kết thúc trong quá khứ, phải dùng quá khứ đơn."
+    ],
+    "modelBand75En": "The line graph illustrates the volume of freshwater used globally across agriculture, industry, and domestic households between 1980 and 2020, measured in billion cubic meters.\n\nOverall, water demand rose steadily in all three sectors over the forty-year period. Agriculture remained by far the largest consumer throughout, consistently exceeding the combined usage of industrial and domestic activities.\n\nIn 1980, agricultural water consumption already stood at 1800 billion cubic meters. This figure climbed sharply over the next two decades to reach 2450 billion cubic meters in 2000. Growth subsequently moderated, with farming usage rising by a further 350 billion cubic meters to finish at 2800 in 2020.\n\nIndustrial and domestic water use followed similar upward trajectories on a much smaller scale. Industrial demand more than doubled from 450 billion cubic meters in 1980 to 910 in 2010, before leveling off slightly to 950 by 2020. Meanwhile, domestic consumption started lowest at 180 billion cubic meters, yet recorded the fastest proportional growth, nearly tripling to 520 billion cubic meters at the end of the period.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ bố cục 4 đoạn mạch lạc, Overview chỉ ra đúng xu hướng tăng chung và sự áp đảo của nông nghiệp mà không dính số liệu. Cách chia thân bài theo quy mô (một đoạn cho nông nghiệp, một đoạn gộp công nghiệp và sinh hoạt) giúp bài gọn và có so sánh tốc độ tăng tương đối ('nearly tripling'). Từ vựng miêu tả xu hướng đa dạng tự nhiên ('climbed sharply', 'moderated', 'leveling off slightly').",
+    "usefulExpressions": [
+      "by far the largest consumer throughout",
+      "consistently exceeding the combined usage of",
+      "growth subsequently moderated",
+      "recorded the fastest proportional growth"
+    ]
+  },
+  {
+    "id": "wt1-012",
+    "title": "Biểu đồ đường về khối lượng hàng hóa vận chuyển bằng đường sắt",
+    "skill": "writing_task_1",
+    "topic": "rail-freight",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Phân biệt nhóm tăng trưởng, nhóm ổn định và nhóm suy giảm trên cùng biểu đồ đường",
+      "Sử dụng cấu trúc so sánh thứ hạng (ranked first, remained lowest) kết hợp số liệu chính xác",
+      "Tránh tường thuật từng điểm dữ liệu rời rạc bằng cách nhóm các giai đoạn biến động"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Các mốc năm kéo dài từ 2000 đến 2020 nên dùng thì quá khứ đơn cho toàn bộ các động từ chỉ xu hướng và trạng thái.",
+    "promptEn": "The line graph compares the amount of freight transported by rail in four European countries between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Rail Freight Volume in Four European Countries (2000 to 2020)",
+      "xLabel": "Year",
+      "yLabel": "Million tonnes",
+      "unit": "million tonnes",
+      "xCategories": ["2000", "2005", "2010", "2015", "2020"],
+      "series": [
+        {
+          "name": "Germany",
+          "values": [310, 355, 365, 340, 385]
+        },
+        {
+          "name": "Poland",
+          "values": [240, 215, 225, 230, 250]
+        },
+        {
+          "name": "France",
+          "values": [135, 100, 95, 85, 90]
+        },
+        {
+          "name": "Italy",
+          "values": [85, 88, 92, 86, 98]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đức duy trì vị trí dẫn đầu với khoảng cách lớn trong toàn bộ giai đoạn, tăng từ 310 lên 385 triệu tấn.",
+      "Pháp là quốc gia duy nhất ghi nhận xu hướng giảm ròng, thậm chí bị Ý vượt qua vào cuối giai đoạn.",
+      "Ba Lan giữ vị trí thứ hai ổn định quanh mức 215 đến 250 triệu tấn."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn đạt lại đề bài: biểu đồ đường so sánh khối lượng hàng hóa vận tải bằng đường sắt (tính bằng triệu tấn) tại Đức, Ba Lan, Pháp và Ý từ năm 2000 đến 2020.",
+      "overview": "Nêu điểm nổi bật: Đức và Ba Lan chiếm phần lớn sản lượng suốt 20 năm với Đức luôn dẫn đầu, trong khi Pháp là nước duy nhất đi xuống và để Ý vượt lên ở cuối kỳ.",
+      "body1": "Mô tả hai nước có khối lượng cao là Đức và Ba Lan: Đức tăng từ 310 lên 365 triệu tấn năm 2010, giảm nhẹ về 340 năm 2015 rồi đạt đỉnh 385 năm 2020; Ba Lan giảm từ 240 xuống 215 năm 2005 rồi phục hồi dần lên 250 triệu tấn.",
+      "body2": "Mô tả và đối chiếu hai nước có khối lượng thấp hơn là Pháp và Ý: Pháp tụt từ 135 xuống 85 triệu tấn năm 2015 trước khi nhích lên 90 năm 2020; ngược lại Ý tăng nhẹ nhưng khá đều từ 85 lên 98 triệu tấn, vượt Pháp."
+    },
+    "hints": [
+      "Overview cần chỉ ra điểm giao cắt quan trọng ở nhóm dưới: Pháp từng đứng thứ ba khá xa Ý năm 2000 nhưng cuối cùng lại tụt xuống cuối bảng.",
+      "Chia 4 đường thành 2 nhóm rõ rệt: nhóm sản lượng lớn (Đức, Ba Lan) ở Body 1 và nhóm sản lượng nhỏ (Pháp, Ý) ở Body 2.",
+      "Khi nói về dao động nhẹ của Ý (85, 88, 92, 86, 98), không cần kể hết 5 con số; chỉ cần nêu điểm đầu, điểm giữa đáng chú ý và điểm cuối."
+    ],
+    "vietL1TrapsVi": [
+      "Viết 'Germany was the highest rail freight' bị sai ngữ pháp so sánh đối tượng; phải viết 'Germany recorded the highest rail freight volume' hoặc 'transported the largest volume'.",
+      "Nhầm lẫn giới từ khi nêu mức tăng giảm: dùng 'increased to 75' thay vì 'increased by 75' khi nói về phần chênh lệch từ 310 lên 385."
+    ],
+    "modelBand75En": "The line graph compares annual rail freight volumes across Germany, Poland, France, and Italy, measured in million tonnes, from 2000 to 2020.\n\nOverall, Germany consistently transported the largest volume of goods by rail, followed at a distance by Poland, while both nations ended the period higher than they began. By contrast, France was the only country to experience an overall decline and was overtaken by Italy.\n\nGermany led throughout, starting at 310 million tonnes in 2000 and climbing to 365 million tonnes by 2010. After dipping briefly to 340 million tonnes in 2015, its freight volume rebounded to a peak of 385 in 2020. Poland occupied second place throughout, though its trajectory fluctuated mildly: tonnage fell from 240 to 215 million tonnes in 2005 before recovering steadily to 250 million tonnes.\n\nIn the lower half of the chart, France and Italy switched positions. French rail freight dropped sharply from 135 million tonnes in 2000 to a low of 85 in 2015, recovering only marginally to 90 in 2020. Meanwhile, Italy rose modestly overall from 85 to 98 million tonnes, edging ahead of France by 2020.",
+    "explanationVi": "Bài viết thể hiện rõ tư duy chọn lọc ở Band 7.5: không kể lể từng năm của cả 4 nước mà phân cặp theo quy mô cao và thấp. Câu chuyển ý sang đoạn cuối ('In the lower half of the chart, France and Italy switched positions') vừa tự nhiên vừa làm nổi bật ngay điểm hoán đổi thứ hạng. Ngôn ngữ miêu tả biến động chính xác ('dipped briefly', 'fluctuated mildly', 'edging ahead of').",
+    "usefulExpressions": [
+      "followed at a distance by",
+      "experience an overall decline",
+      "fluctuated mildly before recovering steadily",
+      "edging ahead of"
+    ]
+  },
+  {
+    "id": "wt1-013",
+    "title": "Biểu đồ đường về lượng khách du lịch quốc tế đến bốn quốc gia Đông Nam Á",
+    "skill": "writing_task_1",
+    "topic": "tourism-arrivals",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả điểm vượt mặt (overtaking) giữa các đường giao nhau trên biểu đồ",
+      "So sánh tốc độ tăng trưởng nhanh và sự chững lại của các điểm đến du lịch",
+      "Sử dụng số liệu thập phân chính xác (ví dụ 39.8 million, 3.5 million)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Biểu đồ ghi nhận số liệu từ 2005 đến 2019 (trước giai đoạn 2020), toàn bộ nằm trong quá khứ nên dùng thì quá khứ đơn.",
+    "promptEn": "The graph below gives information about international tourist arrivals in four Southeast Asian countries between 2005 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "International Tourist Arrivals in Four Southeast Asian Countries (2005 to 2019)",
+      "xLabel": "Year",
+      "yLabel": "Millions of visitors",
+      "unit": "million",
+      "xCategories": ["2005", "2009", "2013", "2017", "2019"],
+      "series": [
+        {
+          "name": "Thailand",
+          "values": [11.5, 14.1, 26.5, 35.6, 39.8]
+        },
+        {
+          "name": "Malaysia",
+          "values": [16.4, 23.6, 25.7, 25.9, 26.1]
+        },
+        {
+          "name": "Indonesia",
+          "values": [5.0, 6.3, 8.8, 14.0, 16.1]
+        },
+        {
+          "name": "Vietnam",
+          "values": [3.5, 3.8, 7.6, 12.9, 18.0]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Lượng khách quốc tế đến cả bốn quốc gia đều tăng đáng kể trong giai đoạn 2005 đến 2019.",
+      "Malaysia dẫn đầu vào năm 2005 và 2009 nhưng tăng trưởng gần như đi ngang từ 2013, nhường ngôi đầu cho Thái Lan.",
+      "Việt Nam xuất phát thấp nhất nhưng tăng trưởng bứt phá sau năm 2009, vượt qua Indonesia vào năm 2019."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ đường thể hiện số lượt khách du lịch quốc tế (tính bằng triệu lượt) đến Thái Lan, Malaysia, Indonesia và Việt Nam từ 2005 đến 2019.",
+      "overview": "Nhấn mạnh xu hướng tăng chung ở cả bốn nước và hai lần đổi ngôi quan trọng: Thái Lan vượt Malaysia để đứng đầu từ 2013, còn Việt Nam từ vị trí cuối bảng vượt qua Indonesia vào năm 2019.",
+      "body1": "Phân tích hai nước dẫn đầu (Thái Lan và Malaysia): Malaysia tăng mạnh từ 16.4 lên 23.6 triệu năm 2009 rồi chững lại quanh 25.7 đến 26.1 triệu; ngược lại Thái Lan tăng vọt từ 11.5 (2005) lên 26.5 (2013) và đạt 39.8 triệu vào năm 2019.",
+      "body2": "Phân tích hai nước còn lại (Việt Nam và Indonesia): năm 2005 Việt Nam đứng cuối với 3.5 triệu so với 5.0 triệu của Indonesia; sau 2009 cả hai đều tăng nhanh, đến 2019 Việt Nam đạt 18.0 triệu, nhỉnh hơn mức 16.1 triệu của Indonesia."
+    },
+    "hints": [
+      "Khi biểu đồ có hai đường cắt nhau, Overview nhất định phải nhắc đến việc đổi thứ hạng (Thái Lan vượt Malaysia, Việt Nam vượt Indonesia).",
+      "Gộp hai nước có quy mô khách lớn (Thái Lan, Malaysia) vào Body 1 và hai nước có quy mô nhỏ hơn (Việt Nam, Indonesia) vào Body 2 giúp bài có tính đối xứng.",
+      "Khi viết số liệu có đuôi .0 như 5.0 hay 18.0, dùng đúng con số từ biểu đồ (5 million hoặc 5.0 million) và giữ nhất quán đơn vị million visitors."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai động từ 'overtook' theo hướng ngược lại hoặc thiếu tân ngữ (ví dụ 'Vietnam was overtook Indonesia'). Phải viết chủ động 'Vietnam overtook Indonesia' hoặc bị động 'Indonesia was overtaken by Vietnam'.",
+      "Lạm dụng cụm 'skyrocketed' cho cả bốn nước; chỉ nên dùng từ tăng mạnh cho Thái Lan hoặc Việt Nam, còn Malaysia sau 2013 phải miêu tả là 'plateaued' hoặc 'barely grew'."
+    ],
+    "modelBand75En": "The line graph tracks the number of international tourist arrivals, in millions, across Thailand, Malaysia, Indonesia, and Vietnam from 2005 to 2019.\n\nOverall, all four destinations attracted substantially more foreign visitors over the fourteen-year span. Although Malaysia held the top spot initially, Thailand surged ahead from 2013 onwards to become the leading destination, while Vietnam climbed from last place to surpass Indonesia by 2019.\n\nIn 2005, Malaysia welcomed 16.4 million tourists, comfortably ahead of Thailand at 11.5 million. Malaysian arrivals rose briskly to 23.6 million in 2009, yet growth virtually stalled thereafter, edging up from 25.7 million in 2013 to just 26.1 million in 2019. Thailand, in contrast, experienced rapid expansion after 2009, overtaking Malaysia with 26.5 million visitors in 2013 before climbing further to 39.8 million in 2019.\n\nMeanwhile, Indonesia and Vietnam began with much smaller totals of 5.0 million and 3.5 million respectively. Both nations saw strong growth after 2009: Indonesian arrivals tripled to 16.1 million by 2019, whereas Vietnam expanded even faster, jumping from 12.9 million in 2017 to 18.0 million in 2019.",
+    "explanationVi": "Bài viết nắm trọn hai điểm giao cắt quan trọng ngay từ Overview và triển khai mạch lạc ở hai đoạn thân bài. Tác giả biết cách làm nổi bật sự tương phản giữa đà tăng chững lại của Malaysia ('virtually stalled thereafter') với bước nhảy vọt của Thái Lan, đồng thời dùng phép so sánh tỷ lệ ('tripled') và mốc năm chuyển hướng (2009) rất hợp lý.",
+    "usefulExpressions": [
+      "held the top spot initially",
+      "surged ahead from ... onwards",
+      "growth virtually stalled thereafter",
+      "climbed from last place to surpass"
+    ]
+  },
+  {
+    "id": "wt1-014",
+    "title": "Biểu đồ đường về tỷ lệ chi tiêu hộ gia đình theo nhóm hàng",
+    "skill": "writing_task_1",
+    "topic": "household-spending",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Diễn đạt chính xác số liệu phần trăm (%) mà không nhầm với số lượng tuyệt đối",
+      "Miêu tả sự đảo chiều vị trí giữa hai hạng mục chi tiêu thiết yếu (nhà ở và thực phẩm)",
+      "Sử dụng từ vựng paraphrase cho 'household expenditure' và 'proportion of spending'"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Dữ liệu trải dài từ 1990 đến 2020 trong quá khứ nên dùng thì quá khứ đơn cho mọi mô tả biến động và so sánh.",
+    "promptEn": "The line graph illustrates the percentage of average weekly household expenditure spent on four major categories in a European country from 1990 to 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Share of Weekly Household Expenditure by Category (1990 to 2020)",
+      "xLabel": "Year",
+      "yLabel": "Percentage of expenditure (%)",
+      "unit": "%",
+      "xCategories": ["1990", "2000", "2010", "2020"],
+      "series": [
+        {
+          "name": "Housing",
+          "values": [22, 26, 31, 35]
+        },
+        {
+          "name": "Food",
+          "values": [30, 25, 20, 17]
+        },
+        {
+          "name": "Transport",
+          "values": [15, 17, 18, 14]
+        },
+        {
+          "name": "Leisure",
+          "values": [11, 14, 16, 19]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Chi phí nhà ở tăng đều và vượt qua thực phẩm từ năm 2000 để trở thành khoản chi lớn nhất của hộ gia đình.",
+      "Thực phẩm là nhóm duy nhất giảm liên tục trong suốt 30 năm, rơi từ vị trí số một (30%) xuống vị trí thứ ba (17%).",
+      "Giải trí tăng ổn định để vượt cả giao thông và thực phẩm vào năm 2020, trong khi giao thông tăng nhẹ đến 2010 rồi giảm vào năm 2020."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn đạt lại đề bài: biểu đồ đường cho thấy tỷ trọng chi tiêu hàng tuần của hộ gia đình ở một nước châu Âu cho bốn nhóm chính (nhà ở, thực phẩm, giao thông, giải trí) giai đoạn 1990 đến 2020.",
+      "overview": "Nêu xu hướng đối lập giữa hai khoản chi thiết yếu: nhà ở và giải trí chiếm tỷ trọng ngày càng lớn, trong khi thực phẩm giảm đều qua từng thập kỷ và đánh mất vị trí đứng đầu về tay nhà ở.",
+      "body1": "Tập trung vào hai khoản chi lớn nhất ban đầu là thực phẩm và nhà ở: năm 1990 thực phẩm dẫn đầu với 30% còn nhà ở là 22%; đến năm 2000 nhà ở (26%) vượt thực phẩm (25%), và tới năm 2020 khoảng cách nới rộng rõ rệt khi nhà ở đạt 35% còn thực phẩm xuống 17%.",
+      "body2": "Tập trung vào giải trí và giao thông: giải trí tăng đều từ mức thấp nhất 11% lên 19% năm 2020, vượt cả giao thông và thực phẩm; ngược lại giao thông nhích từ 15% (1990) lên đỉnh 18% (2010) rồi giảm còn 14% vào năm 2020."
+    },
+    "hints": [
+      "Khi nói về tỷ lệ phần trăm thay đổi, tránh dùng 'increased by 13%' cho sự tăng từ 22% lên 35% nếu không muốn gây hiểu nhầm tăng tương đối; hãy dùng 'rose by 13 percentage points' hoặc 'rose from 22% to 35%'.",
+      "Ở Body 1, đặt nhà ở và thực phẩm cạnh nhau sẽ làm bật ngay sự đổi ngôi giữa hai khoản chi thiết yếu này.",
+      "Chú ý chi tiết nhỏ ở năm 2020: giải trí (19%) không chỉ vượt giao thông (14%) mà còn vượt luôn cả thực phẩm (17%) để đứng thứ hai."
+    ],
+    "vietL1TrapsVi": [
+      "Nhầm giữa '%' (percent) và 'percentage points' (điểm phần trăm): viết 'spending on housing increased by 13%' khi thực tế nó tăng từ 22% lên 35% (tức tăng 13 điểm phần trăm, còn tỷ lệ tăng tương đối là gần 60%).",
+      "Viết sai chủ ngữ kiểu 'Food decreased from 30% to 17%'; chuẩn Academic phải là 'The share of spending allocated to food decreased from 30% to 17%'."
+    ],
+    "modelBand75En": "The line graph shows changes in the proportion of average weekly household spending across four categories, namely housing, food, transport, and leisure, in a European nation between 1990 and 2020.\n\nOverall, housing and leisure took up growing shares of the household budget over the thirty-year period, whereas food expenditure declined steadily. Consequently, housing replaced food as the single largest expense, while leisure overtook both transport and food by 2020.\n\nIn 1990, food accounted for the greatest share of weekly spending at 30%, ahead of housing at 22%. However, these two categories reversed positions by 2000, when housing rose to 26% and food slipped to 25%. This divergence widened considerably over the following two decades: housing climbed to 35% in 2020, whereas the share devoted to food dropped to 17%.\n\nRegarding the remaining categories, leisure spending grew consistently from a low of 11% in 1990 to 19% in 2020, moving into second place overall. By contrast, transport followed an uneven path, rising slightly from 15% to 18% in 2010 before falling back to 14% at the end of the period.",
+    "explanationVi": "Điểm mạnh nổi bật của bài mẫu là kiểm soát chặt chủ ngữ chỉ tỷ trọng ('the share devoted to food', 'housing took up growing shares'), không mắc lỗi nhân hóa vật vô tri hay viết thiếu đơn vị %. Hai cặp số liệu được nhóm hợp lý và nhấn mạnh rõ sự đảo chiều vị trí thứ nhất và thứ hai vào năm 2000 và năm 2020.",
+    "usefulExpressions": [
+      "took up growing shares of the household budget",
+      "reversed positions by",
+      "this divergence widened considerably",
+      "followed an uneven path"
+    ]
+  },
+  {
+    "id": "wt1-015",
+    "title": "Biểu đồ đường về sản lượng điện mặt trời tại ba khu vực",
+    "skill": "writing_task_1",
+    "topic": "solar-output",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Phối hợp linh hoạt thì quá khứ đơn cho số liệu đã qua (2010 đến 2020) và cấu trúc dự báo tương lai (2030, 2035)",
+      "Xử lý chênh lệch thang đo lớn khi một khu vực tăng bùng nổ gấp nhiều lần các khu vực khác",
+      "Tránh lặp từ 'will' bằng các cụm dự báo học thuật (is projected to, is forecast to)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Biểu đồ kết hợp quá khứ (2010, 2015, 2020) và dự báo tương lai (2030, 2035). Dùng thì quá khứ đơn cho giai đoạn 2010 đến 2020, và chuyển sang cấu trúc dự báo như 'is projected to', 'is expected to', 'will likely' cho các mốc 2030 và 2035.",
+    "promptEn": "The line graph below shows solar electricity generation in three regions from 2010 to 2020, with projections until 2035. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Solar Electricity Generation by Region (2010 to 2035)",
+      "xLabel": "Year",
+      "yLabel": "Terawatt-hours (TWh)",
+      "unit": "TWh",
+      "xCategories": ["2010", "2015", "2020", "2030", "2035"],
+      "series": [
+        {
+          "name": "Asia-Pacific",
+          "values": [15, 110, 420, 980, 1450]
+        },
+        {
+          "name": "Europe",
+          "values": [23, 105, 165, 310, 460]
+        },
+        {
+          "name": "North America",
+          "values": [5, 45, 130, 290, 420]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Sản lượng điện mặt trời được dự báo tăng mạnh ở cả ba khu vực từ 2010 đến 2035.",
+      "Châu Á Thái Bình Dương xuất phát sau châu Âu vào năm 2010 nhưng vượt lên từ 2015 và dự kiến chiếm ưu thế vượt trội, đạt 1,450 TWh năm 2035.",
+      "Châu Âu và Bắc Mỹ có tốc độ tăng vừa phải hơn và khá tương đồng nhau trong giai đoạn dự báo 2030 đến 2035."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn đạt lại đề bài: biểu đồ đường trình bày sản lượng điện mặt trời (tính bằng TWh) ở châu Á Thái Bình Dương, châu Âu và Bắc Mỹ từ năm 2010 đến 2020 kèm số liệu dự báo đến năm 2035.",
+      "overview": "Nêu hai ý lớn: cả ba khu vực đều tăng trưởng mạnh trong toàn bộ giai đoạn, trong đó châu Á Thái Bình Dương vươn lên từ vị trí thứ hai năm 2010 để bỏ xa châu Âu và Bắc Mỹ vào năm 2035.",
+      "body1": "Mô tả giai đoạn lịch sử 2010 đến 2020: năm 2010 châu Âu dẫn đầu khiêm tốn (23 TWh) so với châu Á Thái Bình Dương (15 TWh) và Bắc Mỹ (5 TWh); đến 2015 châu Á Thái Bình Dương vượt lên (110 TWh) rồi tăng vọt lên 420 TWh năm 2020, hơn gấp đôi châu Âu (165 TWh) và Bắc Mỹ (130 TWh).",
+      "body2": "Mô tả giai đoạn dự báo 2030 đến 2035: châu Á Thái Bình Dương dự kiến đạt 980 TWh năm 2030 và 1,450 TWh năm 2035, cao hơn tổng sản lượng của hai khu vực kia; châu Âu và Bắc Mỹ cũng tăng gần gấp ba từ 2020 lên lần lượt 460 TWh và 420 TWh vào năm 2035."
+    },
+    "hints": [
+      "Cách chia Body 1 cho quá khứ (2010-2020) và Body 2 cho tương lai (2030-2035) giúp người học dễ kiểm soát thì động từ và không bị lẫn lộn thì.",
+      "Trong Overview, dùng cặp cấu trúc 'expanded ... and are projected to continue rising' để bao quát cả quá khứ lẫn tương lai.",
+      "Nhớ đối chiếu mức chênh lệch vào năm 2035: 1,450 TWh của châu Á Thái Bình Dương cao hơn cả 460 + 420 TWh cộng lại."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng thì quá khứ đơn cho số liệu năm 2030 và 2035 (ví dụ 'reached 1,450 TWh in 2035') hoặc dùng 'will' đơn điệu lặp đi lặp lại trong cả đoạn.",
+      "Bỏ quên mốc năm 2010 khi châu Âu mới là khu vực đứng đầu (23 TWh so với 15 TWh), làm mất chi tiết đổi ngôi quan trọng."
+    ],
+    "modelBand75En": "The line graph compares solar power output in terawatt-hours across Asia-Pacific, Europe, and North America from 2010 to 2020, along with forecasts up to 2035.\n\nOverall, solar electricity generation expanded rapidly in all three regions and is projected to climb even more steeply through 2035. Although Europe led slightly in 2010, Asia-Pacific soon moved into first place and is expected to dominate global output by the end of the period.\n\nBetween 2010 and 2020, output grew from a modest base. In 2010, Europe generated 23 TWh, ahead of Asia-Pacific at 15 TWh and North America at just 5 TWh. By 2015, Asia-Pacific had overtaken Europe, reaching 110 TWh compared with Europe's 105 TWh, before surging to 420 TWh in 2020, more than double Europe's 165 TWh and over triple North America's 130 TWh.\n\nLooking ahead, Asia-Pacific is forecast to reach 980 TWh in 2030 and 1450 TWh in 2035, exceeding the combined output of the other two regions. Meanwhile, Europe and North America are projected to follow parallel upward paths, reaching 460 TWh and 420 TWh respectively by 2035.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ tách bạch rõ hai khung thời gian: Body 1 dùng quá khứ đơn và quá khứ hoàn thành ('had overtaken'), còn Body 2 dùng chuỗi động từ dự báo học thuật đa dạng ('is forecast to', 'are projected to', 'is expected to'). Tác giả cũng lồng phép so sánh tỷ lệ ('more than double', 'exceeding the combined output') giúp số liệu có sức nặng phân tích.",
+    "usefulExpressions": [
+      "from a modest base",
+      "is projected to climb even more steeply",
+      "is forecast to reach",
+      "follow parallel upward paths"
+    ]
+  },
+  {
+    "id": "wt1-016",
+    "title": "Biểu đồ đường về tỷ lệ nhân viên làm việc từ xa theo ngành",
+    "skill": "writing_task_1",
+    "topic": "remote-work",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Miêu tả biến động đỉnh nhọn đột biến (spike/peak) rồi giảm dần trở lại nhưng vẫn cao hơn nền cũ",
+      "Nhóm các ngành có biên độ thay đổi tương đồng để tránh liệt kê từng năm cho 4 đường",
+      "Sử dụng chính xác giới từ đi kèm mốc đỉnh (peaked at) và mức tăng giảm"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Biểu đồ kéo dài từ 2014 đến 2024, tất cả mốc thời gian đều đã kết thúc nên dùng thì quá khứ đơn cho toàn bài.",
+    "promptEn": "The line graph shows the percentage of employees working remotely at least three days per week in four industries between 2014 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Employees Working Remotely 3+ Days a Week by Industry (2014 to 2024)",
+      "xLabel": "Year",
+      "yLabel": "Share of employees (%)",
+      "unit": "%",
+      "xCategories": ["2014", "2016", "2018", "2020", "2022", "2024"],
+      "series": [
+        {
+          "name": "IT and Software",
+          "values": [18, 22, 27, 68, 62, 58]
+        },
+        {
+          "name": "Finance",
+          "values": [8, 10, 13, 52, 44, 38]
+        },
+        {
+          "name": "Education",
+          "values": [4, 5, 6, 48, 21, 14]
+        },
+        {
+          "name": "Manufacturing",
+          "values": [2, 2, 3, 12, 8, 6]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tất cả bốn ngành đều tăng chậm trước năm 2018, đạt đỉnh đột biến vào năm 2020 rồi giảm dần đến năm 2024 nhưng vẫn cao hơn mức trước 2020.",
+      "Công nghệ thông tin và Phần mềm luôn dẫn đầu với tỷ lệ cao nhất, giữ mức 58% vào năm 2024.",
+      "Giáo dục tăng vọt lên 48% năm 2020 nhưng giảm nhanh nhất sau đó xuống còn 14%, còn sản xuất luôn ở mức thấp nhất."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ đường minh họa tỷ lệ người lao động làm việc từ xa ít nhất ba ngày mỗi tuần ở bốn ngành nghề (công nghệ thông tin, tài chính, giáo dục, sản xuất) giai đoạn 2014 đến 2024.",
+      "overview": "Nêu hai đặc điểm bao quát: mọi ngành đều ghi nhận cú tăng vọt vào năm 2020 trước khi giảm bớt về năm 2024, nhưng vẫn giữ mức cao hơn giai đoạn 2014 đến 2018; công nghệ thông tin luôn đứng đầu còn sản xuất luôn thấp nhất.",
+      "body1": "Tập trung vào hai ngành dẫn đầu và giữ tỷ lệ cao sau đỉnh (CNTT và Tài chính): từ 2014 đến 2018 cả hai tăng nhẹ (CNTT từ 18% lên 27%, Tài chính từ 8% lên 13%); năm 2020 CNTT đạt đỉnh 68% và Tài chính đạt 52%, rồi lùi nhẹ về 58% và 38% vào năm 2024.",
+      "body2": "Tập trung vào hai ngành còn lại (Giáo dục và Sản xuất): Giáo dục tăng rất thấp từ 4% lên 6% trước 2018, bùng nổ lên 48% năm 2020 rồi sụt mạnh xuống 21% (2022) và 14% (2024); sản xuất nhích từ 2% lên đỉnh khiêm tốn 12% năm 2020 và trở về 6% năm 2024."
+    },
+    "hints": [
+      "Đừng lặp lại cấu trúc liệt kê từng mốc năm 2014, 2016, 2018 cho từng ngành; hãy tóm tắt giai đoạn tiền 2020 thành một xu hướng tăng nhẹ ngắn gọn.",
+      "Nhấn mạnh sự đối lập sau năm 2020: trong khi CNTT và Tài chính giữ lại phần lớn mức tăng, Giáo dục lại giảm rất sâu từ 48% xuống 14%.",
+      "Chú ý dùng đúng 'peaked at 68%' chứ không viết 'peaked to 68%'."
+    ],
+    "vietL1TrapsVi": [
+      "Viết 'peaked to 68%' hoặc 'reached to a peak of 68%'; giới từ đúng là 'peaked at 68%' và 'reached a peak of 68%'.",
+      "Tự suy diễn thêm nguyên nhân ngoài biểu đồ như 'because of the COVID-19 pandemic'; trong IELTS Task 1 tuyệt đối không đưa giải thích nguyên nhân nếu đề không cung cấp."
+    ],
+    "modelBand75En": "The line graph illustrates the proportion of staff working remotely for at least three days a week across four sectors between 2014 and 2024.\n\nOverall, remote work rose gradually up to 2018, spiked sharply in 2020 across every sector, and then tapered off through 2024 while remaining above pre-2020 levels. IT and Software consistently led in remote adoption, whereas manufacturing stayed lowest throughout.\n\nFrom 2014 to 2018, remote work expanded modestly in the two leading sectors, rising from 18% to 27% in IT and Software and from 8% to 13% in finance. In 2020, both figures surged to peaks of 68% and 52% respectively. Subsequent declines were relatively limited, leaving 58% of IT staff and 38% of finance workers still working remotely in 2024.\n\nEducation and manufacturing experienced far sharper reversals or remained marginal. Education climbed minimally from 4% in 2014 to 6% in 2018 before jumping eightfold to 48% in 2020; however, it fell back steeply to 21% in 2022 and 14% in 2024. Manufacturing never exceeded 3% prior to 2020, peaked modestly at 12%, and returned to 6% by 2024.",
+    "explanationVi": "Bài đạt Band 7.5 vì biết nén giai đoạn bình lặng 2014-2018 để dành dung lượng cho cú nhảy năm 2020 và độ phân hóa giai đoạn 2020-2024. Đặc biệt, bài không sa vào suy đoán ngoài biểu đồ (không tự nhắc dịch bệnh) mà giữ hoàn toàn tính khách quan của IELTS Task 1. Từ vựng đa dạng, chính xác ('spiked sharply', 'tapered off', 'jumping eightfold').",
+    "usefulExpressions": [
+      "spiked sharply ... and then tapered off",
+      "while remaining above pre-2020 levels",
+      "subsequent declines were relatively limited",
+      "jumping eightfold to"
+    ]
+  },
+  {
+    "id": "wt1-017",
+    "title": "Biểu đồ đường về doanh thu sách điện tử và sách in",
+    "skill": "writing_task_1",
+    "topic": "e-book-sales",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Xử lý biểu đồ có đường tăng nhanh rồi chững/giảm xen kẽ với đường hình chữ U (giảm nhẹ rồi phục hồi)",
+      "Không tách lẻ từng điểm dữ liệu mà nhận diện điểm ngoặt (turning point) của xu hướng",
+      "Dùng chính xác danh từ và tính từ mô tả xu hướng đảo chiều (dip, rebound, plateau)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Chuỗi năm từ 2008 đến 2022 nằm hoàn toàn trong quá khứ nên dùng thì quá khứ đơn xuyên suốt bài báo cáo.",
+    "promptEn": "The line graph below compares book market revenue by format in the United States from 2008 to 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "US Book Market Revenue by Format (2008 to 2022)",
+      "xLabel": "Year",
+      "yLabel": "Billion USD",
+      "unit": "billion USD",
+      "xCategories": ["2008", "2011", "2014", "2017", "2020", "2022"],
+      "series": [
+        {
+          "name": "Print paperbacks",
+          "values": [12.4, 11.2, 10.6, 11.0, 12.1, 12.8]
+        },
+        {
+          "name": "Hardcover books",
+          "values": [8.2, 7.6, 7.3, 7.5, 8.4, 8.9]
+        },
+        {
+          "name": "E-books",
+          "values": [0.9, 3.8, 5.4, 4.9, 5.6, 5.1]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Sách bìa mềm (print paperbacks) luôn tạo doanh thu cao nhất và kết thúc năm 2022 cao hơn mức khởi điểm 2008 dù từng giảm nhẹ đến 2014.",
+      "Sách bìa cứng (hardcover) đi theo quỹ đạo chữ U gần giống sách bìa mềm ở mức thấp hơn.",
+      "Sách điện tử tăng bùng nổ từ 0.9 lên 5.4 tỷ USD trong giai đoạn 2008 đến 2014, nhưng sau đó dao động quanh 4.9 đến 5.6 tỷ USD và vẫn đứng cuối bảng."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ đường so sánh doanh thu thị trường sách tại Hoa Kỳ (đơn vị tỷ đô la Mỹ) phân theo ba định dạng gồm sách bìa mềm, sách bìa cứng và sách điện tử từ năm 2008 đến 2022.",
+      "overview": "Nêu hai điểm cốt lõi: hai định dạng sách in truyền thống vẫn giữ vững hai vị trí dẫn đầu và phục hồi vượt mức năm 2008 sau nhịp giảm giữa kỳ; trong khi sách điện tử tăng mạnh nhất về tốc độ ở giai đoạn đầu nhưng chững lại sau năm 2014 và luôn đứng thứ ba.",
+      "body1": "Gộp hai định dạng sách in (bìa mềm và bìa cứng) vì quỹ đạo giống hệt nhau: từ 2008 đến 2014, sách bìa mềm giảm từ 12.4 xuống 10.6 tỷ USD còn sách bìa cứng từ 8.2 xuống 7.3 tỷ USD; sau 2014 cả hai hồi phục đều và kết thúc ở mức cao hơn ban đầu (12.8 và 8.9 tỷ USD vào năm 2022).",
+      "body2": "Tập trung vào sách điện tử và đối chiếu khoảng cách: khởi đầu rất thấp ở 0.9 tỷ USD năm 2008, tăng gấp sáu lần lên 5.4 tỷ USD năm 2014, rồi dao động nhẹ giữa 4.9 (2017), 5.6 (2020) và 5.1 tỷ USD (2022), vẫn thấp hơn đáng kể so với sách bìa cứng."
+    },
+    "hints": [
+      "Chú ý tính đồng pha của sách bìa mềm và sách bìa cứng: cả hai cùng tạo đáy năm 2014 rồi cùng phục hồi, nên gộp vào một đoạn để dùng cấu trúc 'mirrored each other'.",
+      "Trong Overview, đừng để rơi vào bẫy nghĩ sách in đi xuống mãi; thực tế cả hai dòng sách in đều có doanh thu năm 2022 cao hơn năm 2008.",
+      "Nhấn mạnh điểm ngoặt năm 2014: đây vừa là đáy của sách in, vừa là thời điểm sách điện tử hết đà tăng nhanh."
+    ],
+    "vietL1TrapsVi": [
+      "Viết sai đơn vị tiền tệ kiểu '12.4 billion dollars USD' (bị lặp chữ dollars và USD); chỉ cần viết '$12.4 billion' hoặc '12.4 billion USD'.",
+      "Đọc nhầm xu hướng sách điện tử là tăng liên tục suốt kỳ, bỏ qua giai đoạn chững lại và dao động nhẹ từ 2014 đến 2022."
+    ],
+    "modelBand75En": "The line graph compares US book sales revenue, measured in billions of dollars, across print paperbacks, hardcover books, and e-books between 2008 and 2022.\n\nOverall, print paperbacks remained the largest revenue source throughout, followed by hardcover editions, while e-books consistently ranked third despite experiencing the sharpest early expansion. Notably, both print formats dipped until 2014 before recovering above their 2008 levels, whereas e-book growth flattened after 2014.\n\nPrint paperbacks and hardcovers mirrored each other closely. Paperback revenue slipped from $12.4 billion in 2008 to a trough of $10.6 billion in 2014, while hardcover sales fell from $8.2 billion to $7.3 billion over the same span. Thereafter, both segments rebounded steadily, reaching $12.8 billion and $8.9 billion respectively by 2022.\n\nBy contrast, e-books started at just $0.9 billion in 2008 before surging sixfold to $5.4 billion in 2014. From that point on, revenue fluctuated within a narrow band, dipping to $4.9 billion in 2017, peaking at $5.6 billion in 2020, and easing back to $5.1 billion in 2022.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ nhận diện chính xác điểm ngoặt chung năm 2014 cho cả ba đường: hai đường sách in tạo đáy rồi phục hồi, còn sách điện tử chấm dứt đà tăng nóng để dao động trong biên độ hẹp ('fluctuated within a narrow band'). Cách viết đơn vị tiền tệ '$12.4 billion' chuẩn xác và gọn gàng.",
+    "usefulExpressions": [
+      "mirrored each other closely",
+      "to a trough of",
+      "surging sixfold to",
+      "fluctuated within a narrow band"
+    ]
+  },
+  {
+    "id": "wt1-018",
+    "title": "Biểu đồ đường về tỷ lệ lao động từ 65 tuổi trở lên tại bốn nước",
+    "skill": "writing_task_1",
+    "topic": "elderly-workforce",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả chuỗi dữ liệu vừa có quá khứ vừa có dự báo 2030 bằng phép chuyển thì chuẩn xác",
+      "So sánh sự chênh lệch lớn giữa các quốc gia châu Á và phương Tây, đồng thời chỉ ra ngoại lệ của Nhật Bản năm 2010",
+      "Sử dụng từ vựng nhân khẩu học và thị trường lao động (labor force participation, demographic group)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "line",
+    "timeTenseNoteVi": "Giai đoạn 2000 đến 2020 đã qua nên dùng thì quá khứ đơn; mốc 2030 là dự báo tương lai nên dùng 'is projected to', 'is anticipated to' hoặc 'expected to'.",
+    "promptEn": "The line graph gives information about the labor force participation rate of people aged 65 and over in four countries from 2000 to 2020, with projections for 2030. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Labor Force Participation Rate Aged 65+ (2000 to 2030)",
+      "xLabel": "Year",
+      "yLabel": "Participation rate (%)",
+      "unit": "%",
+      "xCategories": ["2000", "2010", "2020", "2030"],
+      "series": [
+        {
+          "name": "South Korea",
+          "values": [29.6, 29.4, 35.3, 41.2]
+        },
+        {
+          "name": "Japan",
+          "values": [22.6, 20.1, 25.5, 28.8]
+        },
+        {
+          "name": "United States",
+          "values": [12.9, 17.4, 19.4, 22.5]
+        },
+        {
+          "name": "Germany",
+          "values": [2.8, 4.3, 7.5, 11.0]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tỷ lệ tham gia lực lượng lao động của nhóm từ 65 tuổi trở lên tăng lên ở cả bốn quốc gia và dự kiến tiếp tục tăng đến năm 2030.",
+      "Thứ hạng bốn nước không đổi suốt 30 năm: Hàn Quốc luôn dẫn đầu, tiếp theo là Nhật Bản, Mỹ và thấp nhất là Đức.",
+      "Trong khi Mỹ và Đức tăng liên tục qua từng thập kỷ, Nhật Bản lại giảm nhẹ trong giai đoạn 2000 đến 2010 trước khi tăng trở lại."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn đạt lại đề bài: biểu đồ đường so sánh tỷ lệ tham gia lực lượng lao động của người từ 65 tuổi trở lên tại Hàn Quốc, Nhật Bản, Hoa Kỳ và Đức từ năm 2000 đến 2020 cùng dự báo cho năm 2030.",
+      "overview": "Nêu hai ý bao quát: tỷ lệ làm việc của người cao tuổi nhìn chung tăng và dự kiến tiếp tục tăng ở cả bốn nước, đồng thời thứ hạng giữ nguyên tuyệt đối với Hàn Quốc cao nhất và Đức thấp nhất.",
+      "body1": "Mô tả hai nước châu Á dẫn đầu: Hàn Quốc giữ ổn định gần 30% trong thập kỷ đầu (29.6% năm 2000, 29.4% năm 2010), sau đó tăng lên 35.3% năm 2020 và dự kiến đạt 41.2% năm 2030; Nhật Bản giảm nhẹ từ 22.6% xuống 20.1% năm 2010 trước khi hồi phục lên 25.5% (2020) và dự báo 28.8% (2030).",
+      "body2": "Mô tả hai nước phương Tây (Mỹ và Đức) với xu hướng tăng một chiều: Mỹ tăng đều từ 12.9% lên 19.4% năm 2020 và dự báo chạm 22.5% năm 2030; Đức dù xuất phát cực thấp ở 2.8% năm 2000 vẫn tăng lên 7.5% năm 2020 và được kỳ vọng gần gấp bốn lần mức khởi điểm lên 11.0% vào năm 2030."
+    },
+    "hints": [
+      "Khi bốn đường giữ nguyên thứ hạng từ đầu đến cuối, hãy nói rõ điều này ngay ở Overview để tạo khung so sánh rõ ràng.",
+      "Tách châu Á (Hàn Quốc, Nhật Bản) và phương Tây (Mỹ, Đức) thành 2 đoạn thân bài là cách nhóm cực kỳ tự nhiên, vì hai cặp này cũng tương ứng với nhóm tỷ lệ cao và nhóm tỷ lệ thấp.",
+      "Đừng bỏ qua nhịp giảm nhẹ năm 2010 của Nhật Bản (22.6% xuống 20.1%), vì đó là chi tiết phân biệt Nhật với đà tăng liên tục của Mỹ và Đức."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng cụm 'old people' hoặc 'the old' lặp lại nhiều lần trong bài học thuật; nên thay bằng 'older adults', 'seniors', 'workers aged 65 and over' hoặc 'this age group'.",
+      "Quên đổi thì sang dự báo cho số liệu năm 2030, viết 'Germany increased to 11.0% in 2030' thay vì 'is projected to reach 11.0% by 2030'."
+    ],
+    "modelBand75En": "The line graph depicts the labor force participation rate among adults aged 65 and over in South Korea, Japan, the United States, and Germany from 2000 to 2020, together with projections for 2030.\n\nOverall, older workforce participation increased across all four countries and is forecast to rise further by 2030. Throughout the thirty-year timeframe, the ranking remained unchanged, with South Korea consistently recording the highest rates and Germany the lowest.\n\nThe two East Asian nations maintained significantly higher participation than their Western counterparts. South Korea held steady just under 30% between 2000 (29.6%) and 2010 (29.4%), before climbing to 35.3% in 2020 and a projected 41.2% in 2030. Japan, by contrast, experienced a slight dip from 22.6% in 2000 to 20.1% in 2010, after which it rebounded to 25.5% in 2020 and is expected to reach 28.8%.\n\nBoth the United States and Germany followed uninterrupted upward trajectories. US participation rose from 12.9% in 2000 to 19.4% in 2020 and is anticipated to reach 22.5% by 2030. Starting from a mere 2.8%, Germany rose to 7.5% in 2020 and is projected to nearly quadruple its initial rate to 11.0% in 2030.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ kiểm soát tốt cả cấu trúc so sánh phân nhóm địa lý lẫn sự chuyển thì quá khứ sang dự báo năm 2030. Diễn đạt số liệu có chèn ngoặc đơn gọn gàng ('between 2000 (29.6%) and 2010 (29.4%)'), chỉ ra được cú sụt nhẹ của Nhật Bản năm 2010 và tính toán được tỷ lệ tăng gần gấp bốn của Đức ('nearly quadruple its initial rate').",
+    "usefulExpressions": [
+      "the ranking remained unchanged",
+      "maintained significantly higher participation than their Western counterparts",
+      "followed uninterrupted upward trajectories",
+      "is projected to nearly quadruple its initial rate"
+    ]
+  },
+  {
+    "id": "wt1-019",
+    "title": "Biểu đồ cột về tỷ lệ sinh viên tốt nghiệp đại học theo giới tính",
+    "skill": "writing_task_1",
+    "topic": "tertiary-graduates",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Phân tích biểu đồ cột tĩnh (chỉ có một mốc năm 2021) nên tập trung vào so sánh giữa các nhóm thay vì xu hướng tăng giảm",
+      "So sánh đồng thời hai chiều: giữa nam và nữ trong từng nước, và giữa năm quốc gia với nhau",
+      "Tránh tuyệt đối các động từ chỉ xu hướng thời gian (increase, decrease) cho biểu đồ một mốc năm"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Biểu đồ chỉ phản ánh số liệu của một năm duy nhất trong quá khứ (2021) nên dùng thì quá khứ đơn (hoặc hiện tại đơn nếu trình bày như dữ liệu khảo sát tổng quát, nhưng quá khứ đơn theo năm 2021 là an toàn và nhất quán nhất trong IELTS). Tuyệt đối không dùng động từ chỉ sự tăng giảm theo thời gian.",
+    "promptEn": "The bar chart below compares the percentages of men and women aged 25 to 34 who held a tertiary qualification across five countries in 2021. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Adults Aged 25 to 34 with a Tertiary Qualification by Gender (2021)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Country",
+      "yLabel": "Percentage (%)",
+      "unit": "%",
+      "categories": ["South Korea", "Canada", "United Kingdom", "Australia", "Germany"],
+      "series": [
+        {
+          "name": "Men",
+          "values": [64, 58, 52, 48, 34]
+        },
+        {
+          "name": "Women",
+          "values": [75, 74, 62, 61, 38]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Ở cả năm quốc gia năm 2021, tỷ lệ phụ nữ trẻ có bằng đại học hoặc cao đẳng đều cao hơn nam giới.",
+      "Hàn Quốc đứng đầu ở cả hai giới, trong khi Đức có tỷ lệ thấp nhất và cũng là nước có khoảng cách giới hẹp nhất.",
+      "Canada ghi nhận chênh lệch giới tính lớn nhất với nữ giới cao hơn nam giới tới 16 điểm phần trăm."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột so sánh tỷ lệ nam giới và nữ giới trong độ tuổi 25 đến 34 có trình độ giáo dục bậc cao (cao đẳng, đại học trở lên) tại năm quốc gia vào năm 2021.",
+      "overview": "Nêu hai nhận xét khái quát không kèm số: phụ nữ vượt nam giới về tỷ lệ có bằng cấp bậc cao tại cả năm nước, và Hàn Quốc dẫn đầu ở cả hai giới trong khi Đức đứng cuối với mức chênh lệch giới nhỏ nhất.",
+      "body1": "Trình bày hai nước dẫn đầu (Hàn Quốc và Canada) cùng mức chênh lệch giới lớn nhất: ở Hàn Quốc, 75% phụ nữ và 64% nam giới có bằng bậc cao; ở Canada, tỷ lệ nữ gần tương đương (74%) nhưng tỷ lệ nam chỉ đạt 58%, tạo khoảng cách rộng nhất là 16 điểm phần trăm.",
+      "body2": "Trình bày ba nước còn lại (Anh, Úc và Đức): Anh và Úc có mức khá sát nhau (nữ 62% và 61%, nam 52% và 48%); Đức thấp hơn hẳn với chỉ 38% ở nữ và 34% ở nam, khoảng cách hẹp nhất chỉ 4 điểm phần trăm."
+    },
+    "hints": [
+      "Với biểu đồ tĩnh không có chuỗi thời gian, hãy dùng cặp so sánh: cao hơn/thấp hơn ('higher than', 'outnumbered', 'trailed behind') và tính khoảng cách điểm phần trăm giữa hai cột.",
+      "Gộp Hàn Quốc và Canada vào Body 1 vì cả hai đều có tỷ lệ nữ trên 70%, rồi gộp Anh, Úc và Đức vào Body 2.",
+      "Nhớ kiểm tra lại câu văn để chắc chắn không viết nhầm 'women increased to 75%' vì đây là số liệu tĩnh của năm 2021."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng động từ biến động thời gian cho biểu đồ tĩnh, ví dụ viết 'the rate of women rose to 75% in South Korea' thay vì 'stood at 75%' hoặc 'reached' sai ngữ cảnh.",
+      "Nhầm cụm 'percentage points' với '%' khi nói về hiệu số giữa 74% và 58% của Canada (phải nói là chênh lệch 16 percentage points, không phải 16%)."
+    ],
+    "modelBand75En": "The bar chart compares the proportions of young adults aged 25 to 34 holding a tertiary qualification by gender across five nations in 2021.\n\nOverall, women outpaced men in tertiary attainment in every country surveyed. South Korea recorded the highest figures for both genders, whereas Germany had the lowest overall rates as well as the narrowest gender gap.\n\nAt the top of the chart, South Korea and Canada showed similar outcomes among women, at 75% and 74% respectively. However, male attainment differed more noticeably: 64% of South Korean men held a tertiary degree compared with 58% in Canada, making Canada's sixteen-percentage-point gender gap the widest among the five nations.\n\nIn the United Kingdom and Australia, women achieved comparable shares of 62% and 61%, while men lagged behind at 52% and 48% respectively. By contrast, tertiary graduation was markedly less common in Germany, where only 38% of women and 34% of men held such qualifications, leaving a gap of just four percentage points.",
+    "explanationVi": "Bài viết xử lý chuẩn mực biểu đồ cột tĩnh: hoàn toàn không dùng từ vựng tăng giảm theo thời gian mà sử dụng phong phú các cấu trúc đối chiếu ngang và dọc ('outpaced', 'lagged behind', 'comparable shares'). Việc chỉ ra được điểm đặc biệt về khoảng cách giới rộng nhất ở Canada (16 điểm phần trăm) và hẹp nhất ở Đức (4 điểm phần trăm) giúp bài nổi bật ở tiêu chí Task Achievement.",
+    "usefulExpressions": [
+      "outpaced men in tertiary attainment",
+      "the narrowest gender gap",
+      "achieved comparable shares of",
+      "markedly less common in"
+    ]
+  },
+  {
+    "id": "wt1-020",
+    "title": "Biểu đồ cột chồng về phương thức xử lý rác thải sinh hoạt tại năm thành phố",
+    "skill": "writing_task_1",
+    "topic": "household-waste",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Đọc và phân tích biểu đồ cột chồng 100% nằm ngang với ba thành phần xử lý rác thải",
+      "Nhóm năm thành phố theo phương thức xử lý chủ đạo (tái chế, đốt rác, chôn lấp) thay vì mô tả từng hàng từ trên xuống dưới",
+      "So sánh cấu trúc tỷ trọng nội bộ của từng thành phố bằng phân số/tỷ lệ ước lượng (over half, roughly two-thirds)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "bar",
+    "timeTenseNoteVi": "Số liệu được ghi nhận trong năm 2022 (một mốc thời gian trong quá khứ) nên sử dụng thì quá khứ đơn và ngôn ngữ mô tả tỷ trọng (accounted for, went to, relied on), không dùng động từ tăng giảm theo thời gian.",
+    "promptEn": "The stacked bar chart below shows the breakdown of household waste management methods in five cities in 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Household Waste Management Methods by City (2022)",
+      "orientation": "horizontal",
+      "stacked": true,
+      "xLabel": "Share of waste (%)",
+      "yLabel": "City",
+      "unit": "%",
+      "categories": ["Copenhagen", "Tokyo", "Toronto", "Bangkok", "Cairo"],
+      "series": [
+        {
+          "name": "Recycled",
+          "values": [52, 24, 36, 19, 12]
+        },
+        {
+          "name": "Incinerated",
+          "values": [43, 68, 12, 16, 4]
+        },
+        {
+          "name": "Landfilled",
+          "values": [5, 8, 52, 65, 84]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Ba thành phố Toronto, Bangkok và Cairo phụ thuộc chủ yếu vào chôn lấp (từ hơn một nửa đến hơn 80% lượng rác).",
+      "Ngược lại, Copenhagen và Tokyo gần như loại bỏ chôn lấp (chỉ 5% và 8%), nhưng Copenhagen ưu tiên tái chế còn Tokyo chủ yếu đốt rác.",
+      "Cairo có tỷ lệ chôn lấp cao nhất (84%) và tỷ lệ tái chế lẫn đốt rác đều thấp nhất trong năm thành phố."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng thể hiện cơ cấu tỷ lệ (%) các phương thức xử lý rác thải sinh hoạt gồm tái chế, đốt và chôn lấp tại năm thành phố vào năm 2022.",
+      "overview": "Phân chia năm thành phố thành hai nhóm rõ rệt: Toronto, Bangkok và Cairo chủ yếu dựa vào bãi chôn lấp, trong khi Copenhagen và Tokyo xử lý gần như toàn bộ rác bằng tái chế và đốt rác.",
+      "body1": "Phân tích hai thành phố ít chôn lấp là Copenhagen và Tokyo: Copenhagen đứng đầu về tái chế với 52% và đốt 43%, chỉ chôn lấp 5%; ngược lại Tokyo đốt tới 68% rác thải, tái chế 24% và chôn lấp 8%.",
+      "body2": "Phân tích ba thành phố thiên về chôn lấp (Toronto, Bangkok, Cairo): mức chôn lấp tăng dần từ 52% ở Toronto lên 65% ở Bangkok và cao nhất là 84% ở Cairo; Toronto vẫn tái chế được 36% (đốt 12%), trong khi ở Bangkok và Cairo tỷ lệ tái chế chỉ còn 19% và 12%, còn đốt rác rất ít (16% và 4%)."
+    },
+    "hints": [
+      "Với cột chồng 100%, đừng đọc máy móc từ trên xuống dưới từng thành phố một; hãy nhóm theo đặc điểm chung (nhóm chôn lấp nhiều vs nhóm chôn lấp ít).",
+      "Mỗi thành phố tổng bằng 100%, nên có thể biến đổi linh hoạt giữa việc nêu đủ ba số hoặc nêu hai số chính rồi nhấn mạnh phần còn lại rất nhỏ (ví dụ 'only 5% went to landfill').",
+      "Sử dụng các cụm diễn đạt ước lượng như 'just over half' (52%), 'roughly two-thirds' (65% hay 68%) xen kẽ với số % chính xác."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai động từ 'landfilled' hay 'recycled' khi viết thiếu thể bị động: viết 'Copenhagen recycled 52% of waste' thì đúng, nhưng viết '52% of waste recycled' là sai; phải viết '52% of waste was recycled'.",
+      "Miêu tả tuần tự từng thành phố từ Copenhagen đến Cairo mà không gom nhóm, làm bài đọc giống một bảng kê số liệu rời rạc và thiếu tính so sánh."
+    ],
+    "modelBand75En": "The stacked bar chart illustrates the proportion of household waste disposed of via recycling, incineration, and landfill across five cities in 2022.\n\nOverall, waste management strategies fell into two contrasting patterns. While Toronto, Bangkok, and Cairo relied predominantly on landfill, Copenhagen and Tokyo diverted over 90% of their waste away from landfill through recycling and incineration.\n\nCopenhagen and Tokyo stood out for minimal landfill usage, at just 5% and 8% respectively, though their primary methods differed. Copenhagen achieved the highest recycling rate at 52%, with incineration handling a further 43%. Conversely, Tokyo burned just over two-thirds of its household waste (68%) and recycled 24%.\n\nBy contrast, landfill accounted for the majority of waste in the remaining three cities. In Toronto, 52% of refuse was landfilled, though recycling still represented a sizable 36% and incineration 12%. Landfill dependence was even greater in Bangkok at 65% and peaked in Cairo at 84%, leaving only 19% and 12% recycled in those cities respectively, alongside negligible incineration rates of 16% and 4%.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ biết gom nhóm đối lập ngay từ Overview: nhóm ít chôn lấp (diverted over 90% away from landfill) đối lập với nhóm phụ thuộc chôn lấp. Trong thân bài, các động từ chủ động và bị động ('burned', 'was landfilled', 'diverted') được dùng chính xác, kết hợp số liệu chính xác của toàn bộ các hạng mục chính cùng cụm diễn đạt tỷ lệ tự nhiên ('just over two-thirds').",
+    "usefulExpressions": [
+      "fell into two contrasting patterns",
+      "diverted over 90% of their waste away from",
+      "landfill dependence was even greater in",
+      "represented a sizable ... alongside negligible"
+    ]
+  }
+]

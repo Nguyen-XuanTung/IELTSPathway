@@ -1,0 +1,782 @@
+[
+  {
+    "id": "wt1-071",
+    "title": "Biểu đồ kết hợp về nguồn cung và nhu cầu nước tại Silverton",
+    "skill": "writing_task_1",
+    "topic": "water-supply-demand",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả hai biểu đồ có đơn vị khác nhau (triệu lít/ngày và phần trăm) trong cùng một bài Task 1",
+      "So sánh xu hướng trái ngược giữa hai nhóm tiêu thụ nước và liên kết với tỷ lệ tái chế nước"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn cho giai đoạn 2005 đến 2025 vì các mốc năm này được trình bày như số liệu đã ghi nhận xong. Khi so sánh hai thời điểm, ưu tiên động từ quá khứ đơn (rose, declined, peaked) và tránh nhảy sang thì hiện tại đơn.",
+    "promptEn": "The bar chart below shows average daily water demand by sector in the city of Silverton between 2005 and 2025, while the line graph illustrates the share of demand met by recycled water and the peak-season supply deficit over the same period. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Silverton Water Demand and Supply Indicators (2005 to 2025)",
+      "primary": {
+        "kind": "bar",
+        "title": "Average Daily Water Demand by Sector",
+        "orientation": "vertical",
+        "stacked": false,
+        "xLabel": "Year",
+        "yLabel": "Daily demand",
+        "unit": "million litres/day",
+        "categories": ["2005", "2010", "2015", "2020", "2025"],
+        "series": [
+          { "name": "Residential", "values": [120, 138, 155, 172, 185] },
+          { "name": "Industrial & Agricultural", "values": [180, 175, 160, 148, 140] }
+        ]
+      },
+      "secondary": {
+        "kind": "line",
+        "title": "Recycled Water Share and Peak-Season Deficit",
+        "xLabel": "Year",
+        "yLabel": "Percentage of total demand",
+        "unit": "%",
+        "xCategories": ["2005", "2010", "2015", "2020", "2025"],
+        "series": [
+          { "name": "Recycled water share", "values": [8, 14, 22, 31, 42] },
+          { "name": "Peak-season supply deficit", "values": [4, 7, 11, 14, 9] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Nhu cầu nước sinh hoạt tăng đều qua cả 5 mốc thời gian, vượt qua nhóm công nghiệp và nông nghiệp từ năm 2020 trở đi.",
+      "Tỷ lệ nước tái chế đáp ứng nhu cầu tăng hơn 5 lần trong 20 năm, giúp mức thiếu hụt nước mùa cao điểm giảm sau đỉnh năm 2020."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài bằng cách tách rõ nội dung biểu đồ cột (lượng nước tiêu thụ hằng ngày theo hai nhóm) và biểu đồ đường (tỷ lệ nước tái chế và thiếu hụt mùa cao điểm) tại Silverton từ 2005 đến 2025.",
+      "overview": "Nêu hai bức tranh lớn: nước sinh hoạt tăng liên tục còn nước công-nông nghiệp giảm dần; đồng thời tỷ lệ nước tái chế tăng mạnh, còn mức thiếu hụt đạt đỉnh năm 2020 rồi hạ xuống.",
+      "body1": "Phân tích biểu đồ cột: nêu số liệu đầu và cuối của hai nhóm (120 lên 185 triệu lít/ngày; 180 xuống 140 triệu lít/ngày) và chỉ rõ điểm giao nhau vào năm 2020 (172 so với 148).",
+      "body2": "Phân tích biểu đồ đường: dẫn số liệu nước tái chế tăng từ 8% lên 42%, sau đó đối chiếu với mức thiếu hụt tăng từ 4% lên đỉnh 14% năm 2020 rồi giảm còn 9% năm 2025."
+    },
+    "hints": [
+      "Đoạn Overview cần bao quát cả hai biểu đồ trong 2 câu, tuyệt đối không đưa con số cụ thể vào đây.",
+      "Gom nhóm theo từng biểu đồ (Body 1 cho cột, Body 2 cho đường) là cách an toàn và mạch lạc nhất khi hai biểu đồ dùng đơn vị khác nhau.",
+      "Nhớ ghi rõ đơn vị 'million litres per day' cho biểu đồ cột và '%' cho biểu đồ đường ngay lần đầu nhắc số liệu."
+    ],
+    "vietL1TrapsVi": [
+      "Nhiều bạn người Việt viết nhầm 'the recycled water was 42 million litres' vì quên chuyển đơn vị từ biểu đồ cột sang phần trăm ở biểu đồ đường.",
+      "Hay dùng 'industrial and agricultural' làm chủ ngữ số nhiều nhưng lại chia động từ số ít, hoặc viết thiếu mạo từ trước 'peak-season supply deficit'."
+    ],
+    "modelBand75En": "The bar chart compares average daily water consumption across two sectors in Silverton from 2005 to 2025, while the line graph tracks the proportion of demand covered by recycled water alongside the peak-season supply deficit. Overall, residential water use climbed steadily over the period whereas industrial and agricultural demand declined. Meanwhile, recycled water expanded substantially as a supply source, and the seasonal deficit fell after reaching a peak in 2020. In 2005, industrial and agricultural users consumed 180 million litres per day, noticeably ahead of residential demand at 120 million litres. Thereafter, these trajectories diverged: industrial and agricultural usage fell gradually to 160 million litres in 2015 and 140 million litres by 2025. Conversely, household consumption rose continuously to 172 million litres in 2020, overtaking the non-residential sector, before reaching 185 million litres in 2025. Regarding supply indicators, recycled water met just 8% of total demand in 2005, but this share climbed consistently to 22% in 2015 and 42% in 2025. Although the peak-season deficit grew from 4% to 14% between 2005 and 2020, greater recycling helped narrow it to 9% by 2025.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ tách mạch hai biểu đồ rất rõ ràng, nắm đúng điểm đảo chiều giữa nước sinh hoạt và công-nông nghiệp ở năm 2020, đồng thời nối được mối quan hệ hợp lý giữa tỷ lệ nước tái chế tăng lên 42% và mức thiếu hụt hạ từ 14% xuống 9%. Từ vựng thay đổi linh hoạt (diverged, trajectories, overtook, narrow) và chuẩn đơn vị ở cả hai biểu đồ.",
+    "usefulExpressions": [
+      "these trajectories diverged",
+      "overtaking the non-residential sector",
+      "met just 8% of total demand",
+      "helped narrow the deficit to"
+    ]
+  },
+  {
+    "id": "wt1-072",
+    "title": "Biểu đồ cột và bảng về chi tiêu giáo dục và kết quả học tập năm 2022",
+    "skill": "writing_task_1",
+    "topic": "education-funding-outcomes",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Kết hợp số liệu phần trăm GDP từ biểu đồ cột với nhiều chỉ số phần trăm trong bảng số liệu",
+      "So sánh giữa mức đầu tư công và kết quả đầu ra ở bậc trung học và đại học tại 5 quốc gia"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Toàn bộ số liệu thuộc một năm cố định trong quá khứ (2022), nên sử dụng thì quá khứ đơn (allocated, recorded, achieved, stood at) xuyên suốt bài viết.",
+    "promptEn": "The bar chart illustrates public expenditure on secondary and tertiary education as a percentage of GDP across five countries in 2022, and the table provides data on three educational outcomes in the same year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Public Education Spending and Outcomes in Five Countries (2022)",
+      "primary": {
+        "kind": "bar",
+        "title": "Public Spending by Education Level (% of GDP)",
+        "orientation": "vertical",
+        "stacked": false,
+        "xLabel": "Country",
+        "yLabel": "Public spending",
+        "unit": "% of GDP",
+        "categories": ["Finland", "South Korea", "Germany", "Brazil", "Vietnam"],
+        "series": [
+          { "name": "Secondary", "values": [2.8, 2.4, 2.2, 2.9, 2.1] },
+          { "name": "Tertiary", "values": [1.9, 1.6, 1.3, 1.1, 0.8] }
+        ]
+      },
+      "secondary": {
+        "kind": "table",
+        "title": "Selected Educational Outcome Indicators (2022)",
+        "unitNote": "All figures in percentages (%)",
+        "columns": ["Secondary completion (%)", "Tertiary graduation (%)", "Adult literacy (%)"],
+        "rows": [
+          { "label": "Finland", "cells": [96, 48, 99] },
+          { "label": "South Korea", "cells": [98, 69, 99] },
+          { "label": "Germany", "cells": [91, 37, 99] },
+          { "label": "Brazil", "cells": [74, 23, 94] },
+          { "label": "Vietnam", "cells": [84, 28, 96] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Cả 5 quốc gia đều chi cho giáo dục trung học cao hơn bậc đại học theo tỷ lệ GDP, trong đó Brazil dẫn đầu chi tiêu trung học nhưng lại có tỷ lệ tốt nghiệp thấp nhất.",
+      "Hàn Quốc đạt tỷ lệ hoàn thành trung học và tốt nghiệp đại học cao nhất dù mức chi theo phần trăm GDP đứng sau Phần Lan."
+    ],
+    "outlineVi": {
+      "introduction": "Giới thiệu biểu đồ cột (chi tiêu công cho trung học và đại học theo % GDP) và bảng (ba chỉ số kết quả giáo dục) tại 5 nước năm 2022.",
+      "overview": "Nhấn mạnh hai ý chính: ngân sách cho trung học luôn vượt đại học ở mọi nước, và chi tiêu cao hơn không đồng nghĩa kết quả cao hơn (so sánh Brazil với Hàn Quốc và Việt Nam).",
+      "body1": "Trình bày biểu đồ cột: nhóm nước chi cao nhất cho trung học (Brazil 2.9%, Phần Lan 2.8%) và chi cao cho đại học (Phần Lan 1.9%, Hàn Quốc 1.6%), so với Việt Nam thấp nhất ở cả hai bậc (2.1% và 0.8%).",
+      "body2": "Trình bày bảng kết quả: Hàn Quốc dẫn đầu hoàn thành trung học (98%) và đại học (69%), theo sau là Phần Lan (96% và 48%). Chỉ rõ nghịch lý của Brazil (74% và 23%) thấp hơn cả Việt Nam (84% và 28%), trong khi tỷ lệ biết chữ người lớn ở cả 5 nước đều từ 94% trở lên."
+    },
+    "hints": [
+      "Đây là biểu đồ tĩnh (chỉ có năm 2022), tuyệt đối không dùng từ mô tả xu hướng thời gian như 'increased' hay 'fluctuated'.",
+      "Hãy ghép cặp đối chiếu thú vị giữa hai bảng: ví dụ Brazil chi nhiều nhất cho trung học nhưng kết quả lại thấp nhất.",
+      "Phân biệt rõ '% of GDP' ở biểu đồ cột và '%' tỷ lệ người đạt chuẩn ở bảng để tránh nhầm lẫn số liệu."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi rất phổ biến với biểu đồ một năm là viết 'Finland increased to 96%' dù không hề có năm trước đó để so sánh tăng giảm.",
+      "Hay nhầm lẫn giữa 'percentage of GDP' và 'percentage of population' khi chuyển từ đoạn Body 1 sang Body 2."
+    ],
+    "modelBand75En": "The bar chart compares government expenditure on secondary and tertiary education relative to GDP across five nations in 2022, while the table presents three corresponding educational outcomes. Overall, all five countries allocated a larger share of GDP to secondary schooling than to higher education. However, higher spending did not consistently translate into stronger completion rates, with South Korea outperforming bigger spenders such as Brazil. In the bar chart, Brazil devoted the highest share of GDP to secondary education at 2.9%, marginally ahead of Finland at 2.8%, whereas Vietnam recorded the lowest figure at 2.1%. For tertiary education, Finland led at 1.9% of GDP, followed by South Korea at 1.6% and Germany at 1.3%, while Vietnam again trailed at 0.8%. Turning to outcomes, adult literacy exceeded 94% everywhere and reached 99% in Finland, South Korea, and Germany. South Korea achieved the highest secondary completion and tertiary graduation rates at 98% and 69% respectively, surpassing Finland at 96% and 48%. By contrast, despite its top secondary spending share, Brazil posted the lowest completion rates at 74% and 23%, falling behind Vietnam at 84% and 28%.",
+    "explanationVi": "Bài viết giữ đúng thì quá khứ đơn cho số liệu tĩnh năm 2022 và sử dụng ngôn ngữ so sánh tĩnh (marginally ahead of, outperforming, trailed, surpassing) thay vì ngôn ngữ tăng giảm sai ngữ cảnh. Việc chỉ ra điểm đối lập giữa Brazil và Hàn Quốc giúp đoạn Overview và Body 2 có chiều sâu phân tích đúng chuẩn Band 7.5.",
+    "usefulExpressions": [
+      "relative to GDP",
+      "did not consistently translate into",
+      "marginally ahead of",
+      "posted the lowest completion rates"
+    ]
+  },
+  {
+    "id": "wt1-073",
+    "title": "Biểu đồ đường và tròn về lượng khách và cơ cấu chi tiêu du lịch tại Coral Bay",
+    "skill": "writing_task_1",
+    "topic": "tourism-arrivals-spending",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả biến động mạnh do cú sốc năm 2020 trên biểu đồ đường kết hợp với sự dịch chuyển tỷ trọng trên hai biểu đồ tròn",
+      "Chọn lọc số liệu tiêu biểu (điểm đầu, đáy năm 2020, điểm cuối) thay vì liệt kê mọi năm"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn vì toàn bộ mốc thời gian nằm từ năm 2014 đến 2024. Chú ý dùng cụm thời gian rõ ràng khi nhắc tới đáy năm 2020 và hai mốc so sánh của biểu đồ tròn (2014 và 2024).",
+    "promptEn": "The line graph shows international tourist arrivals to Coral Bay from two source markets between 2014 and 2024, while the pie charts compare the breakdown of total visitor spending in 2014 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Coral Bay Tourist Arrivals and Spending Breakdown (2014 to 2024)",
+      "primary": {
+        "kind": "line",
+        "title": "International Tourist Arrivals by Market",
+        "xLabel": "Year",
+        "yLabel": "Arrivals",
+        "unit": "millions",
+        "xCategories": ["2014", "2016", "2018", "2020", "2022", "2024"],
+        "series": [
+          { "name": "Regional visitors", "values": [1.2, 1.5, 1.9, 0.6, 1.4, 2.3] },
+          { "name": "Long-haul visitors", "values": [0.8, 1.1, 1.4, 0.2, 0.9, 1.7] }
+        ]
+      },
+      "secondary": {
+        "kind": "pie",
+        "title": "Breakdown of Visitor Spending (2014 vs 2024)",
+        "unit": "%",
+        "panels": [
+          {
+            "label": "2014",
+            "slices": [
+              { "name": "Accommodation", "value": 38 },
+              { "name": "Food & dining", "value": 26 },
+              { "name": "Transport", "value": 22 },
+              { "name": "Activities & shopping", "value": 14 }
+            ]
+          },
+          {
+            "label": "2024",
+            "slices": [
+              { "name": "Accommodation", "value": 34 },
+              { "name": "Food & dining", "value": 28 },
+              { "name": "Transport", "value": 16 },
+              { "name": "Activities & shopping", "value": 22 }
+            ]
+          }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Cả khách khu vực và khách đường dài đều tăng tới năm 2018, sụt mạnh xuống đáy vào năm 2020 rồi phục hồi vượt mức trước khủng hoảng vào năm 2024.",
+      "Tiền lưu trú luôn chiếm tỷ trọng chi tiêu lớn nhất, nhưng tỷ trọng cho hoạt động trải nghiệm và mua sắm tăng rõ rệt từ 14% lên 22%."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ đường theo dõi lượng khách quốc tế đến Coral Bay từ hai thị trường (2014 đến 2024), còn hai biểu đồ tròn phân tích cơ cấu chi tiêu năm 2014 và 2024.",
+      "overview": "Nêu xu hướng hình chữ V ở năm 2020 của cả hai nhóm khách (khách khu vực luôn đông hơn), và nhấn mạnh lưu trú dẫn đầu chi tiêu trong khi trải nghiệm-mua sắm tăng tỷ trọng mạnh nhất.",
+      "body1": "Tường thuật biểu đồ đường theo giai đoạn: tăng từ 2014 đến 2018 (khách khu vực 1.2 lên 1.9 triệu; khách đường dài 0.8 lên 1.4 triệu), lao dốc năm 2020 (còn 0.6 và 0.2 triệu), rồi bật tăng lên 2.3 và 1.7 triệu năm 2024.",
+      "body2": "So sánh hai biểu đồ tròn: lưu trú giảm nhẹ từ 38% xuống 34% nhưng vẫn đứng đầu; đi lại giảm từ 22% xuống 16%. Ngược lại, hoạt động và mua sắm tăng từ 14% lên 22%, còn ăn uống nhích từ 26% lên 28%."
+    },
+    "hints": [
+      "Đừng liệt kê máy móc từng năm 2014, 2016, 2018, 2020, 2022, 2024; hãy gộp giai đoạn tăng 2014 đến 2018 để tiết kiệm chữ.",
+      "Ở biểu đồ tròn, hãy nhóm hai hạng mục tăng tỷ trọng (Activities & shopping, Food & dining) đối chiếu với hai hạng mục giảm (Accommodation, Transport).",
+      "Luôn kiểm tra đơn vị: lượng khách là 'million' (nhớ không thêm s sau con số cụ thể như '1.9 million visitors')."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi ngữ pháp kinh điển của học sinh Việt Nam là viết '1.9 millions visitors' (thêm s vào million khi đứng trước danh từ).",
+      "Hay dùng 'dropped dramatically to 0.2 million in 2020' nhưng quên nêu điểm trước đó (1.4 million) nên người đọc không thấy được độ rơi."
+    ],
+    "modelBand75En": "The line graph tracks international tourist arrivals to Coral Bay from two market groups between 2014 and 2024, while the pie charts show how visitor expenditure was distributed in 2014 and 2024. Overall, arrivals from both markets grew steadily until 2018, plunged to a trough in 2020, and rebounded to record highs by 2024, with regional tourists consistently outnumbering long-haul visitors. Meanwhile, accommodation remained the largest spending category, though the share devoted to activities and shopping rose notably. In 2014, regional arrivals stood at 1.2 million compared with 0.8 million long-haul visitors. Both figures climbed smoothly to 1.9 million and 1.4 million in 2018 before collapsing in 2020 to 0.6 million and 0.2 million, respectively. Recovery followed swiftly, lifting regional arrivals to 2.3 million and long-haul numbers to 1.7 million in 2024. Across the pie charts, accommodation accounted for 38% of spending in 2014 and slipped to 34% in 2024, while transport fell more noticeably from 22% to 16%. Conversely, expenditure on activities and shopping climbed from 14% to 22%, and food and dining edged up from 26% to 28%.",
+    "explanationVi": "Bài viết cô đọng diễn biến 10 năm thành 3 nhịp rõ rệt (tăng trước 2018, sụt đáy 2020, phục hồi vượt đỉnh 2024) và không mắc lỗi liệt kê năm thừa. Hai biểu đồ tròn được phân tích theo hướng đối lập giữa nhóm giảm tỷ trọng và nhóm tăng tỷ trọng, tạo mạch so sánh tự nhiên và chính xác.",
+    "usefulExpressions": [
+      "plunged to a trough in 2020",
+      "rebounded to record highs",
+      "consistently outnumbering",
+      "edged up from 26% to 28%"
+    ]
+  },
+  {
+    "id": "wt1-074",
+    "title": "Biểu đồ cột và đường về lượt thuê xe đạp và lượng mưa theo tháng tại Portland",
+    "skill": "writing_task_1",
+    "topic": "bike-rentals-weather",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Chỉ ra mối tương quan nghịch giữa lượng mưa và lượt thuê xe đạp công cộng theo mùa",
+      "Phân biệt hành vi sử dụng ổn định hơn của nhóm vé tháng so với nhóm thuê lẻ"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Đề bài mô tả số liệu trung bình hằng tháng mang tính chu kỳ thường niên (không gắn năm cụ thể trong quá khứ), nên sử dụng thì hiện tại đơn (peaks, drops, remains, rises) xuyên suốt bài.",
+    "promptEn": "The bar chart shows the average monthly number of public bicycle rentals by ticket type across six selected months in Portland, and the line graph shows average monthly rainfall in the same city. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Portland Monthly Bike Rentals and Average Rainfall",
+      "primary": {
+        "kind": "bar",
+        "title": "Average Monthly Bike Rentals by Ticket Type",
+        "orientation": "vertical",
+        "stacked": false,
+        "xLabel": "Month",
+        "yLabel": "Trips",
+        "unit": "thousand trips",
+        "categories": ["Jan", "Mar", "May", "Jul", "Sep", "Nov"],
+        "series": [
+          { "name": "Commuter pass", "values": [42, 68, 95, 118, 102, 54] },
+          { "name": "Casual single-trip", "values": [12, 26, 58, 94, 62, 18] }
+        ]
+      },
+      "secondary": {
+        "kind": "line",
+        "title": "Average Monthly Rainfall",
+        "xLabel": "Month",
+        "yLabel": "Rainfall",
+        "unit": "mm",
+        "xCategories": ["Jan", "Mar", "May", "Jul", "Sep", "Nov"],
+        "series": [
+          { "name": "Monthly rainfall", "values": [135, 98, 62, 18, 45, 128] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Lượt thuê xe đạp tỷ lệ nghịch rõ rệt với lượng mưa: đạt đỉnh vào tháng 7 khô ráo nhất và chạm đáy vào tháng 1 mưa nhiều nhất.",
+      "Nhóm vé đi làm hằng ngày (commuter pass) luôn có số lượt cao hơn nhóm vé lẻ, và ít biến động mạnh theo mùa mưa hơn."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột thống kê lượt thuê xe đạp công cộng trung bình theo loại vé tại Portland trong 6 tháng chọn lọc, còn biểu đồ đường thể hiện lượng mưa trung bình tháng.",
+      "overview": "Nêu quy luật nghịch biến theo mùa (mưa nhiều vào đầu và cuối năm làm lượt thuê giảm mạnh; mùa hè khô ráo khiến cả hai nhóm đều đạt đỉnh) và lưu ý vé tháng luôn dẫn đầu.",
+      "body1": "Phân tích lượng mưa và phản ứng của tổng lượt thuê: tháng 1 mưa cao nhất (135 mm) ứng với đáy thuê xe (42 nghìn vé tháng và 12 nghìn vé lẻ), giảm dần lượng mưa tới tháng 7 (18 mm) khi lượt thuê vọt lên đỉnh (118 nghìn và 94 nghìn), trước khi mưa tăng lại tới 128 mm vào tháng 11.",
+      "body2": "So sánh độ chênh lệch giữa hai loại vé: vào mùa đông (tháng 1 và 11), vé tháng gấp hơn 3 lần vé lẻ (42 so với 12; 54 so với 18), nhưng vào tháng 7 khoảng cách thu hẹp đáng kể (118 so với 94) nhờ khách du lịch và người đi chơi."
+    },
+    "hints": [
+      "Vì không có năm quá khứ cụ thể, hãy kiểm tra lại toàn bộ động từ để chắc chắn bạn đang dùng hiện tại đơn.",
+      "Điểm ăn tiền ở bài này là chỉ ra tỷ lệ chênh lệch giữa hai loại vé co giãn theo mùa (gấp 3.5 lần vào tháng 1 nhưng chỉ hơn khoảng 25% vào tháng 7).",
+      "Cẩn thận đơn vị: biểu đồ cột tính bằng 'thousand trips' (ví dụ 118 thousand trips), đừng đọc nhầm thành 118 chuyến."
+    ],
+    "vietL1TrapsVi": [
+      "Hay dùng nhầm thì quá khứ đơn ('peaked in July', 'dropped in November') do thói quen viết Task 1, dù biểu đồ mô tả dữ liệu trung bình theo mùa không gắn năm.",
+      "Nhiều bạn quên cụm 'thousand' khi viết số liệu cột, tạo ra câu vô lý như 'only 12 trips in January'."
+    ],
+    "modelBand75En": "The bar chart compares average monthly public bicycle rentals in Portland by ticket category across six months, while the line graph illustrates monthly rainfall over the same timeframe. Overall, bike usage exhibits a clear inverse relationship with precipitation: rentals peak during the driest summer month of July and reach their lowest point in wet winter months, with commuter pass holders consistently outnumbering casual riders. In January, when rainfall hits its maximum of 135 mm, commuter trips stand at just 42 thousand and casual single-trip rentals drop to 12 thousand. As monthly precipitation eases to 98 mm in March and 62 mm in May, cycling activity expands rapidly. By July, rainfall falls to a low of 18 mm, coinciding with peak demand of 118 thousand commuter trips and 94 thousand casual rides. Thereafter, wetter autumn weather, reaching 128 mm in November, pushes rentals back down to 54 thousand and 18 thousand, respectively. Notably, commuter passes remain far more resilient in winter, outnumbering casual trips by more than three to one in January and November, whereas the gap narrows substantially in July.",
+    "explanationVi": "Bài mẫu sử dụng nhất quán thì hiện tại đơn cho dữ liệu chu kỳ, kết nối trực tiếp hai biểu đồ ngay trong từng câu mô tả thay vì tách rời cơ học. Việc chỉ ra nhóm vé tháng giữ ổn định tốt hơn vào mùa mưa (gấp hơn 3 lần vé lẻ vào tháng 1 và tháng 11) thể hiện khả năng chọn lọc chi tiết so sánh đúng mức Band 7.5.",
+    "usefulExpressions": [
+      "exhibits a clear inverse relationship with",
+      "coinciding with peak demand",
+      "remain far more resilient in winter",
+      "the gap narrows substantially"
+    ]
+  },
+  {
+    "id": "wt1-075",
+    "title": "Biểu đồ đường và bảng về giá điện và thói quen tiêu thụ điện hộ gia đình",
+    "skill": "writing_task_1",
+    "topic": "electricity-price-usage",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Tổng hợp biểu đồ đường về giá điện hai khung giờ cùng bảng ba chỉ số tiêu thụ có đơn vị khác nhau",
+      "Giải thích mối liên hệ số liệu giữa giá điện giờ cao điểm, tỷ lệ dùng giờ thấp điểm và điện mặt trời"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn cho cả giai đoạn 2016 đến 2024 vì toàn bộ mốc thời gian đều đã khép lại.",
+    "promptEn": "The line graph tracks average retail electricity prices during peak and off-peak hours between 2016 and 2024, while the table presents three indicators of household electricity usage over selected years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Retail Electricity Prices and Household Consumption Patterns (2016 to 2024)",
+      "primary": {
+        "kind": "line",
+        "title": "Average Retail Electricity Price",
+        "xLabel": "Year",
+        "yLabel": "Price",
+        "unit": "cents per kWh",
+        "xCategories": ["2016", "2018", "2020", "2022", "2024"],
+        "series": [
+          { "name": "Peak hours", "values": [18, 20, 23, 31, 29] },
+          { "name": "Off-peak hours", "values": [9, 10, 11, 15, 14] }
+        ]
+      },
+      "secondary": {
+        "kind": "table",
+        "title": "Household Electricity Consumption Indicators",
+        "unitNote": "Monthly usage in kWh; off-peak share and solar adoption in %",
+        "columns": ["2016", "2020", "2024"],
+        "rows": [
+          { "label": "Avg household usage (kWh/month)", "cells": [640, 610, 545] },
+          { "label": "Off-peak share of usage (%)", "cells": [28, 34, 43] },
+          { "label": "Homes with rooftop solar (%)", "cells": [6, 15, 29] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Giá điện cả khung giờ cao điểm lẫn thấp điểm đều tăng mạnh và đạt đỉnh năm 2022 trước khi hạ nhẹ vào năm 2024, với giá cao điểm luôn gấp khoảng hai lần giá thấp điểm.",
+      "Cùng lúc đó, lượng điện lưới tiêu thụ trung bình mỗi hộ giảm đều, còn tỷ lệ dùng điện giờ thấp điểm và tỷ lệ nhà lắp điện mặt trời tăng rõ rệt."
+    ],
+    "outlineVi": {
+      "introduction": "Giới thiệu biểu đồ đường (giá bán lẻ điện theo giờ cao điểm và thấp điểm từ 2016 đến 2024) và bảng (ba chỉ số sử dụng điện hộ gia đình vào các năm 2016, 2020 và 2024).",
+      "overview": "Tóm tắt hai xu hướng chính: giá điện tăng vọt tới đỉnh năm 2022 rồi giảm nhẹ năm 2024; đồng thời mức tiêu thụ điện hộ gia đình giảm xuống khi tỷ trọng giờ thấp điểm và điện mặt trời tăng lên.",
+      "body1": "Mô tả biểu đồ đường: năm 2016 giá cao điểm là 18 xu/kWh và thấp điểm là 9 xu/kWh. Cả hai tăng chậm tới 2020 (23 và 11 xu), bật mạnh lên đỉnh năm 2022 (31 và 15 xu), sau đó nhích xuống còn 29 và 14 xu năm 2024.",
+      "body2": "Mô tả bảng: điện tiêu thụ bình quân giảm từ 640 xuống 610 rồi 545 kWh/tháng. Ngược lại, tỷ lệ dùng giờ thấp điểm tăng từ 28% lên 43%, và tỷ lệ hộ lắp điện mặt trời tăng gần 5 lần, từ 6% lên 29%."
+    },
+    "hints": [
+      "Chú ý bảng có tới 2 đơn vị khác nhau (kWh/month ở hàng 1 và % ở hàng 2, 3), cần đọc kỹ nhãn hàng trước khi ghép câu.",
+      "Nêu tỷ lệ chênh lệch xấp xỉ gấp đôi giữa giá cao điểm và thấp điểm (18 vs 9, 31 vs 15) sẽ giúp bài có phân tích so sánh tốt hơn.",
+      "Không suy diễn nguyên nhân bên ngoài biểu đồ (ví dụ giá khí đốt thế giới); chỉ mô tả xu hướng đi cùng nhau trong số liệu."
+    ],
+    "vietL1TrapsVi": [
+      "Nhiều người học hay tự suy diễn lý do chính trị hoặc kinh tế vĩ mô không có trong hình (như chiến tranh, lạm phát), dễ bị trừ điểm Task Achievement.",
+      "Viết nhầm 'household usage fell to 545%' thay vì '545 kWh per month' do quen tay gõ đơn vị phần trăm của hai hàng dưới."
+    ],
+    "modelBand75En": "The line graph illustrates retail electricity tariffs during peak and off-peak periods from 2016 to 2024, while the table details three household consumption metrics across 2016, 2020, and 2024. Overall, electricity prices rose considerably in both time bands to a 2022 peak before easing slightly in 2024, with peak rates consistently staying roughly double off-peak levels. Over the same span, average household grid consumption declined as off-peak usage and rooftop solar adoption expanded. In 2016, peak electricity cost 18 cents per kWh, exactly twice the off-peak rate of 9 cents. Prices climbed modestly to 23 and 11 cents in 2020, then surged to highs of 31 and 15 cents in 2022 before edging down to 29 and 14 cents in 2024. Turning to the table, average monthly household consumption fell steadily from 640 kWh in 2016 to 610 kWh in 2020 and 545 kWh in 2024. Simultaneously, the proportion of power drawn during off-peak hours grew from 28% to 43%, while rooftop solar adoption rose almost fivefold, from 6% of homes in 2016 to 29% by 2024.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ giữ đúng tính khách quan (không suy đoán nguyên nhân ngoài biểu đồ), bắt được tỷ lệ gấp đôi giữa giá cao điểm và thấp điểm (18 so với 9, 29 so với 14), và xử lý mượt mà hai đơn vị khác nhau trong cùng một bảng số liệu (kWh và %).",
+    "usefulExpressions": [
+      "staying roughly double off-peak levels",
+      "surged to highs of",
+      "power drawn during off-peak hours",
+      "rose almost fivefold"
+    ]
+  },
+  {
+    "id": "wt1-076",
+    "title": "Biểu đồ tròn và cột ngang về sản xuất và xuất khẩu cà phê toàn cầu",
+    "skill": "writing_task_1",
+    "topic": "coffee-production-exports",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Kết hợp biểu đồ tròn theo khu vực (2013 và 2023) với biểu đồ cột ngang xếp hạng quốc gia xuất khẩu năm 2023",
+      "So sánh khối lượng cà phê nhân xanh so với cà phê rang xay/hòa tan ở nhóm nước dẫn đầu"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn cho cả hai biểu đồ vì dữ liệu gắn với hai mốc quá khứ 2013 và 2023.",
+    "promptEn": "The pie charts compare the regional distribution of global coffee production in 2013 and 2023, while the bar chart shows coffee export volumes by product type for the top five exporting countries in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Global Coffee Production Share and Top Exporters (2013 to 2023)",
+      "primary": {
+        "kind": "pie",
+        "title": "Regional Share of Global Coffee Production",
+        "unit": "%",
+        "panels": [
+          {
+            "label": "2013",
+            "slices": [
+              { "name": "South America", "value": 44 },
+              { "name": "Southeast Asia", "value": 24 },
+              { "name": "Central America", "value": 18 },
+              { "name": "Africa & Others", "value": 14 }
+            ]
+          },
+          {
+            "label": "2023",
+            "slices": [
+              { "name": "South America", "value": 47 },
+              { "name": "Southeast Asia", "value": 27 },
+              { "name": "Central America", "value": 14 },
+              { "name": "Africa & Others", "value": 12 }
+            ]
+          }
+        ]
+      },
+      "secondary": {
+        "kind": "bar",
+        "title": "Top Five Coffee Exporters by Product Type (2023)",
+        "orientation": "horizontal",
+        "stacked": false,
+        "xLabel": "Country",
+        "yLabel": "Export volume",
+        "unit": "million 60kg bags",
+        "categories": ["Brazil", "Vietnam", "Colombia", "Indonesia", "Ethiopia"],
+        "series": [
+          { "name": "Unroasted green beans", "values": [38.5, 25.2, 10.6, 5.4, 4.1] },
+          { "name": "Roasted & instant coffee", "values": [4.2, 3.8, 1.4, 1.9, 0.3] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Nam Mỹ và Đông Nam Á mở rộng thị phần sản xuất cà phê thế giới trong thập kỷ qua, trong khi Trung Mỹ và châu Phi thu hẹp lại.",
+      "Cả 5 nước xuất khẩu hàng đầu đều bán chủ yếu cà phê nhân xanh chưa rang, trong đó Brazil và Việt Nam bỏ xa ba nước còn lại."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai biểu đồ tròn so sánh cơ cấu sản lượng cà phê theo khu vực năm 2013 và 2023, còn biểu đồ cột ngang nêu sản lượng xuất khẩu theo hai dạng sản phẩm của 5 nước đứng đầu năm 2023.",
+      "overview": "Nêu xu hướng tập trung ngày càng cao vào Nam Mỹ và Đông Nam Á trên biểu đồ tròn; đồng thời chỉ rõ Brazil và Việt Nam áp đảo ở biểu đồ cột, với cà phê nhân xanh chiếm phần lớn ở cả 5 nước.",
+      "body1": "Phân tích hai biểu đồ tròn: Nam Mỹ tăng từ 44% lên 47% và Đông Nam Á tăng từ 24% lên 27% (gộp lại chiếm gần 3/4 sản lượng năm 2023). Ngược lại, Trung Mỹ giảm từ 18% xuống 14% và châu Phi cùng các vùng khác giảm từ 14% xuống 12%.",
+      "body2": "Phân tích biểu đồ cột: Brazil dẫn đầu với 38.5 triệu bao nhân xanh và 4.2 triệu bao cà phê chế biến; Việt Nam đứng thứ hai với 25.2 và 3.8 triệu bao. Ba nước còn lại có quy mô nhỏ hơn hẳn (Colombia 10.6 và 1.4; Indonesia 5.4 và 1.9; Ethiopia 4.1 và 0.3 triệu bao)."
+    },
+    "hints": [
+      "Đơn vị của biểu đồ cột là 'million 60kg bags', hãy viết gọn thành 'million bags' sau khi đã giới thiệu rõ ở lần đầu.",
+      "Chú ý chi tiết nhỏ nhưng rất đắt: Indonesia xuất khẩu cà phê rang/hòa tan (1.9 triệu bao) cao hơn cả Colombia (1.4) dù tổng xuất khẩu đứng thứ tư.",
+      "Nhóm hai khu vực tăng (South America, Southeast Asia) và hai khu vực giảm (Central America, Africa & Others) để câu văn cô đọng."
+    ],
+    "vietL1TrapsVi": [
+      "Hay viết sai cấu trúc 'accounted for 47% of global production' thành 'accounted 47%' (thiếu giới từ for).",
+      "Khi đọc biểu đồ cột ngang, một số bạn hay nhầm trục và mô tả quốc gia như thể là biến thời gian."
+    ],
+    "modelBand75En": "The pie charts illustrate changes in global coffee production shares by region between 2013 and 2023, while the horizontal bar chart compares export volumes of unroasted and processed coffee across the top five exporters in 2023. Overall, production became increasingly concentrated in South America and Southeast Asia at the expense of other regions. In terms of exports, Brazil and Vietnam dominated the market, and unroasted green beans accounted for the vast majority of shipments from every country. Between 2013 and 2023, South America expanded its leading share from 44% to 47%, while Southeast Asia grew by the same margin from 24% to 27%. Conversely, Central America declined from 18% to 14%, and Africa and other regions slipped from 14% to 12%. In the 2023 bar chart, Brazil led comfortably with 38.5 million 60kg bags of green beans and 4.2 million bags of roasted and instant coffee, followed by Vietnam at 25.2 million and 3.8 million bags. Colombia exported 10.6 million bags of green beans and 1.4 million processed bags, whereas Indonesia shipped 5.4 million and 1.9 million, ahead of Ethiopia at 4.1 million and 0.3 million.",
+    "explanationVi": "Bài viết nối được bức tranh khu vực với thứ hạng quốc gia (Nam Mỹ và Đông Nam Á tăng thị phần gắn liền với vị thế dẫn đầu của Brazil và Việt Nam). Số liệu thập phân được đưa vào chính xác, kết hợp nhiều mẫu câu đối chiếu gọn như 'grew by the same margin' và 'at the expense of'.",
+    "usefulExpressions": [
+      "at the expense of other regions",
+      "grew by the same margin",
+      "led comfortably with",
+      "accounted for the vast majority of shipments"
+    ]
+  },
+  {
+    "id": "wt1-077",
+    "title": "Biểu đồ đường và tròn về già hóa dân số và ngân sách y tế tại Thái Lan",
+    "skill": "writing_task_1",
+    "topic": "aging-healthcare",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Phối hợp linh hoạt thì quá khứ cho năm 2010 đến 2020 và cấu trúc dự báo tương lai cho năm 2030 đến 2040",
+      "Đối chiếu tốc độ già hóa dân số giữa ba quốc gia với sự dịch chuyển cơ cấu chi tiêu y tế"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Giai đoạn 2010 đến 2020 đã qua dùng thì quá khứ đơn (stood at, rose, accounted for), còn các mốc 2030 và 2040 là dự báo nên dùng cấu trúc tương lai/dự đoán (is projected to reach, is forecast to double, will account for).",
+    "promptEn": "The line graph shows the proportion of the population aged 65 and over in Japan, Germany, and Thailand from 2010 to 2040, while the pie charts compare Thailand's government healthcare budget allocation in 2010 and the projection for 2040. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Aging Population Trends and Thailand Healthcare Budget (2010 to 2040)",
+      "primary": {
+        "kind": "line",
+        "title": "Population Aged 65 and Over",
+        "xLabel": "Year",
+        "yLabel": "Share of population",
+        "unit": "% of population",
+        "xCategories": ["2010", "2020", "2030", "2040"],
+        "series": [
+          { "name": "Japan", "values": [23, 28.6, 31.2, 34.8] },
+          { "name": "Germany", "values": [20.6, 22, 26.4, 28.5] },
+          { "name": "Thailand", "values": [8.9, 13, 19.5, 25.2] }
+        ]
+      },
+      "secondary": {
+        "kind": "pie",
+        "title": "Thailand healthcare budget allocation",
+        "unit": "%",
+        "panels": [
+          {
+            "label": "2010",
+            "slices": [
+              { "name": "Elderly & chronic care", "value": 24 },
+              { "name": "Hospital acute care", "value": 46 },
+              { "name": "Preventive & primary care", "value": 20 },
+              { "name": "Administration & training", "value": 10 }
+            ]
+          },
+          {
+            "label": "2040 (Projected)",
+            "slices": [
+              { "name": "Elderly & chronic care", "value": 48 },
+              { "name": "Hospital acute care", "value": 28 },
+              { "name": "Preventive & primary care", "value": 17 },
+              { "name": "Administration & training", "value": 7 }
+            ]
+          }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Tỷ lệ người cao tuổi ở cả ba nước đều tăng từ 2010 đến 2040; Nhật Bản luôn đứng đầu, nhưng Thái Lan có tốc độ tăng nhanh nhất (gần gấp ba lần).",
+      "Ngân sách y tế của Thái Lan được dự báo đảo ngược ưu tiên từ điều trị cấp tính tại bệnh viện (46% năm 2010) sang chăm sóc người cao tuổi và bệnh mạn tính (48% năm 2040)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ đường so sánh tỷ lệ dân số từ 65 tuổi trở lên ở Nhật Bản, Đức và Thái Lan (2010 đến 2040), còn hai biểu đồ tròn đối chiếu cơ cấu ngân sách y tế Thái Lan năm 2010 và dự báo năm 2040.",
+      "overview": "Nhấn mạnh xu hướng già hóa đồng loạt (Nhật cao nhất, Thái Lan tăng tốc nhanh nhất) và sự chuyển dịch trọng tâm ngân sách Thái Lan sang chăm sóc người cao tuổi và bệnh mạn tính.",
+      "body1": "Mô tả biểu đồ đường: năm 2010, Nhật (23%) và Đức (20.6%) bỏ xa Thái Lan (8.9%). Đến 2020, ba nước tăng lên 28.6%, 22% và 13%. Tới 2040, Nhật được dự báo đạt 34.8%, Đức đạt 28.5%, còn Thái Lan tăng vọt lên 25.2%.",
+      "body2": "Mô tả hai biểu đồ tròn của Thái Lan: tỷ trọng chăm sóc người cao tuổi và bệnh mạn tính dự kiến tăng gấp đôi từ 24% lên 48%, chiếm vị trí số một thay cho điều trị cấp tính ở bệnh viện (giảm từ 46% xuống 28%). Hai hạng mục còn lại giảm nhẹ (y tế dự phòng từ 20% xuống 17%; quản lý từ 10% xuống 7%)."
+    },
+    "hints": [
+      "Đừng viết 'Thailand will surely reach 25.2%' vì số liệu tương lai chỉ là dự báo; dùng 'is projected to', 'is forecast to', hoặc 'is expected to'.",
+      "So sánh điểm xuất phát và điểm đích của Thái Lan (8.9% lên 25.2%, gần gấp 3) để làm nổi bật tốc độ già hóa.",
+      "Ở biểu đồ tròn, nêu rõ sự hoán đổi ngôi đầu giữa 'Hospital acute care' (46% -> 28%) và 'Elderly & chronic care' (24% -> 48%)."
+    ],
+    "vietL1TrapsVi": [
+      "Rất hay quên đổi thì khi bước qua mốc 2020, dẫn tới viết 'In 2040, Japan reached 34.8%' (sai thì quá khứ cho tương lai).",
+      "Dùng sai giới từ phần trăm: viết 'rose to 25.2% of population' thiếu mạo từ 'the' trước 'population'."
+    ],
+    "modelBand75En": "The line graph compares the share of citizens aged 65 and over in Japan, Germany, and Thailand from 2010 to 2040, while the pie charts show Thailand's healthcare budget distribution in 2010 alongside projections for 2040. Overall, elderly populations are set to expand in all three nations, with Japan maintaining the highest ratio and Thailand aging most rapidly. Correspondingly, Thailand's healthcare funding is forecast to shift decisively from hospital acute care toward elderly and chronic care. In 2010, seniors represented 23% of Japan's population and 20.6% of Germany's, well above Thailand's 8.9%. By 2020, these proportions had risen to 28.6%, 22%, and 13%, respectively. Projections indicate that Japan will reach 34.8% by 2040 and Germany 28.5%, whereas Thailand is expected to climb nearly threefold to 25.2%. In Thailand's budget, hospital acute care absorbed 46% of spending in 2010, nearly double the 24% allotted to elderly and chronic care. By 2040, however, elderly and chronic care is projected to double to 48%, while acute care falls to 28%. Preventive care and administration are also anticipated to decline modestly, from 20% to 17% and from 10% to 7%.",
+    "explanationVi": "Bài mẫu kiểm soát cực tốt sự chuyển thì giữa quá khứ (2010, 2020) và dự báo tương lai (is projected to, is expected to, are anticipated to). Việc sử dụng thì quá khứ hoàn thành 'had risen' cho mốc 2020 và cấu trúc đảo tỷ trọng ở biểu đồ tròn giúp bài đạt độ chính xác ngữ pháp và chiều sâu lập luận mức Band 7.5.",
+    "usefulExpressions": [
+      "are set to expand",
+      "aging most rapidly",
+      "shift decisively from ... toward ...",
+      "climb nearly threefold"
+    ]
+  },
+  {
+    "id": "wt1-078",
+    "title": "Biểu đồ cột chồng và bảng về phương tiện đi lại và chất lượng không khí tại Metro City",
+    "skill": "writing_task_1",
+    "topic": "transit-air-quality",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Đọc chính xác biểu đồ cột chồng 100% về cơ cấu phương tiện đi làm qua 3 mốc năm",
+      "Liên kết sự giảm tỷ trọng ô tô cá nhân với cải thiện bụi mịn PM2.5, thời gian kẹt xe và sản lượng tàu điện"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "mixed",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn cho cả ba mốc 2015, 2020 và 2025.",
+    "promptEn": "The stacked bar chart illustrates changes in daily commuting modes in Metro City in 2015, 2020, and 2025, while the table provides data on air pollution, peak traffic delays, and rail ridership in the same years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Metro City Commuter Modes, Air Quality, and Traffic Indicators (2015 to 2025)",
+      "primary": {
+        "kind": "bar",
+        "title": "Daily Commuter Mode Share",
+        "orientation": "vertical",
+        "stacked": true,
+        "xLabel": "Year",
+        "yLabel": "Share of commutes",
+        "unit": "% of daily commutes",
+        "categories": ["2015", "2020", "2025"],
+        "series": [
+          { "name": "Private car", "values": [62, 51, 39] },
+          { "name": "Public transit (rail & bus)", "values": [24, 33, 44] },
+          { "name": "Cycling & walking", "values": [14, 16, 17] }
+        ]
+      },
+      "secondary": {
+        "kind": "table",
+        "title": "Air Quality and Transit Performance",
+        "unitNote": "PM2.5 in ug/m3; delay in minutes per trip; ridership in thousands/day",
+        "columns": ["2015", "2020", "2025"],
+        "rows": [
+          { "label": "Mean PM2.5 (ug/m3)", "cells": [34, 25, 17] },
+          { "label": "Peak commute delay (min)", "cells": [42, 33, 24] },
+          { "label": "Daily rail ridership (thousands)", "cells": [110, 195, 310] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Tỷ lệ đi làm bằng phương tiện công cộng tăng liên tục và chính thức vượt ô tô cá nhân vào năm 2025, trong khi đi bộ và xe đạp tăng nhẹ.",
+      "Cùng với việc lượng hành khách tàu điện tăng gần gấp ba, nồng độ bụi mịn PM2.5 giảm một nửa và thời gian kẹt xe giờ cao điểm giảm mạnh."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: biểu đồ cột chồng thể hiện cơ cấu phương tiện đi làm hằng ngày tại Metro City qua các năm 2015, 2020, 2025, còn bảng nêu nồng độ PM2.5, độ trễ kẹt xe và lượt khách tàu điện.",
+      "overview": "Nêu sự chuyển dịch từ ô tô cá nhân sang giao thông công cộng (vượt mặt vào năm 2025), đi kèm cải thiện rõ rệt cả về không khí lẫn ùn tắc và lượt khách đường sắt tăng vọt.",
+      "body1": "Phân tích biểu đồ cột chồng: ô tô giảm đều từ 62% (2015) xuống 51% (2020) và 39% (2025). Ngược lại, giao thông công cộng tăng từ 24% lên 33% rồi 44%, giành vị trí dẫn đầu. Xe đạp và đi bộ nhích nhẹ từ 14% lên 17%.",
+      "body2": "Phân tích bảng: lượt đi tàu hằng ngày gần như tăng gấp ba từ 110 nghìn lên 310 nghìn lượt. Trong thập kỷ đó, PM2.5 giảm đúng một nửa từ 34 xuống 17 ug/m3, còn thời gian trễ giờ cao điểm giảm từ 42 xuống 24 phút."
+    },
+    "hints": [
+      "Với cột chồng 100%, đọc đúng giá trị của từng phân đoạn chứ không đọc nhầm đỉnh cộng dồn (ví dụ Public transit năm 2025 là 44%, không phải 83%).",
+      "Chú ý ba hàng trong bảng có ba đơn vị hoàn toàn khác nhau: ug/m3, minutes và thousands of daily riders.",
+      "Nhấn mạnh con số 'giảm đúng một nửa' (halved from 34 to 17) giúp diễn đạt ngắn gọn mà ấn tượng."
+    ],
+    "vietL1TrapsVi": [
+      "Sai lầm phổ biến với cột chồng là lấy luôn vạch cộng dồn trên trục Y làm số liệu của phân đoạn giữa.",
+      "Hay viết 'PM2.5 dropped to 17%' vì quen miệng gắn chữ phần trăm cho mọi chỉ số trong bảng."
+    ],
+    "modelBand75En": "The stacked bar chart tracks shifts in daily commuting methods in Metro City across 2015, 2020, and 2025, while the table reports fine particulate pollution, peak commute delays, and daily rail passenger numbers over the same years. Overall, public transit replaced private cars as the dominant commuting mode by 2025, accompanied by nearly tripled rail usage, halved air pollution, and significantly shorter traffic delays. In 2015, private cars accounted for 62% of daily commutes, more than double the 24% share of public transit, while cycling and walking made up 14%. By 2020, car use had fallen to 51% and public transport had risen to 33%. This shift continued through 2025, when public transit reached 44% and overtook private cars at 39%, with active travel edging up to 17%. Table figures reflect similar progress. Daily rail ridership climbed from 110 thousand in 2015 to 195 thousand in 2020 and 310 thousand in 2025. Over this decade, mean PM2.5 levels dropped by half from 34 to 17 ug/m3, while average peak commute delays declined steadily from 42 minutes to 24 minutes.",
+    "explanationVi": "Bài viết đọc chính xác từng phân đoạn trên biểu đồ cột chồng, nêu rõ điểm đảo ngôi năm 2025 (44% so với 39%) và dùng phép so sánh tỷ lệ rất gọn ở Body 2 ('dropped by half', 'nearly tripled rail usage'). Mọi đơn vị đo trong bảng đều được tách bạch chuẩn xác.",
+    "usefulExpressions": [
+      "replaced private cars as the dominant mode",
+      "accompanied by nearly tripled rail usage",
+      "dropped by half from 34 to 17",
+      "active travel edging up to"
+    ]
+  },
+  {
+    "id": "wt1-079",
+    "title": "Bản đồ quy hoạch lại trung tâm thị trấn Westford từ năm 1995 đến 2025",
+    "skill": "writing_task_1",
+    "topic": "town-redevelopment-westford",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả bản đồ thay đổi đô thị theo phương hướng (bắc, nam, đông, tây) và tuyến đường trục chính",
+      "Dùng chính xác bị động quá khứ đơn cho các công trình bị phá bỏ, chuyển đổi hoặc giữ nguyên"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Dùng thì quá khứ đơn (chủ yếu thể bị động: was converted into, was demolished, was replaced by, remained unchanged) vì so sánh giữa năm 1995 và năm 2025 đã qua.",
+    "promptEn": "The two maps below show the layout of Westford town centre in 1995 and how it had been redeveloped by 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Westford Town Centre (1995 vs 2025)",
+      "compassDirection": "N",
+      "beforeLabel": "1995",
+      "afterLabel": "2025",
+      "beforeNodes": [
+        { "id": "b-mill", "label": "Old Textile Mill", "x": 4, "y": 6, "w": 28, "h": 34, "category": "building" },
+        { "id": "b-carpark", "label": "Open Car Park", "x": 36, "y": 6, "w": 26, "h": 34, "category": "facility" },
+        { "id": "b-park", "label": "Public Park", "x": 66, "y": 6, "w": 30, "h": 34, "category": "green" },
+        { "id": "b-road", "label": "High Street", "x": 5, "y": 44, "w": 90, "h": 10, "category": "road" },
+        { "id": "b-houses", "label": "Row Houses", "x": 4, "y": 58, "w": 28, "h": 24, "category": "building" },
+        { "id": "b-shops", "label": "Corner Shops", "x": 36, "y": 58, "w": 26, "h": 24, "category": "building" },
+        { "id": "b-warehouse", "label": "Warehouse", "x": 66, "y": 58, "w": 30, "h": 24, "category": "building" },
+        { "id": "b-river", "label": "River Avon", "x": 5, "y": 86, "w": 90, "h": 10, "category": "water" }
+      ],
+      "afterNodes": [
+        { "id": "a-tech", "label": "Tech Hub", "x": 4, "y": 6, "w": 28, "h": 34, "category": "building" },
+        { "id": "a-plaza", "label": "Town Plaza", "x": 36, "y": 6, "w": 26, "h": 34, "category": "landmark" },
+        { "id": "a-park", "label": "Public Park", "x": 66, "y": 6, "w": 16, "h": 34, "category": "green" },
+        { "id": "a-clinic", "label": "Clinic", "x": 84, "y": 6, "w": 12, "h": 34, "category": "facility" },
+        { "id": "a-mall", "label": "Pedestrian Mall", "x": 5, "y": 44, "w": 90, "h": 10, "category": "road" },
+        { "id": "a-houses", "label": "Row Houses", "x": 4, "y": 58, "w": 28, "h": 24, "category": "building" },
+        { "id": "a-centre", "label": "Shopping Centre", "x": 36, "y": 58, "w": 26, "h": 24, "category": "building" },
+        { "id": "a-rpark", "label": "Riverside Park", "x": 66, "y": 58, "w": 30, "h": 24, "category": "green" },
+        { "id": "a-river", "label": "River Avon", "x": 5, "y": 86, "w": 90, "h": 10, "category": "water" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Trung tâm Westford chuyển từ khu công nghiệp và kho bãi cũ kỹ sang khu thương mại, công nghệ và không gian đi bộ hiện đại.",
+      "Hai tuyến cố định là trục High Street (đổi thành phố đi bộ) và dòng sông Avon ở phía nam vẫn giữ vị trí, cùng dãy nhà ở góc tây nam không thay đổi."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ minh họa sự thay đổi của trung tâm thị trấn Westford giữa năm 1995 và năm 2025.",
+      "overview": "Nêu xu hướng tổng thể: khu vực được hiện đại hóa theo hướng thương mại và thân thiện với người đi bộ (thay nhà máy, bãi xe, nhà kho bằng trung tâm công nghệ, quảng trường và công viên ven sông), trong khi dãy nhà phía tây nam và sông Avon giữ nguyên.",
+      "body1": "Mô tả nửa phía bắc của trục đường chính: xưởng dệt cũ ở góc tây bắc được cải tạo thành Tech Hub; bãi đỗ xe ngoài trời ở chính giữa bắc nhường chỗ cho Town Plaza; công viên phía đông bắc bị thu hẹp để nhường đất xây thêm phòng khám Clinic ở rìa đông bắc. Đồng thời, đường High Street ở giữa trở thành phố đi bộ.",
+      "body2": "Mô tả nửa phía nam giáp sông Avon: dãy nhà ở góc tây nam giữ nguyên vị trí; các cửa hàng nhỏ ở trung tâm nam được thay bằng Shopping Centre quy mô hơn; còn nhà kho ở đông nam bị phá bỏ để mở công viên Riverside Park."
+    },
+    "hints": [
+      "Hãy chia bản đồ theo trục High Street chạy ngang ở giữa: Body 1 viết phía bắc đường (và chính con đường), Body 2 viết phía nam đường giáp sông.",
+      "Nhớ phân biệt 'converted into' (tái sử dụng hoặc chuyển công năng như xưởng dệt thành Tech Hub) và 'demolished to make way for' (phá bỏ hoàn toàn).",
+      "Luôn kiểm tra la bàn chữ N ở góc phải trên để định hướng north, south, east, west chính xác."
+    ],
+    "vietL1TrapsVi": [
+      "Rất hay viết câu bị thiếu bị động như 'The warehouse replaced by Riverside Park' thay vì 'was replaced by'.",
+      "Hay dùng 'in the left/right side' thay vì ngôn ngữ bản đồ chuẩn IELTS là 'to the west/east' hoặc 'in the northwest corner'."
+    ],
+    "modelBand75En": "The two maps illustrate how Westford town centre was transformed between 1995 and 2025. Overall, the area shifted from a partly industrial and car-oriented layout to a more modern commercial and pedestrian-friendly hub, while the row houses in the southwest and River Avon along the southern boundary remained intact. In the northern half, the old textile mill in the northwest corner was converted into a tech hub by 2025. Directly to its east, the open car park was cleared and replaced by a town plaza. Further east, the original public park was reduced in size to accommodate a new medical clinic along the northeastern edge. Running horizontally across the middle of the town, High Street was closed to traffic and turned into a pedestrian mall. South of this central route, the row houses stayed unchanged in the southwest. However, the corner shops in the south-central section were demolished to make way for a larger shopping centre. In the southeastern corner overlooking River Avon, the former warehouse was knocked down and replaced with a new riverside park.",
+    "explanationVi": "Bài đạt Band 7.5 nhờ chọn đúng trục High Street làm ranh giới chia đoạn Body 1 (phía bắc) và Body 2 (phía nam), dùng phương hướng bản đồ chính xác (northwest corner, northeastern edge, south-central section) và đa dạng hóa động từ bị động miêu tả biến đổi đô thị (was converted into, was cleared, was knocked down).",
+    "usefulExpressions": [
+      "car-oriented layout",
+      "remained intact",
+      "reduced in size to accommodate",
+      "demolished to make way for"
+    ]
+  },
+  {
+    "id": "wt1-080",
+    "title": "Bản đồ quy hoạch thị trấn ven biển Brineport từ hiện tại đến năm 2035",
+    "skill": "writing_task_1",
+    "topic": "town-redevelopment-harbourside",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng thì tương lai bị động và cấu trúc dự kiến (will be built, is planned to be replaced) cho bản đồ quy hoạch tương lai",
+      "Tổ chức mô tả bản đồ theo hai bên trục đường chạy dọc bắc-nam (phía tây đất liền và phía đông ven vịnh)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "map",
+    "timeTenseNoteVi": "Bản đồ đối chiếu giữa hiện tại (Present) và kế hoạch năm 2035, nên dùng hiện tại đơn khi tả trạng thái hiện nay (currently occupies, sits) và tương lai đơn/cấu trúc dự kiến ở thể bị động khi tả thay đổi năm 2035 (will be replaced, is scheduled to be converted, will remain).",
+    "promptEn": "The two maps below illustrate the current layout of the coastal town of Brineport and the proposed redevelopment plan for 2035. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Brineport Coastal Town (Present vs 2035 Plan)",
+      "compassDirection": "N",
+      "beforeLabel": "Present",
+      "afterLabel": "2035 Plan",
+      "beforeNodes": [
+        { "id": "b-farm", "label": "Farmland", "x": 4, "y": 6, "w": 34, "h": 38, "category": "green" },
+        { "id": "b-school", "label": "Old School", "x": 4, "y": 48, "w": 34, "h": 18, "category": "building" },
+        { "id": "b-cottages", "label": "Cottages", "x": 4, "y": 70, "w": 34, "h": 24, "category": "building" },
+        { "id": "b-road", "label": "Coast Road", "x": 42, "y": 5, "w": 7, "h": 90, "category": "road" },
+        { "id": "b-pier", "label": "Fishing Pier", "x": 52, "y": 8, "w": 28, "h": 18, "category": "landmark" },
+        { "id": "b-market", "label": "Fish Market", "x": 52, "y": 32, "w": 28, "h": 24, "category": "building" },
+        { "id": "b-dunes", "label": "Sand Dunes", "x": 52, "y": 62, "w": 28, "h": 32, "category": "green" },
+        { "id": "b-bay", "label": "East Bay", "x": 82, "y": 5, "w": 15, "h": 90, "category": "water" }
+      ],
+      "afterNodes": [
+        { "id": "a-housing", "label": "Eco-Housing", "x": 4, "y": 6, "w": 34, "h": 22, "category": "building" },
+        { "id": "a-cpark", "label": "Community Park", "x": 4, "y": 30, "w": 34, "h": 14, "category": "green" },
+        { "id": "a-sports", "label": "Sports Complex", "x": 4, "y": 48, "w": 34, "h": 18, "category": "facility" },
+        { "id": "a-cottages", "label": "Heritage Cottages", "x": 4, "y": 70, "w": 34, "h": 24, "category": "building" },
+        { "id": "a-tram", "label": "Tram & Cycleway", "x": 42, "y": 5, "w": 7, "h": 90, "category": "road" },
+        { "id": "a-ferry", "label": "Ferry Terminal", "x": 52, "y": 8, "w": 28, "h": 18, "category": "facility" },
+        { "id": "a-hotel", "label": "Waterfront Hotel", "x": 52, "y": 32, "w": 28, "h": 24, "category": "building" },
+        { "id": "a-boardwalk", "label": "Boardwalk", "x": 52, "y": 62, "w": 28, "h": 12, "category": "landmark" },
+        { "id": "a-reserve", "label": "Coastal Reserve", "x": 52, "y": 76, "w": 28, "h": 18, "category": "green" },
+        { "id": "a-bay", "label": "East Bay", "x": 82, "y": 5, "w": 15, "h": 90, "category": "water" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Thị trấn đánh cá truyền thống Brineport được quy hoạch trở thành đô thị du lịch và giao thông xanh vào năm 2035.",
+      "Trục đường chính Coast Road được nâng cấp thành tuyến tàu điện và đường xe đạp, trong khi cụm nhà cổ ở góc tây nam vẫn được bảo tồn."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: hai bản đồ so sánh hiện trạng thị trấn ven biển Brineport với phương án tái thiết dự kiến vào năm 2035.",
+      "overview": "Nêu xu hướng chuyển đổi từ nông nghiệp và đánh bắt nhỏ lẻ sang khu dân cư sinh thái, hạ tầng giao thông xanh và du lịch ven biển, chỉ giữ lại khu nhà cổ tây nam và vùng vịnh phía đông.",
+      "body1": "Mô tả phía tây trục đường dọc (đất liền): vùng đất nông nghiệp rộng lớn ở tây bắc sẽ được chia thành khu nhà ở sinh thái Eco-Housing ở phía bắc và công viên cộng đồng ngay phía nam nó; trường học cũ ở giữa phía tây sẽ được chuyển thành khu liên hợp thể thao; riêng dãy nhà Cottages ở tây nam được giữ lại thành Heritage Cottages.",
+      "body2": "Mô tả trục đường và dải ven vịnh East Bay phía đông: tuyến Coast Road chạy bắc-nam sẽ trở thành Tram & Cycleway; cầu tàu đánh cá ở đông bắc chuyển thành bến phà Ferry Terminal; chợ cá ở giữa đông bị thay bằng Waterfront Hotel; còn bãi cồn cát ở đông nam được quy hoạch thêm lối đi bộ Boardwalk ở phía bắc và khu bảo tồn ven biển ở phần còn lại."
+    },
+    "hints": [
+      "Khác với bài trước có đường chạy ngang, bài này có trục Coast Road chạy dọc bắc-nam, nên chia Body 1 cho phía tây đường và Body 2 cho con đường cùng dải ven biển phía đông là hợp lý nhất.",
+      "Thay đổi đa dạng cách diễn đạt kế hoạch tương lai: 'will be replaced', 'is scheduled to become', 'is planned to make way for'.",
+      "Nhớ kiểm tra kỹ vị trí của Boardwalk và Coastal Reserve: cả hai cùng nằm trên nền Sand Dunes cũ ở góc đông nam."
+    ],
+    "vietL1TrapsVi": [
+      "Quên rằng bản đồ thứ hai là kế hoạch tương lai nên lại dùng quá khứ đơn ('was replaced by a hotel') giống bài bản đồ thông thường.",
+      "Ghi sai phương hướng khi đọc bản đồ chia dọc: nhầm phía bên phải là 'bên trên' hoặc lẫn lộn giữa 'east of the road' (phía đông con đường) với 'in the east' (ở phía đông)."
+    ],
+    "modelBand75En": "The maps compare the present layout of Brineport with a proposed redevelopment plan for 2035. Overall, the coastal town is set to transition from a farming and fishing settlement into a tourism and eco-oriented community. Almost every zone will be redeveloped, except for the southwestern cottages, which will be preserved, and East Bay along the eastern border. West of the central road, the large farmland area currently occupying the northwest will be cleared to build eco-housing in the far northwest corner and a community park directly beneath it. Further south, the old school in the mid-west will be converted into a sports complex, whereas the existing cottages in the southwest will remain standing as heritage cottages. Along the central north-south corridor, Coast Road is scheduled to become a tram and cycleway. On the eastern waterfront overlooking East Bay, the fishing pier in the northeast will be upgraded into a ferry terminal, while the adjacent fish market will be replaced by a waterfront hotel. Finally, the sand dunes in the southeast will be split into a boardwalk along their northern edge and a protected coastal reserve to the south.",
+    "explanationVi": "Bài mẫu chia bố cục rõ ràng theo trục đường bắc-nam (phía tây đất liền và dải ven vịnh phía đông), sử dụng chuẩn xác các cấu trúc tương lai bị động cho bản đồ quy hoạch (is set to transition, will be cleared, is scheduled to become, will be upgraded). Chi tiết chia đôi bãi cồn cát thành Boardwalk phía bắc và Coastal Reserve phía nam bám sát chính xác tọa độ bản đồ.",
+    "usefulExpressions": [
+      "is set to transition from ... into ...",
+      "currently occupying the northwest",
+      "remain standing as",
+      "is scheduled to become"
+    ]
+  }
+]

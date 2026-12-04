@@ -1,0 +1,789 @@
+[
+  {
+    "id": "wt1-131",
+    "title": "So sánh mạng lưới đường sắt quốc gia tại năm nước năm 2023",
+    "skill": "writing_task_1",
+    "topic": "national-rail-systems",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Nhóm các quốc gia trong bảng đa chỉ số theo quy mô hạ tầng và hiệu suất vận hành",
+      "Sử dụng thì quá khứ đơn nhất quán cho dữ liệu tĩnh năm 2023 kèm đơn vị đo chính xác",
+      "Diễn đạt sự tương phản giữa chiều dài đường ray với tỷ lệ điện khí hóa và độ đúng giờ"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Dữ liệu tĩnh thuộc năm 2023 đã kết thúc, vì vậy sử dụng thì quá khứ đơn xuyên suốt bài viết (operated, recorded, achieved, maintained).",
+    "promptEn": "The table below compares the national railway networks of five countries in 2023 across four indicators: total track length, electrification rate, annual passenger volume, and punctuality.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "National railway networks in five countries (2023)",
+      "unitNote": "Track length in thousand km, electrification and punctuality in %, passengers in millions",
+      "columns": [
+        "Track length (thousand km)",
+        "Electrified (%)",
+        "Annual passengers (millions)",
+        "On-time rate (%)"
+      ],
+      "rows": [
+        {
+          "label": "Germany",
+          "cells": [33.4, 62, 1980, 74]
+        },
+        {
+          "label": "France",
+          "cells": [27.8, 60, 1260, 86]
+        },
+        {
+          "label": "Japan",
+          "cells": [20.1, 81, 2450, 96]
+        },
+        {
+          "label": "Spain",
+          "cells": [15.6, 65, 530, 89]
+        },
+        {
+          "label": "South Korea",
+          "cells": [4.2, 78, 1140, 94]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đức và Pháp sở hữu mạng lưới dài nhất (33.4 và 27.8 nghìn km) nhưng có tỷ lệ điện khí hóa và độ đúng giờ thấp hơn hai nước châu Á.",
+      "Nhật Bản đạt lượng hành khách cao nhất (2450 triệu lượt) cùng tỷ lệ đúng giờ đứng đầu ở mức 96% dù chiều dài đường ray chỉ xếp thứ ba.",
+      "Hàn Quốc có mạng lưới ngắn nhất (4.2 nghìn km) song vẫn phục vụ 1140 triệu lượt khách với 94% chuyến tàu đúng giờ, trong khi Tây Ban Nha có lượng khách thấp nhất (530 triệu)."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải lại đề bài: bảng đối chiếu hệ thống đường sắt của năm quốc gia trong năm 2023 theo tổng chiều dài, mức độ điện khí hóa, lưu lượng hành khách và tỷ lệ đúng giờ.",
+      "overview": "Chỉ ra sự đối lập giữa nhóm châu Âu có hạ tầng lớn hơn (đặc biệt là Đức và Pháp) với hai mạng lưới châu Á có hiệu suất điện khí hóa và độ đúng giờ vượt trội.",
+      "body1": "Mô tả nhóm hai quốc gia châu Á dẫn đầu về chất lượng vận hành: Nhật Bản (20.1 nghìn km, 81% điện khí hóa, 2450 triệu khách, 96% đúng giờ) và Hàn Quốc (4.2 nghìn km, 78% điện khí hóa, 1140 triệu khách, 94% đúng giờ).",
+      "body2": "Phân tích ba nước châu Âu: Đức dẫn đầu về chiều dài (33.4 nghìn km, 1980 triệu khách) nhưng đúng giờ thấp nhất (74%), Pháp đạt 27.8 nghìn km và 86% đúng giờ, còn Tây Ban Nha có lượng khách thấp nhất (530 triệu)."
+    },
+    "hints": [
+      "Không liệt kê từng hàng từ trên xuống dưới; hãy chia thành nhóm hiệu suất cao (Nhật Bản, Hàn Quốc) và nhóm mạng lưới châu Âu.",
+      "Chú ý giữ nguyên đơn vị 'thousand km' và 'millions' khi nêu số liệu để tránh sai lệch độ lớn.",
+      "Kết hợp mệnh đề nhượng bộ (despite, although) để làm nổi bật nghịch lý giữa chiều dài mạng lưới của Đức và độ đúng giờ của nước này."
+    ],
+    "vietL1TrapsVi": [
+      "Thường viết nhầm '33.4 km' thay vì '33.4 thousand km' do bỏ sót đơn vị ở tiêu đề cột.",
+      "Lỗi dùng thì hiện tại đơn ('Japan has the highest...') cho số liệu năm 2023."
+    ],
+    "modelBand75En": "The table compares five national railway systems in 2023 in terms of track length, proportion of electrified lines, yearly passenger numbers, and punctuality.\n\nOverall, European networks were generally longer, whereas the two Asian systems achieved noticeably higher electrification and punctuality rates. Japan stood out as the busiest and most reliable network despite ranking third in physical size.\n\nFocusing on the two Asian countries, Japan operated 20.1 thousand km of track, 81% of which was electrified, while transporting a peak of 2450 million passengers at a 96% on-time rate. South Korea possessed by far the smallest network at just 4.2 thousand km, yet 78% of its lines were electrified, enabling it to carry 1140 million riders with 94% punctuality.\n\nAmong the European nations, Germany maintained the most extensive network at 33.4 thousand km and served 1980 million passengers, although only 62% was electrified and punctuality was the lowest at 74%. France ran 27.8 thousand km of rail with 60% electrification, carrying 1260 million commuters at 86% punctuality. Spain recorded 15.6 thousand km and 89% reliability, but drew the smallest ridership at 530 million.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ nhóm hai hệ thống châu Á đối chiếu trực tiếp với ba nước châu Âu, giúp bảng bốn cột trở nên gọn gàng và dễ theo dõi. Tất cả động từ chia chuẩn xác ở quá khứ đơn, trích dẫn đầy đủ số liệu kèm đơn vị và dùng từ vựng tự nhiên như physical size, most extensive network, punctuality rates.",
+    "usefulExpressions": [
+      "in terms of track length",
+      "stood out as the busiest and most reliable",
+      "possessed by far the smallest network at",
+      "maintained the most extensive network"
+    ]
+  },
+  {
+    "id": "wt1-132",
+    "title": "Thời gian chờ phẫu thuật tại bệnh viện qua ba mốc năm",
+    "skill": "writing_task_1",
+    "topic": "hospital-waiting-times",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Theo dõi xu hướng tăng giảm của nhiều chuyên khoa qua ba mốc thời gian 2015, 2019 và 2023",
+      "Phân biệt tốc độ tăng chậm giai đoạn đầu và mức tăng vọt ở giai đoạn 2019 đến 2023",
+      "Sử dụng động từ và danh từ miêu tả xu hướng thời gian chờ đợi chính xác"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Cả ba mốc năm (2015, 2019, 2023) đều nằm trong quá khứ, do đó dùng thì quá khứ đơn cho mọi xu hướng tăng, giảm và mức đỉnh (rose, lengthened, dipped, peaked).",
+    "promptEn": "The table shows the median waiting times, measured in days, for elective surgery across five hospital departments in a national health service in 2015, 2019, and 2023.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Median waiting times for elective surgery by department",
+      "unitNote": "Median waiting time in days",
+      "columns": [
+        "2015 (days)",
+        "2019 (days)",
+        "2023 (days)"
+      ],
+      "rows": [
+        {
+          "label": "Orthopaedics",
+          "cells": [78, 92, 134]
+        },
+        {
+          "label": "Ophthalmology",
+          "cells": [64, 71, 108]
+        },
+        {
+          "label": "General surgery",
+          "cells": [45, 52, 79]
+        },
+        {
+          "label": "Dermatology",
+          "cells": [38, 44, 62]
+        },
+        {
+          "label": "Cardiology",
+          "cells": [32, 30, 41]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Thời gian chờ tăng lên ở cả năm chuyên khoa từ 2015 đến 2023, trong đó giai đoạn 2019 đến 2023 chứng kiến mức tăng mạnh nhất.",
+      "Khoa chỉnh hình luôn có thời gian chờ lâu nhất ở cả ba năm, tăng từ 78 ngày lên 134 ngày.",
+      "Khoa tim mạch là chuyên khoa duy nhất giảm nhẹ vào năm 2019 (từ 32 xuống 30 ngày) trước khi tăng lên 41 ngày vào năm 2023, vẫn giữ mức thấp nhất."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: bảng thống kê thời gian chờ trung vị tính bằng ngày cho phẫu thuật theo lịch hẹn tại năm chuyên khoa vào các năm 2015, 2019 và 2023.",
+      "overview": "Nhấn mạnh xu hướng chung là thời gian chờ kéo dài trên toàn hệ thống, tăng tốc rõ rệt sau năm 2019, trong khi chỉnh hình luôn đứng đầu và tim mạch luôn có thời gian chờ ngắn nhất.",
+      "body1": "Phân tích hai chuyên khoa có thời gian chờ dài nhất: Orthopaedics (tăng từ 78 lên 92 rồi 134 ngày) và Ophthalmology (từ 64 lên 71 rồi vọt lên 108 ngày).",
+      "body2": "Trình bày ba khoa còn lại: General surgery (45, 52, 79 ngày) và Dermatology (38, 44, 62 ngày) cùng tăng đều rồi bứt tốc, đối chiếu với Cardiology giảm nhẹ từ 32 xuống 30 ngày năm 2019 rồi mới tăng lên 41 ngày."
+    },
+    "hints": [
+      "Tách rõ hai giai đoạn 2015-2019 (tăng nhẹ hoặc ổn định) và 2019-2023 (tăng đột biến) để bài phân tích có chiều sâu.",
+      "Nhớ nêu bật ngoại lệ duy nhất là Cardiology giảm nhẹ từ 32 xuống 30 ngày vào năm 2019.",
+      "Tránh lặp từ 'waiting time' liên tục; có thể thay bằng 'median wait', 'surgical delays', 'waiting period'."
+    ],
+    "vietL1TrapsVi": [
+      "Nhiều bạn viết 'waiting time increased high' thay vì 'increased sharply' hoặc 'lengthened substantially'.",
+      "Nhầm lẫn giới từ thời gian: dùng 'in 2015 to 2023' thay vì 'between 2015 and 2023' hoặc 'from 2015 to 2023'."
+    ],
+    "modelBand75En": "The table illustrates median waiting periods for scheduled surgery across five medical departments in 2015, 2019, and 2023, measured in days.\n\nOverall, patient waits lengthened across all five specialties over the eight-year period, with the sharpest increases occurring between 2019 and 2023. Orthopaedics consistently recorded the longest delays, whereas cardiology maintained the shortest waits throughout.\n\nIn the two slowest-moving departments, orthopaedic patients waited a median of 78 days in 2015, rising moderately to 92 days in 2019 before climbing steeply to 134 days by 2023. A comparable trajectory appeared in ophthalmology, where the median wait edged up from 64 days in 2015 to 71 days in 2019, then jumped by 37 days to reach 108 days in 2023.\n\nThe remaining three specialties had noticeably shorter waiting periods. General surgery delays rose from 45 days to 52 days in 2019 and accelerated to 79 days in 2023, while dermatology followed a similar path from 38 to 44 and finally 62 days. Cardiology was the sole exception to steady growth, dipping from 32 days in 2015 to 30 days in 2019 before rising to 41 days in 2023.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ nắm bắt chính xác nhịp độ hai giai đoạn (tăng nhẹ ở bốn năm đầu và bứt tốc ở bốn năm sau) và làm nổi bật ngoại lệ của khoa tim mạch. Các cụm động từ như lengthened, edged up, accelerated, dipping cùng phép tính chênh lệch 'jumped by 37 days' giúp bài viết giàu thông tin và tự nhiên.",
+    "usefulExpressions": [
+      "median waiting periods for scheduled surgery",
+      "consistently recorded the longest delays",
+      "edged up from ... to ...",
+      "was the sole exception to steady growth"
+    ]
+  },
+  {
+    "id": "wt1-133",
+    "title": "Kho tài liệu tại bốn hệ thống thư viện công cộng",
+    "skill": "writing_task_1",
+    "topic": "public-library-collections",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả bảng tĩnh không gắn mốc thời gian quá khứ bằng thì hiện tại đơn chuẩn xác",
+      "So sánh cơ cấu bốn loại hình tài liệu giữa bốn thư viện công cộng",
+      "Nhóm đối tượng theo tỷ trọng sách in so với tài liệu số hóa"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Bảng phản ánh quy mô kho tài liệu hiện tại mà không nêu năm quá khứ hay dự báo tương lai, vì vậy sử dụng thì hiện tại đơn xuyên suốt (holds, houses, accounts for, contains).",
+    "promptEn": "The table presents the current number of items held across four media categories in four municipal public library networks, measured in thousands.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Public library collections by media format",
+      "unitNote": "Number of items in thousands",
+      "columns": [
+        "Print books (thousands)",
+        "E-books (thousands)",
+        "Audiobooks (thousands)",
+        "Periodicals (thousands)"
+      ],
+      "rows": [
+        {
+          "label": "Westminster",
+          "cells": [560, 150, 55, 70]
+        },
+        {
+          "label": "Northgate",
+          "cells": [420, 185, 65, 40]
+        },
+        {
+          "label": "Riverdale",
+          "cells": [310, 240, 85, 35]
+        },
+        {
+          "label": "Eastbrook",
+          "cells": [190, 210, 95, 25]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Sách in là loại hình chiếm số lượng lớn nhất tại ba trong bốn thư viện, dẫn đầu là Westminster với 560 nghìn bản.",
+      "Eastbrook là thư viện duy nhất có lượng sách điện tử (210 nghìn) vượt qua sách in (190 nghìn) và cũng dẫn đầu về sách nói (95 nghìn).",
+      "Ấn phẩm định kỳ chiếm số lượng ít nhất ở hầu hết các thư viện, ngoại trừ Westminster nơi sách nói thấp hơn ấn phẩm định kỳ."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải lại đề bài: bảng thống kê số lượng tài liệu hiện có theo bốn định dạng tại bốn mạng lưới thư viện công cộng, tính theo đơn vị nghìn bản.",
+      "overview": "Nêu điểm chính: sách in vẫn chiếm ưu thế ở phần lớn hệ thống, đặc biệt tại Westminster, trong khi các thư viện quy mô sách in nhỏ hơn như Riverdale và Eastbrook lại sở hữu kho tài liệu số phong phú hơn.",
+      "body1": "So sánh hai thư viện thiên về sách truyền thống: Westminster đứng đầu về sách in (560 nghìn) và ấn phẩm định kỳ (70 nghìn) nhưng ít sách điện tử nhất (150 nghìn) và sách nói nhất (55 nghìn); Northgate đứng thứ hai về sách in (420 nghìn) cùng 185 nghìn sách điện tử.",
+      "body2": "Mô tả hai thư viện thiên về nội dung số: Riverdale dẫn đầu về sách điện tử (240 nghìn) bên cạnh 310 nghìn sách in và 85 nghìn sách nói; Eastbrook là nơi duy nhất sách điện tử (210 nghìn) nhiều hơn sách in (190 nghìn) và dẫn đầu sách nói (95 nghìn)."
+    },
+    "hints": [
+      "Dùng thì hiện tại đơn (holds, contains, leads) vì đề bài dùng 'current number' và không nêu năm quá khứ.",
+      "Nhấn mạnh điểm tương phản thú vị của Eastbrook: đây là thư viện duy nhất có e-book nhiều hơn sách giấy.",
+      "Kiểm tra kỹ đơn vị 'thousand' để viết '560 thousand' hoặc '560,000' thống nhất, nhưng tốt nhất viết '560 thousand' cho khớp với con số gốc 560 trong bảng."
+    ],
+    "vietL1TrapsVi": [
+      "Quên thêm 's' cho động từ ngôi thứ ba số ít ở thì hiện tại đơn (viết 'Westminster hold' thay vì 'Westminster holds').",
+      "Dịch thẳng 'sách nói' thành 'talking books' thay vì thuật ngữ chuẩn 'audiobooks'."
+    ],
+    "modelBand75En": "The table compares the current holdings of four municipal public library systems across four format types, measured in thousands of items.\n\nOverall, print books remain the largest category in three of the four networks, while libraries with smaller print collections tend to hold larger digital and audio catalogues. Westminster leads in traditional print materials, whereas Riverdale and Eastbrook show stronger digital focus.\n\nWestminster holds the largest print collection at 560 thousand books and the highest number of periodicals at 70 thousand, yet it maintains the smallest digital stock with 150 thousand e-books and 55 thousand audiobooks. Northgate follows a similar traditional profile, containing 420 thousand print volumes alongside 185 thousand e-books, 65 thousand audiobooks, and 40 thousand periodicals.\n\nBy contrast, Riverdale houses the largest e-book collection at 240 thousand titles, complementing its 310 thousand print books, 85 thousand audiobooks, and 35 thousand periodicals. Eastbrook is the only library where e-books outnumber print books, at 210 thousand compared with 190 thousand, and it also leads in audiobooks at 95 thousand while holding just 25 thousand periodicals.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ phân tách rõ hai cặp thư viện mang định hướng truyền thống và định hướng số hóa, sử dụng chính xác thì hiện tại đơn xuyên suốt. Mọi số liệu trong bảng đều được đưa vào tự nhiên kèm từ vựng chính xác như traditional profile, digital stock, outnumber, complementing.",
+    "usefulExpressions": [
+      "remain the largest category in",
+      "follows a similar traditional profile",
+      "where e-books outnumber print books",
+      "complementing its ... print books"
+    ]
+  },
+  {
+    "id": "wt1-134",
+    "title": "Sản lượng hàng hóa qua năm cảng biển giai đoạn 2010 đến 2022",
+    "skill": "writing_task_1",
+    "topic": "coastal-port-tonnage",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh đồng thời quy mô tuyệt đối và tốc độ tăng trưởng của năm cảng biển qua ba mốc năm",
+      "Làm nổi bật cảng tăng trưởng nhanh nhất (Veridian Bay) và cảng duy nhất suy giảm (Sunnymouth)",
+      "Sử dụng từ vựng hàng hải và ngôn ngữ miêu tả bội số chính xác"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Các mốc thời gian 2010, 2016 và 2022 đều ở quá khứ, do đó dùng thì quá khứ đơn (handled, expanded, more than doubled, contracted).",
+    "promptEn": "The table details the annual cargo tonnage, in millions of metric tonnes, handled by five coastal ports in 2010, 2016, and 2022.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Annual cargo throughput at five coastal ports",
+      "unitNote": "Million metric tonnes",
+      "columns": [
+        "2010 (million tonnes)",
+        "2016 (million tonnes)",
+        "2022 (million tonnes)"
+      ],
+      "rows": [
+        {
+          "label": "Port Aurelia",
+          "cells": [112, 138, 165]
+        },
+        {
+          "label": "Harborhaven",
+          "cells": [95, 104, 118]
+        },
+        {
+          "label": "Veridian Bay",
+          "cells": [64, 98, 152]
+        },
+        {
+          "label": "Sunnymouth",
+          "cells": [78, 72, 61]
+        },
+        {
+          "label": "Redcliff",
+          "cells": [42, 56, 74]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Bốn trên năm cảng tăng sản lượng qua 12 năm, riêng Sunnymouth là cảng duy nhất sụt giảm liên tục từ 78 xuống 61 triệu tấn.",
+      "Port Aurelia giữ vững vị trí cảng bận rộn nhất trong cả ba năm khảo sát, tăng đều từ 112 lên 165 triệu tấn.",
+      "Veridian Bay tăng trưởng nhanh nhất, tăng hơn gấp đôi từ 64 triệu tấn (2010) lên 152 triệu tấn (2022) và vượt qua Harborhaven để đứng thứ hai."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại đề bài: bảng trình bày tổng khối lượng hàng hóa thông quan mỗi năm (triệu tấn) tại năm cảng biển vào các năm 2010, 2016 và 2022.",
+      "overview": "Nêu bức tranh tổng thể: hầu hết các cảng đều mở rộng công suất, nổi bật là mức tăng đột phá của Veridian Bay và vị trí dẫn đầu ổn định của Port Aurelia, trái ngược với đà suy giảm của Sunnymouth.",
+      "body1": "Phân tích ba cảng lớn nhất năm 2022: Port Aurelia (112, 138, 165 triệu tấn), Veridian Bay (bứt phá từ 64 lên 98 rồi 152 triệu tấn) và Harborhaven (tăng chậm hơn từ 95 lên 104 rồi 118 triệu tấn).",
+      "body2": "So sánh hai cảng quy mô nhỏ hơn: Redcliff tăng trưởng đều đặn từ 42 lên 56 và 74 triệu tấn, vượt qua Sunnymouth khi cảng này giảm từ 78 xuống 72 rồi còn 61 triệu tấn."
+    },
+    "hints": [
+      "Chú ý sự đảo thứ hạng giữa Harborhaven và Veridian Bay (năm 2010 Harborhaven đứng thứ 2 nhưng đến 2022 bị Veridian Bay vượt mặt), và giữa Sunnymouth với Redcliff.",
+      "Dùng cụm 'more than doubled' cho Veridian Bay (từ 64 lên 152) để nâng điểm Lexical Resource.",
+      "Viết rõ 'million tonnes' khi trích dẫn số liệu lần đầu trong mỗi đoạn."
+    ],
+    "vietL1TrapsVi": [
+      "Viết sai dạng bị động giả như 'Port Aurelia was increased' thay vì dùng nội động từ chủ động 'Port Aurelia expanded' hoặc 'throughput increased'.",
+      "Nhầm 'ton' với 'tonne' (hệ mét theo đề bài là metric tonnes)."
+    ],
+    "modelBand75En": "The table reports the yearly volume of cargo processed by five coastal ports in 2010, 2016, and 2022, measured in million metric tonnes.\n\nOverall, cargo throughput grew at four of the five ports over the twelve-year span, with Sunnymouth being the sole hub to experience a decline. Port Aurelia remained the busiest port throughout, while Veridian Bay recorded the most rapid expansion and rose from fourth place to second.\n\nLooking at the top three ports in 2022, Port Aurelia led every year, climbing steadily from 112 million tonnes in 2010 to 138 million in 2016 and 165 million in 2022. Veridian Bay achieved the sharpest growth, more than doubling from 64 million tonnes to 98 million in 2016 before reaching 152 million in 2022. By contrast, Harborhaven expanded more modestly from 95 million to 104 million and finally 118 million tonnes, dropping to third place.\n\nAmong the smaller hubs, Redcliff grew consistently from 42 million tonnes in 2010 to 56 million in 2016 and 74 million in 2022. Consequently, it overtook Sunnymouth, where cargo tonnage fell from 78 million to 72 million and ended at 61 million tonnes.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì khai thác triệt để cả hai thay đổi thứ hạng trong bảng (Veridian Bay vượt Harborhaven, Redcliff vượt Sunnymouth). Bố cục hai đoạn thân bài phân theo nhóm cảng lớn và nhỏ giúp câu văn mạch lạc, kết hợp ngữ pháp chuẩn xác (with Sunnymouth being the sole hub, more than doubling, consequently overtook).",
+    "usefulExpressions": [
+      "being the sole hub to experience a decline",
+      "rose from fourth place to second",
+      "expanded more modestly from",
+      "consequently, it overtook"
+    ]
+  },
+  {
+    "id": "wt1-135",
+    "title": "Học phí đại học và chính sách học bổng tại năm trường",
+    "skill": "writing_task_1",
+    "topic": "university-tuition-scholarships",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Phân tích mối tương quan thuận giữa mức học phí và mức độ hào phóng của học bổng trong bảng tĩnh",
+      "Diễn đạt chính xác tỷ lệ chênh lệch giữa học phí sinh viên bản địa và sinh viên quốc tế",
+      "Sử dụng linh hoạt cấu trúc so sánh bội số và mệnh đề quan hệ để ghép nhiều cột dữ liệu"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Bảng mô tả mức học phí và chính sách học bổng hiện hành của các trường đại học mà không gắn năm cụ thể, nên sử dụng thì hiện tại đơn (charges, levies, receives, awards).",
+    "promptEn": "The table compares current annual undergraduate tuition fees and scholarship provision across five universities, with monetary figures given in US dollars.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Annual undergraduate tuition and scholarship support",
+      "unitNote": "Tuition and mean grant in USD; recipients as % of student body",
+      "columns": [
+        "Domestic tuition (USD)",
+        "International tuition (USD)",
+        "Scholarship recipients (%)",
+        "Mean grant (USD)"
+      ],
+      "rows": [
+        {
+          "label": "St. Helena University",
+          "cells": [16200, 39500, 64, 11200]
+        },
+        {
+          "label": "Crestview College",
+          "cells": [14800, 36000, 58, 9500]
+        },
+        {
+          "label": "Northwood Tech",
+          "cells": [11400, 31200, 46, 7100]
+        },
+        {
+          "label": "Alder University",
+          "cells": [9200, 28500, 42, 6400]
+        },
+        {
+          "label": "Bayside Institute",
+          "cells": [6500, 22000, 31, 4200]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Học phí dành cho sinh viên quốc tế cao hơn từ khoảng 2.4 đến hơn 3 lần so với sinh viên trong nước tại tất cả năm trường.",
+      "Tồn tại mối quan hệ tỷ lệ thuận rõ rệt: các trường có học phí cao hơn cũng cấp học bổng cho tỷ lệ sinh viên lớn hơn với giá trị trung bình cao hơn.",
+      "St. Helena University đắt đỏ nhất (16200 USD và 39500 USD) nhưng hỗ trợ tài chính rộng rãi nhất (64% sinh viên nhận trung bình 11200 USD), trái ngược hoàn toàn với Bayside Institute."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: bảng đối chiếu học phí đại học hàng năm cho hai nhóm sinh viên cùng tỷ lệ người học nhận học bổng và giá trị học bổng trung bình tại năm cơ sở giáo dục.",
+      "overview": "Nêu hai điểm cốt lõi: học phí quốc tế luôn cao gấp đôi đến hơn ba lần học phí nội địa, và các trường thu học phí cao hơn đều đi kèm chính sách học bổng rộng rãi hơn.",
+      "body1": "Trình bày hai trường thuộc nhóm học phí và hỗ trợ cao nhất: St. Helena University (16200 USD nội địa, 39500 USD quốc tế, 64% nhận 11200 USD) và Crestview College (14800 USD, 36000 USD, 58% nhận 9500 USD).",
+      "body2": "Phân tích ba trường còn lại theo chiều giảm dần: Northwood Tech (11400 và 31200 USD, 46% nhận 7100 USD), Alder University (9200 và 28500 USD, 42% nhận 6400 USD) và Bayside Institute thấp nhất ở mọi chỉ số (6500 và 22000 USD, 31% nhận 4200 USD)."
+    },
+    "hints": [
+      "Ở Body 2, có thể nhấn mạnh tại Bayside Institute học phí quốc tế (22000 USD) cao hơn gấp ba lần học phí nội địa (6500 USD) để tạo điểm nhấn so sánh.",
+      "Gộp hai cột học bổng (tỷ lệ % và giá trị USD) vào cùng một cụm danh từ như '64% of students receive an average grant of 11200 USD' để tránh liệt kê rời rạc.",
+      "Giữ nguyên số liền không dấu phẩy hoặc dùng đơn vị USD thống nhất."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng nhầm 'money of learning' hoặc 'school fee' cho bậc đại học; từ chuẩn học thuật là 'tuition fees'.",
+      "Viết thiếu giới từ hoặc sai động từ đi với học phí, ví dụ 'St. Helena pays 16200 USD' (trường không trả học phí mà 'charges 16200 USD')."
+    ],
+    "modelBand75En": "The table compares current yearly undergraduate tuition fees for domestic and international students, alongside scholarship coverage and average grants, at five universities.\n\nOverall, international fees exceed double or even triple domestic rates across every institution. Notably, universities charging higher tuition also offer broader scholarship coverage and larger average grants.\n\nAt the top end, St. Helena University charges the highest rates at 16200 USD for domestic students and 39500 USD for international enrollees. However, it compensates with the most generous aid, supporting 64% of students with a mean grant of 11200 USD. Crestview College ranks second across all metrics, setting fees at 14800 USD and 36000 USD while awarding 58% of undergraduates an average grant of 9500 USD.\n\nIn the lower-cost tier, Northwood Tech and Alder University charge domestic students 11400 USD and 9200 USD, compared with 31200 USD and 28500 USD for overseas enrollees, with 46% and 42% receiving grants averaging 7100 USD and 6400 USD respectively. Bayside Institute is the cheapest at 6500 USD locally and 22000 USD internationally, yet only 31% obtain grants averaging 4200 USD.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ chỉ ra được quy luật tương quan giữa mức học phí và mức hỗ trợ tài chính ngay ở Overview, sau đó chia năm trường thành hai phân khúc giá rõ ràng. Cách dùng động từ chuẩn xác (charges, compensates, awarding, obtain) cùng cấu trúc 'respectively' giúp ghép bốn cột dữ liệu rất mượt mà.",
+    "usefulExpressions": [
+      "at the top end of the fee scale",
+      "compensates with the most generous aid",
+      "exceeding double or even triple the local fee",
+      "receiving grants averaging ... respectively"
+    ]
+  },
+  {
+    "id": "wt1-136",
+    "title": "Thời lượng học ngoại ngữ hàng tuần theo nhóm tuổi năm 2023",
+    "skill": "writing_task_1",
+    "topic": "language-study-hours",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh thói quen phân bổ thời gian học ngoại ngữ qua bốn hoạt động giữa bốn nhóm tuổi",
+      "Xác định sự dịch chuyển từ học trên lớp sang ứng dụng tự học và đọc tài liệu khi độ tuổi tăng",
+      "Sử dụng chính xác các cụm từ diễn tả thời lượng hàng tuần (hours per week, weekly hours)"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Khảo sát được thực hiện trong năm 2023 (quá khứ), nên toàn bộ bài báo cáo sử dụng thì quá khứ đơn (spent, devoted, relied on, logged).",
+    "promptEn": "The table shows the average number of hours per week that language learners across four age groups spent on four different study activities in a 2023 survey.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Weekly language study hours by age group (2023)",
+      "unitNote": "Average hours per week",
+      "columns": [
+        "Classroom lessons",
+        "Self-study apps",
+        "Reading & media",
+        "Speaking practice"
+      ],
+      "rows": [
+        {
+          "label": "Ages 12 to 17",
+          "cells": [5.5, 2.2, 1.8, 1.5]
+        },
+        {
+          "label": "Ages 18 to 24",
+          "cells": [4.0, 3.6, 3.4, 2.8]
+        },
+        {
+          "label": "Ages 25 to 39",
+          "cells": [2.1, 4.4, 2.9, 2.2]
+        },
+        {
+          "label": "Ages 40 and over",
+          "cells": [1.6, 2.8, 3.8, 1.4]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Thời gian học trên lớp giảm dần theo độ tuổi, từ mức cao nhất 5.5 giờ mỗi tuần ở nhóm 12 đến 17 tuổi xuống còn 1.6 giờ ở nhóm từ 40 tuổi trở lên.",
+      "Người học từ 25 đến 39 tuổi sử dụng ứng dụng tự học nhiều nhất (4.4 giờ mỗi tuần), trong khi nhóm 40 tuổi trở lên ưu tiên đọc và xem phương tiện truyền thông (3.8 giờ).",
+      "Nhóm 18 đến 24 tuổi dành nhiều thời gian nhất cho luyện nói (2.8 giờ) và có tổng thời lượng học cân bằng qua cả bốn hoạt động."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn đạt lại đề bài: bảng trình bày số giờ trung bình mỗi tuần mà bốn nhóm tuổi dành cho bốn hình thức học ngoại ngữ theo khảo sát năm 2023.",
+      "overview": "Chỉ ra xu hướng rõ nét: người trẻ phụ thuộc nhiều vào lớp học chính quy, còn người trưởng thành chuyển sang tự học qua ứng dụng và đọc tài liệu; thực hành nói nhìn chung chiếm ít thời gian nhất.",
+      "body1": "Mô tả hai nhóm trẻ hơn: nhóm 12 đến 17 tuổi dẫn đầu thời gian học trên lớp (5.5 giờ) nhưng dành ít giờ cho ứng dụng (2.2), đọc hiểu (1.8) và luyện nói (1.5); nhóm 18 đến 24 tuổi phân bổ đồng đều hơn với 4.0 giờ trên lớp, 3.6 giờ dùng ứng dụng, 3.4 giờ đọc và dẫn đầu luyện nói ở mức 2.8 giờ.",
+      "body2": "So sánh hai nhóm lớn tuổi hơn: nhóm 25 đến 39 tuổi dành ít thời gian lên lớp hơn hẳn (2.1 giờ) và tập trung vào ứng dụng tự học (4.4 giờ) cùng đọc hiểu (2.9 giờ) và nói (2.2 giờ); nhóm 40 tuổi trở lên ít học trên lớp nhất (1.6 giờ) và ít luyện nói nhất (1.4 giờ), chủ yếu học qua đọc và truyền thông (3.8 giờ) và ứng dụng (2.8 giờ)."
+    },
+    "hints": [
+      "Có thể chia thân bài theo nhóm tuổi (hai nhóm dưới 25 tuổi vào Body 1, hai nhóm từ 25 tuổi trở lên vào Body 2) để dễ thấy sự chuyển dịch phương pháp học.",
+      "Ghi nhớ số thập phân có phần .0 như 4.0 để giữ sự chính xác khi đối chiếu.",
+      "Nhấn mạnh rằng ở hầu hết mọi lứa tuổi, 'Speaking practice' luôn là kỹ năng được đầu tư ít giờ nhất."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai cấu trúc 'spend time to learn' thay vì 'spend time learning' hoặc 'spend hours on classroom lessons'.",
+      "Nhầm đơn vị thành 'hours per day' do đọc lướt tiêu đề bảng."
+    ],
+    "modelBand75En": "The table compares the average weekly hours devoted to four language-learning activities by four age groups in 2023.\n\nOverall, classroom instruction declined steadily with age, whereas older learners relied more heavily on self-study apps and reading or media exposure. Across almost every age bracket, speaking practice received the smallest share of weekly study time.\n\nAmong younger learners, the 12-to-17 age group spent the most time in formal classrooms at 5.5 hours per week, while allocating much less time to apps (2.2 hours), reading and media (1.8 hours), and speaking practice (1.5 hours). Learners aged 18 to 24 maintained the most balanced schedule, averaging 4.0 hours in class, 3.6 hours on apps, 3.4 hours on reading and media, and a survey-high 2.8 hours on speaking.\n\nBy contrast, older adults attended far fewer classes. Those aged 25 to 39 led in app-based study at 4.4 hours weekly, alongside 2.9 hours of reading, 2.2 hours of speaking, and 2.1 hours in classrooms. Finally, learners aged 40 and over logged the least classroom time (1.6 hours) and speaking practice (1.4 hours), favouring reading and media (3.8 hours) over apps (2.8 hours).",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ nắm bắt trục biến thiên theo độ tuổi: lớp học giảm dần trong khi tự học tăng lên. Tác giả tránh được lỗi liệt kê khô khan bằng cách gộp thông tin theo từng nhóm tuổi và nhấn mạnh điểm nổi bật của từng nhóm (most balanced schedule, survey-high 2.8 hours, favouring reading over apps).",
+    "usefulExpressions": [
+      "declined steadily with age",
+      "maintained the most balanced schedule",
+      "a survey-high 2.8 hours",
+      "logged the least classroom time"
+    ]
+  },
+  {
+    "id": "wt1-137",
+    "title": "Khối lượng rác thải tái chế theo vật liệu giai đoạn 2005 đến 2023",
+    "skill": "writing_task_1",
+    "topic": "recycling-tonnage-material",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Phân tích bảng biến động theo thời gian gồm năm nhóm vật liệu tái chế qua ba năm 2005, 2014 và 2023",
+      "Phân biệt vật liệu tăng trưởng bùng nổ (rác hữu cơ, nhựa) với vật liệu tăng chậm hoặc chững lại (giấy)",
+      "Sử dụng từ vựng miêu tả sự thay đổi thứ hạng và tỷ lệ tăng gấp bội"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Cả ba năm thống kê (2005, 2014, 2023) đều thuộc quá khứ, do đó dùng thì quá khứ đơn (climbed, quadrupled, peaked, slipped).",
+    "promptEn": "The table summarizes the amount of municipal waste recycled, in thousands of tonnes, across five material categories in a European city in 2005, 2014, and 2023.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Municipal waste recycled by material category",
+      "unitNote": "Thousand tonnes",
+      "columns": [
+        "2005 (thousand tonnes)",
+        "2014 (thousand tonnes)",
+        "2023 (thousand tonnes)"
+      ],
+      "rows": [
+        {
+          "label": "Paper & cardboard",
+          "cells": [84, 96, 91]
+        },
+        {
+          "label": "Organic waste",
+          "cells": [19, 48, 83]
+        },
+        {
+          "label": "Glass",
+          "cells": [42, 58, 74]
+        },
+        {
+          "label": "Plastics",
+          "cells": [14, 34, 62]
+        },
+        {
+          "label": "Metals",
+          "cells": [28, 35, 46]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Giấy và bìa cứng luôn dẫn đầu về khối lượng tái chế trong cả ba năm dù giảm nhẹ từ 96 nghìn tấn (2014) xuống 91 nghìn tấn (2023).",
+      "Rác thải hữu cơ và nhựa đạt mức tăng trưởng vượt trội nhất, trong đó rác hữu cơ tăng hơn bốn lần từ 19 lên 83 nghìn tấn và nhựa tăng hơn bốn lần từ 14 lên 62 nghìn tấn.",
+      "Kim loại tăng chậm hơn (từ 28 lên 46 nghìn tấn) và trở thành nhóm có sản lượng tái chế thấp nhất vào năm 2023."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn đạt lại đề bài: bảng thống kê khối lượng năm loại vật liệu rác đô thị được tái chế (tính bằng nghìn tấn) tại một thành phố châu Âu trong các năm 2005, 2014 và 2023.",
+      "overview": "Chỉ ra sự gia tăng mạnh mẽ ở hầu hết các vật liệu, nổi bật là đà bứt phá của rác hữu cơ và nhựa, trong khi giấy và bìa cứng vẫn giữ ngôi đầu dù chững lại ở giai đoạn sau.",
+      "body1": "Mô tả hai nhóm lớn nhất năm 2023: Paper & cardboard (84 lên 96 nghìn tấn năm 2014 rồi giảm nhẹ còn 91 nghìn tấn năm 2023) và Organic waste (tăng vọt từ 19 lên 48 rồi 83 nghìn tấn, tiệm cận vị trí dẫn đầu).",
+      "body2": "So sánh ba nhóm còn lại: Glass tăng đều từ 42 lên 58 và 74 nghìn tấn; Plastics nhảy vọt từ mức thấp nhất 14 nghìn tấn năm 2005 lên 34 và 62 nghìn tấn năm 2023; Metals tăng khiêm tốn từ 28 lên 35 và 46 nghìn tấn, tụt xuống vị trí cuối bảng."
+    },
+    "hints": [
+      "So sánh hai mốc 2005 và 2023 cho thấy nhựa và rác hữu cơ đều tăng hơn 4 lần (more than quadrupled); đây là chi tiết đắt giá cho Overview và Body.",
+      "Nhớ chỉ ra sự đảo chiều vị trí cuối bảng: năm 2005 Plastics thấp nhất (14) nhưng đến 2023 Metals mới là nhóm thấp nhất (46).",
+      "Ghi rõ đơn vị 'thousand tonnes' để tránh nhầm với con số hàng chục tấn."
+    ],
+    "vietL1TrapsVi": [
+      "Lỗi viết 'paper and cardboard was recycled increased' do ghép sai hai động từ chia thì trong một mệnh đề.",
+      "Quên dấu hiệu số nhiều của 'plastics' và 'metals' khi đề bài phân loại các nhóm vật liệu."
+    ],
+    "modelBand75En": "The table illustrates the quantities of five recyclable materials collected in a European city in 2005, 2014, and 2023, measured in thousand tonnes.\n\nOverall, recycling volumes rose markedly across all categories over the eighteen-year period, driven by dramatic gains in organic waste and plastics. Paper and cardboard remained the single largest stream throughout, despite a slight dip after 2014.\n\nIn the two leading categories by 2023, paper and cardboard increased from 84 thousand tonnes in 2005 to a peak of 96 thousand tonnes in 2014 before edging down to 91 thousand tonnes in 2023. By contrast, organic waste experienced rapid expansion, more than quadrupling from 19 thousand tonnes in 2005 to 48 thousand in 2014 and 83 thousand tonnes in 2023, nearly matching paper.\n\nAmong the remaining materials, glass grew at a steady pace, climbing by 16 thousand tonnes each interval from 42 to 58 and finally 74 thousand tonnes. Plastics started lowest at just 14 thousand tonnes in 2005, yet surged to 34 thousand in 2014 and 62 thousand tonnes in 2023, overtaking metals, which rose more modestly from 28 to 35 and 46 thousand tonnes.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ cấu trúc rõ ràng theo quy mô năm 2023 và chỉ ra chính xác nhịp độ tăng trưởng đặc biệt của kính (tăng đều 16 nghìn tấn mỗi giai đoạn) cũng như sự bứt phá gấp hơn 4 lần của rác hữu cơ và nhựa. Ngôn ngữ học thuật mượt mà với cụm 'edging down', 'more than quadrupling', 'nearly matching'.",
+    "usefulExpressions": [
+      "remained the single largest stream",
+      "more than quadrupling from ... to ...",
+      "grew at a steady pace",
+      "overtaking ..., which rose more modestly"
+    ]
+  },
+  {
+    "id": "wt1-138",
+    "title": "Cường độ tiêu thụ năng lượng theo ngành công nghiệp đến năm 2030",
+    "skill": "writing_task_1",
+    "topic": "energy-intensity-industry",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Xử lý thành thạo bảng kết hợp dữ liệu quá khứ (2010, 2020) và dự báo tương lai (2030)",
+      "Diễn đạt chính xác khái niệm cường độ năng lượng giảm đồng nghĩa với hiệu suất năng lượng cải thiện",
+      "Phân tách nhóm công nghiệp nặng tiêu tốn nhiều năng lượng với nhóm công nghiệp nhẹ"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Bảng kết hợp dữ liệu quá khứ (2010, 2020) dùng thì quá khứ đơn (fell, dropped, consumed) và số liệu dự báo cho năm 2030 dùng cấu trúc tương lai dự kiến (is projected to, is forecast to, will decline).",
+    "promptEn": "The table shows energy intensity, measured in megajoules per US dollar of economic output (MJ/USD), across five industrial sectors in 2010 and 2020, along with projections for 2030.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Industrial energy intensity: historical and projected",
+      "unitNote": "Megajoules per US dollar of output (MJ/USD)",
+      "columns": [
+        "2010 (MJ/USD)",
+        "2020 (MJ/USD)",
+        "2030 projected (MJ/USD)"
+      ],
+      "rows": [
+        {
+          "label": "Steel & metals",
+          "cells": [18.4, 15.2, 11.8]
+        },
+        {
+          "label": "Cement & glass",
+          "cells": [16.0, 14.1, 11.5]
+        },
+        {
+          "label": "Chemicals",
+          "cells": [14.6, 11.9, 8.7]
+        },
+        {
+          "label": "Food processing",
+          "cells": [5.8, 4.7, 3.6]
+        },
+        {
+          "label": "Electronics",
+          "cells": [3.2, 2.1, 1.4]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tất cả năm ngành đều giảm cường độ năng lượng từ năm 2010 đến 2020 và được dự báo tiếp tục giảm vào năm 2030, phản ánh hiệu quả sử dụng năng lượng ngày càng cao.",
+      "Ba ngành công nghiệp nặng (thép và kim loại, xi măng và thủy tinh, hóa chất) tiêu tốn năng lượng trên mỗi USD cao gấp nhiều lần so với chế biến thực phẩm và điện tử.",
+      "Ngành thép và kim loại luôn đứng đầu về mức tiêu thụ (18.4 xuống 11.8 MJ/USD), trong khi ngành điện tử luôn thấp nhất (3.2 xuống 1.4 MJ/USD)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: bảng trình bày cường độ năng lượng (tính bằng megajoule trên mỗi USD giá trị sản lượng) của năm ngành công nghiệp trong hai năm 2010, 2020 và dự báo cho năm 2030.",
+      "overview": "Nhấn mạnh xu hướng giảm liên tục trên toàn bộ năm ngành (tức hiệu quả năng lượng cải thiện), đồng thời nêu khoảng cách lớn giữa ba ngành công nghiệp nặng và hai ngành công nghiệp nhẹ.",
+      "body1": "Phân tích ba ngành công nghiệp nặng: Steel & metals giảm từ 18.4 (2010) xuống 15.2 (2020) và dự kiến còn 11.8 MJ/USD (2030); Cement & glass giảm chậm hơn từ 16.0 xuống 14.1 rồi dự báo 11.5; Chemicals giảm mạnh nhất nhóm nặng từ 14.6 xuống 11.9 và dự kiến đạt 8.7 MJ/USD.",
+      "body2": "Trình bày hai ngành công nghiệp nhẹ: Food processing giảm đều từ 5.8 xuống 4.7 và dự kiến 3.6 MJ/USD; Electronics luôn thấp nhất và dự báo giảm hơn một nửa suốt cả giai đoạn, từ 3.2 (2010) xuống 2.1 (2020) và 1.4 MJ/USD (2030)."
+    },
+    "hints": [
+      "Phân biệt rõ ngôn ngữ thực tế quá khứ (declined, fell) với ngôn ngữ dự báo tương lai (is projected to drop, is expected to fall) cho cột 2030.",
+      "Nhận xét thông minh: Chemicals tuy khởi đầu thấp hơn Steel và Cement nhưng đến năm 2030 được dự báo giảm sâu hơn xuống còn 8.7 MJ/USD.",
+      "Luôn giữ đơn vị MJ/USD khi trích dẫn số liệu lần đầu trong đoạn."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng thì quá khứ đơn cho cả cột dự báo năm 2030 (viết 'decreased to 11.8 in 2030' thay vì 'is projected to decline to 11.8 by 2030').",
+      "Hiểu nhầm cường độ năng lượng giảm là sản lượng công nghiệp giảm; thực chất đây là mức năng lượng cần thiết để tạo ra 1 USD giá trị sản phẩm."
+    ],
+    "modelBand75En": "The table details the energy intensity of five industrial sectors in 2010 and 2020, together with projected figures for 2030, measured in megajoules per US dollar of output.\n\nOverall, every sector reduced its energy intensity between 2010 and 2020 and is forecast to become even more energy-efficient by 2030. Throughout the period, heavy industries remain far more energy-intensive than food processing and electronics.\n\nIn the heavy industrial group, steel and metals recorded the highest intensity in 2010 at 18.4 MJ/USD, falling to 15.2 MJ/USD in 2020 and projected to reach 11.8 MJ/USD by 2030. Cement and glass followed closely, declining from 16.0 to 14.1 MJ/USD before an expected drop to 11.5 MJ/USD. Chemicals posted the steepest reduction among heavy sectors, dropping from 14.6 to 11.9 MJ/USD and forecast to fall further to 8.7 MJ/USD.\n\nBy comparison, light manufacturing required substantially less energy per dollar. Food processing fell from 5.8 MJ/USD in 2010 to 4.7 in 2020, with a projected figure of 3.6 MJ/USD in 2030. Electronics remained the least intensive sector, shrinking from 3.2 to 2.1 MJ/USD and expected to halve overall to 1.4 MJ/USD by 2030.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ chuyển đổi linh hoạt giữa thì quá khứ đơn cho năm 2010, 2020 và cấu trúc dự báo cho năm 2030 (is forecast to, projected to reach, an expected drop to). Cách nhóm ba ngành công nghiệp nặng đối chiếu với hai ngành nhẹ giúp làm nổi bật khoảng cách gấp nhiều lần về cường độ năng lượng.",
+    "usefulExpressions": [
+      "together with projected figures for 2030",
+      "is forecast to become even more energy-efficient",
+      "posted the steepest reduction among",
+      "expected to halve overall to"
+    ]
+  },
+  {
+    "id": "wt1-139",
+    "title": "Công suất phòng khách sạn theo bốn mùa tại năm vùng du lịch",
+    "skill": "writing_task_1",
+    "topic": "hotel-occupancy-season",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh bảng tĩnh mô tả chu kỳ công suất theo bốn mùa bằng thì hiện tại đơn",
+      "Nhóm các điểm đến theo mùa cao điểm (mùa hè, mùa đông, và ổn định quanh năm)",
+      "Sử dụng từ vựng miêu tả biến động mùa vụ trong ngành khách sạn"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Bảng phản ánh tỷ lệ lấp đầy phòng trung bình hàng năm theo mùa (chu kỳ lặp lại, không gắn năm quá khứ), nên sử dụng thì hiện tại đơn (peaks, drops, maintains, experiences).",
+    "promptEn": "The table shows average hotel room occupancy rates across four seasons in five distinct tourist regions.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Average hotel occupancy rates by season",
+      "unitNote": "Occupancy rate (%)",
+      "columns": [
+        "Spring (%)",
+        "Summer (%)",
+        "Autumn (%)",
+        "Winter (%)"
+      ],
+      "rows": [
+        {
+          "label": "Historic Capitals",
+          "cells": [79, 84, 76, 61]
+        },
+        {
+          "label": "Coastal Resorts",
+          "cells": [64, 92, 58, 34]
+        },
+        {
+          "label": "Lake Districts",
+          "cells": [57, 85, 63, 39]
+        },
+        {
+          "label": "Alpine Villages",
+          "cells": [48, 62, 51, 88]
+        },
+        {
+          "label": "Desert Oases",
+          "cells": [72, 29, 78, 82]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Trừ các thủ đô lịch sử duy trì công suất cao quanh năm (61% đến 84%), bốn vùng còn lại biến động mạnh theo thời tiết từng mùa.",
+      "Khu nghỉ dưỡng ven biển và vùng hồ đạt đỉnh vào mùa hè (92% và 85%) rồi giảm sâu vào mùa đông (34% và 39%).",
+      "Ngược lại, các ngôi làng vùng núi cao và ốc đảo sa mạc thu hút khách mạnh nhất vào mùa đông (88% và 82%), riêng ốc đảo sa mạc tụt xuống mức thấp nhất toàn bảng là 29% vào mùa hè."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải lại đề bài: bảng thống kê tỷ lệ lấp đầy phòng khách sạn trung bình theo bốn mùa tại năm loại hình điểm đến du lịch khác nhau.",
+      "overview": "Nêu bật sự tương phản giữa nhóm điểm đến mùa hè (ven biển, vùng hồ), nhóm điểm đến mùa đông (núi cao, sa mạc) và thủ đô lịch sử vốn giữ tỷ lệ cao ổn định suốt cả năm.",
+      "body1": "Trình bày nhóm có công suất cao vào mùa hè và nhóm ổn định: Coastal Resorts đạt đỉnh cao nhất bảng ở mức 92% vào mùa hè trước khi giảm xuống 34% vào mùa đông (xuân 64%, thu 58%); Lake Districts tương tự với 85% vào mùa hè và 39% vào mùa đông (xuân 57%, thu 63%); Historic Capitals ổn định ở mức 79% (xuân), 84% (hè), 76% (thu) và 61% (đông).",
+      "body2": "Phân tích hai vùng đạt đỉnh mùa đông: Alpine Villages đạt 88% vào mùa đông, giảm xuống 62% vào mùa hè và khoảng một nửa vào xuân (48%) và thu (51%); Desert Oases ghi nhận mức 82% vào mùa đông, 78% vào mùa thu và 72% vào mùa xuân, nhưng lao dốc còn 29% vào mùa hè."
+    },
+    "hints": [
+      "Nhóm các vùng theo mô hình mùa vụ (nhóm đỉnh mùa hè và ổn định ở Body 1, nhóm đỉnh mùa đông ở Body 2) sẽ logic hơn nhiều so với đi từng hàng ngẫu nhiên.",
+      "Nhấn mạnh biên độ dao động cực đại của Coastal Resorts (từ 92% xuống 34%) và Desert Oases (từ 82% xuống 29%).",
+      "Chú ý dùng thì hiện tại đơn vì đây là quy luật trung bình theo mùa."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng sai giới từ trước tên mùa: viết 'at summer' hoặc 'on winter' thay vì 'in summer', 'during the winter months'.",
+      "Viết lặp đi lặp lại 'occupancy rate was' bằng thì quá khứ thay vì hiện tại đơn."
+    ],
+    "modelBand75En": "The table compares average seasonal hotel occupancy rates across five types of tourist destinations.\n\nOverall, while historic capitals sustain relatively strong occupancy throughout the year, the other four regions exhibit sharp seasonal swings. Coastal resorts and lake districts peak in summer, whereas alpine villages and desert oases experience their busiest months in winter.\n\nCoastal resorts record the highest single figure in the table at 92% during summer, alongside 64% in spring and 58% in autumn, before dropping sharply to 34% in winter. Lake districts follow a closely parallel pattern, peaking at 85% in summer, recording 57% in spring and 63% in autumn, and falling to 39% in winter. Meanwhile, historic capitals show the narrowest variation, remaining high across spring (79%), summer (84%), and autumn (76%), and dipping only to 61% in winter.\n\nConversely, alpine villages reach an 88% winter peak, compared with 62% in summer and roughly half capacity in spring (48%) and autumn (51%). Desert oases also thrive in winter (82%), autumn (78%), and spring (72%), yet plunge to the table's lowest rate of 29% in summer.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ phân nhóm theo quy luật khí hậu mùa vụ rất hợp lý và sử dụng thì hiện tại đơn chuẩn xác. Các cặp động từ đối lập như sustain vs. exhibit sharp swings, peak vs. plunge, cùng cấu trúc ước lượng 'roughly half capacity' làm nổi bật bức tranh so sánh.",
+    "usefulExpressions": [
+      "exhibit sharp seasonal swings",
+      "follow a closely parallel pattern",
+      "show the narrowest variation",
+      "plunge to the table's lowest rate of"
+    ]
+  },
+  {
+    "id": "wt1-140",
+    "title": "Tốc độ internet cố định tại năm quốc gia giai đoạn 2018 đến 2024",
+    "skill": "writing_task_1",
+    "topic": "household-internet-speeds",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "Phân tích bảng biến động tốc độ băng thông rộng cố định qua ba mốc năm 2018, 2021 và 2024",
+      "Kết hợp so sánh thứ hạng ban đầu với tốc độ tăng trưởng tương đối (gấp đôi, gấp năm lần)",
+      "Diễn đạt chính xác đơn vị tốc độ mạng (Mbps) và phép so sánh đảo chiều thứ hạng"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Dữ liệu đo vào các năm 2018, 2021 và 2024 đều thuộc quá khứ (tính từ thời điểm hiện tại năm 2026), do đó dùng thì quá khứ đơn xuyên suốt bài viết (rose, surged, quintupled, overtook).",
+    "promptEn": "The table presents median fixed broadband download speeds, measured in megabits per second (Mbps), in five countries in 2018, 2021, and 2024.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Median fixed broadband download speeds (2018-2024)",
+      "unitNote": "Megabits per second (Mbps)",
+      "columns": [
+        "2018 (Mbps)",
+        "2021 (Mbps)",
+        "2024 (Mbps)"
+      ],
+      "rows": [
+        {
+          "label": "Singapore",
+          "cells": [118, 184, 275]
+        },
+        {
+          "label": "South Korea",
+          "cells": [112, 168, 224]
+        },
+        {
+          "label": "United States",
+          "cells": [64, 115, 210]
+        },
+        {
+          "label": "Brazil",
+          "cells": [24, 52, 136]
+        },
+        {
+          "label": "Germany",
+          "cells": [48, 76, 108]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tốc độ tải xuống băng thông rộng tăng nhanh ở cả năm quốc gia từ 2018 đến 2024.",
+      "Singapore giữ vững ngôi đầu trong cả ba năm và đạt 275 Mbps vào năm 2024, trong khi Hàn Quốc tăng đúng gấp đôi từ 112 lên 224 Mbps.",
+      "Mỹ và Brazil có tốc độ tăng trưởng tương đối mạnh nhất; đặc biệt Brazil tăng hơn năm lần từ 24 lên 136 Mbps, vượt qua Đức (108 Mbps) để thoát khỏi vị trí cuối bảng."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: bảng thống kê tốc độ tải xuống trung vị của mạng băng thông rộng cố định (Mbps) tại năm quốc gia vào các năm 2018, 2021 và 2024.",
+      "overview": "Nêu xu hướng tăng tốc mạnh mẽ trên toàn bộ năm nước, trong đó Singapore luôn dẫn đầu, còn Mỹ và Brazil rút ngắn đáng kể khoảng cách với nhóm đầu; riêng Brazil vượt qua Đức vào năm 2024.",
+      "body1": "Trình bày hai quốc gia châu Á dẫn đầu cùng bước nhảy vọt của Mỹ: Singapore tăng từ 118 lên 184 rồi 275 Mbps; South Korea tăng đều từ 112 lên 168 và đạt đúng gấp đôi ở mức 224 Mbps; United States tăng hơn ba lần từ 64 lên 115 và tiệm cận Hàn Quốc với 210 Mbps.",
+      "body2": "Đối chiếu Brazil và Germany: năm 2018 Brazil đứng cuối ở mức 24 Mbps (bằng một nửa Đức ở mức 48 Mbps), tăng lên 52 Mbps năm 2021 so với 76 Mbps của Đức, rồi bứt phá lên 136 Mbps vào năm 2024 để vượt mặt Đức (108 Mbps)."
+    },
+    "hints": [
+      "Chú ý các tỷ lệ đẹp trong bảng: South Korea tăng đúng gấp đôi (112 lên 224), Brazil tăng hơn 5 lần (24 lên 136), US tăng hơn 3 lần (64 lên 210).",
+      "Làm rõ sự đổi chỗ giữa Brazil và Germany ở vị trí thứ tư và thứ năm vào năm 2024.",
+      "Viết đầy đủ đơn vị Mbps khi trích số liệu để đảm bảo độ chính xác."
+    ],
+    "vietL1TrapsVi": [
+      "Quên chia quá khứ đơn khi thấy năm 2024 vẫn còn gần hiện tại.",
+      "Dùng sai tính từ 'fastly' thay vì trạng từ 'fast' hoặc 'rapidly' (viết 'internet grew fastly' là sai ngữ pháp)."
+    ],
+    "modelBand75En": "The table tracks median fixed broadband download speeds across five countries in 2018, 2021, and 2024, measured in megabits per second (Mbps).\n\nOverall, connection speeds accelerated substantially in all five nations over the six-year period. Singapore maintained the fastest broadband throughout, while the United States and Brazil achieved the steepest relative gains, with Brazil overtaking Germany by 2024.\n\nAmong the top three nations, Singapore rose steadily from 118 Mbps in 2018 to 184 Mbps in 2021 before reaching a peak of 275 Mbps in 2024. South Korea followed in second place, doubling precisely from 112 Mbps in 2018 to 168 Mbps in 2021 and 224 Mbps in 2024. Meanwhile, the United States narrowed the gap dramatically, more than tripling from 64 Mbps to 115 Mbps and climbing to 210 Mbps in 2024.\n\nIn the lower half of the table, Brazil started lowest at 24 Mbps in 2018, exactly half of Germany's 48 Mbps. Although Germany still led at 76 Mbps versus Brazil's 52 Mbps in 2021, Brazil more than quintupled its 2018 speed to reach 136 Mbps in 2024, surpassing Germany at 108 Mbps.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ khai thác chính xác các tỷ lệ tăng trưởng đặc trưng (doubling precisely, more than tripling, exactly half of, more than quintupled) và làm rõ bước ngoặt đảo vị trí giữa Brazil và Đức. Ngôn ngữ học thuật cô đọng, phân chia hai nhóm rõ ràng và không mắc lỗi thì.",
+    "usefulExpressions": [
+      "accelerated substantially in all five nations",
+      "narrowed the gap dramatically",
+      "doubling precisely from ... to ...",
+      "more than quintupled its 2018 speed"
+    ]
+  }
+]

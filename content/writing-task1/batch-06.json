@@ -1,0 +1,799 @@
+[
+  {
+    "id": "wt1-051",
+    "title": "Bảng số liệu về hệ thống tàu điện ngầm tại sáu thành phố lớn",
+    "skill": "writing_task_1",
+    "topic": "urban-transport",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Biết cách nhóm các hàng trong bảng theo năm khánh thành hoặc quy mô khai thác thay vì liệt kê từng thành phố",
+      "Sử dụng linh hoạt thì quá khứ đơn cho năm mở cửa và thì hiện tại đơn cho độ dài tuyến và lượng hành khách",
+      "So sánh chính xác sự chênh lệch giữa mạng lưới lâu đời nhất và mạng lưới có lưu lượng khách cao nhất"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Bảng kết hợp dữ liệu lịch sử (năm khánh thành) và thông số hiện tại không gắn mốc thời gian cụ thể trong tương lai hay quá khứ. Dùng thì quá khứ đơn cho cột năm mở cửa (opened in 1863) và thì hiện tại đơn cho độ dài đường ray cùng lượng hành khách hàng năm.",
+    "promptEn": "The table below gives information about underground railway systems in six major cities across three categories: opening year, total route length, and annual passenger numbers.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Underground railway networks in six cities",
+      "unitNote": "Opening year, route length in kilometres, and annual ridership in millions",
+      "columns": [
+        "Year opened",
+        "Route length (km)",
+        "Annual passengers (millions)"
+      ],
+      "rows": [
+        {
+          "label": "London",
+          "cells": [1863, 402, 1180]
+        },
+        {
+          "label": "Paris",
+          "cells": [1900, 226, 1410]
+        },
+        {
+          "label": "Tokyo",
+          "cells": [1927, 195, 2490]
+        },
+        {
+          "label": "Seoul",
+          "cells": [1974, 327, 2150]
+        },
+        {
+          "label": "Madrid",
+          "cells": [1919, 294, 650]
+        },
+        {
+          "label": "New York",
+          "cells": [1904, 399, 1120]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Ba hệ thống lâu đời và có chiều dài lớn (London, New York, Paris) lại không phải là những nơi có lượng hành khách cao nhất.",
+      "Tokyo và Seoul tuy mở cửa muộn hơn nhiều nhưng dẫn đầu tuyệt đối về số lượt khách hàng năm, đều vượt mốc 2000 triệu lượt.",
+      "Madrid có chiều dài tuyến khá lớn (294 km) nhưng lượng khách thấp nhất trong sáu thành phố (650 triệu)."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải lại đề bài: bảng thống kê năm đi vào hoạt động, chiều dài tuyến tính bằng km và lưu lượng hành khách mỗi năm của tàu điện ngầm tại sáu đô thị lớn.",
+      "overview": "Nêu hai điểm nổi bật: các mạng lưới lâu đời hơn thường dài hơn (đặc biệt London và New York), nhưng hai hệ thống châu Á (Tokyo và Seoul) lại vận chuyển nhiều hành khách nhất.",
+      "body1": "Mô tả nhóm ba thành phố mở cửa sớm và có quy mô hạ tầng lớn hoặc trung bình: London (1863, 402 km, 1180 triệu khách), New York (1904, 399 km, 1120 triệu khách) và Paris (1900, 226 km, 1410 triệu khách).",
+      "body2": "So sánh ba thành phố còn lại: Tokyo (1927) ngắn nhất với 195 km nhưng đông khách nhất (2490 triệu), Seoul (1974) dài 327 km phục vụ 2150 triệu khách, và Madrid (1919) đạt 294 km nhưng chỉ có 650 triệu khách."
+    },
+    "hints": [
+      "Ở Overview, đừng chép lại số liệu cụ thể mà hãy chỉ ra mối liên hệ ngược giữa tuổi đời hoặc độ dài tuyến với lượng hành khách.",
+      "Chia 6 thành phố thành 2 nhóm rõ ràng: nhóm phương Tây (London, New York, Paris, Madrid) hoặc nhóm lâu đời (trước 1920) so với nhóm mở sau năm 1920 (Tokyo, Seoul).",
+      "Chú ý đơn vị của từng cột để không viết nhầm 2490 thành 2490 người thay vì 2490 million passengers."
+    ],
+    "vietL1TrapsVi": [
+      "Nhiều bạn người Việt dùng toàn bộ thì quá khứ đơn cho cả bảng vì thấy cột năm 1863, dẫn đến sai thì khi mô tả chiều dài và lượng khách hiện tại.",
+      "Lỗi dịch thô kiểu 'London has the longest length': nên viết tự nhiên là 'London operates the most extensive network, spanning 402 km'."
+    ],
+    "modelBand75En": "The table compares six major metropolitan underground railway networks in terms of their opening date, total track length, and yearly ridership.\n\nOverall, older networks in London and New York feature the longest routes, whereas the two Asian systems in Tokyo and Seoul carry significantly more passengers annually despite shorter track lengths in Tokyo's case.\n\nAmong the earliest systems, London opened first in 1863 and remains the longest at 402 km, transporting 1180 million passengers each year. New York follows closely in route length at 399 km, having commenced operations in 1904, with a comparable annual ridership of 1120 million. Paris launched in 1900 with a shorter 226 km network, yet it accommodates 1410 million riders per year, exceeding both London and New York.\n\nIn contrast, Madrid opened in 1919 and covers 294 km, but attracts the lowest passenger volume at just 650 million. Meanwhile, Tokyo, inaugurated in 1927, has the shortest network at 195 km while recording the highest ridership at 2490 million. Seoul, the newest network opened in 1974, spans 327 km and serves 2150 million commuters annually.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ cấu trúc mạch lạc, tách rõ hai nhóm đối tượng để so sánh tương phản thay vì kể lần lượt từ trên xuống dưới. Tác giả xử lý chuẩn xác sự phối hợp thì (opened/launched/inaugurated ở quá khứ đơn đi kèm remains/covers/serves ở hiện tại đơn), trích dẫn đầy đủ số liệu chính xác từ cả ba cột và sử dụng từ vựng học thuật tự nhiên như metropolitan, track length, annual ridership, accommodates.",
+    "usefulExpressions": [
+      "in terms of their opening date, total track length, and yearly ridership",
+      "commenced operations in",
+      "accommodates ... riders per year",
+      "while recording the highest ridership at"
+    ]
+  },
+  {
+    "id": "wt1-052",
+    "title": "So sánh tỷ lệ biết chữ, số năm đi học và thu nhập tại năm quốc gia",
+    "skill": "writing_task_1",
+    "topic": "socioeconomic-development",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả bảng dữ liệu đa chỉ số phản ánh mối tương quan giữa giáo dục và thu nhập bình quân",
+      "Sử dụng chính xác thì quá khứ đơn khi đề bài nêu rõ năm khảo sát (2022)",
+      "Diễn đạt các cấu trúc so sánh bậc nhất, so sánh bội số và tương quan đồng biến"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Đề bài quy định rõ dữ liệu được thu thập vào năm 2022, vì vậy toàn bộ bài báo cáo phải dùng thì quá khứ đơn (stood at, recorded, averaged, earned).",
+    "promptEn": "The table summarizes adult literacy rates, average years of schooling, and GDP per capita across five developing countries in 2022.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Literacy, schooling, and GDP per capita in five nations (2022)",
+      "unitNote": "Literacy rate (%), mean schooling (years), GDP per capita (thousand USD)",
+      "columns": [
+        "Adult literacy (%)",
+        "Mean schooling (years)",
+        "GDP per capita (thousand USD)"
+      ],
+      "rows": [
+        {
+          "label": "Chile",
+          "cells": [97.1, 10.9, 15.4]
+        },
+        {
+          "label": "Vietnam",
+          "cells": [95.8, 8.4, 4.2]
+        },
+        {
+          "label": "Indonesia",
+          "cells": [96.0, 8.6, 4.8]
+        },
+        {
+          "label": "Morocco",
+          "cells": [75.9, 6.1, 3.6]
+        },
+        {
+          "label": "Kenya",
+          "cells": [82.6, 6.7, 2.1]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Ba quốc gia có tỷ lệ biết chữ trên 95% (Chile, Indonesia, Vietnam) đều có số năm đi học trung bình từ 8.4 năm trở lên.",
+      "Chile dẫn đầu cả ba chỉ số, đặc biệt GDP bình quân đầu người cao gấp hơn ba lần so với Indonesia và Vietnam.",
+      "Morocco có tỷ lệ biết chữ thấp nhất (75.9%) nhưng GDP bình quân đầu người vẫn cao hơn Kenya (3.6 nghìn USD so với 2.1 nghìn USD)."
+    ],
+    "outlineVi": {
+      "introduction": "Paraphrase đề bài: bảng trình bày ba chỉ số kinh tế xã hội gồm tỷ lệ người lớn biết chữ, số năm đi học trung bình và GDP bình quân đầu người tại năm quốc gia vào năm 2022.",
+      "overview": "Nhấn mạnh xu hướng chung: các nước có trình độ học vấn và số năm đi học cao hơn thường có GDP bình quân cao hơn, trong đó Chile đứng đầu toàn diện còn Morocco và Kenya tụt lại ở các chỉ số giáo dục.",
+      "body1": "Phân tích nhóm ba nước có tỷ lệ biết chữ cao (Chile 97.1%, Indonesia 96.0%, Vietnam 95.8%), chỉ ra khoảng cách lớn về thu nhập giữa Chile (15.4 nghìn USD, 10.9 năm học) với Indonesia (4.8 nghìn USD, 8.6 năm) và Vietnam (4.2 nghìn USD, 8.4 năm).",
+      "body2": "Phân tích nhóm hai nước còn lại: Kenya đạt tỷ lệ biết chữ 82.6% và 6.7 năm học nhưng GDP thấp nhất (2.1 nghìn USD), ngược lại Morocco có tỷ lệ biết chữ thấp nhất (75.9%, 6.1 năm) song GDP nhỉnh hơn ở mức 3.6 nghìn USD."
+    },
+    "hints": [
+      "Nhìn kỹ cột GDP để phát hiện điểm ngoại lệ: tỷ lệ biết chữ của Vietnam và Indonesia gần ngang Chile, nhưng GDP của Chile lại vượt trội hoàn toàn.",
+      "Nhóm Chile, Indonesia và Vietnam vào Body 1 vì cùng vượt ngưỡng 95% biết chữ; tách Morocco và Kenya sang Body 2 để đối chiếu sự đảo chiều giữa học vấn và GDP.",
+      "Nhớ ghi rõ đơn vị 'thousand USD' hoặc chuyển đổi nhất quán khi trích số liệu từ bảng."
+    ],
+    "vietL1TrapsVi": [
+      "Quên chia động từ ở quá khứ đơn khi thấy số liệu tĩnh của năm 2022, viết nhầm thành 'Chile has the highest GDP'.",
+      "Nhầm lẫn giữa 'percentage' và 'years' khi ghép số liệu vào một câu, ví dụ viết 'averaged 8.4%' thay vì '8.4 years'."
+    ],
+    "modelBand75En": "The table provides data on adult literacy, average years of formal education, and GDP per capita across five countries in 2022.\n\nOverall, nations with higher literacy rates and longer schooling tended to generate greater economic output per person, with Chile leading all three measures by a wide margin. However, higher literacy did not always correspond to higher income among the lower-ranking countries.\n\nChile recorded the strongest figures across the board, achieving a 97.1% literacy rate, 10.9 years of mean schooling, and a GDP per capita of 15.4 thousand USD. Although Indonesia and Vietnam matched Chile closely in literacy at 96.0% and 95.8% respectively, their average schooling durations were shorter, at 8.6 and 8.4 years, and their per-capita GDP stood at less than a third of Chile's level, at 4.8 thousand USD and 4.2 thousand USD.\n\nIn contrast, Kenya and Morocco lagged behind in educational attainment. Kenya registered an 82.6% literacy rate and 6.7 years of schooling, yet posted the lowest GDP per capita at 2.1 thousand USD. Morocco had the lowest literacy rate at 75.9% and 6.1 years of schooling, but its income reached 3.6 thousand USD.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ xác định đúng trọng tâm tương quan trong bảng và nêu bật được hai điểm bất tương xứng quan trọng: khoảng cách thu nhập của Chile so với Vietnam/Indonesia và sự đảo chiều giữa Kenya với Morocco. Ngữ pháp sử dụng nhất quán thì quá khứ đơn, kết hợp mượt mà cấu trúc nhượng bộ (Although, yet) và cách diễn đạt bội số chính xác (less than a third of).",
+    "usefulExpressions": [
+      "recorded the strongest figures across the board",
+      "stood at less than a third of",
+      "lagged behind in educational attainment",
+      "did not always correspond to higher income"
+    ]
+  },
+  {
+    "id": "wt1-053",
+    "title": "Sản lượng sữa bò tại năm quốc gia qua hai thập kỷ",
+    "skill": "writing_task_1",
+    "topic": "agriculture-industry",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả xu hướng thay đổi theo thời gian trong bảng số liệu qua ba mốc năm quá khứ (2000, 2010, 2020)",
+      "Phân biệt nhóm quốc gia tăng trưởng mạnh (Ấn Độ, Brazil, New Zealand) và nhóm tăng trưởng chậm hoặc ổn định (Mỹ, Đức)",
+      "Sử dụng từ vựng mô tả mức tăng trưởng về sản lượng nông nghiệp chuẩn xác"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Cả ba mốc thời gian 2000, 2010 và 2020 đều nằm hoàn toàn trong quá khứ, do đó cần dùng thì quá khứ đơn (rose, expanded, grew, remained) xuyên suốt bài viết.",
+    "promptEn": "The table illustrates annual cow milk production, measured in million metric tonnes, across five major producing nations in 2000, 2010, and 2020.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Annual cow milk output in five countries (2000, 2010, 2020)",
+      "unitNote": "Million metric tonnes per year",
+      "columns": [
+        "2000",
+        "2010",
+        "2020"
+      ],
+      "rows": [
+        {
+          "label": "United States",
+          "cells": [76.0, 87.5, 101.3]
+        },
+        {
+          "label": "India",
+          "cells": [33.0, 54.9, 96.4]
+        },
+        {
+          "label": "Germany",
+          "cells": [28.3, 29.6, 33.2]
+        },
+        {
+          "label": "Brazil",
+          "cells": [20.4, 30.7, 36.5]
+        },
+        {
+          "label": "New Zealand",
+          "cells": [12.2, 17.0, 21.9]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Cả năm quốc gia đều ghi nhận sự gia tăng sản lượng sữa bò liên tục từ năm 2000 đến năm 2020.",
+      "Mỹ giữ vị trí dẫn đầu trong cả ba năm khảo sát, vượt mốc 100 triệu tấn vào năm 2020.",
+      "Ấn Độ có tốc độ tăng trưởng nhanh nhất, gần như tăng gấp ba lần và thu hẹp mạnh khoảng cách với Mỹ vào năm 2020."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn đạt lại yêu cầu đề: bảng thống kê lượng sữa bò sản xuất hàng năm (đơn vị triệu tấn) tại năm nước vào các năm 2000, 2010 và 2020.",
+      "overview": "Khái quát hai ý chính: sản lượng tăng ở tất cả các quốc gia trong giai đoạn 20 năm; Mỹ luôn đứng đầu nhưng Ấn Độ đạt mức tăng đột biến nhất.",
+      "body1": "Trình bày hai nước sản xuất hàng đầu là Mỹ và Ấn Độ: Mỹ tăng đều từ 76.0 lên 87.5 rồi đạt 101.3 triệu tấn, trong khi Ấn Độ nhảy vọt từ 33.0 lên 54.9 và gần bắt kịp Mỹ ở mức 96.4 triệu tấn năm 2020.",
+      "body2": "So sánh ba quốc gia có quy mô nhỏ hơn: Brazil vượt qua Đức sau năm 2010 (tăng từ 20.4 lên 30.7 rồi 36.5 triệu tấn), Đức tăng khiêm tốn nhất (28.3 lên 33.2 triệu tấn), còn New Zealand đứng cuối nhưng vẫn tăng gần gấp đôi từ 12.2 lên 21.9 triệu tấn."
+    },
+    "hints": [
+      "Khi cả 5 hàng đều tăng, đừng chỉ viết 'all increased'; hãy tìm ra nước tăng nhanh nhất (India) và nước tăng chậm nhất (Germany) để tạo điểm nhấn trong Overview.",
+      "Nhóm hai nước lớn nhất (United States, India) vào Body 1, và nhóm ba nước quy mô trung bình/nhỏ (Brazil, Germany, New Zealand) vào Body 2, chú ý chi tiết Brazil vượt Đức.",
+      "Kiểm tra kỹ số thập phân (76.0, 101.3, 96.4) khi chép vào bài để đảm bảo độ chính xác tuyệt đối."
+    ],
+    "vietL1TrapsVi": [
+      "Lặp lại cấu trúc 'increased from X to Y' quá nhiều lần khiến bài viết đơn điệu; nên xen kẽ 'climbed', 'expanded', 'nearly tripled', 'saw modest growth'.",
+      "Dùng sai giới từ sau danh từ tăng trưởng, chẳng hạn viết 'an increase to 33.0 to 96.4' thay vì 'increased from 33.0 to 96.4'."
+    ],
+    "modelBand75En": "The table compares the volume of cow milk produced each year in five countries, measured in million metric tonnes, across three points in time: 2000, 2010, and 2020.\n\nOverall, every nation experienced steady growth in dairy output over the 20-year period. While the United States remained the largest producer throughout, India recorded the most dramatic expansion, nearly tripling its output to almost match the US by 2020.\n\nIn 2000, the United States led by a substantial margin at 76.0 million tonnes, more than double India's 33.0 million tonnes. US production rose consistently to 87.5 million tonnes in 2010 and reached 101.3 million tonnes in 2020. By comparison, India surged to 54.9 million tonnes in 2010 before climbing sharply to 96.4 million tonnes a decade later.\n\nAmong the remaining producers, Brazil grew from 20.4 million tonnes in 2000 to 30.7 million tonnes in 2010, overtaking Germany's 29.6 million tonnes, and finished at 36.5 million tonnes in 2020. Germany posted the slowest growth, edging up from 28.3 to 33.2 million tonnes, whereas New Zealand remained the smallest producer despite expanding from 12.2 to 21.9 million tonnes.",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ chọn đúng cách chia nhóm theo quy mô sản lượng và chỉ ra được sự thay đổi thứ hạng giữa Brazil và Đức năm 2010. Tác giả tránh lặp từ bằng chuỗi động từ biến đổi linh hoạt (surged, climbing sharply, edging up, expanding), dùng chính xác mọi con số thập phân và viết Overview cô đọng mà không sa vào liệt kê số liệu.",
+    "usefulExpressions": [
+      "experienced steady growth over the 20-year period",
+      "led by a substantial margin at",
+      "nearly tripling its output to almost match",
+      "posted the slowest growth, edging up from"
+    ]
+  },
+  {
+    "id": "wt1-054",
+    "title": "Lưu lượng hành khách tại năm sân bay quốc tế trước và sau đại dịch",
+    "skill": "writing_task_1",
+    "topic": "aviation-travel",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "Mô tả bảng dữ liệu có biến động chữ V (giảm sâu năm 2020 rồi phục hồi vào năm 2023)",
+      "Kết hợp số liệu tuyệt đối (triệu lượt khách) với tỷ lệ phần trăm phục hồi so với mức nền năm 2018",
+      "So sánh sự phục hồi không đồng đều giữa các sân bay ở Mỹ, Trung Đông và châu Á"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Cả ba mốc thời gian 2018, 2020 và 2023 đều đã kết thúc trong quá khứ. Sử dụng thì quá khứ đơn cho mọi động từ mô tả số liệu và mức độ phục hồi.",
+    "promptEn": "The table shows passenger traffic in millions at five major international airports in 2018, 2020, and 2023, alongside their 2023 traffic as a percentage of 2018 levels.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "International airport passenger traffic (2018, 2020, 2023)",
+      "unitNote": "Millions of passengers per year and 2023 recovery rate relative to 2018 (%)",
+      "columns": [
+        "2018 (millions)",
+        "2020 (millions)",
+        "2023 (millions)",
+        "2023 vs 2018 (%)"
+      ],
+      "rows": [
+        {
+          "label": "Atlanta",
+          "cells": [107.4, 42.9, 104.7, 97.5]
+        },
+        {
+          "label": "Dubai",
+          "cells": [89.1, 25.9, 87.0, 97.6]
+        },
+        {
+          "label": "London Heathrow",
+          "cells": [80.1, 22.1, 79.2, 98.9]
+        },
+        {
+          "label": "Tokyo Haneda",
+          "cells": [87.1, 31.2, 78.7, 90.4]
+        },
+        {
+          "label": "Singapore Changi",
+          "cells": [65.6, 11.8, 58.9, 89.8]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tất cả năm sân bay đều trải qua cú sụt giảm mạnh vào năm 2020 trước khi phục hồi đáng kể vào năm 2023.",
+      "Atlanta duy trì vị trí sân bay bận rộn nhất trong cả ba năm khảo sát.",
+      "Các sân bay ở phương Tây và Trung Đông (Heathrow, Dubai, Atlanta) phục hồi gần như hoàn toàn (trên 97%), trong khi hai sân bay châu Á (Haneda, Changi) phục hồi chậm hơn ở mức khoảng 90%."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải đề bài: bảng thống kê lượng hành khách (triệu lượt) qua năm sân bay lớn vào các năm 2018, 2020 và 2023 kèm tỷ lệ phục hồi của năm 2023 so với 2018.",
+      "overview": "Khái quát hai ý: toàn bộ năm sân bay sụt giảm mạnh năm 2020 và hồi phục mạnh vào 2023 dù chưa nơi nào vượt lại đỉnh 2018; Atlanta luôn đứng đầu, còn tốc độ phục hồi ở hai sân bay châu Á chậm hơn phần còn lại.",
+      "body1": "Mô tả nhóm ba sân bay phục hồi gần mức trước năm 2020: Atlanta (107.4 xuống 42.9 rồi lên 104.7 triệu, đạt 97.5%), Dubai (89.1 xuống 25.9 rồi đạt 87.0 triệu, 97.6%) và London Heathrow (80.1 xuống 22.1 rồi 79.2 triệu, tỷ lệ phục hồi cao nhất 98.9%).",
+      "body2": "Mô tả hai sân bay châu Á: Tokyo Haneda giảm từ 87.1 xuống 31.2 và hồi phục lên 78.7 triệu (90.4%), trong khi Singapore Changi chịu mức giảm nặng nhất năm 2020 (từ 65.6 xuống chỉ còn 11.8 triệu) và mới đạt 58.9 triệu năm 2023 (89.8%)."
+    },
+    "hints": [
+      "Đừng chỉ nhìn cột 2018-2023, hãy dùng cột cuối cùng ('2023 vs 2018 %') làm tiêu chí chia nhóm hai đoạn thân bài để bài viết sắc nét hơn.",
+      "Chú ý chi tiết tinh tế: London Heathrow tuy đứng thứ tư về lượng khách năm 2018 nhưng lại đứng thứ ba về lượng khách năm 2023 (vượt Tokyo Haneda) và có tỷ lệ phục hồi cao nhất (98.9%).",
+      "Dùng các động từ diễn tả sự sụt giảm đột ngột (plunged, plummeted, fell sharply) cho năm 2020 và hồi phục (rebounded, bounced back, recovered) cho năm 2023."
+    ],
+    "vietL1TrapsVi": [
+      "Nhiều học viên tự suy diễn nguyên nhân dịch COVID-19 trong bài viết (ví dụ: 'because of the pandemic lockdowns'). Trong IELTS Task 1, chỉ mô tả số liệu có trong bảng, không đưa kiến thức bên ngoài vào giải thích.",
+      "Viết nhầm 'recovered to 97.5 million' thay vì '97.5% of its 2018 level'."
+    ],
+    "modelBand75En": "The table details annual passenger numbers in millions at five major international airports in 2018, 2020, and 2023, together with 2023 traffic expressed as a proportion of 2018 figures.\n\nOverall, all five hubs experienced a severe downturn in 2020 followed by a strong rebound in 2023, though none fully regained their 2018 volume. Atlanta remained the busiest airport throughout, while the two Asian hubs recovered more slowly than their counterparts elsewhere.\n\nThree airports returned to nearly 98% or higher of their pre-drop totals by 2023. Atlanta fell from 107.4 million passengers in 2018 to 42.9 million in 2020 before recovering to 104.7 million (97.5%). Similarly, Dubai plunged from 89.1 to 25.9 million and rebounded to 87.0 million (97.6%). London Heathrow achieved the strongest recovery rate at 98.9%, climbing back from 22.1 million in 2020 to 79.2 million in 2023, just shy of its 80.1 million peak.\n\nBy contrast, Tokyo Haneda dropped from 87.1 to 31.2 million and reached 78.7 million in 2023 (90.4%), falling behind Heathrow. Singapore Changi saw the sharpest slump to 11.8 million in 2020 and recovered to 58.9 million (89.8%).",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ tách nhóm thông minh dựa trên tỷ lệ phục hồi (nhóm gần 98-99% và nhóm khoảng 90%), đồng thời phát hiện sự đổi chỗ giữa Tokyo Haneda và London Heathrow vào năm 2023. Bài viết hoàn toàn bám sát dữ liệu trong bảng mà không suy diễn lý do bên ngoài, trích dẫn chính xác nhiều số liệu từ cả bốn cột.",
+    "usefulExpressions": [
+      "experienced a severe downturn followed by a strong rebound",
+      "expressed as a proportion of",
+      "just shy of its ... peak",
+      "achieved the strongest recovery rate at"
+    ]
+  },
+  {
+    "id": "wt1-055",
+    "title": "Học phí đại học và chi phí sinh hoạt tại năm quốc gia",
+    "skill": "writing_task_1",
+    "topic": "higher-education",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh bảng dữ liệu tĩnh gồm ba hạng mục chi phí khác nhau (học phí trong nước, học phí quốc tế, sinh hoạt phí)",
+      "Làm nổi bật khoảng cách khổng lồ giữa học phí sinh viên bản địa và sinh viên quốc tế tại các nước nói tiếng Anh",
+      "Mô tả các trường hợp đặc biệt như học phí bằng 0 tại Đức"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Bảng là ảnh chụp dữ liệu của năm 2023 nên dùng thì quá khứ đơn (cost, charged, stood at, averaged). Chú ý diễn đạt số 0 một cách tự nhiên bằng 'free of charge' hoặc 'zero tuition'.",
+    "promptEn": "The table compares average annual undergraduate tuition fees for domestic and international students, along with estimated yearly living costs, in five countries in 2023.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Annual university tuition and living costs (2023)",
+      "unitNote": "Values in thousands of USD per academic year",
+      "columns": [
+        "Domestic tuition (USD k)",
+        "International tuition (USD k)",
+        "Living costs (USD k)"
+      ],
+      "rows": [
+        {
+          "label": "United States",
+          "cells": [11.2, 34.8, 16.5]
+        },
+        {
+          "label": "Australia",
+          "cells": [7.5, 29.4, 15.8]
+        },
+        {
+          "label": "United Kingdom",
+          "cells": [11.6, 26.2, 14.9]
+        },
+        {
+          "label": "Canada",
+          "cells": [5.4, 24.5, 13.2]
+        },
+        {
+          "label": "Germany",
+          "cells": [0.0, 0.8, 11.4]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Sinh viên quốc tế phải trả mức học phí cao hơn nhiều lần so với sinh viên bản địa tại cả bốn quốc gia nói tiếng Anh.",
+      "Mỹ đắt đỏ nhất về học phí quốc tế và sinh hoạt phí, trong khi Đức rẻ vượt trội ở cả ba hạng mục (miễn học phí cho sinh viên trong nước).",
+      "Mức chênh lệch chi phí sinh hoạt giữa năm quốc gia nhỏ hơn rất nhiều so với mức chênh lệch về học phí."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải đề bài: bảng đối chiếu học phí đại học trung bình hàng năm cho sinh viên trong nước và quốc tế cùng chi phí sinh hoạt ước tính tại năm nước năm 2023.",
+      "overview": "Nêu hai đặc điểm lớn: ngoại trừ Đức với mức phí tối thiểu, bốn nước nói tiếng Anh thu học phí quốc tế cao hơn hẳn học phí nội địa; Mỹ tốn kém nhất về tổng thể trong khi chi phí sinh hoạt ở các nước tương đối gần nhau hơn.",
+      "body1": "Phân tích hai cột học phí: Mỹ thu 34.8 nghìn USD với sinh viên quốc tế (gấp hơn ba lần mức 11.2 nghìn USD của sinh viên Mỹ); Úc và Anh lần lượt thu 29.4 và 26.2 nghìn USD cho khách quốc tế, dù học phí nội địa ở Anh (11.6 nghìn USD) nhỉnh hơn Mỹ; Canada thu 5.4 nghìn USD (nội địa) và 24.5 nghìn USD (quốc tế), còn Đức hoàn toàn miễn phí (0.0) cho sinh viên bản địa và chỉ thu 0.8 nghìn USD cho sinh viên quốc tế.",
+      "body2": "Phân tích cột chi phí sinh hoạt và tổng chi phí: sinh hoạt phí dao động hẹp hơn từ 11.4 nghìn USD ở Đức lên 13.2 (Canada), 14.9 (Anh), 15.8 (Úc) và cao nhất là 16.5 nghìn USD ở Mỹ."
+    },
+    "hints": [
+      "Nếu chia hai đoạn thân bài theo hai cột học phí (Body 1) và cột sinh hoạt phí + đối chiếu tổng thể (Body 2), bài viết sẽ cực kỳ gọn gàng và dễ so sánh.",
+      "Đừng bỏ qua chi tiết thú vị: Anh có học phí nội địa cao nhất (11.6 nghìn USD), nhỉnh hơn cả Mỹ (11.2 nghìn USD), dù học phí quốc tế của Mỹ lại cao nhất.",
+      "Khi nói về số 0.0 của Đức, tránh viết máy móc 'Germany was 0.0 thousand USD'; hãy viết 'charged no tuition fees to domestic undergraduates' hoặc 'did not charge domestic students'."
+    ],
+    "vietL1TrapsVi": [
+      "Diễn đạt thiếu đơn vị 'thousand USD', viết thành '34.8 USD' gây sai lệch hoàn toàn ý nghĩa thực tế.",
+      "Lỗi dùng danh từ số ít/nhiều và cách nối: 'tuition fee for domestic and international' bị thiếu danh từ 'students' phía sau."
+    ],
+    "modelBand75En": "The table illustrates average yearly university tuition fees for local and overseas undergraduates, alongside estimated annual living expenses, across five nations in 2023.\n\nOverall, international students faced markedly higher tuition charges than domestic learners in all four English-speaking countries, whereas Germany offered virtually free higher education. Living expenses varied far less dramatically across the five destinations, with the United States proving the costliest overall.\n\nIn terms of tuition, the United States charged overseas students the highest annual fee at 34.8 thousand USD, more than triple its domestic rate of 11.2 thousand USD. Interestingly, the United Kingdom had the highest domestic tuition at 11.6 thousand USD, though its international fee (26.2 thousand USD) trailed both the US and Australia (29.4 thousand USD overseas versus 7.5 thousand USD locally). Canada was more affordable at 5.4 and 24.5 thousand USD respectively, while Germany levied no tuition on domestic students (0.0) and only 0.8 thousand USD on international entrants.\n\nLiving costs showed a narrower spread, peaking at 16.5 thousand USD in the US, followed by Australia (15.8), the UK (14.9), Canada (13.2), and Germany (11.4).",
+    "explanationVi": "Bài viết đạt Band 7.5 vì biết phân chia thân bài theo cấu trúc hạng mục (học phí trước, sinh hoạt phí sau) giúp làm nổi bật ngay sự tương phản giữa biên độ dao động rất lớn của học phí và biên độ hẹp của chi phí sinh hoạt. Cách diễn đạt so sánh bội số (more than triple), cách nhận xét tinh tế về học phí nội địa của Anh và cách xử lý giá trị 0 của Đức đều rất tự nhiên.",
+    "usefulExpressions": [
+      "faced markedly higher tuition charges than",
+      "offered virtually free higher education",
+      "trailed both ... and ...",
+      "showed a narrower spread, peaking at"
+    ]
+  },
+  {
+    "id": "wt1-056",
+    "title": "Tỷ lệ hộ gia đình sở hữu xe đạp tại năm quốc gia châu Âu",
+    "skill": "writing_task_1",
+    "topic": "urban-mobility",
+    "difficulty": "5.5",
+    "prerequisites": [],
+    "objectives": [
+      "Phối hợp chính xác thì quá khứ đơn (2010, 2020) và cấu trúc dự báo tương lai (2030)",
+      "Phân biệt xu hướng ổn định ở mức bão hòa cao (Hà Lan, Đan Mạch) với xu hướng tăng mạnh ở các nước tỷ lệ thấp hơn",
+      "Tránh sai sót khi viết câu dự báo trong IELTS Task 1"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Bảng kết hợp số liệu quá khứ (2010, 2020) và số liệu dự báo (2030). Dùng thì quá khứ đơn cho giai đoạn 2010-2020 và dùng các cụm dự đoán như 'is projected to reach', 'is expected to climb' cho năm 2030.",
+    "promptEn": "The table displays the percentage of households owning at least one bicycle in five European countries in 2010 and 2020, together with projected figures for 2030.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Household bicycle ownership in five European nations",
+      "unitNote": "Percentage of all households owning at least one bicycle (%)",
+      "columns": [
+        "2010 (%)",
+        "2020 (%)",
+        "2030 projected (%)"
+      ],
+      "rows": [
+        {
+          "label": "Netherlands",
+          "cells": [84, 86, 88]
+        },
+        {
+          "label": "Denmark",
+          "cells": [79, 81, 83]
+        },
+        {
+          "label": "Germany",
+          "cells": [62, 68, 74]
+        },
+        {
+          "label": "France",
+          "cells": [41, 49, 58]
+        },
+        {
+          "label": "Italy",
+          "cells": [35, 38, 43]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tỷ lệ sở hữu xe đạp tăng hoặc được dự báo tiếp tục tăng ở tất cả năm quốc gia từ 2010 đến 2030.",
+      "Hà Lan và Đan Mạch luôn duy trì ở top đầu trên 79% nhưng mức tăng qua từng thập kỷ rất nhỏ.",
+      "Pháp ghi nhận mức tăng nhanh nhất, tăng thêm 17 điểm phần trăm trong toàn giai đoạn nếu dự báo năm 2030 thành hiện thực."
+    ],
+    "outlineVi": {
+      "introduction": "Viết lại đề bài: bảng thể hiện tỷ lệ hộ gia đình có ít nhất một chiếc xe đạp ở năm quốc gia châu Âu vào năm 2010, 2020 và dự kiến năm 2030.",
+      "overview": "Khái quát hai ý: tỷ lệ sở hữu xe đạp đều đi lên trên toàn bảng; Hà Lan và Đan Mạch dẫn đầu với mức tăng nhẹ, còn Pháp và Đức tăng tốc rõ rệt hơn.",
+      "body1": "Mô tả nhóm tỷ lệ rất cao là Hà Lan (84% năm 2010 lên 86% năm 2020 và dự báo 88% năm 2030) và Đan Mạch (79% lên 81%, dự kiến 83%), nhấn mạnh mức tăng đều 2 điểm phần trăm mỗi thập kỷ.",
+      "body2": "Mô tả ba nước còn lại: Đức tăng từ 62% lên 68% và dự kiến đạt 74%; Pháp tăng mạnh nhất từ 41% lên 49% và dự báo tới 58%; Ý luôn xếp cuối dù tăng dần từ 35% lên 38% và có thể đạt 43%."
+    },
+    "hints": [
+      "Chú ý dùng 'percentage points' khi trừ hai số phần trăm (ví dụ từ 41% lên 58% là tăng 17 percentage points, không viết là tăng 17%).",
+      "Với số liệu năm 2030, luôn kèm theo từ khóa dự báo (projected, expected, forecast) để tránh viết như chuyện chắc chắn đã xảy ra.",
+      "Chia rõ hai nước trên 75% (Netherlands, Denmark) vào một đoạn và ba nước dưới 75% vào đoạn còn lại."
+    ],
+    "vietL1TrapsVi": [
+      "Dùng 'will' liên tục cho năm 2030 nghe kém khách quan hơn so với cấu trúc 'is projected to' hoặc 'is forecast to'.",
+      "Nhầm lẫn giữa 'increased by 17%' và 'increased by 17 percentage points'."
+    ],
+    "modelBand75En": "The table compares the proportion of households with at least one bicycle across five European nations in 2010 and 2020, along with projections for 2030.\n\nOverall, bicycle ownership rose across all five countries between 2010 and 2020 and is forecast to grow further by 2030. The Netherlands and Denmark consistently led by a clear margin, while France and Germany exhibited steeper upward trajectories.\n\nIn the top-tier nations, ownership levels were already high and changed only gradually. In the Netherlands, 84% of households owned a bicycle in 2010, inching up to 86% in 2020 and projected to reach 88% in 2030. Denmark followed an identical pattern, climbing from 79% to 81% over the first decade and anticipated to hit 83% by 2030.\n\nBy contrast, the remaining three countries saw faster or lower-base expansion. Germany rose from 62% in 2010 to 68% in 2020, with a projected figure of 74% in 2030. France recorded the largest overall gain, jumping from 41% to 49% before a predicted rise to 58%. Italy remained the lowest throughout, growing modestly from 35% to 38% and expected to reach 43%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ kiểm soát tốt sự chuyển đổi giữa thì quá khứ đơn (rose, climbed, jumped) và ngôn ngữ dự báo tương lai (is forecast to, projected to reach, anticipated to hit). Việc phân tách hai quốc gia có tỷ lệ bão hòa cao khỏi ba quốc gia xuất phát thấp giúp bài báo cáo súc tích, không bị lặp cấu trúc.",
+    "usefulExpressions": [
+      "exhibited steeper upward trajectories",
+      "inching up to ... and projected to reach",
+      "followed an identical pattern",
+      "recorded the largest overall gain"
+    ]
+  },
+  {
+    "id": "wt1-057",
+    "title": "Mức lương trung bình theo thâm niên tại năm ngành nghề ở Úc",
+    "skill": "writing_task_1",
+    "topic": "employment-economics",
+    "difficulty": "6.5",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh bảng số liệu theo cấp bậc kinh nghiệm (mới ra trường, trung cấp, cấp cao)",
+      "Nhận diện nghề nghiệp có biên độ tăng lương theo thâm niên lớn nhất và nhỏ nhất",
+      "Sử dụng chính xác các cụm từ chỉ mức thu nhập và bậc nghề nghiệp"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Bảng mô tả mức lương năm 2023 tại Úc, là mốc thời gian cụ thể trong quá khứ nên sử dụng thì quá khứ đơn (earned, received, commanded, started at).",
+    "promptEn": "The table presents average annual salaries across five occupations at entry, mid-career, and senior experience levels in Australia in 2023.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Average annual salaries by experience level in Australia (2023)",
+      "unitNote": "Gross annual salary in thousands of USD equivalent",
+      "columns": [
+        "Entry level (USD k)",
+        "Mid-career (USD k)",
+        "Senior level (USD k)"
+      ],
+      "rows": [
+        {
+          "label": "Software Engineer",
+          "cells": [58, 86, 124]
+        },
+        {
+          "label": "Civil Engineer",
+          "cells": [54, 78, 108]
+        },
+        {
+          "label": "Registered Nurse",
+          "cells": [49, 64, 79]
+        },
+        {
+          "label": "Secondary Teacher",
+          "cells": [50, 62, 74]
+        },
+        {
+          "label": "Retail Manager",
+          "cells": [42, 53, 66]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Mức lương tăng theo thâm niên ở cả năm ngành nghề, nhưng tốc độ tăng rất khác nhau.",
+      "Hai ngành kỹ thuật (Software Engineer và Civil Engineer) dẫn đầu ở mọi cấp bậc và có mức tăng lương từ khởi điểm lên cấp cao lớn nhất (gấp hơn hai lần).",
+      "Giáo viên trung học có lương khởi điểm nhỉnh hơn điều dưỡng viên một chút (50 so với 49 nghìn USD), nhưng bị điều dưỡng vượt qua ở giai đoạn trung cấp và cấp cao."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải đề bài: bảng thống kê mức lương trung bình hàng năm (nghìn USD) của năm ngành nghề tại Úc theo ba mức kinh nghiệm trong năm 2023.",
+      "overview": "Nêu bật hai điểm chính: thu nhập đều tăng cùng kinh nghiệm ở mọi nghề; nhóm kỹ sư hưởng lương cao nhất và tăng bậc mạnh nhất, còn quản lý bán lẻ thấp nhất ở cả ba cột.",
+      "body1": "Phân tích hai ngành kỹ thuật có thu nhập vượt trội: Software Engineer khởi điểm 58 nghìn USD, lên 86 nghìn ở bậc trung cấp và đạt 124 nghìn ở bậc cao cấp (tăng hơn gấp đôi); Civil Engineer cũng tăng gấp đôi từ 54 lên 78 và 108 nghìn USD.",
+      "body2": "So sánh ba ngành dịch vụ công và bán lẻ: Secondary Teacher khởi đầu 50 nghìn USD, cao hơn chút ít so với Registered Nurse (49 nghìn USD), nhưng đến bậc trung cấp và cao cấp thì Nurse (64 và 79 nghìn USD) vượt lên trên Teacher (62 và 74 nghìn USD); Retail Manager thấp nhất ở cả ba bậc (42, 53 và 66 nghìn USD)."
+    },
+    "hints": [
+      "Khi mô tả lương theo thâm niên, nhớ rằng đây không phải số liệu theo năm lịch sử mà là so sánh giữa ba nhóm kinh nghiệm cùng năm 2023, nên tránh dùng 'from 2023 to...' hay 'increased over time'.",
+      "Chú ý sự đảo vị trí giữa Secondary Teacher và Registered Nurse từ entry level sang mid-career.",
+      "Gom hai ngành kỹ sư vào một đoạn và ba ngành còn lại vào đoạn hai để đối chiếu sự khác biệt về biên độ tăng lương."
+    ],
+    "vietL1TrapsVi": [
+      "Hay dùng động từ 'increased' theo kiểu thời gian ('Software engineer increased from 58 to 124 over time'), trong khi bảng chỉ chụp năm 2023 theo bậc kinh nghiệm; nên viết 'rose with experience, from 58 thousand USD at entry level to 124 thousand USD at senior level'.",
+      "Quên thêm 'thousand USD' khiến người đọc hiểu nhầm lương cả năm chỉ là 58 đô la."
+    ],
+    "modelBand75En": "The table compares average yearly earnings across five professions at three career stages in Australia in 2023, measured in thousands of USD.\n\nOverall, salaries rose substantially with seniority across all occupations, though the pay gap widened markedly at higher tiers. Engineering roles commanded the highest salaries throughout, whereas retail management consistently offered the lowest remuneration.\n\nThe two engineering professions outperformed the other fields at every level and more than doubled their starting pay by the senior stage. Software engineers earned the most, starting at 58 thousand USD, rising to 86 thousand mid-career, and reaching 124 thousand at senior level. Civil engineers followed closely, moving from 54 thousand at entry level to 78 thousand mid-career and 108 thousand in senior roles.\n\nBy contrast, progression was noticeably flatter in education, healthcare, and retail. Secondary teachers began slightly ahead of registered nurses at 50 thousand compared with 49 thousand USD, yet nurses overtook them at mid-career (64 versus 62 thousand) and senior tier (79 versus 74 thousand). Retail managers earned the least across all brackets, progressing from 42 to 53 and 66 thousand USD.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ xử lý chính xác bản chất dữ liệu tĩnh (tăng theo cấp bậc kinh nghiệm trong cùng năm 2023 chứ không phải biến động theo thời gian lịch sử). Tác giả chỉ ra được khoảng cách thu nhập nới rộng dần ở bậc cao cấp và chi tiết đảo hạng giữa giáo viên với điều dưỡng, cùng vốn từ vựng nghề nghiệp chuẩn xác (remuneration, brackets, progression).",
+    "usefulExpressions": [
+      "the pay gap widened markedly at higher career tiers",
+      "commanded the highest salaries throughout",
+      "progression was noticeably flatter in",
+      "earned the least across all brackets"
+    ]
+  },
+  {
+    "id": "wt1-058",
+    "title": "Mức độ sử dụng tính năng điện thoại thông minh theo bốn nhóm tuổi",
+    "skill": "writing_task_1",
+    "topic": "consumer-technology",
+    "difficulty": "6.0",
+    "prerequisites": [],
+    "objectives": [
+      "Sử dụng chính xác thì hiện tại đơn cho bảng khảo sát tổng quát không gắn năm quá khứ",
+      "Nhóm số liệu theo hành vi sử dụng giữa thế hệ trẻ và nhóm người lớn tuổi",
+      "Trình bày chính xác tỷ lệ phần trăm độc lập cho từng nhóm tuổi mà không nhầm thành tổng 100%"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Đề bài không gắn mốc thời gian quá khứ hay tương lai mà mô tả thói quen sử dụng hàng ngày nói chung, do đó toàn bộ bài viết dùng thì hiện tại đơn (use, rely on, stands at, drops to).",
+    "promptEn": "The table reports the percentage of smartphone owners in four age groups who use five selected features on a daily basis.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Daily smartphone feature usage by age group",
+      "unitNote": "Percentage of smartphone owners in each age bracket using each feature daily (%)",
+      "columns": [
+        "18-24 (%)",
+        "25-44 (%)",
+        "45-64 (%)",
+        "65+ (%)"
+      ],
+      "rows": [
+        {
+          "label": "Messaging apps",
+          "cells": [96, 94, 85, 68]
+        },
+        {
+          "label": "Social media",
+          "cells": [91, 82, 54, 27]
+        },
+        {
+          "label": "Video streaming",
+          "cells": [84, 71, 41, 18]
+        },
+        {
+          "label": "Mobile banking",
+          "cells": [64, 79, 62, 34]
+        },
+        {
+          "label": "Navigation maps",
+          "cells": [58, 72, 55, 29]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Ứng dụng nhắn tin là tính năng phổ biến nhất ở cả bốn nhóm tuổi.",
+      "Tỷ lệ dùng mạng xã hội và xem video trực tuyến giảm mạnh theo độ tuổi, trong khi nhóm 25-44 tuổi lại dẫn đầu về ngân hàng di động và bản đồ chỉ đường.",
+      "Nhóm 65 tuổi trở lên có tỷ lệ sử dụng thấp nhất ở mọi tính năng, đặc biệt ít xem video hàng ngày (18%)."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải đề bài: bảng thống kê tỷ lệ phần trăm người dùng điện thoại thông minh thuộc bốn nhóm tuổi sử dụng năm tính năng phổ biến hàng ngày.",
+      "overview": "Khái quát hai ý chính: nhắn tin là hoạt động phổ biến nhất ở mọi độ tuổi; người trẻ (18-24) dùng mạng xã hội và xem video nhiều nhất, còn nhóm 25-44 nổi trội ở các tính năng tiện ích như ngân hàng và bản đồ.",
+      "body1": "Phân tích ba tính năng giải trí và giao tiếp giảm dần theo tuổi: Messaging apps dẫn đầu từ 96% (18-24) và 94% (25-44) xuống 85% (45-64) và 68% (65+); Social media và Video streaming giảm dốc từ 91% và 84% ở nhóm trẻ nhất xuống còn lần lượt 27% và 18% ở nhóm cao tuổi nhất.",
+      "body2": "Phân tích hai tính năng tiện ích đạt đỉnh ở nhóm 25-44 tuổi: Mobile banking đạt cao nhất 79% ở nhóm 25-44 (so với 64% ở nhóm 18-24, 62% ở nhóm 45-64 và 34% ở nhóm 65+); Navigation maps lặp lại quy luật tương tự với đỉnh 72% ở nhóm 25-44, còn 58%, 55% và 29% ở các nhóm khác."
+    },
+    "hints": [
+      "Phát hiện ngay mô hình chữ U ngược ở hai hàng cuối (nhóm 25-44 cao hơn nhóm 18-24), khác hẳn ba hàng đầu (càng lớn tuổi càng giảm đều).",
+      "Dựa vào hai mô hình đó để chia Body 1 (nhắn tin, mạng xã hội, xem video) và Body 2 (ngân hàng, bản đồ) là hợp lý nhất.",
+      "Tuyệt đối dùng thì hiện tại đơn và nhớ viết rõ đối tượng của phần trăm ('68% of users aged 65 and over')."
+    ],
+    "vietL1TrapsVi": [
+      "Nhiều người dịch thói quen viết 'used' ở quá khứ đơn dù đề không có năm quá khứ nào.",
+      "Nhầm lẫn dùng cấu trúc '18-24 age' thay vì 'the 18-24 age bracket' hoặc 'those aged 18 to 24'."
+    ],
+    "modelBand75En": "The table illustrates the proportion of smartphone users across four age brackets who access five specific functions daily.\n\nOverall, messaging applications are the most widely used feature across every age group, whereas daily engagement drops sharply among those aged 65 and older. Furthermore, the youngest adults dominate entertainment and social features, while those aged 25 to 44 lead in practical utilities.\n\nUsage of messaging, social media, and video streaming declines steadily with age. Messaging apps maintain high popularity across the board, used daily by 96% of 18-to-24-year-olds and 94% of 25-to-44-year-olds, before easing to 85% among 45-to-64-year-olds and 68% among seniors. By contrast, social media and video streaming fall steeply from 91% and 84% respectively in the youngest cohort to just 27% and 18% in the 65+ group.\n\nIn contrast, mobile banking and navigation maps peak among users aged 25 to 44, at 79% and 72% respectively. Figures for the 18-24 and 45-64 brackets are fairly similar for both banking (64% and 62%) and maps (58% and 55%), while seniors lag behind at 34% and 29%.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 vì nắm đúng thì hiện tại đơn cho dữ liệu khảo sát tổng quát và chia thân bài cực kỳ logic theo hai xu hướng trái ngược nhau: xu hướng giảm đơn điệu theo tuổi (ba hàng đầu) và xu hướng đạt đỉnh ở tuổi trưởng thành 25-44 (hai hàng cuối). Cách diễn đạt nhóm tuổi đa dạng (18-to-24-year-olds, the youngest cohort, seniors) giúp bài tránh lặp từ.",
+    "usefulExpressions": [
+      "maintain high popularity across the board",
+      "declines steadily with age",
+      "lead in practical utilities",
+      "fall steeply from ... to just ..."
+    ]
+  },
+  {
+    "id": "wt1-059",
+    "title": "Lượng thực phẩm lãng phí tính theo tổng khối lượng và bình quân đầu người",
+    "skill": "writing_task_1",
+    "topic": "environment-sustainability",
+    "difficulty": "7.0",
+    "prerequisites": [],
+    "objectives": [
+      "So sánh sự tương phản giữa tổng khối lượng quốc gia (triệu tấn) và mức lãng phí bình quân đầu người (kg/người)",
+      "Diễn đạt chính xác nhiều đơn vị đo khác nhau trong cùng một đoạn văn (million tonnes, kg per person, %)",
+      "Phân tích trường hợp đối lập điển hình như Ấn Độ và Úc"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Dữ liệu gắn với năm 2021 trong quá khứ, do đó sử dụng thì quá khứ đơn (generated, wasted, accounted for, discarded).",
+    "promptEn": "The table provides figures on household food waste in five countries in 2021, measured by total volume, waste per person, and share of total food supply.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Household food waste across five countries (2021)",
+      "unitNote": "Total waste (million tonnes), per capita (kg/person/year), share of food supply (%)",
+      "columns": [
+        "Total waste (million tonnes)",
+        "Per capita (kg/person)",
+        "Share of food supply (%)"
+      ],
+      "rows": [
+        {
+          "label": "China",
+          "cells": [91.6, 64, 14.2]
+        },
+        {
+          "label": "India",
+          "cells": [68.8, 50, 11.5]
+        },
+        {
+          "label": "United States",
+          "cells": [19.4, 59, 17.8]
+        },
+        {
+          "label": "United Kingdom",
+          "cells": [5.2, 77, 16.4]
+        },
+        {
+          "label": "Australia",
+          "cells": [2.5, 98, 19.6]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Trung Quốc và Ấn Độ có tổng lượng thực phẩm lãng phí lớn nhất thế giới trong nhóm khảo sát nhưng lượng lãng phí tính trên mỗi đầu người lại thấp hơn nhiều nước phương Tây.",
+      "Ngược lại hoàn toàn, Úc và Anh có tổng lượng rác thực phẩm nhỏ nhất (2.5 và 5.2 triệu tấn) nhưng mức lãng phí bình quân đầu người và tỷ trọng trên nguồn cung lại cao nhất.",
+      "Ấn Độ ghi nhận mức lãng phí trên đầu người (50 kg) và tỷ lệ lãng phí trên nguồn cung (11.5%) thấp nhất bảng."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải đề bài: bảng thống kê lượng thực phẩm hộ gia đình bị bỏ phí tại năm nước năm 2021 xét theo tổng sản lượng, bình quân đầu người và phần trăm tổng nguồn cung thực phẩm.",
+      "overview": "Nhấn mạnh nghịch lý rõ nét: hai quốc gia đông dân châu Á dẫn đầu về tổng khối lượng rác thực phẩm, trong khi các nước phương Tây có quy mô dân số nhỏ hơn lại lãng phí nhiều hơn tính trên từng cá nhân và tỷ trọng nguồn cung.",
+      "body1": "Phân tích hai nước đứng đầu về tổng khối lượng: Trung Quốc đạt 91.6 triệu tấn và Ấn Độ đạt 68.8 triệu tấn; tuy nhiên tính theo đầu người, Trung Quốc ở mức vừa phải (64 kg, chiếm 14.2% nguồn cung) còn Ấn Độ thấp nhất bảng (50 kg/người và 11.5%).",
+      "body2": "So sánh ba nước phương Tây: Mỹ đứng giữa với 19.4 triệu tấn, 59 kg/người nhưng tỷ lệ lãng phí nguồn cung khá cao (17.8%); Anh chỉ thải 5.2 triệu tấn song đạt 77 kg/người (16.4%), còn Úc có tổng lượng nhỏ nhất (2.5 triệu tấn) nhưng dẫn đầu tuyệt đối về bình quân đầu người (98 kg) và tỷ trọng nguồn cung (19.6%)."
+    },
+    "hints": [
+      "Trục so sánh đắt giá nhất của bài là đối chiếu cột 1 với cột 2 và 3: vị trí xếp hạng gần như đảo ngược hoàn toàn giữa Trung Quốc/Ấn Độ và Úc/Anh.",
+      "Cẩn thận chuyển đổi đơn vị mượt mà trong cùng một câu, tránh viết 'Australia had 2.5 and 98' mà thiếu đơn vị million tonnes và kg per person.",
+      "Không giải thích bằng dân số (vì bảng không cho số liệu dân số) nếu viết theo kiểu chắc chắn; chỉ mô tả sự tương phản của chính các con số trong bảng."
+    ],
+    "vietL1TrapsVi": [
+      "Hay viết thêm suy luận 'because China and India have huge populations' như một dữ kiện được bảng cung cấp, dễ mất điểm Task Achievement nếu diễn giải quá đà.",
+      "Lỗi sai từ loại giữa 'waste' (danh từ không đếm được) và 'wasted' (động từ/tính từ)."
+    ],
+    "modelBand75En": "The table compares household food waste across five nations in 2021 by aggregate volume, per-person waste, and share of total food supply.\n\nOverall, there was a sharp contrast between total waste and per-capita figures: China and India generated the largest overall volumes, yet Australia and the United Kingdom recorded the highest per-person waste and lost the greatest shares of their food supply.\n\nIn total tonnage, China topped the list at 91.6 million tonnes, followed by India at 68.8 million tonnes. Despite these massive totals, individual waste in both countries remained relatively restrained. Residents in China discarded 64 kg per person, or 14.2% of food supply, while India posted the lowest per-capita figure at 50 kg and the smallest supply share at 11.5%.\n\nConversely, the three Western countries produced smaller aggregate quantities but higher proportions relative to supply. The United States wasted 19.4 million tonnes (59 kg per person), representing 17.8% of supply. The UK discarded 5.2 million tonnes yet averaged 77 kg per person (16.4%), while Australia generated just 2.5 million tonnes while recording the highest per-capita waste (98 kg) and supply loss (19.6%).",
+    "explanationVi": "Bài viết đạt Band 7.5 nhờ chỉ ra chính xác nghịch lý giữa tổng lượng và bình quân đầu người ngay từ Overview, không sa vào suy đoán ngoài bảng về dân số. Mỗi con số đều đi kèm đơn vị chính xác (million tonnes, kg per person, % of supply) và sử dụng từ vựng chủ đề sắc bén (aggregate volume, discarded, supply loss).",
+    "usefulExpressions": [
+      "a sharp contrast between total waste and per-capita figures",
+      "topped the list at",
+      "equating to ... of food supply",
+      "generated ... in total while recording the highest"
+    ]
+  },
+  {
+    "id": "wt1-060",
+    "title": "Giá lắp đặt điện mặt trời dân dụng và công suất tích lũy tại năm quốc gia",
+    "skill": "writing_task_1",
+    "topic": "renewable-energy",
+    "difficulty": "7.5",
+    "prerequisites": [],
+    "objectives": [
+      "Xử lý bảng dữ liệu phức tạp kết hợp chuỗi thời gian (giá 2014, 2019, 2024) và một chỉ số kết quả cuối kỳ (công suất 2024)",
+      "So sánh mức độ giảm giá điện mặt trời giữa năm quốc gia và mối liên hệ với quy mô công suất đạt được",
+      "Tổ chức hai đoạn thân bài rõ ràng mà không bỏ sót bất kỳ cột dữ liệu nào"
+    ],
+    "provenance": "original_practice",
+    "validationStatus": "validated",
+    "version": 1,
+    "chartType": "table",
+    "timeTenseNoteVi": "Cả ba năm 2014, 2019 và 2024 đều đã qua (tính tại thời điểm bài tập), do đó dùng nhất quán thì quá khứ đơn (fell, dropped, reached, stood at, installed).",
+    "promptEn": "The table compares average residential solar panel installation prices (in USD per watt) across five countries in 2014, 2019, and 2024, alongside cumulative installed capacity (in gigawatts) by 2024.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Residential solar installation prices (2014-2024) and 2024 capacity",
+      "unitNote": "Installation price in USD per watt (USD/W); 2024 capacity in gigawatts (GW)",
+      "columns": [
+        "2014 price (USD/W)",
+        "2019 price (USD/W)",
+        "2024 price (USD/W)",
+        "2024 capacity (GW)"
+      ],
+      "rows": [
+        {
+          "label": "China",
+          "cells": [1.85, 0.92, 0.58, 710]
+        },
+        {
+          "label": "United States",
+          "cells": [3.70, 2.85, 2.40, 195]
+        },
+        {
+          "label": "India",
+          "cells": [1.60, 0.78, 0.52, 85]
+        },
+        {
+          "label": "Germany",
+          "cells": [2.35, 1.55, 1.30, 92]
+        },
+        {
+          "label": "Japan",
+          "cells": [3.10, 2.20, 1.75, 98]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Giá lắp đặt điện mặt trời giảm mạnh ở tất cả năm quốc gia trong giai đoạn 2014 đến 2024.",
+      "Ấn Độ và Trung Quốc duy trì mức giá rẻ nhất và giảm sâu xuống dưới 0.60 USD/W vào năm 2024, trái ngược với Mỹ luôn đắt nhất (2.40 USD/W năm 2024).",
+      "Trung Quốc vượt xa hoàn toàn các nước còn lại về công suất lắp đặt năm 2024 (710 GW), dù Ấn Độ có mức giá thấp nhất bảng lại sở hữu công suất thấp nhất (85 GW)."
+    ],
+    "outlineVi": {
+      "introduction": "Diễn giải đề bài: bảng đối chiếu chi phí lắp đặt hệ thống điện mặt trời dân dụng (USD/watt) tại năm quốc gia vào 2014, 2019 và 2024 cùng tổng công suất tích lũy (GW) vào năm 2024.",
+      "overview": "Khái quát hai ý: giá lắp đặt giảm trên diện rộng ở cả năm nước trong 10 năm; Ấn Độ và Trung Quốc rẻ nhất trong khi Mỹ đắt nhất, còn về công suất năm 2024 thì Trung Quốc bỏ xa phần còn lại.",
+      "body1": "Mô tả diễn biến giá ở hai nhóm: nhóm chi phí thấp (Ấn Độ giảm từ 1.60 xuống 0.78 rồi 0.52 USD/W; Trung Quốc từ 1.85 xuống 0.92 rồi 0.58 USD/W) và nhóm chi phí trung bình đến cao (Đức giảm từ 2.35 xuống 1.30 USD/W; Nhật Bản từ 3.10 xuống 1.75 USD/W; Mỹ tuy giảm từ 3.70 xuống 2.40 USD/W nhưng vẫn cao hơn bốn lần so với Ấn Độ).",
+      "body2": "Phân tích cột công suất năm 2024 và đối chiếu với giá: Trung Quốc đạt 710 GW, gấp hơn ba lần Mỹ (195 GW); ba nước còn lại có quy mô tương đối sát nhau gồm Nhật Bản (98 GW), Đức (92 GW) và Ấn Độ (85 GW) bất chấp giá ở Ấn Độ rẻ nhất."
+    },
+    "hints": [
+      "Đừng lẫn lộn 3 cột đầu (USD/W - càng nhỏ càng rẻ) với cột thứ 4 (GW - công suất càng lớn càng nhiều).",
+      "Tách hẳn Body 1 cho xu hướng giảm giá trong 10 năm và Body 2 cho bức tranh công suất năm 2024 giúp người đọc theo dõi bảng 4 cột cực kỳ dễ dàng.",
+      "Đừng quên chỉ ra nghịch lý ở Ấn Độ: giá lắp đặt rẻ nhất (0.52 USD/W) nhưng công suất tích lũy năm 2024 lại nhỏ nhất trong năm nước (85 GW)."
+    ],
+    "vietL1TrapsVi": [
+      "Viết gộp đơn vị sai, ví dụ 'China decreased from 1.85 to 710', ghép giá tiền với công suất thành một chuỗi giảm/tăng.",
+      "Dùng sai cách đọc số thập phân tiền tệ: viết '0.58 USD/W' là chuẩn, tránh viết thiếu số 0 đứng trước dấu chấm."
+    ],
+    "modelBand75En": "The table details average residential solar installation costs, in USD per watt, across five nations in 2014, 2019, and 2024, together with cumulative installed capacity in gigawatts in 2024.\n\nOverall, solar prices fell substantially across every country over the decade, with India and China remaining the cheapest markets and the United States the costliest. By 2024, China had built a massive lead in total capacity, whereas cheaper pricing in India did not translate into the largest installed base.\n\nBetween 2014 and 2024, prices dropped by roughly two-thirds in India and China, declining from 1.60 to 0.52 USD per watt in India and from 1.85 to 0.58 USD per watt in China. Germany and Japan experienced steadier reductions, falling from 2.35 to 1.30 USD and from 3.10 to 1.75 USD per watt respectively. Although US installation costs decreased from 3.70 to 2.40 USD per watt, they remained over four times higher than India's 2024 rate.\n\nIn terms of 2024 capacity, China dominated at 710 GW, more than triple the US total of 195 GW. Japan (98 GW), Germany (92 GW), and India (85 GW) recorded comparable, much smaller capacities.",
+    "explanationVi": "Bài mẫu đạt Band 7.5 nhờ tách bạch rành mạch diễn biến giá cả trong 10 năm (Body 1) khỏi bức tranh công suất tích lũy năm 2024 (Body 2), tránh hoàn toàn lỗi trộn lẫn hai đơn vị USD/W và GW. Tác giả còn khái quát được tỷ lệ giảm (roughly two-thirds), phép so sánh bội số (over four times higher, more than triple) và chi tiết đối lập của Ấn Độ.",
+    "usefulExpressions": [
+      "built a massive lead in total capacity",
+      "dropped by roughly two-thirds",
+      "did not translate into the largest installed base",
+      "remained over four times higher than"
+    ]
+  }
+]

@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "slab-001",
+    "title": "Thay chủ ngữ giả bằng chủ ngữ thật",
+    "category": "simple_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Viết lại câu đơn dưới đây bằng cách bỏ cấu trúc 'There are...' để chủ ngữ và động từ chính rõ ràng hơn.",
+    "promptInput": "Ý cần viết: Nhiều người đi làm ở thành phố chọn xe buýt vì giá vé rẻ.",
+    "weakExampleEn": "There are many city workers who choose buses because the ticket price is cheap.",
+    "clearExampleEn": "Many city workers choose buses because fares are affordable.",
+    "flexibleExampleEn": "Many urban commuters rely on buses due to their low fares.",
+    "whyBetterVi": "Câu yếu dùng 'There are ... who ...' khiến câu dài dòng và bị tách thành hai mệnh đề không cần thiết. Bản 6.5 đưa thẳng 'Many city workers' làm chủ ngữ chính, dùng 'fares' thay cho 'ticket price' và 'affordable' tự nhiên hơn 'cheap'. Bản 7.5 gọn hơn nữa trong một câu đơn nhờ cụm danh từ 'urban commuters' và cụm giới từ 'due to their low fares', không cần từ hiếm mà vẫn rất sắc nét.",
+    "acceptableAnswers": [
+      "Many city workers choose buses because fares are affordable.",
+      "Many urban commuters rely on buses due to their low fares."
+    ],
+    "errorCategory": "weak_explanation",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-002",
+    "title": "Dùng động từ chính thay cho cụm have/make",
+    "category": "simple_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Rút gọn câu đơn bằng cách thay cụm động từ chung chung (make/have + danh từ) bằng một động từ cụ thể.",
+    "promptInput": "Ý cần viết: Việc đọc sách mỗi ngày giúp học sinh cải thiện vốn từ vựng.",
+    "weakExampleEn": "Reading books every day makes an improvement to students' vocabulary.",
+    "clearExampleEn": "Reading daily improves students' vocabulary.",
+    "flexibleExampleEn": "Daily reading steadily expands students' vocabulary.",
+    "whyBetterVi": "Người học band 5.5 hay dịch 'tạo ra sự cải thiện' thành 'makes an improvement to', nghe nặng nề và thiếu tự nhiên. Ở bản 6.5, động từ 'improves' đi thẳng với tân ngữ 'students' vocabulary', giúp câu ngắn, đúng ngữ pháp và dễ đọc. Bản 7.5 dùng 'Daily reading' làm cụm danh từ chủ ngữ và động từ 'expands' diễn tả chính xác hơn việc vốn từ mở rộng dần theo thời gian.",
+    "acceptableAnswers": [
+      "Reading daily improves students' vocabulary.",
+      "Daily reading steadily expands students' vocabulary."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-003",
+    "title": "Bỏ cụm mở đầu thừa và đi thẳng vào luận điểm",
+    "category": "simple_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Viết câu đơn nêu quan điểm trực tiếp, bỏ các cụm mở đầu sáo rỗng và lặp nghĩa.",
+    "promptInput": "Ý cần viết: Theo tôi nghĩ, điện thoại thông minh gây mất tập trung trong lớp học.",
+    "weakExampleEn": "In my opinion, I think smartphones make students lose focus in class.",
+    "clearExampleEn": "Smartphones often distract students during lessons.",
+    "flexibleExampleEn": "Unrestricted smartphone use easily disrupts classroom concentration.",
+    "whyBetterVi": "'In my opinion, I think...' bị lặp nghĩa vì cả hai cụm đều nói 'theo tôi'. Bản 6.5 bỏ phần mở đầu rườm rà và dùng động từ chính xác 'distract' (làm xao nhãng). Bản 7.5 làm rõ điều kiện gây hại là 'Unrestricted smartphone use' (việc dùng không kiểm soát), giúp lập luận chặt chẽ hơn hẳn mà từ vựng vẫn rất quen thuộc.",
+    "acceptableAnswers": [
+      "Smartphones often distract students during lessons.",
+      "Unrestricted smartphone use easily disrupts classroom concentration."
+    ],
+    "errorCategory": "weak_explanation",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-004",
+    "title": "Mở rộng câu đơn bằng cụm chỉ mục đích",
+    "category": "simple_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Viết một câu đơn hoàn chỉnh nêu hành động và mục đích rõ ràng cho chủ đề không gian xanh.",
+    "promptInput": "Ý cần viết: Chính quyền địa phương nên xây thêm công viên cho người dân tập thể dục.",
+    "weakExampleEn": "Local governments should build more parks for people can do exercise.",
+    "clearExampleEn": "Local governments should build more parks for residents to exercise.",
+    "flexibleExampleEn": "Municipal authorities should invest in public parks to encourage regular exercise.",
+    "whyBetterVi": "Lỗi phổ biến ở câu yếu là ghép 'for people' với mệnh đề 'can do exercise' (sai cấu trúc). Bản 6.5 sửa đúng thành 'for residents to exercise'. Bản 7.5 nâng cấp độ chính xác của ý bằng động từ 'encourage regular exercise' (khuyến khích tập luyện đều đặn), chỉ rõ tác động xã hội của công viên chứ không chỉ nêu chỗ tập.",
+    "acceptableAnswers": [
+      "Local governments should build more parks for residents to exercise.",
+      "Municipal authorities should invest in public parks to encourage regular exercise."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-005",
+    "title": "Dùng danh động từ làm chủ ngữ gọn gàng",
+    "category": "simple_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Chuyển câu có mở đầu dài dòng thành câu đơn dùng V-ing làm chủ ngữ.",
+    "promptInput": "Ý cần viết: Việc học một ngôn ngữ mới ở tuổi trưởng thành cần nhiều kiên nhẫn.",
+    "weakExampleEn": "When adults learn a new language, it needs a lot of patience.",
+    "clearExampleEn": "Learning a new language as an adult requires patience.",
+    "flexibleExampleEn": "Acquiring a second language later in life demands consistent patience.",
+    "whyBetterVi": "Trong câu yếu, đại từ 'it' không rõ đang thay cho cả mệnh đề trước hay cho 'a new language'. Dùng V-ing 'Learning a new language...' làm chủ ngữ ở bản 6.5 giải quyết triệt để lỗi mơ hồ đó và chia động từ số ít 'requires'. Bản 7.5 thay 'adults' bằng 'later in life' và thêm 'consistent', diễn đạt tự nhiên như văn viết học thuật chuẩn mực.",
+    "acceptableAnswers": [
+      "Learning a new language as an adult requires patience.",
+      "Acquiring a second language later in life demands consistent patience."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-006",
+    "title": "Mô tả số liệu Task 1 bằng một câu đơn chuẩn",
+    "category": "simple_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Viết một câu đơn mô tả số liệu mua sắm trực tuyến năm 2020 đúng ngữ pháp và giới từ.",
+    "promptInput": "Số liệu: Năm 2020, tỷ lệ mua sắm trực tuyến tại Anh đạt 65%.",
+    "weakExampleEn": "In 2020, online shopping in the UK was 65%.",
+    "clearExampleEn": "In 2020, online shopping accounted for 65% of retail sales in the UK.",
+    "flexibleExampleEn": "Online purchases represented 65% of total UK retail sales in 2020.",
+    "whyBetterVi": "Câu yếu nói 'online shopping was 65%' bị thiếu đơn vị đối chiếu: 65% của cái gì? Trong Task 1, viết như vậy làm giám khảo không biết đó là tỷ lệ người dùng hay tỷ lệ doanh thu. Bản 6.5 thêm 'accounted for 65% of retail sales' để số liệu có ngữ cảnh chính xác. Bản 7.5 đổi vị trí thời gian ra cuối câu để đa dạng nhịp điệu bài viết.",
+    "acceptableAnswers": [
+      "In 2020, online shopping accounted for 65% of retail sales in the UK.",
+      "Online purchases represented 65% of total UK retail sales in 2020."
+    ],
+    "errorCategory": "weak_explanation",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-007",
+    "title": "Chuyển bị động vụng về sang câu chủ động rõ nghĩa",
+    "category": "simple_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Sửa câu bị động thiếu tự nhiên thành một câu đơn chủ động có chủ thể hành động rõ ràng.",
+    "promptInput": "Ý cần viết: Luật giao thông nghiêm ngặt hơn cần được áp dụng để giảm tai nạn.",
+    "weakExampleEn": "Stricter traffic laws must be happened to reduce accidents.",
+    "clearExampleEn": "Governments must enforce stricter traffic laws to reduce accidents.",
+    "flexibleExampleEn": "Stricter enforcement of traffic regulations can significantly cut road accidents.",
+    "whyBetterVi": "'Happen' là nội động từ nên không bao giờ dùng ở thể bị động 'be happened'. Bản 6.5 chuyển về câu chủ động với chủ thể 'Governments' và động từ đúng nghĩa 'enforce' (thực thi luật). Bản 7.5 gói hành động thành cụm danh từ 'Stricter enforcement of traffic regulations', giúp câu gọn và mạnh về mặt lập luận.",
+    "acceptableAnswers": [
+      "Governments must enforce stricter traffic laws to reduce accidents.",
+      "Stricter enforcement of traffic regulations can significantly cut road accidents."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-008",
+    "title": "Sắp xếp cụm danh từ tránh xếp chồng lủng củng",
+    "category": "simple_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Viết lại câu đơn bằng cách tách chuỗi danh từ ghép quá dài thành cụm có giới từ rõ ràng.",
+    "promptInput": "Ý cần viết: Chế độ ăn nhiều đường của trẻ em đang gây ra tình trạng béo phì.",
+    "weakExampleEn": "Children high sugar diet habit is causing obesity problem.",
+    "clearExampleEn": "A diet high in sugar is causing obesity among children.",
+    "flexibleExampleEn": "High sugar consumption is driving rising obesity rates among children.",
+    "whyBetterVi": "Tiếng Anh không cho phép xếp 4-5 danh từ đứng liền nhau như 'Children high sugar diet habit', và 'obesity problem' cũng thiếu mạo từ. Bản 6.5 dùng cấu trúc 'A diet high in sugar' rất chuẩn xác và dễ hiểu. Bản 7.5 thay 'causing' bằng 'driving rising obesity rates' để mô tả đúng xu hướng tăng lên của vấn đề.",
+    "acceptableAnswers": [
+      "A diet high in sugar is causing obesity among children.",
+      "High sugar consumption is driving rising obesity rates among children."
+    ],
+    "errorCategory": "article_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-009",
+    "title": "Làm rõ đối tượng hưởng lợi thay cho It is good",
+    "category": "simple_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Thay cụm đánh giá chung chung 'is very good for' bằng câu đơn nêu giá trị cụ thể.",
+    "promptInput": "Ý cần viết: Thư viện công cộng rất tốt cho sinh viên có thu nhập thấp.",
+    "weakExampleEn": "Public libraries are very good for students with low money.",
+    "clearExampleEn": "Public libraries provide free study resources for low-income students.",
+    "flexibleExampleEn": "Public libraries offer essential learning spaces for financially disadvantaged students.",
+    "whyBetterVi": "Cụm 'very good' quá mơ hồ, không cho thấy tốt ở điểm nào, còn 'low money' là cách dịch từng chữ không tự nhiên. Bản 6.5 nêu cụ thể lợi ích là 'free study resources' và dùng tính từ ghép chuẩn 'low-income'. Bản 7.5 mở rộng sang ý 'essential learning spaces' và 'financially disadvantaged students' trang trọng, rõ nghĩa.",
+    "acceptableAnswers": [
+      "Public libraries provide free study resources for low-income students.",
+      "Public libraries offer essential learning spaces for financially disadvantaged students."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-010",
+    "title": "Đặt trạng từ đúng vị trí trong câu đơn",
+    "category": "simple_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Sửa lỗi vị trí trạng từ trong câu đơn nói về hiệu quả làm việc từ xa.",
+    "promptInput": "Ý cần viết: Làm việc tại nhà thường giúp nhân viên tiết kiệm thời gian đi lại.",
+    "weakExampleEn": "Working from home saves often employees commuting time.",
+    "clearExampleEn": "Working from home often saves employees commuting time.",
+    "flexibleExampleEn": "Remote work frequently eliminates hours of daily commuting for employees.",
+    "whyBetterVi": "Trạng từ tần suất như 'often' phải đứng trước động từ thường ('often saves'), không chen giữa động từ và tân ngữ như tiếng Việt. Bản 6.5 đặt đúng vị trí trạng từ và giữ cấu trúc 'save someone something' chuẩn xác. Bản 7.5 dùng động từ mạnh hơn là 'eliminates' (loại bỏ hoàn toàn) kèm 'hours of daily commuting' để người đọc cảm nhận rõ lợi ích.",
+    "acceptableAnswers": [
+      "Working from home often saves employees commuting time.",
+      "Remote work frequently eliminates hours of daily commuting for employees."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-011",
+    "title": "Sửa câu cụt thiếu động từ chia thì",
+    "category": "simple_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Hoàn chỉnh câu đơn bị thiếu động từ chia thì (sentence fragment) dưới đây.",
+    "promptInput": "Câu lỗi: Plastic waste polluting oceans and harming marine life every year.",
+    "weakExampleEn": "Plastic waste polluting oceans and harming marine life every year.",
+    "clearExampleEn": "Plastic waste pollutes oceans and harms marine life every year.",
+    "flexibleExampleEn": "Annual plastic waste severely damages marine ecosystems worldwide.",
+    "whyBetterVi": "Câu yếu không phải là một câu hoàn chỉnh vì 'polluting' và 'harming' đều ở dạng V-ing, thiếu trợ động từ hoặc thì chia đúng. Bản 6.5 chia động từ ở hiện tại đơn ('pollutes ... and harms ...') để nêu thực tế lặp đi lặp lại. Bản 7.5 cô đọng hai hành động thành một ý tổng quát 'severely damages marine ecosystems' rất súc tích.",
+    "acceptableAnswers": [
+      "Plastic waste pollutes oceans and harms marine life every year.",
+      "Annual plastic waste severely damages marine ecosystems worldwide."
+    ],
+    "errorCategory": "tense_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-012",
+    "title": "Mô tả xu hướng tăng đều trong câu đơn Task 1",
+    "category": "simple_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Viết một câu đơn mô tả mức tăng ổn định của giá nhà từ 2010 đến 2020.",
+    "promptInput": "Số liệu: Giá nhà trung bình ở London đã tăng đều đặn từ 2010 đến 2020.",
+    "weakExampleEn": "Average house prices in London were increased steady from 2010 to 2020.",
+    "clearExampleEn": "Average house prices in London rose steadily from 2010 to 2020.",
+    "flexibleExampleEn": "London saw a steady rise in average house prices between 2010 and 2020.",
+    "whyBetterVi": "Câu yếu mắc hai lỗi kinh điển: dùng sai bị động với 'increase' ('were increased') và dùng tính từ 'steady' thay cho trạng từ 'steadily'. Bản 6.5 sửa thành nội động từ chủ động 'rose steadily'. Bản 7.5 đổi chủ ngữ sang địa điểm 'London saw a steady rise in...', đây là cấu trúc rất linh hoạt giúp tránh lặp mẫu câu 'X rose' trong Task 1.",
+    "acceptableAnswers": [
+      "Average house prices in London rose steadily from 2010 to 2020.",
+      "London saw a steady rise in average house prices between 2010 and 2020."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-013",
+    "title": "Nối nguyên nhân và hệ quả bằng động từ nhân quả",
+    "category": "simple_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Diễn đạt quan hệ nhân quả trong một câu đơn bằng động từ như 'lead to' hoặc 'reduce' thay cho cụm 'is the reason of'.",
+    "promptInput": "Ý cần viết: Thiếu ngủ kéo dài làm giảm khả năng tập trung của người trẻ.",
+    "weakExampleEn": "Lack of sleep for a long time is the reason of young people cannot focus.",
+    "clearExampleEn": "Chronic lack of sleep reduces young people's ability to concentrate.",
+    "flexibleExampleEn": "Prolonged sleep deprivation significantly impairs concentration among young adults.",
+    "whyBetterVi": "'Is the reason of' sai giới từ và nối thẳng với một mệnh đề 'young people cannot focus' làm câu gãy ngữ pháp. Bản 6.5 dùng động từ 'reduces' đi trực tiếp với cụm danh từ 'young people's ability to concentrate'. Bản 7.5 dùng 'Prolonged sleep deprivation' và 'impairs concentration', vừa chuẩn ngữ pháp vừa thể hiện rõ mức độ nghiêm trọng.",
+    "acceptableAnswers": [
+      "Chronic lack of sleep reduces young people's ability to concentrate.",
+      "Prolonged sleep deprivation significantly impairs concentration among young adults."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-014",
+    "title": "Sửa lỗi nối hai mệnh đề bằng dấu phẩy",
+    "category": "compound_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Sửa lỗi comma splice (dùng dấu phẩy nối hai câu hoàn chỉnh) bằng liên từ đẳng lập phù hợp.",
+    "promptInput": "Câu lỗi: Many employees earn higher salaries today, they have less time for family.",
+    "weakExampleEn": "Many employees earn higher salaries today, they have less time for family.",
+    "clearExampleEn": "Many employees earn higher salaries today, but they have less time for family.",
+    "flexibleExampleEn": "Many employees earn higher incomes today, yet they enjoy far less family time.",
+    "whyBetterVi": "Dùng dấu phẩy nối hai mệnh đề độc lập là lỗi ngữ pháp nặng (comma splice) làm giảm điểm GRA. Bản 6.5 thêm liên từ 'but' sau dấu phẩy để tạo câu ghép đúng chuẩn và chỉ rõ quan hệ đối lập. Bản 7.5 dùng 'yet' nhấn mạnh sự nghịch lý giữa thu nhập cao và thời gian gia đình ít đi.",
+    "acceptableAnswers": [
+      "Many employees earn higher salaries today, but they have less time for family.",
+      "Many employees earn higher incomes today, yet they enjoy far less family time."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-015",
+    "title": "Nối nguyên nhân và kết quả bằng liên từ so",
+    "category": "compound_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Ghép hai câu đơn ngắn thành một câu ghép có quan hệ kết quả rõ ràng bằng 'so'.",
+    "promptInput": "Hai ý: Giao thông công cộng ở nhiều thành phố chưa đáng tin cậy. Nhiều người dân vẫn đi làm bằng ô tô riêng.",
+    "weakExampleEn": "Public transport is not reliable in many cities. So many people still drive private cars to work.",
+    "clearExampleEn": "Public transport is unreliable in many cities, so many commuters still drive to work.",
+    "flexibleExampleEn": "Public transit remains unreliable in many cities, so residents continue relying on private cars.",
+    "whyBetterVi": "Đặt 'So' ở đầu câu mới để nối với câu trước khiến văn phong giống nói chuyện hơn là viết học thuật, và lặp 'many'. Bản 6.5 gộp hai câu bằng ', so ' thành câu ghép mượt mà, dùng 'unreliable' gọn hơn 'not reliable'. Bản 7.5 thay 'still drive' bằng 'continue relying on', diễn tả rõ thói quen khó bỏ của người dân.",
+    "acceptableAnswers": [
+      "Public transport is unreliable in many cities, so many commuters still drive to work.",
+      "Public transit remains unreliable in many cities, so residents continue relying on private cars."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-016",
+    "title": "Dùng dấu chấm phẩy và however đúng dấu câu",
+    "category": "compound_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Nối hai mệnh đề đối lập bằng cấu trúc '; however,' thay vì dùng dấu phẩy sai quy tắc.",
+    "promptInput": "Câu lỗi: Online courses offer flexible schedules, however, students often miss face-to-face support.",
+    "weakExampleEn": "Online courses offer flexible schedules, however, students often miss face-to-face support.",
+    "clearExampleEn": "Online courses offer flexible schedules; however, students often miss face-to-face support.",
+    "flexibleExampleEn": "Online courses provide schedule flexibility; however, learners frequently lack direct interaction with teachers.",
+    "whyBetterVi": "'However' là trạng từ liên kết chứ không phải liên từ đẳng lập như 'but', nên đặt dấu phẩy trước nó để nối hai câu sẽ tạo lỗi comma splice. Bản 6.5 đặt dấu chấm phẩy trước 'however' và dấu phẩy sau nó đúng chuẩn học thuật. Bản 7.5 làm rõ vế sau với 'lack direct interaction with teachers' thay cho 'miss support' hơi mơ hồ.",
+    "acceptableAnswers": [
+      "Online courses offer flexible schedules; however, students often miss face-to-face support.",
+      "Online courses provide schedule flexibility; however, learners frequently lack direct interaction with teachers."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-017",
+    "title": "Dùng yet để nhấn mạnh sự tương phản bất ngờ",
+    "category": "compound_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Kết hợp hai ý trái ngược sau thành một câu ghép bằng 'yet' để tăng sức thuyết phục.",
+    "promptInput": "Hai ý: Công nghệ hiện đại giúp việc liên lạc trở nên tức thời. Nhiều người trẻ lại cảm thấy cô đơn hơn.",
+    "weakExampleEn": "Modern technology makes communication very fast, and many young people feel more lonely.",
+    "clearExampleEn": "Modern technology makes communication instant, yet many young people feel lonelier.",
+    "flexibleExampleEn": "Digital tools enable instant communication, yet feelings of loneliness among young people continue to grow.",
+    "whyBetterVi": "Dùng 'and' trong câu yếu khiến hai ý đối nghịch bị nối ngang hàng như hai sự kiện bình thường, làm mất điểm logic. Bản 6.5 dùng ', yet ' để bật lên sự trái ngược bất ngờ và sửa 'more lonely' thành 'lonelier'. Bản 7.5 diễn đạt vế hai khách quan hơn với 'feelings of loneliness ... continue to grow'.",
+    "acceptableAnswers": [
+      "Modern technology makes communication instant, yet many young people feel lonelier.",
+      "Digital tools enable instant communication, yet feelings of loneliness among young people continue to grow."
+    ],
+    "errorCategory": "weak_explanation",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-018",
+    "title": "Đối chiếu hai số liệu Task 1 bằng in contrast",
+    "category": "compound_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Nối hai mệnh đề mô tả xu hướng trái ngược trong Task 1 bằng '; in contrast,'.",
+    "promptInput": "Số liệu: Lượng điện từ than đá giảm từ 50% xuống 25%. Năng lượng mặt trời tăng từ 5% lên 30%.",
+    "weakExampleEn": "Coal power dropped from 50% to 25%, solar energy rose from 5% to 30%.",
+    "clearExampleEn": "Coal power dropped from 50% to 25%; in contrast, solar energy rose from 5% to 30%.",
+    "flexibleExampleEn": "Coal's share of electricity fell by half to 25%; in contrast, solar output climbed sixfold to 30%.",
+    "whyBetterVi": "Câu yếu nối hai mệnh đề chỉ bằng dấu phẩy nên vừa sai dấu câu vừa thiếu tín hiệu so sánh. Bản 6.5 thêm '; in contrast,' giúp tách bạch hai xu hướng trái chiều rất rõ ràng. Bản 7.5 không chỉ chép lại số liệu mà còn xử lý tỷ lệ ('fell by half', 'climbed sixfold'), giúp ghi điểm cao ở tiêu chí Task Achievement.",
+    "acceptableAnswers": [
+      "Coal power dropped from 50% to 25%; in contrast, solar energy rose from 5% to 30%.",
+      "Coal's share of electricity fell by half to 25%; in contrast, solar output climbed sixfold to 30%."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-019",
+    "title": "Tránh chuỗi câu lặp từ nối and liên tiếp",
+    "category": "compound_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Viết lại câu ghép bị lặp 'and' quá nhiều thành hai vế cân đối, mạch lạc.",
+    "promptInput": "Câu lỗi: Fast food is cheap and it saves time and people buy it every day and they gain weight.",
+    "weakExampleEn": "Fast food is cheap and it saves time and people buy it every day and they gain weight.",
+    "clearExampleEn": "Fast food is cheap and convenient, so many people eat it daily and gain weight.",
+    "flexibleExampleEn": "Fast food offers low prices and convenience, so frequent consumption easily leads to weight gain.",
+    "whyBetterVi": "Chuỗi bốn vế nối bằng 'and' làm câu lê thê và không phân biệt được đâu là nguyên nhân, đâu là kết quả. Bản 6.5 gộp hai đặc điểm thành 'cheap and convenient', rồi dùng ', so ' để chỉ rõ hệ quả ăn hằng ngày và tăng cân. Bản 7.5 chuyển sang 'frequent consumption' giúp câu gọn và mang tính phân tích hơn.",
+    "acceptableAnswers": [
+      "Fast food is cheap and convenient, so many people eat it daily and gain weight.",
+      "Fast food offers low prices and convenience, so frequent consumption easily leads to weight gain."
+    ],
+    "errorCategory": "weak_explanation",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-020",
+    "title": "Dùng dấu chấm phẩy với therefore để nối kết quả",
+    "category": "compound_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Sửa câu nối sai bằng '; therefore,' để trình bày mối quan hệ nguyên nhân - kết quả trong văn viết học thuật.",
+    "promptInput": "Câu lỗi: Renewable energy costs have fallen sharply, therefore, more countries are adopting solar power.",
+    "weakExampleEn": "Renewable energy costs have fallen sharply, therefore, more countries are adopting solar power.",
+    "clearExampleEn": "Renewable energy costs have fallen sharply; therefore, more countries are adopting solar power.",
+    "flexibleExampleEn": "Solar technology has become far cheaper; therefore, more governments are expanding clean energy grids.",
+    "whyBetterVi": "Giống như 'however', từ 'therefore' không thể đứng sau dấu phẩy để nối hai câu hoàn chỉnh. Bản 6.5 đặt dấu chấm phẩy trước 'therefore' để sửa dứt điểm lỗi dấu câu. Bản 7.5 thay 'costs have fallen sharply' bằng cách diễn đạt cụ thể 'Solar technology has become far cheaper' và nêu hành động rõ ràng ở vế sau.",
+    "acceptableAnswers": [
+      "Renewable energy costs have fallen sharply; therefore, more countries are adopting solar power.",
+      "Solar technology has become far cheaper; therefore, more governments are expanding clean energy grids."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-021",
+    "title": "Dùng cấu trúc song song với and trong câu ghép",
+    "category": "compound_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Nối hai lợi ích bổ sung của du lịch thành một câu ghép có cấu trúc cân đối.",
+    "promptInput": "Hai ý: Du lịch tạo ra thu nhập cho người dân địa phương. Nó cũng giúp quảng bá văn hóa truyền thống.",
+    "weakExampleEn": "Tourism makes income for local people, and traditional culture can be known by tourists.",
+    "clearExampleEn": "Tourism generates income for local residents, and it helps promote traditional culture.",
+    "flexibleExampleEn": "Tourism boosts local household incomes, and it also preserves interest in traditional crafts.",
+    "whyBetterVi": "Câu yếu đổi đột ngột từ câu chủ động ở vế một sang bị động vụng về ('be known by') ở vế hai, khiến câu mất nhịp. Bản 6.5 giữ cả hai vế ở thể chủ động song song ('Tourism generates ... and it helps promote ...') và dùng động từ chuẩn 'generate income'. Bản 7.5 cụ thể hóa 'culture' thành 'traditional crafts' giúp ý tưởng sát thực tế hơn.",
+    "acceptableAnswers": [
+      "Tourism generates income for local residents, and it helps promote traditional culture.",
+      "Tourism boosts local household incomes, and it also preserves interest in traditional crafts."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-022",
+    "title": "Bổ sung lập luận bằng dấu chấm phẩy và moreover",
+    "category": "compound_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Nối hai ý cùng chiều về lợi ích của thể thao học đường bằng '; moreover,'.",
+    "promptInput": "Hai ý: Thể thao đồng đội cải thiện thể lực cho học sinh. Nó còn dạy các em kỹ năng hợp tác.",
+    "weakExampleEn": "Team sports improve students' body health, moreover, it teaches them teamwork.",
+    "clearExampleEn": "Team sports improve students' physical health; moreover, they teach valuable teamwork skills.",
+    "flexibleExampleEn": "Team sports strengthen students' physical fitness; moreover, they build essential habits of cooperation.",
+    "whyBetterVi": "Câu yếu có hai lỗi: dùng dấu phẩy trước 'moreover', dùng 'body health' không tự nhiên và dùng đại từ số ít 'it' cho danh từ số nhiều 'Team sports'. Bản 6.5 sửa thành 'physical health', đổi 'it' thành 'they' và đặt đúng dấu chấm phẩy. Bản 7.5 diễn đạt 'build essential habits of cooperation' tự nhiên và sâu sắc hơn.",
+    "acceptableAnswers": [
+      "Team sports improve students' physical health; moreover, they teach valuable teamwork skills.",
+      "Team sports strengthen students' physical fitness; moreover, they build essential habits of cooperation."
+    ],
+    "errorCategory": "sv_agreement",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-023",
+    "title": "Dùng otherwise để cảnh báo hệ quả",
+    "category": "compound_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Dùng cấu trúc câu ghép với '; otherwise,' để nêu hậu quả nếu không hành động.",
+    "promptInput": "Hai ý: Thành phố phải bảo vệ nguồn nước sạch ngay bây giờ. Nếu không, tình trạng thiếu nước sẽ trầm trọng hơn.",
+    "weakExampleEn": "Cities must protect clean water now, if not, water shortage will be worse.",
+    "clearExampleEn": "Cities must protect clean water supplies now; otherwise, shortages will worsen.",
+    "flexibleExampleEn": "Urban planners must safeguard freshwater reserves now; otherwise, severe shortages will affect millions.",
+    "whyBetterVi": "Cụm 'if not' nối bằng dấu phẩy tạo thành lỗi comma splice và nghe như văn nói. Thay bằng '; otherwise,' ở bản 6.5 tạo câu ghép chuẩn mực và dùng động từ 'worsen' gọn hơn 'be worse'. Bản 7.5 xác định rõ chủ thể hành động là 'Urban planners' và chỉ ra quy mô tác động ('affect millions').",
+    "acceptableAnswers": [
+      "Cities must protect clean water supplies now; otherwise, shortages will worsen.",
+      "Urban planners must safeguard freshwater reserves now; otherwise, severe shortages will affect millions."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-024",
+    "title": "Cân bằng hai mặt lợi hại của quảng cáo",
+    "category": "compound_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Viết một câu ghép trình bày cả mặt tích cực lẫn tiêu cực của quảng cáo bằng 'but'.",
+    "promptInput": "Hai ý: Quảng cáo giúp người mua biết về sản phẩm mới. Tuy nhiên, nó cũng kích thích tiêu dùng quá mức.",
+    "weakExampleEn": "Advertising informs buyers about new products, but it also makes people buy too many unnecessary things.",
+    "clearExampleEn": "Advertising informs consumers about new products, but it can also encourage excessive spending.",
+    "flexibleExampleEn": "Advertising raises awareness of useful products, but it often fuels unnecessary consumer spending.",
+    "whyBetterVi": "Câu yếu không sai ngữ pháp nhưng cụm 'buy too many unnecessary things' dài và mang văn nói. Bản 6.5 thay bằng 'encourage excessive spending' ngắn gọn và đúng văn phong Task 2. Bản 7.5 đối xứng hai vế rất đẹp ('raises awareness ...' đối với 'fuels unnecessary consumer spending'), giúp ý cân bằng và thuyết phục.",
+    "acceptableAnswers": [
+      "Advertising informs consumers about new products, but it can also encourage excessive spending.",
+      "Advertising raises awareness of useful products, but it often fuels unnecessary consumer spending."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-025",
+    "title": "Giữ đồng nhất chủ ngữ và thì trong câu ghép",
+    "category": "compound_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Sửa lỗi lệch thì giữa hai vế của câu ghép nói về chi phí đại học.",
+    "promptInput": "Câu lỗi: University tuition rises every year, and many graduates struggled with debt in the future.",
+    "weakExampleEn": "University tuition rises every year, and many graduates struggled with debt in the future.",
+    "clearExampleEn": "University tuition rises every year, and many graduates struggle with heavy debt.",
+    "flexibleExampleEn": "Tuition fees rise steadily each year, and many graduates face years of debt repayment.",
+    "whyBetterVi": "Vế đầu dùng hiện tại đơn ('rises') để chỉ xu hướng hiện nay, nhưng vế sau lại chia quá khứ ('struggled') dù có 'in the future', gây mâu thuẫn thời gian nghiêm trọng. Bản 6.5 thống nhất thì hiện tại đơn cho cả hai vế. Bản 7.5 mô tả cụ thể hậu quả là 'face years of debt repayment', tránh từ ngữ chung chung.",
+    "acceptableAnswers": [
+      "University tuition rises every year, and many graduates struggle with heavy debt.",
+      "Tuition fees rise steadily each year, and many graduates face years of debt repayment."
+    ],
+    "errorCategory": "tense_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-026",
+    "title": "Nối tác động chính sách bằng as a result",
+    "category": "compound_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Kết nối chính sách đánh thuế đồ uống có đường với kết quả thực tế bằng '; as a result,'.",
+    "promptInput": "Hai ý: Chính phủ đánh thuế cao hơn vào nước ngọt có đường. Người tiêu dùng mua ít sản phẩm này hơn.",
+    "weakExampleEn": "The government put a tax on sugary drinks, as a result, consumers buy less of them.",
+    "clearExampleEn": "The government taxed sugary drinks more heavily; as a result, consumers bought fewer of them.",
+    "flexibleExampleEn": "Higher taxes raised the retail price of sugary drinks; as a result, overall consumption declined.",
+    "whyBetterVi": "Câu yếu dùng 'put' ở hiện tại/quá khứ không rõ (với 'government' số ít, nếu hiện tại phải là 'puts') và nối bằng dấu phẩy trước 'as a result'. Bản 6.5 thống nhất thì quá khứ ('taxed ... bought'), sửa 'less' thành 'fewer' cho danh từ đếm được 'drinks' và dùng dấu chấm phẩy chuẩn xác. Bản 7.5 giải thích cơ chế trung gian ('raised the retail price') nên logic rất chặt chẽ.",
+    "acceptableAnswers": [
+      "The government taxed sugary drinks more heavily; as a result, consumers bought fewer of them.",
+      "Higher taxes raised the retail price of sugary drinks; as a result, overall consumption declined."
+    ],
+    "errorCategory": "tense_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-027",
+    "title": "Bỏ but thừa khi đã dùng Although",
+    "category": "complex_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Sửa lỗi kinh điển dùng cả 'Although' lẫn 'but' trong cùng một câu phức.",
+    "promptInput": "Câu lỗi: Although big cities offer many jobs, but living costs are very expensive.",
+    "weakExampleEn": "Although big cities offer many jobs, but living costs are very expensive.",
+    "clearExampleEn": "Although big cities offer many jobs, living costs remain high.",
+    "flexibleExampleEn": "Although major cities provide abundant employment, the cost of living often strains household budgets.",
+    "whyBetterVi": "Người học Việt Nam hay dịch 'Mặc dù... nhưng...' nên đặt cả 'Although' và 'but' vào một câu, tạo lỗi ngữ pháp nghiêm trọng trong tiếng Anh. Bản 6.5 bỏ 'but' và sửa 'costs are expensive' thành 'costs remain high' (giá cả/chi phí dùng 'high', không dùng 'expensive'). Bản 7.5 nêu rõ hệ quả thực tế lên ngân sách gia đình.",
+    "acceptableAnswers": [
+      "Although big cities offer many jobs, living costs remain high.",
+      "Although major cities provide abundant employment, the cost of living often strains household budgets."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-028",
+    "title": "Ghép mệnh đề Because vào câu hoàn chỉnh",
+    "category": "complex_sentence",
+    "difficulty": "5.5",
+    "instructionVi": "Sửa lỗi tách mệnh đề 'Because...' đứng riêng thành một câu cụt (fragment).",
+    "promptInput": "Câu lỗi: Teenagers often sleep poorly. Because they use screens late at night.",
+    "weakExampleEn": "Teenagers often sleep poorly. Because they use screens late at night.",
+    "clearExampleEn": "Teenagers often sleep poorly because they use screens late at night.",
+    "flexibleExampleEn": "Many teenagers suffer from poor sleep because late-night screen use disrupts their rest.",
+    "whyBetterVi": "Đứng một mình, 'Because they use screens late at night.' chỉ là mệnh đề phụ thuộc, không phải câu hoàn chỉnh. Bản 6.5 ghép hai phần thành một câu phức chuẩn xác (không cần dấu phẩy trước 'because' khi đặt ở giữa câu). Bản 7.5 cụ thể hóa cơ chế gây hại là 'disrupts their rest', giúp lập luận chặt hơn.",
+    "acceptableAnswers": [
+      "Teenagers often sleep poorly because they use screens late at night.",
+      "Many teenagers suffer from poor sleep because late-night screen use disrupts their rest."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-029",
+    "title": "Dùng mệnh đề quan hệ với which để mở rộng hệ quả",
+    "category": "complex_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Dùng ', which + động từ' để nối thêm hệ quả trực tiếp của tình trạng kẹt xe.",
+    "promptInput": "Hai ý: Kẹt xe kéo dài hàng giờ mỗi sáng. Điều này làm giảm năng suất làm việc.",
+    "weakExampleEn": "Traffic jams last for hours every morning, it reduces work productivity.",
+    "clearExampleEn": "Traffic jams last for hours every morning, which reduces work productivity.",
+    "flexibleExampleEn": "Morning traffic congestion regularly delays commuters, which lowers overall workplace productivity.",
+    "whyBetterVi": "Dùng ', it reduces...' là lỗi nối hai câu bằng dấu phẩy (comma splice). Bản 6.5 thay 'it' bằng đại từ quan hệ ', which' (có dấu phẩy phía trước) để bổ nghĩa cho toàn bộ mệnh đề trước đó, tạo thành câu phức đúng ngữ pháp. Bản 7.5 thêm đối tượng bị ảnh hưởng ('delays commuters') nên mạch nhân quả rõ hơn.",
+    "acceptableAnswers": [
+      "Traffic jams last for hours every morning, which reduces work productivity.",
+      "Morning traffic congestion regularly delays commuters, which lowers overall workplace productivity."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-030",
+    "title": "Dùng While để đối chiếu hai nhóm số liệu Task 1",
+    "category": "complex_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Kết hợp hai số liệu về thói quen đọc tin tức theo độ tuổi bằng câu phức với 'While'.",
+    "promptInput": "Số liệu: 75% người trẻ đọc tin qua mạng. Chỉ 20% người lớn tuổi dùng nguồn này.",
+    "weakExampleEn": "75% of young people read online news, while only 20% of old people using it.",
+    "clearExampleEn": "While 75% of young people read news online, only 20% of older adults do so.",
+    "flexibleExampleEn": "While three-quarters of young adults read news online, only a fifth of older residents rely on digital sources.",
+    "whyBetterVi": "Câu yếu mắc lỗi viết số 75% ở đầu câu (nên tránh viết số bằng chữ số ở đầu câu học thuật nếu không dùng 'While' mở đầu), dùng từ 'old people' kém lịch sự và chia sai động từ 'using' ở vế hai. Bản 6.5 đặt 'While' ở đầu câu, chia đúng thì và dùng 'do so' để tránh lặp từ 'read news online'. Bản 7.5 quy đổi tỷ lệ sang 'three-quarters' và 'a fifth' rất tự nhiên.",
+    "acceptableAnswers": [
+      "While 75% of young people read news online, only 20% of older adults do so.",
+      "While three-quarters of young adults read news online, only a fifth of older residents rely on digital sources."
+    ],
+    "errorCategory": "tense_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-031",
+    "title": "Viết câu điều kiện loại 1 cho giải pháp thực tế",
+    "category": "complex_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Dùng câu điều kiện loại 1 với 'If' để nêu giải pháp phân loại rác và kết quả có thật.",
+    "promptInput": "Ý cần viết: Nếu các hộ gia đình phân loại rác tại nhà, lượng rác ra bãi chôn lấp sẽ giảm.",
+    "weakExampleEn": "If households will sort their waste at home, landfill waste reduces.",
+    "clearExampleEn": "If households sort their waste at home, the amount of landfill rubbish will decrease.",
+    "flexibleExampleEn": "If households separate recyclable waste at home, cities can send far less rubbish to landfills.",
+    "whyBetterVi": "Trong mệnh đề 'If' của câu điều kiện loại 1, ta không dùng 'will' ('If households will sort' là sai), còn vế kết quả cần 'will' hoặc 'can'. Bản 6.5 sửa đúng cặp thì hiện tại đơn - 'will decrease' và làm rõ 'the amount of landfill rubbish'. Bản 7.5 dùng 'can send far less rubbish' để thấy rõ hành động của thành phố.",
+    "acceptableAnswers": [
+      "If households sort their waste at home, the amount of landfill rubbish will decrease.",
+      "If households separate recyclable waste at home, cities can send far less rubbish to landfills."
+    ],
+    "errorCategory": "tense_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-032",
+    "title": "Dùng Unless thay cho If not dài dòng",
+    "category": "complex_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Chuyển câu điều kiện phủ định sang dùng 'Unless' để câu gọn và dứt khoát hơn.",
+    "promptInput": "Ý cần viết: Nếu các nhà máy không cắt giảm khí thải, chất lượng không khí ở đô thị sẽ không cải thiện.",
+    "weakExampleEn": "If factories do not cut emissions, urban air quality does not improve.",
+    "clearExampleEn": "Unless factories cut emissions, urban air quality will not improve.",
+    "flexibleExampleEn": "Unless industrial plants curb emissions, urban air quality is unlikely to recover.",
+    "whyBetterVi": "Dùng 'Unless' (= nếu không) giúp câu tránh hai động từ phủ định nặng nề liên tiếp, đồng thời vế chính phải dùng 'will not' để nói về tương lai thay vì hiện tại đơn 'does not'. Bản 7.5 dùng 'is unlikely to recover' giúp nhận định khách quan và học thuật hơn, không khẳng định tuyệt đối.",
+    "acceptableAnswers": [
+      "Unless factories cut emissions, urban air quality will not improve.",
+      "Unless industrial plants curb emissions, urban air quality is unlikely to recover."
+    ],
+    "errorCategory": "tense_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-033",
+    "title": "Xác định đối tượng rõ bằng mệnh đề quan hệ who",
+    "category": "complex_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Gộp hai ý rời rạc thành một câu phức dùng đại từ quan hệ 'who'.",
+    "promptInput": "Hai ý: Nhiều người cao tuổi sống một mình. Họ thường gặp khó khăn khi tiếp cận dịch vụ y tế.",
+    "weakExampleEn": "Many elderly people live alone, they often struggle to access healthcare.",
+    "clearExampleEn": "Elderly people who live alone often struggle to access healthcare.",
+    "flexibleExampleEn": "Older residents who live alone often face serious barriers to timely healthcare.",
+    "whyBetterVi": "Câu yếu nối hai mệnh đề bằng dấu phẩy và thiếu sự liên kết chặt chẽ giữa hoàn cảnh sống và khó khăn. Dùng mệnh đề quan hệ xác định 'who live alone' ở bản 6.5 khoanh vùng chính xác nhóm người cao tuổi gặp rủi ro. Bản 7.5 diễn đạt 'face serious barriers to timely healthcare' rõ nghĩa và tự nhiên hơn.",
+    "acceptableAnswers": [
+      "Elderly people who live alone often struggle to access healthcare.",
+      "Older residents who live alone often face serious barriers to timely healthcare."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-034",
+    "title": "Dùng Once hoặc When để mô tả điều kiện trình tự",
+    "category": "complex_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Viết câu phức dùng 'Once' hoặc 'When' diễn tả trình tự trước sau trong lập luận nghề nghiệp.",
+    "promptInput": "Ý cần viết: Khi người lao động được đào tạo kỹ năng số, họ dễ tìm được việc làm ổn định hơn.",
+    "weakExampleEn": "Workers get digital training, then they find stable jobs easier.",
+    "clearExampleEn": "When workers receive digital training, they find stable jobs more easily.",
+    "flexibleExampleEn": "Once workers acquire practical digital skills, they are far better positioned to secure stable employment.",
+    "whyBetterVi": "Câu yếu vừa mắc lỗi comma splice với 'then', vừa dùng sai tính từ 'easier' thay cho trạng từ 'more easily' để bổ nghĩa cho động từ 'find'. Bản 6.5 sửa đúng trạng từ và nối bằng 'When'. Bản 7.5 dùng 'Once' (một khi đã...) để nhấn mạnh đào tạo là bước đệm mở ra cơ hội việc làm bền vững.",
+    "acceptableAnswers": [
+      "When workers receive digital training, they find stable jobs more easily.",
+      "Once workers acquire practical digital skills, they are far better positioned to secure stable employment."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-035",
+    "title": "Nhượng bộ thuyết phục với Even though trước khi phản biện",
+    "category": "complex_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Dùng 'Even though' ở đầu câu để thừa nhận một ý kiến rồi đưa ra quan điểm chính ở vế sau.",
+    "promptInput": "Ý cần viết: Dù miễn phí vé vào bảo tàng giúp nhiều người đến xem hơn, các bảo tàng vẫn cần ngân sách để bảo trì hiện vật.",
+    "weakExampleEn": "Even free museum entry attracts more visitors, museums still need money to keep old items.",
+    "clearExampleEn": "Even though free entry attracts more visitors, museums still need funding to maintain their exhibits.",
+    "flexibleExampleEn": "Even though free admission boosts attendance, museums still depend on reliable funding to preserve their collections.",
+    "whyBetterVi": "'Even' đứng một mình không phải liên từ để nối hai mệnh đề; ta phải dùng 'Even though'. Ngoài ra, 'old items' và 'money' quá đơn giản cho ngữ cảnh bảo tàng. Bản 6.5 dùng đúng 'Even though', 'funding' và 'exhibits'. Bản 7.5 thay 'keep' bằng 'preserve their collections' rất sát nghĩa bảo tồn.",
+    "acceptableAnswers": [
+      "Even though free entry attracts more visitors, museums still need funding to maintain their exhibits.",
+      "Even though free admission boosts attendance, museums still depend on reliable funding to preserve their collections."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-036",
+    "title": "Dùng mệnh đề danh từ làm chủ ngữ rõ ràng",
+    "category": "complex_sentence",
+    "difficulty": "7.0",
+    "instructionVi": "Viết câu phức dùng mệnh đề danh từ ('Whether...' hoặc 'The fact that...') để mở đầu lập luận sắc nét.",
+    "promptInput": "Ý cần viết: Việc học ngoại ngữ từ tiểu học có hiệu quả hay không còn tùy vào chất lượng giáo viên.",
+    "weakExampleEn": "Learning a foreign language in primary school is effective or not depends on teacher quality.",
+    "clearExampleEn": "Whether early language learning is effective depends largely on teacher quality.",
+    "flexibleExampleEn": "Whether primary-school language classes succeed depends heavily on well-trained teachers.",
+    "whyBetterVi": "Người học hay ghép thẳng mệnh đề '... is effective or not' làm chủ ngữ mà thiếu từ nối 'Whether', làm câu mất cấu trúc mệnh đề danh từ. Bản 6.5 dùng 'Whether ... depends largely on ...' giúp câu đúng chuẩn ngữ pháp và rất phù hợp cho bài Discussion. Bản 7.5 cụ thể hóa 'teacher quality' thành 'well-trained teachers'.",
+    "acceptableAnswers": [
+      "Whether early language learning is effective depends largely on teacher quality.",
+      "Whether primary-school language classes succeed depends heavily on well-trained teachers."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-037",
+    "title": "Đối chiếu hai quan điểm bằng câu phức với whereas",
+    "category": "complex_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Ghép hai quan điểm đối lập về làm việc tại văn phòng và làm việc từ xa bằng 'whereas'.",
+    "promptInput": "Hai ý: Làm việc từ xa giúp nhân viên linh hoạt giờ giấc. Làm việc tại văn phòng lại hỗ trợ trao đổi nhóm tốt hơn.",
+    "weakExampleEn": "Remote workers enjoy flexible hours, whereas office work is better for team talk.",
+    "clearExampleEn": "Remote workers enjoy flexible hours, whereas office environments support better teamwork.",
+    "flexibleExampleEn": "Remote arrangements offer greater schedule flexibility, whereas traditional offices foster spontaneous collaboration.",
+    "whyBetterVi": "Câu yếu dùng 'team talk' nghe như hội thoại đời thường và so sánh hai chủ thể hơi lệch ('Remote workers' với 'office work'). Bản 6.5 dùng 'teamwork' chuẩn hơn. Bản 7.5 cân đối hai chủ ngữ song song ('Remote arrangements' đối với 'traditional offices') và chỉ rõ ưu điểm của văn phòng là 'spontaneous collaboration' (trao đổi tự phát nhanh chóng).",
+    "acceptableAnswers": [
+      "Remote workers enjoy flexible hours, whereas office environments support better teamwork.",
+      "Remote arrangements offer greater schedule flexibility, whereas traditional offices foster spontaneous collaboration."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-038",
+    "title": "Dùng Since để nêu nguyên nhân làm nền cho lập luận",
+    "category": "complex_sentence",
+    "difficulty": "6.5",
+    "instructionVi": "Dùng 'Since' ở đầu câu để đưa ra bối cảnh nguyên nhân rồi dẫn tới giải pháp chính.",
+    "promptInput": "Ý cần viết: Vì dân số đang già hóa nhanh, các chính phủ cần cải cách hệ thống lương hưu.",
+    "weakExampleEn": "Since populations are aging fast, so governments need to reform pension systems.",
+    "clearExampleEn": "Since populations are aging rapidly, governments need to reform pension systems.",
+    "flexibleExampleEn": "Since populations are aging rapidly, governments must adapt pension systems to remain sustainable.",
+    "whyBetterVi": "Tương tự cặp 'Although ... but', dùng cả 'Since' lẫn 'so' trong một câu là lỗi lặp từ nối thường gặp ở thí sinh Việt Nam. Bản 6.5 bỏ 'so' và dùng trạng từ 'rapidly' thay cho 'fast'. Bản 7.5 bổ sung mục đích cải cách là 'to remain sustainable' (để duy trì bền vững), làm câu mang tính giải pháp rõ ràng.",
+    "acceptableAnswers": [
+      "Since populations are aging rapidly, governments need to reform pension systems.",
+      "Since populations are aging rapidly, governments must adapt pension systems to remain sustainable."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-039",
+    "title": "Dùng mệnh đề thời gian Before + V-ing tự nhiên",
+    "category": "complex_sentence",
+    "difficulty": "6.0",
+    "instructionVi": "Viết câu phức diễn tả thói quen so sánh giá trước khi mua sắm bằng 'Before'.",
+    "promptInput": "Ý cần viết: Trước khi mua các món đồ đắt tiền, người tiêu dùng nên so sánh đánh giá từ nhiều cửa hàng.",
+    "weakExampleEn": "Before buying expensive things, consumers should compare reviews from many shops.",
+    "clearExampleEn": "Before buying expensive items, consumers should compare reviews from several retailers.",
+    "flexibleExampleEn": "Before making major purchases, consumers should compare independent reviews across multiple retailers.",
+    "whyBetterVi": "'Expensive things' và 'many shops' đúng ngữ pháp nhưng hơi giản đơn như tiếng Anh giao tiếp. Bản 6.5 nâng lên 'items' và 'several retailers' rất vừa tầm và tự nhiên. Bản 7.5 dùng 'making major purchases' kết hợp với 'independent reviews', giải thích được vì sao việc so sánh lại đáng tin cậy.",
+    "acceptableAnswers": [
+      "Before buying expensive items, consumers should compare reviews from several retailers.",
+      "Before making major purchases, consumers should compare independent reviews across multiple retailers."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-040",
+    "title": "Sửa lỗi chia động từ với chủ ngữ V-ing",
+    "category": "error_correction",
+    "difficulty": "5.5",
+    "instructionVi": "Tìm và sửa lỗi hòa hợp chủ ngữ - động từ trong câu có chủ ngữ là cụm danh động từ.",
+    "promptInput": "Câu lỗi: Eating fresh fruits and vegetables every day help people avoid chronic diseases.",
+    "weakExampleEn": "Eating fresh fruits and vegetables every day help people avoid chronic diseases.",
+    "clearExampleEn": "Eating fresh fruits and vegetables every day helps people avoid chronic diseases.",
+    "flexibleExampleEn": "Eating fresh produce daily helps reduce the risk of chronic illness.",
+    "whyBetterVi": "Người học dễ bị đánh lừa bởi hai danh từ số nhiều 'fruits and vegetables' đứng ngay trước động từ nên chia 'help' số nhiều. Thực tế chủ ngữ thật là cả hành động 'Eating...' (ngôi thứ ba số ít), vì vậy động từ phải là 'helps'. Bản 7.5 rút gọn thành 'fresh produce daily' và 'reduce the risk of', chuẩn văn phong y tế.",
+    "acceptableAnswers": [
+      "Eating fresh fruits and vegetables every day helps people avoid chronic diseases.",
+      "Eating fresh produce daily helps reduce the risk of chronic illness."
+    ],
+    "errorCategory": "sv_agreement",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-041",
+    "title": "Sửa lỗi thừa mạo từ the khi nói chung chung",
+    "category": "error_correction",
+    "difficulty": "5.5",
+    "instructionVi": "Sửa lỗi dùng 'the' trước danh từ số nhiều hoặc không đếm được khi nói về khái niệm chung.",
+    "promptInput": "Câu lỗi: The technology plays an important role in the modern education.",
+    "weakExampleEn": "The technology plays an important role in the modern education.",
+    "clearExampleEn": "Technology plays an important role in modern education.",
+    "flexibleExampleEn": "Digital technology plays a central role in shaping modern classrooms.",
+    "whyBetterVi": "Khi nói chung về 'công nghệ' hay 'giáo dục hiện đại' (không chỉ một công nghệ hay nền giáo dục cụ thể nào), tiếng Anh không dùng 'the'. Lỗi thừa 'the' là lỗi rất dễ bị trừ điểm ở tiêu chí GRA. Bản 7.5 cụ thể hóa thành 'Digital technology' và 'shaping modern classrooms' để ý không bị sáo rỗng.",
+    "acceptableAnswers": [
+      "Technology plays an important role in modern education.",
+      "Digital technology plays a central role in shaping modern classrooms."
+    ],
+    "errorCategory": "article_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-042",
+    "title": "Sửa lỗi thì hiện tại khi mô tả mốc thời gian quá khứ Task 1",
+    "category": "error_correction",
+    "difficulty": "5.5",
+    "instructionVi": "Sửa lỗi chia thì trong câu mô tả biểu đồ có năm ở quá khứ.",
+    "promptInput": "Câu lỗi: Between 2000 and 2010, the percentage of car owners increases from 30% to 45%.",
+    "weakExampleEn": "Between 2000 and 2010, the percentage of car owners increases from 30% to 45%.",
+    "clearExampleEn": "Between 2000 and 2010, the percentage of car owners increased from 30% to 45%.",
+    "flexibleExampleEn": "Between 2000 and 2010, car ownership rose by 15 percentage points to 45%.",
+    "whyBetterVi": "Mốc thời gian '2000 and 2010' đã kết thúc hoàn toàn trong quá khứ nên bắt buộc phải dùng quá khứ đơn ('increased'), không thể dùng hiện tại đơn ('increases') dù biểu đồ nằm trước mắt bạn khi làm bài. Bản 7.5 dùng cụm 'car ownership' và phân biệt chính xác mức tăng là '15 percentage points' thay vì viết '15%'.",
+    "acceptableAnswers": [
+      "Between 2000 and 2010, the percentage of car owners increased from 30% to 45%.",
+      "Between 2000 and 2010, car ownership rose by 15 percentage points to 45%."
+    ],
+    "errorCategory": "tense_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-043",
+    "title": "Sửa lỗi kết hợp từ do dịch sát nghĩa tiếng Việt",
+    "category": "error_correction",
+    "difficulty": "6.0",
+    "instructionVi": "Sửa lỗi collocation trong câu nói về tác động của việc trồng cây xanh.",
+    "promptInput": "Câu lỗi: Planting more trees brings many benefits for urban citizens' health.",
+    "weakExampleEn": "Planting more trees brings many benefits for urban citizens' health.",
+    "clearExampleEn": "Planting more trees brings significant benefits to urban residents' health.",
+    "flexibleExampleEn": "Expanding urban tree cover offers clear health benefits for city residents.",
+    "whyBetterVi": "Trong tiếng Anh, cấu trúc đúng là 'bring benefits to someone/something' (không dùng 'for'), hoặc 'offer benefits for'. Ngoài ra, 'citizens' thường dùng trong ngữ cảnh quyền công dân/pháp luật hơn là 'residents' (cư dân sinh sống tại thành phố). Bản 7.5 đổi sang 'Expanding urban tree cover' giúp chủ ngữ chính xác và học thuật hơn.",
+    "acceptableAnswers": [
+      "Planting more trees brings significant benefits to urban residents' health.",
+      "Expanding urban tree cover offers clear health benefits for city residents."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-044",
+    "title": "Sửa lỗi thêm s vào danh từ không đếm được",
+    "category": "error_correction",
+    "difficulty": "5.5",
+    "instructionVi": "Sửa lỗi chia số nhiều sai cho danh từ không đếm được trong ngữ cảnh học tập.",
+    "promptInput": "Câu lỗi: Online libraries give students useful informations and modern equipments for research.",
+    "weakExampleEn": "Online libraries give students useful informations and modern equipments for research.",
+    "clearExampleEn": "Online libraries give students useful information and modern tools for research.",
+    "flexibleExampleEn": "Digital libraries provide students with reliable information and research tools.",
+    "whyBetterVi": "Cả 'information' và 'equipment' đều là danh từ không đếm được trong tiếng Anh nên tuyệt đối không bao giờ thêm '-s'. Ở bản 6.5, ngoài việc bỏ '-s' ở 'information', thay 'modern equipments' bằng 'modern tools' nghe hợp với thư viện trực tuyến hơn. Bản 7.5 dùng cấu trúc 'provide someone with something' rất chuẩn.",
+    "acceptableAnswers": [
+      "Online libraries give students useful information and modern tools for research.",
+      "Digital libraries provide students with reliable information and research tools."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-045",
+    "title": "Phân biệt The number of và A number of khi chia động từ",
+    "category": "error_correction",
+    "difficulty": "6.0",
+    "instructionVi": "Sửa lỗi chia động từ sau cụm 'The number of...' trong câu mô tả xu hướng.",
+    "promptInput": "Câu lỗi: The number of tourists visiting national parks have grown rapidly since 2015.",
+    "weakExampleEn": "The number of tourists visiting national parks have grown rapidly since 2015.",
+    "clearExampleEn": "The number of tourists visiting national parks has grown rapidly since 2015.",
+    "flexibleExampleEn": "Visitor numbers at national parks have risen sharply since 2015.",
+    "whyBetterVi": "'The number of + danh từ số nhiều' mang nghĩa 'con số / số lượng của...', nên động từ chính phải chia số ít ('has grown'), khác với 'A number of' (= nhiều, chia số nhiều). Bản 7.5 cho thấy một cách viết an toàn và gọn hơn: dùng 'Visitor numbers' (số nhiều) đi với 'have risen' để không bao giờ nhầm công thức.",
+    "acceptableAnswers": [
+      "The number of tourists visiting national parks has grown rapidly since 2015.",
+      "Visitor numbers at national parks have risen sharply since 2015."
+    ],
+    "errorCategory": "sv_agreement",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-046",
+    "title": "Bổ sung mạo từ cho danh từ đếm được số ít",
+    "category": "error_correction",
+    "difficulty": "5.5",
+    "instructionVi": "Sửa lỗi thiếu mạo từ 'a/an/the' trước danh từ đếm được số ít.",
+    "promptInput": "Câu lỗi: University degree is no longer guarantee for high-paying job.",
+    "weakExampleEn": "University degree is no longer guarantee for high-paying job.",
+    "clearExampleEn": "A university degree is no longer a guarantee of a high-paying job.",
+    "flexibleExampleEn": "Holding a university degree no longer guarantees a well-paid career.",
+    "whyBetterVi": "Trong tiếng Việt không có mạo từ, nên người học hay bỏ quên 'a/an' trước danh từ đếm được số ít như 'degree', 'guarantee', 'job'. Ngoài ra, danh từ 'guarantee' thường đi với giới từ 'of' chứ không phải 'for'. Bản 7.5 chuyển 'guarantee' thành động từ chính để câu trôi chảy và bớt lặp chữ 'a'.",
+    "acceptableAnswers": [
+      "A university degree is no longer a guarantee of a high-paying job.",
+      "Holding a university degree no longer guarantees a well-paid career."
+    ],
+    "errorCategory": "article_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-047",
+    "title": "Sửa lỗi dùng hiện tại hoàn thành với mốc năm cụ thể",
+    "category": "error_correction",
+    "difficulty": "6.0",
+    "instructionVi": "Sửa lỗi chia sai thì khi trong câu có mốc thời gian cụ thể trong quá khứ.",
+    "promptInput": "Câu lỗi: In 2018, the city has banned single-use plastic bags in supermarkets.",
+    "weakExampleEn": "In 2018, the city has banned single-use plastic bags in supermarkets.",
+    "clearExampleEn": "In 2018, the city banned single-use plastic bags in supermarkets.",
+    "flexibleExampleEn": "Supermarkets across the city stopped offering single-use plastic bags following a 2018 ban.",
+    "whyBetterVi": "Khi câu có mốc thời gian cụ thể đã kết thúc trong quá khứ như 'In 2018', ta phải dùng quá khứ đơn ('banned'), không dùng hiện tại hoàn thành ('has banned'). Bản 7.5 biến năm 2018 thành bổ ngữ danh từ ('a 2018 ban') để nhấn mạnh kết quả thực tế tại các siêu thị.",
+    "acceptableAnswers": [
+      "In 2018, the city banned single-use plastic bags in supermarkets.",
+      "Supermarkets across the city stopped offering single-use plastic bags following a 2018 ban."
+    ],
+    "errorCategory": "tense_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-048",
+    "title": "Sửa lỗi thừa giới từ sau ngoại động từ",
+    "category": "error_correction",
+    "difficulty": "5.5",
+    "instructionVi": "Loại bỏ các giới từ thừa thường bị chêm sau động từ như 'affect', 'discuss', 'lack'.",
+    "promptInput": "Câu lỗi: Noise pollution can affect to people's sleep quality when cities lack of green buffers.",
+    "weakExampleEn": "Noise pollution can affect to people's sleep quality when cities lack of green buffers.",
+    "clearExampleEn": "Noise pollution can affect people's sleep quality when cities lack green buffers.",
+    "flexibleExampleEn": "Traffic noise frequently disrupts residents' sleep in cities with few green buffer zones.",
+    "whyBetterVi": "Động từ 'affect' (= ảnh hưởng đến) và 'lack' (= thiếu) đi thẳng với tân ngữ, không có 'to' hay 'of' theo sau. Chỉ khi dùng dạng danh từ ('have an effect on', 'a lack of') mới có giới từ. Bản 7.5 dùng động từ cụ thể 'disrupts' và cụm giới từ 'in cities with few...' giúp câu rất gọn.",
+    "acceptableAnswers": [
+      "Noise pollution can affect people's sleep quality when cities lack green buffers.",
+      "Traffic noise frequently disrupts residents' sleep in cities with few green buffer zones."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-049",
+    "title": "Phân biệt giới từ to và by khi tả mức tăng Task 1",
+    "category": "error_correction",
+    "difficulty": "6.5",
+    "instructionVi": "Sửa lỗi dùng sai giới từ khiến số liệu bị hiểu nhầm trong Task 1.",
+    "promptInput": "Dữ liệu gốc: Số học sinh du học tăng từ 10.000 (năm 2015) lên 15.000 (năm 2020). Câu lỗi: Student numbers rose by 15,000 in 2020.",
+    "weakExampleEn": "Student numbers rose by 15,000 in 2020.",
+    "clearExampleEn": "Student numbers rose to 15,000 in 2020.",
+    "flexibleExampleEn": "Overseas student numbers grew by 5,000, reaching 15,000 in 2020.",
+    "whyBetterVi": "Trong Task 1, 'rose by 15,000' nghĩa là tăng thêm 15.000 (từ 10.000 thành 25.000), sai hoàn toàn với số liệu gốc. Muốn nói đạt tới mốc 15.000 phải dùng 'rose to 15,000'. Bản 7.5 kết hợp cả hai thông tin rất thông minh: 'grew by 5,000, reaching 15,000', thể hiện khả năng xử lý số liệu chính xác.",
+    "acceptableAnswers": [
+      "Student numbers rose to 15,000 in 2020.",
+      "Overseas student numbers grew by 5,000, reaching 15,000 in 2020."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-050",
+    "title": "Chia động từ trong mệnh đề quan hệ đúng với danh từ đứng trước",
+    "category": "error_correction",
+    "difficulty": "6.0",
+    "instructionVi": "Sửa lỗi chia động từ sau 'who' trong câu có danh từ số nhiều.",
+    "promptInput": "Câu lỗi: Young graduates who lacks practical experience often struggles in interviews.",
+    "weakExampleEn": "Young graduates who lacks practical experience often struggles in interviews.",
+    "clearExampleEn": "Young graduates who lack practical experience often struggle in interviews.",
+    "flexibleExampleEn": "Recent graduates without practical experience often struggle during job interviews.",
+    "whyBetterVi": "Động từ trong mệnh đề quan hệ ('who lack') và động từ chính ('struggle') đều phải chia theo danh từ số nhiều 'Young graduates', không thêm '-s'. Bản 7.5 rút gọn mệnh đề 'who lack' thành giới từ 'without', giúp câu ngắn hơn một nhịp mà vẫn giữ nguyên ý.",
+    "acceptableAnswers": [
+      "Young graduates who lack practical experience often struggle in interviews.",
+      "Recent graduates without practical experience often struggle during job interviews."
+    ],
+    "errorCategory": "sv_agreement",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-051",
+    "title": "Sửa lỗi so sánh lệch đối tượng trong Task 1",
+    "category": "error_correction",
+    "difficulty": "6.5",
+    "instructionVi": "Sửa lỗi so sánh khập khiễng giữa một con số và một năm hoặc một quốc gia.",
+    "promptInput": "Câu lỗi: The average income in 2020 was much higher than 2000.",
+    "weakExampleEn": "The average income in 2020 was much higher than 2000.",
+    "clearExampleEn": "The average income in 2020 was much higher than that in 2000.",
+    "flexibleExampleEn": "Average household income in 2020 far exceeded the figure recorded in 2000.",
+    "whyBetterVi": "Trong câu yếu, 'income' (thu nhập) đang bị so sánh trực tiếp với '2000' (một năm); đây là lỗi so sánh lệch đối tượng. Bản 6.5 dùng đại từ thay thế 'that' (= the average income) để so sánh thu nhập với thu nhập. Bản 7.5 dùng động từ 'far exceeded' kết hợp 'the figure recorded in 2000' rất rõ ràng.",
+    "acceptableAnswers": [
+      "The average income in 2020 was much higher than that in 2000.",
+      "Average household income in 2020 far exceeded the figure recorded in 2000."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-052",
+    "title": "Bổ sung bước giải thích bị nhảy cóc trong lập luận",
+    "category": "error_correction",
+    "difficulty": "6.5",
+    "instructionVi": "Sửa câu lập luận bị nhảy cóc logic bằng cách thêm cơ chế trung gian giải thích vì sao.",
+    "promptInput": "Câu yếu: Building bike lanes is good because it solves traffic congestion.",
+    "weakExampleEn": "Building bike lanes is good because it solves traffic congestion.",
+    "clearExampleEn": "Building safe bike lanes encourages short-distance cycling, which helps ease traffic congestion.",
+    "flexibleExampleEn": "Dedicated bike lanes make cycling safer for short commutes, thereby reducing the number of cars on the road.",
+    "whyBetterVi": "Làn đường xe đạp tự nó không thể 'giải quyết' kẹt xe ngay lập tức; câu yếu thiếu bước nối 'tại sao' và khẳng định quá tuyệt đối ('solves'). Bản 6.5 thêm bước trung gian hợp lý (khuyến khích đi xe đạp quãng ngắn -> giảm bớt kẹt xe). Bản 7.5 nêu rõ yếu tố an toàn ('safer for short commutes') và cơ chế giảm lượng ô tô trên đường.",
+    "acceptableAnswers": [
+      "Building safe bike lanes encourages short-distance cycling, which helps ease traffic congestion.",
+      "Dedicated bike lanes make cycling safer for short commutes, thereby reducing the number of cars on the road."
+    ],
+    "errorCategory": "weak_explanation",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-053",
+    "title": "Chuyển đạt ý ngày càng nhiều người tự nhiên",
+    "category": "vi_to_en",
+    "difficulty": "5.5",
+    "instructionVi": "Chuyển câu tiếng Việt sang tiếng Anh học thuật, tránh lạm dụng cụm 'more and more people'.",
+    "promptInput": "Ngày càng nhiều người trẻ chọn làm việc tự do thay vì làm văn phòng cố định.",
+    "weakExampleEn": "More and more young people choose freelance work instead of fixed office job.",
+    "clearExampleEn": "A growing number of young people are choosing freelance work over traditional office jobs.",
+    "flexibleExampleEn": "Increasingly, young professionals are opting for freelance careers rather than conventional nine-to-five roles.",
+    "whyBetterVi": "Cụm 'more and more' bị người học lặp lại quá nhiều trong IELTS, và 'fixed office job' là cách dịch từng chữ thiếu mạo từ. Bản 6.5 dùng 'A growing number of ... are choosing ... over ...' đúng thì hiện tại tiếp diễn cho xu hướng đang diễn ra. Bản 7.5 mở đầu bằng trạng từ 'Increasingly,' và dùng cụm 'conventional nine-to-five roles' rất tự nhiên.",
+    "acceptableAnswers": [
+      "A growing number of young people are choosing freelance work over traditional office jobs.",
+      "Increasingly, young professionals are opting for freelance careers rather than conventional nine-to-five roles."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-054",
+    "title": "Diễn đạt tác động tiêu cực thay cho bad sides",
+    "category": "vi_to_en",
+    "difficulty": "5.5",
+    "instructionVi": "Chuyển ý tiếng Việt sau sang tiếng Anh chuẩn mực, tránh dịch sát từng chữ 'mặt xấu'.",
+    "promptInput": "Sự phụ thuộc quá mức vào trí tuệ nhân tạo có thể gây ra nhiều tác động tiêu cực cho tư duy phản biện.",
+    "weakExampleEn": "Depending too much on AI can make many bad sides for critical thinking.",
+    "clearExampleEn": "Overdependence on AI can have negative effects on critical thinking skills.",
+    "flexibleExampleEn": "Excessive reliance on AI tools may gradually weaken users' critical thinking abilities.",
+    "whyBetterVi": "'Make many bad sides for' là cách dịch ghép chữ tiếng Việt không tồn tại trong tiếng Anh học thuật. Bản 6.5 dùng cụm danh từ ghép chuẩn 'Overdependence on' và collocation đúng 'have negative effects on'. Bản 7.5 thay 'have negative effects on' bằng một động từ mạnh và chính xác hơn là 'gradually weaken'.",
+    "acceptableAnswers": [
+      "Overdependence on AI can have negative effects on critical thinking skills.",
+      "Excessive reliance on AI tools may gradually weaken users' critical thinking abilities."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-055",
+    "title": "Diễn đạt tiếp cận thông tin nhanh chóng",
+    "category": "vi_to_en",
+    "difficulty": "6.0",
+    "instructionVi": "Dịch ý sau sang tiếng Anh, chú ý chọn đúng động từ đi với 'information'.",
+    "promptInput": "Internet giúp người học ở vùng sâu vùng xa tiếp cận tài liệu học tập chất lượng một cách nhanh chóng.",
+    "weakExampleEn": "The internet helps learners in far areas approach good study documents fastly.",
+    "clearExampleEn": "The internet helps learners in remote areas quickly access quality study materials.",
+    "flexibleExampleEn": "Internet access enables students in remote regions to reach reliable learning materials within seconds.",
+    "whyBetterVi": "Câu yếu mắc ba lỗi dịch từng chữ: 'far areas' (phải là 'remote areas'), 'approach' (mang nghĩa đi lại gần về vật lý, muốn nói truy cập thông tin phải dùng 'access'), và 'fastly' (không có từ này, chỉ có trạng từ 'fast' hoặc 'quickly'). Bản 7.5 cụ thể hóa tốc độ thành 'within seconds' rất sinh động.",
+    "acceptableAnswers": [
+      "The internet helps learners in remote areas quickly access quality study materials.",
+      "Internet access enables students in remote regions to reach reliable learning materials within seconds."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-056",
+    "title": "Diễn đạt giảm áp lực lên giao thông đô thị",
+    "category": "vi_to_en",
+    "difficulty": "6.0",
+    "instructionVi": "Chuyển ý tiếng Việt về giao thông thành câu tiếng Anh dùng đúng collocation với 'pressure'.",
+    "promptInput": "Mở rộng mạng lưới tàu điện ngầm giúp giảm áp lực lên hệ thống đường bộ đô thị.",
+    "weakExampleEn": "Expanding subway network helps reduce stress for city road system.",
+    "clearExampleEn": "Expanding the subway network helps reduce pressure on urban road systems.",
+    "flexibleExampleEn": "Developing wider metro networks relieves heavy pressure on congested city roads.",
+    "whyBetterVi": "'Stress' dùng cho tâm lý con người hoặc áp lực công việc, còn với hạ tầng đường sá phải dùng 'pressure on' hoặc 'strain on'. Câu yếu cũng thiếu mạo từ 'the' trước 'subway network'. Bản 7.5 dùng động từ 'relieves' (giảm bớt gánh nặng) đi tự nhiên với 'heavy pressure on congested city roads'.",
+    "acceptableAnswers": [
+      "Expanding the subway network helps reduce pressure on urban road systems.",
+      "Developing wider metro networks relieves heavy pressure on congested city roads."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-057",
+    "title": "Diễn đạt nâng cao nhận thức về bảo vệ môi trường",
+    "category": "vi_to_en",
+    "difficulty": "6.0",
+    "instructionVi": "Dịch đúng cụm quen thuộc 'nâng cao nhận thức' sang tiếng Anh học thuật.",
+    "promptInput": "Các chiến dịch truyền thông có thể nâng cao nhận thức của người dân về bảo vệ môi trường.",
+    "weakExampleEn": "Media campaigns can heighten people's mind about protecting environment.",
+    "clearExampleEn": "Media campaigns can raise public awareness of environmental protection.",
+    "flexibleExampleEn": "Public campaigns can build greater awareness of everyday environmental responsibility.",
+    "whyBetterVi": "'Heighten people's mind' là dịch từng chữ từ 'nâng cao nhận thức', và 'environment' thiếu mạo từ 'the'. Collocation chuẩn là 'raise public awareness of'. Bản 7.5 nâng cấp ý từ 'bảo vệ môi trường' chung chung sang 'everyday environmental responsibility' (trách nhiệm hằng ngày với môi trường) cụ thể hơn.",
+    "acceptableAnswers": [
+      "Media campaigns can raise public awareness of environmental protection.",
+      "Public campaigns can build greater awareness of everyday environmental responsibility."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-058",
+    "title": "Diễn đạt tạo cơ hội việc làm cho người trẻ",
+    "category": "vi_to_en",
+    "difficulty": "5.5",
+    "instructionVi": "Chuyển câu nói về tạo việc làm sang tiếng Anh với kết hợp từ tự nhiên.",
+    "promptInput": "Các công ty khởi nghiệp địa phương tạo ra nhiều cơ hội việc làm cho lao động trẻ.",
+    "weakExampleEn": "Local start-up companies make many job chances for young workers.",
+    "clearExampleEn": "Local start-ups create many job opportunities for young workers.",
+    "flexibleExampleEn": "Local start-ups generate valuable employment opportunities for young jobseekers.",
+    "whyBetterVi": "Động từ đúng đi với 'job opportunities' là 'create' hoặc 'generate', không dùng 'make job chances'. Bản 6.5 rút gọn 'start-up companies' thành 'start-ups' cho gọn. Bản 7.5 thay 'young workers' bằng 'young jobseekers' để khớp đúng bối cảnh tìm kiếm việc làm.",
+    "acceptableAnswers": [
+      "Local start-ups create many job opportunities for young workers.",
+      "Local start-ups generate valuable employment opportunities for young jobseekers."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-059",
+    "title": "Diễn đạt cân bằng giữa công việc và cuộc sống gia đình",
+    "category": "vi_to_en",
+    "difficulty": "6.0",
+    "instructionVi": "Chuyển câu tiếng Việt sau thành câu tiếng Anh tự nhiên về cân bằng công việc và gia đình.",
+    "promptInput": "Giờ làm việc linh hoạt giúp cha mẹ cân bằng giữa sự nghiệp và trách nhiệm gia đình.",
+    "weakExampleEn": "Flexible work hours help parents to balance between career and family responsibility.",
+    "clearExampleEn": "Flexible working hours help parents balance their careers and family responsibilities.",
+    "flexibleExampleEn": "Flexible schedules make it easier for working parents to manage both career demands and family life.",
+    "whyBetterVi": "Động từ 'balance' không đi với 'between' ('balance A and B', không dùng 'balance between A and B'), đồng thời cần chia số nhiều cho 'careers' và 'responsibilities' vì đang nói về 'parents'. Bản 7.5 dùng cấu trúc 'make it easier for someone to manage both...' trôi chảy và giàu sắc thái hơn.",
+    "acceptableAnswers": [
+      "Flexible working hours help parents balance their careers and family responsibilities.",
+      "Flexible schedules make it easier for working parents to manage both career demands and family life."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-060",
+    "title": "Diễn đạt đầu tư vào cơ sở hạ tầng y tế",
+    "category": "vi_to_en",
+    "difficulty": "6.0",
+    "instructionVi": "Dịch ý về đầu tư ngân sách y tế, lưu ý đúng giới từ đi với 'invest'.",
+    "promptInput": "Nhà nước nên đầu tư nhiều hơn vào cơ sở hạ tầng y tế công cộng ở các tỉnh nhỏ.",
+    "weakExampleEn": "The state should invest more money to public health facility in small provinces.",
+    "clearExampleEn": "The government should invest more in public healthcare facilities in smaller provinces.",
+    "flexibleExampleEn": "Governments should direct greater funding toward public healthcare infrastructure in regional areas.",
+    "whyBetterVi": "Động từ 'invest' luôn đi với giới từ 'in' ('invest in'), không dùng 'invest to'; ngoài ra 'facility' đếm được nên phải chia số nhiều 'facilities'. Bản 7.5 dùng 'direct greater funding toward ... infrastructure' và 'regional areas' để câu nghe chín chắn và chuẩn mực văn phong chính sách.",
+    "acceptableAnswers": [
+      "The government should invest more in public healthcare facilities in smaller provinces.",
+      "Governments should direct greater funding toward public healthcare infrastructure in regional areas."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-061",
+    "title": "Diễn đạt thu hẹp khoảng cách giàu nghèo",
+    "category": "vi_to_en",
+    "difficulty": "6.5",
+    "instructionVi": "Chuyển cụm 'thu hẹp khoảng cách giàu nghèo' sang cụm từ tiếng Anh chính xác.",
+    "promptInput": "Giáo dục miễn phí chất lượng cao có thể giúp thu hẹp khoảng cách giàu nghèo trong xã hội.",
+    "weakExampleEn": "High quality free education can help narrow the rich and poor distance in society.",
+    "clearExampleEn": "High-quality free education can help narrow the gap between the rich and the poor.",
+    "flexibleExampleEn": "Accessible, high-quality education can gradually close the income gap across society.",
+    "whyBetterVi": "'Distance' chỉ khoảng cách địa lý (mét, kilômét), còn khoảng cách xã hội hay thu nhập phải dùng 'gap' ('narrow/close the gap'). Ngoài ra, 'high-quality' khi đứng trước danh từ cần có dấu gạch nối. Bản 7.5 dùng 'income gap' gọn hơn và bổ sung 'Accessible' làm rõ điều kiện tiếp cận công bằng.",
+    "acceptableAnswers": [
+      "High-quality free education can help narrow the gap between the rich and the poor.",
+      "Accessible, high-quality education can gradually close the income gap across society."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-062",
+    "title": "Diễn đạt học sinh bị quá tải vì lịch học dày đặc",
+    "category": "vi_to_en",
+    "difficulty": "6.5",
+    "instructionVi": "Dịch câu về áp lực lịch học của học sinh sao cho đúng dạng tính từ bị động và kết hợp từ.",
+    "promptInput": "Nhiều học sinh trung học bị quá tải vì lịch học dày đặc và quá nhiều bài kiểm tra.",
+    "weakExampleEn": "Many high school students are overload because dense study schedule and too much exams.",
+    "clearExampleEn": "Many high school students feel overwhelmed by heavy schedules and frequent exams.",
+    "flexibleExampleEn": "Many secondary students face academic burnout due to packed schedules and constant testing.",
+    "whyBetterVi": "Câu yếu mắc nhiều lỗi liền: thiếu '-ed' ở 'overloaded', thiếu 'of' sau 'because' (trước cụm danh từ phải dùng 'because of'), 'dense schedule' không tự nhiên bằng 'heavy/packed schedule', và 'too much exams' sai vì 'exams' đếm được (phải dùng 'too many'). Bản 6.5 sửa sạch mọi lỗi trên. Bản 7.5 dùng 'academic burnout' và 'constant testing' diễn tả rất trúng vấn đề.",
+    "acceptableAnswers": [
+      "Many high school students feel overwhelmed by heavy schedules and frequent exams.",
+      "Many secondary students face academic burnout due to packed schedules and constant testing."
+    ],
+    "errorCategory": "other",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-063",
+    "title": "Diễn đạt ban hành quy định chặt chẽ hơn",
+    "category": "vi_to_en",
+    "difficulty": "6.0",
+    "instructionVi": "Chuyển câu tiếng Việt về quản lý môi trường sang tiếng Anh với động từ phù hợp cho luật và quy định.",
+    "promptInput": "Chính phủ cần ban hành các quy định chặt chẽ hơn đối với việc xả thải công nghiệp.",
+    "weakExampleEn": "Government need to make hard laws for industrial waste discharge.",
+    "clearExampleEn": "Governments need to introduce stricter regulations on industrial waste disposal.",
+    "flexibleExampleEn": "Authorities must enforce tighter regulations on how factories dispose of industrial waste.",
+    "whyBetterVi": "Trong câu yếu, 'Government' thiếu mạo từ hoặc số nhiều và động từ 'need' chia sai; ngoài ra, luật lệ không dùng 'make hard laws' mà dùng 'introduce/impose stricter regulations on'. Bản 7.5 cụ thể hóa thêm chủ thể thực thi ('Authorities' và 'how factories dispose of...') nên câu rõ hành động hơn.",
+    "acceptableAnswers": [
+      "Governments need to introduce stricter regulations on industrial waste disposal.",
+      "Authorities must enforce tighter regulations on how factories dispose of industrial waste."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-064",
+    "title": "Diễn đạt chi phí sinh hoạt tăng cao ở đô thị",
+    "category": "vi_to_en",
+    "difficulty": "6.0",
+    "instructionVi": "Dịch ý về chi phí sinh hoạt đô thị sang tiếng Anh chuẩn xác.",
+    "promptInput": "Chi phí sinh hoạt ở các thành phố lớn đang tăng cao khiến người lao động trẻ khó mua nhà.",
+    "weakExampleEn": "The living fee in big cities is high up, making young workers difficult to buy a house.",
+    "clearExampleEn": "Rising living costs in major cities make it difficult for young workers to buy a home.",
+    "flexibleExampleEn": "Soaring urban living costs make homeownership increasingly out of reach for young workers.",
+    "whyBetterVi": "Không nói 'living fee' mà nói 'living costs' hoặc 'the cost of living'. Ngoài ra, cấu trúc 'make someone difficult to V' bị sai ngữ pháp tiếng Anh; phải dùng 'make it difficult for someone to V'. Bản 7.5 biến 'buy a home' thành danh từ 'homeownership' và dùng cụm 'out of reach' (ngoài tầm với) rất tự nhiên.",
+    "acceptableAnswers": [
+      "Rising living costs in major cities make it difficult for young workers to buy a home.",
+      "Soaring urban living costs make homeownership increasingly out of reach for young workers."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  },
+  {
+    "id": "slab-065",
+    "title": "Diễn đạt dùng mạng xã hội quá mức làm giảm giao tiếp trực tiếp",
+    "category": "vi_to_en",
+    "difficulty": "6.5",
+    "instructionVi": "Chuyển câu về tác động của mạng xã hội sang tiếng Anh học thuật, tránh dịch từng chữ.",
+    "promptInput": "Việc sử dụng mạng xã hội quá mức khiến con người ít trò chuyện trực tiếp với nhau hơn.",
+    "weakExampleEn": "Using social network too much makes people talk face to face with each other less.",
+    "clearExampleEn": "Overusing social media causes people to have fewer face-to-face conversations.",
+    "flexibleExampleEn": "Heavy social media use often replaces meaningful face-to-face interaction in daily life.",
+    "whyBetterVi": "Nên dùng 'social media' thay cho 'social network' khi nói về nền tảng mạng xã hội nói chung, và tránh 'too much' đứng rời rạc bằng cách dùng 'Overusing' hoặc 'Heavy ... use'. Bản 6.5 dùng 'have fewer face-to-face conversations' đúng ngữ pháp. Bản 7.5 diễn đạt sâu hơn với 'replaces meaningful face-to-face interaction' (thay thế sự tương tác trực tiếp có ý nghĩa).",
+    "acceptableAnswers": [
+      "Overusing social media causes people to have fewer face-to-face conversations.",
+      "Heavy social media use often replaces meaningful face-to-face interaction in daily life."
+    ],
+    "errorCategory": "collocation_error",
+    "provenance": "original_practice",
+    "validationStatus": "validated"
+  }
+]
