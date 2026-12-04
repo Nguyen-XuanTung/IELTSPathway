@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
-import { Volume2, Plus, Trash2 } from "lucide-react";
+import { Link, useSearchParams } from "react-router-dom";
+import { Volume2, Plus, Trash2, Eye, EyeOff, RefreshCw } from "lucide-react";
 import { apiDelete, apiGet, apiPost } from "../lib/api";
 import type {
   PronunciationLesson,
@@ -74,6 +74,7 @@ const SPEAKING_11_SKILLS: { title: string; guideVi: string; exampleEn: string }[
 export function SpeakingPart1Page() {
   const [groups, setGroups] = useState<SpeakingPart1Group[]>([]);
   const [selected, setSelected] = useState<SpeakingPart1Group | null>(null);
+  const [openModels, setOpenModels] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     apiGet<{ items: SpeakingPart1Group[] }>("/api/content/speaking/part-1").then((r) => {
@@ -138,9 +139,26 @@ export function SpeakingPart1Page() {
                 <div className="text-xs text-[var(--ink-secondary)]">
                   <strong>Gợi ý triển khai ý:</strong> {q.sampleIdeaPointsVi.join(" | ")}
                 </div>
-                <div className="p-2.5 rounded bg-[var(--bg-subtle)] font-editorial">
-                  <strong>Mẫu tự nhiên:</strong> {q.naturalModelEn}
+                <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                  <Link
+                    to={`/speaking/studio?part=part_1&id=${encodeURIComponent(q.id)}`}
+                    className="min-h-[36px] inline-flex items-center px-3 py-1 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+                  >
+                    Nói và thu âm ngay
+                  </Link>
+                  <button
+                    type="button"
+                    onClick={() => setOpenModels((p) => ({ ...p, [q.id]: !p[q.id] }))}
+                    className="text-xs text-[var(--accent-primary)] hover:underline cursor-pointer"
+                  >
+                    {openModels[q.id] ? "Ẩn tham khảo" : "Xem tham khảo sau khi nói"}
+                  </button>
                 </div>
+                {openModels[q.id] && (
+                  <div className="p-2.5 rounded bg-[var(--bg-subtle)] font-editorial">
+                    <strong>Mẫu tự nhiên:</strong> {q.naturalModelEn}
+                  </div>
+                )}
               </Card>
             ))}
         </div>
@@ -154,6 +172,7 @@ export function SpeakingPart2Page() {
   const [selected, setSelected] = useState<SpeakingPart2Card | null>(null);
   const [prepRunning, setPrepRunning] = useState(false);
   const [notes, setNotes] = useState("");
+  const [showPart2Model, setShowPart2Model] = useState(false);
 
   useEffect(() => {
     apiGet<{ items: SpeakingPart2Card[] }>("/api/content/speaking/part-2").then((r) => {
@@ -233,10 +252,23 @@ export function SpeakingPart2Page() {
                 </div>
               </div>
 
-              <div className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
-                <div className="font-semibold mb-1">Bài nói tham khảo tự nhiên:</div>
-                <p className="font-editorial whitespace-pre-line">{selected.naturalModelEn}</p>
+              <div className="flex flex-wrap items-center gap-2">
+                <Link
+                  to={`/speaking/studio?part=part_2&id=${encodeURIComponent(selected.id)}`}
+                  className="min-h-[38px] inline-flex items-center px-3.5 py-1.5 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+                >
+                  Mở câu này trong Speaking Studio
+                </Link>
+                <Button variant="ghost" size="sm" onClick={() => setShowPart2Model((v) => !v)}>
+                  {showPart2Model ? "Ẩn bài mẫu" : "Xem tham khảo sau khi nói"}
+                </Button>
               </div>
+              {showPart2Model && (
+                <div className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
+                  <div className="font-semibold mb-1">Bài nói tham khảo tự nhiên:</div>
+                  <p className="font-editorial whitespace-pre-line">{selected.naturalModelEn}</p>
+                </div>
+              )}
             </Card>
           )}
         </div>
@@ -248,6 +280,7 @@ export function SpeakingPart2Page() {
 export function SpeakingPart3Page() {
   const [items, setItems] = useState<SpeakingPart3Question[]>([]);
   const [level, setLevel] = useState("all");
+  const [openModels, setOpenModels] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     apiGet<{ items: SpeakingPart3Question[] }>(`/api/content/speaking/part-3?level=${level}`).then((r) =>
@@ -295,9 +328,26 @@ export function SpeakingPart3Page() {
             <div className="text-xs text-[var(--ink-secondary)]">
               <strong>Các góc nhìn:</strong> {q.thinkingAnglesVi.join(" | ")}
             </div>
-            <div className="p-2.5 rounded bg-[var(--bg-subtle)] font-editorial text-xs">
-              {q.naturalModelEn}
+            <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+              <Link
+                to={`/speaking/studio?part=part_3&id=${encodeURIComponent(q.id)}`}
+                className="min-h-[36px] inline-flex items-center px-3 py-1 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+              >
+                Trả lời câu này ngay
+              </Link>
+              <button
+                type="button"
+                onClick={() => setOpenModels((p) => ({ ...p, [q.id]: !p[q.id] }))}
+                className="text-xs text-[var(--accent-primary)] hover:underline cursor-pointer"
+              >
+                {openModels[q.id] ? "Ẩn tham khảo" : "Xem tham khảo sau khi nói"}
+              </button>
             </div>
+            {openModels[q.id] && (
+              <div className="p-2.5 rounded bg-[var(--bg-subtle)] font-editorial text-xs">
+                {q.naturalModelEn}
+              </div>
+            )}
           </Card>
         ))}
       </div>
@@ -306,11 +356,28 @@ export function SpeakingPart3Page() {
 }
 
 export function SpeakingStudioPage() {
+  const [searchParams] = useSearchParams();
+  const initialPartParam = searchParams.get("part");
+  const initialIdParam = searchParams.get("id");
+  const initialModeParam = searchParams.get("mode");
+
   const [studioTab, setStudioTab] = useState<"studio" | "story_builder" | "visual_speaking" | "masterclass">("studio");
-  const [part, setPart] = useState<"part_1" | "part_2" | "part_3">("part_1");
-  const [mode, setMode] = useState<"study" | "exam">("study");
-  const [promptId, setPromptId] = useState("sp1-01-q1");
+  const [part, setPart] = useState<"part_1" | "part_2" | "part_3">(
+    initialPartParam === "part_2" || initialPartParam === "part_3" ? initialPartParam : "part_1",
+  );
+  const [mode, setMode] = useState<"study" | "exam">(initialModeParam === "exam" ? "exam" : "study");
+  const [promptId, setPromptId] = useState(initialIdParam || "sp1-01-q1");
   const [questionEn, setQuestionEn] = useState("Do you work or are you a student at the moment?");
+  const [ideaPointsVi, setIdeaPointsVi] = useState<string[]>([
+    "Nêu rõ công việc hoặc ngành học hiện tại ngay ở câu đầu tiên",
+    "Thêm 1 lý do hoặc cảm nhận thực tế hàng ngày",
+  ]);
+  const [usefulPhrases, setUsefulPhrases] = useState<string[]>([
+    "I am currently working as...",
+    "What I enjoy most about it is...",
+  ]);
+  const [modelEn, setModelEn] = useState("");
+  const [showSampleModel, setShowSampleModel] = useState(false);
   const [notes, setNotes] = useState("");
   const [review, setReview] = useState<SpeakingReviewPayload | null>(null);
   const [attemptStage, setAttemptStage] = useState<"first" | "respeak">("first");
@@ -385,37 +452,76 @@ export function SpeakingStudioPage() {
     setStories((prev) => prev.filter((s) => s.id !== id));
   }
 
-  async function loadSampleQuestion(selectedPart: "part_1" | "part_2" | "part_3") {
+  async function loadSampleQuestion(
+    selectedPart: "part_1" | "part_2" | "part_3",
+    targetPromptId?: string,
+    pickNext = false,
+  ) {
     setPart(selectedPart);
     setReview(null);
+    setShowSampleModel(false);
     setAttemptStage("first");
     setFirstAttempt(null);
     setSecondAttempt(null);
     setSelfFixGoal("");
     setRecorderReset((n) => n + 1);
+
     if (selectedPart === "part_1") {
       const r = await apiGet<{ items: SpeakingPart1Group[] }>("/api/content/speaking/part-1");
-      const q = r.items[0]?.questions[0];
-      if (q) {
-        setPromptId(q.id);
-        setQuestionEn(q.questionEn);
+      const flat = r.items.flatMap((g) => g.questions);
+      const curIdx = flat.findIndex((q) => q.id === promptId);
+      const picked = targetPromptId
+        ? flat.find((q) => q.id === targetPromptId) ?? flat[0]
+        : pickNext
+          ? flat[(curIdx + 1) % Math.max(1, flat.length)]
+          : flat[0];
+      if (picked) {
+        setPromptId(picked.id);
+        setQuestionEn(picked.questionEn);
+        setIdeaPointsVi(picked.sampleIdeaPointsVi ?? []);
+        setUsefulPhrases(picked.usefulPhrases ?? []);
+        setModelEn(picked.naturalModelEn ?? "");
       }
     } else if (selectedPart === "part_2") {
       const r = await apiGet<{ items: SpeakingPart2Card[] }>("/api/content/speaking/part-2");
-      const c = r.items[0];
-      if (c) {
-        setPromptId(c.id);
-        setQuestionEn(`${c.cuePromptEn} (${c.bulletPointsEn.join("; ")})`);
+      const curIdx = r.items.findIndex((c) => c.id === promptId);
+      const picked = targetPromptId
+        ? r.items.find((c) => c.id === targetPromptId) ?? r.items[0]
+        : pickNext
+          ? r.items[(curIdx + 1) % Math.max(1, r.items.length)]
+          : r.items[0];
+      if (picked) {
+        setPromptId(picked.id);
+        setQuestionEn(`${picked.cuePromptEn} (${picked.bulletPointsEn.join("; ")})`);
+        setIdeaPointsVi(picked.reusableStoryAnglesVi ?? []);
+        setUsefulPhrases([]);
+        setModelEn(picked.naturalModelEn ?? "");
       }
     } else {
       const r = await apiGet<{ items: SpeakingPart3Question[] }>("/api/content/speaking/part-3");
-      const q = r.items[0];
-      if (q) {
-        setPromptId(q.id);
-        setQuestionEn(q.questionEn);
+      const curIdx = r.items.findIndex((q) => q.id === promptId);
+      const picked = targetPromptId
+        ? r.items.find((q) => q.id === targetPromptId) ?? r.items[0]
+        : pickNext
+          ? r.items[(curIdx + 1) % Math.max(1, r.items.length)]
+          : r.items[0];
+      if (picked) {
+        setPromptId(picked.id);
+        setQuestionEn(picked.questionEn);
+        setIdeaPointsVi(picked.thinkingAnglesVi ?? []);
+        setUsefulPhrases([]);
+        setModelEn(picked.naturalModelEn ?? "");
       }
     }
   }
+
+  useEffect(() => {
+    const p: "part_1" | "part_2" | "part_3" =
+      initialPartParam === "part_2" || initialPartParam === "part_3" ? initialPartParam : "part_1";
+    loadSampleQuestion(p, initialIdParam ?? undefined, false).catch(() => undefined);
+    // Load initial prompt from query params once
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [initialPartParam, initialIdParam]);
 
   async function handleSave(payload: {
     transcript: string;
@@ -708,15 +814,21 @@ export function SpeakingStudioPage() {
       {studioTab === "studio" && (
         <>
 
-      <div className="flex flex-wrap gap-2">
-        <Button variant={part === "part_1" ? "primary" : "secondary"} size="sm" onClick={() => loadSampleQuestion("part_1")}>
-          Part 1: Phỏng vấn ngắn
-        </Button>
-        <Button variant={part === "part_2" ? "primary" : "secondary"} size="sm" onClick={() => loadSampleQuestion("part_2")}>
-          Part 2: Cue card 2 phút
-        </Button>
-        <Button variant={part === "part_3" ? "primary" : "secondary"} size="sm" onClick={() => loadSampleQuestion("part_3")}>
-          Part 3: Thảo luận
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap gap-2">
+          <Button variant={part === "part_1" ? "primary" : "secondary"} size="sm" onClick={() => loadSampleQuestion("part_1")}>
+            Part 1: 1 câu nhanh
+          </Button>
+          <Button variant={part === "part_2" ? "primary" : "secondary"} size="sm" onClick={() => loadSampleQuestion("part_2")}>
+            Part 2: Cue card 2 phút
+          </Button>
+          <Button variant={part === "part_3" ? "primary" : "secondary"} size="sm" onClick={() => loadSampleQuestion("part_3")}>
+            Part 3: Thảo luận
+          </Button>
+        </div>
+        <Button variant="ghost" size="sm" onClick={() => loadSampleQuestion(part, undefined, true)}>
+          <RefreshCw className="w-3.5 h-3.5" />
+          <span>Đổi câu hỏi khác</span>
         </Button>
       </div>
 
@@ -729,12 +841,27 @@ export function SpeakingStudioPage() {
             </div>
             <div className="font-editorial text-lg font-semibold">{questionEn}</div>
 
+            {mode === "study" && (ideaPointsVi.length > 0 || usefulPhrases.length > 0) && (
+              <div className="p-3 rounded bg-[var(--bg-subtle)] text-xs space-y-1.5">
+                {ideaPointsVi.length > 0 && (
+                  <div>
+                    <strong>Gợi ý ý ngắn:</strong> {ideaPointsVi.slice(0, 3).join(" | ")}
+                  </div>
+                )}
+                {usefulPhrases.length > 0 && (
+                  <div>
+                    <strong>Cụm từ hữu ích:</strong> {usefulPhrases.slice(0, 4).join(" | ")}
+                  </div>
+                )}
+              </div>
+            )}
+
             {part === "part_2" && (
               <textarea
                 rows={3}
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
-                placeholder="Khu vực ghi chú 1 phút cho Cue Card..."
+                placeholder="Ghi chú từ khóa 1 phút cho Cue Card..."
                 className="w-full p-2.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-sm"
               />
             )}
@@ -745,6 +872,20 @@ export function SpeakingStudioPage() {
               onSaveTranscript={handleSave}
               resetSignal={recorderReset}
             />
+
+            {modelEn && (
+              <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2">
+                <Button variant="ghost" size="sm" onClick={() => setShowSampleModel((v) => !v)}>
+                  {showSampleModel ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                  <span>{showSampleModel ? "Ẩn tham khảo" : "Xem tham khảo sau khi tự nói"}</span>
+                </Button>
+                {showSampleModel && (
+                  <div className="p-3 rounded bg-[var(--bg-subtle)] font-editorial text-xs leading-relaxed">
+                    {modelEn}
+                  </div>
+                )}
+              </div>
+            )}
           </Card>
 
           <Speaking8StepGuideBar />

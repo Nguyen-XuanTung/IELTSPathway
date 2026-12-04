@@ -6,7 +6,7 @@ test.describe("IELTS Pathway 7.5 End-to-End Journeys", () => {
     page,
   }) => {
     await page.goto("/");
-    await expect(page.getByRole("heading", { name: /Kế hoạch học tập hôm nay/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Hôm nay luyện gì\?/i })).toBeVisible();
 
     const axeDash = await new AxeBuilder({ page }).analyze();
     expect(axeDash.violations.filter((v) => v.impact === "critical" || v.impact === "serious")).toEqual([]);
@@ -163,8 +163,21 @@ test.describe("IELTS Pathway 7.5 End-to-End Journeys", () => {
     const download = await downloadPromise;
     expect(download.suggestedFilename()).toContain("ielts-pathway-backup");
 
+    // Quick test of Smart Practice Hub (/train) and Band Booster (/band-booster) in <= 2 taps from Home
+    await page.goto("/");
+    await page.getByRole("link", { name: /15 phút/i }).click();
+    await expect(page.getByRole("heading", { name: /Luyện đề thông minh/i })).toBeVisible();
+
+    await page.goto("/band-booster");
+    await expect(page.getByRole("heading", { name: /Band Booster từ 5.5 lên 7.5\+/i })).toBeVisible();
+
+    // Multi-viewport mobile-first layout matrix (360px, 375px, 390px, 430px, landscape, tablet, desktop)
     for (const vp of [
+      { width: 360, height: 800 },
       { width: 375, height: 812 },
+      { width: 390, height: 844 },
+      { width: 430, height: 932 },
+      { width: 812, height: 375 },
       { width: 768, height: 1024 },
       { width: 1440, height: 900 },
     ]) {
@@ -176,14 +189,20 @@ test.describe("IELTS Pathway 7.5 End-to-End Journeys", () => {
       expect(overflow).toBe(false);
     }
 
-    // Mobile Reading pane toggle & Writing responsive chart check on 375px viewport
-    await page.setViewportSize({ width: 375, height: 812 });
+    // Verify 4-item mobile bottom navigation, Reading pane scroll preservation, and Writing chart zoom at 360px
+    await page.setViewportSize({ width: 360, height: 800 });
+    const mobileNavLinks = page.locator("nav[aria-label='Điều hướng nhanh trên di động'] a");
+    await expect(mobileNavLinks).toHaveCount(4);
+
     await page.goto("/reading/workspace/rd-001");
     await expect(page.getByRole("button", { name: /^Bài đọc$/i })).toBeVisible();
     await page.getByRole("button", { name: /Câu hỏi \(/i }).click();
     await expect(page.getByRole("button", { name: /Nộp bài và xem bằng chứng/i })).toBeVisible();
 
     await page.goto("/writing/workspace/task-1/wt1-001");
+    await page.getByRole("button", { name: /Phóng to biểu đồ/i }).click();
+    await expect(page.getByRole("dialog", { name: /Xem biểu đồ phóng to/i })).toBeVisible();
+    await page.getByRole("button", { name: /Đóng hộp thoại/i }).click();
     const wt1Overflow = await page.evaluate(
       () => document.documentElement.scrollWidth > window.innerWidth + 2,
     );
@@ -249,12 +268,13 @@ test.describe("IELTS Pathway 7.5 End-to-End Journeys", () => {
     await expect(page.locator("iframe[title='Xem trước phiếu bài tập A4']")).toBeVisible();
   });
 
-  test("Final release journeys: Daily English quick check, Unseen 40Q Reading Assessment & Readiness Dashboard", async ({
+  test("Final release journeys: Daily English section on Home, Unseen 40Q Reading Assessment & Readiness Dashboard", async ({
     page,
   }) => {
     await page.goto("/");
-    await expect(page.getByText(/Daily English thống nhất chủ đề/i)).toBeVisible();
-    await expect(page.getByText(/Kiểm tra nhanh chốt kiến thức cuối phiên Daily English/i)).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Hôm nay luyện gì\?/i })).toBeVisible();
+    await page.locator("details summary", { hasText: /Nhập điểm Listening tự học/i }).click();
+    await expect(page.getByText(/Chủ đề hôm nay:/i)).toBeVisible();
 
     await page.goto("/mock-tests");
     await expect(page.getByText(/Kiểm tra Reading thực lực/i)).toBeVisible();

@@ -7,6 +7,13 @@ import { DashboardPage } from "./pages/DashboardPage";
 import { StudyPlanPage } from "./pages/StudyPlanPage";
 import { DiagnosticPage } from "./pages/DiagnosticPage";
 
+const SmartPracticePage = lazy(() =>
+  import("./pages/SmartPracticePage").then((m) => ({ default: m.SmartPracticePage })),
+);
+const BandBoosterPage = lazy(() =>
+  import("./pages/BandBoosterPage").then((m) => ({ default: m.BandBoosterPage })),
+);
+
 const GrammarAcademyPage = lazy(() =>
   import("./pages/GrammarAcademyPage").then((m) => ({ default: m.GrammarAcademyPage })),
 );
@@ -120,6 +127,8 @@ export function App() {
           <Suspense fallback={<div className="p-6 text-sm text-[var(--ink-secondary)]">Đang tải trang học...</div>}>
             <Routes>
               <Route path="/" element={<DashboardPage />} />
+              <Route path="/train" element={<SmartPracticePage />} />
+              <Route path="/band-booster" element={<BandBoosterPage />} />
               <Route path="/study-plan" element={<StudyPlanPage />} />
               <Route path="/diagnostic" element={<DiagnosticPage />} />
               <Route path="/grammar" element={<GrammarAcademyPage />} />

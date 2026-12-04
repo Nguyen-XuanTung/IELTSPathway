@@ -4,7 +4,11 @@ import { scanObjectForSlop, textJaccardSimilarity } from "../../shared/domain/an
 import { validateVisualSpec } from "../../shared/domain/chartValidator.js";
 import { parseManualGeminiWritingResponse } from "../../shared/domain/manualAiParser.js";
 import { analyzeWritingOffline } from "../../shared/domain/writingAnalyzer.js";
-import { BAND_STAGES, analyzeBandBottlenecks } from "../../shared/domain/bandImprovement.js";
+import {
+  BAND_BOOSTER_STRATEGIES,
+  BAND_STAGES,
+  analyzeBandBottlenecks,
+} from "../../shared/domain/bandImprovement.js";
 import { BackupBundleSchema } from "../../shared/schemas/user.js";
 import { countIeltsWords, diffWords } from "../../shared/utils/text.js";
 
@@ -128,6 +132,22 @@ Public authorities ought to allocate greater funding to rail infrastructure.
     expect(analysis.estimatedBand).toBeNull();
     expect(analysis.sentenceDiagnostics?.length).toBeGreaterThan(0);
     expect(analysis.criterionErrorMap?.["Grammatical Range and Accuracy"]?.length).toBeGreaterThan(0);
+  });
+
+  it("provides anti-slop clean Band Booster strategies across Writing, Reading, and Speaking", () => {
+    expect(BAND_BOOSTER_STRATEGIES.length).toBeGreaterThanOrEqual(12);
+    const skills = new Set(BAND_BOOSTER_STRATEGIES.map((s) => s.skill));
+    expect(skills.has("writing_task_1")).toBe(true);
+    expect(skills.has("writing_task_2")).toBe(true);
+    expect(skills.has("reading")).toBe(true);
+    expect(skills.has("speaking")).toBe(true);
+    for (const s of BAND_BOOSTER_STRATEGIES) {
+      expect(s.beforeEn.trim().length).toBeGreaterThan(5);
+      expect(s.afterEn.trim().length).toBeGreaterThan(5);
+      expect(s.quickCheck.options).toContain(s.quickCheck.correctAnswer);
+    }
+    const slopViolations = scanObjectForSlop(BAND_BOOSTER_STRATEGIES, "bandBoosterStrategies");
+    expect(slopViolations).toEqual([]);
   });
 
   it("maintains backward compatibility between schemaVersion 1 and 2 backup bundles", () => {

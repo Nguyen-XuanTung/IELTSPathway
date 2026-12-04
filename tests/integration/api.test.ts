@@ -248,11 +248,53 @@ describe("Backend API & SQLite Integration", () => {
     });
     expect(submitSmart.status).toBe(200);
 
-    // Band Improvement endpoint
+    // Band Improvement endpoint + Band Booster strategies + Smart Practice Catalog + Preferences
     const bandRes = await app.request("/api/learning/band-improvement");
     expect(bandRes.status).toBe(200);
-    const bandJson = (await bandRes.json()) as { stages: unknown[]; bottlenecks: unknown[] };
+    const bandJson = (await bandRes.json()) as {
+      stages: unknown[];
+      bottlenecks: unknown[];
+      strategies: unknown[];
+    };
     expect(bandJson.stages).toHaveLength(5);
+    expect(bandJson.strategies.length).toBeGreaterThanOrEqual(12);
+
+    const prefPut = await app.request("/api/user/preferences", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ skippedTypes: ["map"], diagnosticSkipped: true }),
+    });
+    expect(prefPut.status).toBe(200);
+
+    const catRes = await app.request("/api/learning/practice-catalog?skill=writing_task_1&minutes=10");
+    expect(catRes.status).toBe(200);
+    const catJson = (await catRes.json()) as {
+      total: number;
+      skippedTypes: string[];
+      items: { formatType: string }[];
+    };
+    expect(catJson.total).toBeGreaterThan(0);
+    expect(catJson.skippedTypes).toContain("map");
+    expect(catJson.items.every((it) => it.formatType !== "map")).toBe(true);
+
+    await app.request("/api/reading/attempt/save", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        targetId: "rd-001",
+        kind: "passage",
+        mode: "study",
+        answers: { "rd-001-q1": "TRUE" },
+        flagged: [],
+        highlights: [],
+        notes: {},
+        totalQuestions: 13,
+        elapsedSeconds: 30,
+      }),
+    });
+    const dashRes = await app.request("/api/learning/dashboard");
+    const dashJson = (await dashRes.json()) as { unfinishedReading: unknown[] };
+    expect(dashJson.unfinishedReading.length).toBeGreaterThan(0);
 
     // Speaking Stories CRUD
     const stCreate = await app.request("/api/speaking/stories", {

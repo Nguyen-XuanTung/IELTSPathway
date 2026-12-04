@@ -7,6 +7,110 @@ import { normalizeAnswer } from "@shared/utils/text";
 import { Button, Card, DifficultyTag, Tabs } from "../components/ui/Primitives";
 import { ReadingSplitWorkspace } from "../components/reading/ReadingSplitWorkspace";
 
+const READING_TYPE_GUIDES: Record<
+  string,
+  { titleVi: string; identifyVi: string; stepsVi: string; trapVi: string; exampleVi: string }
+> = {
+  tfng: {
+    titleVi: "True / False / Not Given",
+    identifyVi: "Xác định nhận định thông tin thực tế đúng, sai hay không nhắc tới.",
+    stepsVi: "1) Gạch từ khóa định vị. 2) Đọc kỹ cả câu chứa thông tin trong bài. 3) Kiểm tra xem bài phủ nhận (FALSE) hay chỉ thiếu dữ kiện (NOT GIVEN).",
+    trapVi: "Thấy chữ quen nhưng thiếu vế so sánh hoặc đối tượng hỏi, hay bị lừa bằng chữ only, always, all.",
+    exampleVi: "Bài: 'Bikes reduced morning delays.' Hỏi: 'Bikes solved all traffic problems.' -> FALSE (all đối lập).",
+  },
+  ynng: {
+    titleVi: "Yes / No / Not Given",
+    identifyVi: "Hỏi quan điểm hoặc thái độ của tác giả thay vì sự kiện đơn thuần.",
+    stepsVi: "1) Tìm tên riêng hoặc đoạn tác giả nhận xét. 2) Chú ý động từ thái độ như claim, doubt, warn. 3) Đối chiếu đúng hướng quan điểm.",
+    trapVi: "Nhầm quan điểm người được trích dẫn với quan điểm của chính tác giả bài viết.",
+    exampleVi: "Bài dẫn một nhóm ủng hộ rồi tác giả viết 'However, the evidence stays thin' -> Tác giả chưa đồng ý.",
+  },
+  matching_headings: {
+    titleVi: "Matching Headings",
+    identifyVi: "Chọn tiêu đề khái quát cho từng đoạn A, B, C.",
+    stepsVi: "1) Đọc câu đầu, chuyển tiếp và câu cuối đoạn. 2) Tự tóm ý chính bằng 3 từ tiếng Việt. 3) Mới nhìn danh sách headings.",
+    trapVi: "Heading nhiễu hay lặp lại y nguyên một từ nằm trong ví dụ nhỏ giữa đoạn.",
+    exampleVi: "Đoạn nêu 1 ví dụ trường học để chứng minh chi phí ngân sách tăng -> Ý chính là ngân sách, không phải trường học.",
+  },
+  matching_information: {
+    titleVi: "Matching Information",
+    identifyVi: "Tìm đoạn nào chứa một chi tiết hoặc ví dụ cụ thể.",
+    stepsVi: "1) Gạch danh từ cụ thể và loại thông tin (example, reason, warning). 2) Scan tên riêng/số trước. 3) Làm cuối cùng sau khi đã đọc kỹ bài.",
+    trapVi: "Một đoạn có thể là đáp án cho hơn một câu hỏi, hoặc từ hỏi được paraphrase hoàn toàn.",
+    exampleVi: "Câu hỏi tìm 'financial obstacle' tương ứng cụm 'shortfall in public funding' ở đoạn D.",
+  },
+  matching_features: {
+    titleVi: "Matching Features",
+    identifyVi: "Nối nhận định với tên nhà nghiên cứu, quốc gia hoặc mốc thời gian.",
+    stepsVi: "1) Khoanh tròn toàn bộ tên riêng trong bài trước. 2) Đọc vùng xung quanh từng tên. 3) Đối chiếu câu nhận định gần nhất.",
+    trapVi: "Một nhân vật phát biểu nhiều câu rải rác hoặc tên người bị thay bằng đại từ he/she.",
+    exampleVi: "Đoạn nói 'Dr Patel argued...' và câu sau viết 'She doubted...' -> Vẫn là phát biểu của Dr Patel.",
+  },
+  matching_sentence_endings: {
+    titleVi: "Matching Sentence Endings",
+    identifyVi: "Nối nửa đầu câu với nửa cuối phù hợp về nghĩa và ngữ pháp.",
+    stepsVi: "1) Định vị vế đầu trong bài. 2) Dự đoán loại ý cần nối. 3) Kiểm tra vừa đúng ngữ pháp vừa khớp ý bài đọc.",
+    trapVi: "Chọn vế nối có nghĩa nghe hợp lý theo kiến thức ngoài nhưng trái dữ kiện trong bài.",
+    exampleVi: "Vế đầu số nhiều phải nối vế có động từ khớp thì/số và đúng mối quan hệ nguyên nhân.",
+  },
+  multiple_choice: {
+    titleVi: "Multiple Choice",
+    identifyVi: "Chọn 1 đáp án đúng nhất trong 4 lựa chọn A, B, C, D.",
+    stepsVi: "1) Định vị đúng đoạn chứa câu hỏi. 2) Loại trừ các lựa chọn chứa thông tin bịa thêm hoặc quá tuyệt đối. 3) Chọn ý sát paraphrase.",
+    trapVi: "Lựa chọn nhiễu thường ghép 2 sự thật có thật trong bài thành 1 quan hệ nhân quả sai.",
+    exampleVi: "Đoạn nhắc cả công nghệ mới và chi phí giảm nhưng lý do thực sự là quy định thuế.",
+  },
+  sentence_completion: {
+    titleVi: "Sentence Completion",
+    identifyVi: "Lấy đúng từ nguyên văn trong bài điền vào chỗ trống câu.",
+    stepsVi: "1) Đọc kỹ giới hạn số từ. 2) Xác định từ loại cần điền (danh từ/động từ). 3) Chép nguyên chính tả từ trong bài.",
+    trapVi: "Viết thừa mạo từ a/the khiến vượt quá số từ quy định hoặc tự đổi thì của từ gốc.",
+    exampleVi: "ONE WORD ONLY: chỗ trống đứng sau 'a lack of' -> điền danh từ gốc 'funding'.",
+  },
+  summary_completion: {
+    titleVi: "Summary Completion",
+    identifyVi: "Điền đoạn tóm tắt có thể lấy từ bài hoặc chọn từ bảng từ cho sẵn.",
+    stepsVi: "1) Đọc cả đoạn tóm tắt để định vị 1 đến 2 đoạn bài đọc tương ứng. 2) Dự đoán từ loại. 3) Kiểm tra mạch nghĩa toàn câu.",
+    trapVi: "Chọn từ đúng chủ đề nhưng sai từ loại (danh từ vs tính từ) khi đưa vào câu tóm tắt.",
+    exampleVi: "Sau 'became increasingly' thường cần tính từ hoặc phân từ, không điền danh từ.",
+  },
+  note_completion: {
+    titleVi: "Note Completion",
+    identifyVi: "Hoàn thành ghi chú gạch đầu dòng theo trình tự bài đọc.",
+    stepsVi: "1) Dùng tiêu đề mục note để nhảy tới đúng đoạn. 2) Soi cặp từ khóa trước và sau chỗ trống. 3) Bám sát giới hạn từ.",
+    trapVi: "Bỏ qua tiêu đề phụ của note làm tìm nhầm đoạn văn.",
+    exampleVi: "Mục 'Early Challenges' nằm ngay ở phần đầu bài đọc.",
+  },
+  table_completion: {
+    titleVi: "Table Completion",
+    identifyVi: "Điền thông tin còn thiếu vào các ô trong bảng so sánh.",
+    stepsVi: "1) Đọc hàng tiêu đề và cột đầu tiên để định vị vùng đọc. 2) Dự đoán loại giá trị (năm, tên, lý do). 3) Bám sát giới hạn từ.",
+    trapVi: "Đọc nhầm hàng hoặc tự chuyển đơn vị làm sai chữ nguyên văn.",
+    exampleVi: "Nếu bảng đã ghi sẵn đơn vị (%) ở tiêu đề cột thì chỉ điền con số.",
+  },
+  flow_chart_completion: {
+    titleVi: "Flow Chart Completion",
+    identifyVi: "Điền bước còn thiếu trong chuỗi quy trình theo mũi tên.",
+    stepsVi: "1) Tìm từ nối trình tự (initially, subsequently, once). 2) Soi từng bước trước và sau ô trống. 3) Chọn từ đúng ngữ pháp.",
+    trapVi: "Đảo lộn thứ tự bước khi bài dùng mệnh đề thời gian đảo trước sau.",
+    exampleVi: "'Before drying, seeds are washed' -> bước washed xảy ra trước bước drying.",
+  },
+  diagram_label_completion: {
+    titleVi: "Diagram Label Completion",
+    identifyVi: "Gắn nhãn bộ phận hoặc cơ chế trên hình vẽ kỹ thuật/sơ đồ.",
+    stepsVi: "1) Quan sát vị trí mũi tên và chi tiết lân cận trên hình. 2) Scan đoạn văn mô tả bộ phận đó. 3) Điền đúng từ nguyên văn.",
+    trapVi: "Ngại từ vựng kỹ thuật dù đáp án luôn nằm nguyên văn cạnh mô tả hình dạng/vị trí.",
+    exampleVi: "'Upper chamber connected to valve' -> định vị phần phía trên nối với van.",
+  },
+  short_answer: {
+    titleVi: "Short Answer Questions",
+    identifyVi: "Trả lời ngắn câu hỏi bắt đầu bằng Who, What, Where, How many...",
+    stepsVi: "1) Khoanh từ để hỏi và giới hạn từ. 2) Tìm đoạn văn theo thứ tự bài. 3) Rút gọn thành cụm từ nguyên văn ngắn nhất đủ ý.",
+    trapVi: "Viết cả câu dài vượt giới hạn từ thay vì cụm danh từ ngắn.",
+    exampleVi: "Hỏi 'Which material lasted longest?' (NO MORE THAN TWO WORDS) -> 'stainless steel'.",
+  },
+};
+
 export function ReadingAcademyPage() {
   const [passages, setPassages] = useState<
     {
@@ -205,7 +309,7 @@ export function ReadingAcademyPage() {
                 key={t}
                 type="button"
                 onClick={() => setQType(t)}
-                className={`px-2.5 py-1 text-xs rounded border cursor-pointer ${
+                className={`min-h-[36px] px-2.5 py-1 text-xs rounded border cursor-pointer ${
                   qType === t
                     ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
                     : "bg-[var(--bg-surface)] border-[var(--border-subtle)]"
@@ -215,6 +319,30 @@ export function ReadingAcademyPage() {
               </button>
             ))}
           </div>
+
+          {qType !== "all" && READING_TYPE_GUIDES[qType] && (
+            <Card className="space-y-2 text-xs border-[var(--accent-primary)]">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="font-bold text-sm text-[var(--accent-primary)]">
+                  Hướng dẫn nhanh: {READING_TYPE_GUIDES[qType]!.titleVi}
+                </div>
+                {passages[0] && (
+                  <Link
+                    to={`/reading/workspace/${passages[0].id}`}
+                    className="min-h-[34px] inline-flex items-center px-3 py-1 rounded bg-[var(--accent-primary)] text-white font-medium"
+                  >
+                    Luyện dạng này ngay
+                  </Link>
+                )}
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
+                <div><strong>Cách nhận diện:</strong> {READING_TYPE_GUIDES[qType]!.identifyVi}</div>
+                <div><strong>Các bước xử lý:</strong> {READING_TYPE_GUIDES[qType]!.stepsVi}</div>
+                <div><strong>Bẫy thường gặp:</strong> {READING_TYPE_GUIDES[qType]!.trapVi}</div>
+                <div><strong>Ví dụ ngắn:</strong> {READING_TYPE_GUIDES[qType]!.exampleVi}</div>
+              </div>
+            </Card>
+          )}
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {passages.map((p) => (

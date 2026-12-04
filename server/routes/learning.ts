@@ -3,7 +3,11 @@ import type { DbAdapter } from "../db/adapter.js";
 import type { ContentRepository } from "../db/contentRepository.js";
 import { UserRepository } from "../db/userRepository.js";
 import { buildTodayQueue, generateAdaptiveStudyPlan } from "../../shared/domain/adaptivePlan.js";
-import { analyzeBandBottlenecks, BAND_STAGES } from "../../shared/domain/bandImprovement.js";
+import {
+  analyzeBandBottlenecks,
+  BAND_BOOSTER_STRATEGIES,
+  BAND_STAGES,
+} from "../../shared/domain/bandImprovement.js";
 import { buildDailyEnglishSession } from "../../shared/domain/dailySession.js";
 import {
   calculateOverallBand,
@@ -45,7 +49,9 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
       readingAttempts,
       speakingAttempts,
       unfinishedDrafts,
+      unfinishedReading,
       mockHistory,
+      shortSpeakingRow,
     ] = await Promise.all([
       userRepo.getProfile(),
       userRepo.getLatestDiagnostic(),
@@ -63,10 +69,12 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
       db.queryAll<{ review_json: string; created_at: string }>(
         "SELECT review_json, created_at FROM speaking_attempts WHERE review_json IS NOT NULL ORDER BY created_at DESC LIMIT 10",
       ),
-      db.queryAll(
-        "SELECT id, task_id, task_type, word_count, updated_at FROM writing_drafts ORDER BY updated_at DESC LIMIT 5",
-      ),
+      db.queryAll("SELECT id, task_id, task_type, word_count, updated_at FROM writing_drafts ORDER BY updated_at DESC LIMIT 5"),
+      db.queryAll("SELECT id, passage_or_test_id, kind, mode, total_questions, updated_at FROM reading_attempts WHERE submitted = 0 ORDER BY updated_at DESC LIMIT 5"),
       db.queryAll("SELECT * FROM mock_attempts ORDER BY created_at DESC LIMIT 10"),
+      db.queryOne<{ cnt: number }>(
+        "SELECT COUNT(*) AS cnt FROM speaking_attempts WHERE length(transcript) < 120",
+      ),
     ]);
 
     let plan = existingPlan;
@@ -134,6 +142,14 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
       .filter(([, r]) => r === "yeu" || r === "trung_binh")
       .map(([k, r]) => ({ key: k, rating: r }));
 
+    const topBottlenecks = analyzeBandBottlenecks({
+      subskillRatings: ratings,
+      activeErrors,
+      vocabStudied: fsrsStats.total,
+      vocabActiveMastered: fsrsStats.masteredActive,
+      speakingShortCount: Number(shortSpeakingRow?.cnt ?? 0),
+    });
+
     return c.json({
       profile,
       contentCounts: contentRepo.getCounts(),
@@ -156,9 +172,11 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
         isEstimated: true,
       },
       weakSubskills,
+      topBottlenecks,
       topRecurringErrors: activeErrors.slice(0, 6),
       dueErrorsCount: dueErrors.length,
       unfinishedDrafts,
+      unfinishedReading,
       mockHistory,
       recentTrends: {
         writing: writingReviews,
@@ -304,7 +322,216 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
     return c.json({
       stages: BAND_STAGES,
       bottlenecks,
+      strategies: BAND_BOOSTER_STRATEGIES,
       hasDiagnostic: Boolean(diag),
+    });
+  });
+
+  app.get("/practice-catalog", async (c) => {
+    const skillFilter = c.req.query("skill") ?? "all";
+    const diffFilter = c.req.query("difficulty") ?? "all";
+    const topicFilter = c.req.query("topic") ?? "all";
+    const typeFilter = c.req.query("type") ?? "all";
+    const minutesParam = Number(c.req.query("minutes") ?? 0);
+    const includeSkipped = c.req.query("includeSkipped") === "true";
+
+    const [diag, activeErrors, prefRow] = await Promise.all([
+      userRepo.getLatestDiagnostic(),
+      userRepo.listErrors({ resolved: false }),
+      db.queryOne<{ value: string }>("SELECT value FROM meta WHERE key = 'exam_preferences'"),
+    ]);
+
+    let skippedTypes: string[] = [];
+    if (prefRow?.value) {
+      try {
+        const parsed = JSON.parse(prefRow.value) as { skippedTypes?: unknown };
+        if (Array.isArray(parsed.skippedTypes)) {
+          skippedTypes = parsed.skippedTypes.filter((x): x is string => typeof x === "string");
+        }
+      } catch {
+        // ignore invalid json
+      }
+    }
+    const skippedSet = new Set(skippedTypes);
+
+    const bank = contentRepo.getBank();
+    const weakSet = new Set<string>();
+    if (diag) {
+      for (const [k, v] of Object.entries(diag.subskillRatings)) {
+        if (v === "yeu" || v === "trung_binh") weakSet.add(k);
+      }
+    }
+    for (const err of activeErrors) {
+      weakSet.add(err.skill);
+      weakSet.add(err.category);
+    }
+
+    interface PracticeCatalogEntry {
+      id: string;
+      skill: "writing_task_1" | "writing_task_2" | "reading" | "speaking";
+      formatType: string;
+      title: string;
+      promptPreview: string;
+      topic: string;
+      difficulty: string;
+      estimatedMinutes: number;
+      route: string;
+      weakReasonVi: string | null;
+    }
+
+    const entries: PracticeCatalogEntry[] = [];
+
+    for (const w1 of bank.writingTask1) {
+      const estMin = minutesParam === 5 || minutesParam === 10 ? minutesParam : 20;
+      const section = minutesParam === 5 || minutesParam === 10 ? "&section=overview" : "";
+      const isWeak =
+        weakSet.has("writing_task_1") ||
+        weakSet.has("wt1_overview") ||
+        weakSet.has("wt1_data_accuracy") ||
+        weakSet.has("missing_overview");
+      entries.push({
+        id: w1.id,
+        skill: "writing_task_1",
+        formatType: w1.chartType,
+        title: w1.title,
+        promptPreview: w1.promptEn.slice(0, 140),
+        topic: w1.topic,
+        difficulty: w1.difficulty,
+        estimatedMinutes: estMin,
+        route: `/writing/workspace/task-1/${w1.id}?minutes=${estMin}${section}`,
+        weakReasonVi: isWeak ? "Ưu tiên cải thiện Overview và cách chọn số liệu Task 1" : null,
+      });
+    }
+
+    for (const w2 of bank.writingTask2) {
+      const estMin = minutesParam > 0 && minutesParam <= 15 ? minutesParam : 40;
+      const section = minutesParam > 0 && minutesParam <= 15 ? "&section=body" : "";
+      const isWeak =
+        weakSet.has("writing_task_2") ||
+        weakSet.has("wt2_argument") ||
+        weakSet.has("weak_explanation") ||
+        weakSet.has("off_topic");
+      entries.push({
+        id: w2.id,
+        skill: "writing_task_2",
+        formatType: w2.questionType,
+        title: w2.title,
+        promptPreview: w2.promptEn.slice(0, 140),
+        topic: w2.topic,
+        difficulty: w2.difficulty,
+        estimatedMinutes: estMin,
+        route: `/writing/workspace/task-2/${w2.id}?minutes=${estMin}${section}`,
+        weakReasonVi: isWeak ? "Ưu tiên lập luận mạch lạc và tránh thiếu vế ở Task 2" : null,
+      });
+    }
+
+    for (const r of bank.readingPassages) {
+      const qTypes = [...new Set(r.questions.map((q) => q.type))];
+      const primaryType = qTypes[0] ?? "reading";
+      const isWeak =
+        weakSet.has("reading") ||
+        weakSet.has("reading_tfng") ||
+        weakSet.has("tfng_confusion") ||
+        weakSet.has("missed_paraphrase");
+      entries.push({
+        id: r.id,
+        skill: "reading",
+        formatType: primaryType,
+        title: r.title,
+        promptPreview: `${r.questions.length} câu (${qTypes.slice(0, 3).join(", ")})`,
+        topic: r.topic,
+        difficulty: r.difficulty,
+        estimatedMinutes: r.recommendedMinutes,
+        route: `/reading/workspace/${r.id}?minutes=${minutesParam > 0 ? minutesParam : r.recommendedMinutes}`,
+        weakReasonVi: isWeak ? "Ưu tiên soi bằng chứng và phân biệt bẫy Paraphrase" : null,
+      });
+    }
+
+    for (const ft of bank.readingTests) {
+      entries.push({
+        id: ft.id,
+        skill: "reading",
+        formatType: "full_test_40",
+        title: ft.title,
+        promptPreview: `Full Test ${ft.totalQuestions} câu / ${ft.durationMinutes} phút`,
+        topic: "academic",
+        difficulty: ft.difficulty,
+        estimatedMinutes: ft.durationMinutes,
+        route: `/reading/workspace/${ft.id}?mode=exam&minutes=${ft.durationMinutes}`,
+        weakReasonVi: weakSet.has("reading") ? "Kiểm tra sức bền 60 phút đúng cấu trúc thi thật" : null,
+      });
+    }
+
+    for (const s1 of bank.speakingPart1.slice(0, 25)) {
+      const q = s1.questions[0];
+      if (!q) continue;
+      entries.push({
+        id: q.id,
+        skill: "speaking",
+        formatType: "part_1",
+        title: `Part 1: ${s1.title}`,
+        promptPreview: q.questionEn,
+        topic: s1.topic,
+        difficulty: s1.difficulty,
+        estimatedMinutes: 5,
+        route: `/speaking/studio?part=part_1&id=${encodeURIComponent(q.id)}`,
+        weakReasonVi: weakSet.has("speaking") || weakSet.has("speaking_extension") ? "Mở rộng câu trả lời 2 đến 4 câu tự nhiên" : null,
+      });
+    }
+
+    for (const s2 of bank.speakingPart2.slice(0, 25)) {
+      entries.push({
+        id: s2.id,
+        skill: "speaking",
+        formatType: "part_2",
+        title: `Part 2: ${s2.title}`,
+        promptPreview: s2.cuePromptEn,
+        topic: s2.topic,
+        difficulty: s2.difficulty,
+        estimatedMinutes: 10,
+        route: `/speaking/studio?part=part_2&id=${encodeURIComponent(s2.id)}`,
+        weakReasonVi: weakSet.has("speaking") || weakSet.has("speaking_extension") ? "Luyện 1 phút note từ khóa và nói 2 phút" : null,
+      });
+    }
+
+    for (const s3 of bank.speakingPart3.slice(0, 25)) {
+      entries.push({
+        id: s3.id,
+        skill: "speaking",
+        formatType: "part_3",
+        title: `Part 3: ${s3.title}`,
+        promptPreview: s3.questionEn,
+        topic: s3.topic,
+        difficulty: s3.difficulty,
+        estimatedMinutes: 10,
+        route: `/speaking/studio?part=part_3&id=${encodeURIComponent(s3.id)}`,
+        weakReasonVi: weakSet.has("speaking") ? "Trả lời đa góc nhìn và giảm khẳng định tuyệt đối" : null,
+      });
+    }
+
+    const filtered = entries.filter((item) => {
+      if (skillFilter !== "all" && item.skill !== skillFilter) return false;
+      if (diffFilter !== "all" && item.difficulty !== diffFilter) return false;
+      if (topicFilter !== "all" && item.topic !== topicFilter) return false;
+      if (typeFilter !== "all" && item.formatType !== typeFilter) return false;
+      if (!includeSkipped && skippedSet.has(item.formatType)) return false;
+      if (minutesParam > 0 && minutesParam <= 15 && item.formatType === "full_test_40") return false;
+      if (minutesParam >= 45 && item.skill === "speaking") return false;
+      return true;
+    });
+
+    filtered.sort((a, b) => Number(Boolean(b.weakReasonVi)) - Number(Boolean(a.weakReasonVi)));
+
+    const topics = [...new Set(entries.map((e) => e.topic))].sort();
+    const formatTypes = [...new Set(entries.map((e) => e.formatType))].sort();
+
+    return c.json({
+      total: filtered.length,
+      skippedTypes,
+      topics,
+      formatTypes,
+      recommended: filtered.filter((e) => Boolean(e.weakReasonVi)).slice(0, 4),
+      items: filtered.slice(0, 60),
     });
   });
 

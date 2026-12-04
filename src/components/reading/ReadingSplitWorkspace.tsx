@@ -1,8 +1,9 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { Flag, Highlighter, CheckCircle2, XCircle, StickyNote } from "lucide-react";
 import type { ReadingPassage, ReadingQuestion } from "@shared/schemas/content";
 import { countIeltsWords } from "@shared/utils/text";
-import { apiPost } from "../../lib/api";
+import { apiGet, apiPost } from "../../lib/api";
 import { BandBadge, BookmarkButton, Button, Card, DifficultyTag, Tabs, Timer } from "../ui/Primitives";
 import { ProcessDiagramSvg } from "../charts/MapAndProcessSvg";
 import { useAppContext } from "../../context/AppContext";
@@ -99,15 +100,24 @@ export function ReadingSplitWorkspace({
   heldOutNoticeVi?: string;
 }) {
   const { openTutor } = useAppContext();
+  const [searchParams] = useSearchParams();
+  const initialMode = searchParams.get("mode");
+  const urlMinutes = Number(searchParams.get("minutes") ?? 0);
+  const effectiveDuration = urlMinutes > 0 ? urlMinutes : durationMinutes;
+
   const [activePassageIdx, setActivePassageIdx] = useState(0);
-  const [mode, setMode] = useState<"study" | "exam" | "review">("study");
+  const [mode, setMode] = useState<"study" | "exam" | "review">(
+    initialMode === "exam" ? "exam" : "study",
+  );
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [flagged, setFlagged] = useState<string[]>([]);
   const [userHighlights, setUserHighlights] = useState<string[]>([]);
   const [notes, setNotes] = useState<Record<string, string>>({});
   const [noteInput, setNoteInput] = useState("");
-  const [timerRunning, setTimerRunning] = useState(false);
+  const [timerRunning, setTimerRunning] = useState(initialMode === "exam");
   const [mobilePane, setMobilePane] = useState<"passage" | "questions">("passage");
+  const scrollPosRef = useRef<{ passage: number; questions: number }>({ passage: 0, questions: 0 });
+  const [restoredNotice, setRestoredNotice] = useState(false);
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(null);
   const [activeParaphrasePair, setActiveParaphrasePair] = useState<{
     questionId: string;
@@ -133,6 +143,47 @@ export function ReadingSplitWorkspace({
     mode === "review" && activeBreakdown?.evidence.exactQuote
       ? activeBreakdown.evidence.exactQuote
       : null;
+
+  // Restore unfinished attempt on mount
+  useEffect(() => {
+    let active = true;
+    apiGet<{
+      attempt: {
+        submitted: number;
+        answers_json: string;
+        flagged_json: string;
+        highlights_json: string;
+        notes_json: string;
+      } | null;
+    }>(`/api/reading/attempt/${targetId}`)
+      .then((res) => {
+        if (!active || !res.attempt || Number(res.attempt.submitted) === 1) return;
+        const parsedAnswers = JSON.parse(res.attempt.answers_json || "{}") as Record<string, string>;
+        const parsedFlagged = JSON.parse(res.attempt.flagged_json || "[]") as string[];
+        const parsedHighlights = JSON.parse(res.attempt.highlights_json || "[]") as string[];
+        const parsedNotes = JSON.parse(res.attempt.notes_json || "{}") as Record<string, string>;
+        if (Object.keys(parsedAnswers).length > 0 || parsedHighlights.length > 0) {
+          setAnswers(parsedAnswers);
+          setFlagged(parsedFlagged);
+          setUserHighlights(parsedHighlights);
+          setNotes(parsedNotes);
+          setRestoredNotice(true);
+        }
+      })
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, [targetId]);
+
+  function switchMobilePane(next: "passage" | "questions") {
+    if (next === mobilePane) return;
+    scrollPosRef.current[mobilePane] = window.scrollY;
+    setMobilePane(next);
+    window.requestAnimationFrame(() => {
+      window.scrollTo({ top: scrollPosRef.current[next], behavior: "instant" as ScrollBehavior });
+    });
+  }
 
   // Autosave progress periodically
   useEffect(() => {
@@ -247,7 +298,7 @@ export function ReadingSplitWorkspace({
               if (next === "exam") setTimerRunning(true);
             }}
           />
-          <Timer initialSeconds={durationMinutes * 60} running={timerRunning} />
+          <Timer initialSeconds={effectiveDuration * 60} running={timerRunning} />
           <Button variant="secondary" size="sm" onClick={() => setTimerRunning((r) => !r)}>
             {timerRunning ? "Tạm dừng" : "Tính giờ"}
           </Button>
@@ -329,12 +380,18 @@ export function ReadingSplitWorkspace({
         })}
       </div>
 
-      {/* Mobile view switcher between passage and questions */}
+      {restoredNotice && (
+        <div className="text-xs px-3 py-1.5 rounded bg-[var(--bg-subtle)] text-[var(--accent-primary)]">
+          Đã khôi phục câu trả lời và highlight bạn đã làm trước đó.
+        </div>
+      )}
+
+      {/* Mobile view switcher between passage and questions (preserves scroll position) */}
       <div className="lg:hidden sticky top-14 z-20 bg-[var(--bg-canvas)]/95 backdrop-blur py-1.5 border-b border-[var(--border-subtle)] grid grid-cols-2 gap-2">
         <button
           type="button"
-          onClick={() => setMobilePane("passage")}
-          className={`min-h-[40px] px-3 py-1.5 text-sm font-medium rounded-md border cursor-pointer ${
+          onClick={() => switchMobilePane("passage")}
+          className={`min-h-[42px] px-3 py-1.5 text-sm font-medium rounded-md border cursor-pointer ${
             mobilePane === "passage"
               ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
               : "bg-[var(--bg-surface)] border-[var(--border-strong)] text-[var(--ink-secondary)]"
@@ -344,8 +401,8 @@ export function ReadingSplitWorkspace({
         </button>
         <button
           type="button"
-          onClick={() => setMobilePane("questions")}
-          className={`min-h-[40px] px-3 py-1.5 text-sm font-medium rounded-md border cursor-pointer ${
+          onClick={() => switchMobilePane("questions")}
+          className={`min-h-[42px] px-3 py-1.5 text-sm font-medium rounded-md border cursor-pointer ${
             mobilePane === "questions"
               ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
               : "bg-[var(--bg-surface)] border-[var(--border-strong)] text-[var(--ink-secondary)]"

@@ -64,6 +64,12 @@ export const apiPost = <T>(url: string, body?: unknown) =>
     body: body !== undefined ? JSON.stringify(body) : undefined,
   });
 
+export const apiPut = <T>(url: string, body: unknown) =>
+  apiRequest<T>(url, {
+    method: "PUT",
+    body: JSON.stringify(body),
+  });
+
 export const apiPatch = <T>(url: string, body: unknown) =>
   apiRequest<T>(url, {
     method: "PATCH",

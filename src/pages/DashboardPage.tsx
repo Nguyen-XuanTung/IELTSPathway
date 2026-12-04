@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Circle } from "lucide-react";
-import { apiGet, apiPost } from "../lib/api";
-import { AlertBanner, BandBadge, Button, Card, EmptyState, MasteryMeter } from "../components/ui/Primitives";
+import { ArrowRight, BookOpen, Mic, PenTool, FileText, Timer, AlertTriangle, Zap, Play } from "lucide-react";
+import { apiGet, apiPost, apiPut } from "../lib/api";
+import { AlertBanner, BandBadge, Button, Card } from "../components/ui/Primitives";
 import type { DailyEnglishSession } from "@shared/domain/dailySession";
+import type { PlateauBottleneck } from "@shared/domain/bandImprovement";
 import type { ErrorNotebookEntry, StudyPlan } from "@shared/schemas/user";
 
 interface DashboardData {
@@ -13,16 +14,10 @@ interface DashboardData {
     dailyMinutes: number;
     manualListeningBand: number | null;
   };
-  contentCounts: Record<string, number>;
   plan: StudyPlan;
   latestDiagnostic: { createdAt: string; objectiveScore: number; objectiveTotal: number } | null;
   mastery: {
-    lessonsOpenedOrCompleted: number;
-    lessonsActuallyMastered: number;
-    vocabStudied: number;
     vocabDue: number;
-    vocabMasteredPassive: number;
-    vocabMasteredActive: number;
   };
   estimates: {
     listeningManual: number | null;
@@ -32,25 +27,53 @@ interface DashboardData {
     overall: number | null;
   };
   weakSubskills: { key: string; rating: string }[];
+  topBottlenecks?: PlateauBottleneck[];
   topRecurringErrors: ErrorNotebookEntry[];
   dueErrorsCount: number;
   unfinishedDrafts: { id: string; task_id: string; task_type: string; word_count: number; updated_at: string }[];
-  mockHistory: { id: string; title: string; mock_type: string; overall_estimated_band: number | null; created_at: string }[];
+  unfinishedReading?: { id: string; passage_or_test_id: string; kind: string; total_questions: number; updated_at: string }[];
 }
+
+interface ExamPreferences {
+  skippedTypes: string[];
+  diagnosticSkipped: boolean;
+  ratioSplit: { practice: number; fix: number; theory: number };
+}
+
+const SUBSKILL_LABELS: Record<string, string> = {
+  wt1_overview: "Overview Task 1",
+  wt1_data_accuracy: "Số liệu Task 1",
+  wt2_argument: "Lập luận Task 2",
+  wt2_cohesion: "Liên kết ý Task 2",
+  reading_tfng: "Reading TFNG",
+  reading_paraphrase: "Reading Paraphrase",
+  speaking_extension: "Mở rộng Speaking",
+  grammar_tenses: "Thì động từ",
+  grammar_articles: "Mạo từ a/an/the",
+  grammar_clauses: "Câu phức",
+  vocab_collocation: "Collocations",
+};
 
 export function DashboardPage() {
   const [data, setData] = useState<DashboardData | null>(null);
+  const [prefs, setPrefs] = useState<ExamPreferences>({
+    skippedTypes: [],
+    diagnosticSkipped: false,
+    ratioSplit: { practice: 70, fix: 20, theory: 10 },
+  });
   const [dailySession, setDailySession] = useState<DailyEnglishSession | null>(null);
-  const [checkAns, setCheckAns] = useState<Record<string, string>>({});
   const [listeningInput, setListeningInput] = useState("");
   const [msg, setMsg] = useState("");
+  const [ratioEditOpen, setRatioEditOpen] = useState(false);
 
   async function load() {
-    const [res, dailyRes] = await Promise.all([
+    const [res, prefRes, dailyRes] = await Promise.all([
       apiGet<DashboardData>("/api/learning/dashboard"),
+      apiGet<ExamPreferences>("/api/user/preferences").catch(() => null),
       apiGet<{ session: DailyEnglishSession }>("/api/learning/daily-session").catch(() => null),
     ]);
     setData(res);
+    if (prefRes) setPrefs(prefRes);
     setDailySession(dailyRes?.session ?? null);
     if (res.profile.manualListeningBand !== null) {
       setListeningInput(String(res.profile.manualListeningBand));
@@ -61,291 +84,338 @@ export function DashboardPage() {
     load().catch(() => undefined);
   }, []);
 
-  async function toggleTask(taskId: string, completed: boolean) {
-    const res = await apiPost<{ plan: StudyPlan }>("/api/learning/study-plan/toggle-task", {
-      taskId,
-      completed,
+  async function skipDiagnostic() {
+    const updated = await apiPut<ExamPreferences>("/api/user/preferences", {
+      diagnosticSkipped: true,
     });
-    setData((prev) => (prev ? { ...prev, plan: res.plan } : prev));
+    setPrefs(updated);
+  }
+
+  async function applyRatioPreset(practice: number, fix: number, theory: number) {
+    const updated = await apiPut<ExamPreferences>("/api/user/preferences", {
+      ratioSplit: { practice, fix, theory },
+    });
+    setPrefs(updated);
+    setRatioEditOpen(false);
   }
 
   async function saveListeningBand(e: React.FormEvent) {
     e.preventDefault();
     const num = Number(listeningInput);
     await apiPost("/api/user/listening-score", { band: num });
-    setMsg(`Đã cập nhật điểm Listening thủ công: ${num.toFixed(1)}`);
+    setMsg(`Đã cập nhật điểm Listening tự học: ${num.toFixed(1)}`);
     await load();
   }
 
   if (!data) {
-    return <div className="p-6 text-sm text-[var(--ink-secondary)]">Đang tải bảng điều khiển...</div>;
+    return <div className="p-6 text-sm text-[var(--ink-secondary)]">Đang tải không gian luyện thi...</div>;
   }
 
   const nextTask = data.plan.todayQueue.find((t) => !t.completed) ?? data.plan.todayQueue[0];
+  const primaryBottleneck = data.topBottlenecks?.[0];
+  const unfinishedReading = data.unfinishedReading ?? [];
+  const hasResume = data.unfinishedDrafts.length > 0 || unfinishedReading.length > 0;
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-end justify-between gap-4 pb-3 border-b border-[var(--border-subtle)]">
-        <div>
-          <h1 className="text-2xl font-bold">Kế hoạch học tập hôm nay</h1>
-          <p className="text-sm text-[var(--ink-secondary)]">
-            Tuần {data.plan.currentWeek}/{data.plan.totalWeeks} | Mục tiêu{" "}
-            <strong className="font-mono-num">{data.profile.targetOverallBand.toFixed(1)}</strong> | Thời lượng{" "}
-            <strong className="font-mono-num">{data.profile.dailyMinutes} phút/ngày</strong>
-          </p>
+    <div className="space-y-5">
+      {/* Compact Header: Band & Time Split */}
+      <div className="flex flex-wrap items-end justify-between gap-3 pb-3 border-b border-[var(--border-subtle)]">
+        <div className="space-y-1">
+          <h1 className="text-2xl font-bold">Hôm nay luyện gì?</h1>
+          <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--ink-secondary)]">
+            <span>
+              Mục tiêu <strong className="font-mono-num text-[var(--ink-primary)]">{data.profile.targetOverallBand.toFixed(1)}+</strong>
+            </span>
+            <span>|</span>
+            <button
+              type="button"
+              onClick={() => setRatioEditOpen((v) => !v)}
+              className="underline cursor-pointer text-[var(--accent-primary)] font-medium"
+            >
+              Tỷ trọng {prefs.ratioSplit.practice}% luyện đề / {prefs.ratioSplit.fix}% sửa lỗi / {prefs.ratioSplit.theory}% lý thuyết
+            </button>
+          </div>
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          <BandBadge label="Reading" band={data.estimates.reading} estimated={!data.mockHistory.length} />
+        <div className="flex flex-wrap gap-1.5">
+          <BandBadge label="Reading" band={data.estimates.reading} estimated />
           <BandBadge label="Writing" band={data.estimates.writing} estimated />
           <BandBadge label="Speaking" band={data.estimates.speaking} estimated />
-          <BandBadge label="Listening (tự nhập)" band={data.estimates.listeningManual} />
           <BandBadge label="Overall" band={data.estimates.overall} estimated />
         </div>
       </div>
 
-      {!data.latestDiagnostic && (
-        <AlertBanner tone="warn" title="Chưa có dữ liệu kiểm tra đầu vào">
-          <div className="flex flex-wrap items-center justify-between gap-3 mt-1">
-            <span>
-              Hệ thống không tự giả định trình độ của bạn. Hãy làm bài kiểm tra đầu vào để đo từng kỹ năng nhỏ và xếp thứ tự ưu tiên chính xác.
-            </span>
-            <Link
-              to="/diagnostic"
-              className="px-3 py-1.5 rounded-md bg-[var(--accent-primary)] text-white text-xs font-medium"
-            >
-              Làm bài kiểm tra đầu vào
-            </Link>
+      {ratioEditOpen && (
+        <Card className="space-y-2 text-xs">
+          <div className="font-semibold">Điều chỉnh tỷ trọng luyện tập theo nhu cầu hiện tại:</div>
+          <div className="flex flex-wrap gap-2">
+            {[
+              { label: "70% Luyện đề / 20% Sửa lỗi / 10% Lý thuyết (Mặc định)", p: 70, f: 20, t: 10 },
+              { label: "60% Luyện đề / 30% Sửa lỗi / 10% Lý thuyết (Gỡ lỗi lặp)", p: 60, f: 30, t: 10 },
+              { label: "80% Luyện đề / 15% Sửa lỗi / 5% Lý thuyết (Nước rút)", p: 80, f: 15, t: 5 },
+            ].map((preset) => (
+              <Button
+                key={preset.label}
+                variant={prefs.ratioSplit.practice === preset.p ? "primary" : "secondary"}
+                size="sm"
+                onClick={() => applyRatioPreset(preset.p, preset.f, preset.t)}
+              >
+                {preset.label}
+              </Button>
+            ))}
+          </div>
+        </Card>
+      )}
+
+      {/* Optional Non-blocking Diagnostic Banner */}
+      {!data.latestDiagnostic && !prefs.diagnosticSkipped && (
+        <AlertBanner tone="info" title="Kiểm tra nhanh điểm yếu hoặc vào luyện ngay">
+          <div className="space-y-2 mt-1">
+            <p className="text-xs sm:text-sm">
+              Bạn không cần làm bài dài trước khi học. Hãy kiểm tra nhanh 5 phút hoặc bỏ qua để mở thẳng đề luyện Writing, Reading và Speaking.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <Link
+                to="/diagnostic?mode=quick"
+                className="min-h-[38px] inline-flex items-center px-3 py-1.5 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+              >
+                Kiểm tra nhanh 5 phút
+              </Link>
+              <Link
+                to="/diagnostic"
+                className="min-h-[38px] inline-flex items-center px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-surface)] text-xs font-medium"
+              >
+                Kiểm tra đầy đủ
+              </Link>
+              <Button variant="ghost" size="sm" onClick={skipDiagnostic}>
+                Bỏ qua, vào luyện ngay
+              </Button>
+            </div>
           </div>
         </AlertBanner>
       )}
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <div className="lg:col-span-7 space-y-5">
-          {dailySession && (
-            <Card className="space-y-3 border-[var(--accent-primary)]">
-              <div className="flex flex-wrap items-center justify-between gap-2">
+      {/* Block 1: Resume In-Progress Work (1 tap) */}
+      {hasResume && (
+        <Card className="space-y-3 border-[var(--accent-primary)]">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="text-base font-bold text-[var(--accent-primary)]">Tiếp tục bài đang làm</h2>
+            <span className="text-xs text-[var(--ink-muted)]">Lưu tự động</span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-sm">
+            {data.unfinishedDrafts.slice(0, 3).map((d) => (
+              <Link
+                key={d.id}
+                to={`/writing/workspace/${d.task_type === "writing_task_1" ? "task-1" : "task-2"}/${d.task_id}`}
+                className="p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] hover:border-[var(--accent-primary)] flex items-center justify-between gap-2"
+              >
                 <div>
-                  <div className="text-xs font-mono-num uppercase text-[var(--accent-primary)]">
-                    Daily English thống nhất chủ đề | {dailySession.plannedMinutes}/{dailySession.dailyMinutesCap} phút
+                  <div className="text-xs text-[var(--ink-muted)]">
+                    {d.task_type === "writing_task_1" ? "Writing Task 1" : "Writing Task 2"}
                   </div>
-                  <h2 className="text-lg font-bold">{dailySession.topicTitleVi}</h2>
+                  <div className="font-semibold">{d.task_id}</div>
                 </div>
-                <Link
-                  to={`/topics/${dailySession.topicId}`}
-                  className="text-xs px-2.5 py-1 rounded border border-[var(--accent-primary)] text-[var(--accent-primary)]"
-                >
-                  Mở kho từ &amp; ý chủ đề
-                </Link>
-              </div>
-
-              {dailySession.throttle.throttled && (
-                <AlertBanner tone="warn">
-                  {dailySession.throttle.messageVi}
-                </AlertBanner>
-              )}
-
-              <div className="space-y-1.5 text-xs">
-                {dailySession.steps.map((st) => (
-                  <div
-                    key={st.order}
-                    className="p-2 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] flex items-start justify-between gap-2"
-                  >
-                    <div>
-                      <Link to={st.route} className="font-semibold text-[var(--ink-primary)] hover:underline">
-                        Bước {st.order}: {st.titleVi}
-                      </Link>
-                      <div className="text-[var(--ink-secondary)] mt-0.5">{st.descriptionVi}</div>
-                    </div>
-                    <span className="font-mono-num text-[var(--ink-muted)] shrink-0">
-                      {st.estimatedMinutes}p
-                    </span>
-                  </div>
-                ))}
-              </div>
-
-              <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2">
-                <div className="text-xs font-semibold text-[var(--accent-primary)]">
-                  Kiểm tra nhanh chốt kiến thức cuối phiên Daily English
-                </div>
-                {dailySession.endOfSessionChecks.map((chk) => {
-                  const chosen = checkAns[chk.id] ?? "";
-                  const isRight = chosen !== "" && chosen === chk.correctAnswer;
-                  return (
-                    <div key={chk.id} className="p-2 rounded bg-[var(--bg-subtle)] text-xs space-y-1.5">
-                      <div className="font-medium">{chk.promptVi}</div>
-                      <div className="flex flex-wrap gap-1.5">
-                        {chk.options.map((opt) => (
-                          <button
-                            key={opt}
-                            type="button"
-                            onClick={() => setCheckAns((p) => ({ ...p, [chk.id]: opt }))}
-                            className={`px-2 py-1 rounded border cursor-pointer text-left ${
-                              chosen === opt
-                                ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
-                                : "bg-[var(--bg-surface)] border-[var(--border-subtle)]"
-                            }`}
-                          >
-                            {opt}
-                          </button>
-                        ))}
-                      </div>
-                      {chosen && (
-                        <div className={isRight ? "text-[var(--semantic-ok)]" : "text-[var(--semantic-error)]"}>
-                          {isRight ? "Chính xác. " : `Đáp án đúng là "${chk.correctAnswer}". `}
-                          {chk.explanationVi}
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            </Card>
-          )}
-
-          <Card className="space-y-3">
-            <div className="flex items-center justify-between">
-              <h2 className="text-lg font-semibold">Danh sách việc cần làm hôm nay</h2>
-              {nextTask && (
-                <Link
-                  to={nextTask.route}
-                  className="inline-flex items-center gap-1 text-sm font-medium text-[var(--accent-primary)] hover:underline"
-                >
-                  <span>Học bài ưu tiên tiếp theo</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-              )}
-            </div>
-            <div className="space-y-2">
-              {data.plan.todayQueue.map((task) => (
-                <div
-                  key={task.id}
-                  className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] flex items-start justify-between gap-3"
-                >
-                  <div className="flex items-start gap-2.5">
-                    <button
-                      type="button"
-                      onClick={() => toggleTask(task.id, !task.completed)}
-                      aria-label={`Đánh dấu ${task.titleVi}`}
-                      className="mt-0.5 text-[var(--accent-primary)] cursor-pointer"
-                    >
-                      {task.completed ? (
-                        <CheckCircle2 className="w-5 h-5" />
-                      ) : (
-                        <Circle className="w-5 h-5 text-[var(--ink-muted)]" />
-                      )}
-                    </button>
-                    <div>
-                      <Link
-                        to={task.route}
-                        className={`font-medium text-sm hover:underline ${
-                          task.completed ? "line-through text-[var(--ink-muted)]" : ""
-                        }`}
-                      >
-                        {task.titleVi}
-                      </Link>
-                      <div className="text-xs text-[var(--ink-secondary)] mt-0.5">{task.reasonVi}</div>
-                    </div>
-                  </div>
-                  <span className="font-mono-num text-xs text-[var(--ink-muted)] shrink-0">
-                    {task.estimatedMinutes} phút
-                  </span>
-                </div>
-              ))}
-            </div>
-          </Card>
-
-          <Card className="space-y-3">
-            <div className="flex items-center justify-between">
-              <h2 className="text-lg font-semibold">Lỗi tái diễn cần xử lý</h2>
-              <Link to="/errors" className="text-sm text-[var(--accent-primary)] hover:underline">
-                Mở Sổ lỗi sai ({data.dueErrorsCount} đến hạn)
+                <span className="text-xs font-mono-num text-[var(--accent-primary)]">
+                  {d.word_count} từ &rarr;
+                </span>
               </Link>
-            </div>
-            {data.topRecurringErrors.length === 0 ? (
-              <EmptyState
-                title="Chưa ghi nhận lỗi tái diễn"
-                description="Khi bạn làm bài Grammar, Reading, Writing hoặc Speaking, các lỗi mắc phải sẽ tự động lưu tại đây để ôn tập."
-              />
-            ) : (
-              <ul className="space-y-2 list-none p-0 m-0 text-sm">
-                {data.topRecurringErrors.map((err) => (
-                  <li
-                    key={err.id}
-                    className="p-2.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] flex items-center justify-between gap-3"
-                  >
-                    <div>
-                      <span className="text-[var(--semantic-error)]">{err.originalText}</span> {"->"}{" "}
-                      <span className="text-[var(--semantic-ok)] font-medium">{err.correction}</span>
-                      <div className="text-xs text-[var(--ink-muted)]">{err.explanationVi}</div>
-                    </div>
-                    <span className="font-mono-num text-xs px-2 py-0.5 rounded bg-[var(--bg-subtle)] shrink-0">
-                      Lặp {err.recurrenceCount}x
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </Card>
+            ))}
+            {unfinishedReading.slice(0, 3).map((r) => (
+              <Link
+                key={r.id}
+                to={`/reading/workspace/${r.passage_or_test_id}`}
+                className="p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] hover:border-[var(--accent-primary)] flex items-center justify-between gap-2"
+              >
+                <div>
+                  <div className="text-xs text-[var(--ink-muted)]">Reading đang làm dở</div>
+                  <div className="font-semibold">{r.passage_or_test_id}</div>
+                </div>
+                <span className="text-xs font-mono-num text-[var(--accent-primary)]">
+                  {r.total_questions} câu &rarr;
+                </span>
+              </Link>
+            ))}
+          </div>
+        </Card>
+      )}
+
+      {/* Block 2: Quick Launch Practice in <= 2 Taps */}
+      <Card className="space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-lg font-bold">Bắt đầu luyện đề ngay</h2>
+            <p className="text-xs text-[var(--ink-secondary)]">
+              Chọn kỹ năng hoặc mốc thời gian bạn rảnh lúc này để vào thẳng bài tập.
+            </p>
+          </div>
+          {nextTask && (
+            <Link
+              to={nextTask.route}
+              className="min-h-[42px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-[var(--accent-primary)] text-white text-sm font-medium"
+            >
+              <Play className="w-4 h-4" />
+              <span>{nextTask.titleVi}</span>
+            </Link>
+          )}
         </div>
 
-        <div className="lg:col-span-5 space-y-5">
-          <Card className="space-y-3">
-            <h2 className="text-lg font-semibold">Hoàn thành bài vs Thành thạo thực tế</h2>
-            <p className="text-xs text-[var(--ink-secondary)]">
-              Mở hoặc hoàn thành bài học không đồng nghĩa với đã thành thạo. Thành thạo chỉ được tính khi bài kiểm tra độc lập hoặc thẻ FSRS đạt ngưỡng ổn định.
-            </p>
-            <div className="space-y-3 pt-1">
-              <MasteryMeter
-                label="Bài học đã thành thạo (điểm >= 80%)"
-                value={
-                  data.mastery.lessonsOpenedOrCompleted > 0
-                    ? (data.mastery.lessonsActuallyMastered / data.mastery.lessonsOpenedOrCompleted) * 100
-                    : 0
-                }
-                sublabel={`${data.mastery.lessonsActuallyMastered}/${data.mastery.lessonsOpenedOrCompleted} bài đã mở`}
-              />
-              <MasteryMeter
-                label="Từ vựng nhớ thụ động (FSRS >= 7 ngày)"
-                value={
-                  data.mastery.vocabStudied > 0
-                    ? (data.mastery.vocabMasteredPassive / data.mastery.vocabStudied) * 100
-                    : 0
-                }
-                sublabel={`${data.mastery.vocabMasteredPassive}/${data.mastery.vocabStudied} từ`}
-              />
-              <MasteryMeter
-                label="Từ vựng dùng chủ động (FSRS >= 7 ngày)"
-                value={
-                  data.mastery.vocabStudied > 0
-                    ? (data.mastery.vocabMasteredActive / data.mastery.vocabStudied) * 100
-                    : 0
-                }
-                sublabel={`${data.mastery.vocabMasteredActive}/${data.mastery.vocabStudied} từ`}
-              />
-            </div>
-            <div className="pt-2 flex flex-wrap gap-2">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-sm">
+          {[
+            { to: "/train?skill=writing_task_1", label: "Writing Task 1", icon: PenTool },
+            { to: "/train?skill=writing_task_2", label: "Writing Task 2", icon: FileText },
+            { to: "/train?skill=reading", label: "Reading", icon: BookOpen },
+            { to: "/speaking/studio", label: "Speaking ngay", icon: Mic },
+            { to: "/mock-tests", label: "Thi thử", icon: Timer },
+            { to: "/errors", label: "Ôn lỗi sai", icon: AlertTriangle },
+          ].map((item) => {
+            const Icon = item.icon;
+            return (
               <Link
-                to="/flashcards"
-                className="px-3 py-1.5 text-xs rounded border border-[var(--border-strong)] bg-[var(--bg-subtle)]"
+                key={item.to}
+                to={item.to}
+                className="min-h-[56px] p-3 rounded-md border border-[var(--border-strong)] bg-[var(--bg-canvas)] hover:border-[var(--accent-primary)] flex items-center gap-2 font-medium"
               >
-                Ôn {data.mastery.vocabDue} từ vựng đến hạn
+                <Icon className="w-4 h-4 text-[var(--accent-primary)] shrink-0" aria-hidden="true" />
+                <span>{item.label}</span>
               </Link>
-              <Link
-                to="/analytics"
-                className="px-3 py-1.5 text-xs rounded border border-[var(--border-strong)] bg-[var(--bg-subtle)]"
-              >
-                Xem phân tích chi tiết
-              </Link>
-            </div>
-          </Card>
+            );
+          })}
+        </div>
 
-          <Card className="space-y-3">
-            <h2 className="text-lg font-semibold">Nhập điểm Listening tự luyện</h2>
+        <div className="flex flex-wrap items-center gap-2 pt-1 text-xs">
+          <span className="font-semibold text-[var(--ink-secondary)]">Luyện nhanh theo thời gian:</span>
+          {[5, 10, 15, 20, 30, 60].map((min) => (
+            <Link
+              key={min}
+              to={`/train?minutes=${min}`}
+              className="min-h-[36px] inline-flex items-center px-3 py-1 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] hover:border-[var(--accent-primary)] font-mono-num font-medium"
+            >
+              {min} phút
+            </Link>
+          ))}
+        </div>
+      </Card>
+
+      {/* Block 3 & Block 4: Weaknesses + What Boosts Band + Errors to Review */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <Card className="lg:col-span-6 space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="text-base font-bold">Tôi đang yếu ở đâu và tăng band thế nào?</h2>
+            <Link
+              to="/band-booster"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-primary)] hover:underline"
+            >
+              <Zap className="w-3.5 h-3.5" />
+              <span>Mở Band Booster</span>
+            </Link>
+          </div>
+
+          {primaryBottleneck ? (
+            <div className="p-3 rounded bg-[var(--bg-subtle)] border border-[var(--border-subtle)] space-y-2 text-sm">
+              <div className="font-semibold text-[var(--semantic-warn)]">
+                Điểm nghẽn ưu tiên: {primaryBottleneck.titleVi}
+              </div>
+              <p className="text-xs text-[var(--ink-secondary)]">{primaryBottleneck.evidenceVi}</p>
+              <div className="flex flex-wrap gap-2 pt-1">
+                <Link
+                  to={primaryBottleneck.chain[3]?.route ?? primaryBottleneck.chain[0]?.route ?? "/train"}
+                  className="min-h-[36px] inline-flex items-center gap-1 px-3 py-1.5 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+                >
+                  <span>Khắc phục ngay</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <Link
+                  to="/band-booster"
+                  className="min-h-[36px] inline-flex items-center px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-surface)] text-xs font-medium"
+                >
+                  Xem chiến thuật tăng band
+                </Link>
+              </div>
+            </div>
+          ) : (
+            <div className="p-3 rounded bg-[var(--bg-subtle)] text-xs text-[var(--ink-secondary)] space-y-2">
+              <p>
+                Chưa có điểm nghẽn nổi cộm. Hãy làm 1 bài Writing hoặc Reading để hệ thống chỉ rõ lỗi hay lặp và gợi ý bài sửa trực tiếp.
+              </p>
+              <Link to="/band-booster" className="text-[var(--accent-primary)] font-semibold hover:underline inline-block">
+                Xem 12 chiến thuật Band Booster từ 5.5 lên 7.5
+              </Link>
+            </div>
+          )}
+
+          {data.weakSubskills.length > 0 && (
+            <div className="flex flex-wrap gap-1.5 text-xs">
+              <span className="text-[var(--ink-muted)] py-0.5">Kỹ năng cần ưu tiên:</span>
+              {data.weakSubskills.slice(0, 5).map((ws) => (
+                <span
+                  key={ws.key}
+                  className="px-2 py-0.5 rounded bg-[var(--bg-canvas)] border border-[var(--border-subtle)]"
+                >
+                  {SUBSKILL_LABELS[ws.key] ?? ws.key}
+                </span>
+              ))}
+            </div>
+          )}
+        </Card>
+
+        <Card className="lg:col-span-6 space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="text-base font-bold">Bài tập nào cần ôn lại hôm nay?</h2>
+            <Link to="/errors" className="text-xs font-semibold text-[var(--accent-primary)] hover:underline">
+              Sổ lỗi sai ({data.dueErrorsCount} đến hạn)
+            </Link>
+          </div>
+
+          {data.topRecurringErrors.length === 0 ? (
             <p className="text-xs text-[var(--ink-secondary)]">
-              Nền tảng không xây chương trình Listening riêng. Nhập điểm Listening bạn tự luyện để hệ thống tính Overall Band theo quy tắc làm tròn IELTS.
+              Chưa có lỗi tồn đọng. Khi bạn làm bài Writing, Reading hoặc Speaking, hệ thống tự giữ lại tối đa các lỗi quan trọng nhất tại đây để bạn sửa và luyện lại.
             </p>
-            <form onSubmit={saveListeningBand} className="flex gap-2">
+          ) : (
+            <ul className="space-y-2 list-none p-0 m-0 text-xs">
+              {data.topRecurringErrors.slice(0, 3).map((err) => (
+                <li
+                  key={err.id}
+                  className="p-2.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] flex items-start justify-between gap-2"
+                >
+                  <div>
+                    <span className="text-[var(--semantic-error)]">{err.originalText}</span> {"->"}{" "}
+                    <span className="text-[var(--semantic-ok)] font-medium">{err.correction}</span>
+                    <div className="text-[var(--ink-muted)] mt-0.5">{err.explanationVi}</div>
+                  </div>
+                  <span className="font-mono-num px-1.5 py-0.5 rounded bg-[var(--bg-subtle)] shrink-0">
+                    {err.recurrenceCount}x
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
+
+          <div className="flex flex-wrap gap-2 pt-1">
+            <Link
+              to="/errors"
+              className="min-h-[38px] inline-flex items-center px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-subtle)] text-xs font-medium"
+            >
+              Chữa lỗi và luyện lại ngay
+            </Link>
+            <Link
+              to="/flashcards"
+              className="min-h-[38px] inline-flex items-center px-3 py-1.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-xs"
+            >
+              Ôn từ FSRS ({data.mastery.vocabDue} đến hạn)
+            </Link>
+          </div>
+        </Card>
+      </div>
+
+      {/* Collapsible Secondary Tools: Listening Band & Topic Daily English */}
+      <details className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 text-sm">
+        <summary className="font-semibold cursor-pointer text-[var(--ink-secondary)]">
+          Nhập điểm Listening tự học và xem gợi ý Daily English theo chủ đề
+        </summary>
+        <div className="mt-4 grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div className="space-y-2">
+            <div className="font-semibold">Cập nhật điểm Listening bạn tự luyện bên ngoài</div>
+            <form onSubmit={saveListeningBand} className="flex flex-wrap gap-2">
               <input
                 type="number"
                 step="0.5"
@@ -354,37 +424,33 @@ export function DashboardPage() {
                 value={listeningInput}
                 onChange={(e) => setListeningInput(e.target.value)}
                 placeholder="Ví dụ: 6.5"
-                className="w-36 px-3 py-1.5 text-sm rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] font-mono-num"
+                className="w-36 px-3 py-2 text-sm rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] font-mono-num"
               />
               <Button type="submit" size="sm">
                 Lưu điểm Listening
               </Button>
             </form>
             {msg && <div className="text-xs text-[var(--semantic-ok)]">{msg}</div>}
-          </Card>
+          </div>
 
-          {data.unfinishedDrafts.length > 0 && (
-            <Card className="space-y-2">
-              <h2 className="text-base font-semibold">Bài viết đang làm dở</h2>
-              <ul className="space-y-1.5 list-none p-0 m-0 text-sm">
-                {data.unfinishedDrafts.map((d) => (
-                  <li key={d.id} className="flex items-center justify-between">
-                    <Link
-                      to={`/writing/workspace/${d.task_type === "writing_task_1" ? "task-1" : "task-2"}/${d.task_id}`}
-                      className="text-[var(--accent-primary)] hover:underline"
-                    >
-                      {d.task_id}
-                    </Link>
-                    <span className="font-mono-num text-xs text-[var(--ink-muted)]">
-                      {d.word_count} từ
-                    </span>
-                  </li>
+          {dailySession && (
+            <div className="space-y-2 text-xs">
+              <div className="font-semibold text-sm">Chủ đề hôm nay: {dailySession.topicTitleVi}</div>
+              <div className="flex flex-wrap gap-2">
+                {dailySession.steps.slice(0, 4).map((st) => (
+                  <Link
+                    key={st.order}
+                    to={st.route}
+                    className="px-2.5 py-1.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] hover:border-[var(--accent-primary)]"
+                  >
+                    {st.titleVi}
+                  </Link>
                 ))}
-              </ul>
-            </Card>
+              </div>
+            </div>
           )}
         </div>
-      </div>
+      </details>
     </div>
   );
 }

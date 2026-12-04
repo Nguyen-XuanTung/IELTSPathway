@@ -90,6 +90,12 @@ h3,
   box-decoration-break: clone;
 }
 
+textarea:focus,
+input:focus,
+select:focus {
+  scroll-margin-bottom: 140px;
+}
+
 :focus-visible {
   outline: 2px solid var(--accent-primary);
   outline-offset: 2px;

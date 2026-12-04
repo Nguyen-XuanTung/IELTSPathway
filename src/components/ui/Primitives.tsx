@@ -15,7 +15,7 @@ export function Button({
 }: ButtonProps) {
   const base =
     "inline-flex items-center justify-center gap-2 font-medium rounded-md transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed";
-  const sizes = size === "sm" ? "px-3 py-1.5 text-sm" : "px-4 py-2 text-sm";
+  const sizes = size === "sm" ? "min-h-[38px] px-3 py-1.5 text-sm" : "min-h-[44px] px-4 py-2 text-sm";
   const variants = {
     primary:
       "bg-[var(--accent-primary)] text-white hover:bg-[var(--accent-primary-hover)]",
@@ -46,7 +46,7 @@ export function Card({
 }) {
   return (
     <section
-      className={`bg-[var(--bg-surface)] border border-[var(--border-subtle)] rounded-md p-5 ${className}`}
+      className={`bg-[var(--bg-surface)] border border-[var(--border-subtle)] rounded-md p-4 sm:p-5 ${className}`}
     >
       {children}
     </section>
@@ -238,15 +238,15 @@ export function Modal({
   if (!open) return null;
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/50 p-2 sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label={title}
     >
       <div
-        className={`bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-md w-full ${
-          wide ? "max-w-3xl" : "max-w-lg"
-        } max-h-[90vh] flex flex-col`}
+        className={`bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-md w-full max-w-[calc(100vw-1rem)] ${
+          wide ? "sm:max-w-3xl" : "sm:max-w-lg"
+        } max-h-[90dvh] flex flex-col`}
       >
         <div className="flex items-center justify-between px-5 py-3.5 border-b border-[var(--border-subtle)]">
           <h2 className="text-lg font-semibold">{title}</h2>

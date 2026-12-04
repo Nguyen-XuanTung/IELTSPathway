@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
-import { Save, Sparkles, History, Eye, EyeOff } from "lucide-react";
+import { useNavigate, useSearchParams } from "react-router-dom";
+import { Save, Sparkles, History, Eye, EyeOff, ArrowRight } from "lucide-react";
 import type { WritingTask1Item, WritingTask2Item } from "@shared/schemas/content";
 import type { WritingTask2IdeaMap } from "@shared/schemas/visuals";
 import type { WritingReviewPayload } from "@shared/schemas/ai";
+import { getErrorRemediationPath } from "@shared/domain/knowledgeMap";
 import { countIeltsWords, diffWords } from "@shared/utils/text";
 import { apiGet, apiPost } from "../../lib/api";
 import { AlertBanner, BandBadge, BookmarkButton, Button, Card, DifficultyTag, Tabs, Timer } from "../ui/Primitives";
@@ -26,11 +28,35 @@ const TASK1_GUIDED_MODES: { id: string; label: string; guideVi: string }[] = [
 
 export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
   const { openTutor } = useAppContext();
+  const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const isTask1 = item.skill === "writing_task_1";
-  const minWords = isTask1 ? 150 : 250;
-  const durationSec = isTask1 ? 20 * 60 : 40 * 60;
 
-  const [mode, setMode] = useState<"study" | "exam">("study");
+  const initialMode = searchParams.get("mode");
+  const initialSection = searchParams.get("section");
+  const urlMinutes = Number(searchParams.get("minutes") ?? 0);
+
+  const [section, setSection] = useState<"full" | "intro" | "overview" | "body">(
+    initialSection === "intro" || initialSection === "overview" || initialSection === "body"
+      ? initialSection
+      : "full",
+  );
+
+  const minWords =
+    section === "intro"
+      ? 25
+      : section === "overview"
+        ? 40
+        : section === "body"
+          ? 70
+          : isTask1
+            ? 150
+            : 250;
+  const durationSec = urlMinutes > 0 ? urlMinutes * 60 : isTask1 ? 20 * 60 : 40 * 60;
+
+  const [mode, setMode] = useState<"study" | "independent" | "exam">(
+    initialMode === "exam" || initialMode === "independent" ? initialMode : "study",
+  );
   const [draftId, setDraftId] = useState<string>("");
   const [firstDraft, setFirstDraft] = useState<string>("");
   const [text, setText] = useState<string>("");
@@ -43,11 +69,12 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
   const [hintLevel, setHintLevel] = useState<number>(0);
   const [showModel, setShowModel] = useState(false);
   const [showDiff, setShowDiff] = useState(false);
+  const [showFullAnalysis, setShowFullAnalysis] = useState(false);
   const [revisions, setRevisions] = useState<{ id: string; version_number: number; word_count: number; text_snapshot: string; created_at: string }[]>([]);
   const [review, setReview] = useState<WritingReviewPayload | null>(null);
   const [savingStatus, setSavingStatus] = useState<string>("");
   const [ultraOpen, setUltraOpen] = useState(false);
-  const [timerRunning, setTimerRunning] = useState(false);
+  const [timerRunning, setTimerRunning] = useState(initialMode === "exam");
   const [task1GuideMode, setTask1GuideMode] = useState<string>("read_chart");
   const [mobilePane, setMobilePane] = useState<"prompt" | "editor">("prompt");
 
@@ -100,7 +127,7 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
           id: draftId || undefined,
           taskId: item.id,
           taskType: item.skill,
-          mode,
+          mode: mode === "exam" ? "exam" : "study",
           outline,
           text,
           saveRevision: false,
@@ -120,7 +147,7 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
       id: draftId || undefined,
       taskId: item.id,
       taskType: item.skill,
-      mode,
+      mode: mode === "exam" ? "exam" : "study",
       outline,
       text,
       saveRevision: true,
@@ -139,7 +166,7 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
       id: draftId || undefined,
       taskId: item.id,
       taskType: item.skill,
-      mode,
+      mode: mode === "exam" ? "exam" : "study",
       outline,
       text,
       saveRevision: true,
@@ -153,6 +180,22 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
       preferLive: true,
     });
     setReview(res.review);
+  }
+
+  async function openSimilarTask() {
+    if (isTask1) {
+      const res = await apiGet<{ items: { id: string }[] }>(
+        `/api/content/writing-task-1?chartType=${encodeURIComponent(item.chartType)}`,
+      );
+      const next = res.items.find((x) => x.id !== item.id) ?? res.items[0];
+      if (next) navigate(`/writing/workspace/task-1/${next.id}?mode=independent`);
+    } else {
+      const res = await apiGet<{ items: { id: string }[] }>(
+        `/api/content/writing-task-2?questionType=${encodeURIComponent(item.questionType)}`,
+      );
+      const next = res.items.find((x) => x.id !== item.id) ?? res.items[0];
+      if (next) navigate(`/writing/workspace/task-2/${next.id}?mode=independent`);
+    }
   }
 
   const diffTokens = showDiff && firstDraft ? diffWords(firstDraft, text) : [];
@@ -173,16 +216,19 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
         <div className="flex flex-wrap items-center gap-2">
           <Tabs
             tabs={[
-              { id: "study", label: "Chế độ học" },
-              { id: "exam", label: "Chế độ thi thử" },
+              { id: "study", label: "Có hướng dẫn" },
+              { id: "independent", label: "Tự luyện độc lập" },
+              { id: "exam", label: "Thi thử" },
             ]}
             active={mode}
             onChange={(m) => {
-              const nextMode = m as "study" | "exam";
+              const nextMode = m as "study" | "independent" | "exam";
               setMode(nextMode);
-              if (nextMode === "exam") {
+              if (nextMode !== "study") {
                 setShowModel(false);
                 setHintLevel(0);
+              }
+              if (nextMode === "exam") {
                 setTimerRunning(true);
               }
             }}
@@ -351,17 +397,34 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
                 )}
                 {showModel && (
                   <div className="p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] space-y-2 text-sm">
-                    <div className="font-semibold">Bài mẫu tham khảo (Band 7.5)</div>
-                    <p className="whitespace-pre-line font-editorial leading-relaxed">
+                    <div className="font-semibold text-[var(--accent-primary)]">
+                      Phân tích điểm ăn điểm trong bài mẫu (tham khảo để rút cấu trúc)
+                    </div>
+                    <div className="text-xs text-[var(--ink-secondary)] space-y-1 p-2.5 rounded bg-[var(--bg-subtle)]">
+                      {isTask1 ? (
+                        <>
+                          <div><strong>Overview cốt lõi:</strong> {item.outlineVi.overview}</div>
+                          <div><strong>Nhóm thông tin:</strong> {item.outlineVi.body1} | {item.outlineVi.body2}</div>
+                        </>
+                      ) : (
+                        <>
+                          <div><strong>Yêu cầu trọng tâm:</strong> {item.promptAnalysisVi.requirement}</div>
+                          <div><strong>Tránh bẫy lạc đề:</strong> {item.promptAnalysisVi.offTopicTrapVi}</div>
+                        </>
+                      )}
+                      <div><strong>Điểm giúp tăng band:</strong> {item.explanationVi}</div>
+                    </div>
+                    <p className="whitespace-pre-line font-editorial leading-relaxed pt-1">
                       {item.modelBand75En}
                     </p>
-                    <div className="text-xs text-[var(--ink-secondary)] pt-2 border-t border-[var(--border-subtle)]">
-                      {item.explanationVi}
-                    </div>
                   </div>
                 )}
               </Card>
             </>
+          ) : mode === "independent" ? (
+            <AlertBanner tone="info" title="Chế độ luyện độc lập">
+              Gợi ý và dàn ý tạm ẩn để bạn tự phân tích đề. Khi muốn kiểm tra lại, chuyển sang Có hướng dẫn.
+            </AlertBanner>
           ) : (
             <AlertBanner tone="info" title="Đang ở chế độ thi thử">
               Gợi ý từng bước và bài mẫu đã được tắt để mô phỏng điều kiện thi thật.
@@ -376,9 +439,39 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
           } lg:col-span-7 space-y-4`}
         >
           <Card className="space-y-3">
+            <div className="flex flex-wrap items-center gap-1.5 pb-2 border-b border-[var(--border-subtle)] text-xs">
+              <span className="font-semibold text-[var(--ink-secondary)]">Mục tiêu luyện:</span>
+              {(isTask1
+                ? [
+                    { id: "full", label: "Toàn bài (150+ từ)" },
+                    { id: "intro", label: "Introduction" },
+                    { id: "overview", label: "Overview" },
+                    { id: "body", label: "1 Đoạn Body" },
+                  ]
+                : [
+                    { id: "full", label: "Toàn bài (250+ từ)" },
+                    { id: "intro", label: "Mở bài + Quan điểm" },
+                    { id: "body", label: "1 Đoạn thân bài" },
+                  ]
+              ).map((sec) => (
+                <button
+                  key={sec.id}
+                  type="button"
+                  onClick={() => setSection(sec.id as typeof section)}
+                  className={`min-h-[34px] px-2.5 py-1 rounded border cursor-pointer ${
+                    section === sec.id
+                      ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
+                      : "bg-[var(--bg-canvas)] border-[var(--border-subtle)]"
+                  }`}
+                >
+                  {sec.label}
+                </button>
+              ))}
+            </div>
+
             <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
               <div className="flex items-center gap-3">
-                <span className="font-semibold">Trình soạn thảo bài viết</span>
+                <span className="font-semibold">Trình soạn thảo</span>
                 <span
                   className={`font-mono-num text-xs px-2 py-0.5 rounded border ${
                     wordCount >= minWords
@@ -386,7 +479,7 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
                       : "border-[var(--border-strong)] text-[var(--ink-secondary)]"
                   }`}
                 >
-                  {wordCount} / {minWords} từ tối thiểu
+                  {wordCount} / {minWords} từ
                 </span>
                 {savingStatus && (
                   <span className="text-xs text-[var(--ink-muted)]">{savingStatus}</span>
@@ -413,15 +506,21 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
             </label>
             <textarea
               id="writing-essay-editor"
-              rows={15}
+              rows={section === "full" ? 14 : 8}
               value={text}
               onChange={(e) => setText(e.target.value)}
               placeholder={
-                isTask1
-                  ? "Bắt đầu bằng câu paraphrase đề (Introduction), sau đó viết đoạn Overview nêu xu hướng tổng quan, rồi chia 2 đoạn thân bài..."
-                  : "Viết mở bài nêu rõ quan điểm/phạm vi, sau đó 2 đoạn thân bài có giải thích từng bước và ví dụ, kết thúc bằng kết luận..."
+                section === "intro"
+                  ? "Viết 1 đến 2 câu paraphrase lại đề bài chính xác..."
+                  : section === "overview"
+                    ? "Viết đoạn Overview gồm 2 câu tóm tắt xu hướng chính và đối tượng nổi bật nhất, chưa đưa số liệu..."
+                    : section === "body"
+                      ? "Viết 1 đoạn thân bài tập trung 1 nhóm ý chính có giải thích và số liệu hoặc ví dụ cụ thể..."
+                      : isTask1
+                        ? "Bắt đầu bằng câu paraphrase đề, sau đó viết đoạn Overview nêu xu hướng tổng quan, rồi chia 2 đoạn thân bài..."
+                        : "Viết mở bài nêu rõ quan điểm, sau đó 2 đoạn thân bài có giải thích từng bước và ví dụ, kết thúc bằng kết luận..."
               }
-              className="w-full p-4 rounded-md border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-[var(--ink-primary)] font-editorial text-base leading-relaxed"
+              className="w-full p-3.5 sm:p-4 rounded-md border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-[var(--ink-primary)] font-editorial text-base leading-relaxed"
             />
 
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -480,7 +579,7 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-lg font-semibold">
                   {review.analysisMode === "offline_rules_only"
-                    ? "Chẩn đoán lỗi quy tắc ngoại tuyến"
+                    ? "Chẩn đoán trọng tâm (tối đa 3 vấn đề ưu tiên)"
                     : "Đánh giá chi tiết bài viết"}
                 </h2>
                 <BandBadge
@@ -492,93 +591,132 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
 
               <AlertBanner tone="info">{review.disclaimerVi}</AlertBanner>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {review.criteria.map((cr) => (
-                  <div
-                    key={cr.criterion}
-                    className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] space-y-1 text-sm"
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="font-semibold">{cr.criterion}</span>
-                      <span className="font-mono-num font-bold">
-                        {cr.estimatedBand !== null ? cr.estimatedBand.toFixed(1) : "N/A"}
-                      </span>
-                    </div>
-                    <div className="text-xs text-[var(--ink-secondary)]">{cr.commentVi}</div>
-                  </div>
-                ))}
-              </div>
-
-              <div className="space-y-1.5 text-sm">
-                <div className="font-semibold text-[var(--semantic-ok)]">Điểm đã làm tốt:</div>
-                <ul className="list-disc pl-5 space-y-1">
-                  {review.strengthsVi.map((s, i) => (
-                    <li key={i}>{s}</li>
-                  ))}
-                </ul>
-              </div>
-
               {review.topErrors.length > 0 && (
-                <div className="space-y-2 text-sm">
+                <div className="space-y-2.5 text-sm">
                   <div className="font-semibold text-[var(--semantic-error)]">
-                    Các lỗi và điểm cần sửa (đã tự động lưu lỗi thực sự vào Sổ lỗi sai):
+                    Tối đa 3 điểm quan trọng nhất cần sửa ngay (đã lưu vào Sổ lỗi sai):
                   </div>
-                  {review.topErrors.map((err, i) => (
-                    <div
-                      key={i}
-                      className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-1"
-                    >
-                      <div className="text-xs font-mono-num text-[var(--ink-muted)]">
-                        {err.kind === "actual_error" ? "Lỗi thực sự" : "Đề xuất nâng cấp"} | {err.category}
+                  {review.topErrors.slice(0, 3).map((err, i) => {
+                    const microTheory = getErrorRemediationPath(err.category).node.simpleExampleFirst;
+                    return (
+                      <div
+                        key={i}
+                        className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-1.5"
+                      >
+                        <div className="text-xs font-mono-num text-[var(--ink-muted)]">
+                          Vấn đề {i + 1} | {err.category}
+                        </div>
+                        <div>
+                          <span className="text-[var(--semantic-error)]">{err.original}</span> {"->"}{" "}
+                          <span className="text-[var(--semantic-ok)] font-medium">{err.correction}</span>
+                        </div>
+                        <div className="text-xs text-[var(--ink-secondary)]">
+                          <strong>Nguyên nhân và cách sửa:</strong> {err.explanationVi}
+                        </div>
+                        <div className="p-2 rounded bg-[var(--bg-subtle)] text-xs text-[var(--ink-secondary)]">
+                          <strong>Kiến thức đúng trọng tâm:</strong> {microTheory.ruleTakeawayVi} (Ví dụ:{" "}
+                          <span className="font-editorial">{microTheory.exampleEn}</span>)
+                        </div>
                       </div>
-                      <div>
-                        <span className="text-[var(--semantic-error)]">{err.original}</span> {"->"}{" "}
-                        <span className="text-[var(--semantic-ok)] font-medium">{err.correction}</span>
-                      </div>
-                      <div className="text-xs text-[var(--ink-secondary)]">{err.explanationVi}</div>
-                    </div>
-                  ))}
+                    );
+                  })}
                 </div>
               )}
 
-              {review.sentenceDiagnostics && review.sentenceDiagnostics.length > 0 && (
-                <div className="space-y-2 text-sm">
-                  <div className="font-semibold">Chẩn đoán theo từng câu:</div>
-                  {review.sentenceDiagnostics.map((sd) => (
-                    <div
-                      key={sd.sentenceIndex}
-                      className="p-2.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-xs space-y-1"
-                    >
-                      <div className="font-semibold text-[var(--semantic-warn)]">
-                        Câu {sd.sentenceIndex}: {sd.issueType}
-                      </div>
-                      <div className="font-editorial">{sd.originalSentence}</div>
-                      <div className="text-[var(--ink-secondary)]">{sd.commentVi}</div>
-                    </div>
-                  ))}
+              <div className="p-3 rounded border border-[var(--accent-primary)] bg-[var(--bg-canvas)] text-sm space-y-2">
+                <div className="font-semibold text-[var(--accent-primary)]">
+                  Lộ trình sau chấm: Luyện lại lỗi -&gt; Viết lại -&gt; Kiểm tra bằng đề tương tự
                 </div>
-              )}
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
-                <div className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] space-y-1">
-                  <div className="font-semibold">Bản sửa tối thiểu (giữ nguyên ý của bạn)</div>
-                  <p className="whitespace-pre-line font-editorial text-xs leading-relaxed">
-                    {review.minimalFixEn}
-                  </p>
-                </div>
-                <div className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] space-y-1">
-                  <div className="font-semibold">Bản nâng cấp tham khảo</div>
-                  <p className="whitespace-pre-line font-editorial text-xs leading-relaxed">
-                    {review.upgradedVersionEn}
-                  </p>
-                </div>
-              </div>
-
-              <div className="p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-sm space-y-1">
-                <div className="font-semibold">Bài tập khắc phục và yêu cầu viết lại:</div>
-                <p>{review.remediationDrillVi}</p>
+                <p className="text-xs text-[var(--ink-secondary)]">{review.remediationDrillVi}</p>
                 <p className="text-xs text-[var(--ink-secondary)]">{review.rewriteInstructionVi}</p>
+                <div className="flex flex-wrap gap-2 pt-1">
+                  <Button
+                    size="sm"
+                    onClick={() => {
+                      setMobilePane("editor");
+                      setShowDiff(true);
+                      document.getElementById("writing-essay-editor")?.focus();
+                    }}
+                  >
+                    Viết lại ngay trên bài này
+                  </Button>
+                  <Button variant="secondary" size="sm" onClick={openSimilarTask}>
+                    <span>Kiểm tra bằng đề tương tự</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Button>
+                </div>
               </div>
+
+              <div className="flex justify-start">
+                <Button variant="ghost" size="sm" onClick={() => setShowFullAnalysis((v) => !v)}>
+                  {showFullAnalysis
+                    ? "Thu gọn phân tích chi tiết"
+                    : "Xem phân tích chi tiết (4 tiêu chí, chẩn đoán từng câu, bản nâng cấp)"}
+                </Button>
+              </div>
+
+              {showFullAnalysis && (
+                <div className="space-y-4 pt-2 border-t border-[var(--border-subtle)]">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {review.criteria.map((cr) => (
+                      <div
+                        key={cr.criterion}
+                        className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] space-y-1 text-sm"
+                      >
+                        <div className="flex items-center justify-between">
+                          <span className="font-semibold">{cr.criterion}</span>
+                          <span className="font-mono-num font-bold">
+                            {cr.estimatedBand !== null ? cr.estimatedBand.toFixed(1) : "N/A"}
+                          </span>
+                        </div>
+                        <div className="text-xs text-[var(--ink-secondary)]">{cr.commentVi}</div>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="space-y-1.5 text-sm">
+                    <div className="font-semibold text-[var(--semantic-ok)]">Điểm đã làm tốt:</div>
+                    <ul className="list-disc pl-5 space-y-1">
+                      {review.strengthsVi.map((s, i) => (
+                        <li key={i}>{s}</li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {review.sentenceDiagnostics && review.sentenceDiagnostics.length > 0 && (
+                    <div className="space-y-2 text-sm">
+                      <div className="font-semibold">Chẩn đoán theo từng câu:</div>
+                      {review.sentenceDiagnostics.map((sd) => (
+                        <div
+                          key={sd.sentenceIndex}
+                          className="p-2.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-xs space-y-1"
+                        >
+                          <div className="font-semibold text-[var(--semantic-warn)]">
+                            Câu {sd.sentenceIndex}: {sd.issueType}
+                          </div>
+                          <div className="font-editorial">{sd.originalSentence}</div>
+                          <div className="text-[var(--ink-secondary)]">{sd.commentVi}</div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+                    <div className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] space-y-1">
+                      <div className="font-semibold">Bản sửa tối thiểu (giữ nguyên ý của bạn)</div>
+                      <p className="whitespace-pre-line font-editorial text-xs leading-relaxed">
+                        {review.minimalFixEn}
+                      </p>
+                    </div>
+                    <div className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] space-y-1">
+                      <div className="font-semibold">Bản nâng cấp tham khảo</div>
+                      <p className="whitespace-pre-line font-editorial text-xs leading-relaxed">
+                        {review.upgradedVersionEn}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              )}
             </Card>
           )}
 

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { apiGet, apiPost } from "../lib/api";
-import { AlertBanner, BandBadge, Button, Card } from "../components/ui/Primitives";
+import { AlertBanner, BandBadge, Button, Card, Tabs } from "../components/ui/Primitives";
 import { Task1Visual } from "../components/charts/Task1Visual";
 import { SpeakingRecorder } from "../components/speaking/SpeakingRecorder";
 import type { DiagnosticPack } from "@shared/schemas/content";
@@ -22,6 +22,10 @@ const SUBSKILL_LABELS: Record<string, string> = {
 };
 
 export function DiagnosticPage() {
+  const [searchParams] = useSearchParams();
+  const [mode, setMode] = useState<"quick" | "full">(
+    searchParams.get("mode") === "quick" ? "quick" : "full",
+  );
   const [pack, setPack] = useState<DiagnosticPack | null>(null);
   const [latest, setLatest] = useState<DiagnosticResult | null>(null);
   const [readingAnswers, setReadingAnswers] = useState<Record<string, string>>({});
@@ -59,11 +63,29 @@ export function DiagnosticPage() {
 
   return (
     <div className="space-y-6">
-      <div className="pb-3 border-b border-[var(--border-subtle)] space-y-1">
-        <h1 className="text-2xl font-bold">{pack.title}</h1>
-        <p className="text-sm text-[var(--ink-secondary)]">
-          Đo năng lực từng kỹ năng nhỏ để xây lộ trình thực tế từ mức 5.5 hiện tại. Điểm Writing và Speaking là điểm ước lượng tự động.
-        </p>
+      <div className="pb-3 border-b border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-3">
+        <div className="space-y-1">
+          <h1 className="text-2xl font-bold">{pack.title}</h1>
+          <p className="text-sm text-[var(--ink-secondary)]">
+            Chọn kiểm tra nhanh 5 phút để tìm điểm yếu ngay hoặc làm bản đầy đủ cả 5 phần. Bạn luôn có thể bỏ qua để luyện đề trực tiếp.
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <Tabs
+            tabs={[
+              { id: "quick", label: "Kiểm tra nhanh (5 phút)" },
+              { id: "full", label: "Bản đầy đủ (5 phần)" },
+            ]}
+            active={mode}
+            onChange={(m) => setMode(m as "quick" | "full")}
+          />
+          <Link
+            to="/train"
+            className="min-h-[38px] inline-flex items-center px-3 py-1.5 text-xs rounded border border-[var(--border-strong)] bg-[var(--bg-subtle)]"
+          >
+            Bỏ qua và luyện đề ngay
+          </Link>
+        </div>
       </div>
 
       {latest && (
@@ -112,7 +134,7 @@ export function DiagnosticPage() {
       <Card className="space-y-4">
         <h2 className="text-lg font-semibold">Phần 1: Ngữ pháp, từ vựng chủ động và Paraphrase</h2>
         <div className="space-y-3">
-          {pack.objectiveItems.map((item, idx) => (
+          {(mode === "quick" ? pack.objectiveItems.slice(0, 6) : pack.objectiveItems).map((item, idx) => (
             <div key={item.id} className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-2 text-sm">
               <div className="font-medium">
                 Câu {idx + 1}: {item.promptVi}
@@ -149,7 +171,7 @@ export function DiagnosticPage() {
           ))}
         </div>
         <div className="space-y-3">
-          {pack.readingPassage.questions.map((q) => {
+          {(mode === "quick" ? pack.readingPassage.questions.slice(0, 4) : pack.readingPassage.questions).map((q) => {
             const opts = q.options ?? (q.type === "tfng" ? ["TRUE", "FALSE", "NOT GIVEN"] : undefined);
             return (
               <div key={q.id} className="p-3 rounded border border-[var(--border-subtle)] text-sm space-y-2">
@@ -185,48 +207,52 @@ export function DiagnosticPage() {
         </div>
       </Card>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-        <Card className="space-y-3">
-          <h2 className="text-lg font-semibold">Phần 3: Phân tích biểu đồ và viết Overview (Task 1)</h2>
-          <p className="text-sm">{pack.wt1OverviewPrompt.promptEn}</p>
-          <Task1Visual spec={pack.wt1OverviewPrompt.visualSpec} />
-          <textarea
-            rows={5}
-            value={wt1Text}
-            onChange={(e) => setWt1Text(e.target.value)}
-            placeholder="Viết đoạn Introduction và Overview (khoảng 40 đến 70 từ)..."
-            className="w-full p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-sm"
-          />
-        </Card>
+      {mode === "full" && (
+        <>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <Card className="space-y-3">
+              <h2 className="text-lg font-semibold">Phần 3: Phân tích biểu đồ và viết Overview (Task 1)</h2>
+              <p className="text-sm">{pack.wt1OverviewPrompt.promptEn}</p>
+              <Task1Visual spec={pack.wt1OverviewPrompt.visualSpec} />
+              <textarea
+                rows={5}
+                value={wt1Text}
+                onChange={(e) => setWt1Text(e.target.value)}
+                placeholder="Viết đoạn Introduction và Overview (khoảng 40 đến 70 từ)..."
+                className="w-full p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-sm"
+              />
+            </Card>
 
-        <Card className="space-y-3">
-          <h2 className="text-lg font-semibold">Phần 4: Phát triển một đoạn luận điểm (Task 2)</h2>
-          <p className="text-sm font-medium">{pack.wt2ParagraphPrompt.promptEn}</p>
-          <p className="text-xs text-[var(--ink-secondary)]">{pack.wt2ParagraphPrompt.instructionVi}</p>
-          <textarea
-            rows={8}
-            value={wt2Text}
-            onChange={(e) => setWt2Text(e.target.value)}
-            placeholder="Viết một đoạn thân bài gồm câu chủ đề, giải thích nguyên nhân/hệ quả và một ví dụ..."
-            className="w-full p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-sm"
-          />
-        </Card>
-      </div>
+            <Card className="space-y-3">
+              <h2 className="text-lg font-semibold">Phần 4: Phát triển một đoạn luận điểm (Task 2)</h2>
+              <p className="text-sm font-medium">{pack.wt2ParagraphPrompt.promptEn}</p>
+              <p className="text-xs text-[var(--ink-secondary)]">{pack.wt2ParagraphPrompt.instructionVi}</p>
+              <textarea
+                rows={8}
+                value={wt2Text}
+                onChange={(e) => setWt2Text(e.target.value)}
+                placeholder="Viết một đoạn thân bài gồm câu chủ đề, giải thích nguyên nhân/hệ quả và một ví dụ..."
+                className="w-full p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-sm"
+              />
+            </Card>
+          </div>
 
-      <Card className="space-y-3">
-        <h2 className="text-lg font-semibold">Phần 5: Trả lời Speaking đầu vào (tùy chọn thu âm)</h2>
-        <AlertBanner tone="info">
-          Nếu chưa bật microphone, bạn có thể gõ câu trả lời tiếng Anh tự nhiên vào khung transcript để hệ thống đánh giá độ mở rộng ý.
-        </AlertBanner>
-        <div className="text-sm font-medium">{pack.speakingPrompts[0]?.questionEn}</div>
-        <SpeakingRecorder
-          promptId="diag-speaking"
-          questionText={pack.speakingPrompts[0]?.questionEn ?? ""}
-          onSaveTranscript={async ({ transcript }) => {
-            setSpeakingTranscript(transcript);
-          }}
-        />
-      </Card>
+          <Card className="space-y-3">
+            <h2 className="text-lg font-semibold">Phần 5: Trả lời Speaking đầu vào (tùy chọn thu âm)</h2>
+            <AlertBanner tone="info">
+              Nếu chưa bật microphone, bạn có thể gõ câu trả lời tiếng Anh tự nhiên vào khung transcript để hệ thống đánh giá độ mở rộng ý.
+            </AlertBanner>
+            <div className="text-sm font-medium">{pack.speakingPrompts[0]?.questionEn}</div>
+            <SpeakingRecorder
+              promptId="diag-speaking"
+              questionText={pack.speakingPrompts[0]?.questionEn ?? ""}
+              onSaveTranscript={async ({ transcript }) => {
+                setSpeakingTranscript(transcript);
+              }}
+            />
+          </Card>
+        </>
+      )}
 
       <div className="flex justify-end">
         <Button onClick={submitDiagnostic} disabled={submitting}>

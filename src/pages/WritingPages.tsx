@@ -5,6 +5,61 @@ import type { WritingTask1Item, WritingTask2Item } from "@shared/schemas/content
 import { Card, DifficultyTag, Tabs } from "../components/ui/Primitives";
 import { WritingSplitWorkspace } from "../components/writing/WritingSplitWorkspace";
 
+const TASK1_QUICK_GUIDES: Record<
+  string,
+  { readVi: string; overviewVi: string; groupCompareVi: string; pitfallsVi: string; timingVi: string }
+> = {
+  line: {
+    readVi: "Xác định đơn vị trục tung, mốc đầu và mốc cuối để chọn đúng thì động từ.",
+    overviewVi: "Nêu đường nào tăng rõ nhất, đường nào giảm và đối tượng dẫn đầu chung.",
+    groupCompareVi: "Body 1 gom nhóm tăng mạnh hoặc cao nhất; Body 2 gom nhóm giảm hoặc giữ ổn định, có điểm giao.",
+    pitfallsVi: "Dùng sai thể bị động (was increased), nhầm % với percentage points.",
+    timingVi: "2p đọc biểu đồ, 4p Overview, 11p Body 1 và 2, 3p soát lại.",
+  },
+  bar: {
+    readVi: "Phân biệt biểu đồ cột theo thời gian hay cột so sánh tĩnh tại một năm.",
+    overviewVi: "Chỉ ra hạng mục cao nhất, thấp nhất và khoảng cách chênh lệch rõ nhất.",
+    groupCompareVi: "Nhóm theo bậc giá trị cao/thấp hoặc xếp cặp hai quốc gia tương phản nhau.",
+    pitfallsVi: "Tả rời rạc từng cột mà thiếu phép so sánh gấp đôi, cao hơn hay tương đương.",
+    timingVi: "2p chọn 30% số tiêu biểu, 4p Overview, 11p thân bài, 3p soát lỗi.",
+  },
+  pie: {
+    readVi: "Kiểm tra xem có 1 năm hay nhiều năm, và ghi nhớ tổng mỗi tròn là 100%.",
+    overviewVi: "Gọi tên tỷ trọng lớn nhất, nhỏ nhất và phần nào tăng giảm tỷ lệ nhiều nhất.",
+    groupCompareVi: "Body 1 mô tả 2 phần chiếm tỷ trọng lớn nhất; Body 2 gom nhóm nhỏ và thay đổi rõ.",
+    pitfallsVi: "Dùng sai giới từ tăng từ 20% lên 35% là 15 percentage points chứ không phải 15%.",
+    timingVi: "3p nhóm 2 phần lớn vs nhỏ, 4p Overview, 10p thân bài, 3p soát lỗi.",
+  },
+  table: {
+    readVi: "Đọc tiêu đề cột và đơn vị từng dòng trước khi nhìn vào từng ô số.",
+    overviewVi: "Tìm hàng có giá trị cao nhất, hàng thấp nhất và hướng biến động chung qua các cột.",
+    groupCompareVi: "Không kể từng ô theo thứ tự ngang dọc; gom các hàng có mẫu hình giống nhau.",
+    pitfallsVi: "Kể quá nhiều số lẻ khiến bài dài dòng và rối thông tin.",
+    timingVi: "3p khoanh tròn 6 đến 8 con số đắt giá nhất, 14p viết, 3p kiểm tra đơn vị.",
+  },
+  mixed: {
+    readVi: "Tìm mối liên hệ chung giữa hai biểu đồ thay vì tách rời hoàn toàn.",
+    overviewVi: "Viết 1 câu cho biểu đồ thứ nhất và 1 câu cho biểu đồ thứ hai trong cùng đoạn Overview.",
+    groupCompareVi: "Thân bài 1 dành trọn cho biểu đồ 1, thân bài 2 cho biểu đồ 2 kèm 1 câu liên kết.",
+    pitfallsVi: "Quên không viết Overview cho một trong hai biểu đồ.",
+    timingVi: "3p phân tích liên hệ, 5p Overview kép, 10p thân bài, 2p rà đơn vị.",
+  },
+  map: {
+    readVi: "Xác định mốc thời gian trước và sau để chia quá khứ đơn, hiện tại hoàn thành hay tương lai.",
+    overviewVi: "Nêu mức độ thay đổi tổng thể như hiện đại hóa, mở rộng công nghiệp hay mất mảng xanh.",
+    groupCompareVi: "Chia thân bài theo hướng Đông/Tây hoặc Bắc/Nam, mô tả vị trí gắn với động từ thay thế/mở rộng.",
+    pitfallsVi: "Quên dùng thì bị động khi công trình được xây mới hoặc phá bỏ.",
+    timingVi: "3p đánh dấu 5 thay đổi lớn nhất, 14p viết theo hướng bản đồ, 3p rà thì và bị động.",
+  },
+  process: {
+    readVi: "Đếm tổng số bước và phân biệt quy trình nhân tạo (bị động) hay tự nhiên (chủ động).",
+    overviewVi: "Nêu tổng số bước, điểm bắt đầu từ nguyên liệu nào và sản phẩm cuối là gì.",
+    groupCompareVi: "Chia đôi quy trình ở bước chuyển giao tự nhiên làm Body 1 và Body 2.",
+    pitfallsVi: "Bỏ sót bước nối hoặc dùng lặp mãi một liên từ then, after that.",
+    timingVi: "2p xác định bước chia đôi, 3p Overview, 12p ghép câu nối, 3p rà bị động.",
+  },
+};
+
 export function WritingTask1Page() {
   const [items, setItems] = useState<{ id: string; title: string; chartType: string; difficulty: string; promptEn: string }[]>([]);
   const [chartType, setChartType] = useState("all");
@@ -15,6 +70,8 @@ export function WritingTask1Page() {
       setItems(r.items),
     );
   }, [chartType]);
+
+  const activeGuide = chartType !== "all" ? TASK1_QUICK_GUIDES[chartType] : null;
 
   return (
     <div className="space-y-5">
@@ -69,7 +126,7 @@ export function WritingTask1Page() {
                 key={t}
                 type="button"
                 onClick={() => setChartType(t)}
-                className={`px-3 py-1 text-xs rounded border cursor-pointer ${
+                className={`min-h-[38px] px-3 py-1 text-xs rounded border cursor-pointer ${
                   chartType === t
                     ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
                     : "bg-[var(--bg-surface)] border-[var(--border-subtle)]"
@@ -79,6 +136,21 @@ export function WritingTask1Page() {
               </button>
             ))}
           </div>
+
+          {activeGuide && (
+            <Card className="space-y-2 text-xs border-[var(--accent-primary)]">
+              <div className="font-bold text-sm text-[var(--accent-primary)]">
+                Chiến thuật nhanh cho dạng {chartType.toUpperCase()}
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
+                <div><strong>Cách đọc &amp; chọn số:</strong> {activeGuide.readVi}</div>
+                <div><strong>Overview:</strong> {activeGuide.overviewVi}</div>
+                <div><strong>Nhóm &amp; so sánh:</strong> {activeGuide.groupCompareVi}</div>
+                <div><strong>Lỗi mất điểm:</strong> {activeGuide.pitfallsVi}</div>
+              </div>
+              <div className="text-[var(--ink-muted)]"><strong>Quản lý 20 phút:</strong> {activeGuide.timingVi}</div>
+            </Card>
+          )}
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {items.map((it) => (

@@ -224,6 +224,7 @@ const SMART_DOMAIN_LABELS: Record<string, string> = {
 export function ErrorNotebookPage() {
   const [tab, setTab] = useState<"smart" | "notebook">("smart");
   const [items, setItems] = useState<ErrorNotebookEntry[]>([]);
+  const [showAllErrors, setShowAllErrors] = useState(false);
   const [byCategory, setByCategory] = useState<Record<string, { active: number; totalRecurrences: number }>>({});
   const [category, setCategory] = useState("all");
   const [drills, setDrills] = useState<{ errorId: string; promptVi: string; faultyText: string; expectedCorrection: string; explanationVi: string }[]>([]);
@@ -456,43 +457,64 @@ export function ErrorNotebookPage() {
         />
       ) : (
         <div className="space-y-2.5">
-          {items.map((err) => {
+          {(showAllErrors ? items : items.slice(0, 3)).map((err) => {
             const remPath = getErrorRemediationPath(err.category);
             return (
-              <Card key={err.id} className="flex flex-wrap items-start justify-between gap-3 text-sm">
-                <div className="space-y-1">
-                  <div className="text-xs font-mono-num text-[var(--ink-muted)]">
-                    {err.skill} | {err.category} | Lặp {err.recurrenceCount} lần |{" "}
-                    {err.resolved ? "Đã khắc phục" : "Đang theo dõi"}
+              <Card key={err.id} className="space-y-2.5 text-sm">
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="space-y-1">
+                    <div className="text-xs font-mono-num text-[var(--ink-muted)]">
+                      {err.skill} | {err.category} | Lặp {err.recurrenceCount} lần |{" "}
+                      {err.resolved ? "Đã khắc phục" : "Đang theo dõi"}
+                    </div>
+                    <div>
+                      <span className="text-[var(--semantic-error)]">{err.originalText}</span> {"->"}{" "}
+                      <span className="text-[var(--semantic-ok)] font-medium">{err.correction}</span>
+                    </div>
+                    <div className="text-xs text-[var(--ink-secondary)]">{err.explanationVi}</div>
                   </div>
-                  <div>
-                    <span className="text-[var(--semantic-error)]">{err.originalText}</span> {"->"}{" "}
-                    <span className="text-[var(--semantic-ok)] font-medium">{err.correction}</span>
-                  </div>
-                  <div className="text-xs text-[var(--ink-secondary)]">{err.explanationVi}</div>
-                  <div className="pt-1 flex flex-wrap gap-2 text-xs">
-                    <Link
-                      to={`/grammar/${remPath.rootLessonId}`}
-                      className="text-[var(--accent-primary)] hover:underline font-medium"
-                    >
-                      Học lại kiến thức gốc ({remPath.rootLessonId})
-                    </Link>
-                    <Link
-                      to={`/writing/sentence-lab?category=${encodeURIComponent(remPath.node.sentenceLabCategory)}`}
-                      className="text-[var(--ink-secondary)] hover:underline"
-                    >
-                      Luyện sửa câu tương tự
-                    </Link>
-                  </div>
-                </div>
-                <div className="flex gap-2">
                   <Button variant="secondary" size="sm" onClick={() => markReview(err.id, true)}>
                     Ôn đạt
                   </Button>
                 </div>
+
+                {/* Focused micro-theory directly tied to the error */}
+                <div className="p-2.5 rounded bg-[var(--bg-subtle)] text-xs space-y-1">
+                  <div className="font-semibold text-[var(--accent-primary)]">
+                    Lý thuyết ngắn đúng trọng tâm: {remPath.node.simpleExampleFirst.ruleTakeawayVi}
+                  </div>
+                  <div className="font-editorial text-[var(--ink-primary)]">
+                    Ví dụ: {remPath.node.simpleExampleFirst.exampleEn}
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-3 text-xs">
+                  <Link
+                    to={`/writing/sentence-lab?category=${encodeURIComponent(remPath.node.sentenceLabCategory)}`}
+                    className="text-[var(--accent-primary)] font-semibold hover:underline"
+                  >
+                    Làm vài câu luyện tương tự ngay
+                  </Link>
+                  <Link
+                    to={`/grammar/${remPath.rootLessonId}`}
+                    className="text-[var(--ink-muted)] hover:underline"
+                  >
+                    Xem bài lý thuyết đầy đủ ({remPath.rootLessonId})
+                  </Link>
+                </div>
               </Card>
             );
           })}
+
+          {items.length > 3 && (
+            <div className="flex justify-center pt-1">
+              <Button variant="ghost" size="sm" onClick={() => setShowAllErrors((v) => !v)}>
+                {showAllErrors
+                  ? "Thu gọn chỉ xem 3 lỗi ưu tiên"
+                  : `Xem toàn bộ ${items.length} lỗi trong sổ`}
+              </Button>
+            </div>
+          )}
         </div>
       )}
         </div>
@@ -613,9 +635,15 @@ export function ProgressAnalyticsPage() {
 
   return (
     <div className="space-y-5">
-      <h1 className="text-2xl font-bold pb-3 border-b border-[var(--border-subtle)]">
-        Phân tích tiến độ và điểm nghẽn tăng band
-      </h1>
+      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border-subtle)]">
+        <h1 className="text-2xl font-bold">Phân tích tiến độ và điểm nghẽn tăng band</h1>
+        <Link
+          to="/band-booster"
+          className="min-h-[38px] inline-flex items-center px-3 py-1.5 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+        >
+          Mở Band Booster (chiến thuật tăng band)
+        </Link>
+      </div>
       <AlertBanner tone="info">
         Mọi số liệu dưới đây đọc trực tiếp từ kết quả làm bài thật trong SQLite, không có dữ liệu mẫu giả lập.
       </AlertBanner>

@@ -23,6 +23,18 @@ const ProfilePatchSchema = z.object({
   aiLiveEnabled: z.boolean().optional(),
 });
 
+const ExamPreferencesSchema = z.object({
+  skippedTypes: z.array(z.string().max(60)).max(60).default([]),
+  diagnosticSkipped: z.boolean().default(false),
+  ratioSplit: z
+    .object({
+      practice: z.number().int().min(40).max(90),
+      fix: z.number().int().min(5).max(40),
+      theory: z.number().int().min(0).max(30),
+    })
+    .default({ practice: 70, fix: 20, theory: 10 }),
+});
+
 export function createUserRoutes(db: DbAdapter) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
@@ -186,6 +198,45 @@ export function createUserRoutes(db: DbAdapter) {
       ),
     ]);
     return c.json({ writing, reading, speaking, mocks, lessons });
+  });
+
+  app.get("/preferences", async (c) => {
+    const row = await db.queryOne<{ value: string }>(
+      "SELECT value FROM meta WHERE key = 'exam_preferences'",
+    );
+    if (!row?.value) {
+      return c.json(ExamPreferencesSchema.parse({}));
+    }
+    try {
+      const parsed = ExamPreferencesSchema.safeParse(JSON.parse(row.value));
+      return c.json(parsed.success ? parsed.data : ExamPreferencesSchema.parse({}));
+    } catch {
+      return c.json(ExamPreferencesSchema.parse({}));
+    }
+  });
+
+  app.put("/preferences", async (c) => {
+    const raw = await c.req.json().catch(() => ({}));
+    const existingRow = await db.queryOne<{ value: string }>(
+      "SELECT value FROM meta WHERE key = 'exam_preferences'",
+    );
+    let current = ExamPreferencesSchema.parse({});
+    if (existingRow?.value) {
+      try {
+        const prev = ExamPreferencesSchema.safeParse(JSON.parse(existingRow.value));
+        if (prev.success) current = prev.data;
+      } catch {
+        // ignore invalid existing json
+      }
+    }
+    const merged = ExamPreferencesSchema.safeParse({ ...current, ...(raw as Record<string, unknown>) });
+    if (!merged.success) {
+      return c.json({ error: merged.error.issues[0]?.message ?? "Tùy chọn không hợp lệ." }, 400);
+    }
+    await db.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('exam_preferences', ?)", [
+      JSON.stringify(merged.data),
+    ]);
+    return c.json(merged.data);
   });
 
   app.get("/backup/export", async (c) => {
