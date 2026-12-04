@@ -25,6 +25,8 @@ export default defineConfig({
     timeout: 60000,
     env: {
       PORT: "3000",
+      DB_MODE: "local",
+      AUTH_REQUIRED: "false",
       IELTS_DB_PATH: "data/e2e-test.db",
     },
   },

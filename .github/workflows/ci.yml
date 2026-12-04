@@ -25,6 +25,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Install Playwright Chromium browser
+        run: npx playwright install --with-deps chromium
+
       - name: Validate curriculum content and anti-slop rules
         run: npm run validate:content
 
@@ -39,9 +42,6 @@ jobs:
 
       - name: Build production client and server
         run: npm run build
-
-      - name: Install Playwright Chromium browser
-        run: npx playwright install --with-deps chromium
 
       - name: Run Playwright E2E and accessibility tests
         run: npm run test:e2e
