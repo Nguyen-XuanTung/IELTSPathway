@@ -2,13 +2,17 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import type { TutorMode } from "../../shared/schemas/ai.js";
-import type { DbAdapter } from "../db/adapter.js";
+import type { DbAdapter } from "../db/types.js";
 import type { AIProvider, AiCompletionResult } from "./provider.js";
 
 const SECRETS_PATH = path.resolve("data/.secrets.json");
 
 export function isCloudRuntime(env: Record<string, string | undefined> = process.env): boolean {
-  return env.NODE_ENV === "production" || env.RENDER === "true" || env.DB_MODE === "turso";
+  return (
+    env.NODE_ENV === "production" ||
+    env.CF_WORKER === "true" ||
+    env.DB_MODE === "cloudflare_d1"
+  );
 }
 
 export function readServerGeminiApiKey(
@@ -17,7 +21,7 @@ export function readServerGeminiApiKey(
   if (env.GEMINI_API_KEY?.trim()) {
     return env.GEMINI_API_KEY.trim();
   }
-  if (!isCloudRuntime(env) && fs.existsSync(SECRETS_PATH)) {
+  if (!isCloudRuntime(env) && typeof fs.existsSync === "function" && fs.existsSync(SECRETS_PATH)) {
     try {
       const parsed = JSON.parse(fs.readFileSync(SECRETS_PATH, "utf-8")) as {
         geminiApiKey?: string;
@@ -36,7 +40,7 @@ export function writeServerGeminiApiKey(
 ): void {
   if (isCloudRuntime(env)) {
     throw new Error(
-      "Trên môi trường cloud, hãy cấu hình GEMINI_API_KEY bằng biến môi trường bí mật trên Render.",
+      "Trên môi trường cloud, hãy cấu hình GEMINI_API_KEY bằng biến môi trường bí mật trên Cloudflare Workers.",
     );
   }
   fs.mkdirSync(path.dirname(SECRETS_PATH), { recursive: true });
@@ -55,6 +59,7 @@ export function writeServerGeminiApiKey(
 
 export interface GeminiProviderOptions {
   db: DbAdapter;
+  env?: Record<string, string | undefined>;
   model?: string;
   timeoutMs?: number;
   maxRetries?: number;
@@ -70,6 +75,7 @@ export class GeminiApiProvider implements AIProvider {
   private maxRetries: number;
   private minIntervalMs: number;
   private fetchImpl: typeof fetch;
+  private env: Record<string, string | undefined>;
 
   constructor(private opts: GeminiProviderOptions) {
     this.model = opts.model ?? "gemini-2.5-flash";
@@ -77,10 +83,11 @@ export class GeminiApiProvider implements AIProvider {
     this.maxRetries = opts.maxRetries ?? 2;
     this.minIntervalMs = opts.minIntervalMs ?? 1200;
     this.fetchImpl = opts.fetchImpl ?? fetch;
+    this.env = opts.env ?? process.env;
   }
 
   async isConfigured(): Promise<boolean> {
-    const key = readServerGeminiApiKey();
+    const key = readServerGeminiApiKey(this.env);
     if (!key) return false;
     const profile = await this.opts.db.queryOne<{ ai_live_enabled: number }>(
       "SELECT ai_live_enabled FROM learner_profile WHERE id = 'default'",
@@ -109,7 +116,7 @@ export class GeminiApiProvider implements AIProvider {
     userPrompt: string,
     mode: TutorMode,
   ): Promise<AiCompletionResult> {
-    const apiKey = readServerGeminiApiKey();
+    const apiKey = readServerGeminiApiKey(this.env);
     if (!apiKey) {
       throw new Error("Gemini API key chưa được cấu hình ở phía server.");
     }

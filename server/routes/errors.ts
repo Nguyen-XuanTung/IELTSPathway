@@ -1,5 +1,5 @@
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
+import type { DbAdapter } from "../db/types.js";
 import { UserRepository } from "../db/userRepository.js";
 import type { ErrorCategory } from "../../shared/schemas/user.js";
 

@@ -1,5 +1,5 @@
 import type { BackupBundle } from "../../shared/schemas/user.js";
-import type { DbMode } from "./adapter.js";
+import type { DbMode } from "./types.js";
 
 export interface SyncStatus {
   mode: DbMode;
@@ -33,7 +33,7 @@ const CLOUD_SYNCED_ITEMS = [
 
 export class AppSyncStatusAdapter implements SyncAdapter {
   getStatus(dbMode: DbMode = "local_sqlite"): SyncStatus {
-    const persistentCloud = dbMode === "turso_cloud";
+    const persistentCloud = dbMode === "cloudflare_d1";
     return {
       mode: dbMode,
       persistentCloud,

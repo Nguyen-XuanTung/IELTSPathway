@@ -26,7 +26,7 @@ async function main() {
   const ftsDb = createEphemeralContentFtsDb();
   contentRepo.rebuildFtsIndex(ftsDb);
 
-  const app = createApiApp({ db, contentRepo, ftsDb });
+  const app = createApiApp({ db, contentRepo });
 
   const clientDist = path.resolve("dist/client");
   if (fs.existsSync(clientDist)) {

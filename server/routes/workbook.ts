@@ -1,6 +1,6 @@
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
-import type { ContentRepository } from "../db/contentRepository.js";
+import type { DbAdapter } from "../db/types.js";
+import type { ContentStore } from "../db/contentStore.js";
 import type { Task1VisualSpec } from "../../shared/schemas/content.js";
 
 function escHtml(s: string): string {
@@ -106,15 +106,14 @@ export interface WorkbookRequest {
 }
 
 export async function buildWorkbookHtml(
-  contentRepo: ContentRepository,
+  contentRepo: ContentStore,
   db: DbAdapter,
   req: WorkbookRequest,
 ): Promise<string> {
-  const bank = contentRepo.getBank();
   const skills = req.skills.length > 0 ? req.skills : ["grammar", "vocabulary", "writing_task_1"];
   const limit = Math.min(24, Math.max(3, req.count ?? 8));
-  const topicFilter = req.topic && req.topic !== "all" ? req.topic : null;
-  const diffFilter = req.difficulty && req.difficulty !== "all" ? req.difficulty : null;
+  const topicFilter = req.topic && req.topic !== "all" ? req.topic : undefined;
+  const diffFilter = req.difficulty && req.difficulty !== "all" ? req.difficulty : undefined;
 
   const frontSections: string[] = [];
   const answerSections: string[] = [];
@@ -124,13 +123,14 @@ export async function buildWorkbookHtml(
     if (sk === "grammar" || sk === "vocabulary" || sk === "collocation" || sk === "paraphrase" || sk === "translation") {
       const target =
         sk === "collocation" ? "vocabulary" : sk === "paraphrase" ? "paraphrasing" : sk === "translation" ? "grammar" : sk;
-      const pool = bank.exercises.filter(
-        (e) =>
-          e.targetSkill === target &&
-          (!topicFilter || e.topic === topicFilter) &&
-          (!diffFilter || e.difficulty === diffFilter),
-      );
-      for (const ex of pool.slice(0, Math.max(2, Math.floor(limit / skills.length) + 1))) {
+      const takeCount = Math.max(2, Math.floor(limit / skills.length) + 1);
+      const pool = await contentRepo.getFirstItems("exercises", {
+        subType: target,
+        topic: topicFilter,
+        difficulty: diffFilter,
+        limit: takeCount,
+      });
+      for (const ex of pool) {
         frontSections.push(`
           <div class="q-block">
             <div class="q-meta">Bài ${itemIdx} | ${escHtml(sk)} | Band ${escHtml(ex.difficulty)}</div>
@@ -148,10 +148,12 @@ export async function buildWorkbookHtml(
         itemIdx++;
       }
     } else if (sk === "writing_task_1" || sk === "overview") {
-      const pool = bank.writingTask1.filter(
-        (w) => (!topicFilter || w.topic === topicFilter) && (!diffFilter || w.difficulty === diffFilter),
-      );
-      for (const w1 of pool.slice(0, 2)) {
+      const pool = await contentRepo.getFirstItems("writingTask1", {
+        topic: topicFilter,
+        difficulty: diffFilter,
+        limit: 2,
+      });
+      for (const w1 of pool) {
         frontSections.push(`
           <div class="q-block">
             <div class="q-meta">Bài ${itemIdx} | Writing Task 1 (${escHtml(w1.chartType)}) | Band ${escHtml(w1.difficulty)}</div>
@@ -169,10 +171,12 @@ export async function buildWorkbookHtml(
         itemIdx++;
       }
     } else if (sk === "writing_task_2" || sk === "argument") {
-      const pool = bank.writingTask2.filter(
-        (w) => (!topicFilter || w.topic === topicFilter) && (!diffFilter || w.difficulty === diffFilter),
-      );
-      for (const w2 of pool.slice(0, 2)) {
+      const pool = await contentRepo.getFirstItems("writingTask2", {
+        topic: topicFilter,
+        difficulty: diffFilter,
+        limit: 2,
+      });
+      for (const w2 of pool) {
         frontSections.push(`
           <div class="q-block">
             <div class="q-meta">Bài ${itemIdx} | Writing Task 2 (${escHtml(w2.questionType)}) | Band ${escHtml(w2.difficulty)}</div>
@@ -190,10 +194,12 @@ export async function buildWorkbookHtml(
         itemIdx++;
       }
     } else if (sk === "reading") {
-      const pool = bank.readingPassages.filter(
-        (p) => (!topicFilter || p.topic === topicFilter) && (!diffFilter || p.difficulty === diffFilter),
-      );
-      const passage = pool[0] ?? bank.readingPassages[0];
+      const pool = await contentRepo.getFirstItems("readingPassages", {
+        topic: topicFilter,
+        difficulty: diffFilter,
+        limit: 1,
+      });
+      const passage = pool[0] ?? (await contentRepo.getFirstItems("readingPassages", { limit: 1 }))[0];
       if (passage) {
         frontSections.push(`
           <div class="q-block">
@@ -211,8 +217,11 @@ export async function buildWorkbookHtml(
         itemIdx++;
       }
     } else if (sk === "speaking_cue_cards") {
-      const pool = bank.speakingPart2.filter((s) => !diffFilter || s.difficulty === diffFilter);
-      for (const card of pool.slice(0, 3)) {
+      const pool = await contentRepo.getFirstItems("speakingPart2", {
+        difficulty: diffFilter,
+        limit: 3,
+      });
+      for (const card of pool) {
         frontSections.push(`
           <div class="q-block">
             <div class="q-meta">Bài ${itemIdx} | Speaking Part 2 Cue Card | ${escHtml(card.category)}</div>
@@ -290,7 +299,7 @@ export async function buildWorkbookHtml(
 </html>`;
 }
 
-export function createWorkbookRoutes(contentRepo: ContentRepository, db: DbAdapter) {
+export function createWorkbookRoutes(contentRepo: ContentStore, db: DbAdapter) {
   const app = new Hono();
 
   app.post("/preview", async (c) => {
@@ -304,7 +313,12 @@ export function createWorkbookRoutes(contentRepo: ContentRepository, db: DbAdapt
     const html = await buildWorkbookHtml(contentRepo, db, body);
 
     try {
-      const { chromium } = await import("@playwright/test");
+      const isNodeRuntime = typeof process !== "undefined" && Boolean(process.versions?.node);
+      if (!isNodeRuntime) {
+        throw new Error("No Chromium on edge worker");
+      }
+      const playwrightPkg = "@playwright/" + "test";
+      const { chromium } = (await import(/* @vite-ignore */ playwrightPkg)) as typeof import("@playwright/test");
       const browser = await chromium.launch({ headless: true });
       try {
         const page = await browser.newPage();

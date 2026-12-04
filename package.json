@@ -22,13 +22,15 @@
     "coverage:content": "tsx --no-warnings=ExperimentalWarning scripts/generate-reports.ts",
     "db:migrate": "tsx --no-warnings=ExperimentalWarning scripts/migrate-db.ts",
     "db:seed": "tsx --no-warnings=ExperimentalWarning scripts/seed-content-index.ts",
+    "db:d1:seed-sql": "tsx --no-warnings=ExperimentalWarning scripts/generate-d1-seed.ts",
     "auth:hash-password": "tsx scripts/hash-password.ts",
+    "cf:setup-auth": "tsx scripts/setup-cf-auth.ts",
+    "cf:deploy": "npm run build && wrangler deploy",
     "verify:prod": "tsx scripts/verify-production.ts",
     "screenshots": "tsx --no-warnings=ExperimentalWarning scripts/capture-screenshots.ts"
   },
   "dependencies": {
     "@hono/node-server": "^1.13.7",
-    "@libsql/client": "^0.18.0",
     "hono": "^4.6.15",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
@@ -38,6 +40,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.2",
+    "@cloudflare/workers-types": "^5.20261202.1",
     "@eslint/js": "^9.17.0",
     "@playwright/test": "^1.49.1",
     "@tailwindcss/vite": "^4.0.0",
@@ -59,6 +62,7 @@
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.19.1",
     "vite": "^6.0.6",
-    "vitest": "^2.1.8"
+    "vitest": "^2.1.8",
+    "wrangler": "^4.171.0"
   }
 }

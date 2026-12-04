@@ -1,4 +1,4 @@
-import type { DbAdapter } from "../db/adapter.js";
+import type { DbAdapter } from "../db/types.js";
 import type { SpeakingReviewPayload, WritingReviewPayload } from "../../shared/schemas/ai.js";
 import { analyzeWritingOffline } from "../../shared/domain/writingAnalyzer.js";
 import { countIeltsWords } from "../../shared/utils/text.js";
@@ -13,8 +13,9 @@ export class TutorService {
   constructor(
     db: DbAdapter,
     private geminiProvider?: GeminiApiProvider,
+    env: Record<string, string | undefined> = process.env,
   ) {
-    this.geminiProvider = geminiProvider ?? new GeminiApiProvider({ db });
+    this.geminiProvider = geminiProvider ?? new GeminiApiProvider({ db, env });
   }
 
   private async getProvider(preferLive: boolean): Promise<AIProvider> {

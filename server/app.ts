@@ -1,14 +1,10 @@
-import type { DatabaseSync } from "node:sqlite";
 import { Hono } from "hono";
-import type { DbAdapter } from "./db/adapter.js";
-import { createEphemeralContentFtsDb } from "./db/adapter.js";
-import { ContentRepository } from "./db/contentRepository.js";
+import type { DbAdapter } from "./db/types.js";
+import type { ContentStore } from "./db/contentStore.js";
 import { TutorService } from "./ai/tutorService.js";
 import { GeminiApiProvider } from "./ai/geminiProvider.js";
 import {
   AuthService,
-  SESSION_COOKIE_NAME,
-  parseCookieValue,
   timingSafeEqualStrings,
 } from "./auth/authService.js";
 import { createAuthRoutes, isSameOriginRequest } from "./routes/auth.js";
@@ -28,8 +24,7 @@ import { createWorkbookRoutes } from "./routes/workbook.js";
 
 export interface AppDependencies {
   db: DbAdapter;
-  contentRepo: ContentRepository;
-  ftsDb?: DatabaseSync;
+  contentRepo: ContentStore;
   geminiProvider?: GeminiApiProvider;
   authEnv?: Record<string, string | undefined>;
 }
@@ -39,15 +34,8 @@ const MUTATING_METHODS = new Set(["POST", "PUT", "PATCH", "DELETE"]);
 export function createApiApp(deps: AppDependencies) {
   const app = new Hono();
   const env = deps.authEnv ?? process.env;
-  const ftsDb =
-    deps.ftsDb ??
-    (() => {
-      const created = createEphemeralContentFtsDb();
-      deps.contentRepo.rebuildFtsIndex(created);
-      return created;
-    })();
 
-  const tutorService = new TutorService(deps.db, deps.geminiProvider);
+  const tutorService = new TutorService(deps.db, deps.geminiProvider, env);
   const authService = new AuthService(deps.db, env);
 
   app.use("*", async (c, next) => {
@@ -106,8 +94,10 @@ export function createApiApp(deps: AppDependencies) {
       );
     }
 
-    const rawToken = parseCookieValue(c.req.header("cookie"), SESSION_COOKIE_NAME);
-    const session = await authService.validateSession(rawToken);
+    const session = await authService.validateRequest({
+      cookieHeader: c.req.header("cookie"),
+      cfAccessJwt: c.req.header("cf-access-jwt-assertion"),
+    });
     if (!session) {
       return c.json({ error: "Vui lòng đăng nhập để truy cập dữ liệu học tập." }, 401);
     }
@@ -125,8 +115,8 @@ export function createApiApp(deps: AppDependencies) {
     return next();
   });
 
-  app.route("/api/content", createContentRoutes(deps.contentRepo, ftsDb));
-  app.route("/api/user", createUserRoutes(deps.db));
+  app.route("/api/content", createContentRoutes(deps.contentRepo));
+  app.route("/api/user", createUserRoutes(deps.db, env));
   app.route("/api/diagnostic", createDiagnosticRoutes(deps.contentRepo, deps.db));
   app.route("/api/learning", createLearningRoutes(deps.contentRepo, deps.db));
   app.route("/api/writing", createWritingRoutes(deps.contentRepo, deps.db, tutorService));

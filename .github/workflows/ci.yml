@@ -37,7 +37,7 @@ jobs:
       - name: Lint source code
         run: npm run lint
 
-      - name: Run unit, integration, cloud adapter and auth tests
+      - name: Run unit, integration, D1 adapter and auth tests
         run: npm test
 
       - name: Build production client and server
@@ -51,13 +51,28 @@ jobs:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Render deploy hook when configured
-        env:
-          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js from .node-version
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".node-version"
+          cache: "npm"
+
+      - name: Install dependencies and build client
         run: |
-          if [ -z "$RENDER_DEPLOY_HOOK_URL" ]; then
-            echo "RENDER_DEPLOY_HOOK_URL secret is not set yet; skipping deploy trigger."
+          npm ci
+          npm run build
+
+      - name: Deploy to Cloudflare Workers when configured
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "CLOUDFLARE_API_TOKEN secret is not set yet; skipping Cloudflare deploy."
             exit 0
           fi
-          curl -fsS -X POST "$RENDER_DEPLOY_HOOK_URL"
-          echo "Triggered Render production deploy after CI passed."
+          npx wrangler deploy
+          echo "Deployed IELTS Pathway 7.5 to Cloudflare Workers after CI passed."

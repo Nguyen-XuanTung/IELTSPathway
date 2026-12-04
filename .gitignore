@@ -2,6 +2,7 @@
 node_modules/
 dist/
 .vite/
+.wrangler/
 
 # Local databases, backups, audio and server secrets
 data/*.db
@@ -11,6 +12,7 @@ data/*.sqlite
 data/*.sqlite*
 data/.secrets.json
 data/backups/
+data/d1-seed/
 .env
 .env.local
 .env.*

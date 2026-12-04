@@ -1,6 +1,6 @@
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
-import type { ContentRepository } from "../db/contentRepository.js";
+import type { DbAdapter } from "../db/types.js";
+import type { ContentStore } from "../db/contentStore.js";
 import { UserRepository } from "../db/userRepository.js";
 import { buildTodayQueue, generateAdaptiveStudyPlan } from "../../shared/domain/adaptivePlan.js";
 import {
@@ -32,7 +32,7 @@ const DEFAULT_RATINGS: Record<SubskillKey, SubskillRating> = {
   vocab_collocation: "trung_binh",
 };
 
-export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapter) {
+export function createLearningRoutes(contentRepo: ContentStore, db: DbAdapter) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
@@ -152,7 +152,7 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
 
     return c.json({
       profile,
-      contentCounts: contentRepo.getCounts(),
+      contentCounts: await contentRepo.getCounts(),
       plan,
       latestDiagnostic: latestDiag,
       mastery: {
@@ -354,7 +354,25 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
     }
     const skippedSet = new Set(skippedTypes);
 
-    const bank = contentRepo.getBank();
+    const [writingTask1, writingTask2, readingPassages, readingTests, speakingPart1, speakingPart2, speakingPart3] =
+      await Promise.all([
+        contentRepo.getWritingTask1Summaries(),
+        contentRepo.getWritingTask2Summaries(),
+        contentRepo.getReadingPassageSummaries(),
+        contentRepo.getCollection("readingTests"),
+        contentRepo.getFirstItems("speakingPart1", { limit: 25 }),
+        contentRepo.getFirstItems("speakingPart2", { limit: 25 }),
+        contentRepo.getFirstItems("speakingPart3", { limit: 25 }),
+      ]);
+    const bank = {
+      writingTask1,
+      writingTask2,
+      readingPassages,
+      readingTests,
+      speakingPart1,
+      speakingPart2,
+      speakingPart3,
+    };
     const weakSet = new Set<string>();
     if (diag) {
       for (const [k, v] of Object.entries(diag.subskillRatings)) {
@@ -426,7 +444,7 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
     }
 
     for (const r of bank.readingPassages) {
-      const qTypes = [...new Set(r.questions.map((q) => q.type))];
+      const qTypes = r.questionTypes;
       const primaryType = qTypes[0] ?? "reading";
       const isWeak =
         weakSet.has("reading") ||
@@ -438,7 +456,7 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
         skill: "reading",
         formatType: primaryType,
         title: r.title,
-        promptPreview: `${r.questions.length} câu (${qTypes.slice(0, 3).join(", ")})`,
+        promptPreview: `${r.questionCount} câu (${qTypes.slice(0, 3).join(", ")})`,
         topic: r.topic,
         difficulty: r.difficulty,
         estimatedMinutes: r.recommendedMinutes,
@@ -544,11 +562,11 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
       userRepo.listErrors({ resolved: false, dueOnly: true }),
       userRepo.getDueSmartReviewCount(),
     ]);
-    const bank = contentRepo.getBank();
+    const topicsList = await contentRepo.getCollection("topics");
     const todayDate = new Date().toISOString().slice(0, 10);
 
     const dayIndex = Math.floor(Date.now() / 86400000);
-    const chosenTopic = bank.topics[dayIndex % Math.max(1, bank.topics.length)] ?? {
+    const chosenTopic = topicsList[dayIndex % Math.max(1, topicsList.length)] ?? {
       id: "topic-01",
       topic: "education",
       title: "Giáo dục và phương pháp học",
@@ -564,22 +582,46 @@ export function createLearningRoutes(contentRepo: ContentRepository, db: DbAdapt
     const grammarId = topErrorCat
       ? getErrorRemediationPath(topErrorCat).rootLessonId
       : "gram-01";
-    const linkedGrammar =
-      bank.grammar.find((g) => g.id === grammarId) ?? bank.grammar[0];
 
-    const linkedReading =
-      (chosenTopic.linkedReadingIds?.[0]
-        ? bank.readingPassages.find((r) => r.id === chosenTopic.linkedReadingIds?.[0])
-        : undefined) ??
-      bank.readingPassages.find((r) => r.topic === chosenTopic.topic) ??
-      bank.readingPassages[0];
+    const [
+      grammarById,
+      fallbackGrammars,
+      linkedReadingById,
+      topicReadings,
+      fallbackReadings,
+      topicSpeakings,
+      fallbackSpeakings,
+      topicVocabList,
+      coreVocabList,
+    ] = await Promise.all([
+      contentRepo.getById("grammar", grammarId) as Promise<{ id: string; title: string } | null>,
+      contentRepo.getFirstItems("grammar", { limit: 1 }),
+      chosenTopic.linkedReadingIds?.[0]
+        ? (contentRepo.getById("reading", chosenTopic.linkedReadingIds[0]) as Promise<{ id: string } | null>)
+        : Promise.resolve(null),
+      contentRepo.getFirstItems("readingPassages", { topic: chosenTopic.topic, limit: 1 }),
+      contentRepo.getFirstItems("readingPassages", { limit: 1 }),
+      contentRepo.getFirstItems("speakingPart1", { topic: chosenTopic.topic, limit: 1 }),
+      contentRepo.getFirstItems("speakingPart1", { limit: 20 }),
+      contentRepo.getFirstItems("vocabulary", { topic: chosenTopic.topic, limit: 6 }),
+      chosenTopic.coreVocabularyIds?.length
+        ? contentRepo.getByIds("vocabulary", chosenTopic.coreVocabularyIds.slice(0, 6))
+        : Promise.resolve([]),
+    ]);
 
+    const linkedGrammar = grammarById ?? fallbackGrammars[0];
+    const linkedReading = linkedReadingById ?? topicReadings[0] ?? fallbackReadings[0];
     const linkedSpeaking =
-      bank.speakingPart1.find((s) => s.topic === chosenTopic.topic) ??
-      bank.speakingPart1[dayIndex % Math.max(1, bank.speakingPart1.length)];
+      topicSpeakings[0] ?? fallbackSpeakings[dayIndex % Math.max(1, fallbackSpeakings.length)];
 
-    const topicVocab = bank.vocabulary
-      .filter((v) => v.topic === chosenTopic.topic || chosenTopic.coreVocabularyIds?.includes(v.id))
+    const combinedVocab = [...coreVocabList, ...topicVocabList];
+    const seenVocab = new Set<string>();
+    const topicVocab = combinedVocab
+      .filter((v) => {
+        if (seenVocab.has(v.id)) return false;
+        seenVocab.add(v.id);
+        return true;
+      })
       .slice(0, 6)
       .map((v) => ({ word: v.word, viMeaning: v.viMeaning, exampleEn: v.exampleEn }));
 

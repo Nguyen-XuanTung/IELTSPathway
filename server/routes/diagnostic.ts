@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
-import type { ContentRepository } from "../db/contentRepository.js";
+import type { DbAdapter } from "../db/types.js";
+import type { ContentStore } from "../db/contentStore.js";
 import { UserRepository } from "../db/userRepository.js";
 import { generateAdaptiveStudyPlan } from "../../shared/domain/adaptivePlan.js";
 import { convertAcademicReadingRawToBand } from "../../shared/domain/ieltsScoring.js";
@@ -9,12 +9,12 @@ import { analyzeWritingOffline } from "../../shared/domain/writingAnalyzer.js";
 import { normalizeAnswer } from "../../shared/utils/text.js";
 import type { DiagnosticResult, SubskillKey, SubskillRating } from "../../shared/schemas/user.js";
 
-export function createDiagnosticRoutes(contentRepo: ContentRepository, db: DbAdapter) {
+export function createDiagnosticRoutes(contentRepo: ContentStore, db: DbAdapter) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
-  app.get("/pack", (c) => {
-    const pack = contentRepo.getBank().diagnostic;
+  app.get("/pack", async (c) => {
+    const pack = await contentRepo.getDiagnostic();
     if (!pack) return c.json({ error: "Chưa có bộ đề kiểm tra đầu vào." }, 404);
     return c.json(pack);
   });
@@ -24,7 +24,7 @@ export function createDiagnosticRoutes(contentRepo: ContentRepository, db: DbAda
   });
 
   app.post("/submit", async (c) => {
-    const pack = contentRepo.getBank().diagnostic;
+    const pack = await contentRepo.getDiagnostic();
     if (!pack) return c.json({ error: "Chưa có bộ đề kiểm tra đầu vào." }, 404);
 
     const body = (await c.req.json()) as {

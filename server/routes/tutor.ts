@@ -1,13 +1,13 @@
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
-import type { ContentRepository } from "../db/contentRepository.js";
+import type { DbAdapter } from "../db/types.js";
+import type { ContentStore } from "../db/contentStore.js";
 import { UserRepository } from "../db/userRepository.js";
 import { TutorService } from "../ai/tutorService.js";
 import { TutorModeSchema } from "../../shared/schemas/ai.js";
 import type { ReadingPassage, WritingTask1Item } from "../../shared/schemas/content.js";
 
 export function createTutorRoutes(
-  contentRepo: ContentRepository,
+  contentRepo: ContentStore,
   db: DbAdapter,
   tutorService: TutorService,
 ) {
@@ -35,7 +35,7 @@ export function createTutorRoutes(
     let passageText: string | undefined;
 
     if (body.skill && body.itemId) {
-      const item = contentRepo.getById(body.skill, body.itemId) as Record<string, unknown> | null;
+      const item = (await contentRepo.getById(body.skill, body.itemId)) as Record<string, unknown> | null;
       if (item) {
         itemTitle = typeof item.title === "string" ? item.title : undefined;
         promptEn = typeof item.promptEn === "string" ? item.promptEn : undefined;

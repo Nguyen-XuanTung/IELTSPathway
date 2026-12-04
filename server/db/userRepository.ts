@@ -17,7 +17,7 @@ import type {
   StudyMinutesPerDay,
   StudyPlan,
 } from "../../shared/schemas/user.js";
-import type { DbAdapter, SqlParam } from "./adapter.js";
+import type { DbAdapter, SqlParam } from "./types.js";
 
 export class UserRepository {
   constructor(private db: DbAdapter) {}

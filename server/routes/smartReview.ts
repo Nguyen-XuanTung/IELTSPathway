@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
-import type { ContentRepository } from "../db/contentRepository.js";
+import type { DbAdapter } from "../db/types.js";
+import type { ContentStore } from "../db/contentStore.js";
 import { scheduleFsrsCard, type FsrsRating } from "../../shared/domain/fsrs.js";
 import { normalizeAnswer } from "../../shared/utils/text.js";
 import type { FsrsCardState } from "../../shared/schemas/user.js";
@@ -19,7 +19,7 @@ const REVIEW_DOMAINS = [
   "pronunciation",
 ] as const;
 
-export function createSmartReviewRoutes(contentRepo: ContentRepository, db: DbAdapter) {
+export function createSmartReviewRoutes(contentRepo: ContentStore, db: DbAdapter) {
   const app = new Hono();
 
   function mapErrorCategoryToDomain(category: string, skill: string): string {
@@ -53,21 +53,23 @@ export function createSmartReviewRoutes(contentRepo: ContentRepository, db: DbAd
     ]);
 
     const existingIds = new Set(existingRows.map((r) => r.source_error_id));
-    const bankExercises = contentRepo.getBank().exercises;
     let created = 0;
 
     for (const err of errors) {
       if (existingIds.has(err.id)) continue;
 
       const domain = mapErrorCategoryToDomain(err.category, err.skill);
+      const [byCat, bySkill, fallback] = await Promise.all([
+        contentRepo.getFirstItems("exercises", { extraKey: err.category, limit: 5 }),
+        contentRepo.getFirstItems("exercises", { subType: err.skill, limit: 2 }),
+        contentRepo.getFirstItems("exercises", { limit: 1 }),
+      ]);
       const transferEx =
-        bankExercises.find(
-          (ex) =>
-            ex.errorCategory === err.category &&
-            !err.original_text.toLowerCase().includes(ex.stimulusEn.toLowerCase().slice(0, 20)),
+        byCat.find(
+          (ex) => !err.original_text.toLowerCase().includes(ex.stimulusEn.toLowerCase().slice(0, 20)),
         ) ??
-        bankExercises.find((ex) => ex.targetSkill === err.skill) ??
-        bankExercises[0];
+        bySkill[0] ??
+        fallback[0];
 
       const id = `sr-${crypto.randomUUID().slice(0, 8)}`;
       const nowIso = new Date().toISOString();

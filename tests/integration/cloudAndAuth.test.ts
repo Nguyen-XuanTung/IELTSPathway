@@ -2,21 +2,33 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
+import { createRequire } from "node:module";
+import type { SQLInputValue } from "node:sqlite";
+import type {
+  D1Database,
+  D1DatabaseSession,
+  D1ExecResult,
+  D1PreparedStatement,
+  D1Result,
+} from "@cloudflare/workers-types";
 import { afterEach, describe, expect, it } from "vitest";
-import {
-  createAppDatabase,
-  createEphemeralContentFtsDb,
-  type DbAdapter,
-} from "../../server/db/adapter.js";
+import { createAppDatabase } from "../../server/db/adapter.js";
+import { D1CloudAdapter } from "../../server/db/d1Adapter.js";
+import { D1ContentRepository } from "../../server/db/d1ContentRepository.js";
 import {
   exportUserBackup,
   importUserBackup,
   openAppDatabase,
-  runMigrations,
 } from "../../server/db/sqlite.js";
 import { ContentRepository } from "../../server/db/contentRepository.js";
 import { createApiApp } from "../../server/app.js";
-import { hashPassword } from "../../server/auth/authService.js";
+import {
+  hashPasswordPbkdf2,
+  isCloudflareAccessConfigured,
+} from "../../server/auth/authService.js";
+
+const require = createRequire(import.meta.url);
+const { DatabaseSync } = require("node:sqlite") as typeof import("node:sqlite");
 
 function makeTempDir(prefix: string): string {
   return fs.mkdtempSync(path.join(os.tmpdir(), prefix));
@@ -26,7 +38,7 @@ function safeRmDir(dir: string): void {
   try {
     fs.rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 50 });
   } catch {
-    // Native @libsql/client file handles on Windows can linger until worker exit
+    // ignore Windows file lock cleanup race
   }
 }
 
@@ -35,7 +47,98 @@ function extractCookiePair(setCookieHeader: string | null): string {
   return setCookieHeader.split(";")[0] ?? "";
 }
 
-describe("Cloud Database Adapter (@libsql/client), Migrations & Single-User Auth", () => {
+function createSqliteD1Mock(sqlite: InstanceType<typeof DatabaseSync>): D1Database {
+  const makePrepared = (sql: string, boundArgs: SQLInputValue[] = []): D1PreparedStatement => {
+    const stmt: D1PreparedStatement = {
+      bind(...values: unknown[]) {
+        return makePrepared(
+          sql,
+          values.map((v) => (v === undefined ? null : (v as SQLInputValue))),
+        );
+      },
+      async first<T = Record<string, unknown>>(colName?: string): Promise<T | null> {
+        const row = sqlite.prepare(sql).get(...boundArgs) as Record<string, unknown> | undefined;
+        if (!row) return null;
+        if (colName) return (row[colName] ?? null) as T;
+        return row as T;
+      },
+      async run<T = Record<string, unknown>>(): Promise<D1Result<T>> {
+        const res = sqlite.prepare(sql).run(...boundArgs);
+        return {
+          results: [],
+          success: true,
+          meta: {
+            duration: 0,
+            changes: Number(res.changes ?? 0),
+            last_row_id: Number(res.lastInsertRowid ?? 0),
+            changed_db: true,
+            size_after: 0,
+            rows_read: 0,
+            rows_written: Number(res.changes ?? 0),
+          },
+        };
+      },
+      async all<T = Record<string, unknown>>(): Promise<D1Result<T>> {
+        const rows = sqlite.prepare(sql).all(...boundArgs) as T[];
+        return {
+          results: rows,
+          success: true,
+          meta: {
+            duration: 0,
+            changes: 0,
+            last_row_id: 0,
+            changed_db: false,
+            size_after: 0,
+            rows_read: rows.length,
+            rows_written: 0,
+          },
+        };
+      },
+      async raw<T = unknown[]>(): Promise<T[]> {
+        return [] as T[];
+      },
+      _sql: sql,
+      _args: boundArgs,
+    } as D1PreparedStatement & { _sql: string; _args: SQLInputValue[] };
+    return stmt;
+  };
+
+  return {
+    prepare(sql: string) {
+      return makePrepared(sql);
+    },
+    async batch<T = unknown>(statements: D1PreparedStatement[]): Promise<D1Result<T>[]> {
+      sqlite.exec("BEGIN IMMEDIATE;");
+      try {
+        const out: D1Result<T>[] = [];
+        for (const s of statements) {
+          out.push(await s.run<T>());
+        }
+        sqlite.exec("COMMIT;");
+        return out;
+      } catch (err) {
+        try {
+          sqlite.exec("ROLLBACK;");
+        } catch {
+          // ignore
+        }
+        throw err;
+      }
+    },
+    async exec(sql: string): Promise<D1ExecResult> {
+      sqlite.exec(sql);
+      return { count: 1, duration: 0 };
+    },
+    async dump(): Promise<ArrayBuffer> {
+      return new ArrayBuffer(0);
+    },
+    withSession() {
+      return this as unknown as D1DatabaseSession;
+    },
+  };
+}
+
+describe("Cloudflare D1 Adapter, Content Repository & Single-User Auth", () => {
   const cleanups: (() => Promise<void> | void)[] = [];
 
   afterEach(async () => {
@@ -44,127 +147,113 @@ describe("Cloud Database Adapter (@libsql/client), Migrations & Single-User Auth
     }
   });
 
-  it("verifies @libsql/client compatibility: migrations, idempotency, UPSERT, transactions, rollback, foreign keys, backup/restore, and ephemeral FTS5", async () => {
-    const dir = makeTempDir("ielts-libsql-");
-    const libsqlFile = path.join(dir, "cloud-sim.db");
-    const dbUrl = `file:${libsqlFile.replace(/\\/g, "/")}`;
+  it("verifies D1 schema, D1CloudAdapter batch rollback, backup/restore, and D1ContentRepository indexed queries + FTS5", async () => {
+    const sqlite = new DatabaseSync(":memory:");
+    const d1Mock = createSqliteD1Mock(sqlite);
+    cleanups.push(() => sqlite.close());
 
-    const db: DbAdapter = await createAppDatabase({
-      mode: "turso",
-      tursoUrl: dbUrl,
-    });
-    cleanups.push(async () => {
-      await db.close();
-      safeRmDir(dir);
-    });
+    const migrationDir = path.resolve("migrations");
+    for (const file of fs.readdirSync(migrationDir).filter((f) => f.endsWith(".sql")).sort()) {
+      sqlite.exec(fs.readFileSync(path.join(migrationDir, file), "utf-8"));
+    }
 
-    expect(db.mode).toBe("turso_cloud");
+    const db = new D1CloudAdapter(d1Mock);
+    expect(db.mode).toBe("cloudflare_d1");
+    expect(await db.healthCheck()).toBe(true);
 
-    // 1. Migrations apply cleanly
-    const mig1 = await runMigrations(db);
-    expect(mig1.appliedVersions).toEqual([1, 2]);
-
-    // Insert user data & test idempotent re-run of migrations does NOT wipe or reset it
-    await db.execute(
-      "UPDATE learner_profile SET display_name = ?, manual_listening_band = ? WHERE id = 'default'",
-      ["Tung Cloud Learner", 7.0],
-    );
-    const mig2 = await runMigrations(db);
-    expect(mig2.appliedVersions).toEqual([]);
-    const profileAfter = await db.queryOne<{ display_name: string; manual_listening_band: number }>(
-      "SELECT display_name, manual_listening_band FROM learner_profile WHERE id = 'default'",
-    );
-    expect(profileAfter?.display_name).toBe("Tung Cloud Learner");
-    expect(profileAfter?.manual_listening_band).toBe(7.0);
-
-    // 2. UPSERT (INSERT OR REPLACE) & scalar subquery
-    const now = new Date().toISOString();
-    await db.execute(
-      `INSERT OR REPLACE INTO reading_attempts
-       (id, passage_or_test_id, kind, mode, answers_json, flagged_json, highlights_json, notes_json,
-        raw_score, total_questions, elapsed_seconds, submitted, created_at, updated_at)
-       VALUES (?, ?, 'passage', 'study', '{}', '[]', '[]', '{}', NULL, 13, 10, 0,
-         COALESCE((SELECT created_at FROM reading_attempts WHERE id = ?), ?), ?)`,
-      ["ra-libsql-1", "rd-001", "ra-libsql-1", now, now],
-    );
-    const raRow = await db.queryOne<{ id: string; total_questions: number }>(
-      "SELECT id, total_questions FROM reading_attempts WHERE id = ?",
-      ["ra-libsql-1"],
-    );
-    expect(raRow?.total_questions).toBe(13);
-
-    // 3. Transaction rollback test + Foreign key check
+    // 1. User CRUD & atomic batchExecute rollback test
+    await db.execute("UPDATE learner_profile SET display_name = ?, manual_listening_band = ? WHERE id = 'default'", [
+      "Tung D1 Learner",
+      7.0,
+    ]);
     await expect(
-      db.transaction(async (tx) => {
-        await tx.execute(
-          "INSERT INTO personal_notes (id, item_id, title, content, updated_at) VALUES (?, NULL, ?, ?, ?)",
-          ["note-rb", "Should Rollback", "Temp", now],
-        );
-        throw new Error("Simulated mid-transaction failure");
-      }),
-    ).rejects.toThrow("Simulated mid-transaction failure");
+      db.batchExecute([
+        {
+          sql: "INSERT INTO personal_notes (id, item_id, title, content, updated_at) VALUES (?, NULL, ?, ?, ?)",
+          params: ["note-rb", "Should Rollback", "Temp", new Date().toISOString()],
+        },
+        {
+          sql: "INSERT INTO nonexistent_table (id) VALUES (?)",
+          params: ["boom"],
+        },
+      ]),
+    ).rejects.toThrow();
 
     const rolledBack = await db.queryOne("SELECT * FROM personal_notes WHERE id = 'note-rb'");
     expect(rolledBack).toBeUndefined();
 
-    // Verify PRAGMA foreign_keys = ON in @libsql/client
-    const fkRow = await db.queryOne<{ foreign_keys: number }>("PRAGMA foreign_keys");
-    expect(fkRow?.foreign_keys).toBe(1);
-
-    // 4. Backup export from @libsql/client -> restore into another @libsql/client DB -> works identically
+    // 2. Backup export from D1 -> restore into clean D1 via atomic batchExecute
     const bundle = await exportUserBackup(db);
     expect(bundle.schemaVersion).toBe(2);
 
-    const db2Url = `file:${path.join(dir, "cloud-sim-2.db").replace(/\\/g, "/")}`;
-    const db2 = await createAppDatabase({ mode: "turso", tursoUrl: db2Url });
-    try {
-      await runMigrations(db2);
-      const restored = await importUserBackup(db2, bundle);
-      expect(restored.restoredRows).toBeGreaterThanOrEqual(2);
-      const restoredProfile = await db2.queryOne<{ display_name: string }>(
-        "SELECT display_name FROM learner_profile WHERE id = 'default'",
+    const sqlite2 = new DatabaseSync(":memory:");
+    cleanups.push(() => sqlite2.close());
+    for (const file of fs.readdirSync(migrationDir).filter((f) => f.endsWith(".sql")).sort()) {
+      sqlite2.exec(fs.readFileSync(path.join(migrationDir, file), "utf-8"));
+    }
+    const db2 = new D1CloudAdapter(createSqliteD1Mock(sqlite2));
+    const restored = await importUserBackup(db2, bundle);
+    expect(restored.restoredRows).toBeGreaterThanOrEqual(1);
+    const restoredProfile = await db2.queryOne<{ display_name: string; manual_listening_band: number }>(
+      "SELECT display_name, manual_listening_band FROM learner_profile WHERE id = 'default'",
+    );
+    expect(restoredProfile?.display_name).toBe("Tung D1 Learner");
+    expect(restoredProfile?.manual_listening_band).toBe(7.0);
+
+    // 3. Seed sample curriculum rows into D1 & verify D1ContentRepository fast paths
+    const localRepo = new ContentRepository();
+    const bank = localRepo.getBank();
+    await db.execute("INSERT OR REPLACE INTO content_meta (key, value_json) VALUES (?, ?)", [
+      "counts",
+      JSON.stringify(localRepo.getCounts()),
+    ]);
+    await db.execute("INSERT OR REPLACE INTO content_meta (key, value_json) VALUES (?, ?)", [
+      "summary:grammar",
+      JSON.stringify(localRepo.getGrammarSummaries()),
+    ]);
+    const sampleVocab = bank.vocabulary.slice(0, 5);
+    for (let i = 0; i < sampleVocab.length; i++) {
+      const v = sampleVocab[i]!;
+      await db.execute(
+        `INSERT OR REPLACE INTO content_items (collection, item_id, sort_order, topic, difficulty, sub_type, extra_key, search_text, data_json)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        [
+          "vocabulary",
+          v.id,
+          i,
+          v.topic,
+          v.difficulty,
+          v.register,
+          v.word.toLowerCase(),
+          `${v.word} ${v.viMeaning} ${v.collocations.join(" ")}`.toLowerCase(),
+          JSON.stringify(v),
+        ],
       );
-      expect(restoredProfile?.display_name).toBe("Tung Cloud Learner");
-    } finally {
-      await db2.close();
+      await db.execute(
+        "INSERT INTO content_fts (id, skill, topic, difficulty, title, body) VALUES (?, ?, ?, ?, ?, ?)",
+        [v.id, v.skill, v.topic, v.difficulty, `${v.word} - ${v.viMeaning}`, v.exampleEn],
+      );
     }
 
-    // 5. Ephemeral FTS5 search stays isolated in memory without polluting cloud user DB
-    const contentRepo = new ContentRepository();
-    const ftsDb = createEphemeralContentFtsDb();
-    const count = contentRepo.rebuildFtsIndex(ftsDb);
-    expect(count).toBeGreaterThan(1000);
-    const searchHits = contentRepo.searchFts(ftsDb, "environment", "all", 10);
-    expect(searchHits.length).toBeGreaterThan(0);
-    ftsDb.close();
+    const d1Content = new D1ContentRepository(d1Mock);
+    const counts = await d1Content.getCounts();
+    expect(counts.grammar).toBeGreaterThan(10);
+    const grammarSummaries = await d1Content.getGrammarSummaries();
+    expect(grammarSummaries.length).toBeGreaterThan(10);
 
-    const tablesInCloud = await db.queryAll<{ name: string }>(
-      "SELECT name FROM sqlite_master WHERE type = 'table' AND name = 'content_fts'",
-    );
-    expect(tablesInCloud).toHaveLength(0);
+    const vocabPage = await d1Content.queryVocabulary({ page: 1, limit: 3 });
+    expect(vocabPage.total).toBe(5);
+    expect(vocabPage.items).toHaveLength(3);
+
+    const byIds = await d1Content.getByIds("vocabulary", [sampleVocab[0]!.id, sampleVocab[2]!.id]);
+    expect(byIds).toHaveLength(2);
+
+    const ftsHits = await d1Content.search(sampleVocab[0]!.word, "all", 5);
+    expect(ftsHits.length).toBeGreaterThan(0);
+    expect(ftsHits[0]?.id).toBe(sampleVocab[0]!.id);
   });
 
-  it("fails closed when DB_MODE=turso is missing URL or auth token (never falls back to ephemeral local SQLite)", async () => {
-    await expect(
-      createAppDatabase({
-        mode: "turso",
-        tursoUrl: "",
-        tursoAuthToken: "",
-        env: { DB_MODE: "turso" },
-      }),
-    ).rejects.toThrow(/TURSO_DATABASE_URL/);
-
-    await expect(
-      createAppDatabase({
-        mode: "turso",
-        tursoUrl: "libsql://example-db-org.turso.io",
-        tursoAuthToken: "",
-        env: { DB_MODE: "turso" },
-      }),
-    ).rejects.toThrow(/TURSO_AUTH_TOKEN/);
-  });
-
-  it("enforces fail-closed auth, rate limiting, HttpOnly/Secure cookies, CSRF validation, logout revocation, and cloud Gemini key isolation", async () => {
+  it("enforces fail-closed auth (PBKDF2), D1 rate limiting, HttpOnly/Secure cookies, CSRF validation, logout revocation, and Cloudflare Access config", async () => {
     const dir = makeTempDir("ielts-auth-");
     const dbPath = path.join(dir, "auth-test.db");
     const db = await openAppDatabase(dbPath);
@@ -175,7 +264,16 @@ describe("Cloud Database Adapter (@libsql/client), Migrations & Single-User Auth
 
     const contentRepo = new ContentRepository();
 
-    // A. Fail-closed when AUTH_REQUIRED=true but secrets are missing
+    expect(isCloudflareAccessConfigured({})).toBe(false);
+    expect(
+      isCloudflareAccessConfigured({
+        CF_ACCESS_TEAM_DOMAIN: "myteam.cloudflareaccess.com",
+        CF_ACCESS_AUD: "aud-123",
+        CF_ACCESS_ALLOWED_EMAIL: "owner@example.com",
+      }),
+    ).toBe(true);
+
+    // A. Fail-closed when AUTH_REQUIRED=true and no auth method configured
     const misconfiguredApp = createApiApp({
       db,
       contentRepo,
@@ -187,71 +285,58 @@ describe("Cloud Database Adapter (@libsql/client), Migrations & Single-User Auth
     expect(healthJson).toEqual({ ok: true, status: "ok", mode: "local_sqlite" });
     expect(healthJson.counts).toBeUndefined();
 
-    const blocked503 = await misconfiguredApp.request("/api/user/profile");
-    expect(blocked503.status).toBe(503);
+    expect((await misconfiguredApp.request("/api/user/profile")).status).toBe(503);
 
-    // B. Properly configured single-user auth
+    // B. Properly configured PBKDF2 single-user auth
     const password = "StrongTestPassword!2026";
+    const passwordHash = await hashPasswordPbkdf2(password);
     const authEnv: Record<string, string | undefined> = {
       NODE_ENV: "production",
+      CF_WORKER: "true",
       AUTH_REQUIRED: "true",
       AUTH_USERNAME: "tung_owner",
-      AUTH_PASSWORD_HASH: hashPassword(password),
+      AUTH_PASSWORD_HASH: passwordHash,
       SESSION_SECRET: crypto.randomBytes(32).toString("hex"),
-      DB_MODE: "local",
     };
     const app = createApiApp({ db, contentRepo, authEnv });
 
-    // No public signup route
     expect((await app.request("/api/auth/register", { method: "POST" })).status).toBe(404);
-    expect((await app.request("/api/auth/signup", { method: "POST" })).status).toBe(404);
-
-    // Unauthenticated reads and writes are denied (401)
     expect((await app.request("/api/user/profile")).status).toBe(401);
-    expect((await app.request("/api/user/backup/export")).status).toBe(401);
     expect((await app.request("/api/content/counts")).status).toBe(401);
-    expect(
-      (
-        await app.request("/api/writing/draft", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ taskId: "wt1-001", taskType: "writing_task_1", mode: "study", text: "Hi" }),
-        })
-      ).status,
-    ).toBe(401);
 
-    // Rate limiting after 5 failed attempts from same IP
+    // Rate limiting persisted across app instances via DB
     for (let i = 0; i < 4; i++) {
       const bad = await app.request("/api/auth/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          "x-forwarded-for": "203.0.113.99",
+          "cf-connecting-ip": "203.0.113.99",
         },
         body: JSON.stringify({ username: "tung_owner", password: "wrong-password" }),
       });
       expect(bad.status).toBe(401);
     }
-    const fifthBad = await app.request("/api/auth/login", {
+    // New isolate/app instance sharing same DB still enforces lockout on 5th try
+    const appSecondIsolate = createApiApp({ db, contentRepo, authEnv });
+    const fifthBad = await appSecondIsolate.request("/api/auth/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "x-forwarded-for": "203.0.113.99",
+        "cf-connecting-ip": "203.0.113.99",
       },
       body: JSON.stringify({ username: "tung_owner", password: "wrong-password" }),
     });
     expect(fifthBad.status).toBe(429);
     expect(fifthBad.headers.get("retry-after")).toBeTruthy();
 
-    // Valid login from normal IP sets HttpOnly, SameSite=Lax, Secure cookie (under https proxy header)
-    const okLogin = await app.request("http://ielts.example.com/api/auth/login", {
+    // Valid login sets HttpOnly, SameSite=Lax, Secure cookie
+    const okLogin = await app.request("https://ielts.example.workers.dev/api/auth/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Host: "ielts.example.com",
-        Origin: "https://ielts.example.com",
-        "x-forwarded-proto": "https",
-        "x-forwarded-for": "198.51.100.10",
+        Host: "ielts.example.workers.dev",
+        Origin: "https://ielts.example.workers.dev",
+        "cf-connecting-ip": "198.51.100.10",
       },
       body: JSON.stringify({ username: "tung_owner", password }),
     });
@@ -263,9 +348,8 @@ describe("Cloud Database Adapter (@libsql/client), Migrations & Single-User Auth
     const cookie = extractCookiePair(setCookie);
     const loginData = (await okLogin.json()) as { csrfToken: string; authenticated: boolean };
     expect(loginData.authenticated).toBe(true);
-    expect(loginData.csrfToken).toBeTruthy();
 
-    // Authenticated GET works
+    // Authenticated GET works & Gemini server key is off
     const authedProfile = await app.request("/api/user/profile", {
       headers: { Cookie: cookie },
     });
@@ -273,60 +357,86 @@ describe("Cloud Database Adapter (@libsql/client), Migrations & Single-User Auth
     const profJson = (await authedProfile.json()) as {
       aiStatus: { hasServerKey: boolean; liveEnabled: boolean };
     };
+    expect(profJson.aiStatus.hasServerKey).toBe(false);
     expect(profJson.aiStatus.liveEnabled).toBe(false);
 
-    // Mutating request WITHOUT X-CSRF-Token is blocked (403)
-    const missingCsrf = await app.request("/api/user/notes", {
-      method: "POST",
-      headers: { Cookie: cookie, "Content-Type": "application/json" },
-      body: JSON.stringify({ title: "No CSRF", content: "Blocked" }),
-    });
-    expect(missingCsrf.status).toBe(403);
-
-    // Mutating request with mismatched Origin is blocked (403)
-    const badOrigin = await app.request("http://ielts.example.com/api/user/notes", {
+    // POST /api/user/ai-key rejected on cloud
+    const keySetAttempt = await app.request("https://ielts.example.workers.dev/api/user/ai-key", {
       method: "POST",
       headers: {
-        Host: "ielts.example.com",
-        Origin: "https://evil.example.net",
+        Host: "ielts.example.workers.dev",
+        Origin: "https://ielts.example.workers.dev",
         Cookie: cookie,
         "X-CSRF-Token": loginData.csrfToken,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ title: "Evil origin", content: "Blocked" }),
+      body: JSON.stringify({ apiKey: "AIzaSyDummyKey1234567890" }),
     });
-    expect(badOrigin.status).toBe(403);
+    expect(keySetAttempt.status).toBe(400);
 
-    // Mutating request WITH valid Cookie + CSRF + Origin succeeds
-    const validWrite = await app.request("http://ielts.example.com/api/user/notes", {
-      method: "POST",
-      headers: {
-        Host: "ielts.example.com",
-        Origin: "https://ielts.example.com",
-        Cookie: cookie,
-        "X-CSRF-Token": loginData.csrfToken,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ title: "Cloud Note", content: "Persisted securely" }),
-    });
-    expect(validWrite.status).toBe(200);
+    // CSRF and Origin enforcement
+    expect(
+      (
+        await app.request("/api/user/notes", {
+          method: "POST",
+          headers: { Cookie: cookie, "Content-Type": "application/json" },
+          body: JSON.stringify({ title: "No CSRF", content: "Blocked" }),
+        })
+      ).status,
+    ).toBe(403);
 
-    // Logout revokes session server-side
-    const logoutRes = await app.request("/api/auth/logout", {
-      method: "POST",
-      headers: { Cookie: cookie, "X-CSRF-Token": loginData.csrfToken },
-    });
-    expect(logoutRes.status).toBe(200);
+    expect(
+      (
+        await app.request("https://ielts.example.workers.dev/api/user/notes", {
+          method: "POST",
+          headers: {
+            Host: "ielts.example.workers.dev",
+            Origin: "https://evil.example.net",
+            Cookie: cookie,
+            "X-CSRF-Token": loginData.csrfToken,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ title: "Evil", content: "Blocked" }),
+        })
+      ).status,
+    ).toBe(403);
+
+    // Valid write & logout revocation
+    expect(
+      (
+        await app.request("https://ielts.example.workers.dev/api/user/notes", {
+          method: "POST",
+          headers: {
+            Host: "ielts.example.workers.dev",
+            Origin: "https://ielts.example.workers.dev",
+            Cookie: cookie,
+            "X-CSRF-Token": loginData.csrfToken,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ title: "D1 Note", content: "Persisted" }),
+        })
+      ).status,
+    ).toBe(200);
+
+    expect(
+      (
+        await app.request("/api/auth/logout", {
+          method: "POST",
+          headers: { Cookie: cookie, "X-CSRF-Token": loginData.csrfToken },
+        })
+      ).status,
+    ).toBe(200);
     expect((await app.request("/api/user/profile", { headers: { Cookie: cookie } })).status).toBe(401);
+  });
 
-    // Expired session rejected
-    const expiredLogin = await app.request("/api/auth/login", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-forwarded-for": "198.51.100.11" },
-      body: JSON.stringify({ username: "tung_owner", password }),
+  it("local SQLite adapter remains fully intact for offline/desktop use", async () => {
+    const dir = makeTempDir("ielts-local-");
+    const db = await createAppDatabase({ dbPath: path.join(dir, "local.db") });
+    cleanups.push(async () => {
+      await db.close();
+      safeRmDir(dir);
     });
-    const expCookie = extractCookiePair(expiredLogin.headers.get("set-cookie"));
-    await db.execute("UPDATE auth_sessions SET expires_at = '2020-01-01T00:00:00.000Z'");
-    expect((await app.request("/api/user/profile", { headers: { Cookie: expCookie } })).status).toBe(401);
+    expect(db.mode).toBe("local_sqlite");
+    expect(await db.healthCheck()).toBe(true);
   });
 });

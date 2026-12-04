@@ -2,26 +2,12 @@ import { createRequire } from "node:module";
 import type { DatabaseSync as NodeDatabaseSync, SQLInputValue } from "node:sqlite";
 import fs from "node:fs";
 import path from "node:path";
-import { createClient, type Client, type InValue, type ResultSet, type Transaction } from "@libsql/client";
+import type { DbAdapter, DbExecutor, DbMode, DbStatement, SqlParam } from "./types.js";
+
+export type { DbAdapter, DbExecutor, DbMode, DbStatement, SqlParam } from "./types.js";
 
 const require = createRequire(import.meta.url);
 const { DatabaseSync } = require("node:sqlite") as typeof import("node:sqlite");
-
-export type SqlParam = string | number | null;
-export type DbMode = "local_sqlite" | "turso_cloud";
-
-export interface DbExecutor {
-  queryAll<T = Record<string, unknown>>(sql: string, params?: SqlParam[]): Promise<T[]>;
-  queryOne<T = Record<string, unknown>>(sql: string, params?: SqlParam[]): Promise<T | undefined>;
-  execute(sql: string, params?: SqlParam[]): Promise<{ rowsAffected: number }>;
-}
-
-export interface DbAdapter extends DbExecutor {
-  readonly mode: DbMode;
-  transaction<T>(fn: (tx: DbExecutor) => Promise<T>): Promise<T>;
-  healthCheck(): Promise<boolean>;
-  close(): Promise<void>;
-}
 
 function normalizeRow(row: Record<string, unknown>): Record<string, unknown> {
   const out: Record<string, unknown> = {};
@@ -29,14 +15,6 @@ function normalizeRow(row: Record<string, unknown>): Record<string, unknown> {
     out[k] = typeof v === "bigint" ? Number(v) : v;
   }
   return out;
-}
-
-function normalizeResultRows<T>(res: ResultSet): T[] {
-  return res.rows.map((row) => normalizeRow(row as unknown as Record<string, unknown>) as T);
-}
-
-function toLibsqlArgs(params: SqlParam[]): InValue[] {
-  return params.map((p) => (p === undefined ? null : p));
 }
 
 function toNodeSqliteArgs(params: SqlParam[]): SQLInputValue[] {
@@ -99,6 +77,15 @@ export class LocalSqliteAdapter implements DbAdapter {
     }
   }
 
+  async batchExecute(statements: DbStatement[]): Promise<void> {
+    if (statements.length === 0) return;
+    await this.transaction(async (tx) => {
+      for (const s of statements) {
+        await tx.execute(s.sql, s.params ?? []);
+      }
+    });
+  }
+
   async healthCheck(): Promise<boolean> {
     const row = await this.queryOne<{ ok: number }>("SELECT 1 AS ok");
     return Number(row?.ok ?? 0) === 1;
@@ -109,143 +96,16 @@ export class LocalSqliteAdapter implements DbAdapter {
   }
 }
 
-class LibsqlTxExecutor implements DbExecutor {
-  constructor(private tx: Transaction) {}
-
-  async queryAll<T = Record<string, unknown>>(sql: string, params: SqlParam[] = []): Promise<T[]> {
-    const res = await this.tx.execute({ sql, args: toLibsqlArgs(params) });
-    return normalizeResultRows<T>(res);
-  }
-
-  async queryOne<T = Record<string, unknown>>(sql: string, params: SqlParam[] = []): Promise<T | undefined> {
-    const res = await this.tx.execute({ sql, args: toLibsqlArgs(params) });
-    const row = res.rows[0];
-    return row ? (normalizeRow(row as unknown as Record<string, unknown>) as T) : undefined;
-  }
-
-  async execute(sql: string, params: SqlParam[] = []): Promise<{ rowsAffected: number }> {
-    const res = await this.tx.execute({ sql, args: toLibsqlArgs(params) });
-    return { rowsAffected: Number(res.rowsAffected ?? 0) };
-  }
-}
-
-export class TursoCloudAdapter implements DbAdapter {
-  readonly mode: DbMode = "turso_cloud";
-  private client: Client;
-
-  constructor(opts: { url: string; authToken?: string }) {
-    this.client = createClient({
-      url: opts.url,
-      authToken: opts.authToken,
-    });
-  }
-
-  async queryAll<T = Record<string, unknown>>(sql: string, params: SqlParam[] = []): Promise<T[]> {
-    const res = await this.client.execute({ sql, args: toLibsqlArgs(params) });
-    return normalizeResultRows<T>(res);
-  }
-
-  async queryOne<T = Record<string, unknown>>(sql: string, params: SqlParam[] = []): Promise<T | undefined> {
-    const res = await this.client.execute({ sql, args: toLibsqlArgs(params) });
-    const row = res.rows[0];
-    return row ? (normalizeRow(row as unknown as Record<string, unknown>) as T) : undefined;
-  }
-
-  async execute(sql: string, params: SqlParam[] = []): Promise<{ rowsAffected: number }> {
-    const res = await this.client.execute({ sql, args: toLibsqlArgs(params) });
-    return { rowsAffected: Number(res.rowsAffected ?? 0) };
-  }
-
-  async transaction<T>(fn: (tx: DbExecutor) => Promise<T>): Promise<T> {
-    const tx = await this.client.transaction("write");
-    try {
-      await tx.execute("PRAGMA foreign_keys = ON;");
-      const result = await fn(new LibsqlTxExecutor(tx));
-      await tx.commit();
-      return result;
-    } catch (err) {
-      try {
-        await tx.rollback();
-      } catch {
-        // ignore rollback error if transaction already closed
-      }
-      throw err;
-    } finally {
-      tx.close();
-    }
-  }
-
-  async healthCheck(): Promise<boolean> {
-    const row = await this.queryOne<{ ok: number }>("SELECT 1 AS ok");
-    return Number(row?.ok ?? 0) === 1;
-  }
-
-  async close(): Promise<void> {
-    this.client.close();
-  }
-}
-
-export function resolveDbMode(
-  opts?: { dbPath?: string; mode?: "local" | "turso" },
-  env: Record<string, string | undefined> = process.env,
-): "local" | "turso" {
-  if (opts?.mode) return opts.mode;
-  if (env.DB_MODE === "turso") return "turso";
-  if (env.DB_MODE === "local") return "local";
-  if (env.RENDER === "true") return "turso";
-  if (env.NODE_ENV === "production" && !opts?.dbPath) return "turso";
-  return "local";
-}
-
 export async function createAppDatabase(opts?: {
   dbPath?: string;
-  mode?: "local" | "turso";
-  tursoUrl?: string;
-  tursoAuthToken?: string;
   env?: Record<string, string | undefined>;
 }): Promise<DbAdapter> {
   const env = opts?.env ?? process.env;
-  const targetMode = resolveDbMode(opts, env);
-
-  if (targetMode === "turso") {
-    const url = (opts?.tursoUrl ?? env.TURSO_DATABASE_URL ?? "").trim();
-    const authToken = (opts?.tursoAuthToken ?? env.TURSO_AUTH_TOKEN ?? "").trim() || undefined;
-
-    if (!url) {
-      throw new Error(
-        "Cloud database TURSO_DATABASE_URL chưa được cấu hình. Không fallback sang SQLite tạm thời.",
-      );
-    }
-
-    const isRemoteUrl = url.startsWith("libsql://") || url.startsWith("https://") || url.startsWith("http://");
-    if (isRemoteUrl && !authToken) {
-      throw new Error(
-        "Cloud database TURSO_AUTH_TOKEN chưa được cấu hình cho Turso remote URL. Không fallback sang SQLite tạm thời.",
-      );
-    }
-
-    const adapter = new TursoCloudAdapter({ url, authToken });
-    try {
-      const ok = await adapter.healthCheck();
-      if (!ok) {
-        throw new Error("Kiểm tra kết nối Turso thất bại.");
-      }
-      await adapter.execute("PRAGMA foreign_keys = ON;");
-    } catch (err) {
-      await adapter.close().catch(() => undefined);
-      throw new Error(
-        `Không thể kết nối cloud database Turso: ${err instanceof Error ? err.message : String(err)}`,
-      );
-    }
-    return adapter;
-  }
-
   return new LocalSqliteAdapter(opts?.dbPath ?? env.IELTS_DB_PATH);
 }
 
 /**
- * Ephemeral in-memory FTS5 SQLite index for immutable curriculum search.
- * Rebuilt from content JSON files on startup so zero seed writes go to cloud user DB.
+ * Ephemeral in-memory FTS5 SQLite index for immutable curriculum search in local Node mode.
  */
 export function createEphemeralContentFtsDb(): NodeDatabaseSync {
   const ftsDb = new DatabaseSync(":memory:");

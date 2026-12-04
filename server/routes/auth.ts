@@ -9,6 +9,8 @@ import {
 const SESSION_MAX_AGE_SECONDS = 14 * 24 * 60 * 60;
 
 export function getClientIp(c: Context): string {
+  const cfIp = c.req.header("cf-connecting-ip")?.trim();
+  if (cfIp) return cfIp;
   const fwd = c.req.header("x-forwarded-for");
   if (fwd) {
     const first = fwd.split(",")[0]?.trim();
@@ -22,7 +24,7 @@ export function isSecureRequest(c: Context, env: Record<string, string | undefin
   const proto = c.req.header("x-forwarded-proto")?.toLowerCase();
   if (proto === "https") return true;
   if (c.req.url.startsWith("https://")) return true;
-  return env.RENDER === "true" || env.NODE_ENV === "production";
+  return env.CF_WORKER === "true" || env.NODE_ENV === "production";
 }
 
 export function isSameOriginRequest(c: Context): boolean {
@@ -94,8 +96,10 @@ export function createAuthRoutes(
       });
     }
 
-    const rawToken = parseCookieValue(c.req.header("cookie"), SESSION_COOKIE_NAME);
-    const session = await authService.validateSession(rawToken);
+    const session = await authService.validateRequest({
+      cookieHeader: c.req.header("cookie"),
+      cfAccessJwt: c.req.header("cf-access-jwt-assertion"),
+    });
     if (!session) {
       return c.json({
         authRequired: true,

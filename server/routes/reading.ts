@@ -1,18 +1,18 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
-import type { ContentRepository } from "../db/contentRepository.js";
+import type { DbAdapter } from "../db/types.js";
+import type { ContentStore } from "../db/contentStore.js";
 import { UserRepository } from "../db/userRepository.js";
 import { convertAcademicReadingRawToBand } from "../../shared/domain/ieltsScoring.js";
 import { countIeltsWords, normalizeAnswer } from "../../shared/utils/text.js";
 import type { ReadingFullTest, ReadingPassage } from "../../shared/schemas/content.js";
 
-export function createReadingRoutes(contentRepo: ContentRepository, db: DbAdapter) {
+export function createReadingRoutes(contentRepo: ContentStore, db: DbAdapter) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
   app.get("/unseen", async (c) => {
-    const pack = contentRepo.getUnseenReadiness();
+    const pack = await contentRepo.getUnseenReadiness();
     if (!pack) {
       return c.json({ error: "Chưa có bộ đánh giá Reading độc lập." }, 404);
     }
@@ -53,7 +53,7 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: DbAdapte
   });
 
   app.post("/unseen/submit", async (c) => {
-    const pack = contentRepo.getUnseenReadiness();
+    const pack = await contentRepo.getUnseenReadiness();
     if (!pack) {
       return c.json({ error: "Chưa có bộ đánh giá Reading độc lập." }, 404);
     }
@@ -231,13 +231,15 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: DbAdapte
 
     let passages: ReadingPassage[] = [];
     if (body.kind === "full_test") {
-      const test = contentRepo.getById("reading_test", body.targetId) as ReadingFullTest | null;
+      const test = (await contentRepo.getById("reading_test", body.targetId)) as ReadingFullTest | null;
       if (!test) return c.json({ error: "Không tìm thấy đề thi thử Reading." }, 404);
-      passages = test.passageIds
-        .map((pid) => contentRepo.getById("reading", pid) as ReadingPassage | null)
-        .filter((p): p is ReadingPassage => p !== null);
+      passages = (
+        await Promise.all(
+          test.passageIds.map((pid) => contentRepo.getById("reading", pid) as Promise<ReadingPassage | null>),
+        )
+      ).filter((p): p is ReadingPassage => p !== null);
     } else {
-      const passage = contentRepo.getById("reading", body.targetId) as ReadingPassage | null;
+      const passage = (await contentRepo.getById("reading", body.targetId)) as ReadingPassage | null;
       if (!passage) return c.json({ error: "Không tìm thấy bài đọc." }, 404);
       passages = [passage];
     }

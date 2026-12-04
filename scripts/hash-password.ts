@@ -1,6 +1,6 @@
 import crypto from "node:crypto";
 import readline from "node:readline";
-import { hashPassword } from "../server/auth/authService.js";
+import { hashPasswordPbkdf2 } from "../server/auth/authService.js";
 
 function readHiddenOrPipedPassword(): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -24,12 +24,7 @@ function readHiddenOrPipedPassword(): Promise<string> {
     });
 
     process.stdout.write("Nhap mat khau ca nhan (toi thieu 12 ky tu): ");
-    const mutableStdout = process.stdout as unknown as {
-      _origWrite?: typeof process.stdout.write;
-    };
     const origWrite = process.stdout.write.bind(process.stdout);
-    mutableStdout._origWrite = origWrite;
-
     (process.stdout as unknown as { write: (chunk: unknown) => boolean }).write = () => true;
 
     rl.question("", (answer) => {
@@ -47,9 +42,9 @@ async function main() {
     console.error("Loi: Mat khau phai dai it nhat 12 ky tu.");
     process.exit(1);
   }
-  const passwordHash = hashPassword(password);
+  const passwordHash = await hashPasswordPbkdf2(password);
   const sessionSecret = crypto.randomBytes(32).toString("hex");
-  console.log("Copy 2 dong duoi day vao Render Environment Variables (khong luu vao Git):");
+  console.log("Luu 2 gia tri duoi day vao Cloudflare Workers Secrets (khong luu vao Git):");
   console.log(`AUTH_PASSWORD_HASH=${passwordHash}`);
   console.log(`SESSION_SECRET=${sessionSecret}`);
 }

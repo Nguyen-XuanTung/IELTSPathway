@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ielts-pathway",
+  "main": "server/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ielts-pathway-db",
+      "database_id": "07868a2b-4da5-4871-84c0-c4e4e4df823e"
+    }
+  ],
+  "vars": {
+    "NODE_ENV": "production",
+    "AUTH_REQUIRED": "true"
+  }
+}

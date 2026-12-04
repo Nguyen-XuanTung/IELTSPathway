@@ -1,8 +1,8 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
 import { z } from "zod";
-import type { DbAdapter } from "../db/adapter.js";
-import { exportUserBackup, importUserBackup } from "../db/sqlite.js";
+import type { DbAdapter } from "../db/types.js";
+import { exportUserBackup, importUserBackup } from "../db/backup.js";
 import { UserRepository } from "../db/userRepository.js";
 import { AppSyncStatusAdapter } from "../db/syncAdapter.js";
 import {
@@ -35,14 +35,17 @@ const ExamPreferencesSchema = z.object({
     .default({ practice: 70, fix: 20, theory: 10 }),
 });
 
-export function createUserRoutes(db: DbAdapter) {
+export function createUserRoutes(
+  db: DbAdapter,
+  env: Record<string, string | undefined> = process.env,
+) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
   const syncAdapter = new AppSyncStatusAdapter();
 
   app.get("/profile", async (c) => {
     const profile = await userRepo.getProfile();
-    const hasGeminiKey = Boolean(readServerGeminiApiKey());
+    const hasGeminiKey = Boolean(readServerGeminiApiKey(env));
     const monthPrefix = new Date().toISOString().slice(0, 7);
     const usage = await db.queryOne<{ calls: number; costUsd: number }>(
       "SELECT COUNT(*) AS calls, COALESCE(SUM(estimated_cost_usd), 0) AS costUsd FROM ai_usage_log WHERE created_at LIKE ?",
@@ -54,7 +57,7 @@ export function createUserRoutes(db: DbAdapter) {
       aiStatus: {
         hasServerKey: hasGeminiKey,
         liveEnabled: profile.aiLiveEnabled,
-        cloudManaged: isCloudRuntime(),
+        cloudManaged: isCloudRuntime(env),
         monthlyCalls: Number(usage?.calls ?? 0),
         monthlyCostUsd: Number(usage?.costUsd ?? 0),
         monthlyBudgetUsd: profile.aiBudgetMonthlyUsd,
@@ -74,25 +77,25 @@ export function createUserRoutes(db: DbAdapter) {
   });
 
   app.post("/ai-key", async (c) => {
-    if (isCloudRuntime()) {
+    if (isCloudRuntime(env)) {
       return c.json(
         {
           error:
-            "Trên môi trường cloud, không lưu API key vào ổ đĩa tạm. Hãy đặt GEMINI_API_KEY trong phần Environment Secrets của Render nếu muốn dùng sau này.",
+            "Trên môi trường cloud, không lưu API key vào hệ thống. Hãy đặt GEMINI_API_KEY trong Cloudflare Workers Secrets nếu muốn dùng sau này.",
         },
         400,
       );
     }
     const body = (await c.req.json()) as { apiKey?: string | null };
     if (body.apiKey === null || body.apiKey === "") {
-      writeServerGeminiApiKey(null);
+      writeServerGeminiApiKey(null, env);
       await userRepo.updateProfile({ aiLiveEnabled: false });
       return c.json({ hasServerKey: false, liveEnabled: false });
     }
     if (typeof body.apiKey !== "string" || body.apiKey.trim().length < 15) {
       return c.json({ error: "API key không hợp lệ." }, 400);
     }
-    writeServerGeminiApiKey(body.apiKey.trim());
+    writeServerGeminiApiKey(body.apiKey.trim(), env);
     return c.json({ hasServerKey: true });
   });
 

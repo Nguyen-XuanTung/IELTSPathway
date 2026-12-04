@@ -26,23 +26,42 @@ async function main() {
     }
   };
 
-  // 1 & 20. Health check + cold start verification
+  // 1. Health check
   const t0 = Date.now();
   const healthRes = await fetch(`${baseUrl}/api/health`);
   const healthJson = (await healthRes.json()) as Record<string, unknown>;
   record(
-    "Health & Cold Start",
-    healthRes.status === 200 && healthJson.ok === true && healthJson.counts === undefined,
+    "Health Check",
+    healthRes.status === 200 &&
+      healthJson.ok === true &&
+      healthJson.mode === "cloudflare_d1" &&
+      healthJson.counts === undefined,
     `HTTP ${healthRes.status} in ${Date.now() - t0}ms (mode=${String(healthJson.mode)})`,
   );
 
-  // 1. Unauthenticated access blocked
+  // 2. Unauthenticated access blocked
   const unauthProfile = await fetch(`${baseUrl}/api/user/profile`);
   const unauthBackup = await fetch(`${baseUrl}/api/user/backup/export`);
+  const unauthContent = await fetch(`${baseUrl}/api/content/counts`);
   record(
     "Unauthenticated Access Blocked",
-    unauthProfile.status === 401 && unauthBackup.status === 401,
-    `profile=${unauthProfile.status}, backup=${unauthBackup.status}`,
+    unauthProfile.status === 401 && unauthBackup.status === 401 && unauthContent.status === 401,
+    `profile=${unauthProfile.status}, backup=${unauthBackup.status}, content=${unauthContent.status}`,
+  );
+
+  // 3. PWA manifest check
+  const manifestRes = await fetch(`${baseUrl}/manifest.webmanifest`);
+  const manifestJson = (await manifestRes.json()) as {
+    display?: unknown;
+    icons?: unknown;
+  };
+  record(
+    "PWA Manifest",
+    manifestRes.status === 200 &&
+      manifestJson.display === "standalone" &&
+      Array.isArray(manifestJson.icons) &&
+      manifestJson.icons.length >= 2,
+    `HTTP ${manifestRes.status}, display=${String(manifestJson.display)}`,
   );
 
   const browser = await chromium.launch({ headless: true });
@@ -51,20 +70,20 @@ async function main() {
     const ctx1 = await browser.newContext({ viewport: { width: 1440, height: 900 } });
     const page1 = await ctx1.newPage();
 
-    // 2. Sub-route direct load without login shows login gate cleanly
+    // 4. Sub-route direct load without login shows login gate cleanly
     await page1.goto(`${baseUrl}/reading`, { waitUntil: "networkidle" });
     await page1.locator("#auth-username").waitFor({ state: "visible", timeout: 15000 });
     await page1.screenshot({ path: path.join(screenshotDir, "prod-login-desktop.png") });
     record("Direct Sub-route Protected", true, "Sub-route /reading shows login screen before auth");
 
-    // 3. Invalid login blocked
+    // 5. Invalid login blocked
     await page1.locator("#auth-username").fill(username);
     await page1.locator("#auth-password").fill("wrong-pass-check-123");
     await page1.getByRole("button", { name: "Đăng nhập" }).click();
     await page1.getByText(/không đúng|thất bại/i).waitFor({ state: "visible", timeout: 10000 });
     record("Invalid Login Blocked", true, "Rejected invalid credentials cleanly");
 
-    // 4. Valid login lands directly on requested route & preserves session across refresh
+    // 6. Valid login lands directly on requested route & preserves session across refresh
     await page1.locator("#auth-password").fill(password);
     await page1.getByRole("button", { name: "Đăng nhập" }).click();
     await page1.getByRole("heading", { name: /Reading Academy/i }).waitFor({ state: "visible", timeout: 15000 });
@@ -72,14 +91,34 @@ async function main() {
     await page1.getByRole("heading", { name: /Reading Academy/i }).waitFor({ state: "visible", timeout: 15000 });
     record("Valid Login & Refresh", true, "Logged in and refreshed /reading without losing session");
 
-    // Take backup before running isolated test writes? Keep real test idempotent
+    // 7. Heavy API routes & FTS5 search under Workers Free CPU limits
+    const heavyPaths = [
+      "/api/content/counts",
+      "/api/content/search?q=environment",
+      "/api/content/vocabulary?page=1&limit=20",
+      "/api/content/exercises?page=1&limit=20",
+      "/api/learning/practice-catalog",
+      "/api/learning/daily-session",
+      "/api/vocabulary/due",
+    ];
+    for (const p of heavyPaths) {
+      const apiRes = await page1.evaluate(async (urlPath) => {
+        const r = await fetch(urlPath);
+        return { status: r.status, bodyLen: (await r.text()).length };
+      }, p);
+      if (apiRes.status !== 200 || apiRes.bodyLen < 5) {
+        throw new Error(`Route ${p} returned HTTP ${apiRes.status}`);
+      }
+    }
+    record("Workers CPU & D1 FTS5 Routes", true, `All ${heavyPaths.length} heavy routes & FTS5 search returned HTTP 200`);
+
+    // 8. Dashboard & Settings check
     await page1.goto(`${baseUrl}/`, { waitUntil: "networkidle" });
-    await page1.getByRole("heading", { name: /Kế hoạch học tập hôm nay/i }).waitFor({ state: "visible" });
+    await page1.getByRole("heading", { name: /Hôm nay luyện gì/i }).waitFor({ state: "visible" });
     await page1.screenshot({ path: path.join(screenshotDir, "prod-dashboard-desktop.png") });
 
-    // 5. Settings no Gemini key + Export Backup
     await page1.goto(`${baseUrl}/settings`, { waitUntil: "networkidle" });
-    const cloudNotice = await page1.getByText(/Turso Cloud Database/i).isVisible();
+    const cloudNotice = await page1.getByText(/Cloudflare D1 Cloud Database/i).isVisible();
     const keyMissing = await page1.getByText(/Chưa cấu hình/i).isVisible();
     const dlPromise = page1.waitForEvent("download");
     await page1.getByRole("button", { name: /Xuất bản sao lưu JSON/i }).click();
@@ -92,7 +131,7 @@ async function main() {
       `cloudNotice=${cloudNotice}, keyMissing=${keyMissing}, backup=${dl.suggestedFilename()}`,
     );
 
-    // 6. Writing draft save + refresh recovery using a dedicated verification marker in notes
+    // 9. Cross-device persistence check (Desktop -> Mobile 390x844)
     await page1.goto(`${baseUrl}/notes`, { waitUntil: "networkidle" });
     const marker = `prod-sync-verify-${Date.now()}`;
     await page1.getByPlaceholder("Tiêu đề ghi chú...").fill("Prod Sync Check");
@@ -100,7 +139,6 @@ async function main() {
     await page1.getByRole("button", { name: "Lưu ghi chú" }).click();
     await page1.getByText(marker).waitFor({ state: "visible", timeout: 10000 });
 
-    // 7. Second device sync (Mobile 390x844 context, fresh cookies!)
     const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });
     const page2 = await ctx2.newPage();
     await page2.goto(`${baseUrl}/notes`, { waitUntil: "networkidle" });
@@ -111,17 +149,17 @@ async function main() {
     await page2.screenshot({ path: path.join(screenshotDir, "prod-mobile-notes.png") });
     record("Second Device Cloud Sync", true, "Data written on Desktop immediately visible on Mobile device after login");
 
-    // Mobile Reading + Writing check + screenshot
+    // 10. Mobile Reading layout check
     await page2.goto(`${baseUrl}/reading/workspace/rd-001`, { waitUntil: "networkidle" });
     await page2.getByRole("button", { name: /^Bài đọc$/i }).waitFor({ state: "visible" });
     await page2.screenshot({ path: path.join(screenshotDir, "prod-reading-mobile.png") });
-
     const mobileOverflow = Boolean(
       await page2.evaluate("document.documentElement.scrollWidth > window.innerWidth + 2"),
     );
     record("Mobile Reading & Layout", !mobileOverflow, `overflow=${mobileOverflow}`);
 
-    // Clean up test note on page2 and test Logout
+    // 11. Cleanup test note & logout
+    await page2.goto(`${baseUrl}/notes`, { waitUntil: "networkidle" });
     const markerCard = page2.locator("div", { hasText: marker }).first();
     const deleteBtn = markerCard.getByRole("button", { name: "Xóa" }).first();
     if (await deleteBtn.isVisible().catch(() => false)) {

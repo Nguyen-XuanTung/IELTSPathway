@@ -460,7 +460,7 @@ export function SettingsPage() {
         {syncStatus && (
           <AlertBanner tone={syncStatus.persistentCloud ? "ok" : "info"}>
             {syncStatus.persistentCloud
-              ? "Đang chạy trên Turso Cloud Database. Hồ sơ, bài viết, FSRS, sổ lỗi sai, điểm Reading và transcript Speaking được đồng bộ giữa điện thoại, máy tính bảng và máy tính. Bản thu âm micro lưu cục bộ trong IndexedDB của từng trình duyệt."
+              ? "Đang chạy trên Cloudflare D1 Cloud Database. Hồ sơ, bài viết, FSRS, sổ lỗi sai, điểm Reading và transcript Speaking được đồng bộ giữa điện thoại, máy tính bảng và máy tính. Bản thu âm micro lưu cục bộ trong IndexedDB của từng trình duyệt."
               : "Đang chạy ở chế độ SQLite Local trên máy tính. Bạn có thể xuất tệp sao lưu JSON rồi nhập sang bản cloud để chuyển toàn bộ tiến độ."}
           </AlertBanner>
         )}

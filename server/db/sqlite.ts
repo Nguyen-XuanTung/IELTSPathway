@@ -1,15 +1,16 @@
-import { BackupBundleSchema, type BackupBundle } from "../../shared/schemas/user.js";
-import { createAppDatabase, type DbAdapter, type SqlParam } from "./adapter.js";
+import { createAppDatabase } from "./adapter.js";
+import type { DbAdapter } from "./types.js";
+export { exportUserBackup, importUserBackup } from "./backup.js";
 
 export type AppDatabase = DbAdapter;
 
-interface MigrationSpec {
+export interface MigrationSpec {
   version: number;
   name: string;
   statements: string[];
 }
 
-const MIGRATIONS: MigrationSpec[] = [
+export const MIGRATIONS: MigrationSpec[] = [
   {
     version: 1,
     name: "001_core_user_tables",
@@ -260,6 +261,17 @@ const MIGRATIONS: MigrationSpec[] = [
       `CREATE INDEX IF NOT EXISTS idx_auth_sessions_expires ON auth_sessions(expires_at)`,
     ],
   },
+  {
+    version: 3,
+    name: "003_auth_rate_limits",
+    statements: [
+      `CREATE TABLE IF NOT EXISTS auth_rate_limits (
+        ip TEXT PRIMARY KEY,
+        failures_json TEXT NOT NULL DEFAULT '[]',
+        updated_at TEXT NOT NULL
+      )`,
+    ],
+  },
 ];
 
 export async function openAppDatabase(dbPath?: string): Promise<DbAdapter> {
@@ -305,78 +317,4 @@ export async function runMigrations(db: DbAdapter): Promise<{ appliedVersions: n
   );
 
   return { appliedVersions };
-}
-
-const BACKUP_TABLES = [
-  "learner_profile",
-  "diagnostic_attempts",
-  "study_plans",
-  "daily_logs",
-  "lesson_progress",
-  "writing_drafts",
-  "writing_revisions",
-  "writing_reviews",
-  "reading_attempts",
-  "speaking_attempts",
-  "fsrs_cards",
-  "error_notebook",
-  "mock_attempts",
-  "listening_scores",
-  "bookmarks",
-  "personal_notes",
-  "speaking_stories",
-  "smart_review_items",
-  "sentence_lab_attempts",
-  "vocab_memory_dimensions",
-] as const;
-
-export async function exportUserBackup(db: DbAdapter): Promise<BackupBundle> {
-  const tables = {} as BackupBundle["tables"];
-  for (const table of BACKUP_TABLES) {
-    tables[table] = await db.queryAll<Record<string, unknown>>(`SELECT * FROM ${table}`);
-  }
-  return {
-    schemaVersion: 2,
-    exportedAt: new Date().toISOString(),
-    tables,
-  };
-}
-
-const SAFE_COLUMN_NAME = /^[a-z][a-z0-9_]*$/;
-
-export async function importUserBackup(
-  db: DbAdapter,
-  rawBundle: unknown,
-): Promise<{ restoredRows: number }> {
-  const bundle = BackupBundleSchema.parse(rawBundle);
-  let restoredRows = 0;
-
-  await db.transaction(async (tx) => {
-    for (const table of BACKUP_TABLES) {
-      await tx.execute(`DELETE FROM ${table}`);
-      const rows = bundle.tables[table];
-      for (const row of rows) {
-        const cols = Object.keys(row);
-        if (cols.length === 0) continue;
-        for (const col of cols) {
-          if (!SAFE_COLUMN_NAME.test(col)) {
-            throw new Error(`Tên cột không hợp lệ trong bản sao lưu: ${col}`);
-          }
-        }
-        const placeholders = cols.map(() => "?").join(", ");
-        const sql = `INSERT INTO ${table} (${cols.join(", ")}) VALUES (${placeholders})`;
-        const values: SqlParam[] = cols.map((c) => {
-          const v = row[c];
-          if (v === undefined || v === null) return null;
-          if (typeof v === "boolean") return v ? 1 : 0;
-          if (typeof v === "object") return JSON.stringify(v);
-          return v as string | number;
-        });
-        await tx.execute(sql, values);
-        restoredRows++;
-      }
-    }
-  });
-
-  return { restoredRows };
 }

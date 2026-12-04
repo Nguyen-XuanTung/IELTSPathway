@@ -1,6 +1,6 @@
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
-import type { ContentRepository } from "../db/contentRepository.js";
+import type { DbAdapter } from "../db/types.js";
+import type { ContentStore } from "../db/contentStore.js";
 import { UserRepository } from "../db/userRepository.js";
 import {
   computeBacklogThrottle,
@@ -10,7 +10,7 @@ import {
   type VocabMemoryDimension,
 } from "../../shared/domain/fsrs.js";
 
-export function createVocabularyRoutes(contentRepo: ContentRepository, db: DbAdapter) {
+export function createVocabularyRoutes(contentRepo: ContentStore, db: DbAdapter) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
@@ -25,8 +25,11 @@ export function createVocabularyRoutes(contentRepo: ContentRepository, db: DbAda
       userRepo.getAllVocabDimensionsMap(),
     ]);
 
-    const vocabList = contentRepo.getBank().vocabulary;
-    const vocabMap = new Map(vocabList.map((v) => [v.id, v]));
+    const dueVocabList = await contentRepo.getByIds(
+      "vocabulary",
+      dueCards.map((card) => card.vocabId),
+    );
+    const vocabMap = new Map(dueVocabList.map((v) => [v.id, v]));
 
     const throttle = computeBacklogThrottle({
       dueVocabCount: fsrsStats.due,
@@ -49,8 +52,11 @@ export function createVocabularyRoutes(contentRepo: ContentRepository, db: DbAda
         "SELECT DISTINCT vocab_id FROM fsrs_cards",
       );
       const studiedIds = new Set(studiedRows.map((r) => r.vocab_id));
+      const candidatePool = await contentRepo.getFirstItems("vocabulary", {
+        limit: Math.min(250, studiedIds.size + throttle.maxNewVocab + 20),
+      });
       let addedNew = 0;
-      for (const v of vocabList) {
+      for (const v of candidatePool) {
         if (enriched.length >= 15 || addedNew >= throttle.maxNewVocab) break;
         if (!studiedIds.has(v.id)) {
           const card = await userRepo.getOrCreateFsrsCard(v.id, mode ?? "passive");
@@ -99,7 +105,7 @@ export function createVocabularyRoutes(contentRepo: ContentRepository, db: DbAda
     }
 
     if (body.rating === 1) {
-      const entry = contentRepo.getById("vocabulary", body.vocabId) as
+      const entry = (await contentRepo.getById("vocabulary", body.vocabId)) as
         | { word: string; viMeaning: string; collocations: string[]; commonErrorVi: string }
         | null;
       if (entry) {

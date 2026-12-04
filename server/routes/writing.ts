@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DbAdapter } from "../db/adapter.js";
-import type { ContentRepository } from "../db/contentRepository.js";
+import type { DbAdapter } from "../db/types.js";
+import type { ContentStore } from "../db/contentStore.js";
 import { UserRepository } from "../db/userRepository.js";
 import { TutorService } from "../ai/tutorService.js";
 import { buildManualGeminiUltraWritingPrompt } from "../ai/promptBuilder.js";
@@ -10,7 +10,7 @@ import { countIeltsWords } from "../../shared/utils/text.js";
 import type { WritingTask1Item, WritingTask2Item } from "../../shared/schemas/content.js";
 
 export function createWritingRoutes(
-  contentRepo: ContentRepository,
+  contentRepo: ContentStore,
   db: DbAdapter,
   tutorService: TutorService,
 ) {
@@ -118,13 +118,13 @@ export function createWritingRoutes(
     let promptEn = "";
     let visualDataJson: string | undefined;
     if (body.taskType === "writing_task_1") {
-      const item = contentRepo.getById("writing_task_1", body.taskId) as WritingTask1Item | null;
+      const item = (await contentRepo.getById("writing_task_1", body.taskId)) as WritingTask1Item | null;
       if (item) {
         promptEn = item.promptEn;
         visualDataJson = JSON.stringify(item.visualSpec);
       }
     } else {
-      const item = contentRepo.getById("writing_task_2", body.taskId) as WritingTask2Item | null;
+      const item = (await contentRepo.getById("writing_task_2", body.taskId)) as WritingTask2Item | null;
       if (item) promptEn = item.promptEn;
     }
 
@@ -178,13 +178,13 @@ export function createWritingRoutes(
     let promptEn = "";
     let visualDataJson: string | undefined;
     if (body.taskType === "writing_task_1") {
-      const item = contentRepo.getById("writing_task_1", body.taskId) as WritingTask1Item | null;
+      const item = (await contentRepo.getById("writing_task_1", body.taskId)) as WritingTask1Item | null;
       if (item) {
         promptEn = item.promptEn;
         visualDataJson = JSON.stringify(item.visualSpec);
       }
     } else {
-      const item = contentRepo.getById("writing_task_2", body.taskId) as WritingTask2Item | null;
+      const item = (await contentRepo.getById("writing_task_2", body.taskId)) as WritingTask2Item | null;
       if (item) promptEn = item.promptEn;
     }
 

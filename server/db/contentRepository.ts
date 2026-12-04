@@ -28,6 +28,17 @@ import type {
   WritingTask2IdeaMap,
 } from "../../shared/schemas/visuals.js";
 
+import type {
+  ContentArrayCollections,
+  ContentCollectionKey,
+  ContentSearchHit,
+  ContentStore,
+  GrammarSummary,
+  ReadingPassageSummary,
+  WritingTask1Summary,
+  WritingTask2Summary,
+} from "./contentStore.js";
+
 export interface ContentIndexItem {
   id: string;
   skill: string;
@@ -172,8 +183,9 @@ export function loadContentBank(rootDir?: string): ContentBank {
   };
 }
 
-export class ContentRepository {
+export class ContentRepository implements ContentStore {
   private bank: ContentBank;
+  private ftsDb: DatabaseSync | null = null;
   private maps: {
     grammar: Map<string, GrammarLesson>;
     vocabulary: Map<string, VocabEntry>;
@@ -209,8 +221,20 @@ export class ContentRepository {
     };
   }
 
+  setFtsDb(db: DatabaseSync): void {
+    this.ftsDb = db;
+  }
+
   getBank(): ContentBank {
     return this.bank;
+  }
+
+  getCollection<K extends ContentCollectionKey>(key: K): ContentArrayCollections[K] {
+    return this.bank[key];
+  }
+
+  getDiagnostic(): DiagnosticPack | null {
+    return this.bank.diagnostic;
   }
 
   getUnseenReadiness(): UnseenReadinessPack | null {
@@ -219,6 +243,174 @@ export class ContentRepository {
 
   getIdeaMapByTask2Id(task2Id: string): WritingTask2IdeaMap | null {
     return this.maps.wt2IdeaMapsByTask.get(task2Id) ?? null;
+  }
+
+  getGrammarSummaries(): GrammarSummary[] {
+    return this.bank.grammar.map((g) => ({
+      id: g.id,
+      title: g.title,
+      category: g.category,
+      topic: g.topic,
+      difficulty: g.difficulty,
+      estimatedMinutes: g.estimatedMinutes,
+      objectives: g.objectives,
+    }));
+  }
+
+  getWritingTask1Summaries(): WritingTask1Summary[] {
+    return this.bank.writingTask1.map((i) => ({
+      id: i.id,
+      title: i.title,
+      chartType: i.chartType,
+      topic: i.topic,
+      difficulty: i.difficulty,
+      promptEn: i.promptEn,
+      provenance: i.provenance,
+    }));
+  }
+
+  getWritingTask2Summaries(): WritingTask2Summary[] {
+    return this.bank.writingTask2.map((i) => ({
+      id: i.id,
+      title: i.title,
+      questionType: i.questionType,
+      topic: i.topic,
+      difficulty: i.difficulty,
+      promptEn: i.promptEn,
+      provenance: i.provenance,
+    }));
+  }
+
+  getReadingPassageSummaries(): ReadingPassageSummary[] {
+    return this.bank.readingPassages.map((p) => ({
+      id: p.id,
+      title: p.title,
+      subtitle: p.subtitle,
+      topic: p.topic,
+      difficulty: p.difficulty,
+      questionCount: p.questions.length,
+      questionTypes: [...new Set(p.questions.map((q) => q.type))],
+      recommendedMinutes: p.recommendedMinutes,
+      provenance: p.provenance,
+    }));
+  }
+
+  queryVocabulary(opts: {
+    topic?: string;
+    register?: string;
+    difficulty?: string;
+    q?: string;
+    page: number;
+    limit: number;
+  }): { total: number; items: VocabEntry[] } {
+    let items = this.bank.vocabulary;
+    if (opts.topic && opts.topic !== "all") items = items.filter((i) => i.topic === opts.topic);
+    if (opts.register && opts.register !== "all") {
+      items = items.filter((i) => i.register === opts.register);
+    }
+    if (opts.difficulty && opts.difficulty !== "all") {
+      items = items.filter((i) => i.difficulty === opts.difficulty);
+    }
+    const q = opts.q?.trim().toLowerCase();
+    if (q) {
+      items = items.filter(
+        (i) =>
+          i.word.toLowerCase().includes(q) ||
+          i.viMeaning.toLowerCase().includes(q) ||
+          i.collocations.some((col) => col.toLowerCase().includes(q)),
+      );
+    }
+    const offset = (opts.page - 1) * opts.limit;
+    return {
+      total: items.length,
+      items: items.slice(offset, offset + opts.limit),
+    };
+  }
+
+  queryExercises(opts: {
+    targetSkill?: string;
+    difficulty?: string;
+    topic?: string;
+    errorCategory?: string;
+    page: number;
+    limit: number;
+  }): { total: number; items: MicroExercise[] } {
+    let items = this.bank.exercises;
+    if (opts.targetSkill && opts.targetSkill !== "all") {
+      items = items.filter((i) => i.targetSkill === opts.targetSkill);
+    }
+    if (opts.difficulty && opts.difficulty !== "all") {
+      items = items.filter((i) => i.difficulty === opts.difficulty);
+    }
+    if (opts.topic && opts.topic !== "all") {
+      items = items.filter((i) => i.topic === opts.topic);
+    }
+    if (opts.errorCategory && opts.errorCategory !== "all") {
+      items = items.filter((i) => i.errorCategory === opts.errorCategory);
+    }
+    const offset = (opts.page - 1) * opts.limit;
+    return {
+      total: items.length,
+      items: items.slice(offset, offset + opts.limit),
+    };
+  }
+
+  querySpeakingVisuals(opts: {
+    theme?: string;
+    page: number;
+    limit: number;
+  }): { total: number; items: VisualSpeakingScenario[] } {
+    let items = this.bank.speakingVisuals;
+    if (opts.theme && opts.theme !== "all") {
+      items = items.filter((i) => i.theme === opts.theme);
+    }
+    const offset = (opts.page - 1) * opts.limit;
+    return {
+      total: items.length,
+      items: items.slice(offset, offset + opts.limit),
+    };
+  }
+
+  getVocabVisualByVocabId(vocabId: string): VocabVisualSpec | null {
+    return this.bank.vocabVisuals.find((v) => v.vocabId === vocabId) ?? null;
+  }
+
+  getByIds<K extends ContentCollectionKey>(
+    collection: K,
+    ids: string[],
+  ): ContentArrayCollections[K] {
+    const idSet = new Set(ids);
+    const col = this.bank[collection] as Array<{ id?: string }>;
+    return col.filter((item) => typeof item.id === "string" && idSet.has(item.id)) as unknown as ContentArrayCollections[K];
+  }
+
+  getFirstItems<K extends ContentCollectionKey>(
+    collection: K,
+    opts: {
+      topic?: string;
+      difficulty?: string;
+      subType?: string;
+      extraKey?: string;
+      limit: number;
+    },
+  ): ContentArrayCollections[K] {
+    const col = this.bank[collection] as Array<Record<string, unknown>>;
+    const out: Record<string, unknown>[] = [];
+    for (const item of col) {
+      if (opts.topic && opts.topic !== "all" && item.topic !== opts.topic) continue;
+      if (opts.difficulty && opts.difficulty !== "all" && item.difficulty !== opts.difficulty) continue;
+      if (opts.subType && opts.subType !== "all") {
+        const sub = item.register ?? item.targetSkill ?? item.theme ?? item.chartType ?? item.questionType ?? item.category;
+        if (sub !== opts.subType) continue;
+      }
+      if (opts.extraKey && opts.extraKey !== "all") {
+        const extra = item.errorCategory ?? item.task2Id ?? item.vocabId ?? item.grammarLessonId ?? item.lessonId ?? item.topicId;
+        if (extra !== opts.extraKey) continue;
+      }
+      out.push(item);
+      if (out.length >= opts.limit) break;
+    }
+    return out as unknown as ContentArrayCollections[K];
   }
 
   getById(skill: string, id: string): unknown {
@@ -277,7 +469,7 @@ export class ContentRepository {
     };
   }
 
-  rebuildFtsIndex(db: DatabaseSync): number {
+  buildSearchEntries(): ContentIndexItem[] {
     const entries: ContentIndexItem[] = [];
 
     for (const g of this.bank.grammar) {
@@ -381,6 +573,13 @@ export class ContentRepository {
       });
     }
 
+    return entries;
+  }
+
+  rebuildFtsIndex(db: DatabaseSync): number {
+    const entries = this.buildSearchEntries();
+
+    this.ftsDb = db;
     db.exec("BEGIN IMMEDIATE;");
     try {
       db.exec("DELETE FROM content_fts;");
@@ -399,7 +598,26 @@ export class ContentRepository {
     return entries.length;
   }
 
-  searchFts(db: DatabaseSync, query: string, skillFilter?: string, limit = 30) {
+  search(query: string, skillFilter?: string, limit = 30): ContentSearchHit[] {
+    if (this.ftsDb) {
+      return this.searchFts(this.ftsDb, query, skillFilter, limit);
+    }
+    const q = query.trim().toLowerCase();
+    if (!q) return [];
+    const hits: ContentSearchHit[] = [];
+    const check = (id: string, skill: string, topic: string, difficulty: string, title: string, text: string) => {
+      if (skillFilter && skillFilter !== "all" && skill !== skillFilter) return;
+      if (title.toLowerCase().includes(q) || text.toLowerCase().includes(q)) {
+        hits.push({ id, skill, topic, difficulty, title, snippet: text.slice(0, 120) });
+      }
+    };
+    for (const g of this.bank.grammar) check(g.id, g.skill, g.topic, g.difficulty, g.title, g.explanationVi);
+    for (const v of this.bank.vocabulary) check(v.id, v.skill, v.topic, v.difficulty, `${v.word} - ${v.viMeaning}`, v.exampleEn);
+    for (const r of this.bank.readingPassages) check(r.id, r.skill, r.topic, r.difficulty, r.title, r.subtitle);
+    return hits.slice(0, limit);
+  }
+
+  searchFts(db: DatabaseSync, query: string, skillFilter?: string, limit = 30): ContentSearchHit[] {
     const cleaned = query
       .trim()
       .replace(/["'*^(){}[\]:]/g, " ")
@@ -419,7 +637,7 @@ export class ContentRepository {
            ORDER BY bm25(content_fts)
            LIMIT ?`,
         )
-        .all(cleaned, skillFilter, limit);
+        .all(cleaned, skillFilter, limit) as unknown as ContentSearchHit[];
     }
 
     return db
@@ -430,6 +648,6 @@ export class ContentRepository {
          ORDER BY bm25(content_fts)
          LIMIT ?`,
       )
-      .all(cleaned, limit);
+      .all(cleaned, limit) as unknown as ContentSearchHit[];
   }
 }
