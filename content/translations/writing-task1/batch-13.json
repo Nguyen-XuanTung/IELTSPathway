@@ -1,0 +1,838 @@
+[
+  {
+    "id": "wt1-121",
+    "promptVi": "Các biểu đồ tròn dưới đây cho thấy cơ cấu nguồn thu ngân sách của chính quyền thành phố tại một đô thị cỡ trung bình vào năm 2005 và năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Cơ cấu nguồn thu ngân sách thành phố (2005 so với 2025)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh cơ cấu năm nguồn thu ngân sách của một thành phố vào năm 2005 và năm 2025. Mặc dù thuế tài sản vẫn là nguồn thu lớn nhất trong cả hai năm, tỷ trọng của thuế tài sản (giảm từ 42% xuống 34%) và trợ cấp từ chính quyền trung ương (giảm từ 29% xuống 18%) đều đi xuống, nhường chỗ cho sự mở rộng của thuế bán hàng địa phương (từ 14% lên 24%), phí dịch vụ (từ 10% lên 17%) và tiền phạt (từ 5% lên 7%).",
+    "modelSentences": [
+      {
+        "en": "The two pie charts compare the proportions of municipal revenue collected from five distinct sources in a city in 2005 and 2025.",
+        "vi": "Hai biểu đồ tròn so sánh tỷ trọng nguồn thu ngân sách thành phố thu được từ năm nguồn khác nhau tại một đô thị vào năm 2005 và năm 2025."
+      },
+      {
+        "en": "Overall, although property taxes remained the single largest income stream throughout the period, both property taxes and central government grants lost share, whereas local sales taxes, service fees, and fines all expanded.",
+        "vi": "Nhìn chung, mặc dù thuế tài sản vẫn là nguồn thu đơn lẻ lớn nhất trong suốt giai đoạn, cả thuế tài sản lẫn các khoản trợ cấp từ chính quyền trung ương đều bị thu hẹp tỷ trọng, trong khi thuế bán hàng địa phương, phí dịch vụ và tiền phạt đều mở rộng."
+      },
+      {
+        "en": "In 2005, property taxes generated 42% of total municipal revenue, followed by central government grants at 29%.",
+        "vi": "Vào năm 2005, thuế tài sản tạo ra 42% tổng nguồn thu của thành phố, theo sau là trợ cấp của chính quyền trung ương ở mức 29%."
+      },
+      {
+        "en": "Together, these two sources provided over two thirds of the city's income.",
+        "vi": "Cộng lại, hai nguồn này cung cấp hơn hai phần ba tổng thu nhập của thành phố."
+      },
+      {
+        "en": "By 2025, however, property tax revenue had declined by eight percentage points to 34%, while central subsidies dropped more sharply to just 18%.",
+        "vi": "Tuy nhiên, đến năm 2025, nguồn thu từ thuế tài sản đã giảm tám điểm phần trăm xuống còn 34%, trong khi tiền trợ cấp từ trung ương sụt giảm mạnh hơn xuống chỉ còn 18%."
+      },
+      {
+        "en": "Conversely, the three remaining categories grew steadily over the twenty-year span.",
+        "vi": "Ngược lại, ba hạng mục còn lại đều tăng trưởng đều đặn trong khoảng thời gian hai mươi năm."
+      },
+      {
+        "en": "Local sales taxes climbed from 14% in 2005 to 24% in 2025, overtaking central grants to become the second-largest revenue source.",
+        "vi": "Thuế bán hàng địa phương tăng từ 14% vào năm 2005 lên 24% vào năm 2025, vượt qua trợ cấp trung ương để trở thành nguồn thu lớn thứ hai."
+      },
+      {
+        "en": "Municipal service fees also increased noticeably from 10% to 17%, while fines and permits rose slightly from 5% to 7%, remaining the smallest component in both years.",
+        "vi": "Phí dịch vụ công của thành phố cũng tăng đáng kể từ 10% lên 17%, trong khi tiền phạt và lệ phí cấp phép nhích nhẹ từ 5% lên 7%, tiếp tục là thành phần nhỏ nhất ở cả hai năm."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "remained the single largest income stream",
+        "lemma": "remain the single largest income stream",
+        "pos": "phrase",
+        "viMeaning": "vẫn là nguồn thu đơn lẻ lớn nhất",
+        "explanationVi": "Cụm từ trang trọng giúp mô tả hạng mục dẫn đầu về tỷ trọng nguồn thu mà không lặp lại cụm accounted for the most."
+      },
+      {
+        "term": "declined by eight percentage points to",
+        "lemma": "decline by ... percentage points to",
+        "pos": "phrase",
+        "viMeaning": "giảm ... điểm phần trăm xuống còn",
+        "explanationVi": "Luôn dùng percentage points khi nói về mức chênh lệch tuyệt đối giữa hai số liệu phần trăm (ví dụ từ 42% xuống 34% là giảm 8 điểm phần trăm)."
+      },
+      {
+        "term": "overtaking ... to become the second-largest source",
+        "lemma": "overtake ... to become the second-largest source",
+        "pos": "phrase",
+        "viMeaning": "vượt qua ... để trở thành nguồn lớn thứ hai",
+        "explanationVi": "Cấu trúc phân từ hiện tại giúp nối mượt mà diễn biến tăng số liệu với sự thay đổi thứ hạng giữa hai đối tượng."
+      },
+      {
+        "term": "provided over two thirds of",
+        "lemma": "provide over two thirds of",
+        "pos": "phrase",
+        "viMeaning": "cung cấp hơn hai phần ba",
+        "explanationVi": "Cách quy đổi tỷ lệ gộp (ví dụ 42% cộng 29% là 71%) sang phân số quen thuộc giúp bài viết đạt điểm cao về diễn đạt số liệu linh hoạt."
+      },
+      {
+        "term": "remaining the smallest component in both years",
+        "lemma": "remain the smallest component in both years",
+        "pos": "phrase",
+        "viMeaning": "tiếp tục là thành phần nhỏ nhất trong cả hai năm",
+        "explanationVi": "Mệnh đề rút gọn ở cuối câu giúp tóm tắt nhanh vị trí xếp hạng không đổi dù số liệu có tăng nhẹ."
+      }
+    ]
+  },
+  {
+    "id": "wt1-122",
+    "promptVi": "Các biểu đồ tròn dưới đây so sánh các lĩnh vực việc làm mà sinh viên tốt nghiệp khối ngành STEM và khối ngành nhân văn gia nhập trong vòng một năm sau khi hoàn thành bậc đại học. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lĩnh vực việc làm của sinh viên tốt nghiệp theo khối ngành",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh sự phân bổ việc làm trong vòng một năm sau tốt nghiệp của hai nhóm cử nhân STEM và nhân văn qua năm lĩnh vực. Xu hướng nghề nghiệp của hai nhóm phân hóa rõ rệt: công nghệ và R&D chiếm 40% sinh viên STEM (so với 9% ở nhóm nhân văn), trong khi giáo dục và khu vực công (35%) cùng truyền thông và công nghiệp sáng tạo (26%) thu hút phần lớn sinh viên nhân văn; ngược lại, mức chênh lệch ở lĩnh vực tài chính, tư vấn và y tế, khoa học đời sống thu hẹp hơn đáng kể.",
+    "modelSentences": [
+      {
+        "en": "The pie charts illustrate the distribution of employment across five sectors for STEM and humanities graduates within twelve months of finishing university.",
+        "vi": "Các biểu đồ tròn minh họa sự phân bổ việc làm qua năm lĩnh vực đối với sinh viên tốt nghiệp ngành STEM và ngành nhân văn trong vòng mười hai tháng sau khi ra trường."
+      },
+      {
+        "en": "Overall, career destinations diverge sharply between the two academic groups: technology and R&D dominate STEM employment, whereas education, public service, and creative media absorb the majority of humanities graduates.",
+        "vi": "Nhìn chung, định hướng nghề nghiệp phân hóa rõ nét giữa hai nhóm ngành học: công nghệ và nghiên cứu phát triển (R&D) chiếm ưu thế trong việc làm của khối STEM, trong khi giáo dục, dịch vụ công và truyền thông sáng tạo thu hút phần lớn cử nhân nhân văn."
+      },
+      {
+        "en": "Technology and R&D employ 40% of STEM graduates, more than four times the 9% share recorded among humanities counterparts.",
+        "vi": "Lĩnh vực công nghệ và R&D tuyển dụng 40% sinh viên tốt nghiệp STEM, cao hơn gấp bốn lần mức tỷ trọng 9% ghi nhận ở nhóm ngành nhân văn."
+      },
+      {
+        "en": "By contrast, humanities graduates most commonly enter education and the public sector at 35%, nearly triple the 13% figure for STEM leavers.",
+        "vi": "Ngược lại, sinh viên tốt nghiệp ngành nhân văn phổ biến nhất là làm việc trong lĩnh vực giáo dục và khu vực công với 35%, gần gấp ba lần con số 13% của sinh viên rời trường thuộc khối STEM."
+      },
+      {
+        "en": "A similarly wide gap appears in media and creative industries, which attract over a quarter of humanities graduates (26%) compared with just 6% of STEM graduates.",
+        "vi": "Một khoảng cách lớn tương tự cũng xuất hiện ở ngành truyền thông và công nghiệp sáng tạo, vốn thu hút hơn một phần tư cử nhân nhân văn (26%) so với chỉ 6% ở sinh viên tốt nghiệp STEM."
+      },
+      {
+        "en": "In the remaining two sectors, differences are noticeably narrower.",
+        "vi": "Ở hai lĩnh vực còn lại, sự khác biệt thu hẹp hơn đáng kể."
+      },
+      {
+        "en": "Finance and consulting represent a major destination for both cohorts, accounting for 23% of STEM graduates and 19% of humanities graduates.",
+        "vi": "Tài chính và tư vấn là một điểm đến lớn đối với cả hai nhóm, chiếm 23% sinh viên tốt nghiệp STEM và 19% sinh viên tốt nghiệp ngành nhân văn."
+      },
+      {
+        "en": "Finally, healthcare and life sciences employ 18% of STEM degree holders, compared with 11% among those from humanities backgrounds.",
+        "vi": "Cuối cùng, lĩnh vực y tế và khoa học đời sống sử dụng 18% người có bằng STEM, so với 11% ở những người xuất thân từ khối ngành nhân văn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "career destinations diverge sharply between",
+        "lemma": "career destinations diverge sharply between",
+        "pos": "phrase",
+        "viMeaning": "lựa chọn nghề nghiệp phân hóa mạnh giữa",
+        "explanationVi": "Dùng trong câu khái quát (Overview) để nhấn mạnh hai nhóm đối tượng đi theo hai hướng hoàn toàn khác nhau."
+      },
+      {
+        "term": "absorb the majority of",
+        "lemma": "absorb the majority of",
+        "pos": "phrase",
+        "viMeaning": "thu hút phần lớn",
+        "explanationVi": "Động từ absorb rất tự nhiên trong văn phong kinh tế và thị trường lao động khi nói về một ngành nghề tiếp nhận số lượng lớn nhân lực."
+      },
+      {
+        "term": "more than four times the ... share recorded among",
+        "lemma": "more than four times the ... share recorded among",
+        "pos": "phrase",
+        "viMeaning": "gấp hơn bốn lần tỷ trọng ghi nhận ở",
+        "explanationVi": "Cấu trúc so sánh gấp bội kết hợp với cụm danh từ giúp câu văn súc tích khi đối chiếu 40% với 9%."
+      },
+      {
+        "term": "nearly triple the ... figure for",
+        "lemma": "nearly triple the ... figure for",
+        "pos": "phrase",
+        "viMeaning": "gần gấp ba lần con số của",
+        "explanationVi": "Dùng nearly triple khi tỷ lệ xấp xỉ nhưng chưa chạm mốc gấp ba (ví dụ 35% so với 13%), đảm bảo độ chính xác về số liệu."
+      },
+      {
+        "term": "differences are noticeably narrower",
+        "lemma": "differences are noticeably narrower",
+        "pos": "phrase",
+        "viMeaning": "sự khác biệt thu hẹp hơn rõ rệt",
+        "explanationVi": "Câu chuyển ý ngắn gọn dẫn dắt sang đoạn thân bài thứ hai, nơi khoảng cách giữa hai nhóm không còn quá lớn."
+      }
+    ]
+  },
+  {
+    "id": "wt1-123",
+    "promptVi": "Các biểu đồ tròn dưới đây so sánh tỷ trọng tổng lượng nước khai thác qua năm lĩnh vực tại Ấn Độ và Đức. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng nước khai thác theo lĩnh vực tại Ấn Độ và Đức",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu đối chiếu cơ cấu khai thác nước giữa Ấn Độ và Đức theo năm lĩnh vực. Hai quốc gia thể hiện mô hình đối lập hoàn toàn: nông nghiệp chiếm tới 76% tổng lượng nước của Ấn Độ (so với chỉ 6% tại Đức), trong khi Đức tập trung 74% lượng nước vào làm mát phát điện (46%) và sản xuất công nghiệp (28%); hai mảng còn lại là sinh hoạt và dịch vụ thương mại chỉ chiếm tỷ trọng khiêm tốn ở cả hai nước.",
+    "modelSentences": [
+      {
+        "en": "The two pie charts compare how total water withdrawal is divided among five sectors in India and Germany.",
+        "vi": "Hai biểu đồ tròn so sánh cách tổng lượng nước khai thác được phân bổ giữa năm lĩnh vực tại Ấn Độ và Đức."
+      },
+      {
+        "en": "Overall, India's water usage is overwhelmingly concentrated in agriculture, whereas Germany directs the vast majority of its water toward power generation cooling and manufacturing.",
+        "vi": "Nhìn chung, việc sử dụng nước của Ấn Độ tập trung áp đảo vào nông nghiệp, trong khi Đức hướng phần lớn nguồn nước của mình vào hoạt động làm mát phát điện và sản xuất công nghiệp."
+      },
+      {
+        "en": "In India, agriculture accounts for 76% of all water extracted, roughly three quarters of the national total.",
+        "vi": "Tại Ấn Độ, nông nghiệp chiếm 76% tổng lượng nước được khai thác, tương đương khoảng ba phần tư tổng mức của cả nước."
+      },
+      {
+        "en": "By stark contrast, farming makes up just 6% of water withdrawal in Germany.",
+        "vi": "Trái ngược hoàn toàn, hoạt động canh tác nông nghiệp chỉ chiếm 6% lượng nước khai thác tại Đức."
+      },
+      {
+        "en": "Industrial applications show the exact reverse pattern: energy cooling is the largest consumer in Germany at 46%, followed by manufacturing at 28%, meaning those two sectors combined represent 74% of German water use.",
+        "vi": "Các ứng dụng công nghiệp thể hiện xu hướng đảo ngược hoàn toàn: làm mát năng lượng là lĩnh vực tiêu thụ lớn nhất tại Đức với 46%, tiếp theo là sản xuất chế tạo ở mức 28%, đồng nghĩa hai lĩnh vực này cộng lại đại diện cho 74% lượng nước sử dụng của Đức."
+      },
+      {
+        "en": "In India, however, manufacturing and energy cooling take only 7% and 4% respectively.",
+        "vi": "Tuy nhiên, tại Ấn Độ, sản xuất chế tạo và làm mát năng lượng lần lượt chỉ chiếm 7% và 4%."
+      },
+      {
+        "en": "The remaining two categories occupy relatively modest shares in both countries.",
+        "vi": "Hai hạng mục còn lại chiếm tỷ trọng tương đối khiêm tốn ở cả hai quốc gia."
+      },
+      {
+        "en": "Domestic supply stands at 15% in Germany and 11% in India, making it India's second-largest water user.",
+        "vi": "Nguồn cấp nước sinh hoạt đứng ở mức 15% tại Đức và 11% tại Ấn Độ, trở thành lĩnh vực sử dụng nước lớn thứ hai của Ấn Độ."
+      },
+      {
+        "en": "Commercial services constitute the smallest share in both nations, at 5% in Germany and 2% in India.",
+        "vi": "Dịch vụ thương mại cấu thành tỷ trọng nhỏ nhất ở cả hai quốc gia, với 5% tại Đức và 2% tại Ấn Độ."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "overwhelmingly concentrated in",
+        "lemma": "be overwhelmingly concentrated in",
+        "pos": "phrase",
+        "viMeaning": "tập trung áp đảo vào",
+        "explanationVi": "Trạng từ overwhelmingly nhấn mạnh mức độ chi phối rất lớn (như 76%), giúp câu khái quát giàu sức nặng hơn."
+      },
+      {
+        "term": "by stark contrast",
+        "lemma": "by stark contrast",
+        "pos": "phrase",
+        "viMeaning": "trái ngược hoàn toàn",
+        "explanationVi": "Cụm nối đầu câu hiệu quả hơn by contrast thông thường khi sự chênh lệch giữa hai số liệu là cực kỳ lớn (76% so với 6%)."
+      },
+      {
+        "term": "show the exact reverse pattern",
+        "lemma": "show the exact reverse pattern",
+        "pos": "phrase",
+        "viMeaning": "cho thấy xu hướng đảo ngược hoàn toàn",
+        "explanationVi": "Cách diễn đạt hay để mở đầu cho cặp so sánh có chiều hướng trái ngược hẳn với cặp vừa nêu trước đó."
+      },
+      {
+        "term": "combined represent ... of",
+        "lemma": "combined represent ... of",
+        "pos": "phrase",
+        "viMeaning": "cộng lại chiếm ... của",
+        "explanationVi": "Dùng từ combined đặt sau chủ ngữ số nhiều để gộp hai hạng mục cùng nhóm lại và nêu tổng phần trăm của chúng."
+      },
+      {
+        "term": "occupy relatively modest shares in both countries",
+        "lemma": "occupy relatively modest shares in both countries",
+        "pos": "phrase",
+        "viMeaning": "chiếm tỷ trọng tương đối khiêm tốn ở cả hai nước",
+        "explanationVi": "Cách gộp khéo léo các hạng mục phụ có tỷ lệ nhỏ vào cùng một đoạn văn cuối bài."
+      }
+    ]
+  },
+  {
+    "id": "wt1-124",
+    "promptVi": "Các biểu đồ tròn dưới đây thể hiện những hoạt động giải trí được người trưởng thành tại Canada ưa thích vào năm 2008 và năm 2023. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Sở thích giải trí của người trưởng thành tại Canada (2008 so với 2023)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phân tích sự thay đổi trong lựa chọn giải trí của người trưởng thành tại Canada giữa năm 2008 và năm 2023. Điểm nổi bật là các thói quen truyền thống như xem truyền hình (từ 39% xuống 23%) và đọc sách báo (từ 22% xuống 9%) đều sụt giảm mạnh, trong khi chơi game và xem phát trực tuyến tăng vọt hơn bốn lần từ 7% lên 31% để chiếm vị trí dẫn đầu; thể thao ngoài trời và giao lưu ăn uống ghi nhận mức tăng nhẹ.",
+    "modelSentences": [
+      {
+        "en": "The two pie charts compare the primary leisure preferences of Canadian adults across five activity categories in 2008 and 2023.",
+        "vi": "Hai biểu đồ tròn so sánh những sở thích giải trí chính của người trưởng thành tại Canada qua năm nhóm hoạt động vào năm 2008 và năm 2023."
+      },
+      {
+        "en": "Overall, traditional screen and print habits declined markedly over the fifteen-year period, while video gaming and streaming surged to replace television as the most popular pastime.",
+        "vi": "Nhìn chung, các thói quen giải trí qua màn hình truyền thống và báo in đã giảm rõ rệt trong giai đoạn mười lăm năm, trong khi chơi trò chơi điện tử và phát trực tuyến tăng vọt để thay thế truyền hình trở thành hoạt động giải trí phổ biến nhất."
+      },
+      {
+        "en": "In 2008, watching television was by far the dominant choice, selected by 39% of surveyed adults, while reading books and press ranked second at 22%.",
+        "vi": "Vào năm 2008, xem truyền hình là lựa chọn áp đảo vượt trội khi được 39% người trưởng thành tham gia khảo sát chọn, trong khi đọc sách và báo chí đứng thứ hai với 22%."
+      },
+      {
+        "en": "By 2023, however, television's share had fallen by 16 percentage points to 23%.",
+        "vi": "Tuy nhiên, đến năm 2023, tỷ lệ của truyền hình đã giảm 16 điểm phần trăm xuống còn 23%."
+      },
+      {
+        "en": "Reading experienced an even sharper relative drop, more than halving from 22% to 9% and slipping from second to fifth place.",
+        "vi": "Hoạt động đọc sách báo còn chứng kiến mức giảm tương đối mạnh hơn, giảm hơn một nửa từ 22% xuống 9% và tụt từ vị trí thứ hai xuống thứ năm."
+      },
+      {
+        "en": "In contrast, digital entertainment expanded dramatically over the same timeframe.",
+        "vi": "Ngược lại, giải trí kỹ thuật số đã mở rộng mạnh mẽ trong cùng khung thời gian."
+      },
+      {
+        "en": "Video gaming and streaming more than quadrupled from just 7% in 2008 to 31% in 2023, overtaking every other activity to claim the top rank.",
+        "vi": "Chơi trò chơi điện tử và phát trực tuyến tăng hơn gấp bốn lần từ chỉ 7% vào năm 2008 lên 31% vào năm 2023, vượt qua mọi hoạt động khác để giành vị trí dẫn đầu."
+      },
+      {
+        "en": "Meanwhile, active and social pursuits recorded modest gains: the proportion favoring outdoor sports rose from 18% to 21%, and socializing and dining out edged upward from 14% to 16%.",
+        "vi": "Trong khi đó, các hoạt động vận động và giao lưu xã hội ghi nhận mức tăng khiêm tốn: tỷ lệ ưa thích thể thao ngoài trời tăng từ 18% lên 21%, và gặp gỡ bạn bè cùng ăn uống bên ngoài nhích nhẹ từ 14% lên 16%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "declined markedly over the fifteen-year period",
+        "lemma": "decline markedly over the ...-year period",
+        "pos": "phrase",
+        "viMeaning": "giảm rõ rệt trong giai đoạn mười lăm năm",
+        "explanationVi": "Cụm động từ và trạng từ chuẩn mực trong IELTS Writing Task 1 để mô tả xu hướng đi xuống mạnh mẽ theo trục thời gian."
+      },
+      {
+        "term": "more than halving from ... to ...",
+        "lemma": "more than halve from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "giảm hơn một nửa từ ... xuống ...",
+        "explanationVi": "Động từ halve dùng ở dạng phân từ hiện tại giúp diễn đạt mức giảm vượt quá 50% (như từ 22% xuống 9%) rất gọn ghẽ."
+      },
+      {
+        "term": "more than quadrupled from ... to ...",
+        "lemma": "more than quadruple from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn gấp bốn lần từ ... lên ...",
+        "explanationVi": "Động từ quadruple diễn tả mức tăng gấp bốn, giúp tránh lặp lại cụm increased fourfold."
+      },
+      {
+        "term": "to claim the top rank",
+        "lemma": "to claim the top rank",
+        "pos": "phrase",
+        "viMeaning": "để giành vị trí dẫn đầu",
+        "explanationVi": "Cụm từ tự nhiên chỉ kết quả của một hạng mục sau khi tăng trưởng vượt bậc và chiếm ngôi đầu bảng."
+      },
+      {
+        "term": "recorded modest gains",
+        "lemma": "record modest gains",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức tăng khiêm tốn",
+        "explanationVi": "Cụm danh động từ thay thế tốt cho grew slightly khi muốn gộp hai hạng mục tăng nhẹ từ 2% đến 3%."
+      }
+    ]
+  },
+  {
+    "id": "wt1-125",
+    "promptVi": "Các biểu đồ tròn dưới đây cho thấy cách một bảo tàng quốc gia phân bổ ngân sách triển lãm vào năm 2015 và phương án phân bổ dự kiến cho năm 2035. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Phân bổ ngân sách triển lãm của bảo tàng (2015 so với dự kiến 2035)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu đối chiếu cơ cấu ngân sách triển lãm của một bảo tàng quốc gia năm 2015 với dự báo năm 2035. Chi tiêu dự kiến dịch chuyển mạnh từ bảo tồn hiện vật (từ 33% xuống 25%) và xây dựng không gian trưng bày thực tế (từ 27% xuống 15%) sang truyền thông số và tương tác, vốn được dự báo tăng hơn gấp bốn lần từ 7% lên 29% để trở thành khoản mục lớn nhất; chi phí nhân sự và tiếp thị hầu như không thay đổi.",
+    "modelSentences": [
+      {
+        "en": "The two pie charts illustrate how a national museum distributed its exhibition budget across five categories in 2015, alongside projected allocations for 2035.",
+        "vi": "Hai biểu đồ tròn minh họa cách một bảo tàng quốc gia phân bổ ngân sách triển lãm qua năm hạng mục vào năm 2015, song song với các khoản phân bổ dự kiến cho năm 2035."
+      },
+      {
+        "en": "Overall, spending is expected to shift markedly away from physical gallery building and conservation toward digital media, whereas staffing and marketing shares are forecast to remain broadly stable.",
+        "vi": "Nhìn chung, chi tiêu được kỳ vọng sẽ dịch chuyển rõ rệt từ việc xây dựng phòng trưng bày vật lý và bảo tồn sang truyền thông kỹ thuật số, trong khi tỷ trọng dành cho nhân sự và tiếp thị được dự báo duy trì tương đối ổn định."
+      },
+      {
+        "en": "In 2015, artifact conservation absorbed the largest share of exhibition funds at 33%, followed by gallery construction and design at 27%.",
+        "vi": "Vào năm 2015, công tác bảo tồn hiện vật chiếm tỷ trọng lớn nhất trong quỹ triển lãm với 33%, theo sau là xây dựng và thiết kế phòng trưng bày ở mức 27%."
+      },
+      {
+        "en": "By 2035, however, conservation is projected to fall to 25%, while physical gallery construction is expected to drop more sharply by twelve percentage points to 15%.",
+        "vi": "Tuy nhiên, đến năm 2035, hạng mục bảo tồn được dự báo giảm xuống còn 25%, trong khi xây dựng phòng trưng bày vật lý dự kiến giảm mạnh hơn tới mười hai điểm phần trăm xuống mức 15%."
+      },
+      {
+        "en": "Moving in the opposite direction, digital and interactive media, which represented the smallest slice in 2015 at just 7%, are forecast to surge more than fourfold to 29%, becoming the single largest budget item.",
+        "vi": "Diễn biến theo chiều ngược lại, truyền thông số và tương tác, vốn là phần nhỏ nhất vào năm 2015 với chỉ 7%, được dự báo tăng vọt hơn gấp bốn lần lên 29%, trở thành khoản mục ngân sách đơn lẻ lớn nhất."
+      },
+      {
+        "en": "By contrast, the remaining two expenditure areas show minimal projected change.",
+        "vi": "Ngược lại, hai mảng chi tiêu còn lại cho thấy sự thay đổi dự kiến rất ít."
+      },
+      {
+        "en": "Staff and curatorial costs accounted for 21% in 2015 and are anticipated to stay virtually unchanged at 20% in 2035.",
+        "vi": "Chi phí nhân sự và giám tuyển chiếm 21% vào năm 2015 và được dự kiến sẽ giữ nguyên gần như không đổi ở mức 20% vào năm 2035."
+      },
+      {
+        "en": "Similarly, marketing and outreach are expected to dip only marginally from 12% to 11%.",
+        "vi": "Tương tự, hoạt động tiếp thị và tiếp cận công chúng dự kiến chỉ giảm rất nhẹ từ 12% xuống 11%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "alongside projected allocations for",
+        "lemma": "alongside projected allocations for",
+        "pos": "phrase",
+        "viMeaning": "cùng với mức phân bổ dự kiến cho",
+        "explanationVi": "Cụm giới từ rất hay dùng trong câu mở bài khi biểu đồ kết hợp giữa số liệu quá khứ và số liệu dự báo tương lai."
+      },
+      {
+        "term": "is forecast to surge more than fourfold to",
+        "lemma": "be forecast to surge more than fourfold to",
+        "pos": "phrase",
+        "viMeaning": "được dự báo tăng vọt hơn gấp bốn lần lên",
+        "explanationVi": "Cấu trúc bị động dự báo chuẩn xác (is forecast to) kết hợp với động từ mô tả tốc độ tăng mạnh cho số liệu tương lai."
+      },
+      {
+        "term": "moving in the opposite direction",
+        "lemma": "move in the opposite direction",
+        "pos": "phrase",
+        "viMeaning": "diễn biến theo chiều ngược lại",
+        "explanationVi": "Cụm phân từ chuyển ý tự nhiên khi chuyển từ các hạng mục giảm sang hạng mục tăng mạnh."
+      },
+      {
+        "term": "are anticipated to stay virtually unchanged at",
+        "lemma": "be anticipated to stay virtually unchanged at",
+        "pos": "phrase",
+        "viMeaning": "được dự đoán giữ nguyên gần như không đổi ở mức",
+        "explanationVi": "Cách diễn đạt lịch sự, chính xác cho những số liệu tương lai chỉ chênh 1% (như từ 21% sang 20%)."
+      },
+      {
+        "term": "expected to dip only marginally from ... to ...",
+        "lemma": "expected to dip only marginally from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "dự kiến chỉ giảm rất nhẹ từ ... xuống ...",
+        "explanationVi": "Động từ dip đi cùng trạng từ marginally mô tả độ sụt giảm cực nhỏ một cách tinh tế."
+      }
+    ]
+  },
+  {
+    "id": "wt1-126",
+    "promptVi": "Các biểu đồ tròn dưới đây cho thấy tỷ trọng năng lượng sưởi ấm dân dụng được cung cấp bởi năm loại nhiên liệu và hệ thống tại Thụy Điển vào năm 2000 và năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Nguồn năng lượng sưởi ấm dân dụng tại Thụy Điển (2000 so với 2024)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh cơ cấu năm nguồn năng lượng sưởi ấm nhà ở tại Thụy Điển giữa năm 2000 và năm 2024. Hệ thống sưởi ấm chuyển dịch mạnh mẽ sang bơm nhiệt (tăng hơn bảy lần từ 5% lên 36%) và hệ thống sưởi khu vực bằng sinh khối (tăng từ 19% lên 34%), cùng chiếm 70% tổng năng lượng vào năm 2024, trong khi dầu sưởi lao dốc từ 38% xuống chỉ còn 5%, còn điện trực tiếp và khí đốt tự nhiên đều sụt giảm.",
+    "modelSentences": [
+      {
+        "en": "The pie charts compare the proportions of residential heating energy supplied by five systems and fuels in Sweden in 2000 and 2024.",
+        "vi": "Các biểu đồ tròn so sánh tỷ trọng năng lượng sưởi ấm dân dụng được cung cấp bởi năm hệ thống và loại nhiên liệu tại Thụy Điển vào năm 2000 và năm 2024."
+      },
+      {
+        "en": "Overall, Swedish home heating underwent a dramatic transition away from heating oil and direct electricity toward heat pumps and district biomass systems, which together provided 70% of heating energy by 2024.",
+        "vi": "Nhìn chung, hoạt động sưởi ấm nhà ở tại Thụy Điển đã trải qua một bước chuyển đổi mạnh mẽ từ dầu sưởi và điện trực tiếp sang bơm nhiệt và hệ thống sưởi khu vực bằng sinh khối, hai nguồn cùng cung cấp 70% năng lượng sưởi ấm tính đến năm 2024."
+      },
+      {
+        "en": "In 2000, heat pumps represented the smallest share at just 5%, while district biomass heating accounted for 19%.",
+        "vi": "Vào năm 2000, bơm nhiệt chiếm tỷ trọng nhỏ nhất với chỉ 5%, trong khi sưởi ấm khu vực bằng sinh khối chiếm 19%."
+      },
+      {
+        "en": "Over the next twenty-four years, heat pumps climbed more than sevenfold to become the leading source at 36%, closely followed by district biomass heating, which rose by fifteen percentage points to 34%.",
+        "vi": "Trong suốt hai mươi bốn năm tiếp theo, bơm nhiệt tăng hơn bảy lần để trở thành nguồn dẫn đầu ở mức 36%, bám sát ngay phía sau là sưởi ấm khu vực bằng sinh khối với mức tăng mười lăm điểm phần trăm lên 34%."
+      },
+      {
+        "en": "Conversely, the three remaining sources all lost ground.",
+        "vi": "Ngược lại, cả ba nguồn còn lại đều mất thị phần."
+      },
+      {
+        "en": "Heating oil experienced the steepest collapse, plunging from the dominant position of 38% in 2000 to a negligible 5% in 2024.",
+        "vi": "Dầu sưởi hứng chịu sự sụp đổ mạnh nhất, lao dốc từ vị thế thống lĩnh 38% vào năm 2000 xuống mức không đáng kể 5% vào năm 2024."
+      },
+      {
+        "en": "Direct electric heaters also declined from 27% to 18%, while natural gas dropped modestly from 11% to 7%, leaving fossil fuels with only a minor role by the end of the period.",
+        "vi": "Thiết bị sưởi điện trực tiếp cũng giảm từ 27% xuống 18%, trong khi khí đốt tự nhiên hạ nhẹ từ 11% xuống 7%, khiến nhiên liệu hóa thạch chỉ còn giữ một vai trò rất nhỏ vào cuối giai đoạn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "underwent a dramatic transition away from",
+        "lemma": "undergo a dramatic transition away from",
+        "pos": "phrase",
+        "viMeaning": "trải qua một sự chuyển dịch mạnh mẽ khỏi",
+        "explanationVi": "Cụm danh động từ học thuật mô tả sự thay đổi mang tính cơ cấu theo hướng từ bỏ cái cũ để chuyển sang xu hướng mới."
+      },
+      {
+        "term": "climbed more than sevenfold to",
+        "lemma": "climb more than sevenfold to",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn bảy lần lên mức",
+        "explanationVi": "Hậu tố fold kết hợp số đếm (sevenfold) giúp biểu đạt chính xác mức tăng gấp bội lớn như từ 5% lên 36%."
+      },
+      {
+        "term": "all lost ground",
+        "lemma": "all lose ground",
+        "pos": "phrase",
+        "viMeaning": "đều bị thu hẹp tỷ trọng",
+        "explanationVi": "Thành ngữ học thuật gọn nhẹ nghĩa là mất vị thế hoặc giảm thị phần, tránh phải lặp lại all decreased."
+      },
+      {
+        "term": "experienced the steepest collapse, plunging from",
+        "lemma": "experience the steepest collapse, plunging from",
+        "pos": "phrase",
+        "viMeaning": "chứng kiến sự sụp đổ mạnh nhất, lao dốc từ",
+        "explanationVi": "Cặp danh từ collapse và phân từ plunging tạo hình ảnh trực quan cho cú giảm sâu nhất trong biểu đồ (38% xuống 5%)."
+      },
+      {
+        "term": "leaving ... with only a minor role",
+        "lemma": "leave ... with only a minor role",
+        "pos": "phrase",
+        "viMeaning": "khiến ... chỉ còn giữ một vai trò thứ yếu",
+        "explanationVi": "Mệnh đề phân từ kết câu rất đắt giá để khái quát hệ quả cuối cùng của sự suy giảm."
+      }
+    ]
+  },
+  {
+    "id": "wt1-127",
+    "promptVi": "Các biểu đồ tròn dưới đây so sánh cơ cấu phương thức vận tải hàng hóa nội địa qua năm loại hình vận chuyển tại Hoa Kỳ và Nhật Bản. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Cơ cấu vận tải hàng hóa nội địa (Hoa Kỳ so với Nhật Bản)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu đối chiếu tỷ trọng năm phương thức vận tải hàng hóa nội địa tại Hoa Kỳ và Nhật Bản. Vận tải đường bộ đứng đầu ở cả hai quốc gia (51% tại Nhật Bản và 44% tại Hoa Kỳ), nhưng phần còn lại phân hóa rõ: Nhật Bản phụ thuộc lớn vào đường thủy và vận tải ven biển (37% so với 8% ở Hoa Kỳ), trong khi Hoa Kỳ tận dụng mạnh mạng lưới đường sắt (29% so với 6%) và đường ống dẫn (16% so với 4%); vận tải hàng không chỉ chiếm tỷ lệ rất nhỏ ở cả hai nước.",
+    "modelSentences": [
+      {
+        "en": "The two pie charts compare the modal split of domestic cargo transport across five freight categories in the United States and Japan.",
+        "vi": "Hai biểu đồ tròn so sánh cơ cấu phân bổ phương thức vận tải hàng hóa nội địa qua năm nhóm vận chuyển tại Hoa Kỳ và Nhật Bản."
+      },
+      {
+        "en": "Overall, road freight constitutes the single largest mode in both countries, yet secondary reliance differs sharply: Japan depends heavily on waterways and coastal shipping, whereas the United States makes far greater use of rail and pipelines.",
+        "vi": "Nhìn chung, vận tải đường bộ cấu thành phương thức đơn lẻ lớn nhất ở cả hai quốc gia, song sự phụ thuộc vào các phương thức thứ cấp lại khác biệt sâu sắc: Nhật Bản dựa nhiều vào đường thủy và vận tải ven biển, trong khi Hoa Kỳ sử dụng đường sắt và đường ống dẫn với quy mô lớn hơn nhiều."
+      },
+      {
+        "en": "Road transport accounts for just over half of domestic cargo in Japan at 51%, compared with 44% in the United States.",
+        "vi": "Vận tải đường bộ chiếm nhỉnh hơn một nửa lượng hàng hóa nội địa tại Nhật Bản với 51%, so với mức 44% tại Hoa Kỳ."
+      },
+      {
+        "en": "The sharpest contrast emerges in waterways and coastal shipping, which carry 37% of Japanese freight, more than four times the 8% proportion recorded in the United States.",
+        "vi": "Sự tương phản rõ nét nhất xuất hiện ở đường thủy và vận tải biển ven bờ, vốn chuyên chở 37% lượng hàng hóa của Nhật Bản, cao hơn gấp bốn lần tỷ trọng 8% ghi nhận tại Hoa Kỳ."
+      },
+      {
+        "en": "Together, road and maritime routes handle nearly nine tenths of Japan's domestic cargo.",
+        "vi": "Tính chung, tuyến đường bộ và đường biển đảm nhận gần chín phần mười tổng lượng hàng hóa nội địa của Nhật Bản."
+      },
+      {
+        "en": "Conversely, land-based bulk networks play a substantially larger role in the United States.",
+        "vi": "Ngược lại, các mạng lưới vận chuyển hàng rời trên đất liền đóng vai trò lớn hơn đáng kể tại Hoa Kỳ."
+      },
+      {
+        "en": "Rail freight transports 29% of American goods, nearly five times Japan's 6% share, while pipelines carry 16% versus just 4% in Japan.",
+        "vi": "Đường sắt chở 29% hàng hóa của Mỹ, gần gấp năm lần mức 6% của Nhật Bản, trong khi đường ống dẫn vận chuyển 16% so với chỉ 4% tại Nhật Bản."
+      },
+      {
+        "en": "Finally, air cargo remains marginal in both nations, accounting for 3% and 2% respectively.",
+        "vi": "Cuối cùng, vận tải hàng không vẫn ở mức rất nhỏ tại cả hai quốc gia, lần lượt chiếm 3% và 2%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "the modal split of domestic cargo",
+        "lemma": "the modal split of domestic cargo",
+        "pos": "phrase",
+        "viMeaning": "cơ cấu phân chia theo phương thức vận tải hàng hóa nội địa",
+        "explanationVi": "Thuật ngữ chuyên ngành chuẩn xác khi mô tả tỷ trọng các loại hình giao thông hay vận tải (đường bộ, đường sắt, đường thủy)."
+      },
+      {
+        "term": "secondary reliance differs sharply",
+        "lemma": "secondary reliance differs sharply",
+        "pos": "phrase",
+        "viMeaning": "mức độ phụ thuộc vào phương thức đứng sau khác biệt rõ rệt",
+        "explanationVi": "Cụm từ cô đọng giúp tóm tắt sự phân hóa ở nhóm lựa chọn thứ hai sau phương thức dẫn đầu chung."
+      },
+      {
+        "term": "the sharpest contrast emerges in",
+        "lemma": "the sharpest contrast emerges in",
+        "pos": "phrase",
+        "viMeaning": "sự tương phản rõ nét nhất xuất hiện ở",
+        "explanationVi": "Cách dẫn dắt trực tiếp vào cặp số liệu có khoảng cách chênh lệch lớn nhất giữa hai đối tượng."
+      },
+      {
+        "term": "nearly nine tenths of",
+        "lemma": "nearly nine tenths of",
+        "pos": "phrase",
+        "viMeaning": "gần chín phần mười",
+        "explanationVi": "Quy đổi tổng 51% cộng 37% thành 88% sang phân số xấp xỉ giúp thể hiện khả năng xử lý số liệu linh hoạt ở band cao."
+      },
+      {
+        "term": "remains marginal in both nations",
+        "lemma": "remain marginal in both nations",
+        "pos": "phrase",
+        "viMeaning": "vẫn giữ tỷ trọng không đáng kể ở cả hai quốc gia",
+        "explanationVi": "Tính từ marginal là lựa chọn từ vựng đắt giá cho các con số siêu nhỏ như 2% và 3%."
+      }
+    ]
+  },
+  {
+    "id": "wt1-128",
+    "promptVi": "Các biểu đồ tròn dưới đây cho thấy cách một tổ chức từ thiện quốc tế phân bổ chi tiêu hằng năm qua năm lĩnh vực vào năm 2010 và năm 2022. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Cơ cấu chi tiêu của tổ chức từ thiện quốc tế (2010 so với 2022)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu trình bày sự thay đổi trong cơ cấu chi tiêu hằng năm của một tổ chức từ thiện quốc tế giữa năm 2010 và năm 2022. Tổ chức này chuyển trọng tâm từ cứu trợ khẩn cấp (giảm từ 37% xuống 23%) sang các phòng khám y tế (tăng từ 18% lên 31%) và chương trình giáo dục (tăng từ 24% lên 29%), đồng thời cắt giảm dần chi phí vận hành ngoài chương trình như gây quỹ (từ 13% xuống 11%) và hành chính (từ 8% xuống 6%).",
+    "modelSentences": [
+      {
+        "en": "The two pie charts illustrate how an international charity divided its annual spending across five operational categories in 2010 and 2022.",
+        "vi": "Hai biểu đồ tròn minh họa cách một tổ chức từ thiện quốc tế phân chia chi tiêu hằng năm qua năm hạng mục hoạt động vào năm 2010 và năm 2022."
+      },
+      {
+        "en": "Overall, the organization shifted its primary focus from emergency relief toward long-term healthcare and education initiatives, while gradually reducing the proportions allocated to fundraising and administration.",
+        "vi": "Nhìn chung, tổ chức này đã chuyển trọng tâm chính từ cứu trợ khẩn cấp sang các sáng kiến y tế và giáo dục dài hạn, đồng thời giảm dần tỷ trọng phân bổ cho hoạt động gây quỹ và quản lý hành chính."
+      },
+      {
+        "en": "In 2010, emergency relief absorbed the largest share of annual expenditure at 37%, well ahead of education programs (24%) and healthcare clinics (18%).",
+        "vi": "Vào năm 2010, cứu trợ khẩn cấp chiếm tỷ trọng chi tiêu hằng năm lớn nhất với 37%, bỏ xa các chương trình giáo dục (24%) và phòng khám y tế (18%)."
+      },
+      {
+        "en": "By 2022, however, emergency aid had dropped by fourteen percentage points to 23%, falling to third place.",
+        "vi": "Tuy nhiên, đến năm 2022, viện trợ khẩn cấp đã giảm mười bốn điểm phần trăm xuống còn 23%, tụt xuống vị trí thứ ba."
+      },
+      {
+        "en": "Over the same twelve-year period, spending on healthcare clinics rose sharply to 31% to become the leading expenditure category, while education programs expanded moderately from 24% to 29%.",
+        "vi": "Trong cùng giai đoạn mười hai năm, chi tiêu cho các phòng khám y tế tăng mạnh lên 31% để trở thành hạng mục chi tiêu dẫn đầu, trong khi các chương trình giáo dục mở rộng vừa phải từ 24% lên 29%."
+      },
+      {
+        "en": "Meanwhile, non-program overhead costs declined slightly across both support areas.",
+        "vi": "Trong khi đó, các chi phí vận hành ngoài chương trình đều giảm nhẹ ở cả hai mảng hỗ trợ."
+      },
+      {
+        "en": "Fundraising and promotion dipped from 13% in 2010 to 11% in 2022, and administrative expenses fell from 8% to 6%.",
+        "vi": "Hoạt động gây quỹ và quảng bá nhích giảm từ 13% vào năm 2010 xuống 11% vào năm 2022, còn chi phí hành chính giảm từ 8% xuống 6%."
+      },
+      {
+        "en": "Consequently, direct field programs accounted for 83% of total expenditure by 2022, up from 79% in 2010.",
+        "vi": "Nhờ đó, các chương trình thực địa trực tiếp đã chiếm 83% tổng chi tiêu tính đến năm 2022, tăng so với mức 79% vào năm 2010."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "shifted its priority from ... toward",
+        "lemma": "shift one's priority from ... toward",
+        "pos": "phrase",
+        "viMeaning": "chuyển ưu tiên từ ... sang",
+        "explanationVi": "Cấu trúc giúp tóm tắt định hướng thay đổi ngân sách giữa hai thời điểm một cách rõ ràng ở đoạn tổng quan."
+      },
+      {
+        "term": "fell to third place",
+        "lemma": "fall to third place",
+        "pos": "phrase",
+        "viMeaning": "tụt xuống vị trí thứ ba",
+        "explanationVi": "Cách nêu thay đổi thứ hạng ngắn gọn khi một hạng mục mất ngôi đầu sau một đợt sụt giảm mạnh."
+      },
+      {
+        "term": "non-program overhead costs",
+        "lemma": "non-program overhead costs",
+        "pos": "phrase",
+        "viMeaning": "chi phí vận hành gián tiếp ngoài chương trình",
+        "explanationVi": "Thuật ngữ chuẩn xác trong báo cáo tài chính và tổ chức phi lợi nhuận để gộp chung chi phí hành chính và gây quỹ."
+      },
+      {
+        "term": "dipped from ... to ...",
+        "lemma": "dip from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "giảm nhẹ từ ... xuống ...",
+        "explanationVi": "Động từ dip đặc biệt thích hợp cho những mức giảm nhỏ khoảng 2% đến 3% như từ 13% xuống 11%."
+      },
+      {
+        "term": "direct field programs accounted for",
+        "lemma": "direct field programs account for",
+        "pos": "phrase",
+        "viMeaning": "các chương trình thực địa trực tiếp chiếm",
+        "explanationVi": "Cách gộp ba hạng mục trực tiếp lại (83% so với 79%) để rút ra nhận xét tổng hợp ấn tượng cuối bài."
+      }
+    ]
+  },
+  {
+    "id": "wt1-129",
+    "promptVi": "Các biểu đồ tròn dưới đây so sánh cách hai nhóm tuổi phân bổ thời gian sử dụng màn hình điện thoại thông minh hằng ngày qua năm nhóm hoạt động. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Thời gian sử dụng màn hình điện thoại hằng ngày theo nhóm tuổi",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh thói quen sử dụng điện thoại thông minh hằng ngày giữa nhóm tuổi 18 đến 29 và nhóm từ 50 tuổi trở lên. Người trẻ dành phần lớn thời gian cho mạng xã hội (36%), xem video trực tuyến (28%) và chơi game (12%), trong khi nhóm lớn tuổi ưu tiên nhắn tin gọi điện (38% so với 17% ở người trẻ) cũng như đọc tin tức và dùng tiện ích thiết thực (29% so với 7%).",
+    "modelSentences": [
+      {
+        "en": "The two pie charts compare the distribution of daily smartphone screen time across five activities between adults aged 18 to 29 and those aged 50 and over.",
+        "vi": "Hai biểu đồ tròn so sánh sự phân bổ thời gian nhìn màn hình điện thoại thông minh hằng ngày qua năm hoạt động giữa người trưởng thành từ 18 đến 29 tuổi và nhóm từ 50 tuổi trở lên."
+      },
+      {
+        "en": "Overall, younger users devote most of their screen time to social media and video entertainment, whereas older users prioritize direct communication, news, and practical utilities.",
+        "vi": "Nhìn chung, người dùng trẻ tuổi dành phần lớn thời gian dùng điện thoại cho mạng xã hội và giải trí video, trong khi người lớn tuổi ưu tiên giao tiếp trực tiếp, tin tức và các tiện ích thiết thực."
+      },
+      {
+        "en": "In the 18 to 29 bracket, social networking takes the largest share at 36%, followed by video streaming at 28%.",
+        "vi": "Ở nhóm tuổi từ 18 đến 29, mạng xã hội chiếm tỷ trọng lớn nhất với 36%, theo sau là xem video trực tuyến ở mức 28%."
+      },
+      {
+        "en": "Together, these two activities account for nearly two thirds of younger adults' usage, more than double the corresponding proportions among users aged 50 and over, at 16% and 13% respectively.",
+        "vi": "Cộng lại, hai hoạt động này chiếm gần hai phần ba thời lượng sử dụng của người trẻ, cao hơn gấp đôi so với tỷ trọng tương ứng ở nhóm người dùng từ 50 tuổi trở lên, vốn lần lượt chỉ ở mức 16% và 13%."
+      },
+      {
+        "en": "Mobile gaming is also three times as prominent in the younger cohort (12% versus 4%).",
+        "vi": "Chơi trò chơi trên di động cũng phổ biến gấp ba lần ở nhóm tuổi trẻ (12% so với 4%)."
+      },
+      {
+        "en": "By contrast, communication and information dominate among older adults.",
+        "vi": "Ngược lại, liên lạc và tiếp cận thông tin chiếm ưu thế ở nhóm người lớn tuổi."
+      },
+      {
+        "en": "Messaging and calls represent 38% of screen time in the 50 and over group, over twice the 17% recorded by younger users.",
+        "vi": "Nhắn tin và gọi điện đại diện cho 38% thời gian dùng màn hình ở nhóm từ 50 tuổi trở lên, cao hơn gấp đôi mức 17% ghi nhận ở người dùng trẻ."
+      },
+      {
+        "en": "Similarly, news and utilities make up 29% of older adults' usage, more than four times the 7% share seen in the younger group.",
+        "vi": "Tương tự, tin tức và các tiện ích chiếm 29% thời lượng sử dụng của người lớn tuổi, cao hơn gấp bốn lần tỷ trọng 7% thấy ở nhóm trẻ."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "devote most of their screen time to",
+        "lemma": "devote most of one's screen time to",
+        "pos": "phrase",
+        "viMeaning": "dành phần lớn thời gian dùng màn hình cho",
+        "explanationVi": "Động từ devote ... to mang sắc thái trang trọng hơn spend ... on khi mô tả sự phân bổ thời gian."
+      },
+      {
+        "term": "the corresponding proportions among",
+        "lemma": "the corresponding proportions among",
+        "pos": "phrase",
+        "viMeaning": "các tỷ trọng tương ứng ở nhóm",
+        "explanationVi": "Từ corresponding giúp đối chiếu trực tiếp hai cặp hạng mục giống nhau giữa hai nhóm tuổi mà không cần nhắc lại tên hoạt động."
+      },
+      {
+        "term": "three times as prominent in",
+        "lemma": "three times as prominent in",
+        "pos": "phrase",
+        "viMeaning": "phổ biến gấp ba lần ở",
+        "explanationVi": "Cấu trúc so sánh gấp bội với tính từ prominent (12% so với 4%) giúp câu văn đa dạng hơn cấu trúc three times higher than."
+      },
+      {
+        "term": "prioritize direct communication and practical utilities",
+        "lemma": "prioritize direct communication and practical utilities",
+        "pos": "phrase",
+        "viMeaning": "ưu tiên giao tiếp trực tiếp và các tiện ích thiết thực",
+        "explanationVi": "Động từ prioritize giúp khái quát rõ thói quen sử dụng của một nhóm đối tượng trong phần Overview."
+      },
+      {
+        "term": "more than four times the ... share seen in",
+        "lemma": "more than four times the ... share seen in",
+        "pos": "phrase",
+        "viMeaning": "cao hơn gấp bốn lần tỷ trọng thấy ở",
+        "explanationVi": "Cụm so sánh bội số dùng phân từ quá khứ seen in giúp nối số liệu của nhóm tham chiếu một cách mạch lạc."
+      }
+    ]
+  },
+  {
+    "id": "wt1-130",
+    "promptVi": "Các biểu đồ tròn dưới đây cho thấy thành phần rác thải chôn lấp đô thị tại một thành phố vào năm 2005 và cơ cấu mục tiêu cho năm 2035. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Thành phần rác thải chôn lấp đô thị (2005 so với mục tiêu 2035)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "%",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh cơ cấu rác thải chôn lấp của một thành phố vào năm 2005 và mục tiêu đến năm 2035. Tỷ trọng rác hữu cơ (từ 39% xuống 16%) và giấy bìa (từ 25% xuống 13%) được đặt mục tiêu cắt giảm mạnh, khiến vải dệt và vật liệu tổng hợp (tăng hơn ba lần từ 10% lên 34%) cùng nhựa (tăng từ 18% lên 28%) trở thành thành phần chính còn lại trong bãi chôn lấp, trong khi thủy tinh và kim loại hầu như không đổi (từ 8% lên 9%).",
+    "modelSentences": [
+      {
+        "en": "The two pie charts compare the breakdown of municipal landfill waste by material in 2005 with the city's target composition for 2035.",
+        "vi": "Hai biểu đồ tròn so sánh cơ cấu rác thải chôn lấp đô thị theo chất liệu vào năm 2005 với thành phần mục tiêu của thành phố cho năm 2035."
+      },
+      {
+        "en": "Overall, organic matter and paper are targeted to decline steeply in share, leaving textiles, composites, and plastics as the dominant proportions of landfill waste by 2035.",
+        "vi": "Nhìn chung, chất hữu cơ và giấy được đặt mục tiêu giảm mạnh về tỷ trọng, khiến vải dệt, vật liệu tổng hợp và nhựa trở thành các thành phần chiếm ưu thế trong rác thải chôn lấp vào năm 2035."
+      },
+      {
+        "en": "In 2005, organic waste constituted the single largest component at 39%, followed by paper and cardboard at 25%, meaning these two biodegradable materials accounted for nearly two thirds of all landfilled rubbish.",
+        "vi": "Vào năm 2005, rác thải hữu cơ cấu thành phần đơn lẻ lớn nhất với 39%, theo sau là giấy và bìa cứng ở mức 25%, đồng nghĩa hai loại vật liệu phân hủy sinh học này chiếm gần hai phần ba tổng lượng rác mang đi chôn lấp."
+      },
+      {
+        "en": "Under the 2035 plan, however, the proportion of organic waste is targeted to drop by more than half to 16%, while paper and cardboard are projected to fall almost twofold to 13%.",
+        "vi": "Tuy nhiên, theo kế hoạch năm 2035, tỷ trọng rác hữu cơ được đặt mục tiêu giảm hơn một nửa xuống còn 16%, trong khi giấy và bìa cứng dự kiến giảm gần gấp đôi xuống mức 13%."
+      },
+      {
+        "en": "Conversely, the shares of harder-to-recycle materials in remaining landfill waste are expected to rise considerably.",
+        "vi": "Ngược lại, tỷ trọng của các vật liệu khó tái chế hơn trong lượng rác chôn lấp còn lại dự kiến sẽ tăng đáng kể."
+      },
+      {
+        "en": "Textiles and composites, which represented just 10% in 2005, are forecast to more than triple in share to 34%, overtaking all other categories.",
+        "vi": "Vải dệt và vật liệu tổng hợp, vốn chỉ chiếm 10% vào năm 2005, được dự báo tăng hơn gấp ba lần về tỷ trọng lên 34%, vượt qua mọi hạng mục khác."
+      },
+      {
+        "en": "Plastics are similarly projected to grow from 18% to 28%, whereas glass and metals are anticipated to remain nearly unchanged, edging from 8% to 9%.",
+        "vi": "Nhựa cũng được dự kiến tăng tương tự từ 18% lên 28%, trong khi thủy tinh và kim loại được kỳ vọng duy trì gần như không đổi, nhích nhẹ từ 8% lên 9%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "are targeted to decline steeply in share",
+        "lemma": "be targeted to decline steeply in share",
+        "pos": "phrase",
+        "viMeaning": "được đặt mục tiêu giảm mạnh về tỷ trọng",
+        "explanationVi": "Cụm bị động are targeted to phù hợp hơn will hay are predicted to khi đề bài nêu mục tiêu quy hoạch (target composition)."
+      },
+      {
+        "term": "under the 2035 plan",
+        "lemma": "under the ... plan",
+        "pos": "phrase",
+        "viMeaning": "theo kế hoạch năm 2035",
+        "explanationVi": "Cụm trạng ngữ mở đầu câu chính xác khi chuyển sang trình bày các chỉ tiêu tương lai trong bản kế hoạch."
+      },
+      {
+        "term": "fall almost twofold to",
+        "lemma": "fall almost twofold to",
+        "pos": "phrase",
+        "viMeaning": "giảm gần một nửa xuống còn",
+        "explanationVi": "Diễn đạt mức giảm xấp xỉ một nửa (từ 25% xuống 13%) một cách trang trọng và chuẩn xác về mặt định lượng."
+      },
+      {
+        "term": "more than triple in share to",
+        "lemma": "more than triple in share to",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn gấp ba lần tỷ trọng lên",
+        "explanationVi": "Cụm động từ chỉ mức tăng vượt mốc gấp ba (10% lên 34%), nhấn mạnh vào tỷ trọng (in share) của cơ cấu hình tròn."
+      },
+      {
+        "term": "are anticipated to remain nearly unchanged",
+        "lemma": "be anticipated to remain nearly unchanged",
+        "pos": "phrase",
+        "viMeaning": "được dự kiến duy trì gần như không đổi",
+        "explanationVi": "Cách mô tả số liệu tương lai hầu như đi ngang (từ 8% lên 9%) với sắc thái dự báo khách quan."
+      }
+    ]
+  }
+]

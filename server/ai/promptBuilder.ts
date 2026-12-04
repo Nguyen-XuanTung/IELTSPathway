@@ -81,7 +81,7 @@ export function buildManualGeminiUltraWritingPrompt(input: {
     "- <điểm tốt kèm trích dẫn trong bài>",
     "",
     "Top Errors:",
-    "- <lỗi ảnh hưởng điểm lớn nhất, trích nguyên văn và giải thích cách sửa>",
+    "- <lỗi ảnh hưởng điểm lớn nhất: trích nguyên văn câu viết, ý người viết định nói, lỗi sai chính, câu đã sửa, nghĩa tiếng Việt câu đã sửa, lý do sửa và mẹo áp dụng sang câu khác>",
     "",
     "Minimal Fix:",
     "<viết lại giữ nguyên ý và cấu trúc của học viên, chỉ sửa lỗi thực sự>",

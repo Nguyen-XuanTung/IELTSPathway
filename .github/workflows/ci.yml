@@ -31,6 +31,9 @@ jobs:
       - name: Validate curriculum content and anti-slop rules
         run: npm run validate:content
 
+      - name: Validate bilingual translations coverage and anti-slop rules
+        run: npm run validate:translations
+
       - name: Typecheck TypeScript
         run: npm run typecheck
 

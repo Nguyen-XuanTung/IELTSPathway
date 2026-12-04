@@ -21,6 +21,10 @@ export default {
   async fetch(request: Request, env: WorkerEnv): Promise<Response> {
     const url = new URL(request.url);
 
+    if (url.pathname.startsWith("/_translations/")) {
+      return new Response("Not Found", { status: 404 });
+    }
+
     if (url.pathname.startsWith("/api/")) {
       const db = new D1CloudAdapter(env.DB);
       const contentRepo = new D1ContentRepository(env.DB);
@@ -37,7 +41,14 @@ export default {
         CF_ACCESS_ALLOWED_EMAIL: env.CF_ACCESS_ALLOWED_EMAIL,
         GEMINI_API_KEY: env.GEMINI_API_KEY,
       };
-      const app = createApiApp({ db, contentRepo, authEnv });
+      const translationLoader = async (relPath: string): Promise<unknown | null> => {
+        const cleanPath = relPath.replace(/^\/+/, "");
+        const assetUrl = new URL(`/_translations/${cleanPath}`, request.url);
+        const res = await env.ASSETS.fetch(new Request(assetUrl));
+        if (!res.ok) return null;
+        return res.json();
+      };
+      const app = createApiApp({ db, contentRepo, authEnv, translationLoader });
       return app.fetch(request);
     }
 

@@ -1,0 +1,768 @@
+[
+  {
+    "id": "wt1-131",
+    "promptVi": "Bảng dưới đây so sánh mạng lưới đường sắt quốc gia của năm quốc gia trong năm 2023 dựa trên bốn chỉ số: tổng chiều dài đường ray, tỷ lệ điện khí hóa, lượng hành khách hằng năm và tỷ lệ đúng giờ.",
+    "visual": {
+      "titleVi": "Mạng lưới đường sắt quốc gia tại năm quốc gia (2023)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh mạng lưới đường sắt của năm quốc gia trong năm 2023. Nhìn chung, các hệ thống ở châu Âu có tổng chiều dài đường ray lớn hơn, trong khi hai quốc gia châu Á lại vượt trội về tỷ lệ điện khí hóa và độ đúng giờ, với Nhật Bản dẫn đầu về lượng khách (2450 triệu lượt) và tỷ lệ đúng giờ (96%), còn Đức có mạng lưới dài nhất (33.4 nghìn km) nhưng tỷ lệ đúng giờ thấp nhất (74%).",
+    "modelSentences": [
+      {
+        "en": "The table compares five national railway systems in 2023 in terms of track length, proportion of electrified lines, yearly passenger numbers, and punctuality.",
+        "vi": "Bảng số liệu so sánh năm hệ thống đường sắt quốc gia trong năm 2023 xét về chiều dài đường ray, tỷ lệ tuyến được điện khí hóa, lượng hành khách hằng năm và độ đúng giờ."
+      },
+      {
+        "en": "Overall, European networks were generally longer, whereas the two Asian systems achieved noticeably higher electrification and punctuality rates.",
+        "vi": "Nhìn chung, các mạng lưới tại châu Âu thường có quy mô dài hơn, trong khi hai hệ thống ở châu Á đạt tỷ lệ điện khí hóa và mức độ đúng giờ cao hơn đáng kể."
+      },
+      {
+        "en": "Japan stood out as the busiest and most reliable network despite ranking third in physical size.",
+        "vi": "Nhật Bản nổi bật là mạng lưới nhộn nhịp và đáng tin cậy nhất dù chỉ đứng thứ ba về quy mô chiều dài."
+      },
+      {
+        "en": "Focusing on the two Asian countries, Japan operated 20.1 thousand km of track, 81% of which was electrified, while transporting a peak of 2450 million passengers at a 96% on-time rate.",
+        "vi": "Xét riêng hai quốc gia châu Á, Nhật Bản vận hành 20.1 nghìn km đường ray với 81% được điện khí hóa, đồng thời chuyên chở lượng khách cao nhất là 2450 triệu lượt với tỷ lệ đúng giờ đạt 96%."
+      },
+      {
+        "en": "South Korea possessed by far the smallest network at just 4.2 thousand km, yet 78% of its lines were electrified, enabling it to carry 1140 million riders with 94% punctuality.",
+        "vi": "Hàn Quốc sở hữu mạng lưới nhỏ nhất với khoảng cách rất xa, chỉ 4.2 nghìn km, nhưng có tới 78% số tuyến được điện khí hóa, giúp nước này phục vụ 1140 triệu lượt hành khách với độ đúng giờ 94%."
+      },
+      {
+        "en": "Among the European nations, Germany maintained the most extensive network at 33.4 thousand km and served 1980 million passengers, although only 62% was electrified and punctuality was the lowest at 74%.",
+        "vi": "Trong nhóm các nước châu Âu, Đức duy trì mạng lưới rộng lớn nhất ở mức 33.4 nghìn km và phục vụ 1980 triệu lượt hành khách, dù chỉ 62% được điện khí hóa và tỷ lệ đúng giờ thấp nhất ở mức 74%."
+      },
+      {
+        "en": "France ran 27.8 thousand km of rail with 60% electrification, carrying 1260 million commuters at 86% punctuality.",
+        "vi": "Pháp vận hành 27.8 nghìn km đường sắt với tỷ lệ điện khí hóa 60%, chuyên chở 1260 triệu lượt người đi lại với độ đúng giờ 86%."
+      },
+      {
+        "en": "Spain recorded 15.6 thousand km and 89% reliability, but drew the smallest ridership at 530 million.",
+        "vi": "Tây Ban Nha ghi nhận 15.6 nghìn km đường ray và độ tin cậy 89%, nhưng thu hút lượng hành khách ít nhất với 530 triệu lượt."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "in terms of track length",
+        "lemma": "in terms of ...",
+        "pos": "phrase",
+        "viMeaning": "xét về chiều dài đường ray",
+        "explanationVi": "Cụm giới từ học thuật dùng để nêu các tiêu chí so sánh trong câu mở bài hoặc thân bài."
+      },
+      {
+        "term": "stood out as the busiest and most reliable",
+        "lemma": "stand out as the ...",
+        "pos": "phrase",
+        "viMeaning": "nổi bật là ... bận rộn nhất và đáng tin cậy nhất",
+        "explanationVi": "Dùng trong đoạn tổng quan hoặc mở đầu thân bài để nhấn mạnh đối tượng dẫn đầu ở nhiều tiêu chí cùng lúc."
+      },
+      {
+        "term": "possessed by far the smallest network at",
+        "lemma": "possess by far the smallest ... at",
+        "pos": "phrase",
+        "viMeaning": "sở hữu mạng lưới nhỏ nhất với khoảng cách vượt trội ở mức",
+        "explanationVi": "Cấu trúc so sánh nhất kết hợp by far giúp nhấn mạnh sự chênh lệch rất lớn giữa mức thấp nhất và các đối tượng còn lại."
+      },
+      {
+        "term": "maintained the most extensive network",
+        "lemma": "maintain the most extensive ...",
+        "pos": "phrase",
+        "viMeaning": "duy trì mạng lưới rộng lớn nhất",
+        "explanationVi": "Thay thế cho cách diễn đạt đơn giản như had the longest, giúp vốn từ miêu tả quy mô hạ tầng tự nhiên và học thuật hơn."
+      }
+    ]
+  },
+  {
+    "id": "wt1-132",
+    "promptVi": "Bảng số liệu thể hiện thời gian chờ trung vị, tính bằng ngày, đối với phẫu thuật tự chọn tại năm khoa bệnh viện thuộc một dịch vụ y tế quốc gia vào các năm 2015, 2019 và 2023.",
+    "visual": {
+      "titleVi": "Thời gian chờ trung vị cho phẫu thuật tự chọn theo khoa",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phân tích thời gian chờ trung vị (tính theo ngày) đối với phẫu thuật tự chọn tại năm chuyên khoa trong các năm 2015, 2019 và 2023. Nhìn chung, thời gian chờ tăng lên ở cả năm khoa, đặc biệt tăng mạnh từ năm 2019 đến 2023, trong đó chấn thương chỉnh hình luôn có thời gian chờ lâu nhất (từ 78 lên 134 ngày) và tim mạch duy trì mức thấp nhất dù nhích lên vào cuối giai đoạn (từ 32 xuống 30 rồi lên 41 ngày).",
+    "modelSentences": [
+      {
+        "en": "The table illustrates median waiting periods for scheduled surgery across five medical departments in 2015, 2019, and 2023, measured in days.",
+        "vi": "Bảng số liệu minh họa thời gian chờ trung vị đối với các ca phẫu thuật theo lịch hẹn tại năm chuyên khoa y tế vào các năm 2015, 2019 và 2023, được đo bằng đơn vị ngày."
+      },
+      {
+        "en": "Overall, patient waits lengthened across all five specialties over the eight-year period, with the sharpest increases occurring between 2019 and 2023.",
+        "vi": "Nhìn chung, thời gian chờ của bệnh nhân đã kéo dài ra ở cả năm chuyên khoa trong giai đoạn tám năm, trong đó mức tăng mạnh nhất diễn ra từ năm 2019 đến 2023."
+      },
+      {
+        "en": "Orthopaedics consistently recorded the longest delays, whereas cardiology maintained the shortest waits throughout.",
+        "vi": "Khoa chấn thương chỉnh hình luôn ghi nhận thời gian chờ lâu nhất, trong khi khoa tim mạch duy trì thời gian chờ ngắn nhất trong suốt giai đoạn."
+      },
+      {
+        "en": "In the two slowest-moving departments, orthopaedic patients waited a median of 78 days in 2015, rising moderately to 92 days in 2019 before climbing steeply to 134 days by 2023.",
+        "vi": "Ở hai khoa có tiến độ chậm nhất, bệnh nhân chấn thương chỉnh hình chờ trung vị 78 ngày vào năm 2015, tăng vừa phải lên 92 ngày vào năm 2019 trước khi tăng vọt lên 134 ngày vào năm 2023."
+      },
+      {
+        "en": "A comparable trajectory appeared in ophthalmology, where the median wait edged up from 64 days in 2015 to 71 days in 2019, then jumped by 37 days to reach 108 days in 2023.",
+        "vi": "Xu hướng tương tự cũng xuất hiện ở khoa nhãn khoa, nơi thời gian chờ trung vị nhích lên từ 64 ngày năm 2015 lên 71 ngày năm 2019, rồi tăng vọt thêm 37 ngày để chạm mức 108 ngày vào năm 2023."
+      },
+      {
+        "en": "The remaining three specialties had noticeably shorter waiting periods.",
+        "vi": "Ba chuyên khoa còn lại có khoảng thời gian chờ ngắn hơn rõ rệt."
+      },
+      {
+        "en": "General surgery delays rose from 45 days to 52 days in 2019 and accelerated to 79 days in 2023, while dermatology followed a similar path from 38 to 44 and finally 62 days.",
+        "vi": "Thời gian chờ ở khoa ngoại tổng quát tăng từ 45 ngày lên 52 ngày vào năm 2019 và tăng tốc lên 79 ngày vào năm 2023, trong khi khoa da liễu đi theo quỹ đạo tương tự từ 38 lên 44 và cuối cùng là 62 ngày."
+      },
+      {
+        "en": "Cardiology was the sole exception to steady growth, dipping from 32 days in 2015 to 30 days in 2019 before rising to 41 days in 2023.",
+        "vi": "Khoa tim mạch là ngoại lệ duy nhất không tăng liên tục khi giảm nhẹ từ 32 ngày vào năm 2015 xuống 30 ngày vào năm 2019 trước khi tăng lên 41 ngày vào năm 2023."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "median waiting periods for scheduled surgery",
+        "lemma": "median waiting period for ...",
+        "pos": "phrase",
+        "viMeaning": "thời gian chờ trung vị cho phẫu thuật theo lịch hẹn",
+        "explanationVi": "Cách diễn đạt đồng nghĩa giúp tránh lặp lại nguyên văn median waiting times và elective surgery từ đề bài."
+      },
+      {
+        "term": "consistently recorded the longest delays",
+        "lemma": "consistently record the longest delays",
+        "pos": "phrase",
+        "viMeaning": "luôn ghi nhận thời gian chậm trễ lâu nhất",
+        "explanationVi": "Dùng trạng từ consistently để nhấn mạnh thứ hạng cao nhất được giữ ổn định qua tất cả các mốc thời gian."
+      },
+      {
+        "term": "edged up from ... to ...",
+        "lemma": "edge up from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "nhích nhẹ từ ... lên ...",
+        "explanationVi": "Động từ diễn tả mức tăng nhỏ và từ tốn trước một giai đoạn bứt phá mạnh phía sau."
+      },
+      {
+        "term": "was the sole exception to steady growth",
+        "lemma": "be the sole exception to steady growth",
+        "pos": "phrase",
+        "viMeaning": "là ngoại lệ duy nhất đối với đà tăng liên tục",
+        "explanationVi": "Rất hữu ích khi tách một đối tượng có nhịp giảm nhẹ hoặc đi ngược xu hướng chung ở cuối đoạn thân bài."
+      }
+    ]
+  },
+  {
+    "id": "wt1-133",
+    "promptVi": "Bảng dưới đây trình bày số lượng tài liệu hiện đang lưu trữ theo bốn loại hình phương tiện tại bốn hệ thống thư viện công cộng thành phố, tính theo đơn vị nghìn.",
+    "visual": {
+      "titleVi": "Bộ sưu tập của các thư viện công cộng theo định dạng tài liệu",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh số lượng tài liệu hiện có tại bốn hệ thống thư viện công cộng theo bốn định dạng. Nhìn chung, sách in vẫn chiếm tỷ trọng lớn nhất ở ba trên bốn hệ thống, trong khi các thư viện có ít sách in hơn lại sở hữu kho sách điện tử và sách nói phong phú hơn; Westminster dẫn đầu về sách in (560 nghìn) và tạp chí định kỳ (70 nghìn), còn Eastbrook là nơi duy nhất có sách điện tử (210 nghìn) vượt qua sách in (190 nghìn).",
+    "modelSentences": [
+      {
+        "en": "The table compares the current holdings of four municipal public library systems across four format types, measured in thousands of items.",
+        "vi": "Bảng số liệu so sánh lượng tài liệu hiện có của bốn hệ thống thư viện công cộng thành phố theo bốn loại định dạng, được đo bằng nghìn tài liệu."
+      },
+      {
+        "en": "Overall, print books remain the largest category in three of the four networks, while libraries with smaller print collections tend to hold larger digital and audio catalogues.",
+        "vi": "Nhìn chung, sách in vẫn là hạng mục lớn nhất tại ba trong số bốn hệ thống, trong khi các thư viện có bộ sưu tập sách in nhỏ hơn thường sở hữu danh mục tài liệu số và sách nói lớn hơn."
+      },
+      {
+        "en": "Westminster leads in traditional print materials, whereas Riverdale and Eastbrook show stronger digital focus.",
+        "vi": "Westminster dẫn đầu về tài liệu in truyền thống, trong khi Riverdale và Eastbrook thể hiện định hướng mạnh hơn về tài liệu số."
+      },
+      {
+        "en": "Westminster holds the largest print collection at 560 thousand books and the highest number of periodicals at 70 thousand, yet it maintains the smallest digital stock with 150 thousand e-books and 55 thousand audiobooks.",
+        "vi": "Westminster nắm giữ bộ sưu tập sách in lớn nhất với 560 nghìn cuốn và số lượng ấn phẩm định kỳ cao nhất ở mức 70 nghìn, nhưng lại duy trì kho tài liệu số nhỏ nhất với 150 nghìn sách điện tử và 55 nghìn sách nói."
+      },
+      {
+        "en": "Northgate follows a similar traditional profile, containing 420 thousand print volumes alongside 185 thousand e-books, 65 thousand audiobooks, and 40 thousand periodicals.",
+        "vi": "Northgate có cơ cấu truyền thống tương tự khi lưu trữ 420 nghìn đầu sách in cùng 185 nghìn sách điện tử, 65 nghìn sách nói và 40 nghìn ấn phẩm định kỳ."
+      },
+      {
+        "en": "By contrast, Riverdale houses the largest e-book collection at 240 thousand titles, complementing its 310 thousand print books, 85 thousand audiobooks, and 35 thousand periodicals.",
+        "vi": "Ngược lại, Riverdale sở hữu bộ sưu tập sách điện tử lớn nhất với 240 nghìn đầu sách, bổ sung cho 310 nghìn sách in, 85 nghìn sách nói và 35 nghìn ấn phẩm định kỳ."
+      },
+      {
+        "en": "Eastbrook is the only library where e-books outnumber print books, at 210 thousand compared with 190 thousand, and it also leads in audiobooks at 95 thousand while holding just 25 thousand periodicals.",
+        "vi": "Eastbrook là thư viện duy nhất có lượng sách điện tử nhiều hơn sách in, đạt 210 nghìn so với 190 nghìn, đồng thời dẫn đầu về sách nói với 95 nghìn bản trong khi chỉ lưu giữ 25 nghìn ấn phẩm định kỳ."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "remain the largest category in",
+        "lemma": "remain the largest category in",
+        "pos": "phrase",
+        "viMeaning": "vẫn là nhóm có quy mô lớn nhất tại",
+        "explanationVi": "Dùng ở thì hiện tại đơn khi bảng số liệu mô tả thực trạng hiện tại chứ không có mốc thời gian trong quá khứ."
+      },
+      {
+        "term": "follows a similar traditional profile",
+        "lemma": "follow a similar ... profile",
+        "pos": "phrase",
+        "viMeaning": "có đặc điểm cơ cấu tương tự theo hướng truyền thống",
+        "explanationVi": "Cách chuyển ý gọn gàng để gộp hai đối tượng có tỷ lệ phân bổ giống nhau trong cùng một đoạn."
+      },
+      {
+        "term": "where e-books outnumber print books",
+        "lemma": "outnumber",
+        "pos": "phrase",
+        "viMeaning": "nơi sách điện tử vượt trội về số lượng so với sách in",
+        "explanationVi": "Động từ outnumber giúp so sánh trực tiếp hai con số về mặt số lượng mà không cần lặp lại more ... than."
+      },
+      {
+        "term": "complementing its ... print books",
+        "lemma": "complement",
+        "pos": "phrase",
+        "viMeaning": "bổ sung cho lượng sách in của hệ thống này",
+        "explanationVi": "Dùng dạng V-ing sau dấu phẩy để nối danh sách các hạng mục phụ một cách mượt mà."
+      }
+    ]
+  },
+  {
+    "id": "wt1-134",
+    "promptVi": "Bảng dưới đây trình bày chi tiết sản lượng hàng hóa hằng năm, tính bằng triệu tấn mét, được xử lý tại năm cảng biển vào các năm 2010, 2016 và 2022.",
+    "visual": {
+      "titleVi": "Sản lượng hàng hóa thông qua hằng năm tại năm cảng biển",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu mô tả sản lượng hàng hóa tại năm cảng biển trong các năm 2010, 2016 và 2022. Nhìn chung, bốn trong năm cảng ghi nhận tăng trưởng trong giai đoạn 12 năm, ngoại trừ Sunnymouth suy giảm liên tục; Port Aurelia giữ vững vị trí bận rộn nhất (tăng từ 112 lên 165 triệu tấn), trong khi Veridian Bay tăng nhanh nhất (từ 64 lên 152 triệu tấn) để vươn từ hạng tư lên hạng nhì.",
+    "modelSentences": [
+      {
+        "en": "The table reports the yearly volume of cargo processed by five coastal ports in 2010, 2016, and 2022, measured in million metric tonnes.",
+        "vi": "Bảng số liệu thống kê lượng hàng hóa hằng năm được thông qua tại năm cảng biển vào các năm 2010, 2016 và 2022, tính theo đơn vị triệu tấn mét."
+      },
+      {
+        "en": "Overall, cargo throughput grew at four of the five ports over the twelve-year span, with Sunnymouth being the sole hub to experience a decline.",
+        "vi": "Nhìn chung, sản lượng hàng hóa thông qua đã tăng ở bốn trong số năm cảng suốt khoảng thời gian 12 năm, với Sunnymouth là đầu mối duy nhất ghi nhận sự sụt giảm."
+      },
+      {
+        "en": "Port Aurelia remained the busiest port throughout, while Veridian Bay recorded the most rapid expansion and rose from fourth place to second.",
+        "vi": "Port Aurelia vẫn là cảng nhộn nhịp nhất trong suốt giai đoạn, trong khi Veridian Bay đạt mức mở rộng nhanh nhất và vươn từ vị trí thứ tư lên thứ hai."
+      },
+      {
+        "en": "Looking at the top three ports in 2022, Port Aurelia led every year, climbing steadily from 112 million tonnes in 2010 to 138 million in 2016 and 165 million in 2022.",
+        "vi": "Xét ba cảng dẫn đầu vào năm 2022, Port Aurelia đứng đầu ở mọi năm, tăng đều từ 112 triệu tấn năm 2010 lên 138 triệu năm 2016 và đạt 165 triệu tấn vào năm 2022."
+      },
+      {
+        "en": "Veridian Bay achieved the sharpest growth, more than doubling from 64 million tonnes to 98 million in 2016 before reaching 152 million in 2022.",
+        "vi": "Veridian Bay đạt mức tăng trưởng mạnh nhất, tăng hơn gấp đôi từ 64 triệu tấn lên 98 triệu tấn năm 2016 trước khi chạm mức 152 triệu tấn vào năm 2022."
+      },
+      {
+        "en": "By contrast, Harborhaven expanded more modestly from 95 million to 104 million and finally 118 million tonnes, dropping to third place.",
+        "vi": "Ngược lại, Harborhaven mở rộng khiêm tốn hơn từ 95 triệu lên 104 triệu và cuối cùng đạt 118 triệu tấn, qua đó tụt xuống vị trí thứ ba."
+      },
+      {
+        "en": "Among the smaller hubs, Redcliff grew consistently from 42 million tonnes in 2010 to 56 million in 2016 and 74 million in 2022.",
+        "vi": "Trong nhóm các cảng nhỏ hơn, Redcliff tăng trưởng ổn định từ 42 triệu tấn năm 2010 lên 56 triệu năm 2016 và 74 triệu tấn năm 2022."
+      },
+      {
+        "en": "Consequently, it overtook Sunnymouth, where cargo tonnage fell from 78 million to 72 million and ended at 61 million tonnes.",
+        "vi": "Hệ quả là cảng này đã vượt qua Sunnymouth, nơi sản lượng hàng hóa giảm từ 78 triệu xuống 72 triệu và dừng ở mức 61 triệu tấn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "being the sole hub to experience a decline",
+        "lemma": "be the sole ... to experience a decline",
+        "pos": "phrase",
+        "viMeaning": "là đầu mối duy nhất chứng kiến sự sụt giảm",
+        "explanationVi": "Cấu trúc with + N + being the sole ... giúp nêu bật ngoại lệ ngay trong câu tổng quan một cách mạch lạc."
+      },
+      {
+        "term": "rose from fourth place to second",
+        "lemma": "rise from ... place to ...",
+        "pos": "phrase",
+        "viMeaning": "tăng từ vị trí thứ tư lên thứ hai",
+        "explanationVi": "Cách diễn đạt trực tiếp sự thay đổi thứ hạng giữa các mốc thời gian, rất ăn điểm ở tiêu chí Task Achievement."
+      },
+      {
+        "term": "expanded more modestly from",
+        "lemma": "expand more modestly from",
+        "pos": "phrase",
+        "viMeaning": "mở rộng ở mức khiêm tốn hơn từ",
+        "explanationVi": "Trạng từ modestly tạo sự tương phản rõ rệt sau khi vừa mô tả một đối tượng tăng vọt."
+      },
+      {
+        "term": "consequently, it overtook",
+        "lemma": "consequently, ... overtake ...",
+        "pos": "phrase",
+        "viMeaning": "nhờ vậy, đối tượng này đã vượt qua",
+        "explanationVi": "Từ nối consequently kết hợp động từ overtake chỉ rõ kết quả của hai xu hướng trái chiều nhau."
+      }
+    ]
+  },
+  {
+    "id": "wt1-135",
+    "promptVi": "Bảng dưới đây so sánh mức học phí đại học hằng năm hiện hành và chính sách cấp học bổng tại năm trường đại học, với các số liệu tiền tệ được tính bằng đô la Mỹ.",
+    "visual": {
+      "titleVi": "Học phí đại học hằng năm và hỗ trợ học bổng",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh học phí đại học và mức hỗ trợ học bổng tại năm trường đại học. Nhìn chung, học phí dành cho sinh viên quốc tế cao hơn gấp đôi thậm chí gấp ba so với sinh viên trong nước ở mọi trường, đồng thời các trường thu học phí cao hơn cũng cấp học bổng rộng rãi và có giá trị trung bình lớn hơn, dẫn đầu là St. Helena University (16200 USD và 39500 USD, hỗ trợ 64% sinh viên) và thấp nhất là Bayside Institute (6500 USD và 22000 USD, hỗ trợ 31%).",
+    "modelSentences": [
+      {
+        "en": "The table compares current yearly undergraduate tuition fees for domestic and international students, alongside scholarship coverage and average grants, at five universities.",
+        "vi": "Bảng số liệu so sánh mức học phí đại học hằng năm hiện nay cho sinh viên trong nước và quốc tế, cùng với tỷ lệ sinh viên nhận học bổng và mức tài trợ trung bình tại năm trường đại học."
+      },
+      {
+        "en": "Overall, international fees exceed double or even triple domestic rates across every institution.",
+        "vi": "Nhìn chung, học phí quốc tế cao hơn gấp đôi hoặc thậm chí gấp ba lần mức phí trong nước ở tất cả các cơ sở đào tạo."
+      },
+      {
+        "en": "Notably, universities charging higher tuition also offer broader scholarship coverage and larger average grants.",
+        "vi": "Đáng chú ý, các trường đại học thu học phí cao hơn cũng cung cấp độ bao phủ học bổng rộng hơn và các suất hỗ trợ trung bình lớn hơn."
+      },
+      {
+        "en": "At the top end, St. Helena University charges the highest rates at 16200 USD for domestic students and 39500 USD for international enrollees.",
+        "vi": "Ở nhóm đầu bảng, St. Helena University thu mức học phí cao nhất với 16200 USD cho sinh viên trong nước và 39500 USD cho sinh viên quốc tế."
+      },
+      {
+        "en": "However, it compensates with the most generous aid, supporting 64% of students with a mean grant of 11200 USD.",
+        "vi": "Tuy nhiên, trường này bù đắp bằng chính sách hỗ trợ hào phóng nhất khi cấp học bổng cho 64% sinh viên với mức trung bình là 11200 USD."
+      },
+      {
+        "en": "Crestview College ranks second across all metrics, setting fees at 14800 USD and 36000 USD while awarding 58% of undergraduates an average grant of 9500 USD.",
+        "vi": "Crestview College đứng thứ hai ở mọi chỉ số, áp dụng mức học phí lần lượt là 14800 USD và 36000 USD trong khi trao cho 58% sinh viên đại học suất hỗ trợ trung bình 9500 USD."
+      },
+      {
+        "en": "In the lower-cost tier, Northwood Tech and Alder University charge domestic students 11400 USD and 9200 USD, compared with 31200 USD and 28500 USD for overseas enrollees, with 46% and 42% receiving grants averaging 7100 USD and 6400 USD respectively.",
+        "vi": "Ở phân khúc chi phí thấp hơn, Northwood Tech và Alder University thu sinh viên trong nước 11400 USD và 9200 USD, so với mức 31200 USD và 28500 USD đối với người học nước ngoài, với tỷ lệ 46% và 42% nhận hỗ trợ trung bình lần lượt là 7100 USD và 6400 USD."
+      },
+      {
+        "en": "Bayside Institute is the cheapest at 6500 USD locally and 22000 USD internationally, yet only 31% obtain grants averaging 4200 USD.",
+        "vi": "Bayside Institute có mức phí rẻ nhất với 6500 USD cho sinh viên bản địa và 22000 USD cho sinh viên quốc tế, nhưng chỉ 31% nhận được học bổng có giá trị trung bình 4200 USD."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "at the top end of the fee scale",
+        "lemma": "at the top end of ...",
+        "pos": "phrase",
+        "viMeaning": "ở nhóm đầu bảng về mức phí",
+        "explanationVi": "Cụm mở đầu câu rất tự nhiên để chuyển sang mô tả những đối tượng có giá trị cao nhất trong bảng."
+      },
+      {
+        "term": "compensates with the most generous aid",
+        "lemma": "compensate with ...",
+        "pos": "phrase",
+        "viMeaning": "bù đắp bằng chính sách hỗ trợ hào phóng nhất",
+        "explanationVi": "Động từ compensate giúp liên kết nguyên nhân và sự cân bằng giữa học phí cao và học bổng lớn."
+      },
+      {
+        "term": "exceeding double or even triple the local fee",
+        "lemma": "exceed double or even triple ...",
+        "pos": "phrase",
+        "viMeaning": "vượt quá gấp đôi thậm chí gấp ba mức phí trong nước",
+        "explanationVi": "Cấu trúc so sánh bội số bằng double và triple giúp khái quát sự chênh lệch mà không cần liệt kê từng phép chia."
+      },
+      {
+        "term": "receiving grants averaging ... respectively",
+        "lemma": "receive ... averaging ... respectively",
+        "pos": "phrase",
+        "viMeaning": "nhận mức tài trợ trung bình lần lượt là ...",
+        "explanationVi": "Trạng từ respectively ở cuối câu cho phép ghép dữ liệu của hai trường cùng lúc mà vẫn rõ ràng và chính xác."
+      }
+    ]
+  },
+  {
+    "id": "wt1-136",
+    "promptVi": "Bảng dưới đây thể hiện số giờ trung bình mỗi tuần mà người học ngoại ngữ thuộc bốn nhóm tuổi dành cho bốn hoạt động học tập khác nhau trong một khảo sát năm 2023.",
+    "visual": {
+      "titleVi": "Số giờ học ngoại ngữ hằng tuần theo nhóm tuổi (2023)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh thời lượng học ngoại ngữ hằng tuần của bốn nhóm tuổi trong năm 2023. Nhìn chung, thời gian học trên lớp giảm dần theo độ tuổi, trong khi người lớn tuổi hơn dựa nhiều hơn vào ứng dụng tự học cũng như đọc và tiếp xúc truyền thông; luyện nói chiếm ít thời gian nhất ở hầu hết các nhóm, trừ nhóm 18 đến 24 tuổi có lịch học cân bằng nhất và đạt mức luyện nói cao nhất khảo sát là 2.8 giờ.",
+    "modelSentences": [
+      {
+        "en": "The table compares the average weekly hours devoted to four language-learning activities by four age groups in 2023.",
+        "vi": "Bảng số liệu so sánh số giờ trung bình hằng tuần dành cho bốn hoạt động học ngoại ngữ của bốn nhóm tuổi trong năm 2023."
+      },
+      {
+        "en": "Overall, classroom instruction declined steadily with age, whereas older learners relied more heavily on self-study apps and reading or media exposure.",
+        "vi": "Nhìn chung, thời lượng học trên lớp giảm đều theo độ tuổi, trong khi người học lớn tuổi hơn phụ thuộc nhiều hơn vào các ứng dụng tự học cũng như việc đọc và tiếp xúc với truyền thông."
+      },
+      {
+        "en": "Across almost every age bracket, speaking practice received the smallest share of weekly study time.",
+        "vi": "Ở hầu hết mọi khung tuổi, hoạt động luyện nói chiếm tỷ trọng nhỏ nhất trong quỹ thời gian học hằng tuần."
+      },
+      {
+        "en": "Among younger learners, the 12-to-17 age group spent the most time in formal classrooms at 5.5 hours per week, while allocating much less time to apps (2.2 hours), reading and media (1.8 hours), and speaking practice (1.5 hours).",
+        "vi": "Trong nhóm người học trẻ, nhóm tuổi từ 12 đến 17 dành nhiều thời gian nhất cho lớp học chính quy ở mức 5.5 giờ mỗi tuần, đồng thời phân bổ ít thời gian hơn hẳn cho ứng dụng (2.2 giờ), đọc và truyền thông (1.8 giờ) cũng như luyện nói (1.5 giờ)."
+      },
+      {
+        "en": "Learners aged 18 to 24 maintained the most balanced schedule, averaging 4.0 hours in class, 3.6 hours on apps, 3.4 hours on reading and media, and a survey-high 2.8 hours on speaking.",
+        "vi": "Người học từ 18 đến 24 tuổi duy trì lịch học cân bằng nhất với trung bình 4.0 giờ trên lớp, 3.6 giờ trên ứng dụng, 3.4 giờ đọc và xem truyền thông, cùng mức cao nhất toàn khảo sát là 2.8 giờ cho luyện nói."
+      },
+      {
+        "en": "By contrast, older adults attended far fewer classes.",
+        "vi": "Ngược lại, những người trưởng thành lớn tuổi hơn tham gia ít buổi học trên lớp hơn hẳn."
+      },
+      {
+        "en": "Those aged 25 to 39 led in app-based study at 4.4 hours weekly, alongside 2.9 hours of reading, 2.2 hours of speaking, and 2.1 hours in classrooms.",
+        "vi": "Nhóm từ 25 đến 39 tuổi dẫn đầu về việc học qua ứng dụng với 4.4 giờ mỗi tuần, bên cạnh 2.9 giờ đọc tài liệu, 2.2 giờ luyện nói và 2.1 giờ học trên lớp."
+      },
+      {
+        "en": "Finally, learners aged 40 and over logged the least classroom time (1.6 hours) and speaking practice (1.4 hours), favouring reading and media (3.8 hours) over apps (2.8 hours).",
+        "vi": "Cuối cùng, người học từ 40 tuổi trở lên ghi nhận ít thời gian học trên lớp nhất (1.6 giờ) và luyện nói ít nhất (1.4 giờ), ưu tiên việc đọc và truyền thông (3.8 giờ) hơn so với ứng dụng (2.8 giờ)."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "declined steadily with age",
+        "lemma": "decline steadily with age",
+        "pos": "phrase",
+        "viMeaning": "giảm đều theo độ tuổi",
+        "explanationVi": "Cụm ngắn gọn mô tả mối tương quan nghịch giữa độ tuổi tăng dần và thời lượng của một hoạt động."
+      },
+      {
+        "term": "maintained the most balanced schedule",
+        "lemma": "maintain the most balanced schedule",
+        "pos": "phrase",
+        "viMeaning": "duy trì thời gian biểu cân bằng nhất",
+        "explanationVi": "Rất phù hợp khi nhận xét nhóm tuổi có các số liệu phân bổ đồng đều giữa nhiều hoạt động khác nhau."
+      },
+      {
+        "term": "a survey-high 2.8 hours",
+        "lemma": "a survey-high ...",
+        "pos": "phrase",
+        "viMeaning": "mức cao nhất khảo sát là 2.8 giờ",
+        "explanationVi": "Tính từ ghép survey-high đứng trước số liệu giúp nhấn mạnh giá trị kỷ lục trong toàn bảng chỉ bằng hai từ."
+      },
+      {
+        "term": "logged the least classroom time",
+        "lemma": "log the least ... time",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận thời lượng học trên lớp ít nhất",
+        "explanationVi": "Động từ log dùng rất hay trong bối cảnh số giờ học tập hoặc hoạt động được ghi nhận, tránh lặp lại spent."
+      }
+    ]
+  },
+  {
+    "id": "wt1-137",
+    "promptVi": "Bảng dưới đây tóm tắt lượng rác thải đô thị được tái chế, tính bằng nghìn tấn, theo năm nhóm vật liệu tại một thành phố châu Âu vào các năm 2005, 2014 và 2023.",
+    "visual": {
+      "titleVi": "Rác thải đô thị được tái chế theo nhóm vật liệu",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phân tích lượng rác thải tái chế theo năm nhóm vật liệu tại một thành phố châu Âu qua các năm 2005, 2014 và 2023. Nhìn chung, tổng lượng tái chế tăng rõ rệt ở tất cả các nhóm nhờ đà tăng mạnh của rác hữu cơ (từ 19 lên 83 nghìn tấn) và nhựa (từ 14 lên 62 nghìn tấn, vượt qua kim loại), trong khi giấy và bìa cứng vẫn là nhóm lớn nhất dù giảm nhẹ từ 96 xuống 91 nghìn tấn sau năm 2014.",
+    "modelSentences": [
+      {
+        "en": "The table illustrates the quantities of five recyclable materials collected in a European city in 2005, 2014, and 2023, measured in thousand tonnes.",
+        "vi": "Bảng số liệu minh họa khối lượng năm loại vật liệu có thể tái chế được thu gom tại một thành phố ở châu Âu trong các năm 2005, 2014 và 2023, đo bằng đơn vị nghìn tấn."
+      },
+      {
+        "en": "Overall, recycling volumes rose markedly across all categories over the eighteen-year period, driven by dramatic gains in organic waste and plastics.",
+        "vi": "Nhìn chung, khối lượng tái chế tăng rõ rệt ở mọi hạng mục trong giai đoạn 18 năm, được thúc đẩy bởi mức tăng mạnh ở rác thải hữu cơ và nhựa."
+      },
+      {
+        "en": "Paper and cardboard remained the single largest stream throughout, despite a slight dip after 2014.",
+        "vi": "Giấy và bìa cứng vẫn là dòng rác tái chế lớn nhất xuyên suốt giai đoạn, bất chấp một nhịp giảm nhẹ sau năm 2014."
+      },
+      {
+        "en": "In the two leading categories by 2023, paper and cardboard increased from 84 thousand tonnes in 2005 to a peak of 96 thousand tonnes in 2014 before edging down to 91 thousand tonnes in 2023.",
+        "vi": "Xét hai nhóm dẫn đầu tính đến năm 2023, giấy và bìa cứng tăng từ 84 nghìn tấn năm 2005 lên mức đỉnh 96 nghìn tấn năm 2014 trước khi giảm nhẹ xuống 91 nghìn tấn vào năm 2023."
+      },
+      {
+        "en": "By contrast, organic waste experienced rapid expansion, more than quadrupling from 19 thousand tonnes in 2005 to 48 thousand in 2014 and 83 thousand tonnes in 2023, nearly matching paper.",
+        "vi": "Ngược lại, rác thải hữu cơ tăng trưởng nhanh chóng khi tăng hơn gấp bốn lần từ 19 nghìn tấn năm 2005 lên 48 nghìn năm 2014 và đạt 83 nghìn tấn vào năm 2023, gần bắt kịp nhóm giấy."
+      },
+      {
+        "en": "Among the remaining materials, glass grew at a steady pace, climbing by 16 thousand tonnes each interval from 42 to 58 and finally 74 thousand tonnes.",
+        "vi": "Trong các vật liệu còn lại, thủy tinh tăng trưởng với nhịp độ ổn định, tăng thêm đúng 16 nghìn tấn mỗi giai đoạn từ 42 lên 58 và cuối cùng là 74 nghìn tấn."
+      },
+      {
+        "en": "Plastics started lowest at just 14 thousand tonnes in 2005, yet surged to 34 thousand in 2014 and 62 thousand tonnes in 2023, overtaking metals, which rose more modestly from 28 to 35 and 46 thousand tonnes.",
+        "vi": "Nhựa khởi đầu ở mức thấp nhất với chỉ 14 nghìn tấn vào năm 2005, nhưng đã tăng vọt lên 34 nghìn tấn năm 2014 và 62 nghìn tấn năm 2023, qua đó vượt qua kim loại vốn chỉ tăng khiêm tốn hơn từ 28 lên 35 và 46 nghìn tấn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "remained the single largest stream",
+        "lemma": "remain the single largest stream",
+        "pos": "phrase",
+        "viMeaning": "vẫn là dòng vật liệu lớn nhất",
+        "explanationVi": "Từ single nhấn mạnh vị trí số một tách biệt, còn stream rất hợp ngữ cảnh dòng chất thải hoặc tái chế."
+      },
+      {
+        "term": "more than quadrupling from ... to ...",
+        "lemma": "more than quadruple from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn gấp bốn lần từ ... lên ...",
+        "explanationVi": "Động từ quadruple dùng chính xác cho mức tăng xấp xỉ bốn lần, tạo ấn tượng mạnh về từ vựng mô tả bội số."
+      },
+      {
+        "term": "grew at a steady pace",
+        "lemma": "grow at a steady pace",
+        "pos": "phrase",
+        "viMeaning": "tăng trưởng với nhịp độ ổn định",
+        "explanationVi": "Dùng khi các khoảng tăng giữa các mốc thời gian bằng nhau hoặc đều đặn, như cộng thêm 16 nghìn tấn mỗi kỳ."
+      },
+      {
+        "term": "overtaking ..., which rose more modestly",
+        "lemma": "overtake ..., which rise more modestly",
+        "pos": "phrase",
+        "viMeaning": "vượt qua ..., vốn tăng khiêm tốn hơn",
+        "explanationVi": "Mệnh đề quan hệ không xác định kết hợp với V-ing giúp gộp thông tin hai đối tượng đổi thứ hạng trong một câu hoàn chỉnh."
+      }
+    ]
+  },
+  {
+    "id": "wt1-138",
+    "promptVi": "Bảng dưới đây thể hiện cường độ tiêu thụ năng lượng, tính bằng megajoule trên mỗi đô la Mỹ sản lượng kinh tế (MJ/USD), tại năm ngành công nghiệp trong năm 2010 và 2020, cùng với các dự báo cho năm 2030.",
+    "visual": {
+      "titleVi": "Cường độ năng lượng công nghiệp: số liệu lịch sử và dự báo",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu mô tả cường độ năng lượng của năm ngành công nghiệp vào năm 2010, 2020 và dự báo năm 2030. Nhìn chung, mọi ngành đều đã giảm mức tiêu hao năng lượng trên mỗi đô la sản lượng và được dự báo tiếp tục cải thiện hiệu quả đến năm 2030; các ngành công nghiệp nặng như thép, xi măng và hóa chất tiêu tốn năng lượng cao hơn nhiều so với chế biến thực phẩm và điện tử.",
+    "modelSentences": [
+      {
+        "en": "The table details the energy intensity of five industrial sectors in 2010 and 2020, together with projected figures for 2030, measured in megajoules per US dollar of output.",
+        "vi": "Bảng số liệu trình bày chi tiết cường độ năng lượng của năm ngành công nghiệp vào năm 2010 và 2020, cùng các số liệu dự báo cho năm 2030, tính bằng megajoule trên mỗi đô la Mỹ sản lượng."
+      },
+      {
+        "en": "Overall, every sector reduced its energy intensity between 2010 and 2020 and is forecast to become even more energy-efficient by 2030.",
+        "vi": "Nhìn chung, tất cả các ngành đều đã cắt giảm cường độ năng lượng trong giai đoạn 2010 đến 2020 và được dự báo sẽ còn sử dụng năng lượng hiệu quả hơn nữa vào năm 2030."
+      },
+      {
+        "en": "Throughout the period, heavy industries remain far more energy-intensive than food processing and electronics.",
+        "vi": "Trong suốt giai đoạn, các ngành công nghiệp nặng vẫn tiêu tốn nhiều năng lượng hơn hẳn so với chế biến thực phẩm và điện tử."
+      },
+      {
+        "en": "In the heavy industrial group, steel and metals recorded the highest intensity in 2010 at 18.4 MJ/USD, falling to 15.2 MJ/USD in 2020 and projected to reach 11.8 MJ/USD by 2030.",
+        "vi": "Trong nhóm công nghiệp nặng, ngành thép và kim loại ghi nhận cường độ cao nhất vào năm 2010 ở mức 18.4 MJ/USD, giảm xuống 15.2 MJ/USD vào năm 2020 và được dự báo đạt 11.8 MJ/USD vào năm 2030."
+      },
+      {
+        "en": "Cement and glass followed closely, declining from 16.0 to 14.1 MJ/USD before an expected drop to 11.5 MJ/USD.",
+        "vi": "Ngành xi măng và thủy tinh theo sát phía sau khi giảm từ 16.0 xuống 14.1 MJ/USD trước khi được kỳ vọng hạ xuống mức 11.5 MJ/USD."
+      },
+      {
+        "en": "Chemicals posted the steepest reduction among heavy sectors, dropping from 14.6 to 11.9 MJ/USD and forecast to fall further to 8.7 MJ/USD.",
+        "vi": "Ngành hóa chất ghi nhận mức giảm mạnh nhất trong khối công nghiệp nặng, hạ từ 14.6 xuống 11.9 MJ/USD và được dự báo giảm tiếp xuống còn 8.7 MJ/USD."
+      },
+      {
+        "en": "By comparison, light manufacturing required substantially less energy per dollar.",
+        "vi": "So với nhóm trên, sản xuất công nghiệp nhẹ đòi hỏi lượng năng lượng trên mỗi đô la ít hơn đáng kể."
+      },
+      {
+        "en": "Food processing fell from 5.8 MJ/USD in 2010 to 4.7 in 2020, with a projected figure of 3.6 MJ/USD in 2030.",
+        "vi": "Ngành chế biến thực phẩm giảm từ 5.8 MJ/USD năm 2010 xuống 4.7 vào năm 2020, với con số dự kiến là 3.6 MJ/USD vào năm 2030."
+      },
+      {
+        "en": "Electronics remained the least intensive sector, shrinking from 3.2 to 2.1 MJ/USD and expected to halve overall to 1.4 MJ/USD by 2030.",
+        "vi": "Ngành điện tử tiếp tục là lĩnh vực tiêu hao ít năng lượng nhất khi thu hẹp từ 3.2 xuống 2.1 MJ/USD và được dự kiến giảm một nửa tính chung cả giai đoạn xuống còn 1.4 MJ/USD vào năm 2030."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "together with projected figures for 2030",
+        "lemma": "together with projected figures for ...",
+        "pos": "phrase",
+        "viMeaning": "cùng với các số liệu dự báo cho năm 2030",
+        "explanationVi": "Cụm chuyển tiếp chuẩn mực trong câu mở bài khi bảng vừa có dữ liệu quá khứ vừa có dự báo tương lai."
+      },
+      {
+        "term": "is forecast to become even more energy-efficient",
+        "lemma": "be forecast to become ...",
+        "pos": "phrase",
+        "viMeaning": "được dự báo sẽ trở nên tiết kiệm năng lượng hơn nữa",
+        "explanationVi": "Cấu trúc bị động với forecast to giúp diễn đạt dự báo tương lai khách quan thay vì dùng will."
+      },
+      {
+        "term": "posted the steepest reduction among",
+        "lemma": "post the steepest reduction among",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức giảm mạnh nhất trong số",
+        "explanationVi": "Động từ post kết hợp với danh từ reduction là cách paraphrase học thuật cho decreased the most."
+      },
+      {
+        "term": "expected to halve overall to",
+        "lemma": "expected to halve overall to",
+        "pos": "phrase",
+        "viMeaning": "được dự kiến giảm một nửa tính chung cả giai đoạn xuống còn",
+        "explanationVi": "Dùng động từ halve để tóm gọn mức giảm từ đầu kỳ đến cuối kỳ trong câu dự báo."
+      }
+    ]
+  },
+  {
+    "id": "wt1-139",
+    "promptVi": "Bảng dưới đây thể hiện tỷ lệ lấp đầy phòng khách sạn trung bình qua bốn mùa tại năm vùng du lịch đặc thù.",
+    "visual": {
+      "titleVi": "Tỷ lệ lấp đầy phòng khách sạn trung bình theo mùa",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh tỷ lệ lấp đầy phòng khách sạn trung bình theo bốn mùa tại năm khu vực du lịch. Nhìn chung, các thủ đô cổ kính duy trì công suất khá cao và ổn định quanh năm, trong khi bốn vùng còn lại biến động mạnh theo mùa: khu nghỉ dưỡng ven biển và vùng hồ đạt đỉnh vào mùa hè (92% và 85%), còn làng trên núi cao và ốc đảo sa mạc lại đông khách nhất vào mùa đông (88% và 82%).",
+    "modelSentences": [
+      {
+        "en": "The table compares average seasonal hotel occupancy rates across five types of tourist destinations.",
+        "vi": "Bảng số liệu so sánh tỷ lệ lấp đầy phòng khách sạn trung bình theo mùa tại năm loại hình điểm đến du lịch."
+      },
+      {
+        "en": "Overall, while historic capitals sustain relatively strong occupancy throughout the year, the other four regions exhibit sharp seasonal swings.",
+        "vi": "Nhìn chung, trong khi các thủ đô cổ kính duy trì tỷ lệ lấp đầy tương đối cao suốt cả năm, bốn khu vực còn lại cho thấy sự biến động mạnh theo mùa."
+      },
+      {
+        "en": "Coastal resorts and lake districts peak in summer, whereas alpine villages and desert oases experience their busiest months in winter.",
+        "vi": "Các khu nghỉ dưỡng ven biển và vùng hồ đạt đỉnh vào mùa hè, trong khi các ngôi làng vùng núi cao và ốc đảo sa mạc có những tháng đông đúc nhất vào mùa đông."
+      },
+      {
+        "en": "Coastal resorts record the highest single figure in the table at 92% during summer, alongside 64% in spring and 58% in autumn, before dropping sharply to 34% in winter.",
+        "vi": "Các khu nghỉ dưỡng ven biển ghi nhận con số đơn lẻ cao nhất toàn bảng ở mức 92% trong mùa hè, cùng với 64% vào mùa xuân và 58% vào mùa thu, trước khi giảm mạnh xuống còn 34% vào mùa đông."
+      },
+      {
+        "en": "Lake districts follow a closely parallel pattern, peaking at 85% in summer, recording 57% in spring and 63% in autumn, and falling to 39% in winter.",
+        "vi": "Các vùng hồ đi theo mô hình gần như song hành khi đạt đỉnh 85% vào mùa hè, ghi nhận 57% vào mùa xuân và 63% vào mùa thu, rồi hạ xuống 39% vào mùa đông."
+      },
+      {
+        "en": "Meanwhile, historic capitals show the narrowest variation, remaining high across spring (79%), summer (84%), and autumn (76%), and dipping only to 61% in winter.",
+        "vi": "Trong khi đó, các thủ đô cổ kính thể hiện biên độ dao động hẹp nhất khi giữ mức cao qua mùa xuân (79%), mùa hè (84%) và mùa thu (76%), và chỉ giảm nhẹ xuống 61% vào mùa đông."
+      },
+      {
+        "en": "Conversely, alpine villages reach an 88% winter peak, compared with 62% in summer and roughly half capacity in spring (48%) and autumn (51%).",
+        "vi": "Ngược lại, các ngôi làng vùng núi cao chạm đỉnh 88% vào mùa đông, so với mức 62% vào mùa hè và xấp xỉ một nửa công suất vào mùa xuân (48%) cũng như mùa thu (51%)."
+      },
+      {
+        "en": "Desert oases also thrive in winter (82%), autumn (78%), and spring (72%), yet plunge to the table's lowest rate of 29% in summer.",
+        "vi": "Các ốc đảo sa mạc cũng hoạt động sôi nổi vào mùa đông (82%), mùa thu (78%) và mùa xuân (72%), nhưng lại lao dốc xuống tỷ lệ thấp nhất bảng là 29% vào mùa hè."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "exhibit sharp seasonal swings",
+        "lemma": "exhibit sharp seasonal swings",
+        "pos": "phrase",
+        "viMeaning": "thể hiện sự biến động mạnh theo mùa",
+        "explanationVi": "Cụm từ học thuật dùng để mô tả sự chênh lệch lớn giữa mùa cao điểm và mùa thấp điểm trong câu tổng quan."
+      },
+      {
+        "term": "follow a closely parallel pattern",
+        "lemma": "follow a closely parallel pattern",
+        "pos": "phrase",
+        "viMeaning": "đi theo xu hướng gần như tương đồng",
+        "explanationVi": "Dùng để nối đoạn mô tả đối tượng thứ hai có quy luật biến động giống với đối tượng ngay trước đó."
+      },
+      {
+        "term": "show the narrowest variation",
+        "lemma": "show the narrowest variation",
+        "pos": "phrase",
+        "viMeaning": "có biên độ dao động hẹp nhất",
+        "explanationVi": "Cách diễn đạt súc tích khi chỉ ra nhóm số liệu ít thay đổi nhất qua các mùa hoặc các năm."
+      },
+      {
+        "term": "plunge to the table's lowest rate of",
+        "lemma": "plunge to the table's lowest rate of",
+        "pos": "phrase",
+        "viMeaning": "lao dốc xuống mức thấp nhất trong bảng là",
+        "explanationVi": "Động từ plunge giúp nhấn mạnh sự sụt giảm đột ngột chạm đáy của bảng số liệu."
+      }
+    ]
+  },
+  {
+    "id": "wt1-140",
+    "promptVi": "Bảng dưới đây trình bày tốc độ tải xuống băng thông rộng cố định trung vị, tính bằng megabit trên giây (Mbps), tại năm quốc gia trong các năm 2018, 2021 và 2024.",
+    "visual": {
+      "titleVi": "Tốc độ tải xuống băng thông rộng cố định trung vị (2018 đến 2024)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu theo dõi tốc độ tải xuống băng thông rộng cố định trung vị tại năm quốc gia vào các năm 2018, 2021 và 2024. Nhìn chung, tốc độ kết nối tăng mạnh ở cả năm nước trong giai đoạn sáu năm; Singapore giữ vững vị trí nhanh nhất (từ 118 lên 275 Mbps), Hoa Kỳ tăng hơn gấp ba lần (từ 64 lên 210 Mbps), còn Brazil tăng hơn gấp năm lần (từ 24 lên 136 Mbps) để vượt qua Đức (108 Mbps) vào năm 2024.",
+    "modelSentences": [
+      {
+        "en": "The table tracks median fixed broadband download speeds across five countries in 2018, 2021, and 2024, measured in megabits per second (Mbps).",
+        "vi": "Bảng số liệu theo dõi tốc độ tải xuống băng thông rộng cố định trung vị tại năm quốc gia trong các năm 2018, 2021 và 2024, tính bằng đơn vị megabit trên giây (Mbps)."
+      },
+      {
+        "en": "Overall, connection speeds accelerated substantially in all five nations over the six-year period.",
+        "vi": "Nhìn chung, tốc độ kết nối đã tăng tốc đáng kể ở cả năm quốc gia trong suốt giai đoạn sáu năm."
+      },
+      {
+        "en": "Singapore maintained the fastest broadband throughout, while the United States and Brazil achieved the steepest relative gains, with Brazil overtaking Germany by 2024.",
+        "vi": "Singapore duy trì mạng băng thông rộng nhanh nhất xuyên suốt giai đoạn, trong khi Hoa Kỳ và Brazil đạt mức tăng trưởng tương đối mạnh nhất, với việc Brazil vượt qua Đức vào năm 2024."
+      },
+      {
+        "en": "Among the top three nations, Singapore rose steadily from 118 Mbps in 2018 to 184 Mbps in 2021 before reaching a peak of 275 Mbps in 2024.",
+        "vi": "Trong nhóm ba quốc gia dẫn đầu, Singapore tăng đều từ 118 Mbps năm 2018 lên 184 Mbps năm 2021 trước khi đạt mức cao nhất 275 Mbps vào năm 2024."
+      },
+      {
+        "en": "South Korea followed in second place, doubling precisely from 112 Mbps in 2018 to 168 Mbps in 2021 and 224 Mbps in 2024.",
+        "vi": "Hàn Quốc xếp ở vị trí thứ hai khi tăng chính xác gấp đôi từ 112 Mbps năm 2018 lên 168 Mbps năm 2021 và đạt 224 Mbps năm 2024."
+      },
+      {
+        "en": "Meanwhile, the United States narrowed the gap dramatically, more than tripling from 64 Mbps to 115 Mbps and climbing to 210 Mbps in 2024.",
+        "vi": "Trong khi đó, Hoa Kỳ thu hẹp khoảng cách một cách ngoạn mục khi tăng hơn gấp ba lần từ 64 Mbps lên 115 Mbps và vươn lên 210 Mbps vào năm 2024."
+      },
+      {
+        "en": "In the lower half of the table, Brazil started lowest at 24 Mbps in 2018, exactly half of Germany's 48 Mbps.",
+        "vi": "Ở nửa dưới của bảng, Brazil khởi đầu thấp nhất với 24 Mbps vào năm 2018, bằng đúng một nửa so với mức 48 Mbps của Đức."
+      },
+      {
+        "en": "Although Germany still led at 76 Mbps versus Brazil's 52 Mbps in 2021, Brazil more than quintupled its 2018 speed to reach 136 Mbps in 2024, surpassing Germany at 108 Mbps.",
+        "vi": "Mặc dù Đức vẫn dẫn trước ở mức 76 Mbps so với 52 Mbps của Brazil vào năm 2021, Brazil đã tăng hơn gấp năm lần tốc độ năm 2018 để đạt 136 Mbps vào năm 2024, vượt qua Đức ở mức 108 Mbps."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "accelerated substantially in all five nations",
+        "lemma": "accelerate substantially in ...",
+        "pos": "phrase",
+        "viMeaning": "tăng tốc đáng kể ở cả năm quốc gia",
+        "explanationVi": "Động từ accelerate rất hợp ngữ cảnh tốc độ mạng hoặc hiệu suất tăng nhanh qua các năm."
+      },
+      {
+        "term": "narrowed the gap dramatically",
+        "lemma": "narrow the gap dramatically",
+        "pos": "phrase",
+        "viMeaning": "thu hẹp khoảng cách một cách mạnh mẽ",
+        "explanationVi": "Cụm từ đắt giá để mô tả đối tượng xuất phát sau nhưng tăng nhanh và tiến sát nhóm dẫn đầu."
+      },
+      {
+        "term": "doubling precisely from ... to ...",
+        "lemma": "double precisely from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "tăng chính xác gấp đôi từ ... lên ...",
+        "explanationVi": "Trạng từ precisely nhấn mạnh tỷ lệ gấp đôi đúng tuyệt đối giữa mốc đầu và mốc cuối (112 lên 224)."
+      },
+      {
+        "term": "more than quintupled its 2018 speed",
+        "lemma": "more than quintuple ...",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn gấp năm lần tốc độ năm 2018",
+        "explanationVi": "Động từ quintuple (gấp 5 lần) giúp mô tả mức tăng vượt bậc mà không cần giải thích dài dòng."
+      }
+    ]
+  }
+]

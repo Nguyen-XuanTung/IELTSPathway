@@ -10,7 +10,10 @@ import {
   readServerGeminiApiKey,
   writeServerGeminiApiKey,
 } from "../ai/geminiProvider.js";
-import { StudyMinutesSchema } from "../../shared/schemas/user.js";
+import {
+  ExamPreferencesSchema,
+  StudyMinutesSchema,
+} from "../../shared/schemas/user.js";
 
 const ProfilePatchSchema = z.object({
   displayName: z.string().min(1).max(80).optional(),
@@ -21,18 +24,6 @@ const ProfilePatchSchema = z.object({
   targetExamDate: z.string().nullable().optional(),
   aiBudgetMonthlyUsd: z.number().min(0).max(200).optional(),
   aiLiveEnabled: z.boolean().optional(),
-});
-
-const ExamPreferencesSchema = z.object({
-  skippedTypes: z.array(z.string().max(60)).max(60).default([]),
-  diagnosticSkipped: z.boolean().default(false),
-  ratioSplit: z
-    .object({
-      practice: z.number().int().min(40).max(90),
-      fix: z.number().int().min(5).max(40),
-      theory: z.number().int().min(0).max(30),
-    })
-    .default({ practice: 70, fix: 20, theory: 10 }),
 });
 
 export function createUserRoutes(

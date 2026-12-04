@@ -1,0 +1,896 @@
+[
+  {
+    "id": "wt1-101",
+    "promptVi": "Biểu đồ đường dưới đây cho thấy tỷ lệ hộ gia đình có kết nối Internet cáp quang tại bốn quốc gia từ năm 2005 đến năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Tỷ lệ hộ gia đình có kết nối Internet cáp quang (2005 đến 2025)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Tỷ lệ hộ gia đình",
+      "unitVi": "%",
+      "categoriesVi": {
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020",
+        "2025": "2025"
+      },
+      "seriesVi": {
+        "South Korea": "Hàn Quốc",
+        "Sweden": "Thụy Điển",
+        "Poland": "Ba Lan",
+        "Brazil": "Brazil"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh tỷ lệ hộ gia đình sử dụng Internet cáp quang tại bốn quốc gia từ năm 2005 đến năm 2025. Xu hướng chung cho thấy mức độ phổ cập tăng liên tục ở cả bốn nước trong suốt hai thập kỷ, trong đó Hàn Quốc và Thụy Điển luôn dẫn đầu với mức phủ sóng cao nhất, còn Ba Lan và Brazil đạt tốc độ tăng trưởng tương đối mạnh nhất từ xuất phát điểm rất thấp.",
+    "modelSentences": [
+      {
+        "en": "The line graph compares the proportion of households equipped with fibre broadband across four nations over a 20-year period from 2005 to 2025.",
+        "vi": "Biểu đồ đường so sánh tỷ lệ hộ gia đình được trang bị Internet cáp quang tại bốn quốc gia trong giai đoạn 20 năm từ 2005 đến 2025."
+      },
+      {
+        "en": "Overall, broadband adoption increased continuously in all four countries over the two decades.",
+        "vi": "Nhìn chung, mức độ sử dụng Internet băng thông rộng tăng liên tục ở cả bốn quốc gia trong suốt hai thập kỷ."
+      },
+      {
+        "en": "South Korea and Sweden consistently maintained the highest household coverage, whereas Poland and Brazil experienced the steepest relative expansion from much lower starting points.",
+        "vi": "Hàn Quốc và Thụy Điển luôn duy trì tỷ lệ phủ sóng hộ gia đình cao nhất, trong khi Ba Lan và Brazil ghi nhận mức mở rộng tương đối mạnh nhất từ những xuất phát điểm thấp hơn nhiều."
+      },
+      {
+        "en": "In 2005, South Korea led at 42%, followed by Sweden at 28%.",
+        "vi": "Năm 2005, Hàn Quốc dẫn đầu ở mức 42%, theo sau là Thụy Điển với 28%."
+      },
+      {
+        "en": "Both nations recorded rapid early growth, reaching 82% and 71% respectively by 2015.",
+        "vi": "Cả hai quốc gia đều ghi nhận đà tăng trưởng nhanh trong giai đoạn đầu, lần lượt đạt 82% và 71% vào năm 2015."
+      },
+      {
+        "en": "Thereafter, expansion moderated as markets matured, with South Korea finishing at 96% and Sweden closing the gap to 93% in 2025.",
+        "vi": "Sau đó, tốc độ mở rộng chậm lại khi thị trường dần bão hòa, với Hàn Quốc khép lại giai đoạn ở mức 96% và Thụy Điển thu hẹp khoảng cách lên 93% vào năm 2025."
+      },
+      {
+        "en": "By contrast, broadband coverage was minimal in Poland and Brazil in 2005, standing at just 6% and 3%.",
+        "vi": "Ngược lại, độ phủ băng thông rộng ở Ba Lan và Brazil rất thấp vào năm 2005, chỉ đạt lần lượt 6% và 3%."
+      },
+      {
+        "en": "Adoption accelerated sharply after 2010, as Poland climbed from 18% to 58% in 2020 before reaching 74% in 2025.",
+        "vi": "Mức độ tiếp cận tăng tốc mạnh sau năm 2010, khi Ba Lan tăng từ 18% lên 58% vào năm 2020 trước khi đạt 74% vào năm 2025."
+      },
+      {
+        "en": "Brazil followed a comparable upward trajectory, rising from 9% in 2010 to 41% in 2020 and ending the period at 62%.",
+        "vi": "Brazil cũng đi theo quỹ đạo tăng trưởng tương tự, tăng từ 9% năm 2010 lên 41% năm 2020 và kết thúc giai đoạn ở mức 62%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "consistently maintained the highest coverage",
+        "lemma": "consistently maintain the highest coverage",
+        "pos": "phrase",
+        "viMeaning": "luôn duy trì mức độ phủ sóng cao nhất",
+        "explanationVi": "Dùng trạng từ consistently kết hợp với maintain để nhấn mạnh vị thế dẫn đầu ổn định trong suốt giai đoạn."
+      },
+      {
+        "term": "expansion moderated as markets matured",
+        "lemma": "expansion moderate as markets mature",
+        "pos": "phrase",
+        "viMeaning": "tốc độ mở rộng chậm lại khi thị trường bão hòa",
+        "explanationVi": "Cách diễn đạt tự nhiên để giải thích nguyên nhân xu hướng tăng chững lại ở giai đoạn sau."
+      },
+      {
+        "term": "closing the gap to",
+        "lemma": "close the gap to",
+        "pos": "phrase",
+        "viMeaning": "thu hẹp khoảng cách tới mức",
+        "explanationVi": "Dùng trong mệnh đề phân từ hoặc sau giới từ with để chỉ một đối tượng đang đuổi kịp đối tượng dẫn đầu."
+      },
+      {
+        "term": "followed a comparable upward trajectory",
+        "lemma": "follow a comparable upward trajectory",
+        "pos": "phrase",
+        "viMeaning": "đi theo quỹ đạo tăng tương tự",
+        "explanationVi": "Cụm từ học thuật giúp liên kết hai đối tượng có cùng xu hướng tăng mà không lặp lại từ similar."
+      }
+    ]
+  },
+  {
+    "id": "wt1-102",
+    "promptVi": "Biểu đồ đường dưới đây minh họa số lượng xe buýt điện thực tế và dự kiến đang hoạt động tại bốn thành phố từ năm 2015 đến năm 2025, kèm theo dự báo đến năm 2040. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Đội xe buýt điện tại bốn thành phố (2015 đến 2040)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Số lượng xe buýt điện",
+      "unitVi": "xe",
+      "categoriesVi": {
+        "2015": "2015",
+        "2020": "2020",
+        "2025": "2025",
+        "2030": "2030",
+        "2035": "2035",
+        "2040": "2040"
+      },
+      "seriesVi": {
+        "Oslo": "Oslo",
+        "Amsterdam": "Amsterdam",
+        "Curitiba": "Curitiba",
+        "Kyoto": "Kyoto"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu trình bày số liệu thực tế và dự báo về đội xe buýt điện tại bốn thành phố từ năm 2015 đến năm 2040. Cả bốn thành phố đều tăng mạnh quy mô xe buýt điện đến năm 2025 và tiếp tục mở rộng đến năm 2040; Oslo dẫn đầu trong giai đoạn thực tế nhưng được dự báo sẽ bị Amsterdam vượt qua sau năm 2030, còn Curitiba vươn lên vượt Kyoto để đạt mức tăng mạnh vào cuối kỳ.",
+    "modelSentences": [
+      {
+        "en": "The line graph presents actual and forecast figures for electric bus fleets in four cities between 2015 and 2040.",
+        "vi": "Biểu đồ đường trình bày số liệu thực tế và dự báo về đội xe buýt điện tại bốn thành phố từ năm 2015 đến năm 2040."
+      },
+      {
+        "en": "Overall, electric bus deployment rose rapidly across all cities through 2025 and is projected to expand further until 2040.",
+        "vi": "Nhìn chung, việc triển khai xe buýt điện tăng nhanh ở tất cả các thành phố đến năm 2025 và được dự báo sẽ tiếp tục mở rộng cho đến năm 2040."
+      },
+      {
+        "en": "While Oslo led throughout the historical period, Amsterdam is expected to overtake it after 2030 to hold the largest fleet.",
+        "vi": "Trong khi Oslo dẫn đầu suốt giai đoạn đã qua, Amsterdam được dự báo sẽ vượt qua thành phố này sau năm 2030 để sở hữu đội xe lớn nhất."
+      },
+      {
+        "en": "In 2015, Oslo operated 90 electric buses, ahead of Amsterdam with 60.",
+        "vi": "Năm 2015, Oslo vận hành 90 xe buýt điện, xếp trên Amsterdam với 60 xe."
+      },
+      {
+        "en": "By 2025, Oslo's fleet had surged to 480 buses, while Amsterdam reached 410.",
+        "vi": "Đến năm 2025, đội xe của Oslo đã tăng vọt lên 480 chiếc, trong khi Amsterdam đạt 410 chiếc."
+      },
+      {
+        "en": "Growth in Oslo is forecast to moderate to 670 buses in 2030 and 860 by 2040.",
+        "vi": "Tốc độ tăng trưởng tại Oslo được dự báo sẽ chậm lại ở mức 670 xe vào năm 2030 và 860 xe vào năm 2040."
+      },
+      {
+        "en": "Conversely, Amsterdam is projected to accelerate to 810 buses in 2035 and 920 in 2040, claiming first place.",
+        "vi": "Ngược lại, Amsterdam được dự báo sẽ tăng tốc lên 810 xe vào năm 2035 và 920 xe vào năm 2040, qua đó vươn lên vị trí dẫn đầu."
+      },
+      {
+        "en": "Curitiba and Kyoto began with smaller fleets of 20 and 30 buses in 2015.",
+        "vi": "Curitiba và Kyoto khởi đầu với quy mô nhỏ hơn, lần lượt là 20 và 30 xe vào năm 2015."
+      },
+      {
+        "en": "Although Kyoto stayed slightly ahead in 2020, Curitiba pulled ahead to 180 buses by 2025 compared with Kyoto's 150.",
+        "vi": "Mặc dù Kyoto nhỉnh hơn đôi chút vào năm 2020, Curitiba đã bứt lên đạt 180 xe vào năm 2025 so với con số 150 xe của Kyoto."
+      },
+      {
+        "en": "Through 2040, Curitiba is anticipated to climb steeply to 680 buses, whereas Kyoto is expected to reach a more modest 410.",
+        "vi": "Đến năm 2040, Curitiba được dự báo sẽ tăng vọt lên 680 xe, trong khi Kyoto dự kiến chỉ đạt mức khiêm tốn hơn là 410 xe."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "actual and forecast figures for",
+        "lemma": "actual and forecast figures for",
+        "pos": "phrase",
+        "viMeaning": "số liệu thực tế và dự báo cho",
+        "explanationVi": "Cụm mở bài chuẩn xác khi biểu đồ kết hợp dữ liệu quá khứ, hiện tại và dự báo tương lai."
+      },
+      {
+        "term": "is expected to overtake it after 2030",
+        "lemma": "be expected to overtake after 2030",
+        "pos": "phrase",
+        "viMeaning": "được dự báo sẽ vượt qua sau năm 2030",
+        "explanationVi": "Dùng cấu trúc bị động dự báo (is expected to) để mô tả sự thay đổi thứ hạng trong tương lai một cách khách quan."
+      },
+      {
+        "term": "claiming first place",
+        "lemma": "claim first place",
+        "pos": "phrase",
+        "viMeaning": "giành vị trí dẫn đầu",
+        "explanationVi": "Thường đặt ở cuối câu dưới dạng cụm phân từ V-ing để nêu kết quả của một cú bứt phá thứ hạng."
+      },
+      {
+        "term": "is anticipated to climb steeply to",
+        "lemma": "be anticipated to climb steeply to",
+        "pos": "phrase",
+        "viMeaning": "được dự đoán sẽ tăng mạnh lên tới",
+        "explanationVi": "Giúp đa dạng hóa động từ dự báo thay cho is projected to hoặc will."
+      }
+    ]
+  },
+  {
+    "id": "wt1-103",
+    "promptVi": "Biểu đồ đường dưới đây so sánh sản lượng nuôi trồng thủy sản hằng năm tại bốn khu vực từ năm 2000 đến năm 2020, tính bằng triệu tấn. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Sản lượng nuôi trồng thủy sản theo khu vực (2000 đến 2020)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Sản lượng (triệu tấn)",
+      "unitVi": "triệu tấn",
+      "categoriesVi": {
+        "2000": "2000",
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020"
+      },
+      "seriesVi": {
+        "East Asia": "Đông Á",
+        "Southeast Asia": "Đông Nam Á",
+        "Latin America": "Mỹ Latinh",
+        "Europe": "Châu Âu"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh sản lượng nuôi trồng thủy sản hằng năm ở bốn khu vực trên thế giới giai đoạn 2000 đến 2020. Sản lượng đều tăng ở cả bốn khu vực, trong đó Đông Á chiếm ưu thế tuyệt đối suốt 20 năm, Đông Nam Á có tốc độ tăng trưởng tương đối nhanh nhất với mức tăng hơn năm lần, còn Mỹ Latinh vượt qua Châu Âu từ năm 2015 dù cả hai khu vực này đóng góp tỷ trọng nhỏ hơn nhiều.",
+    "modelSentences": [
+      {
+        "en": "The line graph illustrates annual aquaculture output in four global regions from 2000 to 2020, measured in million tonnes.",
+        "vi": "Biểu đồ đường minh họa sản lượng nuôi trồng thủy sản hằng năm tại bốn khu vực trên thế giới từ năm 2000 đến năm 2020, tính theo đơn vị triệu tấn."
+      },
+      {
+        "en": "Overall, production expanded in every region over the two decades.",
+        "vi": "Nhìn chung, sản lượng đã gia tăng ở mọi khu vực trong suốt hai thập kỷ."
+      },
+      {
+        "en": "East Asia dominated output throughout, while Southeast Asia achieved the fastest growth.",
+        "vi": "Đông Á chi phối sản lượng trong suốt giai đoạn, trong khi Đông Nam Á đạt tốc độ tăng trưởng nhanh nhất."
+      },
+      {
+        "en": "Meanwhile, Latin America and Europe contributed far smaller volumes, with Latin America overtaking Europe in 2015.",
+        "vi": "Trong khi đó, Mỹ Latinh và Châu Âu đóng góp sản lượng nhỏ hơn rất nhiều, với việc Mỹ Latinh vượt qua Châu Âu vào năm 2015."
+      },
+      {
+        "en": "East Asia began far ahead at 24.5 million tonnes in 2000 and grew steadily to 38.6 million tonnes in 2010 before more than doubling its initial total to 52.4 million tonnes in 2020.",
+        "vi": "Đông Á khởi đầu vượt trội ở mức 24,5 triệu tấn vào năm 2000 và tăng đều lên 38,6 triệu tấn năm 2010 trước khi tăng hơn gấp đôi so với tổng ban đầu, đạt 52,4 triệu tấn vào năm 2020."
+      },
+      {
+        "en": "Southeast Asia posted the sharpest relative rise, jumping more than fivefold from 4.2 million tonnes in 2000 to 13.8 million tonnes in 2010 and reaching 23.1 million tonnes by 2020.",
+        "vi": "Đông Nam Á ghi nhận mức tăng tương đối mạnh nhất, vọt lên hơn năm lần từ 4,2 triệu tấn năm 2000 lên 13,8 triệu tấn năm 2010 và đạt 23,1 triệu tấn vào năm 2020."
+      },
+      {
+        "en": "In contrast, European production increased modestly from 2.1 million tonnes in 2000 to 3.3 million tonnes in 2020.",
+        "vi": "Ngược lại, sản lượng của Châu Âu chỉ tăng nhẹ từ 2,1 triệu tấn năm 2000 lên 3,3 triệu tấn vào năm 2020."
+      },
+      {
+        "en": "Latin America started lower at 0.9 million tonnes, climbed to 3.1 million tonnes in 2015 to surpass Europe's 2.9 million tonnes, and finished at 3.9 million tonnes.",
+        "vi": "Mỹ Latinh xuất phát thấp hơn ở mức 0,9 triệu tấn, tăng lên 3,1 triệu tấn vào năm 2015 để vượt qua mức 2,9 triệu tấn của Châu Âu và kết thúc giai đoạn ở 3,9 triệu tấn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "dominated output throughout",
+        "lemma": "dominate output throughout",
+        "pos": "phrase",
+        "viMeaning": "chiếm ưu thế về sản lượng trong suốt giai đoạn",
+        "explanationVi": "Rất hữu ích khi viết câu Overview cho đối tượng có giá trị bỏ xa các đối tượng còn lại."
+      },
+      {
+        "term": "more than doubling its initial total",
+        "lemma": "more than double an initial total",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn gấp đôi so với tổng ban đầu",
+        "explanationVi": "Cách diễn đạt súc tích giúp làm nổi bật tỷ lệ tăng trưởng thay vì chỉ liệt kê hai con số."
+      },
+      {
+        "term": "posted the sharpest relative rise",
+        "lemma": "post the sharpest relative rise",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức tăng tương đối mạnh nhất",
+        "explanationVi": "Dùng từ relative để phân biệt giữa mức tăng theo tỷ lệ phần trăm hoặc số lần với mức tăng tuyệt đối."
+      },
+      {
+        "term": "jumping more than fivefold from",
+        "lemma": "jump more than fivefold from",
+        "pos": "phrase",
+        "viMeaning": "tăng vọt hơn năm lần từ mức",
+        "explanationVi": "Dùng hậu tố -fold (twofold, threefold, fivefold) để mô tả mức tăng theo cấp số nhân một cách tự nhiên."
+      }
+    ]
+  },
+  {
+    "id": "wt1-104",
+    "promptVi": "Biểu đồ đường dưới đây cho thấy giá thực tế và dự kiến của hệ thống pin lưu trữ năng lượng mặt trời ở ba phân khúc thị trường từ năm 2015 đến năm 2040, tính bằng đô la Mỹ trên mỗi kilowatt-giờ (USD/kWh). Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Giá hệ thống pin năng lượng mặt trời theo phân khúc (2015 đến 2040)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Giá (USD/kWh)",
+      "unitVi": "USD/kWh",
+      "categoriesVi": {
+        "2015": "2015",
+        "2020": "2020",
+        "2025": "2025",
+        "2030": "2030",
+        "2035": "2035",
+        "2040": "2040"
+      },
+      "seriesVi": {
+        "Residential": "Hộ gia đình",
+        "Commercial": "Thương mại",
+        "Utility-scale": "Quy mô lưới điện"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu theo dõi diễn biến giá thực tế và dự báo của pin lưu trữ năng lượng mặt trời tại ba phân khúc từ năm 2015 đến năm 2040. Chi phí ở cả ba phân khúc đều giảm mạnh hơn một nửa tính đến năm 2025 rồi giảm chậm dần đến năm 2040; hệ thống dành cho hộ gia đình luôn có giá cao nhất nhưng chênh lệch giá tuyệt đối giữa các phân khúc thu hẹp đáng kể theo thời gian.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks actual and projected costs of solar battery storage across residential, commercial, and utility-scale segments from 2015 to 2040.",
+        "vi": "Biểu đồ đường theo dõi chi phí thực tế và dự kiến của hệ thống pin lưu trữ năng lượng mặt trời trên các phân khúc hộ gia đình, thương mại và quy mô lưới điện từ năm 2015 đến năm 2040."
+      },
+      {
+        "en": "Overall, prices fell steeply in all three segments through 2025 and are forecast to decline more gradually to 2040.",
+        "vi": "Nhìn chung, giá giảm mạnh ở cả ba phân khúc cho đến năm 2025 và được dự báo sẽ giảm từ từ hơn đến năm 2040."
+      },
+      {
+        "en": "Residential systems remain the costliest option throughout, though the absolute price gap between the three segments narrows considerably over time.",
+        "vi": "Hệ thống dành cho hộ gia đình vẫn là lựa chọn đắt đỏ nhất trong suốt giai đoạn, dù khoảng cách giá tuyệt đối giữa ba phân khúc thu hẹp đáng kể theo thời gian."
+      },
+      {
+        "en": "Between 2015 and 2025, battery prices dropped by more than half across every category.",
+        "vi": "Từ năm 2015 đến năm 2025, giá pin giảm hơn một nửa ở tất cả các nhóm."
+      },
+      {
+        "en": "Residential costs fell from 780 USD/kWh in 2015 to 520 in 2020 and 360 in 2025.",
+        "vi": "Chi phí ở phân khúc hộ gia đình giảm từ 780 USD/kWh năm 2015 xuống còn 520 USD/kWh năm 2020 và 360 USD/kWh vào năm 2025."
+      },
+      {
+        "en": "Over the same decade, commercial systems decreased from 610 to 265 USD/kWh, while utility-scale installations declined sharply from 460 to 175 USD/kWh.",
+        "vi": "Trong cùng thập kỷ đó, hệ thống thương mại giảm từ 610 xuống 265 USD/kWh, còn các hệ thống quy mô lưới điện giảm mạnh từ 460 xuống 175 USD/kWh."
+      },
+      {
+        "en": "From 2025 onward, the pace of cost reduction is projected to slow.",
+        "vi": "Từ năm 2025 trở đi, tốc độ giảm chi phí được dự báo sẽ chậm lại."
+      },
+      {
+        "en": "By 2030, residential, commercial, and utility-scale prices are expected to reach 250, 180, and 120 USD/kWh respectively.",
+        "vi": "Đến năm 2030, giá của phân khúc hộ gia đình, thương mại và quy mô lưới điện dự kiến lần lượt xuống mức 250, 180 và 120 USD/kWh."
+      },
+      {
+        "en": "Through 2040, costs are forecast to edge down further to 145 USD/kWh for residential, 105 for commercial, and just 72 for utility-scale systems.",
+        "vi": "Đến năm 2040, chi phí được dự báo sẽ tiếp tục giảm nhẹ xuống 145 USD/kWh đối với hộ gia đình, 105 USD/kWh đối với thương mại và chỉ còn 72 USD/kWh đối với quy mô lưới điện."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "dropped by more than half across every category",
+        "lemma": "drop by more than half across every category",
+        "pos": "phrase",
+        "viMeaning": "giảm hơn một nửa ở mọi hạng mục",
+        "explanationVi": "Cụm khái quát hóa xu hướng rất hiệu quả ở đầu đoạn thân bài trước khi đi vào số liệu chi tiết."
+      },
+      {
+        "term": "the absolute price gap narrows considerably",
+        "lemma": "the absolute price gap narrow considerably",
+        "pos": "phrase",
+        "viMeaning": "chênh lệch giá tuyệt đối thu hẹp đáng kể",
+        "explanationVi": "Dùng để nhấn mạnh sự hội tụ về giá trị tuyệt đối giữa các đường biểu diễn theo thời gian."
+      },
+      {
+        "term": "the pace of reduction is projected to slow",
+        "lemma": "the pace of reduction be projected to slow",
+        "pos": "phrase",
+        "viMeaning": "tốc độ sụt giảm được dự báo sẽ chậm lại",
+        "explanationVi": "Thay vì nói giá giảm ít hơn, cụm the pace of reduction giúp câu văn mang tính phân tích cao hơn."
+      },
+      {
+        "term": "forecast to edge down further to",
+        "lemma": "be forecast to edge down further to",
+        "pos": "phrase",
+        "viMeaning": "được dự báo giảm nhẹ thêm xuống mức",
+        "explanationVi": "Động từ edge down diễn tả mức giảm nhỏ, từ tốn ở giai đoạn cuối."
+      }
+    ]
+  },
+  {
+    "id": "wt1-105",
+    "promptVi": "Biểu đồ đường dưới đây so sánh tỷ lệ nữ sinh viên tốt nghiệp đại học các ngành STEM tại bốn quốc gia từ năm 2005 đến năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Tỷ lệ nữ sinh viên tốt nghiệp đại học ngành STEM (2005 đến 2025)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Tỷ lệ nữ trong số sinh viên tốt nghiệp STEM",
+      "unitVi": "%",
+      "categoriesVi": {
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020",
+        "2025": "2025"
+      },
+      "seriesVi": {
+        "Malaysia": "Malaysia",
+        "United Kingdom": "Vương quốc Anh",
+        "Germany": "Đức",
+        "Japan": "Nhật Bản"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh tỷ lệ nữ giới trong số sinh viên tốt nghiệp đại học các ngành STEM tại bốn nước giai đoạn 2005 đến 2025. Tỷ lệ nữ tăng đều đặn ở cả bốn quốc gia mà không có bất kỳ sự thay đổi thứ hạng nào, trong đó Malaysia luôn dẫn đầu với khoảng cách lớn và vượt mốc cân bằng giới vào năm 2015, theo sau là Vương quốc Anh, Đức và thấp nhất là Nhật Bản.",
+    "modelSentences": [
+      {
+        "en": "The line chart illustrates the proportion of university graduates in STEM disciplines who were women across four countries between 2005 and 2025.",
+        "vi": "Biểu đồ đường minh họa tỷ lệ nữ giới trong số sinh viên tốt nghiệp đại học thuộc các lĩnh vực STEM tại bốn quốc gia từ năm 2005 đến năm 2025."
+      },
+      {
+        "en": "Overall, female representation rose gradually in every country over the 20-year span without any shifts in ranking.",
+        "vi": "Nhìn chung, tỷ lệ đại diện của nữ giới tăng dần ở mọi quốc gia trong suốt 20 năm mà không có bất kỳ sự thay đổi nào về thứ hạng."
+      },
+      {
+        "en": "Malaysia consistently held the highest share by a wide margin, whereas Japan remained the lowest throughout the entire period.",
+        "vi": "Malaysia luôn nắm giữ tỷ lệ cao nhất với khoảng cách bỏ xa, trong khi Nhật Bản duy trì ở mức thấp nhất suốt cả giai đoạn."
+      },
+      {
+        "en": "In 2005, women already accounted for 44% of STEM graduates in Malaysia, compared with 29% in the United Kingdom.",
+        "vi": "Năm 2005, nữ giới đã chiếm tới 44% số sinh viên tốt nghiệp STEM tại Malaysia, so với 29% tại Vương quốc Anh."
+      },
+      {
+        "en": "Malaysia climbed steadily to reach gender parity at 50% in 2015 and edged up further to 53% in 2025.",
+        "vi": "Malaysia tăng đều để đạt mức cân bằng giới 50% vào năm 2015 và nhích thêm lên 53% vào năm 2025."
+      },
+      {
+        "en": "Over the same 20 years, the United Kingdom saw consistent growth, rising to 33% in 2015 and 39% by 2025.",
+        "vi": "Trong cùng 20 năm đó, Vương quốc Anh ghi nhận mức tăng trưởng ổn định, tăng lên 33% năm 2015 và 39% vào năm 2025."
+      },
+      {
+        "en": "Germany and Japan recorded noticeably lower shares across all years.",
+        "vi": "Đức và Nhật Bản ghi nhận tỷ lệ thấp hơn rõ rệt trong tất cả các năm."
+      },
+      {
+        "en": "Germany increased modestly from 22% in 2005 to 27% in 2015 and 31% in 2025.",
+        "vi": "Đức tăng khiêm tốn từ 22% năm 2005 lên 27% năm 2015 và 31% vào năm 2025."
+      },
+      {
+        "en": "Meanwhile, Japan moved slowly from 14% to 16% in 2015 before rising slightly faster to 21% in 2025, still trailing Malaysia by 32 percentage points.",
+        "vi": "Trong khi đó, Nhật Bản nhích chậm từ 14% lên 16% năm 2015 trước khi tăng nhanh hơn đôi chút lên 21% vào năm 2025, vẫn kém Malaysia tới 32 điểm phần trăm."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "female representation rose gradually",
+        "lemma": "female representation rise gradually",
+        "pos": "phrase",
+        "viMeaning": "tỷ lệ đại diện của nữ giới tăng dần",
+        "explanationVi": "Cách paraphrase tinh tế cho cụm the percentage of women trong các đề bài về giới tính."
+      },
+      {
+        "term": "without any shifts in ranking",
+        "lemma": "without any shifts in ranking",
+        "pos": "phrase",
+        "viMeaning": "không có sự thay đổi nào về thứ hạng",
+        "explanationVi": "Cụm từ súc tích dùng trong câu Overview khi các đường trên biểu đồ không cắt nhau."
+      },
+      {
+        "term": "reach gender parity at",
+        "lemma": "reach gender parity at",
+        "pos": "phrase",
+        "viMeaning": "đạt mức cân bằng giới ở mốc",
+        "explanationVi": "Rất phù hợp để nhấn mạnh cột mốc 50% tỷ lệ nam nữ ngang nhau."
+      },
+      {
+        "term": "still trailing Malaysia by 32 percentage points",
+        "lemma": "still trail by percentage points",
+        "pos": "phrase",
+        "viMeaning": "vẫn xếp sau Malaysia 32 điểm phần trăm",
+        "explanationVi": "Lưu ý dùng percentage points khi nói về hiệu số giữa hai tỷ lệ phần trăm để đảm bảo chính xác học thuật."
+      }
+    ]
+  },
+  {
+    "id": "wt1-106",
+    "promptVi": "Biểu đồ đường dưới đây cho thấy số lượt đi làm hằng năm bằng đường sắt tại ba khu vực đô thị từ năm 2014 đến năm 2024, tính bằng triệu lượt. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Số lượt đi làm hằng năm bằng đường sắt tại ba thành phố (2014 đến 2024)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Số lượt di chuyển (triệu lượt)",
+      "unitVi": "triệu lượt",
+      "categoriesVi": {
+        "2014": "2014",
+        "2016": "2016",
+        "2018": "2018",
+        "2020": "2020",
+        "2022": "2022",
+        "2024": "2024"
+      },
+      "seriesVi": {
+        "Tokyo": "Tokyo",
+        "Paris": "Paris",
+        "Toronto": "Toronto"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh lượng hành khách đi làm hằng năm bằng tàu hỏa tại Tokyo, Paris và Toronto giai đoạn 2014 đến 2024. Cả ba đô thị đều tăng nhẹ đến năm 2018, sụt giảm mạnh vào năm 2020 rồi phục hồi ấn tượng đến năm 2024 để vượt mức năm 2014 nhưng vẫn chưa hoàn toàn chạm lại đỉnh năm 2018, trong đó Tokyo luôn dẫn đầu với quy mô gấp khoảng hai lần Paris.",
+    "modelSentences": [
+      {
+        "en": "The line graph compares annual rail commuting volumes in Tokyo, Paris, and Toronto over the decade from 2014 to 2024.",
+        "vi": "Biểu đồ đường so sánh lượng hành khách đi làm hằng năm bằng đường sắt tại Tokyo, Paris và Toronto trong thập kỷ từ năm 2014 đến năm 2024."
+      },
+      {
+        "en": "Overall, all three metropolitan areas experienced modest growth until 2018, a sharp drop in 2020, and a strong rebound by 2024.",
+        "vi": "Nhìn chung, cả ba khu vực đô thị đều tăng trưởng nhẹ đến năm 2018, sụt giảm mạnh vào năm 2020 và phục hồi mạnh mẽ vào năm 2024."
+      },
+      {
+        "en": "Tokyo carried by far the largest number of daily rail commuters throughout, roughly double Paris's annual volume.",
+        "vi": "Tokyo luôn chuyên chở lượng người đi làm hằng ngày bằng đường sắt lớn vượt trội, gấp khoảng hai lần lưu lượng hằng năm của Paris."
+      },
+      {
+        "en": "Between 2014 and 2018, rail journeys rose steadily in every city.",
+        "vi": "Từ năm 2014 đến năm 2018, số lượt đi tàu tăng đều ở tất cả các thành phố."
+      },
+      {
+        "en": "Tokyo increased from 820 million to a peak of 870 million, while Paris climbed from 410 million to 440 million and Toronto grew from 165 million to 195 million.",
+        "vi": "Tokyo tăng từ 820 triệu lên đỉnh 870 triệu lượt, trong khi Paris tăng từ 410 triệu lên 440 triệu lượt và Toronto tăng từ 165 triệu lên 195 triệu lượt."
+      },
+      {
+        "en": "In 2020, however, ridership fell abruptly across all three rail networks, dropping to 540 million in Tokyo, 230 million in Paris, and just 75 million in Toronto.",
+        "vi": "Tuy nhiên, vào năm 2020, lượng hành khách giảm đột ngột trên cả ba mạng lưới đường sắt, xuống còn 540 triệu lượt ở Tokyo, 230 triệu ở Paris và chỉ 75 triệu ở Toronto."
+      },
+      {
+        "en": "From 2020 onward, commuting volumes recovered briskly across all three cities.",
+        "vi": "Từ năm 2020 trở đi, lưu lượng đi làm phục hồi nhanh chóng ở cả ba thành phố."
+      },
+      {
+        "en": "By 2024, Tokyo had rebounded to 835 million journeys, Paris to 430 million, and Toronto to 190 million.",
+        "vi": "Đến năm 2024, Tokyo đã phục hồi lên 835 triệu lượt, Paris đạt 430 triệu lượt và Toronto đạt 190 triệu lượt."
+      },
+      {
+        "en": "Although every city surpassed its 2014 baseline, none quite regained its 2018 high.",
+        "vi": "Mặc dù mọi thành phố đều vượt qua mốc khởi điểm năm 2014, không nơi nào hoàn toàn lấy lại được mức đỉnh của năm 2018."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "experienced modest growth until",
+        "lemma": "experience modest growth until",
+        "pos": "phrase",
+        "viMeaning": "tăng trưởng nhẹ cho đến năm",
+        "explanationVi": "Cụm động từ mô tả đà tăng vừa phải trước khi xảy ra biến động lớn."
+      },
+      {
+        "term": "ridership fell abruptly across all three networks",
+        "lemma": "ridership fall abruptly across networks",
+        "pos": "phrase",
+        "viMeaning": "lượng hành khách giảm đột ngột trên cả ba mạng lưới",
+        "explanationVi": "Từ ridership là thuật ngữ chuyên dùng cho số lượng hành khách sử dụng phương tiện công cộng."
+      },
+      {
+        "term": "commuting volumes recovered briskly",
+        "lemma": "commuting volumes recover briskly",
+        "pos": "phrase",
+        "viMeaning": "lưu lượng đi làm phục hồi nhanh chóng",
+        "explanationVi": "Kết hợp động từ recover với trạng từ briskly để diễn tả tốc độ hồi phục mạnh sau cú sụt giảm."
+      },
+      {
+        "term": "none quite regained its 2018 high",
+        "lemma": "none quite regain its high",
+        "pos": "phrase",
+        "viMeaning": "không nơi nào hoàn toàn đạt lại mức đỉnh năm 2018",
+        "explanationVi": "Từ quite trong câu phủ định giúp diễn đạt sắc thái gần đạt tới nhưng vẫn còn thiếu một chút."
+      }
+    ]
+  },
+  {
+    "id": "wt1-107",
+    "promptVi": "Biểu đồ đường dưới đây minh họa tỷ lệ diện tích đất nông nghiệp được chứng nhận hữu cơ thực tế và dự kiến tại bốn quốc gia từ năm 2010 đến năm 2040. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Tỷ lệ đất nông nghiệp được chứng nhận hữu cơ (2010 đến 2040)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Tỷ lệ đất nông nghiệp",
+      "unitVi": "%",
+      "categoriesVi": {
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020",
+        "2025": "2025",
+        "2030": "2030",
+        "2035": "2035",
+        "2040": "2040"
+      },
+      "seriesVi": {
+        "Austria": "Áo",
+        "Spain": "Tây Ban Nha",
+        "Australia": "Úc",
+        "Canada": "Canada"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu theo dõi tỷ lệ đất nông nghiệp hữu cơ được chứng nhận tại Áo, Tây Ban Nha, Úc và Canada từ năm 2010 đến năm 2040. Cả bốn quốc gia đều mở rộng diện tích đất hữu cơ qua từng mốc thời gian; Áo giữ vững vị trí dẫn đầu trong suốt 30 năm, Tây Ban Nha dự kiến bứt phá mạnh sau năm 2025 để thu hẹp khoảng cách, Úc tăng nhanh nhất ở thập kỷ đầu trước khi chững lại, còn Canada luôn ở mức thấp nhất.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks actual and projected shares of certified organic agricultural land across four countries between 2010 and 2040.",
+        "vi": "Biểu đồ đường theo dõi tỷ lệ thực tế và dự kiến của đất nông nghiệp được chứng nhận hữu cơ tại bốn quốc gia từ năm 2010 đến năm 2040."
+      },
+      {
+        "en": "Overall, organic farmland expanded in all four nations through 2025 and is forecast to grow further until 2040.",
+        "vi": "Nhìn chung, diện tích đất canh tác hữu cơ đã mở rộng ở cả bốn nước đến năm 2025 và được dự báo sẽ tiếp tục tăng cho đến năm 2040."
+      },
+      {
+        "en": "Austria maintains the highest proportion throughout the 30-year span, while Spain is projected to accelerate sharply after 2025, substantially narrowing the gap.",
+        "vi": "Áo duy trì tỷ lệ cao nhất trong suốt giai đoạn 30 năm, trong khi Tây Ban Nha được dự báo sẽ tăng tốc mạnh mẽ sau năm 2025, giúp thu hẹp đáng kể khoảng cách."
+      },
+      {
+        "en": "Austria led from the outset at 19.5% in 2010, climbing steadily to 26.5% in 2020 and 28.8% in 2025; by 2040, its share is expected to reach 37.5%.",
+        "vi": "Áo dẫn đầu ngay từ đầu ở mức 19,5% vào năm 2010, tăng đều lên 26,5% năm 2020 và 28,8% năm 2025; đến năm 2040, tỷ lệ này dự kiến đạt 37,5%."
+      },
+      {
+        "en": "Spain grew more modestly at first, rising from 6.8% in 2010 to 13.4% in 2025, before an anticipated surge to 29.0% by 2040.",
+        "vi": "Tây Ban Nha ban đầu tăng khiêm tốn hơn, từ 6,8% năm 2010 lên 13,4% năm 2025, trước khi được dự đoán sẽ bứt phá lên 29,0% vào năm 2040."
+      },
+      {
+        "en": "By contrast, Australia's fastest expansion occurred in the first decade, jumping from 2.9% in 2010 to 9.9% in 2020, though growth then slowed to 11.2% in 2025 and is projected to moderate to 17.5% in 2040.",
+        "vi": "Ngược lại, giai đoạn mở rộng nhanh nhất của Úc diễn ra trong thập kỷ đầu tiên, nhảy vọt từ 2,9% năm 2010 lên 9,9% năm 2020, dù sau đó đà tăng chậm lại còn 11,2% năm 2025 và được dự báo tiếp tục dịu lại để đạt 17,5% vào năm 2040."
+      },
+      {
+        "en": "Canada recorded the smallest shares throughout, edging up from 1.3% in 2010 to 3.1% in 2025 and a forecast 7.5% by 2040.",
+        "vi": "Canada ghi nhận tỷ lệ thấp nhất trong suốt giai đoạn, nhích dần từ 1,3% năm 2010 lên 3,1% năm 2025 và dự báo đạt 7,5% vào năm 2040."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "led from the outset at",
+        "lemma": "lead from the outset at",
+        "pos": "phrase",
+        "viMeaning": "dẫn đầu ngay từ điểm khởi đầu ở mức",
+        "explanationVi": "Thay thế tự nhiên cho started in first place để mở đầu đoạn mô tả đối tượng đứng đầu."
+      },
+      {
+        "term": "before an anticipated surge to",
+        "lemma": "before an anticipated surge to",
+        "pos": "phrase",
+        "viMeaning": "trước một đợt tăng vọt được dự báo lên mức",
+        "explanationVi": "Dùng danh từ hóa (surge) sau giới từ before để nối liền dữ liệu thực tế với dự báo tăng mạnh."
+      },
+      {
+        "term": "fastest expansion occurred earlier",
+        "lemma": "fastest expansion occur earlier",
+        "pos": "phrase",
+        "viMeaning": "đà mở rộng nhanh nhất diễn ra ở giai đoạn trước",
+        "explanationVi": "Cấu trúc nhấn mạnh thời điểm mà một quốc gia đạt tốc độ tăng trưởng cao nhất trước khi chững lại."
+      },
+      {
+        "term": "edging up from ... to a forecast",
+        "lemma": "edge up from ... to a forecast",
+        "pos": "phrase",
+        "viMeaning": "nhích dần từ ... lên mức dự báo",
+        "explanationVi": "Rất gọn gàng khi tóm tắt đường số liệu thấp nhất có tốc độ tăng chậm qua nhiều mốc năm."
+      }
+    ]
+  },
+  {
+    "id": "wt1-108",
+    "promptVi": "Biểu đồ đường dưới đây minh họa số lượt tư vấn khám chữa bệnh từ xa trung bình hằng năm trên 100 bệnh nhân theo ba nhóm tuổi từ năm 2016 đến năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Số lượt tư vấn khám chữa bệnh từ xa trên 100 bệnh nhân theo nhóm tuổi (2016 đến 2024)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Số lượt tư vấn trên 100 bệnh nhân",
+      "unitVi": "lượt tư vấn trên 100 bệnh nhân",
+      "categoriesVi": {
+        "2016": "2016",
+        "2018": "2018",
+        "2020": "2020",
+        "2022": "2022",
+        "2024": "2024"
+      },
+      "seriesVi": {
+        "18-39": "18-39 tuổi",
+        "40-64": "40-64 tuổi",
+        "65+": "65 tuổi trở lên"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh số lượt tư vấn y tế từ xa trên 100 bệnh nhân ở ba nhóm tuổi từ năm 2016 đến năm 2024. Mức độ sử dụng rất thấp trước năm 2018 rồi đồng loạt tăng vọt vào năm 2020; sau đó các xu hướng phân hóa khi nhóm 18 đến 39 tuổi giảm dần, còn nhóm 40 đến 64 và đặc biệt là nhóm từ 65 tuổi trở lên tiếp tục tăng để dẫn đầu vào năm 2024.",
+    "modelSentences": [
+      {
+        "en": "The line graph compares annual telehealth consultations per 100 patients across three age groups from 2016 to 2024.",
+        "vi": "Biểu đồ đường so sánh số lượt tư vấn y tế từ xa hằng năm trên 100 bệnh nhân ở ba nhóm tuổi từ năm 2016 đến năm 2024."
+      },
+      {
+        "en": "Overall, usage was minimal before 2018 before surging across every age bracket in 2020.",
+        "vi": "Nhìn chung, mức độ sử dụng rất thấp trước năm 2018 trước khi tăng vọt ở mọi độ tuổi vào năm 2020."
+      },
+      {
+        "en": "Thereafter, trends diverged: consultations fell among young adults while continuing to climb among middle-aged and older patients, leaving the 65+ group with the highest rate by 2024.",
+        "vi": "Sau đó, các xu hướng bắt đầu phân hóa: số lượt tư vấn giảm ở nhóm người trẻ tuổi trong khi tiếp tục tăng ở nhóm trung niên và người cao tuổi, đưa nhóm 65 tuổi trở lên đạt tỷ lệ cao nhất vào năm 2024."
+      },
+      {
+        "en": "In 2016, patients aged 18 to 39 recorded just 8 consultations per 100 patients, slightly ahead of the 40 to 64 group at 6 and the 65+ group at 4.",
+        "vi": "Năm 2016, nhóm bệnh nhân từ 18 đến 39 tuổi chỉ ghi nhận 8 lượt tư vấn trên 100 bệnh nhân, nhỉnh hơn đôi chút so với mức 6 lượt ở nhóm 40 đến 64 tuổi và 4 lượt ở nhóm 65 tuổi trở lên."
+      },
+      {
+        "en": "After modest increases in 2018, figures jumped sharply in 2020 to 62 for 18 to 39 year-olds, 58 for those aged 40 to 64, and 45 for seniors.",
+        "vi": "Sau mức tăng nhẹ vào năm 2018, các con số bật tăng mạnh vào năm 2020 lên 62 lượt đối với nhóm 18 đến 39 tuổi, 58 lượt đối với nhóm 40 đến 64 tuổi và 45 lượt đối với người cao tuổi."
+      },
+      {
+        "en": "Following this peak, the 18 to 39 cohort declined steadily to 54 in 2022 and 48 in 2024.",
+        "vi": "Sau đỉnh điểm này, nhóm tuổi 18 đến 39 giảm đều xuống còn 54 lượt vào năm 2022 và 48 lượt vào năm 2024."
+      },
+      {
+        "en": "Conversely, consultations among the 40 to 64 group rose to 66 in 2024, while the 65+ bracket surged from 45 to 68, narrowly overtaking all younger groups.",
+        "vi": "Ngược lại, số lượt tư vấn ở nhóm 40 đến 64 tuổi tăng lên 66 lượt vào năm 2024, trong khi nhóm 65 tuổi trở lên tăng mạnh từ 45 lên 68 lượt, vượt sít sao toàn bộ các nhóm tuổi trẻ hơn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "usage was minimal before 2018",
+        "lemma": "usage be minimal before",
+        "pos": "phrase",
+        "viMeaning": "mức độ sử dụng rất thấp trước năm 2018",
+        "explanationVi": "Dùng tính từ minimal để mô tả giá trị gần bằng 0 ở giai đoạn đầu một cách súc tích."
+      },
+      {
+        "term": "thereafter, trends diverged",
+        "lemma": "thereafter, trends diverge",
+        "pos": "phrase",
+        "viMeaning": "sau đó, các xu hướng bắt đầu tách rời nhau",
+        "explanationVi": "Cụm chuyển ý cực kỳ đắt giá trong bài biểu đồ đường khi một đường đi xuống còn các đường khác tiếp tục đi lên."
+      },
+      {
+        "term": "following this peak",
+        "lemma": "following this peak",
+        "pos": "phrase",
+        "viMeaning": "sau đỉnh điểm này",
+        "explanationVi": "Cụm giới từ giúp chuyển tiếp mượt mà sang giai đoạn suy giảm sau một mốc cao nhất."
+      },
+      {
+        "term": "narrowly overtaking all younger groups",
+        "lemma": "narrowly overtake all younger groups",
+        "pos": "phrase",
+        "viMeaning": "vượt sít sao tất cả các nhóm tuổi trẻ hơn",
+        "explanationVi": "Trạng từ narrowly làm rõ mức độ chênh lệch rất nhỏ (68 so với 66) khi đảo ngược thứ hạng."
+      }
+    ]
+  },
+  {
+    "id": "wt1-109",
+    "promptVi": "Biểu đồ đường dưới đây cho thấy lượng tiêu thụ toàn cầu của ba loại giấy từ năm 2000 đến năm 2020, tính bằng triệu tấn. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Lượng tiêu thụ giấy toàn cầu theo loại (2000 đến 2020)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Lượng tiêu thụ (triệu tấn)",
+      "unitVi": "triệu tấn",
+      "categoriesVi": {
+        "2000": "2000",
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020"
+      },
+      "seriesVi": {
+        "Packaging paper": "Giấy bao bì",
+        "Printing and writing": "Giấy in và giấy viết",
+        "Newsprint": "Giấy in báo"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu minh họa lượng tiêu thụ toàn cầu của ba nhóm sản phẩm giấy trong giai đoạn 2000 đến 2020. Giấy bao bì chiếm quy mô lớn nhất và tăng liên tục thêm hơn hai phần ba, trong khi giấy in và giấy viết giảm sau đỉnh năm 2005 còn giấy in báo giảm dần về mức thấp nhất, khiến khoảng cách giữa giấy bao bì và các loại giấy in ấn nới rộng đáng kể.",
+    "modelSentences": [
+      {
+        "en": "The line chart illustrates global consumption across three paper categories from 2000 to 2020, measured in million tonnes.",
+        "vi": "Biểu đồ đường minh họa lượng tiêu thụ toàn cầu đối với ba loại giấy từ năm 2000 đến năm 2020, tính bằng triệu tấn."
+      },
+      {
+        "en": "Overall, packaging paper was by far the largest category and grew continuously, whereas printing and writing paper and newsprint both declined over the full period.",
+        "vi": "Nhìn chung, giấy bao bì là nhóm lớn nhất với khoảng cách bỏ xa và tăng trưởng liên tục, trong khi cả giấy in, giấy viết lẫn giấy in báo đều suy giảm xét trên toàn giai đoạn."
+      },
+      {
+        "en": "As a result, the gap between packaging and print products widened dramatically.",
+        "vi": "Kết quả là khoảng cách giữa giấy bao bì và các sản phẩm giấy phục vụ in ấn đã nới rộng đáng kể."
+      },
+      {
+        "en": "Packaging paper consumption rose steadily throughout the two decades.",
+        "vi": "Mức tiêu thụ giấy bao bì tăng đều đặn trong suốt hai thập kỷ."
+      },
+      {
+        "en": "Starting at 152 million tonnes in 2000, demand climbed to 178 million tonnes in 2005 and 205 million tonnes in 2010 before reaching 258 million tonnes in 2020, an increase of over two-thirds.",
+        "vi": "Bắt đầu ở mức 152 triệu tấn năm 2000, nhu cầu tăng lên 178 triệu tấn năm 2005 và 205 triệu tấn năm 2010 trước khi đạt 258 triệu tấn vào năm 2020, tức tăng hơn hai phần ba."
+      },
+      {
+        "en": "By contrast, printing and writing paper initially rose from 102 million tonnes in 2000 to a peak of 114 million tonnes in 2005, then reversed course to fall to 98 million tonnes in 2015 and 82 million tonnes in 2020.",
+        "vi": "Ngược lại, giấy in và giấy viết ban đầu tăng từ 102 triệu tấn năm 2000 lên đỉnh 114 triệu tấn vào năm 2005, rồi đảo chiều giảm xuống 98 triệu tấn năm 2015 và 82 triệu tấn vào năm 2020."
+      },
+      {
+        "en": "Newsprint remained the smallest segment, edging down from 39 million tonnes in 2000 to 32 million in 2010 before falling further to 16 million tonnes in 2020.",
+        "vi": "Giấy in báo vẫn là phân khúc nhỏ nhất, giảm nhẹ từ 39 triệu tấn năm 2000 xuống 32 triệu tấn năm 2010 trước khi giảm tiếp xuống còn 16 triệu tấn vào năm 2020."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "the gap between ... widened dramatically",
+        "lemma": "the gap between ... widen dramatically",
+        "pos": "phrase",
+        "viMeaning": "khoảng cách giữa ... nới rộng đáng kể",
+        "explanationVi": "Rất hữu dụng trong phần Overview khi các đường biểu diễn đi theo hai hướng ngược nhau."
+      },
+      {
+        "term": "an increase of over two-thirds",
+        "lemma": "an increase of over two-thirds",
+        "pos": "phrase",
+        "viMeaning": "mức tăng hơn hai phần ba",
+        "explanationVi": "Cụm đồng vị ngữ đặt ở cuối câu để bổ sung tỷ lệ tăng trưởng, giúp nâng cao điểm tiêu chí Task Achievement."
+      },
+      {
+        "term": "reversed course to fall to",
+        "lemma": "reverse course to fall to",
+        "pos": "phrase",
+        "viMeaning": "đảo chiều đi xuống mức",
+        "explanationVi": "Diễn đạt sinh động sự chuyển hướng từ xu hướng tăng sang xu hướng giảm."
+      },
+      {
+        "term": "remained the smallest segment",
+        "lemma": "remain the smallest segment",
+        "pos": "phrase",
+        "viMeaning": "vẫn là phân khúc nhỏ nhất",
+        "explanationVi": "Cách mở đầu ngắn gọn cho câu cuối thân bài trước khi đưa số liệu của hạng mục thấp nhất."
+      }
+    ]
+  },
+  {
+    "id": "wt1-110",
+    "promptVi": "Biểu đồ đường dưới đây so sánh công suất khử mặn nước biển hằng ngày tại bốn khu vực từ năm 2000 đến năm 2025, tính bằng triệu mét khối mỗi ngày. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Công suất khử mặn nước biển hằng ngày theo khu vực (2000 đến 2025)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Công suất (triệu m3/ngày)",
+      "unitVi": "triệu m3/ngày",
+      "categoriesVi": {
+        "2000": "2000",
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020",
+        "2025": "2025"
+      },
+      "seriesVi": {
+        "Middle East": "Trung Đông",
+        "East Asia": "Đông Á",
+        "North America": "Bắc Mỹ",
+        "Southern Europe": "Nam Âu"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu theo dõi công suất khử mặn nước biển hằng ngày tại Trung Đông, Đông Á, Bắc Mỹ và Nam Âu từ năm 2000 đến năm 2025. Công suất đều tăng liên tục ở cả bốn khu vực; Trung Đông giữ vững vị thế dẫn đầu áp đảo với mức tăng hơn gấp ba lần, Đông Á đạt tốc độ tăng trưởng tương đối nhanh nhất và vượt qua Bắc Mỹ từ năm 2010 để đứng thứ hai, trong khi Bắc Mỹ và Nam Âu tăng trưởng chậm hơn.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks daily seawater desalination capacity across four global regions between 2000 and 2025, measured in million cubic metres per day.",
+        "vi": "Biểu đồ đường theo dõi công suất khử mặn nước biển hằng ngày tại bốn khu vực trên thế giới từ năm 2000 đến năm 2025, tính bằng triệu mét khối mỗi ngày."
+      },
+      {
+        "en": "Overall, desalination capacity grew continuously in all four regions.",
+        "vi": "Nhìn chung, công suất khử mặn tăng liên tục ở cả bốn khu vực."
+      },
+      {
+        "en": "The Middle East maintained a commanding lead throughout the quarter-century, while East Asia recorded the fastest relative expansion, overtaking North America in 2010 to claim second place.",
+        "vi": "Trung Đông duy trì vị thế dẫn đầu áp đảo trong suốt 25 năm, trong khi Đông Á ghi nhận mức mở rộng tương đối nhanh nhất, vượt qua Bắc Mỹ vào năm 2010 để giành vị trí thứ hai."
+      },
+      {
+        "en": "The Middle East started well ahead at 14.2 million cubic metres per day in 2000.",
+        "vi": "Trung Đông khởi đầu vượt trội ở mức 14,2 triệu mét khối mỗi ngày vào năm 2000."
+      },
+      {
+        "en": "Its capacity rose steadily to 27.8 million in 2010 and 43.0 million in 2020 before reaching 51.6 million cubic metres per day by 2025, more than triple its initial level.",
+        "vi": "Công suất của khu vực này tăng đều lên 27,8 triệu vào năm 2010 và 43,0 triệu vào năm 2020 trước khi đạt 51,6 triệu mét khối mỗi ngày vào năm 2025, gấp hơn ba lần mức ban đầu."
+      },
+      {
+        "en": "Among the remaining three regions, East Asia experienced dramatic growth from 2.4 million cubic metres per day in 2000 to 7.8 million in 2010, narrowly surpassing North America's 7.2 million.",
+        "vi": "Trong số ba khu vực còn lại, Đông Á ghi nhận bước nhảy vọt từ 2,4 triệu mét khối mỗi ngày năm 2000 lên 7,8 triệu vào năm 2010, vượt sát sao mức 7,2 triệu của Bắc Mỹ."
+      },
+      {
+        "en": "East Asia then accelerated strongly to 22.8 million by 2025.",
+        "vi": "Sau đó, Đông Á tiếp tục tăng tốc mạnh mẽ lên 22,8 triệu vào năm 2025."
+      },
+      {
+        "en": "Meanwhile, North America and Southern Europe grew more modestly from 4.6 and 2.1 million in 2000 to 10.9 and 7.8 million respectively in 2025.",
+        "vi": "Trong khi đó, Bắc Mỹ và Nam Âu tăng trưởng khiêm tốn hơn, lần lượt từ 4,6 và 2,1 triệu vào năm 2000 lên 10,9 và 7,8 triệu vào năm 2025."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "maintained a commanding lead throughout",
+        "lemma": "maintain a commanding lead throughout",
+        "pos": "phrase",
+        "viMeaning": "duy trì vị thế dẫn đầu áp đảo suốt giai đoạn",
+        "explanationVi": "Tính từ commanding nhấn mạnh khoảng cách bỏ xa rất lớn giữa đối tượng đứng đầu và phần còn lại."
+      },
+      {
+        "term": "more than triple its initial level",
+        "lemma": "more than triple an initial level",
+        "pos": "phrase",
+        "viMeaning": "gấp hơn ba lần mức ban đầu",
+        "explanationVi": "Cụm tóm tắt phép so sánh bội số gọn gàng ở cuối câu số liệu."
+      },
+      {
+        "term": "narrowly surpassing",
+        "lemma": "narrowly surpass",
+        "pos": "phrase",
+        "viMeaning": "vượt qua với cách biệt rất nhỏ",
+        "explanationVi": "Dùng trong cụm phân từ khi hai số liệu ở thời điểm vượt nhau rất sát (ví dụ 7,8 và 7,2)."
+      },
+      {
+        "term": "grew more modestly from",
+        "lemma": "grow more modestly from",
+        "pos": "phrase",
+        "viMeaning": "tăng trưởng khiêm tốn hơn từ mức",
+        "explanationVi": "Giúp gộp hai đối tượng có tốc độ tăng chậm hơn vào cùng một câu so sánh với cấu trúc respectively."
+      }
+    ]
+  }
+]

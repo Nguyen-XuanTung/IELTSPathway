@@ -497,4 +497,81 @@ describe("Backend API & SQLite Integration", () => {
     const v1Restore = await importUserBackup(db, v1LegacyBackup);
     expect(v1Restore.restoredRows).toBe(1);
   });
+
+  it("persists bilingual preferences, serves translations via loader, rejects path traversal, and saves vocabulary cards", async () => {
+    const dbPath = makeTempDbPath();
+    const db = await openAppDatabase(dbPath);
+    cleanups.push(() => {
+      void db.close();
+      fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
+    });
+
+    const contentRepo = new ContentRepository();
+    const app = createApiApp({
+      db,
+      contentRepo,
+      translationLoader: async (relPath) => {
+        if (relPath === "index.json") {
+          return { version: 1, generatedAt: "2026-12-05T00:00:00Z", items: {}, stats: {} };
+        }
+        if (relPath === "glossary.json") {
+          return {
+            decline: {
+              lemma: "decline",
+              pos: "verb",
+              viMeaning: "giảm sút, suy giảm",
+            },
+          };
+        }
+        return null;
+      },
+    });
+
+    const putPref = await app.request("/api/user/preferences", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ bilingualMode: "bilingual", beginnerSupport: true }),
+    });
+    expect(putPref.status).toBe(200);
+
+    const getPref = await app.request("/api/user/preferences");
+    expect(getPref.status).toBe(200);
+    const prefJson = (await getPref.json()) as { bilingualMode: string; beginnerSupport: boolean };
+    expect(prefJson.bilingualMode).toBe("bilingual");
+    expect(prefJson.beginnerSupport).toBe(true);
+
+    // Backup export + import preserves exam_preferences inside meta while retaining schema_version
+    const exported = await exportUserBackup(db);
+    expect(exported.tables.meta.some((r) => r.key === "exam_preferences")).toBe(true);
+
+    const idxRes = await app.request("/api/translations/index");
+    expect(idxRes.status).toBe(200);
+    const glsRes = await app.request("/api/translations/glossary");
+    expect(glsRes.status).toBe(200);
+    const badPathRes = await app.request("/api/translations/pack/invalid-cat/..secret.json");
+    expect(badPathRes.status).toBe(400);
+
+    // Save known catalog word to FSRS and unknown phrase to personal_notes + smart_review_items
+    const saveKnown = await app.request("/api/vocabulary/save-card", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ term: "curriculum" }),
+    });
+    expect(saveKnown.status).toBe(200);
+    const knownJson = (await saveKnown.json()) as { savedType: string; vocabId?: string };
+    expect(knownJson.savedType).toBe("fsrs_card");
+
+    const saveCustom = await app.request("/api/vocabulary/save-card", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        term: "retrieval routes",
+        viMeaning: "các đường dẫn gợi nhớ thông tin",
+      }),
+    });
+    expect(saveCustom.status).toBe(200);
+    const customJson = (await saveCustom.json()) as { savedType: string; smartReviewId?: string };
+    expect(customJson.savedType).toBe("note_and_vocab");
+    expect(customJson.smartReviewId).toBeTruthy();
+  });
 });

@@ -26,10 +26,20 @@ async function main() {
   const ftsDb = createEphemeralContentFtsDb();
   contentRepo.rebuildFtsIndex(ftsDb);
 
-  const app = createApiApp({ db, contentRepo });
+  const translationsRoot = path.resolve("content/translations");
+  const translationLoader = async (relPath: string): Promise<unknown | null> => {
+    const resolved = path.resolve(translationsRoot, relPath);
+    if (!resolved.startsWith(translationsRoot + path.sep) || !fs.existsSync(resolved)) {
+      return null;
+    }
+    return JSON.parse(fs.readFileSync(resolved, "utf-8"));
+  };
+
+  const app = createApiApp({ db, contentRepo, translationLoader });
 
   const clientDist = path.resolve("dist/client");
   if (fs.existsSync(clientDist)) {
+    app.use("/_translations/*", async (c) => c.text("Not Found", 404));
     app.use("/*", serveStatic({ root: "./dist/client" }));
     app.get("*", (c) => {
       if (c.req.path.startsWith("/api/")) {

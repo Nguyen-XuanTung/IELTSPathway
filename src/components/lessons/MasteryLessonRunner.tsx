@@ -12,10 +12,13 @@ import {
   Dumbbell,
 } from "lucide-react";
 import type { GrammarLesson } from "@shared/schemas/content";
+import type { GrammarTranslation } from "@shared/schemas/bilingual";
 import type { GrammarVisualSpec } from "@shared/schemas/visuals";
 import { getLessonKnowledgeNode } from "@shared/domain/knowledgeMap";
 import { normalizeAnswer } from "@shared/utils/text";
 import { apiGet, apiPost } from "../../lib/api";
+import { useItemTranslation } from "../../lib/translations";
+import { BilingualModeBar, BilingualTextBlock } from "../bilingual/BilingualEngine";
 import { GrammarVisualSvg } from "../visuals/GrammarVisualSvg";
 import { AlertBanner, Button, Card } from "../ui/Primitives";
 import { useAppContext } from "../../context/AppContext";
@@ -93,7 +96,9 @@ export function MasteryLessonRunner({
   lesson: GrammarLesson;
   onFinished?: (masteryScore: number) => void;
 }) {
-  const { openTutor } = useAppContext();
+  const { openTutor, bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } =
+    useAppContext();
+  const { data: grammarTr } = useItemTranslation<GrammarTranslation>(lesson.id);
   const [step, setStep] = useState(1);
   const [guidedInputs, setGuidedInputs] = useState<Record<string, string>>({});
   const [guidedChecked, setGuidedChecked] = useState(false);
@@ -279,6 +284,12 @@ export function MasteryLessonRunner({
 
   return (
     <div className="space-y-4">
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+      />
       <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--border-subtle)]">
         <div className="flex flex-wrap gap-1">
           {STEP_LABELS.map((label, idx) => {
@@ -664,28 +675,49 @@ export function MasteryLessonRunner({
         {step === 2 && (
           <div className="space-y-3">
             <h3 className="text-lg font-semibold">Ví dụ đối chiếu đúng và sai</h3>
-            {lesson.examples.map((ex, i) => (
-              <div key={i} className="p-3.5 border border-[var(--border-subtle)] rounded space-y-1.5 text-sm">
-                <div className="text-[var(--semantic-ok)]">
-                  <strong>Đúng:</strong> {ex.correct}
+            {lesson.examples.map((ex, i) => {
+              const exTr = grammarTr?.examples[i];
+              return (
+                <div key={i} className="p-3.5 border border-[var(--border-subtle)] rounded space-y-2 text-sm">
+                  <div className="text-[var(--semantic-ok)]">
+                    <strong>Đúng:</strong>
+                    <BilingualTextBlock
+                      en={ex.correct}
+                      vi={exTr?.vi}
+                      mode={bilingualMode}
+                      beginnerSupport={beginnerSupport}
+                      contextLabel={`Grammar ${lesson.id}`}
+                      enClassName="text-[var(--semantic-ok)] font-medium mt-0.5"
+                    />
+                  </div>
+                  <div className="text-[var(--semantic-error)]">
+                    <strong>Sai:</strong> {ex.incorrect}
+                  </div>
                 </div>
-                <div className="text-[var(--semantic-error)]">
-                  <strong>Sai:</strong> {ex.incorrect}
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         )}
 
         {step === 3 && (
           <div className="space-y-3">
             <h3 className="text-lg font-semibold">Phân tích chi tiết từng ví dụ</h3>
-            {lesson.examples.map((ex, i) => (
-              <div key={i} className="p-3.5 border border-[var(--border-subtle)] rounded space-y-2 text-sm">
-                <div className="font-medium">{ex.correct}</div>
-                <div className="text-[var(--ink-secondary)]">{ex.analysisVi}</div>
-              </div>
-            ))}
+            {lesson.examples.map((ex, i) => {
+              const exTr = grammarTr?.examples[i];
+              return (
+                <div key={i} className="p-3.5 border border-[var(--border-subtle)] rounded space-y-2 text-sm">
+                  <BilingualTextBlock
+                    en={ex.correct}
+                    vi={exTr?.vi}
+                    mode={bilingualMode}
+                    beginnerSupport={beginnerSupport}
+                    contextLabel={`Grammar ${lesson.id}`}
+                    enClassName="font-medium"
+                  />
+                  <div className="text-[var(--ink-secondary)]">{ex.analysisVi}</div>
+                </div>
+              );
+            })}
           </div>
         )}
 
@@ -695,12 +727,32 @@ export function MasteryLessonRunner({
             {lesson.guidedExercises.map((g, i) => {
               const userVal = guidedInputs[g.id] ?? "";
               const isOk = normalizeAnswer(userVal) === normalizeAnswer(g.correctAnswer);
+              const geTr = grammarTr?.guidedExercises.find((item) => item.id === g.id);
               return (
                 <div key={g.id} className="p-3.5 border border-[var(--border-subtle)] rounded space-y-2 text-sm">
                   <div className="font-medium">
                     Câu {i + 1}: {g.promptVi}
                   </div>
-                  <div className="font-mono text-xs bg-[var(--bg-subtle)] p-2 rounded">{g.sentenceEn}</div>
+                  {g.sentenceEn && g.sentenceEn !== "___" ? (
+                    <div className="bg-[var(--bg-subtle)] p-2.5 rounded">
+                      <BilingualTextBlock
+                        en={g.sentenceEn}
+                        vi={geTr?.sentenceVi}
+                        mode={bilingualMode}
+                        beginnerSupport={beginnerSupport}
+                        isSubmitted={guidedChecked}
+                        contextLabel={`Grammar Exercise ${g.id}`}
+                        enClassName="font-mono text-xs"
+                      />
+                    </div>
+                  ) : (
+                    geTr?.sentenceVi &&
+                    (bilingualMode === "bilingual" || guidedChecked) && (
+                      <div className="text-xs text-[var(--ink-secondary)] bg-[var(--bg-subtle)] p-2 rounded">
+                        Nghĩa câu chuẩn: {geTr.sentenceVi}
+                      </div>
+                    )
+                  )}
                   <div className="text-xs text-[var(--ink-muted)]">Gợi ý: {g.hintVi}</div>
                   {g.options ? (
                     <div className="flex flex-wrap gap-2">
@@ -709,13 +761,16 @@ export function MasteryLessonRunner({
                           key={opt}
                           type="button"
                           onClick={() => setGuidedInputs((p) => ({ ...p, [g.id]: opt }))}
-                          className={`px-3 py-1 rounded border text-sm cursor-pointer ${
+                          className={`px-3 py-1 rounded border text-sm text-left cursor-pointer ${
                             userVal === opt
                               ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
                               : "bg-[var(--bg-canvas)] border-[var(--border-strong)]"
                           }`}
                         >
-                          {opt}
+                          <span>{opt}</span>
+                          {bilingualMode === "bilingual" && geTr?.optionsVi?.[opt] && (
+                            <span className="block text-[11px] opacity-85">{geTr.optionsVi[opt]}</span>
+                          )}
                         </button>
                       ))}
                     </div>
@@ -788,11 +843,17 @@ export function MasteryLessonRunner({
             {lesson.errorFixes.map((ef, i) => {
               const val = errorInputs[ef.id] ?? "";
               const ok = normalizeAnswer(val) === normalizeAnswer(ef.correctedSentence);
+              const efTr = grammarTr?.errorFixes.find((item) => item.id === ef.id);
               return (
                 <div key={ef.id} className="p-3.5 border border-[var(--border-subtle)] rounded space-y-2 text-sm">
-                  <div>
+                  <div className="space-y-1">
                     <strong>Câu sai {i + 1}:</strong>{" "}
                     <span className="text-[var(--semantic-error)]">{ef.faultySentence}</span>
+                    {efTr?.wrongMeaningVi && (bilingualMode === "bilingual" || errorChecked) && (
+                      <div className="text-xs text-[var(--ink-secondary)]">
+                        Vấn đề: {efTr.wrongMeaningVi}
+                      </div>
+                    )}
                   </div>
                   <input
                     type="text"
@@ -802,10 +863,15 @@ export function MasteryLessonRunner({
                     className="w-full px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)]"
                   />
                   {errorChecked && (
-                    <div className={ok ? "text-[var(--semantic-ok)]" : "text-[var(--semantic-error)]"}>
+                    <div className={ok ? "text-[var(--semantic-ok)] space-y-1" : "text-[var(--semantic-error)] space-y-1"}>
                       <div>
                         <strong>Câu đúng:</strong> {ef.correctedSentence}
                       </div>
+                      {efTr?.rightVi && (
+                        <div className="text-xs text-[var(--ink-primary)]">
+                          <strong>Nghĩa câu đúng:</strong> {efTr.rightVi}
+                        </div>
+                      )}
                       <div className="text-[var(--ink-secondary)]">{ef.explanationVi}</div>
                     </div>
                   )}

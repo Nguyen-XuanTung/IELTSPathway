@@ -21,12 +21,17 @@ import { createMockRoutes } from "./routes/mocks.js";
 import { createTutorRoutes } from "./routes/tutor.js";
 import { createSmartReviewRoutes } from "./routes/smartReview.js";
 import { createWorkbookRoutes } from "./routes/workbook.js";
+import {
+  createTranslationRoutes,
+  type TranslationAssetLoader,
+} from "./routes/translations.js";
 
 export interface AppDependencies {
   db: DbAdapter;
   contentRepo: ContentStore;
   geminiProvider?: GeminiApiProvider;
   authEnv?: Record<string, string | undefined>;
+  translationLoader?: TranslationAssetLoader;
 }
 
 const MUTATING_METHODS = new Set(["POST", "PUT", "PATCH", "DELETE"]);
@@ -128,6 +133,10 @@ export function createApiApp(deps: AppDependencies) {
   app.route("/api/tutor", createTutorRoutes(deps.contentRepo, deps.db, tutorService));
   app.route("/api/smart-review", createSmartReviewRoutes(deps.contentRepo, deps.db));
   app.route("/api/workbook", createWorkbookRoutes(deps.contentRepo, deps.db));
+  app.route(
+    "/api/translations",
+    createTranslationRoutes(deps.translationLoader ?? (async () => null)),
+  );
 
   return app;
 }

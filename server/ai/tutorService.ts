@@ -1,6 +1,9 @@
 import type { DbAdapter } from "../db/types.js";
 import type { SpeakingReviewPayload, WritingReviewPayload } from "../../shared/schemas/ai.js";
-import { analyzeWritingOffline } from "../../shared/domain/writingAnalyzer.js";
+import {
+  analyzeWritingOffline,
+  detectVietnameseL1Errors,
+} from "../../shared/domain/writingAnalyzer.js";
 import { countIeltsWords } from "../../shared/utils/text.js";
 import { OfflineTutorProvider, type AIProvider, type AiCompletionResult, type TutorContextPayload } from "./provider.js";
 import { GeminiApiProvider } from "./geminiProvider.js";
@@ -156,11 +159,31 @@ export class TutorService {
           ? "Looking back, why does that experience still stand out clearly to you today?"
           : "What practical step could schools or cities take first to address that issue?";
 
+    const l1Detected = detectVietnameseL1Errors(text, "Fluency and Coherence");
+    const speakingTopErrors = [
+      ...l1Detected.errors,
+      ...(words < minTarget
+        ? [
+            {
+              original: text.slice(0, 80) || "Câu trả lời ngắn",
+              correction: "Trả lời thẳng -> thêm 1 lý do -> thêm 1 ví dụ ngắn",
+              category: "speaking_short_answer" as const,
+              severity: "medium" as const,
+              problemLabelVi: "Câu trả lời quá ngắn, chưa đủ độ phát triển ý",
+              explanationVi: "Câu trả lời quá ngắn chưa đủ cơ hội thể hiện khả năng kéo dài ý tự nhiên.",
+              whyVi: "Ở IELTS Speaking, trả lời 1 câu cụt làm giám khảo phải hỏi gặng và không thấy được cấu trúc liên kết ý.",
+              transferRuleVi: "Mỗi lượt Part 1/Part 3 nên đi theo khung 3 bước: Trả lời trực tiếp -> Vì sao (because) -> Ví dụ thật (for example).",
+              kind: "improvement_suggestion" as const,
+            },
+          ]
+        : []),
+    ];
+
     return {
       isEstimated: true,
       analysisMode: "offline_rules_only",
       disclaimerVi:
-        "Chế độ offline chỉ kiểm tra độ dài, từ nối, tự sửa và đa dạng từ trên transcript. Hệ thống tuyệt đối không bịa điểm Fluency, Lexical, Grammar hay Pronunciation từ số từ.",
+        "Chế độ offline chỉ kiểm tra độ dài, từ nối, tự sửa, lỗi diễn đạt phổ biến trên transcript và đa dạng từ. Hệ thống tuyệt đối không bịa điểm Fluency, Lexical, Grammar hay Pronunciation từ số từ.",
       pronunciationAssessed: false,
       pronunciationNoteVi:
         "Pronunciation và Fluency thực tế phụ thuộc vào sóng âm, tốc độ ngắt nghỉ và ngữ điệu nên cần nghe lại bản thu âm hoặc đánh giá qua Gemini / giám khảo.",
@@ -176,19 +199,7 @@ export class TutorService {
       selfFixChecklistVi,
       recoverySuggestionsEn,
       followUpQuestionEn: followUp,
-      topErrors:
-        words < minTarget
-          ? [
-              {
-                original: text.slice(0, 80) || "Câu trả lời ngắn",
-                correction: "Trả lời thẳng -> thêm 1 lý do -> thêm 1 ví dụ ngắn",
-                category: "speaking_short_answer",
-                severity: "medium",
-                explanationVi: "Câu trả lời quá ngắn chưa đủ cơ hội thể hiện khả năng kéo dài ý tự nhiên.",
-                kind: "improvement_suggestion",
-              },
-            ]
-          : [],
+      topErrors: speakingTopErrors,
       source: "offline_analyzer",
     };
   }

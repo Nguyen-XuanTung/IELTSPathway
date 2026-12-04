@@ -1,11 +1,14 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { useAppContext } from "../context/AppContext";
+import { BilingualModeBar, BilingualTextBlock } from "../components/bilingual/BilingualEngine";
 import { ArrowRight } from "lucide-react";
 import { apiGet } from "../lib/api";
 import type { BandBoosterStrategy, PlateauBottleneck } from "@shared/domain/bandImprovement";
 import { AlertBanner, Card } from "../components/ui/Primitives";
 
 export function BandBoosterPage() {
+  const { bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } = useAppContext();
   const [bottlenecks, setBottlenecks] = useState<PlateauBottleneck[]>([]);
   const [strategies, setStrategies] = useState<BandBoosterStrategy[]>([]);
   const [skillFilter, setSkillFilter] = useState("all");
@@ -40,6 +43,13 @@ export function BandBoosterPage() {
       <AlertBanner tone="info">
         Không có từ vựng hiếm, câu mẫu học thuộc hay mẹo đơn lẻ nào bảo đảm tăng band. Điểm số tăng khi bạn bỏ đúng lỗi đang mất điểm và luyện viết lại hoặc nói lại trên đề thật.
       </AlertBanner>
+
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+      />
 
       {bottlenecks.length > 0 && (
         <Card className="space-y-3 border-[var(--accent-primary)]">
@@ -146,13 +156,27 @@ export function BandBoosterPage() {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
-                <div className="p-2.5 rounded bg-[var(--bg-subtle)] border-l-4 border-[var(--semantic-error)]">
-                  <div className="font-semibold mb-1">Trước khi sửa</div>
-                  <div className="font-editorial">{st.beforeEn}</div>
+                <div className="p-2.5 rounded bg-[var(--bg-subtle)] border-l-4 border-[var(--semantic-error)] space-y-1.5">
+                  <div className="font-semibold">Trước khi sửa</div>
+                  <BilingualTextBlock
+                    en={st.beforeEn}
+                    vi={st.beforeVi}
+                    mode={bilingualMode}
+                    beginnerSupport={beginnerSupport}
+                    contextLabel={`Band Booster: ${st.titleVi}`}
+                    enClassName="font-editorial text-xs leading-relaxed"
+                  />
                 </div>
-                <div className="p-2.5 rounded bg-[var(--bg-subtle)] border-l-4 border-[var(--semantic-ok)]">
-                  <div className="font-semibold mb-1">Sau khi sửa</div>
-                  <div className="font-editorial">{st.afterEn}</div>
+                <div className="p-2.5 rounded bg-[var(--bg-subtle)] border-l-4 border-[var(--semantic-ok)] space-y-1.5">
+                  <div className="font-semibold">Sau khi sửa</div>
+                  <BilingualTextBlock
+                    en={st.afterEn}
+                    vi={st.afterVi}
+                    mode={bilingualMode}
+                    beginnerSupport={beginnerSupport}
+                    contextLabel={`Band Booster: ${st.titleVi}`}
+                    enClassName="font-editorial text-xs leading-relaxed"
+                  />
                 </div>
               </div>
 

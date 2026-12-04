@@ -1,0 +1,809 @@
+[
+  {
+    "id": "wt1-031",
+    "promptVi": "Biểu đồ cột so sánh mức phân bổ ngân sách thành phố cho năm lĩnh vực công tại hai thành phố Oakridge và Bayview trong năm 2023, tính bằng đơn vị triệu đô la Mỹ.",
+    "visual": {
+      "titleVi": "Phân bổ ngân sách thành phố theo lĩnh vực trong năm 2023",
+      "xLabelVi": "Lĩnh vực công",
+      "yLabelVi": "Mức phân bổ (triệu USD)",
+      "unitVi": "triệu USD",
+      "categoriesVi": {},
+      "seriesVi": {
+        "Oakridge": "Oakridge",
+        "Bayview": "Bayview"
+      }
+    },
+    "modelSummaryVi": "Bài viết so sánh chi tiêu công của Oakridge và Bayview cho năm lĩnh vực trong năm 2023. Giáo dục và y tế chiếm tỷ trọng lớn nhất ở cả hai thành phố, trong khi quản lý chất thải và không gian giải trí nhận ít ngân sách hơn hẳn; Oakridge ưu tiên giáo dục và giao thông công cộng hơn, còn Bayview chi mạnh hơn cho y tế và tiện ích công cộng.",
+    "modelSentences": [
+      {
+        "en": "The bar chart illustrates how much public funding Oakridge and Bayview allocated to five municipal sectors in 2023, measured in millions of US dollars.",
+        "vi": "Biểu đồ cột minh họa lượng ngân sách công mà hai thành phố Oakridge và Bayview phân bổ cho năm lĩnh vực đô thị trong năm 2023, được đo bằng đơn vị triệu đô la Mỹ."
+      },
+      {
+        "en": "Overall, education and healthcare absorbed the largest shares of municipal spending in both cities, whereas waste management and recreational spaces received considerably less funding.",
+        "vi": "Nhìn chung, giáo dục và y tế chiếm phần lớn nhất trong chi tiêu thành phố ở cả hai nơi, trong khi quản lý chất thải và không gian giải trí nhận được nguồn vốn ít hơn đáng kể."
+      },
+      {
+        "en": "Furthermore, Oakridge spent more heavily on education and transit, while Bayview placed greater emphasis on healthcare and local amenities.",
+        "vi": "Bên cạnh đó, Oakridge chi mạnh tay hơn cho giáo dục và giao thông công cộng, còn Bayview đặt trọng tâm lớn hơn vào y tế và các tiện ích địa phương."
+      },
+      {
+        "en": "Looking at the three major sectors, Oakridge devoted 140 million USD to education, making this its top priority and exceeding Bayview's figure of 115 million USD by 25 million USD.",
+        "vi": "Xét ba lĩnh vực chính, Oakridge dành 140 triệu USD cho giáo dục, biến đây thành ưu tiên hàng đầu và vượt qua mức 115 triệu USD của Bayview đúng 25 triệu USD."
+      },
+      {
+        "en": "In contrast, Bayview led in healthcare expenditure at 130 million USD, compared with 110 million USD in Oakridge.",
+        "vi": "Ngược lại, Bayview dẫn đầu về chi tiêu y tế với 130 triệu USD, so với mức 110 triệu USD tại Oakridge."
+      },
+      {
+        "en": "Public transport ranked third in both municipalities, though Oakridge invested 85 million USD, noticeably higher than Bayview's 60 million USD.",
+        "vi": "Giao thông công cộng đứng thứ ba ở cả hai thành phố, dù vậy Oakridge đầu tư 85 triệu USD, cao hơn rõ rệt so với con số 60 triệu USD của Bayview."
+      },
+      {
+        "en": "By comparison, the remaining two categories received far smaller allocations.",
+        "vi": "Khi đặt cạnh đó, hai hạng mục còn lại nhận được khoản phân bổ nhỏ hơn nhiều."
+      },
+      {
+        "en": "Bayview directed 50 million USD toward waste management and 40 million USD toward parks and recreation.",
+        "vi": "Bayview phân bổ 50 triệu USD cho quản lý chất thải và 40 triệu USD cho công viên cùng hoạt động giải trí."
+      },
+      {
+        "en": "Oakridge trailed slightly in both areas, spending 45 million USD and 30 million USD respectively.",
+        "vi": "Oakridge theo sau sát nút ở cả hai lĩnh vực này, với mức chi lần lượt là 45 triệu USD và 30 triệu USD."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "allocate funding to",
+        "lemma": "allocate funding to",
+        "pos": "phrase",
+        "viMeaning": "phân bổ ngân sách cho",
+        "explanationVi": "Cụm động từ trang trọng dùng để mô tả việc chính quyền hoặc tổ chức chia ngân sách cho từng lĩnh vực (thường đi với giới từ to)."
+      },
+      {
+        "term": "absorbed the largest share of",
+        "lemma": "absorb the largest share of",
+        "pos": "phrase",
+        "viMeaning": "chiếm phần lớn nhất trong",
+        "explanationVi": "Cách diễn đạt thay thế tự nhiên cho accounted for the largest proportion of khi nói về chi tiêu hoặc tiêu thụ nguồn lực."
+      },
+      {
+        "term": "exceed ... by ...",
+        "lemma": "exceed ... by ...",
+        "pos": "phrase",
+        "viMeaning": "vượt qua ... một khoảng là ...",
+        "explanationVi": "Dùng để nêu chính xác mức chênh lệch tuyệt đối giữa hai số liệu thay vì chỉ nói cao hơn chung chung."
+      },
+      {
+        "term": "placed greater emphasis on",
+        "lemma": "place greater emphasis on",
+        "pos": "phrase",
+        "viMeaning": "đặt trọng tâm lớn hơn vào",
+        "explanationVi": "Cụm diễn đạt học thuật chỉ sự ưu tiên ngân sách hoặc nguồn lực nhiều hơn cho một hạng mục cụ thể."
+      }
+    ]
+  },
+  {
+    "id": "wt1-032",
+    "promptVi": "Biểu đồ cột chồng thể hiện tỷ lệ điện năng được sản xuất từ bốn nguồn năng lượng khác nhau tại Úc, Đức, Thụy Điển và Chile trong năm 2022.",
+    "visual": {
+      "titleVi": "Cơ cấu sản xuất điện theo nguồn năng lượng năm 2022",
+      "xLabelVi": "Quốc gia",
+      "yLabelVi": "Tỷ trọng tổng sản lượng điện (%)",
+      "unitVi": "phần trăm (%)",
+      "categoriesVi": {},
+      "seriesVi": {
+        "Coal & Gas": "Than đá và khí đốt",
+        "Hydroelectric": "Thủy điện",
+        "Wind": "Năng lượng gió",
+        "Solar": "Năng lượng mặt trời"
+      }
+    },
+    "modelSummaryVi": "Bài viết so sánh cơ cấu nguồn điện năm 2022 của Úc, Đức, Thụy Điển và Chile. Nhiên liệu hóa thạch là nguồn lớn nhất tại Úc, Đức và Chile, trong khi Thụy Điển chủ yếu dựa vào thủy điện và điện gió, còn điện mặt trời chỉ đóng vai trò phụ ở cả bốn quốc gia.",
+    "modelSentences": [
+      {
+        "en": "The stacked bar chart compares the share of electricity produced from four energy sources across Australia, Germany, Sweden, and Chile in 2022.",
+        "vi": "Biểu đồ cột chồng so sánh tỷ trọng điện năng được tạo ra từ bốn nguồn năng lượng tại Úc, Đức, Thụy Điển và Chile trong năm 2022."
+      },
+      {
+        "en": "Overall, fossil fuels constituted the single largest source in Australia, Germany, and Chile, whereas Sweden relied overwhelmingly on hydroelectric and wind power.",
+        "vi": "Nhìn chung, nhiên liệu hóa thạch tạo thành nguồn đơn lẻ lớn nhất tại Úc, Đức và Chile, trong khi Thụy Điển phụ thuộc áp đảo vào thủy điện và điện gió."
+      },
+      {
+        "en": "Solar energy accounted for a relatively modest proportion in all four nations.",
+        "vi": "Năng lượng mặt trời chiếm một tỷ lệ tương đối khiêm tốn ở cả bốn quốc gia."
+      },
+      {
+        "en": "Coal and natural gas dominated Australia's power grid at 68%, while generating nearly half of total electricity in Germany and Chile at 49% and 46% respectively.",
+        "vi": "Than đá và khí đốt tự nhiên chi phối lưới điện của Úc với 68%, đồng thời tạo ra gần một nửa tổng sản lượng điện ở Đức và Chile với mức lần lượt là 49% và 46%."
+      },
+      {
+        "en": "By contrast, Sweden obtained only 12% of its electricity from coal and gas.",
+        "vi": "Ngược lại, Thụy Điển chỉ thu được 12% điện năng từ than đá và khí đốt."
+      },
+      {
+        "en": "Solar power played a secondary role everywhere, contributing 18% in Germany, 13% in Australia, and an identical 12% in both Sweden and Chile.",
+        "vi": "Điện mặt trời chỉ đóng vai trò thứ yếu ở mọi quốc gia, đóng góp 18% tại Đức, 13% tại Úc và cùng mức 12% giống hệt nhau ở cả Thụy Điển lẫn Chile."
+      },
+      {
+        "en": "Turning to the other two renewable sources, hydroelectricity was Sweden's primary contributor at 42%, followed by Chile at 28%, whereas Australia (7%) and Germany (4%) generated minimal amounts from water.",
+        "vi": "Chuyển sang hai nguồn tái tạo còn lại, thủy điện là nguồn đóng góp chủ lực của Thụy Điển với 42%, tiếp theo là Chile với 28%, trong khi Úc (7%) và Đức (4%) chỉ tạo ra sản lượng tối thiểu từ nước."
+      },
+      {
+        "en": "Wind energy was also substantial in Sweden and Germany, supplying 34% and 29% of output, roughly double the figures recorded in Chile at 14% and Australia at 12%.",
+        "vi": "Năng lượng gió cũng chiếm tỷ trọng đáng kể tại Thụy Điển và Đức khi cung cấp 34% và 29% sản lượng, gần gấp đôi các con số ghi nhận ở Chile là 14% và Úc là 12%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "constituted the single largest source",
+        "lemma": "constitute the single largest source",
+        "pos": "phrase",
+        "viMeaning": "tạo thành nguồn đơn lẻ lớn nhất",
+        "explanationVi": "Dùng động từ constitute để nâng band từ vựng khi mô tả thành phần cấu tạo chính trong biểu đồ cơ cấu."
+      },
+      {
+        "term": "relied overwhelmingly on",
+        "lemma": "rely overwhelmingly on",
+        "pos": "phrase",
+        "viMeaning": "phụ thuộc áp đảo vào",
+        "explanationVi": "Trạng từ overwhelmingly nhấn mạnh mức độ chi phối rất lớn của một nguồn hoặc yếu tố."
+      },
+      {
+        "term": "an identical figure of",
+        "lemma": "an identical figure of",
+        "pos": "phrase",
+        "viMeaning": "một con số giống hệt nhau là",
+        "explanationVi": "Hữu ích khi gộp hai đối tượng có cùng số liệu vào một mệnh đề gọn gàng."
+      },
+      {
+        "term": "roughly double the figure recorded in",
+        "lemma": "roughly double the figure recorded in",
+        "pos": "phrase",
+        "viMeaning": "gần gấp đôi con số ghi nhận tại",
+        "explanationVi": "Cách so sánh bội số kèm từ ước lượng roughly khi tỷ lệ xấp xỉ gấp hai lần."
+      }
+    ]
+  },
+  {
+    "id": "wt1-033",
+    "promptVi": "Biểu đồ cột ngang minh họa quãng đường đi làm một chiều trung bình hằng ngày, tính bằng kilômét, đối với năm phương tiện giao thông tại một thành phố lớn ở châu Âu vào năm 2005 và 2020.",
+    "visual": {
+      "titleVi": "Quãng đường đi làm một chiều trung bình theo phương tiện giao thông",
+      "xLabelVi": "Quãng đường trung bình (km)",
+      "yLabelVi": "Phương tiện giao thông",
+      "unitVi": "km",
+      "categoriesVi": {},
+      "seriesVi": {
+        "2005": "Năm 2005",
+        "2020": "Năm 2020"
+      }
+    },
+    "modelSummaryVi": "Bài viết so sánh quãng đường đi làm một chiều trung bình của năm phương tiện tại một thành phố châu Âu giữa năm 2005 và năm 2020. Quãng đường tăng lên ở bốn trong năm phương tiện, ngoại trừ ô tô cá nhân giảm nhẹ; tàu hỏa luôn có lộ trình dài nhất còn đi bộ ngắn nhất.",
+    "modelSentences": [
+      {
+        "en": "The horizontal bar chart compares the mean daily one-way distance travelled by commuters across five modes of transport in a European city in 2005 and 2020, measured in kilometres.",
+        "vi": "Biểu đồ cột ngang so sánh quãng đường một chiều trung bình hằng ngày mà người đi làm di chuyển qua năm loại hình giao thông tại một thành phố châu Âu vào năm 2005 và 2020, tính bằng kilômét."
+      },
+      {
+        "en": "Overall, commuting distances increased across four of the five transport modes over the fifteen-year period, with private cars representing the sole exception.",
+        "vi": "Nhìn chung, quãng đường đi làm đã tăng lên ở bốn trên năm phương tiện trong giai đoạn 15 năm, với ô tô cá nhân là trường hợp ngoại lệ duy nhất."
+      },
+      {
+        "en": "Rail travel covered the longest journeys in both years, while walking remained by far the shortest.",
+        "vi": "Di chuyển bằng đường sắt có hành trình dài nhất trong cả hai năm, trong khi đi bộ vẫn là hình thức có quãng đường ngắn nhất."
+      },
+      {
+        "en": "In 2005, train passengers travelled an average of 22.0 km each way, and this figure climbed by 4.5 km to reach 26.5 km in 2020.",
+        "vi": "Vào năm 2005, hành khách đi tàu di chuyển trung bình 22.0 km mỗi lượt, và con số này tăng thêm 4.5 km để đạt 26.5 km vào năm 2020."
+      },
+      {
+        "en": "Conversely, average journeys made by private car contracted from 16.5 km to 14.0 km over the same timeframe, narrowing the gap between car and bus travel.",
+        "vi": "Ngược lại, hành trình trung bình bằng ô tô cá nhân thu hẹp từ 16.5 km xuống 14.0 km trong cùng khung thời gian, qua đó thu ngắn khoảng cách giữa ô tô và xe buýt."
+      },
+      {
+        "en": "Among shorter-distance modes, bus trips lengthened moderately from 9.5 km in 2005 to 11.0 km in 2020.",
+        "vi": "Trong nhóm phương tiện cự ly ngắn hơn, các chuyến đi bằng xe buýt kéo dài thêm ở mức vừa phải từ 9.5 km năm 2005 lên 11.0 km năm 2020."
+      },
+      {
+        "en": "Cycling experienced a notable expansion, rising from 4.2 km to 6.8 km, which was an increase of more than half.",
+        "vi": "Đi xe đạp ghi nhận mức mở rộng đáng chú ý khi tăng từ 4.2 km lên 6.8 km, tương đương mức tăng hơn một nửa."
+      },
+      {
+        "en": "Walking distances stayed modest, edging up slightly from 1.8 km to 2.1 km.",
+        "vi": "Quãng đường đi bộ vẫn ở mức khiêm tốn, chỉ nhích nhẹ từ 1.8 km lên 2.1 km."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "representing the sole exception",
+        "lemma": "represent the sole exception",
+        "pos": "phrase",
+        "viMeaning": "là trường hợp ngoại lệ duy nhất",
+        "explanationVi": "Cấu trúc mệnh đề phân từ (with + N + V-ing) rất hiệu quả trong đoạn Overview để nêu đối tượng đi ngược xu hướng chung."
+      },
+      {
+        "term": "contracted from ... to ...",
+        "lemma": "contract from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "thu hẹp hoặc giảm từ ... xuống ...",
+        "explanationVi": "Động từ học thuật đồng nghĩa với shrank hoặc decreased khi mô tả quãng đường, kích thước hoặc thị phần giảm."
+      },
+      {
+        "term": "lengthened moderately",
+        "lemma": "lengthen moderately",
+        "pos": "phrase",
+        "viMeaning": "kéo dài thêm ở mức vừa phải",
+        "explanationVi": "Dùng riêng cho khoảng cách hoặc thời gian tăng lên ở mức độ trung bình, tự nhiên hơn increased."
+      },
+      {
+        "term": "edging up slightly from ... to ...",
+        "lemma": "edge up slightly from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "nhích nhẹ từ ... lên ...",
+        "explanationVi": "Miêu tả mức tăng rất nhỏ, tránh lặp từ rose slightly."
+      }
+    ]
+  },
+  {
+    "id": "wt1-034",
+    "promptVi": "Biểu đồ cột minh họa tỷ lệ có việc làm của thanh niên từ 18 đến 24 tuổi theo bốn trình độ học vấn tại ba khu vực của một quốc gia.",
+    "visual": {
+      "titleVi": "Tỷ lệ việc làm của thanh niên (từ 18 đến 24 tuổi) theo bằng cấp và khu vực",
+      "xLabelVi": "Trình độ học vấn",
+      "yLabelVi": "Tỷ lệ có việc làm (%)",
+      "unitVi": "phần trăm (%)",
+      "categoriesVi": {},
+      "seriesVi": {
+        "Northern Region": "Khu vực phía Bắc",
+        "Central Region": "Khu vực miền Trung",
+        "Southern Region": "Khu vực phía Nam"
+      }
+    },
+    "modelSummaryVi": "Bài viết phân tích tỷ lệ việc làm của nhóm thanh niên 18 đến 24 tuổi theo bằng cấp ở ba vùng. Trình độ càng cao thì tỷ lệ có việc làm càng lớn ở mọi khu vực, trong đó khu vực miền Trung luôn dẫn đầu ở cả bốn nhóm bằng cấp và khu vực phía Nam luôn đứng cuối.",
+    "modelSentences": [
+      {
+        "en": "The bar chart presents the percentage of young adults aged 18 to 24 who are employed across four educational attainment levels in three regions of a country.",
+        "vi": "Biểu đồ cột trình bày tỷ lệ phần trăm thanh niên từ 18 đến 24 tuổi đang có việc làm ở bốn mức trình độ học vấn tại ba khu vực của một quốc gia."
+      },
+      {
+        "en": "Overall, higher qualifications correspond closely to stronger employment prospects in every region.",
+        "vi": "Nhìn chung, bằng cấp cao hơn tương ứng chặt chẽ với triển vọng việc làm tốt hơn tại mọi khu vực."
+      },
+      {
+        "en": "Across all four categories, the Central Region consistently records the highest employment rates, whereas the Southern Region trails behind.",
+        "vi": "Trên cả bốn nhóm trình độ, khu vực miền Trung luôn ghi nhận tỷ lệ việc làm cao nhất, trong khi khu vực phía Nam tụt lại phía sau."
+      },
+      {
+        "en": "Among higher qualification holders, university graduates achieve the strongest outcomes, led by the Central Region at 86%, followed by the Northern Region at 81% and the Southern Region at 77%.",
+        "vi": "Trong nhóm có bằng cấp cao, sinh viên tốt nghiệp đại học đạt kết quả tốt nhất, dẫn đầu là khu vực miền Trung với 86%, tiếp theo là khu vực phía Bắc đạt 81% và khu vực phía Nam đạt 77%."
+      },
+      {
+        "en": "Youth with vocational certificates also enjoy high employment, reaching 79% in the Central Region and 74% in the Northern Region, while dropping slightly to 68% in the Southern Region.",
+        "vi": "Thanh niên có chứng chỉ nghề cũng có tỷ lệ việc làm cao, đạt 79% tại khu vực miền Trung và 74% tại khu vực phía Bắc, trong khi giảm nhẹ xuống còn 68% ở khu vực phía Nam."
+      },
+      {
+        "en": "By contrast, employment figures fall sharply for less qualified young adults.",
+        "vi": "Trái lại, tỷ lệ việc làm giảm mạnh đối với những người trẻ có trình độ thấp hơn."
+      },
+      {
+        "en": "Those holding only a secondary diploma post rates of 63% in the Central Region and 56% in the Northern Region, compared with 49% in the Southern Region.",
+        "vi": "Những người chỉ có bằng trung học phổ thông đạt tỷ lệ 63% ở khu vực miền Trung và 56% ở khu vực phía Bắc, so với 49% ở khu vực phía Nam."
+      },
+      {
+        "en": "The lowest figures appear among individuals without formal qualifications, standing at 44% in the Central Region, 38% in the Northern Region, and just 31% in the Southern Region.",
+        "vi": "Các con số thấp nhất xuất hiện ở nhóm không có bằng cấp chính quy, dừng ở mức 44% tại khu vực miền Trung, 38% tại khu vực phía Bắc và chỉ 31% tại khu vực phía Nam."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "correspond closely to",
+        "lemma": "correspond closely to",
+        "pos": "phrase",
+        "viMeaning": "tương ứng chặt chẽ với",
+        "explanationVi": "Diễn đạt mối tương quan thuận giữa hai yếu tố trong biểu đồ không có trục thời gian, dùng thì hiện tại đơn."
+      },
+      {
+        "term": "consistently records the highest rates",
+        "lemma": "consistently record the highest rates",
+        "pos": "phrase",
+        "viMeaning": "luôn ghi nhận mức tỷ lệ cao nhất",
+        "explanationVi": "Dùng trạng từ consistently để nhấn mạnh thứ hạng không đổi qua tất cả các hạng mục."
+      },
+      {
+        "term": "trails behind",
+        "lemma": "trail behind",
+        "pos": "phrase",
+        "viMeaning": "tụt lại phía sau",
+        "explanationVi": "Động từ ngắn gọn mô tả đối tượng xếp cuối hoặc thấp hơn các nhóm còn lại."
+      },
+      {
+        "term": "post rates of",
+        "lemma": "post rates of",
+        "pos": "phrase",
+        "viMeaning": "đạt mức tỷ lệ là",
+        "explanationVi": "Một cách diễn đạt đa dạng hóa cho record hoặc achieve khi nêu số liệu phần trăm."
+      }
+    ]
+  },
+  {
+    "id": "wt1-035",
+    "promptVi": "Biểu đồ cột ngang so sánh tốc độ tải xuống trung bình của băng thông rộng cố định, tính bằng megabit mỗi giây (Mbps), tại năm thành phố lớn vào năm 2018 và năm 2023.",
+    "visual": {
+      "titleVi": "Tốc độ tải xuống băng thông rộng cố định trung bình (năm 2018 so với năm 2023)",
+      "xLabelVi": "Tốc độ tải xuống (Mbps)",
+      "yLabelVi": "Thành phố",
+      "unitVi": "Mbps (megabit mỗi giây)",
+      "categoriesVi": {},
+      "seriesVi": {
+        "2018": "Năm 2018",
+        "2023": "Năm 2023"
+      }
+    },
+    "modelSummaryVi": "Bài viết so sánh tốc độ tải xuống internet cố định tại năm thành phố lớn giữa năm 2018 và năm 2023. Tốc độ tăng vọt gần gấp đôi ở tất cả các thành phố trong giai đoạn năm năm, trong đó Singapore và Seoul luôn dẫn đầu rõ rệt so với Toronto, Madrid và London.",
+    "modelSentences": [
+      {
+        "en": "The horizontal bar chart shows the mean fixed broadband download speeds recorded across five major cities in 2018 and 2023, measured in megabits per second (Mbps).",
+        "vi": "Biểu đồ cột ngang cho thấy tốc độ tải xuống trung bình của băng thông rộng cố định được ghi nhận tại năm thành phố lớn vào năm 2018 và 2023, tính bằng megabit mỗi giây (Mbps)."
+      },
+      {
+        "en": "Overall, internet speeds surged substantially in every city over the five-year span, roughly doubling across the board.",
+        "vi": "Nhìn chung, tốc độ internet tăng mạnh đáng kể ở mọi thành phố trong khoảng thời gian năm năm, tăng gần gấp đôi trên diện rộng."
+      },
+      {
+        "en": "Furthermore, Singapore and Seoul maintained a clear lead over the three Western cities in both survey years.",
+        "vi": "Hơn nữa, Singapore và Seoul duy trì vị thế dẫn đầu rõ rệt so với ba thành phố phương Tây trong cả hai năm khảo sát."
+      },
+      {
+        "en": "In 2018, Singapore posted the fastest connection at 110 Mbps, closely followed by Seoul at 95 Mbps.",
+        "vi": "Vào năm 2018, Singapore đạt tốc độ kết nối nhanh nhất ở mức 110 Mbps, theo sát phía sau là Seoul với 95 Mbps."
+      },
+      {
+        "en": "By 2023, both Asian hubs had nearly doubled their performance, with Singapore climbing to 215 Mbps and Seoul reaching 185 Mbps, keeping them far ahead of the remaining locations.",
+        "vi": "Đến năm 2023, cả hai trung tâm châu Á đều đã tăng gần gấp đôi hiệu suất, với Singapore vươn lên 215 Mbps và Seoul chạm mốc 185 Mbps, giúp hai thành phố này bỏ xa các địa điểm còn lại."
+      },
+      {
+        "en": "The three lower-ranked cities also experienced pronounced gains during this period.",
+        "vi": "Ba thành phố xếp hạng thấp hơn cũng ghi nhận mức tăng trưởng rõ nét trong giai đoạn này."
+      },
+      {
+        "en": "Toronto and Madrid started at 62 Mbps and 55 Mbps respectively in 2018 before more than doubling to 130 Mbps and 124 Mbps five years later.",
+        "vi": "Toronto và Madrid khởi đầu lần lượt ở mức 62 Mbps và 55 Mbps vào năm 2018 trước khi tăng hơn gấp đôi lên 130 Mbps và 124 Mbps năm năm sau đó."
+      },
+      {
+        "en": "Meanwhile, London consistently registered the slowest speeds, although its average still rose notably from 48 Mbps in 2018 to 92 Mbps in 2023.",
+        "vi": "Trong khi đó, London luôn ghi nhận tốc độ chậm nhất, mặc dù mức trung bình của thành phố này vẫn tăng đáng kể từ 48 Mbps năm 2018 lên 92 Mbps năm 2023."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "roughly doubling across the board",
+        "lemma": "roughly double across the board",
+        "pos": "phrase",
+        "viMeaning": "tăng gần gấp đôi trên diện rộng",
+        "explanationVi": "Cụm across the board rất hay dùng trong Overview khi mọi đối tượng trên biểu đồ cùng chia sẻ một xu hướng giống nhau."
+      },
+      {
+        "term": "maintained a clear lead over",
+        "lemma": "maintain a clear lead over",
+        "pos": "phrase",
+        "viMeaning": "duy trì vị thế dẫn đầu rõ rệt so với",
+        "explanationVi": "Dùng để nêu khoảng cách thứ hạng ổn định giữa nhóm dẫn đầu và nhóm phía sau qua hai mốc thời gian."
+      },
+      {
+        "term": "more than doubling to",
+        "lemma": "more than double to",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn gấp đôi lên mức",
+        "explanationVi": "Cụm phân từ ngắn gọn để gộp phép tính tăng trưởng và giá trị đích sau giới từ to."
+      },
+      {
+        "term": "consistently registered the slowest speeds",
+        "lemma": "consistently register the slowest speeds",
+        "pos": "phrase",
+        "viMeaning": "luôn ghi nhận tốc độ chậm nhất",
+        "explanationVi": "Động từ register là lựa chọn trang trọng thay thế cho had hoặc showed khi trích dẫn số liệu đo lường."
+      }
+    ]
+  },
+  {
+    "id": "wt1-036",
+    "promptVi": "Biểu đồ cột so sánh số giờ đào tạo tại nơi làm việc trung bình hằng năm cho mỗi nhân viên theo bốn quy mô doanh nghiệp trong hai ngành công nghệ và sản xuất vào năm 2022.",
+    "visual": {
+      "titleVi": "Số giờ đào tạo hằng năm trên mỗi nhân viên theo quy mô doanh nghiệp và ngành nghề (năm 2022)",
+      "xLabelVi": "Quy mô công ty",
+      "yLabelVi": "Số giờ hằng năm trên mỗi nhân viên",
+      "unitVi": "giờ",
+      "categoriesVi": {},
+      "seriesVi": {
+        "Technology": "Công nghệ",
+        "Manufacturing": "Sản xuất"
+      }
+    },
+    "modelSummaryVi": "Bài viết so sánh số giờ đào tạo mỗi nhân viên trong năm 2022 ở bốn nhóm quy mô công ty thuộc ngành công nghệ và sản xuất. Doanh nghiệp càng lớn thì thời lượng đào tạo càng nhiều ở cả hai ngành, đồng thời ngành công nghệ luôn đào tạo nhiều hơn đáng kể so với ngành sản xuất ở mọi quy mô.",
+    "modelSentences": [
+      {
+        "en": "The bar chart illustrates the average annual training hours received per worker across four enterprise sizes in the technology and manufacturing industries in 2022.",
+        "vi": "Biểu đồ cột minh họa số giờ đào tạo trung bình hằng năm mà mỗi người lao động nhận được ở bốn quy mô doanh nghiệp thuộc ngành công nghệ và sản xuất trong năm 2022."
+      },
+      {
+        "en": "Overall, training provision expanded steadily with company size in both sectors.",
+        "vi": "Nhìn chung, thời lượng đào tạo được cung cấp tăng đều theo quy mô công ty ở cả hai ngành."
+      },
+      {
+        "en": "Moreover, technology firms consistently offered substantially more training hours per employee than their manufacturing counterparts across every size bracket.",
+        "vi": "Ngoài ra, các công ty công nghệ luôn cung cấp số giờ đào tạo cho mỗi nhân viên nhiều hơn đáng kể so với các doanh nghiệp tương ứng bên ngành sản xuất ở mọi nhóm quy mô."
+      },
+      {
+        "en": "At the lower end of the scale, micro-enterprises with fewer than 10 staff provided the least training, averaging 24 hours per employee in technology and just 14 hours in manufacturing.",
+        "vi": "Ở nhóm quy mô thấp nhất, các doanh nghiệp siêu nhỏ có dưới 10 nhân sự đào tạo ít nhất, đạt trung bình 24 giờ mỗi nhân viên ở ngành công nghệ và chỉ 14 giờ ở ngành sản xuất."
+      },
+      {
+        "en": "A similar gap persisted among small companies employing 10 to 49 workers, where technology staff logged 38 hours annually compared with 22 hours for manufacturing employees.",
+        "vi": "Một khoảng cách tương tự tiếp diễn ở nhóm công ty nhỏ sử dụng từ 10 đến 49 lao động, nơi nhân viên công nghệ ghi nhận 38 giờ mỗi năm so với 22 giờ của nhân viên sản xuất."
+      },
+      {
+        "en": "Training investment rose markedly in larger organisations.",
+        "vi": "Mức đầu tư cho đào tạo tăng lên rõ rệt tại các tổ chức lớn hơn."
+      },
+      {
+        "en": "Medium-sized firms (50 to 249 staff) exhibited the widest absolute sector gap of 21 hours, with technology employees receiving 52 hours against 31 hours in manufacturing.",
+        "vi": "Các công ty quy mô vừa (từ 50 đến 249 nhân sự) cho thấy khoảng cách tuyệt đối rộng nhất giữa hai ngành là 21 giờ, khi nhân viên công nghệ được đào tạo 52 giờ so với 31 giờ ở ngành sản xuất."
+      },
+      {
+        "en": "Large enterprises employing 250 or more workers delivered the highest totals overall, peaking at 64 hours per worker in technology, whereas manufacturing reached 45 hours.",
+        "vi": "Các doanh nghiệp lớn sử dụng từ 250 lao động trở lên đạt mức tổng cao nhất nhìn chung, chạm đỉnh 64 giờ mỗi lao động ở ngành công nghệ, trong khi ngành sản xuất đạt 45 giờ."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "training provision expanded steadily with",
+        "lemma": "training provision expand steadily with",
+        "pos": "phrase",
+        "viMeaning": "thời lượng đào tạo tăng đều theo",
+        "explanationVi": "Cụm danh từ training provision và giới từ with giúp diễn đạt mối quan hệ tăng tiến theo quy mô một cách súc tích."
+      },
+      {
+        "term": "their manufacturing counterparts",
+        "lemma": "counterpart",
+        "pos": "phrase",
+        "viMeaning": "các doanh nghiệp tương ứng bên ngành sản xuất",
+        "explanationVi": "Từ counterparts giúp tránh lặp lại danh từ firms hoặc companies khi đối chiếu hai nhóm song song."
+      },
+      {
+        "term": "widest absolute sector gap",
+        "lemma": "wide absolute sector gap",
+        "pos": "phrase",
+        "viMeaning": "khoảng cách tuyệt đối rộng nhất giữa hai ngành",
+        "explanationVi": "Nhấn mạnh phép trừ chênh lệch tuyệt đối (21 giờ) để phân biệt với chênh lệch theo tỷ lệ phần trăm."
+      },
+      {
+        "term": "delivered the highest totals overall",
+        "lemma": "deliver the highest totals overall",
+        "pos": "phrase",
+        "viMeaning": "đạt mức tổng cao nhất nhìn chung",
+        "explanationVi": "Cách dùng động từ deliver thay thế tự nhiên cho produced hoặc recorded trong ngữ cảnh số liệu doanh nghiệp."
+      }
+    ]
+  },
+  {
+    "id": "wt1-037",
+    "promptVi": "Hai biểu đồ tròn so sánh cơ cấu chi tiêu hộ gia đình trung bình qua sáu hạng mục tại một quốc gia vào năm 1990 và năm 2020.",
+    "visual": {
+      "titleVi": "Chi tiêu hộ gia đình trung bình theo hạng mục (năm 1990 so với năm 2020)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "phần trăm (%)",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài viết so sánh cơ cấu chi tiêu hộ gia đình ở sáu hạng mục giữa năm 1990 và năm 2020. Thay đổi mạnh nhất diễn ra ở nhà ở và thực phẩm khi nhà ở vươn lên thành khoản chi lớn nhất thay cho thực phẩm, còn bốn hạng mục nhỏ hơn chỉ biến động nhẹ.",
+    "modelSentences": [
+      {
+        "en": "The two pie charts illustrate how average household spending was distributed across six categories in a country in 1990 and 2020.",
+        "vi": "Hai biểu đồ tròn minh họa cách chi tiêu hộ gia đình trung bình được phân bổ qua sáu hạng mục tại một quốc gia vào năm 1990 và 2020."
+      },
+      {
+        "en": "Overall, housing overtook food and groceries as the largest expense over the 30-year period, with these two categories exhibiting the sharpest shifts.",
+        "vi": "Nhìn chung, chi phí nhà ở đã vượt qua thực phẩm và hàng tạp hóa để trở thành khoản chi lớn nhất trong giai đoạn 30 năm, và hai hạng mục này cũng thể hiện mức dịch chuyển mạnh nhất."
+      },
+      {
+        "en": "By contrast, the remaining four items experienced only minor fluctuations.",
+        "vi": "Ngược lại, bốn khoản mục còn lại chỉ trải qua những biến động nhỏ."
+      },
+      {
+        "en": "In 1990, food and groceries accounted for the biggest proportion of household budgets at 31%, while housing ranked second at 24%.",
+        "vi": "Năm 1990, thực phẩm và hàng tạp hóa chiếm tỷ trọng lớn nhất trong ngân sách hộ gia đình ở mức 31%, còn nhà ở xếp thứ hai với 24%."
+      },
+      {
+        "en": "By 2020, however, this pattern had reversed: housing jumped by 10 percentage points to 34%, whereas spending on food and groceries fell substantially to 20%.",
+        "vi": "Tuy nhiên, đến năm 2020, xu hướng này đã đảo ngược: chi phí nhà ở tăng vọt 10 điểm phần trăm lên 34%, trong khi chi tiêu cho thực phẩm và hàng tạp hóa giảm mạnh xuống còn 20%."
+      },
+      {
+        "en": "Together, these two categories consistently absorbed slightly over half of total expenditure.",
+        "vi": "Tính gộp lại, hai hạng mục này luôn chiếm hơn một nửa tổng chi tiêu một chút trong cả hai năm."
+      },
+      {
+        "en": "The smaller budget items changed very little between the two years.",
+        "vi": "Các khoản chi nhỏ hơn trong ngân sách thay đổi rất ít giữa hai năm khảo sát."
+      },
+      {
+        "en": "Transport edged down from 16% to 14%, and healthcare and other expenses dipped from 8% to 7%.",
+        "vi": "Chi phí đi lại giảm nhẹ từ 16% xuống 14%, còn y tế và các chi phí khác hạ từ 8% xuống 7%."
+      },
+      {
+        "en": "Conversely, utilities and bills rose slightly from 11% to 13%, closely mirroring leisure and travel, which grew from 10% to 12%.",
+        "vi": "Ở chiều ngược lại, tiền điện nước và hóa đơn nhích nhẹ từ 11% lên 13%, phản ánh sát xu hướng tương tự của giải trí và du lịch khi nhóm này tăng từ 10% lên 12%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "overtook ... as the largest expense",
+        "lemma": "overtake ... as the largest expense",
+        "pos": "phrase",
+        "viMeaning": "vượt qua ... để trở thành khoản chi lớn nhất",
+        "explanationVi": "Cấu trúc overtake A as B rất giá trị trong biểu đồ tròn có hai mốc thời gian khi thứ hạng dẫn đầu bị thay thế."
+      },
+      {
+        "term": "this pattern had reversed",
+        "lemma": "this pattern reverse",
+        "pos": "phrase",
+        "viMeaning": "xu hướng này đã đảo ngược",
+        "explanationVi": "Dùng thì quá khứ hoàn thành với by + năm trong quá khứ để chỉ sự đảo chiều hoàn toàn đã xảy ra trước mốc năm đó."
+      },
+      {
+        "term": "jumped by 10 percentage points to",
+        "lemma": "jump by ... percentage points to",
+        "pos": "phrase",
+        "viMeaning": "tăng vọt 10 điểm phần trăm lên mức",
+        "explanationVi": "Lưu ý dùng percentage points (điểm phần trăm) khi lấy số phần trăm mới trừ số phần trăm cũ để tránh sai về mặt toán học."
+      },
+      {
+        "term": "closely mirroring",
+        "lemma": "closely mirror",
+        "pos": "phrase",
+        "viMeaning": "phản ánh sát xu hướng tương tự của",
+        "explanationVi": "Dạng phân từ giúp liên kết hai hạng mục có biên độ tăng giảm tương đương nhau trong cùng một câu."
+      }
+    ]
+  },
+  {
+    "id": "wt1-038",
+    "promptVi": "Các biểu đồ tròn cho thấy tỷ lệ tiêu thụ năng lượng sơ cấp từ năm nguồn tại một quốc gia châu Âu vào năm 2000 và năm 2023.",
+    "visual": {
+      "titleVi": "Tiêu thụ năng lượng sơ cấp theo nguồn (năm 2000 so với năm 2023)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "phần trăm (%)",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài viết so sánh cơ cấu tiêu thụ năng lượng sơ cấp từ năm nguồn ở một nước châu Âu vào năm 2000 và năm 2023. Tỷ trọng dầu mỏ và than đá giảm mạnh trong khi năng lượng tái tạo tăng vọt hơn năm lần, tuy nhiên dầu mỏ vẫn giữ vị trí nguồn đóng góp đơn lẻ lớn nhất.",
+    "modelSentences": [
+      {
+        "en": "The pie charts compare the percentage breakdown of primary energy consumption across five distinct energy sources in a European country in 2000 and 2023.",
+        "vi": "Các biểu đồ tròn so sánh cơ cấu phần trăm tiêu thụ năng lượng sơ cấp theo năm nguồn năng lượng riêng biệt tại một quốc gia châu Âu vào năm 2000 và 2023."
+      },
+      {
+        "en": "Overall, reliance on oil and coal declined markedly over the period, while renewable energy experienced rapid expansion.",
+        "vi": "Nhìn chung, sự phụ thuộc vào dầu mỏ và than đá giảm rõ rệt trong giai đoạn này, trong khi năng lượng tái tạo mở rộng nhanh chóng."
+      },
+      {
+        "en": "Despite this clear shift toward cleaner power, oil remained the single largest contributor in both years.",
+        "vi": "Bất chấp sự chuyển dịch rõ ràng sang nguồn điện sạch hơn, dầu mỏ vẫn là nguồn đóng góp đơn lẻ lớn nhất trong cả hai năm."
+      },
+      {
+        "en": "Fossil fuels initially dominated the national energy mix.",
+        "vi": "Nhiên liệu hóa thạch ban đầu chi phối cơ cấu năng lượng quốc gia."
+      },
+      {
+        "en": "In 2000, oil supplied 39% of total consumption and coal accounted for 28%, meaning those two fuels alone met two-thirds of national demand.",
+        "vi": "Vào năm 2000, dầu mỏ cung cấp 39% tổng lượng tiêu thụ và than đá chiếm 28%, đồng nghĩa với việc riêng hai loại nhiên liệu này đã đáp ứng hai phần ba nhu cầu cả nước."
+      },
+      {
+        "en": "By 2023, however, oil had dropped to 27% and coal had fallen sharply to 11%.",
+        "vi": "Tuy nhiên, đến năm 2023, tỷ trọng dầu mỏ đã giảm xuống 27% và than đá lao dốc mạnh xuống còn 11%."
+      },
+      {
+        "en": "In contrast, natural gas expanded modestly from 21% to 24%, overtaking coal to become the third-largest source.",
+        "vi": "Trái lại, khí đốt tự nhiên tăng nhẹ từ 21% lên 24%, vượt qua than đá để trở thành nguồn lớn thứ ba."
+      },
+      {
+        "en": "Low-carbon energy gained substantial ground over the 23-year span.",
+        "vi": "Nhóm năng lượng ít phát thải carbon đã mở rộng vị thế đáng kể trong suốt khoảng thời gian 23 năm."
+      },
+      {
+        "en": "Renewables recorded the most dramatic growth, surging more than fivefold from a marginal 5% in 2000 to 26% in 2023, nearly matching oil.",
+        "vi": "Năng lượng tái tạo ghi nhận mức tăng trưởng ấn tượng nhất khi tăng vọt hơn năm lần từ mức rất nhỏ 5% vào năm 2000 lên 26% vào năm 2023, gần bắt kịp dầu mỏ."
+      },
+      {
+        "en": "Nuclear power also grew steadily over this timeframe, rising from 7% to 12% of total consumption.",
+        "vi": "Điện hạt nhân cũng tăng đều đặn trong khung thời gian này, đi lên từ 7% lên 12% tổng mức tiêu thụ."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "met two-thirds of national demand",
+        "lemma": "meet two-thirds of national demand",
+        "pos": "phrase",
+        "viMeaning": "đáp ứng hai phần ba nhu cầu quốc gia",
+        "explanationVi": "Quy đổi tổng hai phần trăm (39% + 28% = 67%) thành phân số two-thirds giúp nâng cao tiêu chí Lexical Resource."
+      },
+      {
+        "term": "gained substantial ground",
+        "lemma": "gain substantial ground",
+        "pos": "phrase",
+        "viMeaning": "mở rộng vị thế đáng kể",
+        "explanationVi": "Câu chủ đề (topic sentence) gọn và tự nhiên để mở đoạn thân bài nói về các nguồn năng lượng tăng thị phần."
+      },
+      {
+        "term": "surging more than fivefold",
+        "lemma": "surge more than fivefold",
+        "pos": "phrase",
+        "viMeaning": "tăng vọt hơn năm lần",
+        "explanationVi": "Dùng hậu tố -fold (twofold, threefold, fivefold) để mô tả mức tăng theo cấp số nhân một cách học thuật."
+      },
+      {
+        "term": "from a marginal ... to ...",
+        "lemma": "from a marginal ... to ...",
+        "pos": "phrase",
+        "viMeaning": "từ mức rất nhỏ ... lên ...",
+        "explanationVi": "Tính từ marginal nhấn mạnh điểm xuất phát rất thấp (5%) trước khi tăng mạnh."
+      }
+    ]
+  },
+  {
+    "id": "wt1-039",
+    "promptVi": "Ba biểu đồ tròn minh họa cách nguồn nước ngọt được phân bổ cho bốn lĩnh vực tại ba khu vực riêng biệt: vùng Nam Khô Hạn, vùng Trung Ôn Hòa và vùng Đông Công Nghiệp.",
+    "visual": {
+      "titleVi": "Phân bổ nước ngọt cho bốn lĩnh vực theo khu vực",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "phần trăm (%)",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài viết so sánh tỷ lệ phân bổ nước ngọt cho bốn lĩnh vực tại ba khu vực địa lý. Nông nghiệp chiếm ưu thế ở vùng Nam Khô Hạn và vùng Trung Ôn Hòa, trong khi nhu cầu công nghiệp dẫn đầu ở vùng Đông Công Nghiệp, còn nguồn dự trữ sinh thái luôn nhận tỷ trọng nhỏ nhất ở cả ba nơi.",
+    "modelSentences": [
+      {
+        "en": "The three pie charts compare how freshwater resources are distributed across four sectors in the Arid South, the Temperate Central region, and the Industrial East.",
+        "vi": "Ba biểu đồ tròn so sánh cách nguồn tài nguyên nước ngọt được phân bổ cho bốn lĩnh vực tại vùng Nam Khô Hạn, vùng Trung Ôn Hòa và vùng Đông Công Nghiệp."
+      },
+      {
+        "en": "Overall, agriculture dominates water allocation in the Arid South and Temperate Central regions, whereas industrial demand takes the largest share in the Industrial East.",
+        "vi": "Nhìn chung, nông nghiệp chi phối việc phân bổ nước tại vùng Nam Khô Hạn và vùng Trung Ôn Hòa, trong khi nhu cầu công nghiệp chiếm phần lớn nhất tại vùng Đông Công Nghiệp."
+      },
+      {
+        "en": "Ecological reserves consistently receive the smallest proportion everywhere.",
+        "vi": "Nguồn dự trữ sinh thái luôn nhận tỷ lệ nhỏ nhất ở cả ba khu vực."
+      },
+      {
+        "en": "Looking at productive sectors, agriculture absorbs nearly three-quarters of freshwater in the Arid South at 72% and almost half in the Temperate Central region at 48%.",
+        "vi": "Xét các lĩnh vực sản xuất, nông nghiệp tiêu thụ gần ba phần tư lượng nước ngọt ở vùng Nam Khô Hạn với 72% và gần một nửa ở vùng Trung Ôn Hòa với 48%."
+      },
+      {
+        "en": "In sharp contrast, farming accounts for just 21% in the Industrial East.",
+        "vi": "Trái ngược hoàn toàn, hoạt động canh tác nông nghiệp chỉ chiếm 21% tại vùng Đông Công Nghiệp."
+      },
+      {
+        "en": "Industrial usage shows the reverse geographic pattern, claiming 44% of supply in the Industrial East, more than double its 18% share in the Temperate Central region and nearly five times the 9% recorded in the Arid South.",
+        "vi": "Mức sử dụng trong công nghiệp cho thấy xu hướng địa lý ngược lại, chiếm 44% nguồn cung tại vùng Đông Công Nghiệp, nhiều hơn gấp đôi tỷ trọng 18% ở vùng Trung Ôn Hòa và gần gấp năm lần mức 9% ghi nhận tại vùng Nam Khô Hạn."
+      },
+      {
+        "en": "Domestic consumption ranks second in every region, taking 29% in the Industrial East and 27% in the Temperate Central region, versus 16% in the Arid South.",
+        "vi": "Nước sinh hoạt đứng thứ hai ở mọi khu vực khi chiếm 29% tại vùng Đông Công Nghiệp và 27% tại vùng Trung Ôn Hòa, so với 16% tại vùng Nam Khô Hạn."
+      },
+      {
+        "en": "Ecological reserves remain minimal everywhere, at 7% in Temperate Central, 6% in Industrial East, and 3% in Arid South.",
+        "vi": "Nguồn dự trữ sinh thái vẫn ở mức rất nhỏ tại cả ba khu vực, lần lượt là 7% ở vùng Trung Ôn Hòa, 6% ở vùng Đông Công Nghiệp và 3% ở vùng Nam Khô Hạn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "takes the largest share in",
+        "lemma": "take the largest share in",
+        "pos": "phrase",
+        "viMeaning": "chiếm phần lớn nhất tại",
+        "explanationVi": "Cụm động từ ngắn gọn, tự nhiên để chỉ đối tượng giữ tỷ trọng cao nhất trong biểu đồ tròn."
+      },
+      {
+        "term": "shows the reverse geographic pattern",
+        "lemma": "show the reverse geographic pattern",
+        "pos": "phrase",
+        "viMeaning": "cho thấy xu hướng địa lý ngược lại",
+        "explanationVi": "Rất hữu ích khi chuyển đoạn từ lĩnh vực có phân bố giảm dần sang lĩnh vực có thứ tự khu vực đảo ngược."
+      },
+      {
+        "term": "nearly five times the 9% recorded in",
+        "lemma": "nearly five times the figure recorded in",
+        "pos": "phrase",
+        "viMeaning": "gần gấp năm lần mức 9% ghi nhận tại",
+        "explanationVi": "Cấu trúc so sánh bội số trực tiếp với con số cụ thể giúp câu văn vừa súc tích vừa giàu thông tin."
+      },
+      {
+        "term": "remain minimal across all three areas",
+        "lemma": "remain minimal across all three areas",
+        "pos": "phrase",
+        "viMeaning": "vẫn ở mức rất nhỏ tại cả ba khu vực",
+        "explanationVi": "Cách gom các số liệu rất nhỏ (dưới 10%) vào cùng một nhận xét khái quát trước khi liệt kê chi tiết."
+      }
+    ]
+  },
+  {
+    "id": "wt1-040",
+    "promptVi": "Hai biểu đồ tròn so sánh hướng đi của sinh viên tốt nghiệp đại học thuộc hai khối ngành Nghệ thuật và Nhân văn với Kỹ thuật và Tin học sau sáu tháng kể từ khi tốt nghiệp năm 2022.",
+    "visual": {
+      "titleVi": "Hướng đi của sinh viên sau khi tốt nghiệp sáu tháng (năm 2022)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "phần trăm (%)",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài viết so sánh đầu ra việc làm và học tập sau sáu tháng của sinh viên tốt nghiệp năm 2022 thuộc hai khối ngành. Việc làm toàn thời gian là lựa chọn phổ biến nhất ở cả hai nhóm nhưng áp đảo hơn hẳn ở khối Kỹ thuật và Tin học, trong khi sinh viên Nghệ thuật và Nhân văn dễ làm bán thời gian, học tiếp hoặc thất nghiệp hơn.",
+    "modelSentences": [
+      {
+        "en": "The two pie charts illustrate the career and study outcomes of 2022 university graduates from Arts & Humanities and Engineering & Computing six months after completing their degrees.",
+        "vi": "Hai biểu đồ tròn minh họa kết quả nghề nghiệp và học tập của sinh viên tốt nghiệp đại học năm 2022 thuộc hai khối ngành Nghệ thuật và Nhân văn cùng Kỹ thuật và Tin học sau sáu tháng hoàn thành chương trình học."
+      },
+      {
+        "en": "Overall, full-time work was the primary destination for both cohorts, though it was far more dominant among Engineering & Computing graduates.",
+        "vi": "Nhìn chung, việc làm toàn thời gian là hướng đi chính của cả hai nhóm sinh viên, dù tỷ lệ này chiếm ưu thế vượt trội hơn hẳn ở sinh viên tốt nghiệp ngành Kỹ thuật và Tin học."
+      },
+      {
+        "en": "Conversely, Arts & Humanities leavers were noticeably more likely to take part-time roles, pursue further study, or remain out of work.",
+        "vi": "Ngược lại, những người tốt nghiệp ngành Nghệ thuật và Nhân văn có xu hướng nhận công việc bán thời gian, học lên cao hoặc vẫn chưa có việc làm cao hơn rõ rệt."
+      },
+      {
+        "en": "Regarding employment, 71% of Engineering & Computing graduates secured full-time positions within six months, compared with just 46% of their Arts & Humanities peers.",
+        "vi": "Về mặt việc làm, 71% sinh viên tốt nghiệp ngành Kỹ thuật và Tin học có được vị trí toàn thời gian trong vòng sáu tháng, so với chỉ 46% ở nhóm bạn đồng trang lứa ngành Nghệ thuật và Nhân văn."
+      },
+      {
+        "en": "By contrast, part-time work absorbed 19% of Arts & Humanities graduates, nearly triple the 7% recorded in Engineering & Computing.",
+        "vi": "Trái lại, công việc bán thời gian thu hút 19% sinh viên tốt nghiệp Nghệ thuật và Nhân văn, gần gấp ba lần mức 7% ghi nhận ở ngành Kỹ thuật và Tin học."
+      },
+      {
+        "en": "Combining both categories, 78% of technical graduates entered paid work versus 65% in the humanities.",
+        "vi": "Khi gộp cả hai hình thức này, có tới 78% sinh viên ngành kỹ thuật tham gia công việc được trả lương so với 65% ở khối nhân văn."
+      },
+      {
+        "en": "For non-employment outcomes, postgraduate study attracted 21% of Arts & Humanities graduates, exceeding the 14% figure for Engineering & Computing.",
+        "vi": "Đối với các hướng đi ngoài thị trường lao động, chương trình học sau đại học thu hút 21% sinh viên Nghệ thuật và Nhân văn, vượt qua con số 14% của ngành Kỹ thuật và Tin học."
+      },
+      {
+        "en": "Unemployment stood at 9% for humanities leavers against 5% for technical graduates, while travel and volunteering represented the smallest category in both groups at 5% and 3% respectively.",
+        "vi": "Tỷ lệ thất nghiệp ở mức 9% đối với sinh viên tốt nghiệp khối nhân văn so với 5% ở khối kỹ thuật, trong khi du lịch và hoạt động tình nguyện chiếm nhóm nhỏ nhất ở cả hai đối tượng với mức lần lượt là 5% và 3%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "secured full-time positions",
+        "lemma": "secure full-time positions",
+        "pos": "phrase",
+        "viMeaning": "có được việc làm toàn thời gian",
+        "explanationVi": "Động từ secure mang sắc thái trang trọng, thay thế tốt cho got hoặc found khi nói về tìm kiếm việc làm."
+      },
+      {
+        "term": "nearly triple the 7% recorded in",
+        "lemma": "nearly triple the figure recorded in",
+        "pos": "phrase",
+        "viMeaning": "gần gấp ba lần mức 7% ghi nhận ở",
+        "explanationVi": "Dùng triple làm tính từ hoặc danh từ để so sánh tỷ lệ gấp ba lần mà không cần dùng câu dài dòng."
+      },
+      {
+        "term": "pursue further study",
+        "lemma": "pursue further study",
+        "pos": "phrase",
+        "viMeaning": "theo đuổi việc học cao hơn",
+        "explanationVi": "Cụm từ chuẩn xác trong bối cảnh khảo sát đầu ra sinh viên (graduate destinations) để paraphrase từ postgraduate study."
+      },
+      {
+        "term": "represented the smallest category in both groups",
+        "lemma": "represent the smallest category in both groups",
+        "pos": "phrase",
+        "viMeaning": "chiếm nhóm nhỏ nhất ở cả hai đối tượng",
+        "explanationVi": "Mẫu câu hữu ích để khép lại phần thân bài bằng cách nêu hạng mục có tỷ trọng thấp nhất của cả hai biểu đồ."
+      }
+    ]
+  }
+]

@@ -18,4 +18,11 @@ await build({
   },
 });
 
+const translationsSrc = path.resolve("content/translations");
+const translationsDest = path.resolve("dist/client/_translations");
+if (fs.existsSync(translationsSrc)) {
+  fs.rmSync(translationsDest, { recursive: true, force: true });
+  fs.cpSync(translationsSrc, translationsDest, { recursive: true });
+}
+
 console.log("Server bundle built to dist/server/index.js");

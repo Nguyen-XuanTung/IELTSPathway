@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import { Hono } from "hono";
 import type { DbAdapter } from "../db/types.js";
 import type { ContentStore } from "../db/contentStore.js";
@@ -126,6 +127,101 @@ export function createVocabularyRoutes(contentRepo: ContentStore, db: DbAdapter)
       stats: await userRepo.getFsrsStats(),
       dimensions: dims,
       trulyMastered: isWordTrulyMastered(updated, dims),
+    });
+  });
+
+  app.post("/save-card", async (c) => {
+    const body = (await c.req.json()) as {
+      vocabId?: string;
+      term?: string;
+      viMeaning?: string;
+      explanationVi?: string;
+      context?: string;
+      mode?: "passive" | "active";
+    };
+
+    const mode = body.mode === "active" ? "active" : "passive";
+    let targetVocabId = body.vocabId?.trim() || "";
+
+    if (!targetVocabId && body.term) {
+      const normalized = body.term.trim().toLowerCase();
+      const res = await contentRepo.queryVocabulary({ q: normalized, page: 1, limit: 8 });
+      const exact = res.items.find((h) => h.word.toLowerCase() === normalized);
+      if (exact) {
+        targetVocabId = exact.id;
+      }
+    }
+
+    if (targetVocabId) {
+      const entry = (await contentRepo.getById("vocabulary", targetVocabId)) as {
+        id: string;
+        word: string;
+        viMeaning: string;
+      } | null;
+      if (entry) {
+        const card = await userRepo.getOrCreateFsrsCard(entry.id, mode);
+        return c.json({
+          savedType: "fsrs_card",
+          vocabId: entry.id,
+          word: entry.word,
+          viMeaning: entry.viMeaning,
+          card,
+          stats: await userRepo.getFsrsStats(),
+        });
+      }
+    }
+
+    const cleanTerm = body.term?.trim();
+    if (!cleanTerm) {
+      return c.json({ error: "Cần từ vựng hoặc mã vocabId để lưu." }, 400);
+    }
+
+    const now = new Date().toISOString();
+    const noteId = `note-${crypto.randomUUID().slice(0, 8)}`;
+    const smartReviewId = `sr-voc-${crypto.randomUUID().slice(0, 8)}`;
+    const noteContent = [
+      cleanTerm,
+      body.viMeaning ? `Nghĩa: ${body.viMeaning}` : "",
+      body.explanationVi ? `Giải thích: ${body.explanationVi}` : "",
+      body.context ? `Ngữ cảnh: ${body.context}` : "",
+    ]
+      .filter(Boolean)
+      .join("\n");
+
+    await db.execute(
+      `INSERT OR REPLACE INTO personal_notes (id, item_id, title, content, updated_at)
+       VALUES (?, NULL, ?, ?, ?)`,
+      [noteId, `Từ vựng: ${cleanTerm}`, noteContent, now],
+    );
+
+    const existingSmart = await db.queryOne<{ id: string }>(
+      "SELECT id FROM smart_review_items WHERE domain = 'vocabulary' AND lower(knowledge_tag) = lower(?) LIMIT 1",
+      [cleanTerm],
+    );
+    if (!existingSmart) {
+      await db.execute(
+        `INSERT INTO smart_review_items
+         (id, domain, source_error_id, knowledge_tag, prompt_vi, stimulus_en, accepted_answers_json,
+          explanation_vi, stability, difficulty, scheduled_days, reps, lapses, state, last_review_at, due_at, transfer_passed)
+         VALUES (?, 'vocabulary', NULL, ?, ?, ?, ?, ?, 0, 5, 0, 0, 0, 'new', NULL, ?, 0)`,
+        [
+          smartReviewId,
+          cleanTerm,
+          `Nhớ lại nghĩa và cách dùng cụm: ${cleanTerm}`,
+          cleanTerm,
+          JSON.stringify([cleanTerm]),
+          body.viMeaning || body.explanationVi || cleanTerm,
+          now,
+        ],
+      );
+    }
+
+    return c.json({
+      savedType: "note_and_vocab",
+      word: cleanTerm,
+      viMeaning: body.viMeaning ?? "",
+      noteId,
+      smartReviewId: existingSmart?.id ?? smartReviewId,
     });
   });
 

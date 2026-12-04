@@ -32,6 +32,15 @@ export const ExaminerErrorItemSchema = z.object({
   severity: z.enum(["low", "medium", "high"]),
   explanationVi: z.string(),
   kind: z.enum(["actual_error", "improvement_suggestion"]),
+  intendedMeaningVi: z.string().optional(),
+  problemLabelVi: z.string().optional(),
+  correctedVi: z.string().optional(),
+  whyVi: z.string().optional(),
+  transferRuleVi: z.string().optional(),
+  examplePatternEn: z.string().optional(),
+  examplePatternVi: z.string().optional(),
+  sentenceOriginal: z.string().optional(),
+  sentenceCorrected: z.string().optional(),
 });
 export type ExaminerErrorItem = z.infer<typeof ExaminerErrorItemSchema>;
 

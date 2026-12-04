@@ -1,12 +1,20 @@
 import { useEffect, useRef, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Flag, Highlighter, CheckCircle2, XCircle, StickyNote } from "lucide-react";
 import type { ReadingPassage, ReadingQuestion } from "@shared/schemas/content";
+import type { ReadingPassageTranslation } from "@shared/schemas/bilingual";
+import { analyzeSentenceForBeginners } from "@shared/domain/beginnerSupport";
 import { countIeltsWords } from "@shared/utils/text";
 import { apiGet, apiPost } from "../../lib/api";
+import { useItemTranslation } from "../../lib/translations";
 import { BandBadge, BookmarkButton, Button, Card, DifficultyTag, Tabs, Timer } from "../ui/Primitives";
 import { ProcessDiagramSvg } from "../charts/MapAndProcessSvg";
 import { useAppContext } from "../../context/AppContext";
+import {
+  BilingualModeBar,
+  BilingualTextBlock,
+  InteractiveEnglishText,
+} from "../bilingual/BilingualEngine";
 
 interface BreakdownItem {
   questionId: string;
@@ -33,55 +41,6 @@ function renderInlinePhraseHighlight(text: string, phrase: string | null, classN
   );
 }
 
-function renderParagraphWithHighlights(
-  text: string,
-  userHighlights: string[],
-  activeEvidenceQuote: string | null,
-  activeParaphrasePhrase: string | null,
-) {
-  if (activeParaphrasePhrase && text.toLowerCase().includes(activeParaphrasePhrase.toLowerCase())) {
-    return renderInlinePhraseHighlight(
-      text,
-      activeParaphrasePhrase,
-      "bg-amber-200/90 dark:bg-amber-700/60 px-1 rounded font-semibold",
-    );
-  }
-  const highlights: { phrase: string; kind: "evidence" | "user" }[] = [];
-  if (activeEvidenceQuote && text.includes(activeEvidenceQuote)) {
-    highlights.push({ phrase: activeEvidenceQuote, kind: "evidence" });
-  }
-  for (const uh of userHighlights) {
-    if (uh.length >= 3 && text.includes(uh)) {
-      highlights.push({ phrase: uh, kind: "user" });
-    }
-  }
-  if (highlights.length === 0) return text;
-
-  const primary = highlights[0]!;
-  const idx = text.indexOf(primary.phrase);
-  if (idx === -1) return text;
-
-  const before = text.slice(0, idx);
-  const match = text.slice(idx, idx + primary.phrase.length);
-  const after = text.slice(idx + primary.phrase.length);
-  return (
-    <>
-      {before}
-      <mark
-        data-evidence-mark={primary.kind === "evidence" ? "true" : undefined}
-        className={
-          primary.kind === "evidence"
-            ? "evidence-highlight font-medium"
-            : "bg-sky-200/70 dark:bg-sky-800/60 px-0.5 rounded"
-        }
-      >
-        {match}
-      </mark>
-      {after}
-    </>
-  );
-}
-
 export function ReadingSplitWorkspace({
   passages,
   targetId,
@@ -99,7 +58,8 @@ export function ReadingSplitWorkspace({
   submitPath?: string;
   heldOutNoticeVi?: string;
 }) {
-  const { openTutor } = useAppContext();
+  const { openTutor, bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } =
+    useAppContext();
   const [searchParams] = useSearchParams();
   const initialMode = searchParams.get("mode");
   const urlMinutes = Number(searchParams.get("minutes") ?? 0);
@@ -118,6 +78,8 @@ export function ReadingSplitWorkspace({
   const [mobilePane, setMobilePane] = useState<"passage" | "questions">("passage");
   const scrollPosRef = useRef<{ passage: number; questions: number }>({ passage: 0, questions: 0 });
   const [restoredNotice, setRestoredNotice] = useState(false);
+  const currentPassageForTr = passages[activePassageIdx] ?? passages[0];
+  const { data: passageTr } = useItemTranslation<ReadingPassageTranslation>(currentPassageForTr?.id);
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(null);
   const [activeParaphrasePair, setActiveParaphrasePair] = useState<{
     questionId: string;
@@ -311,6 +273,14 @@ export function ReadingSplitWorkspace({
         </div>
       </div>
 
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+        lockExamMode={mode === "exam" || (Boolean(heldOutNoticeVi) && mode !== "review")}
+      />
+
       {passages.length > 1 && (
         <div className="flex flex-wrap gap-2">
           {passages.map((p, idx) => (
@@ -421,8 +391,15 @@ export function ReadingSplitWorkspace({
         >
           <Card className="space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--border-subtle)]">
-              <div>
+              <div className="space-y-1">
                 <h2 className="text-xl font-bold">{currentPassage.title}</h2>
+                {passageTr?.titleVi &&
+                  mode !== "exam" &&
+                  bilingualMode === "bilingual" && (
+                    <div className="text-sm font-medium text-[var(--accent-primary)]">
+                      {passageTr.titleVi}
+                    </div>
+                  )}
                 <p className="text-xs text-[var(--ink-muted)]">{currentPassage.subtitle}</p>
               </div>
               <Button variant="secondary" size="sm" onClick={handleHighlightSelection}>
@@ -438,31 +415,63 @@ export function ReadingSplitWorkspace({
             )}
 
             <div className="reading-prose space-y-4">
-              {currentPassage.paragraphs.map((para) => (
-                <p
-                  key={para.label}
-                  id={`para-${currentPassage.id}-${para.label}`}
-                  className={
-                    activeBreakdown?.evidence.paragraphLabel === para.label && mode === "review"
-                      ? "p-2.5 rounded border-l-4 border-[var(--accent-primary)] bg-[var(--bg-subtle)]"
-                      : ""
-                  }
-                >
-                  <strong className="font-mono-num mr-2 text-[var(--accent-primary)]">
-                    [{para.label}]
-                  </strong>
-                  {renderParagraphWithHighlights(
-                    para.text,
-                    userHighlights,
-                    activeBreakdown?.evidence.paragraphLabel === para.label ? activeEvidenceQuote : null,
-                    mode === "review" &&
-                      activeParaphrasePair?.passageId === currentPassage.id &&
-                      (!activeParaphrasePair.paragraphLabel || activeParaphrasePair.paragraphLabel === para.label)
-                      ? activeParaphrasePair.passagePhrase
-                      : null,
-                  )}
-                </p>
-              ))}
+              {currentPassage.paragraphs.map((para) => {
+                const paraTr = passageTr?.paragraphs.find((tp) => tp.label === para.label);
+                const isActiveEvidencePara =
+                  activeBreakdown?.evidence.paragraphLabel === para.label && mode === "review";
+                const phraseHighlight =
+                  mode === "review" &&
+                  activeParaphrasePair?.passageId === currentPassage.id &&
+                  (!activeParaphrasePair.paragraphLabel ||
+                    activeParaphrasePair.paragraphLabel === para.label)
+                    ? activeParaphrasePair.passagePhrase
+                    : null;
+                const combinedHighlights = [
+                  ...userHighlights,
+                  ...(isActiveEvidencePara && activeEvidenceQuote ? [activeEvidenceQuote] : []),
+                  ...(phraseHighlight ? [phraseHighlight] : []),
+                ];
+
+                return (
+                  <div
+                    key={para.label}
+                    id={`para-${currentPassage.id}-${para.label}`}
+                    data-evidence-mark={isActiveEvidencePara ? "true" : undefined}
+                    className={
+                      isActiveEvidencePara
+                        ? "p-2.5 rounded border-l-4 border-[var(--accent-primary)] bg-[var(--bg-subtle)] space-y-1.5"
+                        : "space-y-1.5"
+                    }
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <strong className="font-mono-num text-sm text-[var(--accent-primary)]">
+                        Đoạn [{para.label}]
+                      </strong>
+                      {paraTr?.summaryVi &&
+                        mode === "review" && (
+                          <span className="text-xs text-[var(--ink-muted)]">
+                            Ý chính: {paraTr.summaryVi}
+                          </span>
+                        )}
+                    </div>
+                    <BilingualTextBlock
+                      en={para.text}
+                      vi={paraTr?.vi}
+                      sentences={paraTr?.sentences}
+                      mode={bilingualMode}
+                      beginnerSupport={beginnerSupport}
+                      isSubmitted={mode === "review"}
+                      lockExamMode={mode === "exam" || (Boolean(heldOutNoticeVi) && mode !== "review")}
+                      annotations={passageTr?.keyPhrases}
+                      highlights={combinedHighlights}
+                      enableSentenceToggle
+                      defaultRevealLabel={`Xem nghĩa đoạn ${para.label}`}
+                      contextLabel={`${currentPassage.title} - Đoạn ${para.label}`}
+                      enClassName="leading-relaxed text-[var(--ink-primary)]"
+                    />
+                  </div>
+                );
+              })}
             </div>
 
             <div className="pt-3 border-t border-[var(--border-subtle)] space-y-2">
@@ -510,6 +519,9 @@ export function ReadingSplitWorkspace({
                 : q.type === "ynng"
                   ? ["YES", "NO", "NOT GIVEN"]
                   : undefined);
+            const qTr = passageTr?.questions.find((tq) => tq.id === q.id);
+            const isExamLocked =
+              mode === "exam" || (Boolean(heldOutNoticeVi) && mode !== "review");
 
             return (
               <Card
@@ -522,7 +534,7 @@ export function ReadingSplitWorkspace({
               >
                 <div id={`question-${q.id}`} className="space-y-2.5 text-sm">
                   <div className="flex items-start justify-between gap-2">
-                    <div className="space-y-1">
+                    <div className="space-y-1 flex-1">
                       <div className="text-xs font-mono-num text-[var(--ink-muted)]">
                         Câu {q.number} | {q.type}
                         {q.wordLimit ? ` | Tối đa ${q.wordLimit} từ` : ""}
@@ -530,15 +542,27 @@ export function ReadingSplitWorkspace({
                       {q.instructionVi && (
                         <div className="text-xs text-[var(--ink-secondary)]">{q.instructionVi}</div>
                       )}
-                      <div className="font-medium text-[var(--ink-primary)]">
-                        {mode === "review" && activeParaphrasePair?.questionId === q.id
-                          ? renderInlinePhraseHighlight(
-                              q.prompt,
-                              activeParaphrasePair.questionPhrase,
-                              "bg-amber-200/90 dark:bg-amber-700/60 px-1 rounded font-semibold",
-                            )
-                          : q.prompt}
-                      </div>
+                      {mode === "review" && activeParaphrasePair?.questionId === q.id ? (
+                        <div className="font-medium text-[var(--ink-primary)]">
+                          {renderInlinePhraseHighlight(
+                            q.prompt,
+                            activeParaphrasePair.questionPhrase,
+                            "bg-amber-200/90 dark:bg-amber-700/60 px-1 rounded font-semibold",
+                          )}
+                        </div>
+                      ) : (
+                        <BilingualTextBlock
+                          en={q.prompt}
+                          vi={qTr?.promptVi}
+                          mode={bilingualMode}
+                          beginnerSupport={beginnerSupport}
+                          isSubmitted={mode === "review"}
+                          lockExamMode={isExamLocked}
+                          annotations={passageTr?.keyPhrases}
+                          contextLabel={`Câu ${q.number} (${currentPassage.title})`}
+                          enClassName="font-medium text-[var(--ink-primary)]"
+                        />
+                      )}
                     </div>
 
                     <button
@@ -557,21 +581,31 @@ export function ReadingSplitWorkspace({
 
                   {resolvedOptions ? (
                     <div className="space-y-1.5">
-                      {resolvedOptions.map((opt) => (
-                        <label
-                          key={opt}
-                          className="flex items-center gap-2 p-2 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] cursor-pointer hover:border-[var(--border-strong)]"
-                        >
-                          <input
-                            type="radio"
-                            name={`q-${q.id}`}
-                            checked={val === opt}
-                            disabled={mode === "review"}
-                            onChange={() => setAnswers((p) => ({ ...p, [q.id]: opt }))}
-                          />
-                          <span>{opt}</span>
-                        </label>
-                      ))}
+                      {resolvedOptions.map((opt) => {
+                        const optVi = !isExamLocked ? qTr?.optionsVi?.[opt] : undefined;
+                        return (
+                          <label
+                            key={opt}
+                            className="flex flex-col gap-0.5 p-2 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] cursor-pointer hover:border-[var(--border-strong)]"
+                          >
+                            <span className="flex items-center gap-2">
+                              <input
+                                type="radio"
+                                name={`q-${q.id}`}
+                                checked={val === opt}
+                                disabled={mode === "review"}
+                                onChange={() => setAnswers((p) => ({ ...p, [q.id]: opt }))}
+                              />
+                              <span>{opt}</span>
+                            </span>
+                            {optVi && (bilingualMode === "bilingual" || mode === "review") && (
+                              <span className="text-xs text-[var(--ink-secondary)] pl-6">
+                                {optVi}
+                              </span>
+                            )}
+                          </label>
+                        );
+                      })}
                     </div>
                   ) : (
                     <div className="space-y-1">
@@ -638,13 +672,46 @@ export function ReadingSplitWorkspace({
                         </Button>
                       </div>
 
-                      <div className="p-3 rounded bg-[var(--bg-subtle)] space-y-2 text-xs">
-                        <div>
-                          <strong>Giải thích:</strong> {revEvidence.explanationVi}
+                      <div className="p-3 rounded bg-[var(--bg-subtle)] space-y-2.5 text-xs">
+                        {qTr?.promptVi && (
+                          <div>
+                            <strong>Nghĩa câu hỏi:</strong> {qTr.promptVi}
+                          </div>
+                        )}
+                        <div className="p-2 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-1">
+                          <div>
+                            <strong>Bằng chứng đoạn {revEvidence.paragraphLabel ?? "N/A"}:</strong>{" "}
+                            <span className="font-editorial">{revEvidence.exactQuote}</span>
+                          </div>
+                          {(() => {
+                            const paraTr = passageTr?.paragraphs.find(
+                              (tp) => tp.label === revEvidence.paragraphLabel,
+                            );
+                            const quoteLower = (revEvidence.exactQuote ?? "").slice(0, 28).toLowerCase();
+                            const sentMatch = quoteLower
+                              ? paraTr?.sentences.find((s) => s.en.toLowerCase().includes(quoteLower))
+                              : undefined;
+                            const quoteVi = sentMatch?.vi ?? paraTr?.vi;
+                            return quoteVi ? (
+                              <div className="text-[var(--ink-secondary)]">
+                                <strong>Nghĩa bằng chứng:</strong> {quoteVi}
+                              </div>
+                            ) : null;
+                          })()}
                         </div>
+                        <div>
+                          <strong>Vì sao đáp án đúng chính xác:</strong> {revEvidence.explanationVi}
+                        </div>
+                        {(qTr?.notGivenDetailVi || revAccepted[0] === "NOT GIVEN") && (
+                          <div className="p-2 rounded bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800 text-[var(--ink-primary)]">
+                            <strong>Điểm chốt NOT GIVEN (thông tin thiếu và phạm vi đoạn văn):</strong>{" "}
+                            {qTr?.notGivenDetailVi ??
+                              "Bài đọc có nhắc tới cùng chủ đề nhưng không cung cấp dữ kiện xác nhận hay phủ nhận chi tiết được hỏi, nên không tự suy diễn theo hiểu biết ngoài."}
+                          </div>
+                        )}
                         {revEvidence.paraphrasePairs.length > 0 && (
                           <div className="space-y-1.5">
-                            <div className="font-semibold">Cặp Paraphrase (bấm để tô sáng song song câu hỏi và bài đọc):</div>
+                            <div className="font-semibold">Cầu nối Paraphrase (bấm để tô sáng song song câu hỏi và bài đọc):</div>
                             <div className="flex flex-wrap gap-1.5">
                               {revEvidence.paraphrasePairs.map((pp, pIdx) => {
                                 const isSel =
@@ -678,7 +745,7 @@ export function ReadingSplitWorkspace({
                                         : "bg-[var(--bg-surface)] border-[var(--border-strong)]"
                                     }`}
                                   >
-                                    &ldquo;{pp.questionPhrase}&rdquo; &lt;-&gt; &ldquo;{pp.passagePhrase}&rdquo;
+                                    {pp.questionPhrase} = {pp.passagePhrase}
                                   </button>
                                 );
                               })}
@@ -692,12 +759,39 @@ export function ReadingSplitWorkspace({
                         )}
                         <div className="p-2 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-1">
                           <div>
-                            <strong>Phân tích đáp án nhiễu (Distractor Analysis):</strong> {revEvidence.distractorNoteVi}
+                            <strong>Vì sao dễ chọn sai (Bẫy đáp án nhiễu):</strong> {revEvidence.distractorNoteVi}
                           </div>
                           <div>
-                            <strong>Chiến thuật câu hỏi:</strong> {revEvidence.strategyTipVi}
+                            <strong>Chiến thuật từng bước:</strong> {revEvidence.strategyTipVi}
                           </div>
                         </div>
+                        {passageTr?.keyPhrases && passageTr.keyPhrases.length > 0 && (
+                          <div className="space-y-1">
+                            <strong>Từ vựng quan trọng trong bài (bấm để tra và lưu FSRS):</strong>
+                            <InteractiveEnglishText
+                              text={passageTr.keyPhrases.slice(0, 4).map((kp) => kp.term).join(", ")}
+                              annotations={passageTr.keyPhrases}
+                              contextLabel={`Reading ${currentPassage.id} Câu ${q.number}`}
+                              className="font-editorial text-xs text-[var(--ink-primary)]"
+                            />
+                          </div>
+                        )}
+                        {beginnerSupport && revEvidence.exactQuote && (
+                          <div className="p-2 rounded bg-[var(--semantic-info-bg)] text-[var(--ink-secondary)]">
+                            <strong>Hỗ trợ phân tích câu bằng chứng:</strong>{" "}
+                            {analyzeSentenceForBeginners(revEvidence.exactQuote).structureNoteVi}
+                          </div>
+                        )}
+                        {!bd?.isCorrect && (
+                          <div className="flex flex-wrap gap-3 pt-1">
+                            <Link
+                              to="/errors"
+                              className="text-[var(--accent-primary)] font-semibold hover:underline"
+                            >
+                              Ôn lại lỗi này trong Sổ lỗi sai
+                            </Link>
+                          </div>
+                        )}
                       </div>
                     </div>
                     );

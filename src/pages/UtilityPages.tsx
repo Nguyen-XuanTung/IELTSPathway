@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { apiDelete, apiGet, apiPatch, apiPost } from "../lib/api";
 import { AlertBanner, Button, Card, EmptyState } from "../components/ui/Primitives";
+import { BilingualModeBar } from "../components/bilingual/BilingualEngine";
 import type { LearnerProfile } from "@shared/schemas/user";
 import { useAppContext } from "../context/AppContext";
 
@@ -284,7 +285,15 @@ export function SearchPage() {
 }
 
 export function SettingsPage() {
-  const { refreshProfile, toggleTheme, theme } = useAppContext();
+  const {
+    refreshProfile,
+    toggleTheme,
+    theme,
+    bilingualMode,
+    beginnerSupport,
+    setBilingualMode,
+    setBeginnerSupport,
+  } = useAppContext();
   const [profile, setProfile] = useState<LearnerProfile | null>(null);
   const [aiStatus, setAiStatus] = useState<{
     hasServerKey: boolean;
@@ -402,6 +411,25 @@ export function SettingsPage() {
 
           <Button type="submit">Lưu cài đặt</Button>
         </form>
+      </Card>
+
+      <Card className="space-y-3 text-sm">
+        <h2 className="text-lg font-semibold">Hỗ trợ song ngữ Anh Việt và nền tảng</h2>
+        <p className="text-xs text-[var(--ink-secondary)]">
+          Chọn cách hiển thị dịch nghĩa mặc định trên toàn bộ bài Reading, Writing, Speaking và Grammar. Tùy chọn này được đồng bộ giữa điện thoại và máy tính và có trong bản sao lưu.
+        </p>
+        <BilingualModeBar
+          mode={bilingualMode}
+          onModeChange={(m) => {
+            void setBilingualMode(m);
+            setStatusMsg("Đã cập nhật chế độ hiển thị song ngữ.");
+          }}
+          beginnerSupport={beginnerSupport}
+          onBeginnerSupportChange={(b) => {
+            void setBeginnerSupport(b);
+            setStatusMsg("Đã cập nhật tùy chọn hỗ trợ nền tảng.");
+          }}
+        />
       </Card>
 
       <Card className="space-y-4 text-sm">

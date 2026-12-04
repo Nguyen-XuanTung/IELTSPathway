@@ -2,10 +2,14 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { apiGet } from "../lib/api";
 import type { ReadingFullTest, ReadingPassage } from "@shared/schemas/content";
+import type { ReadingDrillTranslation } from "@shared/schemas/bilingual";
 import type { ReadingSkillDrill } from "@shared/schemas/visuals";
 import { normalizeAnswer } from "@shared/utils/text";
 import { Button, Card, DifficultyTag, Tabs } from "../components/ui/Primitives";
 import { ReadingSplitWorkspace } from "../components/reading/ReadingSplitWorkspace";
+import { useAppContext } from "../context/AppContext";
+import { useItemTranslation } from "../lib/translations";
+import { BilingualModeBar, BilingualTextBlock } from "../components/bilingual/BilingualEngine";
 
 const READING_TYPE_GUIDES: Record<
   string,
@@ -169,6 +173,7 @@ export function ReadingAcademyPage() {
 
       {tab === "skills" && (
         <div className="space-y-4">
+          <SkillsBilingualHeader />
           {skillDrills.length === 0 ? (
             <div className="text-sm text-[var(--ink-muted)]">Đang tải 10 bài luyện kỹ năng đọc hiểu nền tảng...</div>
           ) : (
@@ -201,63 +206,28 @@ export function ReadingAcademyPage() {
                     </div>
                   </div>
                   <div className="space-y-3">
-                    {skillDrills[activeSkillIdx]!.items.map((item, qIdx) => {
-                      const key = `${skillDrills[activeSkillIdx]!.id}-${item.id}`;
-                      const ans = drillAnswers[key] ?? "";
-                      const isChecked = drillChecked[key] ?? false;
-                      const isOk = item.acceptedAnswers.some(
-                        (a) => normalizeAnswer(a) === normalizeAnswer(ans),
-                      );
-                      return (
-                        <div key={item.id} className="p-3 rounded bg-[var(--bg-subtle)] border border-[var(--border-subtle)] space-y-2 text-sm">
-                          <div className="font-editorial leading-relaxed bg-[var(--bg-surface)] p-2.5 rounded border border-[var(--border-subtle)]">
-                            {item.miniTextEn}
-                          </div>
-                          <div className="font-medium">
-                            Bài {qIdx + 1}: {item.questionPrompt}
-                          </div>
-                          {item.options ? (
-                            <div className="flex flex-wrap gap-2">
-                              {item.options.map((opt) => (
-                                <button
-                                  key={opt}
-                                  type="button"
-                                  onClick={() => setDrillAnswers((p) => ({ ...p, [key]: opt }))}
-                                  className={`px-2.5 py-1 rounded border text-xs cursor-pointer ${
-                                    ans === opt
-                                      ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
-                                      : "bg-[var(--bg-canvas)] border-[var(--border-strong)]"
-                                  }`}
-                                >
-                                  {opt}
-                                </button>
-                              ))}
-                            </div>
-                          ) : (
-                            <input
-                              type="text"
-                              value={ans}
-                              onChange={(e) => setDrillAnswers((p) => ({ ...p, [key]: e.target.value }))}
-                              placeholder="Nhập đáp án ngắn..."
-                              className="w-full px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-sm"
-                            />
-                          )}
-                          <Button
-                            variant="secondary"
-                            size="sm"
-                            onClick={() => setDrillChecked((p) => ({ ...p, [key]: true }))}
-                          >
-                            Kiểm tra câu {qIdx + 1}
-                          </Button>
-                          {isChecked && (
-                            <div className={`text-xs ${isOk ? "text-[var(--semantic-ok)]" : "text-[var(--semantic-error)]"}`}>
-                              {isOk ? "Chính xác. " : `Đáp án đúng: ${item.acceptedAnswers[0]}. `}
-                              {item.explanationVi}
-                            </div>
-                          )}
-                        </div>
-                      );
-                    })}
+                    {skillDrills[activeSkillIdx]!.items.map((item, qIdx) => (
+                      <SkillDrillItemCard
+                        key={item.id}
+                        drillId={skillDrills[activeSkillIdx]!.id}
+                        item={item}
+                        qIdx={qIdx}
+                        ans={drillAnswers[`${skillDrills[activeSkillIdx]!.id}-${item.id}`] ?? ""}
+                        isChecked={drillChecked[`${skillDrills[activeSkillIdx]!.id}-${item.id}`] ?? false}
+                        onAnswer={(val) =>
+                          setDrillAnswers((p) => ({
+                            ...p,
+                            [`${skillDrills[activeSkillIdx]!.id}-${item.id}`]: val,
+                          }))
+                        }
+                        onCheck={() =>
+                          setDrillChecked((p) => ({
+                            ...p,
+                            [`${skillDrills[activeSkillIdx]!.id}-${item.id}`]: true,
+                          }))
+                        }
+                      />
+                    ))}
                   </div>
                 </Card>
               )}
@@ -400,6 +370,97 @@ export function ReadingAcademyPage() {
               </Link>
             </Card>
           ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function SkillsBilingualHeader() {
+  const { bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } = useAppContext();
+  return (
+    <BilingualModeBar
+      mode={bilingualMode}
+      onModeChange={setBilingualMode}
+      beginnerSupport={beginnerSupport}
+      onBeginnerSupportChange={setBeginnerSupport}
+    />
+  );
+}
+
+function SkillDrillItemCard({
+  drillId,
+  item,
+  qIdx,
+  ans,
+  isChecked,
+  onAnswer,
+  onCheck,
+}: {
+  drillId: string;
+  item: ReadingSkillDrill["items"][number];
+  qIdx: number;
+  ans: string;
+  isChecked: boolean;
+  onAnswer: (val: string) => void;
+  onCheck: () => void;
+}) {
+  const { bilingualMode, beginnerSupport } = useAppContext();
+  const { data: drillTr } = useItemTranslation<ReadingDrillTranslation>(drillId);
+  const itemTr = drillTr?.items.find((it) => it.id === item.id);
+  const isOk = item.acceptedAnswers.some((a) => normalizeAnswer(a) === normalizeAnswer(ans));
+
+  return (
+    <div className="p-3 rounded bg-[var(--bg-subtle)] border border-[var(--border-subtle)] space-y-2 text-sm">
+      <div className="bg-[var(--bg-surface)] p-2.5 rounded border border-[var(--border-subtle)]">
+        <BilingualTextBlock
+          en={item.miniTextEn}
+          vi={itemTr?.miniTextVi}
+          sentences={itemTr?.sentences}
+          mode={bilingualMode}
+          beginnerSupport={beginnerSupport}
+          isSubmitted={isChecked}
+          enableSentenceToggle
+          contextLabel={`Reading Drill ${drillId}`}
+          enClassName="font-editorial leading-relaxed"
+        />
+      </div>
+      <div className="font-medium">
+        Bài {qIdx + 1}: {item.questionPrompt}
+      </div>
+      {item.options ? (
+        <div className="flex flex-wrap gap-2">
+          {item.options.map((opt) => (
+            <button
+              key={opt}
+              type="button"
+              onClick={() => onAnswer(opt)}
+              className={`px-2.5 py-1 rounded border text-xs cursor-pointer ${
+                ans === opt
+                  ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
+                  : "bg-[var(--bg-canvas)] border-[var(--border-strong)]"
+              }`}
+            >
+              {opt}
+            </button>
+          ))}
+        </div>
+      ) : (
+        <input
+          type="text"
+          value={ans}
+          onChange={(e) => onAnswer(e.target.value)}
+          placeholder="Nhập đáp án ngắn..."
+          className="w-full px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-sm"
+        />
+      )}
+      <Button variant="secondary" size="sm" onClick={onCheck}>
+        Kiểm tra câu {qIdx + 1}
+      </Button>
+      {isChecked && (
+        <div className={`text-xs ${isOk ? "text-[var(--semantic-ok)]" : "text-[var(--semantic-error)]"}`}>
+          {isOk ? "Chính xác. " : `Đáp án đúng: ${item.acceptedAnswers[0]}. `}
+          {item.explanationVi}
         </div>
       )}
     </div>

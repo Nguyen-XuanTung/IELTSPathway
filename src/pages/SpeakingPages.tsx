@@ -10,11 +10,24 @@ import type {
 } from "@shared/schemas/content";
 import type { PronunciationVisualSpec, VisualSpeakingScenario } from "@shared/schemas/visuals";
 import type { SpeakingReviewPayload } from "@shared/schemas/ai";
+import type {
+  PronunciationTranslation,
+  SpeakingPart1Translation,
+  SpeakingPart2Translation,
+  SpeakingPart3Translation,
+} from "@shared/schemas/bilingual";
 import { AlertBanner, BandBadge, Button, Card, DifficultyTag, Tabs, Timer } from "../components/ui/Primitives";
 import { SpeakingRecorder } from "../components/speaking/SpeakingRecorder";
 import { VisualSpeakingSceneSvg } from "../components/visuals/VisualSpeakingSceneSvg";
 import { PronunciationVisualSvg } from "../components/visuals/PronunciationVisualSvg";
 import { speakEnglishText } from "../lib/speech";
+import { useAppContext } from "../context/AppContext";
+import { useItemTranslation } from "../lib/translations";
+import {
+  BilingualModeBar,
+  BilingualTextBlock,
+  TopErrorList,
+} from "../components/bilingual/BilingualEngine";
 
 interface StoryItem {
   id: string;
@@ -72,9 +85,11 @@ const SPEAKING_11_SKILLS: { title: string; guideVi: string; exampleEn: string }[
 ];
 
 export function SpeakingPart1Page() {
+  const { bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } = useAppContext();
   const [groups, setGroups] = useState<SpeakingPart1Group[]>([]);
   const [selected, setSelected] = useState<SpeakingPart1Group | null>(null);
   const [openModels, setOpenModels] = useState<Record<string, boolean>>({});
+  const { data: groupTr } = useItemTranslation<SpeakingPart1Translation>(selected?.id);
 
   useEffect(() => {
     apiGet<{ items: SpeakingPart1Group[] }>("/api/content/speaking/part-1").then((r) => {
@@ -99,6 +114,13 @@ export function SpeakingPart1Page() {
 
       <Speaking8StepGuideBar />
 
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+      />
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         <div className="lg:col-span-4 space-y-2 max-h-[70vh] overflow-y-auto">
           {groups.map((g) => (
@@ -120,47 +142,72 @@ export function SpeakingPart1Page() {
 
         <div className="lg:col-span-8 space-y-4">
           {selected &&
-            selected.questions.map((q) => (
-              <Card key={q.id} className="space-y-2.5 text-sm">
-                <div className="flex items-center justify-between gap-2">
-                  <div className="font-semibold text-base">{q.questionEn}</div>
-                  <button
-                    type="button"
-                    onClick={() => speakEnglishText(q.questionEn)}
-                    aria-label="Nghe câu hỏi"
-                    className="p-1.5 rounded hover:bg-[var(--bg-subtle)] cursor-pointer"
-                  >
-                    <Volume2 className="w-4 h-4" />
-                  </button>
-                </div>
-                <div className="text-[var(--ink-secondary)]">
-                  <strong>Chiến thuật:</strong> {q.strategyVi}
-                </div>
-                <div className="text-xs text-[var(--ink-secondary)]">
-                  <strong>Gợi ý triển khai ý:</strong> {q.sampleIdeaPointsVi.join(" | ")}
-                </div>
-                <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-                  <Link
-                    to={`/speaking/studio?part=part_1&id=${encodeURIComponent(q.id)}`}
-                    className="min-h-[36px] inline-flex items-center px-3 py-1 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
-                  >
-                    Nói và thu âm ngay
-                  </Link>
-                  <button
-                    type="button"
-                    onClick={() => setOpenModels((p) => ({ ...p, [q.id]: !p[q.id] }))}
-                    className="text-xs text-[var(--accent-primary)] hover:underline cursor-pointer"
-                  >
-                    {openModels[q.id] ? "Ẩn tham khảo" : "Xem tham khảo sau khi nói"}
-                  </button>
-                </div>
-                {openModels[q.id] && (
-                  <div className="p-2.5 rounded bg-[var(--bg-subtle)] font-editorial">
-                    <strong>Mẫu tự nhiên:</strong> {q.naturalModelEn}
+            selected.questions.map((q) => {
+              const qTr = groupTr?.questions.find((tq) => tq.id === q.id);
+              return (
+                <Card key={q.id} className="space-y-2.5 text-sm">
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="flex-1">
+                      <BilingualTextBlock
+                        en={q.questionEn}
+                        vi={qTr?.questionVi}
+                        mode={bilingualMode}
+                        beginnerSupport={beginnerSupport}
+                        annotations={groupTr?.usefulPhrases}
+                        contextLabel={`Speaking Part 1: ${selected.title}`}
+                        enClassName="font-semibold text-base"
+                      />
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => speakEnglishText(q.questionEn)}
+                      aria-label="Nghe câu hỏi"
+                      className="p-1.5 rounded hover:bg-[var(--bg-subtle)] cursor-pointer shrink-0"
+                    >
+                      <Volume2 className="w-4 h-4" />
+                    </button>
                   </div>
-                )}
-              </Card>
-            ))}
+                  <div className="text-[var(--ink-secondary)]">
+                    <strong>Chiến thuật:</strong> {q.strategyVi}
+                  </div>
+                  <div className="text-xs text-[var(--ink-secondary)]">
+                    <strong>Gợi ý triển khai ý:</strong> {q.sampleIdeaPointsVi.join(" | ")}
+                  </div>
+                  <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                    <Link
+                      to={`/speaking/studio?part=part_1&id=${encodeURIComponent(q.id)}`}
+                      className="min-h-[36px] inline-flex items-center px-3 py-1 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+                    >
+                      Nói và thu âm ngay
+                    </Link>
+                    <button
+                      type="button"
+                      onClick={() => setOpenModels((p) => ({ ...p, [q.id]: !p[q.id] }))}
+                      className="text-xs text-[var(--accent-primary)] hover:underline cursor-pointer"
+                    >
+                      {openModels[q.id] ? "Ẩn tham khảo" : "Xem tham khảo sau khi nói"}
+                    </button>
+                  </div>
+                  {openModels[q.id] && (
+                    <div className="p-2.5 rounded bg-[var(--bg-subtle)] space-y-1.5">
+                      <div className="text-xs font-semibold">Câu trả lời tham khảo:</div>
+                      <BilingualTextBlock
+                        en={q.naturalModelEn}
+                        vi={qTr?.sampleAnswerVi}
+                        sentences={qTr?.sampleSentences}
+                        mode={bilingualMode === "exam" ? "bilingual" : bilingualMode}
+                        beginnerSupport={beginnerSupport}
+                        annotations={groupTr?.usefulPhrases}
+                        isSubmitted
+                        enableSentenceToggle
+                        contextLabel={`Mẫu Part 1: ${q.id}`}
+                        enClassName="font-editorial text-sm"
+                      />
+                    </div>
+                  )}
+                </Card>
+              );
+            })}
         </div>
       </div>
     </div>
@@ -168,11 +215,13 @@ export function SpeakingPart1Page() {
 }
 
 export function SpeakingPart2Page() {
+  const { bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } = useAppContext();
   const [cards, setCards] = useState<SpeakingPart2Card[]>([]);
   const [selected, setSelected] = useState<SpeakingPart2Card | null>(null);
   const [prepRunning, setPrepRunning] = useState(false);
   const [notes, setNotes] = useState("");
   const [showPart2Model, setShowPart2Model] = useState(false);
+  const { data: cardTr } = useItemTranslation<SpeakingPart2Translation>(selected?.id);
 
   useEffect(() => {
     apiGet<{ items: SpeakingPart2Card[] }>("/api/content/speaking/part-2").then((r) => {
@@ -197,6 +246,13 @@ export function SpeakingPart2Page() {
 
       <Speaking8StepGuideBar />
 
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+      />
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         <div className="lg:col-span-4 space-y-2 max-h-[70vh] overflow-y-auto">
           {cards.map((c) => (
@@ -219,13 +275,32 @@ export function SpeakingPart2Page() {
         <div className="lg:col-span-8">
           {selected && (
             <Card className="space-y-4 text-sm">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="text-lg font-bold">{selected.cuePromptEn}</h2>
+              <div className="flex flex-wrap items-start justify-between gap-2">
+                <div className="flex-1 min-w-[200px]">
+                  <BilingualTextBlock
+                    en={selected.cuePromptEn}
+                    vi={cardTr?.topicVi}
+                    mode={bilingualMode}
+                    beginnerSupport={beginnerSupport}
+                    annotations={cardTr?.usefulExpressions}
+                    contextLabel={`Part 2: ${selected.title}`}
+                    enClassName="text-lg font-bold"
+                  />
+                </div>
                 <DifficultyTag band={selected.difficulty} />
               </div>
-              <ul className="list-disc pl-5 space-y-1 font-editorial">
-                {selected.bulletPointsEn.map((b) => (
-                  <li key={b}>{b}</li>
+              <ul className="list-disc pl-5 space-y-2 font-editorial">
+                {selected.bulletPointsEn.map((b, bIdx) => (
+                  <li key={b}>
+                    <BilingualTextBlock
+                      en={b}
+                      vi={cardTr?.bulletsVi[bIdx]}
+                      mode={bilingualMode}
+                      beginnerSupport={beginnerSupport}
+                      contextLabel={`Part 2 Ý ${bIdx + 1}`}
+                      enClassName="font-editorial text-sm"
+                    />
+                  </li>
                 ))}
               </ul>
 
@@ -264,9 +339,20 @@ export function SpeakingPart2Page() {
                 </Button>
               </div>
               {showPart2Model && (
-                <div className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
-                  <div className="font-semibold mb-1">Bài nói tham khảo tự nhiên:</div>
-                  <p className="font-editorial whitespace-pre-line">{selected.naturalModelEn}</p>
+                <div className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-2">
+                  <div className="font-semibold">Bài nói tham khảo tự nhiên:</div>
+                  <BilingualTextBlock
+                    en={selected.naturalModelEn}
+                    vi={cardTr?.sampleAnswerVi}
+                    sentences={cardTr?.sampleSentences}
+                    mode={bilingualMode === "exam" ? "bilingual" : bilingualMode}
+                    beginnerSupport={beginnerSupport}
+                    annotations={cardTr?.usefulExpressions}
+                    isSubmitted
+                    enableSentenceToggle
+                    contextLabel={`Mẫu Part 2: ${selected.id}`}
+                    enClassName="font-editorial whitespace-pre-line text-sm"
+                  />
                 </div>
               )}
             </Card>
@@ -278,6 +364,7 @@ export function SpeakingPart2Page() {
 }
 
 export function SpeakingPart3Page() {
+  const { bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } = useAppContext();
   const [items, setItems] = useState<SpeakingPart3Question[]>([]);
   const [level, setLevel] = useState("all");
   const [openModels, setOpenModels] = useState<Record<string, boolean>>({});
@@ -312,50 +399,100 @@ export function SpeakingPart3Page() {
 
       <Speaking8StepGuideBar />
 
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+      />
+
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {items.slice(0, 40).map((q) => (
-          <Card key={q.id} className="space-y-2 text-sm">
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-mono-num text-[var(--accent-primary)]">
-                {q.abstractionLevel} | {q.topic}
-              </span>
-              <DifficultyTag band={q.difficulty} />
-            </div>
-            <div className="font-semibold text-base">{q.questionEn}</div>
-            <div className="text-xs text-[var(--ink-secondary)]">
-              <strong>Hướng phát triển:</strong> {q.structureAdviceVi}
-            </div>
-            <div className="text-xs text-[var(--ink-secondary)]">
-              <strong>Các góc nhìn:</strong> {q.thinkingAnglesVi.join(" | ")}
-            </div>
-            <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-              <Link
-                to={`/speaking/studio?part=part_3&id=${encodeURIComponent(q.id)}`}
-                className="min-h-[36px] inline-flex items-center px-3 py-1 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
-              >
-                Trả lời câu này ngay
-              </Link>
-              <button
-                type="button"
-                onClick={() => setOpenModels((p) => ({ ...p, [q.id]: !p[q.id] }))}
-                className="text-xs text-[var(--accent-primary)] hover:underline cursor-pointer"
-              >
-                {openModels[q.id] ? "Ẩn tham khảo" : "Xem tham khảo sau khi nói"}
-              </button>
-            </div>
-            {openModels[q.id] && (
-              <div className="p-2.5 rounded bg-[var(--bg-subtle)] font-editorial text-xs">
-                {q.naturalModelEn}
-              </div>
-            )}
-          </Card>
+          <Part3QuestionCard
+            key={q.id}
+            q={q}
+            modelOpen={Boolean(openModels[q.id])}
+            onToggleModel={() => setOpenModels((p) => ({ ...p, [q.id]: !p[q.id] }))}
+          />
         ))}
       </div>
     </div>
   );
 }
 
+function Part3QuestionCard({
+  q,
+  modelOpen,
+  onToggleModel,
+}: {
+  q: SpeakingPart3Question;
+  modelOpen: boolean;
+  onToggleModel: () => void;
+}) {
+  const { bilingualMode, beginnerSupport } = useAppContext();
+  const { data: qTr } = useItemTranslation<SpeakingPart3Translation>(q.id);
+
+  return (
+    <Card className="space-y-2 text-sm">
+      <div className="flex items-center justify-between">
+        <span className="text-xs font-mono-num text-[var(--accent-primary)]">
+          {q.abstractionLevel} | {q.topic}
+        </span>
+        <DifficultyTag band={q.difficulty} />
+      </div>
+      <BilingualTextBlock
+        en={q.questionEn}
+        vi={qTr?.questionVi}
+        mode={bilingualMode}
+        beginnerSupport={beginnerSupport}
+        annotations={qTr?.usefulPhrases}
+        contextLabel={`Speaking Part 3: ${q.topic}`}
+        enClassName="font-semibold text-base"
+      />
+      <div className="text-xs text-[var(--ink-secondary)]">
+        <strong>Hướng phát triển:</strong> {q.structureAdviceVi}
+      </div>
+      <div className="text-xs text-[var(--ink-secondary)]">
+        <strong>Các góc nhìn:</strong> {q.thinkingAnglesVi.join(" | ")}
+      </div>
+      <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+        <Link
+          to={`/speaking/studio?part=part_3&id=${encodeURIComponent(q.id)}`}
+          className="min-h-[36px] inline-flex items-center px-3 py-1 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+        >
+          Trả lời câu này ngay
+        </Link>
+        <button
+          type="button"
+          onClick={onToggleModel}
+          className="text-xs text-[var(--accent-primary)] hover:underline cursor-pointer"
+        >
+          {modelOpen ? "Ẩn tham khảo" : "Xem tham khảo sau khi nói"}
+        </button>
+      </div>
+      {modelOpen && (
+        <div className="p-2.5 rounded bg-[var(--bg-subtle)] space-y-1">
+          <div className="text-xs font-semibold">Gợi ý trả lời tham khảo:</div>
+          <BilingualTextBlock
+            en={q.naturalModelEn}
+            vi={qTr?.sampleAnswerVi}
+            sentences={qTr?.sampleSentences}
+            mode={bilingualMode === "exam" ? "bilingual" : bilingualMode}
+            beginnerSupport={beginnerSupport}
+            annotations={qTr?.usefulPhrases}
+            isSubmitted
+            enableSentenceToggle
+            contextLabel={`Mẫu Part 3: ${q.id}`}
+            enClassName="font-editorial text-xs"
+          />
+        </div>
+      )}
+    </Card>
+  );
+}
+
 export function SpeakingStudioPage() {
+  const { bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } = useAppContext();
   const [searchParams] = useSearchParams();
   const initialPartParam = searchParams.get("part");
   const initialIdParam = searchParams.get("id");
@@ -367,6 +504,10 @@ export function SpeakingStudioPage() {
   );
   const [mode, setMode] = useState<"study" | "exam">(initialModeParam === "exam" ? "exam" : "study");
   const [promptId, setPromptId] = useState(initialIdParam || "sp1-01-q1");
+  const [translationItemId, setTranslationItemId] = useState("sp1-01");
+  const { data: studioTr } = useItemTranslation<
+    SpeakingPart1Translation | SpeakingPart2Translation | SpeakingPart3Translation
+  >(translationItemId);
   const [questionEn, setQuestionEn] = useState("Do you work or are you a student at the moment?");
   const [ideaPointsVi, setIdeaPointsVi] = useState<string[]>([
     "Nêu rõ công việc hoặc ngành học hiện tại ngay ở câu đầu tiên",
@@ -476,7 +617,9 @@ export function SpeakingStudioPage() {
           ? flat[(curIdx + 1) % Math.max(1, flat.length)]
           : flat[0];
       if (picked) {
+        const ownerGroup = r.items.find((g) => g.questions.some((q) => q.id === picked.id));
         setPromptId(picked.id);
+        setTranslationItemId(ownerGroup?.id ?? picked.id);
         setQuestionEn(picked.questionEn);
         setIdeaPointsVi(picked.sampleIdeaPointsVi ?? []);
         setUsefulPhrases(picked.usefulPhrases ?? []);
@@ -492,6 +635,7 @@ export function SpeakingStudioPage() {
           : r.items[0];
       if (picked) {
         setPromptId(picked.id);
+        setTranslationItemId(picked.id);
         setQuestionEn(`${picked.cuePromptEn} (${picked.bulletPointsEn.join("; ")})`);
         setIdeaPointsVi(picked.reusableStoryAnglesVi ?? []);
         setUsefulPhrases([]);
@@ -507,6 +651,7 @@ export function SpeakingStudioPage() {
           : r.items[0];
       if (picked) {
         setPromptId(picked.id);
+        setTranslationItemId(picked.id);
         setQuestionEn(picked.questionEn);
         setIdeaPointsVi(picked.thinkingAnglesVi ?? []);
         setUsefulPhrases([]);
@@ -585,6 +730,16 @@ export function SpeakingStudioPage() {
         active={studioTab}
         onChange={(t) => setStudioTab(t as typeof studioTab)}
       />
+
+      {studioTab === "studio" && (
+        <BilingualModeBar
+          mode={bilingualMode}
+          onModeChange={setBilingualMode}
+          beginnerSupport={beginnerSupport}
+          onBeginnerSupportChange={setBeginnerSupport}
+          lockExamMode={mode === "exam"}
+        />
+      )}
 
       {studioTab === "story_builder" && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
@@ -839,53 +994,110 @@ export function SpeakingStudioPage() {
               <span className="text-xs font-mono-num uppercase text-[var(--accent-primary)]">{part}</span>
               <Timer initialSeconds={part === "part_2" ? 120 : 45} running={false} />
             </div>
-            <div className="font-editorial text-lg font-semibold">{questionEn}</div>
+            {(() => {
+              const p1Match =
+                part === "part_1" && studioTr && "questions" in studioTr
+                  ? studioTr.questions.find((q) => q.id === promptId)
+                  : undefined;
+              const promptVi =
+                part === "part_1"
+                  ? p1Match?.questionVi
+                  : part === "part_2" && studioTr && "topicVi" in studioTr
+                    ? [studioTr.topicVi, ...studioTr.bulletsVi].join(" | ")
+                    : studioTr && "questionVi" in studioTr
+                      ? studioTr.questionVi
+                      : undefined;
+              const modelVi =
+                part === "part_1"
+                  ? p1Match?.sampleAnswerVi
+                  : studioTr && "sampleAnswerVi" in studioTr
+                    ? studioTr.sampleAnswerVi
+                    : undefined;
+              const modelSentences =
+                part === "part_1"
+                  ? p1Match?.sampleSentences
+                  : studioTr && "sampleSentences" in studioTr
+                    ? studioTr.sampleSentences
+                    : undefined;
+              const studioAnn =
+                studioTr && "usefulPhrases" in studioTr
+                  ? studioTr.usefulPhrases
+                  : studioTr && "usefulExpressions" in studioTr
+                    ? studioTr.usefulExpressions
+                    : undefined;
+              return (
+                <>
+                  <BilingualTextBlock
+                    en={questionEn}
+                    vi={promptVi}
+                    mode={bilingualMode}
+                    beginnerSupport={beginnerSupport}
+                    isSubmitted={Boolean(review)}
+                    lockExamMode={mode === "exam"}
+                    annotations={studioAnn}
+                    contextLabel={`Speaking Studio ${promptId}`}
+                    enClassName="font-editorial text-lg font-semibold"
+                  />
 
-            {mode === "study" && (ideaPointsVi.length > 0 || usefulPhrases.length > 0) && (
-              <div className="p-3 rounded bg-[var(--bg-subtle)] text-xs space-y-1.5">
-                {ideaPointsVi.length > 0 && (
-                  <div>
-                    <strong>Gợi ý ý ngắn:</strong> {ideaPointsVi.slice(0, 3).join(" | ")}
-                  </div>
-                )}
-                {usefulPhrases.length > 0 && (
-                  <div>
-                    <strong>Cụm từ hữu ích:</strong> {usefulPhrases.slice(0, 4).join(" | ")}
-                  </div>
-                )}
-              </div>
-            )}
+                  {mode === "study" && (ideaPointsVi.length > 0 || usefulPhrases.length > 0) && (
+                    <div className="p-3 rounded bg-[var(--bg-subtle)] text-xs space-y-1.5">
+                      {ideaPointsVi.length > 0 && (
+                        <div>
+                          <strong>Gợi ý ý ngắn:</strong> {ideaPointsVi.slice(0, 3).join(" | ")}
+                        </div>
+                      )}
+                      {usefulPhrases.length > 0 && (
+                        <div>
+                          <strong>Cụm từ hữu ích:</strong> {usefulPhrases.slice(0, 4).join(" | ")}
+                        </div>
+                      )}
+                    </div>
+                  )}
 
-            {part === "part_2" && (
-              <textarea
-                rows={3}
-                value={notes}
-                onChange={(e) => setNotes(e.target.value)}
-                placeholder="Ghi chú từ khóa 1 phút cho Cue Card..."
-                className="w-full p-2.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-sm"
-              />
-            )}
+                  {part === "part_2" && (
+                    <textarea
+                      rows={3}
+                      value={notes}
+                      onChange={(e) => setNotes(e.target.value)}
+                      placeholder="Ghi chú từ khóa 1 phút cho Cue Card..."
+                      className="w-full p-2.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-sm"
+                    />
+                  )}
 
-            <SpeakingRecorder
-              promptId={promptId}
-              questionText={questionEn}
-              onSaveTranscript={handleSave}
-              resetSignal={recorderReset}
-            />
+                  <SpeakingRecorder
+                    promptId={promptId}
+                    questionText={questionEn}
+                    onSaveTranscript={handleSave}
+                    resetSignal={recorderReset}
+                  />
 
-            {modelEn && (
-              <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2">
-                <Button variant="ghost" size="sm" onClick={() => setShowSampleModel((v) => !v)}>
-                  {showSampleModel ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-                  <span>{showSampleModel ? "Ẩn tham khảo" : "Xem tham khảo sau khi tự nói"}</span>
-                </Button>
-                {showSampleModel && (
-                  <div className="p-3 rounded bg-[var(--bg-subtle)] font-editorial text-xs leading-relaxed">
-                    {modelEn}
-                  </div>
-                )}
-              </div>
-            )}
+                  {modelEn && (
+                    <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2">
+                      <Button variant="ghost" size="sm" onClick={() => setShowSampleModel((v) => !v)}>
+                        {showSampleModel ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                        <span>{showSampleModel ? "Ẩn tham khảo" : "Xem tham khảo sau khi tự nói"}</span>
+                      </Button>
+                      {showSampleModel && (
+                        <div className="p-3 rounded bg-[var(--bg-subtle)]">
+                          <BilingualTextBlock
+                            en={modelEn}
+                            vi={modelVi}
+                            sentences={modelSentences}
+                            mode={bilingualMode === "exam" ? "bilingual" : bilingualMode}
+                            beginnerSupport={beginnerSupport}
+                            annotations={studioAnn}
+                            isSubmitted
+                            enableSentenceToggle
+                            contextLabel={`Mẫu Speaking ${promptId}`}
+                            enClassName="font-editorial text-xs leading-relaxed"
+                          />
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </>
+              );
+            })()}
           </Card>
 
           <Speaking8StepGuideBar />
@@ -946,6 +1158,15 @@ export function SpeakingStudioPage() {
               <div>
                 <strong>Cần cải thiện:</strong> {review.improvementsVi.join(" ")}
               </div>
+
+              {review.topErrors && review.topErrors.length > 0 && (
+                <div className="space-y-2 pt-1">
+                  <div className="font-semibold text-[var(--semantic-error)]">
+                    Lỗi cụ thể phát hiện trên transcript:
+                  </div>
+                  <TopErrorList errors={review.topErrors} />
+                </div>
+              )}
 
               {review.recoverySuggestionsEn && review.recoverySuggestionsEn.length > 0 && (
                 <div className="p-2.5 rounded bg-[var(--bg-subtle)] text-xs space-y-1">
@@ -1056,9 +1277,11 @@ export function SpeakingStudioPage() {
 }
 
 export function PronunciationLabPage() {
+  const { bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } = useAppContext();
   const [lessons, setLessons] = useState<PronunciationLesson[]>([]);
   const [selected, setSelected] = useState<PronunciationLesson | null>(null);
   const [visuals, setVisuals] = useState<PronunciationVisualSpec[]>([]);
+  const { data: pronTr } = useItemTranslation<PronunciationTranslation>(selected?.id);
 
   useEffect(() => {
     apiGet<{ items: PronunciationLesson[] }>("/api/content/pronunciation").then((r) => {
@@ -1084,6 +1307,13 @@ export function PronunciationLabPage() {
           Tập trung vào độ rõ ràng và khả năng truyền đạt qua sơ đồ khẩu hình, nhịp trọng âm, nối âm và ngữ điệu (hệ thống không tự tạo điểm phát âm giả từ văn bản).
         </p>
       </div>
+
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+      />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         <div className="lg:col-span-4 space-y-2">
@@ -1127,25 +1357,41 @@ export function PronunciationLabPage() {
               )}
 
               <div className="space-y-2.5">
-                {selected.drills.map((d) => (
-                  <div key={d.id} className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-1.5">
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <strong className="text-base">{d.focusText}</strong>{" "}
-                        <span className="font-mono-num text-xs text-[var(--ink-muted)]">{d.ipa}</span>
-                        {d.contrastText && (
-                          <span className="text-xs text-[var(--ink-secondary)]"> | Đối chiếu: {d.contrastText}</span>
-                        )}
+                {selected.drills.map((d, dIdx) => {
+                  const sentTr = pronTr?.drillSentences[dIdx];
+                  const pairVi = pronTr?.minimalPairsVi?.[d.focusText];
+                  return (
+                    <div key={d.id} className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-1.5">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                          <strong className="text-base">{d.focusText}</strong>{" "}
+                          {pairVi && (
+                            <span className="text-xs text-[var(--accent-primary)] font-medium">
+                              ({pairVi}){" "}
+                            </span>
+                          )}
+                          <span className="font-mono-num text-xs text-[var(--ink-muted)]">{d.ipa}</span>
+                          {d.contrastText && (
+                            <span className="text-xs text-[var(--ink-secondary)]"> | Đối chiếu: {d.contrastText}</span>
+                          )}
+                        </div>
+                        <Button variant="secondary" size="sm" onClick={() => speakEnglishText(d.sentenceEn, 0.9)}>
+                          <Volume2 className="w-3.5 h-3.5" />
+                          <span>Nghe câu mẫu</span>
+                        </Button>
                       </div>
-                      <Button variant="secondary" size="sm" onClick={() => speakEnglishText(d.sentenceEn, 0.9)}>
-                        <Volume2 className="w-3.5 h-3.5" />
-                        <span>Nghe câu mẫu</span>
-                      </Button>
+                      <BilingualTextBlock
+                        en={d.sentenceEn}
+                        vi={sentTr?.vi}
+                        mode={bilingualMode}
+                        beginnerSupport={beginnerSupport}
+                        contextLabel={`Phát âm ${selected.title}`}
+                        enClassName="font-editorial text-sm"
+                      />
+                      <div className="text-xs text-[var(--ink-secondary)]">{d.tipVi}</div>
                     </div>
-                    <div className="font-editorial">{d.sentenceEn}</div>
-                    <div className="text-xs text-[var(--ink-secondary)]">{d.tipVi}</div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </Card>
           )}

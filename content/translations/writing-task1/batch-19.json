@@ -1,0 +1,842 @@
+[
+  {
+    "id": "wt1-181",
+    "promptVi": "Hai bản đồ dưới đây cho thấy một hòn đảo trước và sau khi được phát triển thành khu nghỉ dưỡng du lịch trong giai đoạn từ năm 1995 đến năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Sự phát triển của khu nghỉ dưỡng trên đảo: năm 1995 so với năm 2020",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu mô tả sự chuyển đổi của một hòn đảo hoang sơ thành khu nghỉ dưỡng du lịch thương mại từ năm 1995 đến năm 2020. Điểm nổi bật là phần lớn thảm thực vật tự nhiên như rừng cọ và đồng cỏ đã nhường chỗ cho biệt thự biển, bể bơi, khu lễ tân và nhà hàng, khu spa, đường đi bộ lát gạch cùng cầu tàu hành khách hiện đại, trong khi bãi cát phía tây vẫn được giữ nguyên.",
+    "modelSentences": [
+      {
+        "en": "The two maps illustrate the transformation of an undeveloped island into a commercial tourist resort between 1995 and 2020.",
+        "vi": "Hai bản đồ minh họa quá trình chuyển đổi của một hòn đảo chưa được khai thác thành khu nghỉ dưỡng du lịch thương mại từ năm 1995 đến năm 2020."
+      },
+      {
+        "en": "Overall, the island underwent extensive construction, with most of its natural vegetation replaced by visitor accommodation, leisure facilities, and pedestrian links, while the western coastline remained intact.",
+        "vi": "Nhìn chung, hòn đảo đã trải qua quá trình xây dựng quy mô lớn, khi phần lớn thảm thực vật tự nhiên được thay thế bằng cơ sở lưu trú cho du khách, tiện ích giải trí và lối đi bộ kết nối, trong khi đường bờ biển phía tây vẫn được giữ nguyên vẹn."
+      },
+      {
+        "en": "In 1995, the western side consisted of a long sandy beach bordered by dense palm forest.",
+        "vi": "Vào năm 1995, khu vực phía tây gồm một bãi cát dài được bao bọc bởi rừng cọ rậm rạp."
+      },
+      {
+        "en": "By 2020, although the beach itself was preserved, much of the palm woodland had been cleared to construct beach villas.",
+        "vi": "Đến năm 2020, dù bản thân bãi biển vẫn được bảo tồn, phần lớn diện tích rừng cọ đã bị phát quang để xây dựng các căn biệt thự ven biển."
+      },
+      {
+        "en": "Just east of these villas, a swimming pool was added in the northern section, alongside a central building housing a reception and restaurant.",
+        "vi": "Ngay phía đông của các căn biệt thự này, một bể bơi đã được xây thêm ở khu vực phía bắc, bên cạnh một tòa nhà trung tâm tích hợp quầy lễ tân và nhà hàng."
+      },
+      {
+        "en": "Turning to the eastern half, the rocky cliffs in the north-east were converted into a spa and cliff viewpoint.",
+        "vi": "Chuyển sang nửa phía đông, các vách đá ở hướng đông bắc đã được cải tạo thành khu spa và điểm ngắm cảnh trên vách đá."
+      },
+      {
+        "en": "Further south, the open grassland disappeared to make way for paved footpaths linking all resort zones.",
+        "vi": "Lùi xuống phía nam, bãi cỏ trống đã biến mất để nhường chỗ cho các lối đi bộ lát gạch kết nối toàn bộ các phân khu trong khu nghỉ dưỡng."
+      },
+      {
+        "en": "Finally, the old wooden fishing jetty on the south-eastern shore was upgraded into a modern passenger pier extending into the surrounding sea.",
+        "vi": "Cuối cùng, cầu tàu đánh cá bằng gỗ cũ ở bờ biển đông nam đã được nâng cấp thành bến tàu chở khách hiện đại vươn ra vùng biển xung quanh."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "underwent extensive construction",
+        "lemma": "undergo extensive construction",
+        "pos": "phrase",
+        "viMeaning": "trải qua quá trình xây dựng quy mô lớn",
+        "explanationVi": "Dùng ở thì quá khứ đơn khi mô tả bản đồ có hai mốc thời gian trong quá khứ để nhấn mạnh mức độ thay đổi mạnh mẽ của khu vực."
+      },
+      {
+        "term": "remained intact",
+        "lemma": "remain intact",
+        "pos": "phrase",
+        "viMeaning": "vẫn còn nguyên vẹn, không bị tác động",
+        "explanationVi": "Cách diễn đạt súc tích cho phần nhận xét tổng quan hoặc chi tiết khi muốn nêu những hạng mục tự nhiên hoặc công trình không hề thay đổi."
+      },
+      {
+        "term": "make way for",
+        "lemma": "make way for",
+        "pos": "phrase",
+        "viMeaning": "nhường chỗ cho",
+        "explanationVi": "Cụm động từ quen thuộc trong dạng bài bản đồ, dùng để chỉ công trình hoặc cảnh quan cũ bị dỡ bỏ để xây dựng hạng mục mới."
+      },
+      {
+        "term": "extending into the surrounding sea",
+        "lemma": "extend into the surrounding sea",
+        "pos": "phrase",
+        "viMeaning": "vươn ra vùng biển xung quanh",
+        "explanationVi": "Cụm phân từ hiện tại giúp mô tả hình dáng và hướng mở rộng của các công trình ven biển như cầu tàu hoặc bến cảng."
+      },
+      {
+        "term": "were converted into",
+        "lemma": "be converted into",
+        "pos": "phrase",
+        "viMeaning": "được chuyển đổi thành",
+        "explanationVi": "Cấu trúc bị động chuẩn xác trong Task 1 để diễn tả việc cải tạo hoặc chuyển đổi công năng của một khu vực có sẵn sang mục đích mới."
+      }
+    ]
+  },
+  {
+    "id": "wt1-182",
+    "promptVi": "Các bản đồ dưới đây cho thấy sơ đồ mặt bằng của Bệnh viện Khu vực Northfield vào năm 2005 và sau đợt mở rộng quy mô lớn hoàn thành vào năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Bệnh viện Khu vực Northfield: năm 2005 so với năm 2025",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh mặt bằng Bệnh viện Khu vực Northfield giữa năm 2005 và năm 2025 sau khi mở rộng. Khuôn viên bệnh viện trở nên chuyên môn hóa và dày đặc hơn với khoa cấp cứu mở rộng, bãi đỗ xe nhiều tầng, trung tâm chăm sóc chuyên khoa thay thế khu vườn phía đông, bãi đáp trực thăng, phòng khám ngoại trú và bến xe buýt kết hợp xe cứu thương, trong khi tòa nhà chính ở trung tâm và đường Station ở phía nam vẫn giữ nguyên.",
+    "modelSentences": [
+      {
+        "en": "The two maps compare the layout of Northfield Regional Hospital in 2005 and following its redevelopment in 2025.",
+        "vi": "Hai bản đồ so sánh mặt bằng của Bệnh viện Khu vực Northfield vào năm 2005 và sau khi được tái quy hoạch vào năm 2025."
+      },
+      {
+        "en": "Overall, the campus became considerably more intensive and specialised, gaining new medical and transport facilities at the expense of its eastern green space, while the central building and southern road remained unchanged.",
+        "vi": "Nhìn chung, khuôn viên bệnh viện đã trở nên dày đặc và chuyên sâu hơn đáng kể, có thêm nhiều cơ sở y tế và hạ tầng giao thông mới trên phần đất của mảng xanh phía đông, trong khi tòa nhà trung tâm và tuyến đường phía nam vẫn không thay đổi."
+      },
+      {
+        "en": "At the heart of the site, the main hospital building stayed in its original position throughout the twenty-year period.",
+        "vi": "Ở vị trí trung tâm khu đất, tòa nhà bệnh viện chính vẫn giữ nguyên vị trí ban đầu trong suốt giai đoạn 20 năm."
+      },
+      {
+        "en": "To the north-west, however, the emergency wing was substantially enlarged to handle greater patient volume.",
+        "vi": "Tuy nhiên, về phía tây bắc, khu cấp cứu đã được mở rộng đáng kể để đáp ứng lượng bệnh nhân lớn hơn."
+      },
+      {
+        "en": "Directly south of this wing, the open-air staff car park on the western boundary was replaced by a multi-storey car park.",
+        "vi": "Ngay phía nam của khu vực này, bãi đỗ xe ngoài trời dành cho nhân viên ở ranh giới phía tây đã được thay thế bằng một bãi đỗ xe nhiều tầng."
+      },
+      {
+        "en": "Major additions also reshaped the eastern and southern sections.",
+        "vi": "Các hạng mục bổ sung lớn cũng làm thay đổi diện mạo của khu vực phía đông và phía nam."
+      },
+      {
+        "en": "The large hospital garden in the east was completely cleared to accommodate a new specialist care centre, with a helipad constructed in the north-eastern corner above it.",
+        "vi": "Khu vườn lớn của bệnh viện ở phía đông đã bị giải tỏa hoàn toàn để nhường chỗ cho một trung tâm chăm sóc chuyên khoa mới, kèm theo một bãi đáp trực thăng được xây dựng ở góc đông bắc phía trên trung tâm này."
+      },
+      {
+        "en": "Along Station Road to the south, the former pharmacy was converted into an outpatient clinic, whereas the original bus stop in the south-east was expanded into a combined bus and ambulance bay.",
+        "vi": "Dọc theo đường Station ở phía nam, hiệu thuốc trước đây đã được chuyển đổi thành phòng khám ngoại trú, trong khi trạm dừng xe buýt ban đầu ở phía đông nam được mở rộng thành khu đón trả kết hợp cho xe buýt và xe cứu thương."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "at the expense of",
+        "lemma": "at the expense of",
+        "pos": "phrase",
+        "viMeaning": "đánh đổi bằng, lấy đi phần diện tích của",
+        "explanationVi": "Rất hữu ích khi nêu sự đánh đổi trong quy hoạch, chẳng hạn xây công trình mới bằng cách thu hẹp hoặc xóa bỏ mảng xanh."
+      },
+      {
+        "term": "stayed in its original position",
+        "lemma": "stay in its original position",
+        "pos": "phrase",
+        "viMeaning": "vẫn giữ nguyên vị trí ban đầu",
+        "explanationVi": "Giúp đa dạng hóa cách nói giữ nguyên không đổi, tránh lặp lại cụm remained unchanged."
+      },
+      {
+        "term": "substantially enlarged",
+        "lemma": "substantially enlarge",
+        "pos": "phrase",
+        "viMeaning": "được mở rộng đáng kể",
+        "explanationVi": "Kết hợp trạng từ mức độ với động từ bị động để mô tả công trình được tăng quy mô rõ rệt."
+      },
+      {
+        "term": "to accommodate a new",
+        "lemma": "to accommodate a new",
+        "pos": "phrase",
+        "viMeaning": "để bố trí, dành chỗ cho một ... mới",
+        "explanationVi": "Dùng để giải thích mục đích của việc giải tỏa hay cải tạo mặt bằng trước khi xây công trình mới."
+      },
+      {
+        "term": "converted into an outpatient clinic",
+        "lemma": "convert into an outpatient clinic",
+        "pos": "phrase",
+        "viMeaning": "được chuyển đổi thành phòng khám ngoại trú",
+        "explanationVi": "Cụm từ chuyên biệt về cơ sở y tế, thể hiện rõ sự thay đổi công năng của một tòa nhà có sẵn."
+      }
+    ]
+  },
+  {
+    "id": "wt1-183",
+    "promptVi": "Hai sơ đồ dưới đây minh họa mặt bằng hiện tại của sân chơi Trường Tiểu học Oakwood và những thay đổi dự kiến cho năm 2030. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Sân chơi Trường Tiểu học Oakwood: hiện tại so với kế hoạch năm 2030",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh thiết kế hiện tại của sân chơi Trường Tiểu học Oakwood với phương án cải tạo dự kiến vào năm 2030. Khu sân chơi sẽ trở nên an toàn và đa năng hơn nhờ thay thế sân nhựa đường bằng mặt sân mềm, thay xích đu bằng khung leo trèo, nâng cấp nhà xe đạp, biến hố cát thành vườn giác quan và xây lớp học ngoài trời trên một nửa bãi cỏ phía nam, trong khi tòa nhà chính và cổng chính vẫn được giữ nguyên.",
+    "modelSentences": [
+      {
+        "en": "The two maps compare the existing layout of Oakwood Primary School playground with a redevelopment plan scheduled for 2030.",
+        "vi": "Hai bản đồ so sánh mặt bằng hiện có của sân chơi Trường Tiểu học Oakwood với kế hoạch tái quy hoạch dự kiến thực hiện vào năm 2030."
+      },
+      {
+        "en": "Overall, the site is set to become safer and more multifunctional, replacing outdated equipment and hard asphalt with soft play surfaces and outdoor learning areas, while retaining the main school building and entrance gate.",
+        "vi": "Nhìn chung, khu vực này dự kiến sẽ trở nên an toàn và đa chức năng hơn khi thay thế các thiết bị cũ kỹ và mặt sân nhựa đường cứng bằng bề mặt vui chơi mềm cùng các khu học tập ngoài trời, đồng thời vẫn giữ lại tòa nhà chính của trường và cổng ra vào."
+      },
+      {
+        "en": "Along the northern edge, the school building will remain completely unchanged.",
+        "vi": "Dọc theo rìa phía bắc, tòa nhà trường học sẽ hoàn toàn không thay đổi."
+      },
+      {
+        "en": "However, the central asphalt courtyard directly south of it is planned to be resurfaced as a soft-surface play zone.",
+        "vi": "Tuy nhiên, khoảng sân trải nhựa đường ở trung tâm nằm ngay phía nam tòa nhà được lên kế hoạch lát lại thành khu vui chơi có bề mặt mềm."
+      },
+      {
+        "en": "To the west of this central space, the old swings will be removed to make room for a climbing frame, while on the opposite eastern side, the existing bicycle shed will be upgraded into a covered cycle hub.",
+        "vi": "Ở phía tây của không gian trung tâm này, bộ xích đu cũ sẽ được tháo dỡ để lấy chỗ lắp đặt khung leo trèo, trong khi ở phía đông đối diện, nhà để xe đạp hiện tại sẽ được nâng cấp thành khu để xe đạp có mái che."
+      },
+      {
+        "en": "In the southern section, the main gate in the south-western corner will stay in place.",
+        "vi": "Tại phân khu phía nam, cổng chính ở góc tây nam sẽ tiếp tục được giữ nguyên vị trí."
+      },
+      {
+        "en": "Just north of this entrance, the sandpit is slated to become a sensory garden.",
+        "vi": "Ngay phía bắc lối vào này, hố cát được dự kiến chuyển thành một khu vườn giác quan."
+      },
+      {
+        "en": "Finally, although part of the grass lawn in the south will be preserved, its eastern half will be used to build a new outdoor classroom.",
+        "vi": "Cuối cùng, mặc dù một phần bãi cỏ ở phía nam vẫn sẽ được giữ lại, nửa phía đông của bãi cỏ này sẽ được sử dụng để xây dựng một lớp học ngoài trời mới."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "is set to become",
+        "lemma": "be set to become",
+        "pos": "phrase",
+        "viMeaning": "dự kiến sẽ trở thành",
+        "explanationVi": "Cấu trúc chuẩn cho bản đồ quy hoạch tương lai, giúp diễn đạt sự thay đổi dự kiến một cách tự nhiên thay vì chỉ lặp lại will."
+      },
+      {
+        "term": "is planned to be resurfaced as",
+        "lemma": "be planned to be resurfaced as",
+        "pos": "phrase",
+        "viMeaning": "được lên kế hoạch lát lại bề mặt thành",
+        "explanationVi": "Dùng khi mô tả dự án cải tạo mặt sân, lối đi hoặc quảng trường sang loại vật liệu mới."
+      },
+      {
+        "term": "to make room for",
+        "lemma": "to make room for",
+        "pos": "phrase",
+        "viMeaning": "để lấy chỗ cho",
+        "explanationVi": "Cụm diễn đạt mục đích rất tự nhiên khi nói về việc dỡ bỏ thiết bị hoặc công trình cũ để bố trí hạng mục mới."
+      },
+      {
+        "term": "is slated to become",
+        "lemma": "be slated to become",
+        "pos": "phrase",
+        "viMeaning": "được dự kiến trở thành",
+        "explanationVi": "Cách diễn đạt học thuật cao cấp dành cho các kế hoạch đã lên lịch trong tương lai trên bản đồ."
+      },
+      {
+        "term": "stay in place",
+        "lemma": "stay in place",
+        "pos": "phrase",
+        "viMeaning": "giữ nguyên vị trí",
+        "explanationVi": "Cụm từ ngắn gọn, tự nhiên để chỉ một chi tiết trên bản đồ không bị di dời hoặc tháo bỏ."
+      }
+    ]
+  },
+  {
+    "id": "wt1-184",
+    "promptVi": "Các bản đồ dưới đây cho thấy những thay đổi đã diễn ra dọc theo một đoạn bờ sông Avon trong một thành phố từ năm 2000 đến nay. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Khu vực ven sông Avon trong thành phố: năm 2000 so với hiện tại",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu trình bày sự biến đổi của khu vực ven sông Avon từ năm 2000 đến hiện tại. Khu vực này đã xóa bỏ hoàn toàn chức năng công nghiệp cảng hàng hóa, đường sắt và bãi than để trở thành khu đô thị nhà ở, văn hóa và giải trí với căn hộ gác lửng, bảo tàng, công viên ven sông, đại lộ xe điện, phố đi bộ ven sông cùng bến du thuyền nối với cầu đi bộ mới.",
+    "modelSentences": [
+      {
+        "en": "The two maps illustrate how a stretch of the River Avon waterfront has changed between 2000 and the present day.",
+        "vi": "Hai bản đồ minh họa sự thay đổi của một đoạn bờ sông Avon từ năm 2000 đến ngày nay."
+      },
+      {
+        "en": "Overall, the area has undergone complete deindustrialisation, shifting from a working cargo port with rail and coal facilities into a modern residential, cultural, and recreational district.",
+        "vi": "Nhìn chung, khu vực này đã trải qua quá trình phi công nghiệp hóa hoàn toàn, chuyển mình từ một cảng hàng hóa đang hoạt động với hệ thống đường sắt và bãi than thành một khu dân cư, văn hóa và giải trí hiện đại."
+      },
+      {
+        "en": "North of the central road, the old warehouses in the north-western quarter have been renovated into loft apartments.",
+        "vi": "Ở phía bắc con đường trung tâm, các nhà kho cũ tại góc tây bắc đã được cải tạo thành các căn hộ gác lửng."
+      },
+      {
+        "en": "Across to the north-east, the former railway sidings have been dismantled to make way for a cultural museum, while the adjacent coal yard directly south of the tracks has been replaced by a landscaped riverside park.",
+        "vi": "Sang phía đông bắc, các đường ray tránh tàu trước đây đã bị tháo dỡ để nhường chỗ cho một bảo tàng văn hóa, trong khi bãi chứa than liền kề nằm ngay phía nam đường ray được thay thế bằng công viên ven sông có cảnh quan quy hoạch."
+      },
+      {
+        "en": "Further changes are evident along the central corridor and southern riverbank.",
+        "vi": "Những thay đổi rõ rệt hơn nữa cũng xuất hiện dọc theo hành lang trung tâm và bờ sông phía nam."
+      },
+      {
+        "en": "Harbour Road, which bisected the district from west to east, has been upgraded into a tramway boulevard.",
+        "vi": "Đường Harbour, tuyến đường cắt ngang khu vực từ tây sang đông, đã được nâng cấp thành đại lộ có tuyến xe điện."
+      },
+      {
+        "en": "Along the River Avon to the south, the industrial cargo docks in the south-west have been cleared to create a wide waterfront promenade.",
+        "vi": "Dọc theo sông Avon ở phía nam, các bến cảng hàng hóa công nghiệp ở khu vực tây nam đã được giải tỏa để xây dựng một tuyến đường dạo bộ ven sông rộng rãi."
+      },
+      {
+        "en": "Meanwhile, the old pedestrian ferry landing in the south-east has been superseded by a yacht marina connected to a new footbridge.",
+        "vi": "Trong khi đó, bến phà dành cho người đi bộ cũ ở phía đông nam đã được thay thế bằng một bến du thuyền kết nối với cây cầu đi bộ mới."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "undergone complete deindustrialisation",
+        "lemma": "undergo complete deindustrialisation",
+        "pos": "phrase",
+        "viMeaning": "trải qua quá trình phi công nghiệp hóa hoàn toàn",
+        "explanationVi": "Cụm danh động từ học thuật ấn tượng dùng trong câu tổng quan khi khu vực chuyển từ công nghiệp sang dân cư hoặc dịch vụ."
+      },
+      {
+        "term": "have been renovated into",
+        "lemma": "be renovated into",
+        "pos": "phrase",
+        "viMeaning": "đã được cải tạo thành",
+        "explanationVi": "Dùng ở thì hiện tại hoàn thành bị động cho bản đồ kéo dài đến hiện tại, nhấn mạnh công trình cũ được giữ khung và sửa sang thành công năng mới."
+      },
+      {
+        "term": "adjacent coal yard",
+        "lemma": "adjacent coal yard",
+        "pos": "phrase",
+        "viMeaning": "bãi than liền kề",
+        "explanationVi": "Tính từ adjacent giúp định vị hai khu vực nằm sát nhau rất chính xác khi mô tả bản đồ."
+      },
+      {
+        "term": "bisected the district",
+        "lemma": "bisect the district",
+        "pos": "phrase",
+        "viMeaning": "chạy cắt ngang, chia đôi khu vực",
+        "explanationVi": "Động từ bisect rất đắt giá khi tả con đường hoặc dòng sông chia mặt bằng bản đồ thành hai nửa."
+      },
+      {
+        "term": "has been superseded by",
+        "lemma": "be superseded by",
+        "pos": "phrase",
+        "viMeaning": "đã được thay thế bởi",
+        "explanationVi": "Từ vựng nâng cao thay thế cho has been replaced by, thường dùng khi công trình mới hiện đại hơn thay cho hạng mục cũ."
+      }
+    ]
+  },
+  {
+    "id": "wt1-185",
+    "promptVi": "Các bản đồ dưới đây cho thấy mặt bằng của một khu công nghiệp vào năm 2010 và kế hoạch tái phát triển chính khu đất đó cho năm 2035. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Chuyển đổi khu công nghiệp: năm 2010 so với kế hoạch năm 2035",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu đối chiếu mặt bằng một khu công nghiệp nặng năm 2010 với quy hoạch tái phát triển vào năm 2035. Toàn bộ cơ sở gây ô nhiễm như xưởng đúc thép, kho hóa chất, bãi xe tải và hồ chất thải công nghiệp dự kiến được thay bằng trung tâm đổi mới công nghệ, công viên nghiên cứu năng lượng mặt trời, làn xe đạp xanh, khu dân cư cùng hồ sinh thái và vùng đất ngập nước, chỉ giữ lại đường vành đai phía tây.",
+    "modelSentences": [
+      {
+        "en": "The two maps contrast the layout of a heavy industrial estate in 2010 with its proposed redevelopment scheduled for 2035.",
+        "vi": "Hai bản đồ đối chiếu mặt bằng của một khu công nghiệp nặng vào năm 2010 với phương án tái phát triển dự kiến cho năm 2035."
+      },
+      {
+        "en": "Overall, the entire polluting industrial complex is set to be replaced by clean technology facilities, housing, and restored natural habitats, leaving only the western ring road intact.",
+        "vi": "Nhìn chung, toàn bộ tổ hợp công nghiệp gây ô nhiễm dự kiến sẽ được thay thế bằng các cơ sở công nghệ sạch, khu nhà ở và sinh cảnh tự nhiên được phục hồi, chỉ giữ nguyên tuyến đường vành đai phía tây."
+      },
+      {
+        "en": "In 2010, the northern half of the estate was occupied by a large steel foundry in the centre-west and a chemical storage facility to the east.",
+        "vi": "Vào năm 2010, nửa phía bắc của khu đất được chiếm dụng bởi một xưởng đúc thép lớn ở khu vực trung tây và một cơ sở lưu trữ hóa chất ở phía đông."
+      },
+      {
+        "en": "Under the 2035 blueprint, both structures will be demolished, with a tech innovation hub taking over the foundry site and a solar research park occupying the north-eastern plot.",
+        "vi": "Theo bản quy hoạch năm 2035, cả hai công trình này sẽ bị phá dỡ, trong đó một trung tâm đổi mới công nghệ tiếp quản vị trí xưởng đúc còn một công viên nghiên cứu năng lượng mặt trời chiếm phần đất phía đông bắc."
+      },
+      {
+        "en": "In the southern section and along the transport corridors, equally comprehensive changes are planned.",
+        "vi": "Ở phân khu phía nam và dọc theo các hành lang giao thông, những thay đổi toàn diện tương tự cũng đã được lên kế hoạch."
+      },
+      {
+        "en": "While the north-south ring road along the western border will remain unaltered, the central access lane that branched eastward from it is projected to become a green cycleway.",
+        "vi": "Trong khi tuyến đường vành đai theo hướng bắc nam dọc biên phía tây sẽ không thay đổi, làn đường dẫn ở trung tâm rẽ nhánh về phía đông từ tuyến đường này được dự kiến trở thành làn đường xanh dành cho xe đạp."
+      },
+      {
+        "en": "South of this route, the lorry depot adjacent to the ring road will give way to a residential quarter, whereas the industrial waste pond in the south-east is slated for environmental remediation into an eco lake and wetlands.",
+        "vi": "Ở phía nam tuyến đường này, bãi đỗ xe tải hạng nặng nằm cạnh đường vành đai sẽ nhường chỗ cho một khu dân cư, trong khi hồ chứa chất thải công nghiệp ở phía đông nam được quy hoạch cải tạo môi trường thành hồ sinh thái và vùng đất ngập nước."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "under the 2035 blueprint",
+        "lemma": "under the ... blueprint",
+        "pos": "phrase",
+        "viMeaning": "theo bản quy hoạch cho năm ...",
+        "explanationVi": "Cách mở câu trang trọng để chuyển từ bối cảnh hiện tại hoặc quá khứ sang các thay đổi theo quy hoạch tương lai."
+      },
+      {
+        "term": "taking over the foundry site",
+        "lemma": "take over the ... site",
+        "pos": "phrase",
+        "viMeaning": "tiếp quản vị trí của ...",
+        "explanationVi": "Dùng trong cụm cấu trúc với with để mô tả một công trình mới mọc lên đúng trên nền đất của cơ sở cũ."
+      },
+      {
+        "term": "will remain unaltered",
+        "lemma": "remain unaltered",
+        "pos": "phrase",
+        "viMeaning": "sẽ vẫn không thay đổi",
+        "explanationVi": "Từ đồng nghĩa học thuật của will remain unchanged, rất thích hợp cho bản đồ tương lai."
+      },
+      {
+        "term": "will give way to",
+        "lemma": "give way to",
+        "pos": "phrase",
+        "viMeaning": "sẽ nhường chỗ cho",
+        "explanationVi": "Động từ chủ động mang nghĩa công trình cũ bị xóa bỏ để xây công trình mới, giúp câu văn linh hoạt hơn thay vì dùng mãi thể bị động."
+      },
+      {
+        "term": "is slated for environmental remediation",
+        "lemma": "be slated for environmental remediation",
+        "pos": "phrase",
+        "viMeaning": "được dự kiến cải tạo phục hồi môi trường",
+        "explanationVi": "Cụm từ chuyên ngành môi trường, rất phù hợp khi tả việc xử lý khu vực ô nhiễm thành công viên hoặc hồ sinh thái."
+      }
+    ]
+  },
+  {
+    "id": "wt1-186",
+    "promptVi": "Sơ đồ dưới đây minh họa cách khí sinh học và phân bón hữu cơ được sản xuất từ chất thải nông nghiệp và thực phẩm. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Quy trình sản xuất khí sinh học",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu mô tả quy trình bảy công đoạn sản xuất khí sinh học và phân bón hữu cơ từ chất thải nông nghiệp và thức ăn thừa. Sau khi được thu gom, nghiền nhỏ và trộn nước thành hỗn hợp sệt để lên men kỵ khí ở 37 độ C, quy trình tách làm hai nhánh: khí sinh học thô được tinh chế để phát điện hoặc sưởi ấm, còn phần bã rắn còn lại được dùng trực tiếp làm phân bón hữu cơ trên đồng ruộng.",
+    "modelSentences": [
+      {
+        "en": "The flow chart illustrates the process by which agricultural and food waste is converted into biogas and organic fertiliser.",
+        "vi": "Lưu đồ minh họa quy trình chuyển hóa chất thải nông nghiệp và thực phẩm thành khí sinh học và phân bón hữu cơ."
+      },
+      {
+        "en": "Overall, the seven-stage system begins with raw waste collection and splits at the anaerobic digestion tank into two distinct output streams: purified gas for energy generation and nutrient-rich residue for farming.",
+        "vi": "Nhìn chung, hệ thống gồm bảy công đoạn này bắt đầu từ khâu thu gom chất thải thô và tách nhánh tại bể phân hủy kỵ khí thành hai dòng sản phẩm đầu ra riêng biệt: khí tinh chế dùng để tạo năng lượng và phần bã giàu dinh dưỡng phục vụ nông nghiệp."
+      },
+      {
+        "en": "Initially, farm manure and food scraps are gathered and fed into a mechanical unit, where the solid waste is shredded and blended with water to create a uniform slurry.",
+        "vi": "Ban đầu, phân gia súc từ trang trại và thức ăn thừa được thu gom rồi đưa vào bộ phận cơ khí, nơi chất thải rắn được băm nhỏ và trộn với nước để tạo thành hỗn hợp sệt đồng nhất."
+      },
+      {
+        "en": "This mixture is then pumped into a sealed anaerobic digester and fermented at a controlled temperature of 37 degrees Celsius.",
+        "vi": "Hỗn hợp này sau đó được bơm vào bể phân hủy kỵ khí kín và lên men ở mức nhiệt độ được kiểm soát là 37 độ C."
+      },
+      {
+        "en": "From this central chamber, the process branches in two directions.",
+        "vi": "Từ khoang trung tâm này, quy trình rẽ nhánh theo hai hướng."
+      },
+      {
+        "en": "Raw biogas rises to the top of the tank, where it is captured and transferred to a purification unit to strip out hydrogen sulfide and carbon dioxide.",
+        "vi": "Khí sinh học thô bay lên phần đỉnh bể, tại đây khí được thu giữ và dẫn sang bộ phận tinh chế để loại bỏ khí hydro sunfua và khí cacbonic."
+      },
+      {
+        "en": "The resulting clean gas is subsequently burned to power electricity turbines or provide domestic heating.",
+        "vi": "Lượng khí sạch thu được sau đó được đốt để vận hành tua bin phát điện hoặc phục vụ sưởi ấm sinh hoạt."
+      },
+      {
+        "en": "Meanwhile, the remaining solid digestate is extracted from the tank and spread directly onto agricultural fields as organic fertiliser.",
+        "vi": "Trong khi đó, phần bã rắn còn lại sau phân hủy được rút ra khỏi bể và bón trực tiếp lên đồng ruộng làm phân bón hữu cơ."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "splits at the anaerobic digestion tank",
+        "lemma": "split at the anaerobic digestion tank",
+        "pos": "phrase",
+        "viMeaning": "tách nhánh tại bể phân hủy kỵ khí",
+        "explanationVi": "Dùng để chỉ điểm phân nhánh trong sơ đồ quy trình khi một nguyên liệu đầu vào tạo ra hai sản phẩm khác nhau."
+      },
+      {
+        "term": "two distinct output streams",
+        "lemma": "two distinct output streams",
+        "pos": "phrase",
+        "viMeaning": "hai dòng sản phẩm đầu ra riêng biệt",
+        "explanationVi": "Cụm danh từ cô đọng giúp tóm tắt cấu trúc phân nhánh của quy trình ngay trong đoạn tổng quan."
+      },
+      {
+        "term": "at a controlled temperature of",
+        "lemma": "at a controlled temperature of",
+        "pos": "phrase",
+        "viMeaning": "ở nhiệt độ được kiểm soát là",
+        "explanationVi": "Cụm giới từ chuẩn xác để lồng ghép thông số nhiệt độ kỹ thuật vào câu mô tả công đoạn xử lý."
+      },
+      {
+        "term": "strip out",
+        "lemma": "strip out",
+        "pos": "phrase",
+        "viMeaning": "tách bỏ, loại bỏ",
+        "explanationVi": "Cụm động từ mang tính kỹ thuật dùng khi tách tạp chất ra khỏi khí hoặc chất lỏng, tự nhiên hơn remove."
+      },
+      {
+        "term": "the remaining solid digestate",
+        "lemma": "the remaining solid digestate",
+        "pos": "phrase",
+        "viMeaning": "phần bã rắn còn lại sau phân hủy",
+        "explanationVi": "Thuật ngữ chính xác chỉ phần phụ phẩm rắn còn sót lại sau quá trình lên men kỵ khí."
+      }
+    ]
+  },
+  {
+    "id": "wt1-187",
+    "promptVi": "Sơ đồ dưới đây cho thấy quy trình công nghiệp được sử dụng để rang và đóng gói hạt cà phê thương mại. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Quy trình rang hạt cà phê",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phác thảo quy trình tuyến tính gồm bảy công đoạn để rang và đóng gói hạt cà phê xanh thương mại. Hạt cà phê được sàng lọc tạp chất, làm nóng sơ bộ rồi rang ở mức 200 đến 220 độ C trong khoảng 12 phút, sau đó làm nguội nhanh bằng khí lạnh, ủ trong xi lô để thoát khí cacbonic dư thừa, xay mịn theo yêu cầu và đóng gói vào túi có van một chiều.",
+    "modelSentences": [
+      {
+        "en": "The diagram outlines the commercial manufacturing process through which raw green coffee beans are roasted and prepared for retail sale.",
+        "vi": "Sơ đồ phác thảo quy trình sản xuất thương mại mà qua đó hạt cà phê nhân xanh thô được rang và chuẩn bị cho khâu bán lẻ."
+      },
+      {
+        "en": "Overall, this linear operation comprises seven sequential stages, progressing from initial cleaning and high-temperature roasting to degassing, milling, and final packaging.",
+        "vi": "Nhìn chung, quy trình tuyến tính này gồm bảy công đoạn nối tiếp nhau, đi từ khâu làm sạch ban đầu và rang ở nhiệt độ cao đến công đoạn khử khí, xay nghiền và đóng gói thành phẩm."
+      },
+      {
+        "en": "In the first phase, green coffee beans are sieved mechanically to remove stones and unwanted debris.",
+        "vi": "Trong giai đoạn đầu tiên, hạt cà phê nhân xanh được sàng cơ học để loại bỏ sỏi đá và tạp chất không mong muốn."
+      },
+      {
+        "en": "Once cleaned, the beans are loaded into a rotating drum for pre-heating before undergoing the core roasting stage, during which they are heated at between 200 and 220 degrees Celsius for approximately 12 minutes.",
+        "vi": "Sau khi được làm sạch, hạt cà phê được nạp vào trống quay để gia nhiệt sơ bộ trước khi bước vào công đoạn rang chính, trong đó hạt được rang nóng ở mức từ 200 đến 220 độ C trong khoảng 12 phút."
+      },
+      {
+        "en": "Immediately afterwards, the hot roasted beans are dropped onto a perforated tray where cool air is blown through them to halt the cooking process.",
+        "vi": "Ngay sau đó, hạt cà phê vừa rang nóng được trút xuống khay đục lỗ, nơi luồng khí mát được thổi xuyên qua nhằm dừng quá trình làm chín."
+      },
+      {
+        "en": "During the second half of production, the cooled beans are stored temporarily in silos to rest and release excess carbon dioxide.",
+        "vi": "Trong nửa sau của dây chuyền sản xuất, hạt cà phê đã làm nguội được lưu trữ tạm thời trong các xi lô để ổn định và giải phóng lượng khí cacbonic dư thừa."
+      },
+      {
+        "en": "Following this degassing period, they are transferred to industrial mills and ground into particles of the desired fineness.",
+        "vi": "Sau khoảng thời gian khử khí này, hạt được chuyển sang máy xay công nghiệp và nghiền thành bột có độ mịn mong muốn."
+      },
+      {
+        "en": "Finally, the ground coffee is sealed inside specialised valve bags ready for commercial distribution.",
+        "vi": "Cuối cùng, cà phê bột được đóng kín trong các túi chuyên dụng có van thoát khí, sẵn sàng cho việc phân phối thương mại."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "comprises seven sequential stages",
+        "lemma": "comprise seven sequential stages",
+        "pos": "phrase",
+        "viMeaning": "bao gồm bảy công đoạn nối tiếp nhau",
+        "explanationVi": "Cách mở bài hoặc nêu câu tổng quan gọn gàng để chỉ tổng số bước và tính chất tuần tự của quy trình tuyến tính."
+      },
+      {
+        "term": "remove stones and unwanted debris",
+        "lemma": "remove stones and unwanted debris",
+        "pos": "phrase",
+        "viMeaning": "loại bỏ sỏi đá và tạp chất không mong muốn",
+        "explanationVi": "Cụm từ mô tả công đoạn sơ chế nguyên liệu nông sản thô trước khi đưa vào chế biến sâu."
+      },
+      {
+        "term": "undergoing the core roasting stage",
+        "lemma": "undergo the core roasting stage",
+        "pos": "phrase",
+        "viMeaning": "trải qua công đoạn rang cốt lõi",
+        "explanationVi": "Dùng danh từ hóa hoặc V-ing sau before để nối mạch lạc giữa bước chuẩn bị và công đoạn xử lý chính."
+      },
+      {
+        "term": "halt the cooking process",
+        "lemma": "halt the cooking process",
+        "pos": "phrase",
+        "viMeaning": "dừng quá trình làm chín",
+        "explanationVi": "Động từ halt mang sắc thái trang trọng, thể hiện rõ mục đích kỹ thuật của bước làm nguội nhanh."
+      },
+      {
+        "term": "of the desired fineness",
+        "lemma": "of the desired fineness",
+        "pos": "phrase",
+        "viMeaning": "có độ mịn theo yêu cầu",
+        "explanationVi": "Cụm giới từ học thuật đứng sau danh từ để chỉ mức độ kích thước hạt đạt chuẩn sau công đoạn nghiền."
+      }
+    ]
+  },
+  {
+    "id": "wt1-188",
+    "promptVi": "Sơ đồ dưới đây cho thấy các công đoạn trong quy trình sản xuất vải lụa dệt từ kén tằm. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Quy trình sản xuất vải lụa",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu trình bày quy trình bảy công đoạn chế tạo vải lụa dệt từ kén tằm thô. Quá trình chia thành hai chặng chính: chọn lọc kén nguyên vẹn, luộc làm mềm keo tự nhiên, ươm tơ và xe sợi để tạo chỉ chắc khỏe hơn, sau đó nhuộm màu, dệt sợi dọc với sợi ngang trên khung cửi, rồi giặt là và kiểm tra chất lượng trước khi xuất xưởng.",
+    "modelSentences": [
+      {
+        "en": "The flow chart depicts the seven-stage process involved in manufacturing woven silk fabric from raw silkworm cocoons.",
+        "vi": "Lưu đồ mô tả quy trình gồm bảy công đoạn để sản xuất vải lụa dệt từ kén tằm thô."
+      },
+      {
+        "en": "Overall, this linear sequence can be divided into two main phases: extracting and strengthening silk yarn from cocoons, followed by dyeing, weaving, and finishing the final cloth.",
+        "vi": "Nhìn chung, chuỗi công đoạn tuyến tính này có thể được chia thành hai giai đoạn chính: tách và gia cố sợi tơ từ kén, tiếp theo là nhuộm màu, dệt vải và hoàn thiện tấm lụa thành phẩm."
+      },
+      {
+        "en": "Production begins with cocoon sorting, during which only undamaged silkworm cocoons are selected.",
+        "vi": "Quá trình sản xuất bắt đầu bằng khâu phân loại kén, trong đó chỉ những kén tằm nguyên vẹn không bị hư hại mới được chọn."
+      },
+      {
+        "en": "These chosen cocoons are then boiled in hot water to soften the natural sericin gum holding the fibres together.",
+        "vi": "Những kén đã chọn này sau đó được đun sôi trong nước nóng để làm mềm lớp keo sericin tự nhiên kết dính các sợi tơ lại với nhau."
+      },
+      {
+        "en": "Once softened, individual filaments are carefully unwound in a reeling stage to form continuous raw threads.",
+        "vi": "Khi đã được làm mềm, từng sợi tơ mảnh được tháo gỡ cẩn thận ở công đoạn ươm tơ để tạo thành các sợi chỉ thô liên tục."
+      },
+      {
+        "en": "Several of these delicate strands are subsequently twisted and spun together to produce stronger, thicker yarn.",
+        "vi": "Nhiều sợi tơ mỏng manh này tiếp tục được xoắn và se lại với nhau để tạo ra sợi chỉ dày và bền chắc hơn."
+      },
+      {
+        "en": "In the second half of the process, the twisted yarn is immersed in pigment baths to achieve the desired colour.",
+        "vi": "Ở nửa sau của quy trình, sợi chỉ đã xe được nhúng vào các bể thuốc nhuộm để lên màu theo ý muốn."
+      },
+      {
+        "en": "After dyeing, the coloured threads are mounted on looms, where warp and weft yarns are interlaced to weave the fabric.",
+        "vi": "Sau khi nhuộm, các sợi chỉ màu được mắc lên khung dệt, nơi sợi dọc và sợi ngang đan xen vào nhau để dệt thành tấm vải."
+      },
+      {
+        "en": "Finally, the newly woven silk undergoes washing, pressing, and quality inspection before distribution.",
+        "vi": "Cuối cùng, tấm lụa vừa dệt xong trải qua công đoạn giặt sạch, ép phẳng và kiểm tra chất lượng trước khi được phân phối."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "can be divided into two main phases",
+        "lemma": "can be divided into two main phases",
+        "pos": "phrase",
+        "viMeaning": "có thể được chia thành hai giai đoạn chính",
+        "explanationVi": "Cấu trúc rất hiệu quả cho câu tổng quan của bài quy trình dài, giúp nhóm các bước lại theo mạch logic."
+      },
+      {
+        "term": "holding the fibres together",
+        "lemma": "hold the fibres together",
+        "pos": "phrase",
+        "viMeaning": "kết dính các sợi lại với nhau",
+        "explanationVi": "Cụm phân từ rút gọn mệnh đề quan hệ dùng để giải thích chức năng của chất kết dính tự nhiên trong nguyên liệu."
+      },
+      {
+        "term": "are carefully unwound",
+        "lemma": "be carefully unwound",
+        "pos": "phrase",
+        "viMeaning": "được tháo gỡ cẩn thận",
+        "explanationVi": "Lưu ý động từ unwind có quá khứ phân từ là unwound, dùng chính xác khi mô tả thao tác kéo sợi từ kén hoặc cuộn."
+      },
+      {
+        "term": "is immersed in pigment baths",
+        "lemma": "be immersed in pigment baths",
+        "pos": "phrase",
+        "viMeaning": "được nhúng ngập trong các bể thuốc nhuộm",
+        "explanationVi": "Cách diễn đạt trang trọng và giàu hình ảnh hơn so với is put into dye."
+      },
+      {
+        "term": "interlaced to weave",
+        "lemma": "interlace to weave",
+        "pos": "phrase",
+        "viMeaning": "được đan xen vào nhau để dệt thành",
+        "explanationVi": "Động từ interlace mô tả chính xác thao tác đan chéo giữa sợi dọc và sợi ngang trên khung cửi."
+      }
+    ]
+  },
+  {
+    "id": "wt1-189",
+    "promptVi": "Sơ đồ dưới đây minh họa vòng đời tự nhiên của loài bướm chúa. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Vòng đời của bướm chúa",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu mô tả vòng đời khép kín gồm sáu giai đoạn của loài bướm chúa từ trứng đến cá thể trưởng thành. Bướm cái đẻ trứng trên cây bông tai, sau khoảng bốn ngày nở thành ấu trùng sâu bướm lột xác năm lần để phát triển, rồi hóa nhộng trong kén xanh suốt 10 đến 14 ngày trước khi bướm trưởng thành chui ra, hong khô cánh, di cư và tiếp tục sinh sản.",
+    "modelSentences": [
+      {
+        "en": "The diagram depicts the natural life cycle of the monarch butterfly from egg to mature adult.",
+        "vi": "Sơ đồ mô tả vòng đời tự nhiên của loài bướm chúa từ giai đoạn trứng đến khi trở thành cá thể trưởng thành."
+      },
+      {
+        "en": "Overall, this continuous biological cycle comprises six distinct stages, during which the insect undergoes complete metamorphosis from a tiny egg into a migratory adult capable of reproduction.",
+        "vi": "Nhìn chung, chu trình sinh học liên tục này gồm sáu giai đoạn rõ rệt, trong đó loài côn trùng này trải qua quá trình biến thái hoàn toàn từ một quả trứng nhỏ bé thành cá thể trưởng thành di cư có khả năng sinh sản."
+      },
+      {
+        "en": "The cycle begins when an adult female butterfly deposits its eggs on milkweed plants.",
+        "vi": "Vòng đời bắt đầu khi bướm cái trưởng thành đẻ trứng lên cây bông tai."
+      },
+      {
+        "en": "After approximately four days, each egg hatches into a tiny larva.",
+        "vi": "Sau khoảng bốn ngày, mỗi quả trứng nở thành một ấu trùng nhỏ."
+      },
+      {
+        "en": "This young caterpillar immediately begins feeding on milkweed leaves to support rapid growth, moulting five times as it outgrows its skin.",
+        "vi": "Con sâu non này lập tức bắt đầu ăn lá cây bông tai để phục vụ quá trình sinh trưởng nhanh, đồng thời lột xác năm lần khi cơ thể phát triển vượt quá lớp da cũ."
+      },
+      {
+        "en": "Once fully grown, the caterpillar enters the pupation phase by attaching itself to a surface and forming a protective green chrysalis.",
+        "vi": "Khi đã phát triển hoàn toàn, sâu bướm bước vào giai đoạn hóa nhộng bằng cách bám chặt vào một bề mặt và tạo thành lớp kén màu xanh lục để bảo vệ."
+      },
+      {
+        "en": "Inside this casing, metamorphosis takes place over a period of 10 to 14 days as the larval body transforms into a butterfly.",
+        "vi": "Bên trong lớp vỏ kén này, quá trình biến thái diễn ra trong khoảng thời gian từ 10 đến 14 ngày khi cơ thể ấu trùng biến đổi thành bướm."
+      },
+      {
+        "en": "At the final stage, the adult monarch emerges from the chrysalis, waits for its wings to dry and harden, and then migrates before reproducing to start the cycle anew.",
+        "vi": "Ở giai đoạn cuối cùng, bướm chúa trưởng thành chui ra khỏi kén, chờ đôi cánh khô và cứng lại rồi bắt đầu di cư trước khi sinh sản để khởi đầu một vòng đời mới."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "undergoes complete metamorphosis",
+        "lemma": "undergo complete metamorphosis",
+        "pos": "phrase",
+        "viMeaning": "trải qua quá trình biến thái hoàn toàn",
+        "explanationVi": "Thuật ngữ sinh học chính xác dùng trong dạng bài vòng đời côn trùng hoặc lưỡng cư khi cơ thể biến đổi qua nhiều hình thái khác nhau."
+      },
+      {
+        "term": "deposits its eggs on",
+        "lemma": "deposit its eggs on",
+        "pos": "phrase",
+        "viMeaning": "đẻ trứng lên",
+        "explanationVi": "Cách diễn đạt học thuật thay cho lays its eggs on khi mô tả tập tính sinh sản trong sơ đồ sinh học."
+      },
+      {
+        "term": "as it outgrows its skin",
+        "lemma": "as it outgrows its skin",
+        "pos": "phrase",
+        "viMeaning": "khi cơ thể lớn vượt quá lớp da cũ",
+        "explanationVi": "Giải thích tự nhiên lý do vì sao ấu trùng hoặc sâu bướm phải lột xác nhiều lần trong quá trình phát triển."
+      },
+      {
+        "term": "takes place over a period of",
+        "lemma": "take place over a period of",
+        "pos": "phrase",
+        "viMeaning": "diễn ra trong khoảng thời gian",
+        "explanationVi": "Cấu trúc chuẩn xác để nêu độ dài thời gian của một giai đoạn phát triển tự nhiên."
+      },
+      {
+        "term": "start the cycle anew",
+        "lemma": "start the cycle anew",
+        "pos": "phrase",
+        "viMeaning": "bắt đầu lại chu trình mới",
+        "explanationVi": "Cách kết bài giàu tính học thuật nhằm nhấn mạnh tính tuần hoàn khép kín của sơ đồ vòng đời."
+      }
+    ]
+  },
+  {
+    "id": "wt1-190",
+    "promptVi": "Sơ đồ dưới đây minh họa chu trình ủ phân hữu cơ cấp đô thị, qua đó rác thải hữu cơ đô thị được biến thành chất cải tạo đất. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Chu trình ủ phân hữu cơ đô thị",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu mô tả hệ thống ủ phân hữu cơ khép kín gồm bảy công đoạn của đô thị nhằm tái chế rác thải hữu cơ thành chất cải tạo đất. Rác sân vườn và rác nhà bếp được thu gom bên lề đường, phân loại tạp chất vô cơ, nghiền nhỏ và xếp luống ủ đảo trộn hằng tuần, sau đó ủ chín trong tám tuần, sàng lọc mảnh gỗ lớn rồi bón cho công viên và đất nông nghiệp để tạo nguồn rác thực vật cho vòng lặp tiếp theo.",
+    "modelSentences": [
+      {
+        "en": "The flow chart illustrates the closed-loop municipal system by which urban organic waste is converted into compost for soil improvement.",
+        "vi": "Lưu đồ minh họa hệ thống xử lý khép kín cấp đô thị, qua đó rác thải hữu cơ đô thị được chuyển hóa thành phân ủ nhằm cải tạo đất."
+      },
+      {
+        "en": "Overall, this cyclical process encompasses seven main stages, progressing from waste collection and sorting to biological decomposition, refinement, and eventual reuse in parks and farms that generate new plant waste.",
+        "vi": "Nhìn chung, quy trình tuần hoàn này bao gồm bảy công đoạn chính, đi từ khâu thu gom và phân loại rác thải đến phân hủy sinh học, tinh lọc và cuối cùng là tái sử dụng tại các công viên và trang trại nơi tạo ra nguồn rác thực vật mới."
+      },
+      {
+        "en": "Initially, garden trimmings and kitchen scraps are gathered through kerbside collection.",
+        "vi": "Ban đầu, cành lá cắt tỉa từ sân vườn và rác thải nhà bếp được thu gom qua dịch vụ thu rác bên lề đường."
+      },
+      {
+        "en": "At the sorting stage, non-organic contaminants such as plastics and metals are screened out before the remaining biodegradable matter is shredded into uniform chips.",
+        "vi": "Tại khâu phân loại, các tạp chất vô cơ như nhựa và kim loại được sàng lọc loại bỏ trước khi phần vật chất phân hủy sinh học còn lại được băm nhỏ thành các mảnh đồng đều."
+      },
+      {
+        "en": "These chips are then stacked into long windrows for active composting, during which the piles are turned on a weekly basis to aerate the material.",
+        "vi": "Những mảnh này sau đó được xếp thành các luống dài để ủ phân tích cực, trong suốt quá trình đó các đống ủ được đảo trộn hằng tuần nhằm cấp khí cho vật liệu."
+      },
+      {
+        "en": "Subsequently, the compost enters an eight-week maturation phase, allowing it to cure gradually as internal temperatures decline.",
+        "vi": "Tiếp theo, phân ủ bước vào giai đoạn ủ chín kéo dài tám tuần, giúp phân ổn định dần khi nhiệt độ bên trong đống ủ giảm xuống."
+      },
+      {
+        "en": "Once matured, the material undergoes fine screening to sift out oversized woody fragments.",
+        "vi": "Sau khi đã ủ chín, vật liệu trải qua công đoạn sàng mịn để loại bỏ những mảnh gỗ kích thước quá lớn."
+      },
+      {
+        "en": "In the final stage, the finished compost is applied to urban parks and agricultural land, fostering new plant growth whose trimmings eventually return to the collection loop.",
+        "vi": "Ở công đoạn cuối cùng, phân ủ thành phẩm được bón cho các công viên đô thị và đất nông nghiệp, thúc đẩy sự phát triển của cây trồng mới mà phần cành lá cắt tỉa của chúng sau này sẽ quay trở lại vòng thu gom."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "closed-loop municipal system",
+        "lemma": "closed-loop municipal system",
+        "pos": "phrase",
+        "viMeaning": "hệ thống khép kín cấp đô thị",
+        "explanationVi": "Cụm danh từ rất phù hợp để mở bài hoặc viết tổng quan cho các quy trình tái chế tuần hoàn không tạo chất thải dư."
+      },
+      {
+        "term": "non-organic contaminants",
+        "lemma": "non-organic contaminant",
+        "pos": "phrase",
+        "viMeaning": "tạp chất vô cơ gây nhiễm bẩn",
+        "explanationVi": "Từ vựng chuyên đề môi trường giúp gọi tên nhóm rác như nhựa và kim loại cần tách bỏ khỏi rác hữu cơ."
+      },
+      {
+        "term": "are screened out",
+        "lemma": "be screened out",
+        "pos": "phrase",
+        "viMeaning": "được sàng lọc loại bỏ",
+        "explanationVi": "Cụm động từ chính xác trong xử lý rác và chế biến vật liệu khi tách tạp chất qua lưới sàng."
+      },
+      {
+        "term": "on a weekly basis",
+        "lemma": "on a weekly basis",
+        "pos": "phrase",
+        "viMeaning": "hằng tuần, theo chu kỳ mỗi tuần",
+        "explanationVi": "Cách diễn đạt trang trọng thay cho every week khi mô tả thao tác bảo dưỡng lặp lại trong quy trình."
+      },
+      {
+        "term": "return to the collection loop",
+        "lemma": "return to the collection loop",
+        "pos": "phrase",
+        "viMeaning": "quay trở lại vòng thu gom",
+        "explanationVi": "Cụm từ chốt bài rất tự nhiên để làm rõ điểm kết nối khép kín giữa đầu ra và đầu vào của chu trình."
+      }
+    ]
+  }
+]

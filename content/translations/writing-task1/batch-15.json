@@ -1,0 +1,764 @@
+[
+  {
+    "id": "wt1-141",
+    "promptVi": "Biểu đồ đường thể hiện số lượng hành khách hàng không quốc tế hàng năm do các hãng hàng không giá rẻ và hãng hàng không truyền thống vận chuyển tại một khu vực ở châu Âu từ năm 2012 đến năm 2024, trong khi biểu đồ cột so sánh giá vé phổ thông một chiều trung bình trong cùng giai đoạn. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng hành khách hàng không quốc tế và giá vé phổ thông trung bình (2012 đến 2024)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phân tích lượng hành khách quốc tế và giá vé phổ thông trung bình của hai loại hình hãng bay tại châu Âu giai đoạn 2012 đến 2024. Nhìn chung, các hãng giá rẻ tăng trưởng nhanh hơn và vượt lên từ năm 2018 (đạt 48 triệu lượt vào năm 2024 so với 39 triệu của hãng truyền thống) bất chấp cú sụt giảm mạnh năm 2020. Về giá vé, vé của hãng truyền thống luôn cao hơn gấp đôi so với hãng giá rẻ, dù cả hai đều giảm đến năm 2018 trước khi tăng trở lại và hạ nhiệt nhẹ vào năm 2024.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks international passenger numbers carried by budget and full-service airlines in a European region from 2012 to 2024, while the bar chart compares average one-way economy fares over the same period.",
+        "vi": "Biểu đồ đường theo dõi số lượng hành khách quốc tế được các hãng hàng không giá rẻ và hãng hàng không truyền thống vận chuyển tại một khu vực ở châu Âu từ năm 2012 đến năm 2024, trong khi biểu đồ cột so sánh giá vé phổ thông một chiều trung bình trong cùng giai đoạn."
+      },
+      {
+        "en": "Overall, budget carriers expanded faster and overtook traditional airlines from 2018 onward, despite a severe downturn in 2020.",
+        "vi": "Nhìn chung, các hãng hàng không giá rẻ mở rộng nhanh hơn và vượt qua các hãng truyền thống từ năm 2018 trở đi, bất chấp đợt suy giảm nghiêm trọng vào năm 2020."
+      },
+      {
+        "en": "Meanwhile, full-service fares remained more than double budget prices throughout, with both categories declining until 2018 before rebounding afterward.",
+        "vi": "Trong khi đó, giá vé của hãng truyền thống luôn cao hơn gấp đôi so với mức giá của hãng giá rẻ trong suốt giai đoạn, với cả hai nhóm đều giảm cho đến năm 2018 trước khi tăng trở lại sau đó."
+      },
+      {
+        "en": "In 2012, full-service airlines carried 34 million passengers, nearly twice the 18 million recorded by budget operators.",
+        "vi": "Vào năm 2012, các hãng hàng không truyền thống vận chuyển 34 triệu hành khách, gần gấp đôi con số 18 triệu lượt do các hãng giá rẻ ghi nhận."
+      },
+      {
+        "en": "However, budget traffic climbed rapidly and edged ahead in 2018 at 41 million versus 40 million.",
+        "vi": "Tuy nhiên, lượng khách đi hãng giá rẻ tăng nhanh và nhích lên dẫn trước vào năm 2018 ở mức 41 triệu lượt so với 40 triệu lượt."
+      },
+      {
+        "en": "After plunging in 2020 to 14 million and 12 million respectively, budget travel surged to 48 million by 2024, whereas full-service volume recovered more modestly to 39 million.",
+        "vi": "Sau khi lao dốc vào năm 2020 xuống lần lượt còn 14 triệu và 12 triệu lượt, nhu cầu bay giá rẻ tăng vọt lên 48 triệu lượt vào năm 2024, trong khi sản lượng của các hãng truyền thống phục hồi khiêm tốn hơn lên mức 39 triệu lượt."
+      },
+      {
+        "en": "Turning to ticket prices, both airline types became cheaper between 2012 and 2018, with budget fares dropping from 145 USD to 108 USD and full-service tickets falling from 320 USD to 278 USD.",
+        "vi": "Chuyển sang giá vé, cả hai loại hình hãng bay đều rẻ hơn trong giai đoạn từ năm 2012 đến năm 2018, với giá vé giá rẻ giảm từ 145 USD xuống 108 USD và vé của hãng truyền thống hạ từ 320 USD xuống 278 USD."
+      },
+      {
+        "en": "Prices subsequently peaked in 2022 at 138 USD and 345 USD before easing slightly to 129 USD and 330 USD in 2024.",
+        "vi": "Sau đó, giá vé đạt đỉnh vào năm 2022 ở mức 138 USD và 345 USD trước khi hạ nhẹ xuống 129 USD và 330 USD vào năm 2024."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "edged ahead in 2018",
+        "lemma": "edge ahead in",
+        "pos": "phrase",
+        "viMeaning": "nhích lên dẫn trước vào năm 2018",
+        "explanationVi": "Dùng rất hay khi một đối tượng chỉ mới vượt qua đối thủ với cách biệt rất nhỏ (như 41 triệu so với 40 triệu)."
+      },
+      {
+        "term": "despite a severe downturn",
+        "lemma": "despite a severe downturn",
+        "pos": "phrase",
+        "viMeaning": "bất chấp một đợt sụt giảm nghiêm trọng",
+        "explanationVi": "Cụm danh từ giúp nêu ngoại lệ trong phần Overview mà không cần kể chi tiết số liệu ngay."
+      },
+      {
+        "term": "recovered more modestly to",
+        "lemma": "recover more modestly to",
+        "pos": "phrase",
+        "viMeaning": "phục hồi ở mức khiêm tốn hơn lên",
+        "explanationVi": "Giúp so sánh tốc độ hồi phục chậm hơn của một nhóm so với nhóm tăng vọt còn lại."
+      },
+      {
+        "term": "easing slightly to",
+        "lemma": "ease slightly to",
+        "pos": "phrase",
+        "viMeaning": "giảm nhẹ xuống mức",
+        "explanationVi": "Thay thế tự nhiên cho cụm falling slightly khi mô tả giá cả hoặc chi phí hạ nhiệt sau khi đạt đỉnh."
+      }
+    ]
+  },
+  {
+    "id": "wt1-142",
+    "promptVi": "Biểu đồ cột minh họa nguồn ngân sách thành phố cấp hàng năm cho các thư viện công cộng tại Millbrook từ năm 2015 đến năm 2025, trong khi biểu đồ đường thể hiện số lượt mượn sách in và sách điện tử trong cùng khoảng thời gian. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Ngân sách và lượng mượn sách tại thư viện công cộng Millbrook (2015 đến 2025)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh nguồn tài trợ của thành phố cho hệ thống thư viện công cộng Millbrook và số lượt mượn sách in lẫn sách điện tử từ năm 2015 đến năm 2025. Ngân sách nhìn chung tăng từ 4.2 triệu USD lên 5.2 triệu USD dù sụt nhẹ vào năm 2021. Trong khi đó, lượt mượn sách điện tử tăng liên tục từ 45 nghìn lên 290 nghìn và vượt qua sách in từ năm 2021, còn sách in giảm từ 320 nghìn xuống còn 240 nghìn lượt.",
+    "modelSentences": [
+      {
+        "en": "The bar chart shows annual municipal funding for public libraries in Millbrook from 2015 to 2025, while the line graph tracks print and digital book loans over the same decade.",
+        "vi": "Biểu đồ cột cho thấy ngân sách thành phố cấp hàng năm cho các thư viện công cộng tại Millbrook từ năm 2015 đến năm 2025, trong khi biểu đồ đường theo dõi lượt mượn sách in và sách điện tử trong cùng thập kỷ."
+      },
+      {
+        "en": "Overall, library funding increased overall despite a brief dip in 2021.",
+        "vi": "Nhìn chung, nguồn ngân sách cho thư viện tăng lên xét trên tổng thể mặc dù có một đợt giảm ngắn vào năm 2021."
+      },
+      {
+        "en": "Over the same period, digital borrowing expanded continuously and overtook print loans from 2021 onward, whereas print circulation ended lower than in 2015.",
+        "vi": "Trong cùng giai đoạn, hoạt động mượn sách điện tử mở rộng liên tục và vượt qua lượt mượn sách in từ năm 2021 trở đi, trong khi lượng lưu hành sách in khép lại ở mức thấp hơn so với năm 2015."
+      },
+      {
+        "en": "Municipal funding rose steadily from 4.2 million USD in 2015 to 4.8 million USD in 2019.",
+        "vi": "Ngân sách thành phố tăng đều đặn từ 4.2 triệu USD vào năm 2015 lên 4.8 triệu USD vào năm 2019."
+      },
+      {
+        "en": "Although the budget fell to 4.1 million USD in 2021, investment rebounded afterward, reaching a high of 5.2 million USD in 2025.",
+        "vi": "Mặc dù ngân sách giảm xuống còn 4.1 triệu USD vào năm 2021, khoản đầu tư này đã tăng trở lại sau đó và chạm mức cao nhất là 5.2 triệu USD vào năm 2025."
+      },
+      {
+        "en": "Regarding borrowing habits, print books dominated in 2015 with 320 thousand loans, compared with just 45 thousand for digital formats.",
+        "vi": "Về thói quen mượn sách, sách in chiếm ưu thế vào năm 2015 với 320 nghìn lượt mượn, so với chỉ 45 nghìn lượt đối với định dạng điện tử."
+      },
+      {
+        "en": "Print borrowing then declined to 270 thousand in 2019 and dropped sharply to 185 thousand in 2021 before recovering partially to 240 thousand in 2025.",
+        "vi": "Lượt mượn sách in sau đó giảm xuống 270 nghìn vào năm 2019 và lao dốc xuống 185 nghìn vào năm 2021 trước khi phục hồi một phần lên mức 240 nghìn vào năm 2025."
+      },
+      {
+        "en": "Conversely, digital loans climbed every two years, reaching 210 thousand in 2021 to surpass print, and continuing upward to 290 thousand by 2025.",
+        "vi": "Ngược lại, lượt mượn sách điện tử tăng lên sau mỗi hai năm, đạt 210 nghìn vào năm 2021 để vượt mặt sách in, rồi tiếp tục đi lên mức 290 nghìn vào năm 2025."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "despite a brief dip in",
+        "lemma": "despite a brief dip in",
+        "pos": "phrase",
+        "viMeaning": "mặc dù có một nhịp giảm ngắn vào",
+        "explanationVi": "Cách diễn đạt gọn gàng cho sự sụt giảm tạm thời rồi hồi phục ngay trong chuỗi số liệu tăng trưởng."
+      },
+      {
+        "term": "overtook print loans from 2021 onward",
+        "lemma": "overtake print loans from 2021 onward",
+        "pos": "phrase",
+        "viMeaning": "vượt qua lượt mượn sách in từ năm 2021 trở đi",
+        "explanationVi": "Cụm from [year] onward nhấn mạnh thời điểm đảo chiều thứ hạng và duy trì vị thế dẫn đầu đến hết giai đoạn."
+      },
+      {
+        "term": "recovering partially to",
+        "lemma": "recover partially to",
+        "pos": "phrase",
+        "viMeaning": "phục hồi một phần lên mức",
+        "explanationVi": "Dùng chính xác khi số liệu tăng trở lại sau cú rơi nhưng vẫn thấp hơn mức đỉnh ban đầu."
+      },
+      {
+        "term": "climbed every two years",
+        "lemma": "climb every two years",
+        "pos": "phrase",
+        "viMeaning": "tăng đều qua mỗi mốc hai năm",
+        "explanationVi": "Thể hiện tính liên tục theo chu kỳ trục hoành của biểu đồ mà không cần liệt kê từng năm một."
+      }
+    ]
+  },
+  {
+    "id": "wt1-143",
+    "promptVi": "Biểu đồ cột thể hiện công suất điện mặt trời lắp đặt trên toàn quốc ở hai lĩnh vực từ năm 2014 đến năm 2024, trong khi biểu đồ đường minh họa chi phí trung bình trên mỗi watt của tấm pin mặt trời trong cùng giai đoạn. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Công suất điện mặt trời quốc gia và chi phí tấm pin trung bình (2014 đến 2024)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phân tích mối tương quan giữa công suất điện mặt trời lắp đặt và giá tấm pin trung bình từ năm 2014 đến năm 2024. Khi chi phí mỗi watt giảm mạnh từ 0.78 USD xuống chỉ còn 0.16 USD, cả hai lĩnh vực đều mở rộng nhanh chóng: điện mặt trời quy mô lớn tăng từ 12 GW lên 92 GW, còn hệ thống áp mái hộ gia đình tăng gấp tám lần từ 5 GW lên 42 GW.",
+    "modelSentences": [
+      {
+        "en": "The bar chart compares installed solar power capacity across utility-scale and rooftop residential sectors from 2014 to 2024, while the line graph tracks the average cost of solar panels per watt.",
+        "vi": "Biểu đồ cột so sánh công suất điện mặt trời được lắp đặt giữa lĩnh vực quy mô lưới điện và điện áp mái hộ gia đình từ năm 2014 đến năm 2024, trong khi biểu đồ đường theo dõi chi phí trung bình của tấm pin mặt trời trên mỗi watt."
+      },
+      {
+        "en": "Overall, panel prices declined continuously over the decade, coinciding with rapid expansion in both solar categories, where utility-scale installations consistently more than doubled residential capacity.",
+        "vi": "Nhìn chung, giá tấm pin giảm liên tục trong suốt thập kỷ, diễn ra đồng thời với sự mở rộng nhanh chóng ở cả hai nhóm điện mặt trời, trong đó các hệ thống quy mô lưới điện luôn có công suất lớn hơn gấp đôi so với khu vực hộ gia đình."
+      },
+      {
+        "en": "In 2014, average solar module costs stood at 0.78 USD per watt.",
+        "vi": "Vào năm 2014, chi phí trung bình của mô-đun pin mặt trời ở mức 0.78 USD mỗi watt."
+      },
+      {
+        "en": "Prices fell steeply over the next four years, halving to 0.39 USD per watt by 2018.",
+        "vi": "Giá thành giảm dốc trong bốn năm tiếp theo, giảm một nửa xuống còn 0.39 USD mỗi watt vào năm 2018."
+      },
+      {
+        "en": "Although the pace of reduction slowed somewhat thereafter, costs continued downward to 0.24 USD in 2022 and reached a low of 0.16 USD per watt in 2024.",
+        "vi": "Mặc dù tốc độ giảm có phần chậm lại sau đó, chi phí vẫn tiếp tục đi xuống còn 0.24 USD vào năm 2022 và chạm mức thấp nhất là 0.16 USD mỗi watt vào năm 2024."
+      },
+      {
+        "en": "As panels became substantially cheaper, solar deployment accelerated.",
+        "vi": "Khi tấm pin trở nên rẻ hơn đáng kể, tốc độ triển khai điện mặt trời đã tăng nhanh."
+      },
+      {
+        "en": "Utility-scale capacity grew from 12 GW in 2014 to 29 GW in 2018 before surging to 65 GW in 2022 and 92 GW in 2024.",
+        "vi": "Công suất quy mô lưới điện tăng từ 12 GW vào năm 2014 lên 29 GW vào năm 2018 trước khi vọt lên 65 GW vào năm 2022 và 92 GW vào năm 2024."
+      },
+      {
+        "en": "Similarly, residential rooftop capacity rose from 5 GW to 13 GW between 2014 and 2018, then climbed to 42 GW by 2024, representing an eightfold increase overall.",
+        "vi": "Tương tự, công suất điện áp mái hộ gia đình tăng từ 5 GW lên 13 GW từ năm 2014 đến năm 2018, sau đó leo lên mức 42 GW vào năm 2024, tương ứng mức tăng gấp tám lần xét trên toàn giai đoạn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "coinciding with rapid expansion",
+        "lemma": "coincide with rapid expansion",
+        "pos": "phrase",
+        "viMeaning": "diễn ra đồng thời với sự mở rộng nhanh chóng",
+        "explanationVi": "Rất hữu ích trong bài Task 1 kết hợp hai biểu đồ để liên kết hai xu hướng ngược chiều mà không khẳng định quan hệ nhân quả tuyệt đối."
+      },
+      {
+        "term": "halving to 0.39 USD per watt",
+        "lemma": "halve to",
+        "pos": "phrase",
+        "viMeaning": "giảm một nửa xuống còn 0.39 USD mỗi watt",
+        "explanationVi": "Động từ halve diễn tả cực kỳ súc tích mức giảm đúng 50% (từ 0.78 xuống 0.39)."
+      },
+      {
+        "term": "the pace of reduction slowed",
+        "lemma": "the pace of reduction slow",
+        "pos": "phrase",
+        "viMeaning": "tốc độ suy giảm chậm lại",
+        "explanationVi": "Giúp phân biệt rõ giai đoạn giảm mạnh ban đầu với giai đoạn vẫn giảm tiếp nhưng độ dốc thoải hơn."
+      },
+      {
+        "term": "representing an eightfold increase",
+        "lemma": "represent an eightfold increase",
+        "pos": "phrase",
+        "viMeaning": "tương ứng mức tăng gấp tám lần",
+        "explanationVi": "Dùng cụm phân từ ở cuối câu để khái quát tỷ lệ tăng trưởng giữa điểm đầu và điểm cuối (5 GW lên 42 GW)."
+      }
+    ]
+  },
+  {
+    "id": "wt1-144",
+    "promptVi": "Biểu đồ cột thể hiện số lượng hồ sơ đăng ký bậc đại học và số thí sinh xác nhận nhập học tại năm khoa của Đại học Westfield vào năm 2024, trong khi biểu đồ tròn minh họa cơ cấu sinh viên nhập học theo diện xét tuyển trong cùng năm. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Số lượng thí sinh đăng ký và cơ cấu sinh viên nhập học tại Đại học Westfield (2024)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh số hồ sơ ứng tuyển và nhập học ở năm khoa cùng cơ cấu diện xét tuyển tại Đại học Westfield năm 2024. Khoa học Máy tính và Kinh doanh thu hút lượng hồ sơ lớn nhất (18.0 nghìn và 16.2 nghìn), nhưng Nghệ thuật và Nhân văn có tỷ lệ trúng tuyển cởi mở nhất khi nhận 3.6 nghìn trên 9.8 nghìn hồ sơ. Xét theo diện tuyển sinh, học sinh tốt nghiệp phổ thông trong nước chiếm đa số với 56%.",
+    "modelSentences": [
+      {
+        "en": "The bar chart compares total applications and accepted offers across five faculties at Westfield University in 2024, while the pie chart shows the proportion of admitted students by admission pathway.",
+        "vi": "Biểu đồ cột so sánh tổng số hồ sơ đăng ký và số lời mời nhập học được chấp nhận tại năm khoa của Đại học Westfield trong năm 2024, trong khi biểu đồ tròn thể hiện tỷ trọng sinh viên trúng tuyển theo từng diện xét tuyển."
+      },
+      {
+        "en": "Overall, Computer Science and Business drew the largest applicant pools, yet Arts and Humanities was markedly less selective.",
+        "vi": "Nhìn chung, Khoa học Máy tính và Kinh doanh thu hút lượng thí sinh đăng ký đông đảo nhất, nhưng ngành Nghệ thuật và Nhân văn lại ít khắt khe hơn rõ rệt."
+      },
+      {
+        "en": "Meanwhile, domestic school-leavers accounted for more than half of all accepted students.",
+        "vi": "Trong khi đó, học sinh tốt nghiệp phổ thông trong nước chiếm hơn một nửa tổng số sinh viên nhập học."
+      },
+      {
+        "en": "In the bar chart, Computer Science received the highest number of applications at 18.0 thousand, but only 3.0 thousand candidates accepted offers.",
+        "vi": "Ở biểu đồ cột, Khoa học Máy tính nhận được nhiều hồ sơ nhất ở mức 18.0 nghìn, nhưng chỉ có 3.0 nghìn thí sinh xác nhận nhập học."
+      },
+      {
+        "en": "Business ranked second in demand with 16.2 thousand applicants and recorded the largest intake at 4.1 thousand.",
+        "vi": "Ngành Kinh doanh đứng thứ hai về nhu cầu với 16.2 nghìn hồ sơ đăng ký và ghi nhận chỉ tiêu nhập học lớn nhất ở mức 4.1 nghìn sinh viên."
+      },
+      {
+        "en": "Engineering attracted 14.5 thousand applicants for 3.2 thousand places, while Health Sciences had the smallest intake at 2.5 thousand from 11.4 thousand applications.",
+        "vi": "Ngành Kỹ thuật thu hút 14.5 nghìn thí sinh cho 3.2 nghìn suất học, trong khi Khoa học Sức khỏe có lượng nhập học thấp nhất với 2.5 nghìn trên tổng số 11.4 nghìn hồ sơ."
+      },
+      {
+        "en": "By contrast, Arts and Humanities received the fewest applications at 9.8 thousand, yet admitted 3.6 thousand students, over a third of applicants.",
+        "vi": "Trái lại, Nghệ thuật và Nhân văn nhận được ít hồ sơ nhất ở mức 9.8 nghìn, nhưng lại tiếp nhận tới 3.6 nghìn sinh viên, tức hơn một phần ba tổng số người nộp đơn."
+      },
+      {
+        "en": "Turning to the pie chart, domestic school-leavers comprised 56% of accepted students, more than double the share of international entrants at 22%.",
+        "vi": "Chuyển sang biểu đồ tròn, học sinh tốt nghiệp phổ thông trong nước chiếm 56% số sinh viên nhập học, cao hơn gấp đôi tỷ trọng của thí sinh quốc tế ở mức 22%."
+      },
+      {
+        "en": "Transfer students represented 14%, whereas mature-age entrants formed the smallest segment at 8%.",
+        "vi": "Sinh viên chuyển tiếp chiếm 14%, trong khi nhóm thí sinh lớn tuổi tạo thành phân khúc nhỏ nhất với 8%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "drew the largest applicant pools",
+        "lemma": "draw the largest applicant pool",
+        "pos": "phrase",
+        "viMeaning": "thu hút lượng thí sinh đăng ký đông nhất",
+        "explanationVi": "Cụm từ tự nhiên trong ngữ cảnh tuyển sinh để thay cho received the most applications."
+      },
+      {
+        "term": "was markedly less selective",
+        "lemma": "be markedly less selective",
+        "pos": "phrase",
+        "viMeaning": "ít chọn lọc khắt khe hơn rõ rệt",
+        "explanationVi": "Cách nhận xét sắc bén khi tỷ lệ trúng tuyển trên tổng số hồ sơ của một khoa cao hơn hẳn các khoa khác."
+      },
+      {
+        "term": "recorded the largest intake at",
+        "lemma": "record the largest intake at",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận lượng nhập học lớn nhất ở mức",
+        "explanationVi": "Từ intake rất chuẩn xác khi nói về số lượng sinh viên thực tế được tiếp nhận vào học."
+      },
+      {
+        "term": "comprised 56% of accepted students",
+        "lemma": "comprise 56% of",
+        "pos": "phrase",
+        "viMeaning": "chiếm 56% tổng số sinh viên nhập học",
+        "explanationVi": "Động từ comprise giúp đa dạng hóa cách diễn đạt tỷ trọng bên cạnh account for và represent."
+      }
+    ]
+  },
+  {
+    "id": "wt1-145",
+    "promptVi": "Biểu đồ đường minh họa số lượt sử dụng xe đạp công cộng trung bình hàng ngày vào các ngày trong tuần và cuối tuần qua sáu tháng được chọn tại Utrecht, trong khi biểu đồ cột thể hiện lượng mưa trung bình hàng tháng của thành phố này. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Số lượt đi xe đạp công cộng và lượng mưa hàng tháng tại Utrecht",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu đối chiếu số lượt thuê xe đạp công cộng vào ngày thường và cuối tuần với lượng mưa trung bình tháng tại Utrecht. Lượt đi xe vào ngày trong tuần luôn cao hơn cuối tuần (đạt đỉnh 66 nghìn lượt vào tháng Sáu so với đỉnh 48 nghìn lượt của cuối tuần vào tháng Tám), và hoạt động đạp xe sụt xuống mức đáy vào tháng Mười Hai khi lượng mưa tăng cao nhất tới 94 mm.",
+    "modelSentences": [
+      {
+        "en": "The line graph compares average daily bike-share trips on weekdays and weekends across six months in Utrecht, while the bar chart displays average monthly rainfall.",
+        "vi": "Biểu đồ đường so sánh số lượt đi xe đạp công cộng trung bình mỗi ngày vào các ngày trong tuần và cuối tuần qua sáu tháng tại Utrecht, trong khi biểu đồ cột hiển thị lượng mưa trung bình hàng tháng."
+      },
+      {
+        "en": "Overall, weekday usage consistently exceeds weekend ridership throughout the year, and cycling activity peaks during the warmer, drier months from June to August before falling to its lowest point in rainy December.",
+        "vi": "Nhìn chung, mức độ sử dụng vào các ngày trong tuần luôn vượt trội so với cuối tuần trong suốt cả năm, và hoạt động đạp xe đạt đỉnh vào những tháng ấm áp, khô ráo hơn từ tháng Sáu đến tháng Tám trước khi rơi xuống điểm thấp nhất vào tháng Mười Hai mưa nhiều."
+      },
+      {
+        "en": "On weekdays, daily ridership rises from 38 thousand in February to 52 thousand in April and peaks at 66 thousand in June.",
+        "vi": "Vào các ngày trong tuần, lượng người đi xe mỗi ngày tăng từ 38 nghìn lượt trong tháng Hai lên 52 nghìn lượt vào tháng Tư và đạt đỉnh 66 nghìn lượt vào tháng Sáu."
+      },
+      {
+        "en": "Demand remains strong in August at 61 thousand trips per day before sliding to 54 thousand in October and reaching a trough of 35 thousand in December.",
+        "vi": "Nhu cầu vẫn duy trì ở mức cao vào tháng Tám với 61 nghìn lượt mỗi ngày trước khi trượt xuống 54 nghìn vào tháng Mười và chạm đáy 35 nghìn lượt vào tháng Mười Hai."
+      },
+      {
+        "en": "Weekend trips follow a steeper seasonal curve, climbing from 14 thousand in February to a peak of 48 thousand in August, then dropping sharply to just 12 thousand in December.",
+        "vi": "Các chuyến đi vào cuối tuần biến động theo đường cong mùa vụ dốc hơn, leo từ 14 nghìn lượt trong tháng Hai lên đỉnh 48 nghìn lượt vào tháng Tám, rồi giảm mạnh xuống chỉ còn 12 nghìn lượt vào tháng Mười Hai."
+      },
+      {
+        "en": "Rainfall patterns help explain this cycle: precipitation is lowest in April at 42 mm and remains moderate in June and August at 48 mm and 52 mm.",
+        "vi": "Quy luật lượng mưa giúp lý giải chu kỳ này: lượng mưa thấp nhất vào tháng Tư ở mức 42 mm và vẫn giữ mức vừa phải trong tháng Sáu và tháng Tám lần lượt là 48 mm và 52 mm."
+      },
+      {
+        "en": "By contrast, heavier autumn and winter rain of 86 mm in October and 94 mm in December coincides with the steepest decline in leisure cycling.",
+        "vi": "Ngược lại, những cơn mưa dày hạt hơn vào mùa thu và mùa đông với 86 mm trong tháng Mười và 94 mm vào tháng Mười Hai trùng khớp với đà sụt giảm mạnh nhất của hoạt động đạp xe giải trí."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "consistently exceeds weekend ridership",
+        "lemma": "consistently exceed weekend ridership",
+        "pos": "phrase",
+        "viMeaning": "luôn vượt cao hơn lượng khách đi vào cuối tuần",
+        "explanationVi": "Dùng trạng từ consistently cùng động từ exceed để khẳng định một đường luôn nằm trên đường còn lại tại mọi mốc."
+      },
+      {
+        "term": "follow a steeper seasonal curve",
+        "lemma": "follow a steeper seasonal curve",
+        "pos": "phrase",
+        "viMeaning": "đi theo đường cong biến động theo mùa dốc hơn",
+        "explanationVi": "Cách mô tả hình ảnh trực quan cho dữ liệu có biên độ tăng giảm mạnh theo thời tiết hoặc mùa trong năm."
+      },
+      {
+        "term": "reaching a trough of",
+        "lemma": "reach a trough of",
+        "pos": "phrase",
+        "viMeaning": "chạm đáy ở mức",
+        "explanationVi": "Cụm từ học thuật đối lập trực tiếp với peak at, phù hợp cho điểm thấp nhất của chu kỳ."
+      },
+      {
+        "term": "coincides with the steepest decline",
+        "lemma": "coincide with the steepest decline",
+        "pos": "phrase",
+        "viMeaning": "trùng khớp với đà giảm mạnh nhất",
+        "explanationVi": "Giúp kết nối số liệu thời tiết từ biểu đồ cột với biến động hành vi ở biểu đồ đường một cách khách quan."
+      }
+    ]
+  },
+  {
+    "id": "wt1-146",
+    "promptVi": "Biểu đồ đường theo dõi lượng tiêu thụ thịt bình quân đầu người hàng năm tại ba quốc gia từ năm 2000 đến năm 2020, trong khi bảng số liệu so sánh chi tiêu y tế bình quân đầu người và tỷ trọng ngân sách y tế phân bổ cho điều trị tim mạch vào năm 2000 và năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng tiêu thụ thịt và các chỉ số chi tiêu y tế (2000 đến 2020)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh lượng tiêu thụ thịt bình quân đầu người và chi tiêu y tế tại ba quốc gia A, B, C từ năm 2000 đến năm 2020. Quốc gia A luôn tiêu thụ thịt nhiều nhất (95 kg vào năm 2020) và chi y tế cao nhất (4,120 USD), còn Quốc gia C tăng mạnh lượng thịt từ 42 kg lên 74 kg để vượt Quốc gia B, nơi có mức ăn thịt giảm đều từ 76 kg xuống 59 kg và là nước duy nhất giảm tỷ trọng ngân sách cho tim mạch.",
+    "modelSentences": [
+      {
+        "en": "The line graph illustrates annual per capita meat consumption in three countries from 2000 to 2020, while the table compares healthcare spending and cardiovascular care budget shares in 2000 and 2020.",
+        "vi": "Biểu đồ đường minh họa lượng tiêu thụ thịt bình quân đầu người hàng năm tại ba quốc gia từ năm 2000 đến năm 2020, trong khi bảng số liệu so sánh chi tiêu y tế và tỷ trọng ngân sách dành cho điều trị tim mạch vào năm 2000 và năm 2020."
+      },
+      {
+        "en": "Overall, Country A remained the largest meat consumer, whereas Country C expanded rapidly to overtake Country B, whose intake fell steadily.",
+        "vi": "Nhìn chung, Quốc gia A vẫn là nước tiêu thụ thịt lớn nhất, trong khi Quốc gia C tăng nhanh để vượt qua Quốc gia B, nơi có lượng tiêu thụ giảm đều đặn."
+      },
+      {
+        "en": "Meanwhile, health spending rose everywhere, yet only Country B reduced its cardiovascular budget share.",
+        "vi": "Trong khi đó, chi tiêu y tế tăng lên ở mọi quốc gia, nhưng chỉ có Quốc gia B cắt giảm tỷ trọng ngân sách cho bệnh tim mạch."
+      },
+      {
+        "en": "Between 2000 and 2010, meat consumption in Country A edged up from 98 kg to 104 kg per person before easing to 95 kg in 2020.",
+        "vi": "Trong giai đoạn từ năm 2000 đến năm 2010, lượng tiêu thụ thịt tại Quốc gia A nhích tăng từ 98 kg lên 104 kg mỗi người trước khi hạ xuống mức 95 kg vào năm 2020."
+      },
+      {
+        "en": "Conversely, Country B declined continuously from 76 kg to 59 kg, while Country C climbed from 42 kg to 74 kg, surpassing Country B by 2015.",
+        "vi": "Ngược lại, Quốc gia B giảm liên tục từ 76 kg xuống 59 kg, còn Quốc gia C tăng từ 42 kg lên 74 kg, qua đó vượt mặt Quốc gia B vào năm 2015."
+      },
+      {
+        "en": "In the table, Country A recorded the highest health expenditure, rising from 2,450 USD to 4,120 USD, as its cardiovascular share grew from 19% to 23%.",
+        "vi": "Trong bảng số liệu, Quốc gia A ghi nhận mức chi tiêu y tế cao nhất khi tăng từ 2,450 USD lên 4,120 USD, đồng thời tỷ trọng điều trị tim mạch cũng tăng từ 19% lên 23%."
+      },
+      {
+        "en": "Country B increased spending from 2,180 USD to 3,650 USD while trimming cardiovascular care from 17% to 14%.",
+        "vi": "Quốc gia B nâng mức chi tiêu từ 2,180 USD lên 3,650 USD trong khi thu hẹp tỷ trọng chăm sóc tim mạch từ 17% xuống 14%."
+      },
+      {
+        "en": "Finally, Country C nearly tripled spending from 480 USD to 1,340 USD alongside a rise from 11% to 16%.",
+        "vi": "Cuối cùng, Quốc gia C tăng chi tiêu gần gấp ba lần từ 480 USD lên 1,340 USD cùng với mức tăng tỷ trọng từ 11% lên 16%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "whose intake fell steadily",
+        "lemma": "whose intake fall steadily",
+        "pos": "phrase",
+        "viMeaning": "nơi có lượng tiêu thụ giảm đều đặn",
+        "explanationVi": "Dùng mệnh đề quan hệ sở hữu whose để nối gọn đặc điểm của một quốc gia mà không phải tách thành câu mới."
+      },
+      {
+        "term": "easing to 95 kg in 2020",
+        "lemma": "ease to",
+        "pos": "phrase",
+        "viMeaning": "hạ xuống mức 95 kg vào năm 2020",
+        "explanationVi": "Giúp tránh lặp lại các động từ giảm quen thuộc khi diễn tả mức điều chỉnh nhẹ sau khi đạt đỉnh."
+      },
+      {
+        "term": "recorded the highest health expenditure",
+        "lemma": "record the highest health expenditure",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức chi tiêu y tế cao nhất",
+        "explanationVi": "Cụm từ trang trọng và chuẩn học thuật để thay cho spent the most money on health."
+      },
+      {
+        "term": "nearly tripled health spending",
+        "lemma": "nearly triple",
+        "pos": "phrase",
+        "viMeaning": "tăng chi tiêu y tế gần gấp ba lần",
+        "explanationVi": "Động từ triple kết hợp với trạng từ ước lượng nearly giúp phản ánh chính xác tỷ lệ tăng từ 480 lên 1,340."
+      }
+    ]
+  },
+  {
+    "id": "wt1-147",
+    "promptVi": "Biểu đồ cột thể hiện sản lượng thu hoạch cà phê hàng năm theo giống hạt tại tỉnh Highland từ năm 2018 đến năm 2024, trong khi biểu đồ tròn minh họa tỷ trọng xuất khẩu cà phê theo khu vực điểm đến vào năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Sản lượng thu hoạch cà phê và thị trường xuất khẩu của tỉnh Highland",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu trình bày sản lượng thu hoạch cà phê Robusta và Arabica tại tỉnh Highland giai đoạn 2018 đến 2024 cùng cơ cấu thị trường xuất khẩu năm 2024. Robusta luôn chiếm phần lớn sản lượng và đạt đỉnh 485 nghìn tấn năm 2024, còn Arabica tăng liên tục hơn 50% từ 120 nghìn lên 190 nghìn tấn. Liên minh châu Âu (38%) và Bắc Mỹ (27%) tiếp nhận gần hai phần ba tổng lượng xuất khẩu năm 2024.",
+    "modelSentences": [
+      {
+        "en": "The bar chart compares annual coffee harvests for Robusta and Arabica beans in Highland Province from 2018 to 2024, while the pie chart shows the distribution of coffee exports by destination in 2024.",
+        "vi": "Biểu đồ cột so sánh sản lượng thu hoạch cà phê hàng năm đối với hai giống hạt Robusta và Arabica tại tỉnh Highland từ năm 2018 đến năm 2024, trong khi biểu đồ tròn thể hiện sự phân bổ lượng cà phê xuất khẩu theo thị trường điểm đến vào năm 2024."
+      },
+      {
+        "en": "Overall, Robusta accounted for the bulk of output throughout the period, whereas Arabica grew at a faster relative pace without interruption.",
+        "vi": "Nhìn chung, cà phê Robusta chiếm phần lớn sản lượng trong suốt giai đoạn, trong khi Arabica tăng trưởng với tốc độ tương đối nhanh hơn và không bị gián đoạn."
+      },
+      {
+        "en": "In 2024, the European Union and North America together absorbed nearly two-thirds of all shipments.",
+        "vi": "Vào năm 2024, Liên minh châu Âu và Bắc Mỹ cộng lại đã tiếp nhận gần hai phần ba tổng lượng hàng xuất khẩu."
+      },
+      {
+        "en": "Robusta production started at 410 thousand tonnes in 2018 and climbed to 445 thousand tonnes in 2020.",
+        "vi": "Sản lượng Robusta khởi điểm ở mức 410 nghìn tấn vào năm 2018 và tăng lên 445 nghìn tấn vào năm 2020."
+      },
+      {
+        "en": "After dipping slightly to 430 thousand tonnes in 2022, output rebounded to a peak of 485 thousand tonnes in 2024.",
+        "vi": "Sau khi giảm nhẹ xuống 430 nghìn tấn vào năm 2022, sản lượng đã phục hồi lên mức đỉnh 485 nghìn tấn vào năm 2024."
+      },
+      {
+        "en": "By contrast, Arabica output rose steadily across every interval, moving from 120 thousand tonnes in 2018 to 155 thousand in 2022 before reaching 190 thousand tonnes in 2024, an overall increase of more than half.",
+        "vi": "Trái lại, sản lượng Arabica tăng đều qua mọi mốc thời gian, dịch chuyển từ 120 nghìn tấn năm 2018 lên 155 nghìn tấn năm 2022 trước khi đạt 190 nghìn tấn vào năm 2024, ghi nhận mức tăng chung hơn một nửa."
+      },
+      {
+        "en": "Regarding 2024 exports, the European Union was the leading market at 38%, followed by North America at 27%.",
+        "vi": "Xét về xuất khẩu năm 2024, Liên minh châu Âu là thị trường dẫn đầu với 38%, theo sau là Bắc Mỹ ở mức 27%."
+      },
+      {
+        "en": "East Asia received 21% of total shipments, while the Middle East and other destinations accounted for the remaining 14%.",
+        "vi": "Đông Á tiếp nhận 21% tổng lượng hàng xuất đi, trong khi Trung Đông và các điểm đến khác chiếm 14% còn lại."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "accounted for the bulk of output",
+        "lemma": "account for the bulk of output",
+        "pos": "phrase",
+        "viMeaning": "chiếm phần lớn sản lượng",
+        "explanationVi": "Cụm từ đắt giá để khái quát đối tượng áp đảo trong phần Overview mà chưa cần nêu con số cụ thể."
+      },
+      {
+        "term": "grew at a faster relative pace",
+        "lemma": "grow at a faster relative pace",
+        "pos": "phrase",
+        "viMeaning": "tăng trưởng với tốc độ tương đối nhanh hơn",
+        "explanationVi": "Dùng khi một nhóm có số tuyệt đối nhỏ hơn nhưng tỷ lệ phần trăm tăng trưởng lại cao hơn nhóm lớn."
+      },
+      {
+        "term": "absorbed nearly two-thirds of all shipments",
+        "lemma": "absorb nearly two-thirds of",
+        "pos": "phrase",
+        "viMeaning": "tiếp nhận gần hai phần ba tổng lượng hàng xuất khẩu",
+        "explanationVi": "Động từ absorb kết hợp gộp hai tỷ lệ (38% + 27% = 65%) thành phân số ước lượng rất tự nhiên trong IELTS."
+      },
+      {
+        "term": "accounted for the remaining 14%",
+        "lemma": "account for the remaining",
+        "pos": "phrase",
+        "viMeaning": "chiếm 14% còn lại",
+        "explanationVi": "Cách khép lại mô tả biểu đồ tròn mạch lạc, đảm bảo tổng các phần khớp 100%."
+      }
+    ]
+  },
+  {
+    "id": "wt1-148",
+    "promptVi": "Biểu đồ cột so sánh lượng khán giả đến rạp chiếu phim hàng năm theo bốn nhóm tuổi vào năm 2018 và năm 2024, trong khi các biểu đồ tròn thể hiện cơ cấu tổng doanh thu rạp chiếu phim theo từng nguồn trong hai năm đó. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng khán giả đến rạp theo nhóm tuổi và cơ cấu doanh thu (2018 và 2024)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu so sánh số lượt xem phim tại rạp theo bốn nhóm tuổi và cơ cấu nguồn doanh thu giữa năm 2018 và năm 2024. Nhóm từ 55 tuổi trở lên là phân khúc duy nhất tăng trưởng (từ 11 triệu lên 15 triệu lượt), trong khi nhóm 18 đến 34 tuổi vẫn dẫn đầu dù giảm từ 42 triệu xuống 35 triệu lượt. Về doanh thu, tỷ trọng vé 2D tiêu chuẩn giảm mạnh từ 64% xuống 46% khi vé cao cấp, đồ ăn thức uống và quảng cáo đều tăng thị phần.",
+    "modelSentences": [
+      {
+        "en": "The bar chart compares annual cinema visits across four age groups in 2018 and 2024, while the pie charts illustrate how total cinema revenue was split across four sources in those two years.",
+        "vi": "Biểu đồ cột so sánh số lượt đến rạp chiếu phim hàng năm ở bốn nhóm tuổi vào năm 2018 và năm 2024, trong khi các biểu đồ tròn minh họa cách tổng doanh thu rạp phim được phân chia theo bốn nguồn trong hai năm đó."
+      },
+      {
+        "en": "Overall, younger and middle-aged audiences visited cinemas less often in 2024, leaving viewers aged 55 and over as the only growing segment, while the 18 to 34 group remained dominant.",
+        "vi": "Nhìn chung, khán giả trẻ và trung niên đến rạp ít thường xuyên hơn vào năm 2024, khiến người xem từ 55 tuổi trở lên trở thành phân khúc tăng trưởng duy nhất, trong khi nhóm 18 đến 34 tuổi vẫn giữ vị trí áp đảo."
+      },
+      {
+        "en": "Meanwhile, cinemas became noticeably less reliant on standard 2D tickets as premium formats and concessions gained share.",
+        "vi": "Trong khi đó, các rạp chiếu phim giảm phụ thuộc rõ rệt vào vé 2D tiêu chuẩn khi các định dạng cao cấp và quầy đồ ăn thức uống gia tăng tỷ trọng."
+      },
+      {
+        "en": "In 2018, people aged 18 to 34 recorded 42 million visits, ahead of the 35 to 54 bracket at 24 million and under-18s at 18 million.",
+        "vi": "Vào năm 2018, nhóm từ 18 đến 34 tuổi ghi nhận 42 triệu lượt xem, đứng trước nhóm 35 đến 54 tuổi ở mức 24 triệu lượt và nhóm dưới 18 tuổi với 18 triệu lượt."
+      },
+      {
+        "en": "By 2024, these three groups declined to 35 million, 22 million, and 14 million visits respectively.",
+        "vi": "Đến năm 2024, ba nhóm này giảm xuống lần lượt còn 35 triệu, 22 triệu và 14 triệu lượt."
+      },
+      {
+        "en": "Conversely, visits by audiences aged 55 and over rose from 11 million to 15 million, overtaking under-18s.",
+        "vi": "Ngược lại, lượt đến rạp của khán giả từ 55 tuổi trở lên tăng từ 11 triệu lên 15 triệu lượt, qua đó vượt qua nhóm dưới 18 tuổi."
+      },
+      {
+        "en": "In the pie charts, standard 2D tickets dropped from 64% of revenue in 2018 to 46% in 2024.",
+        "vi": "Ở các biểu đồ tròn, vé 2D tiêu chuẩn giảm từ 64% tổng doanh thu năm 2018 xuống còn 46% vào năm 2024."
+      },
+      {
+        "en": "Over the same period, premium and IMAX ticket sales doubled from 12% to 24%, food and beverages climbed from 18% to 23%, and advertising edged up from 6% to 7%.",
+        "vi": "Trong cùng khoảng thời gian, doanh số vé cao cấp và IMAX tăng gấp đôi từ 12% lên 24%, đồ ăn và thức uống tăng từ 18% lên 23%, còn quảng cáo nhích nhẹ từ 6% lên 7%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "as the only growing segment",
+        "lemma": "as the only growing segment",
+        "pos": "phrase",
+        "viMeaning": "là phân khúc duy nhất tăng trưởng",
+        "explanationVi": "Cụm từ giúp làm nổi bật ngay một nhóm đi ngược xu hướng giảm chung của toàn biểu đồ."
+      },
+      {
+        "term": "became noticeably less reliant on",
+        "lemma": "become noticeably less reliant on",
+        "pos": "phrase",
+        "viMeaning": "trở nên ít phụ thuộc vào ... hơn rõ rệt",
+        "explanationVi": "Diễn đạt ý nghĩa thực chất đằng sau việc một nguồn thu chính bị sụt giảm tỷ trọng."
+      },
+      {
+        "term": "ahead of the 35 to 54 bracket",
+        "lemma": "ahead of the ... bracket",
+        "pos": "phrase",
+        "viMeaning": "xếp trên nhóm tuổi 35 đến 54",
+        "explanationVi": "Danh từ bracket rất tự nhiên để thay cho age group khi mô tả các khung tuổi."
+      },
+      {
+        "term": "gained share",
+        "lemma": "gain share",
+        "pos": "phrase",
+        "viMeaning": "gia tăng thị phần / tỷ trọng",
+        "explanationVi": "Cụm động từ ngắn gọn, chuẩn xác khi nhiều thành phần cùng mở rộng tỷ trọng trong biểu đồ tròn."
+      }
+    ]
+  },
+  {
+    "id": "wt1-149",
+    "promptVi": "Biểu đồ đường theo dõi doanh số bán lẻ trực tuyến hàng năm ở ba ngành hàng từ năm 2018 đến năm 2024, trong khi bảng số liệu thể hiện tỷ lệ phần trăm giao dịch trực tuyến theo phương thức thanh toán vào các năm 2018, 2021 và 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Doanh số thương mại điện tử theo ngành hàng và tỷ trọng phương thức thanh toán (2018 đến 2024)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phân tích tăng trưởng doanh số bán lẻ trực tuyến ở ba nhóm hàng và sự thay đổi phương thức thanh toán giai đoạn 2018 đến 2024. Cả ba ngành hàng đều tăng mạnh, trong đó điện tử gia dụng giữ quy mô lớn nhất (72 tỷ USD năm 2024) còn hàng tạp hóa tăng nhanh nhất gấp năm lần lên 45 tỷ USD. Về thanh toán, ví điện tử là phương thức duy nhất tăng tỷ trọng (từ 18% lên 47%) và thay thế thẻ ngân hàng làm lựa chọn hàng đầu.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks annual online retail sales across three product sectors from 2018 to 2024, while the table presents the share of e-commerce transactions by payment method in 2018, 2021, and 2024.",
+        "vi": "Biểu đồ đường theo dõi doanh số bán lẻ trực tuyến hàng năm của ba nhóm sản phẩm từ năm 2018 đến năm 2024, trong khi bảng số liệu trình bày tỷ trọng giao dịch thương mại điện tử theo phương thức thanh toán vào các năm 2018, 2021 và 2024."
+      },
+      {
+        "en": "Overall, online sales expanded strongly in every sector, with electronics remaining the largest category and groceries recording the fastest relative growth.",
+        "vi": "Nhìn chung, doanh số trực tuyến mở rộng mạnh mẽ ở mọi lĩnh vực, với đồ điện tử vẫn là nhóm hàng lớn nhất còn hàng tạp hóa ghi nhận mức tăng trưởng tương đối nhanh nhất."
+      },
+      {
+        "en": "Over the same period, digital wallets surged to replace payment cards as the primary checkout option.",
+        "vi": "Trong cùng giai đoạn, ví điện tử tăng vọt để thay thế thẻ thanh toán trở thành lựa chọn thanh toán chủ đạo."
+      },
+      {
+        "en": "In 2018, electronics and appliances generated 28 billion USD in sales, ahead of fashion and beauty at 22 billion USD and groceries at just 9 billion USD.",
+        "vi": "Vào năm 2018, nhóm điện tử và thiết bị gia dụng tạo ra 28 tỷ USD doanh thu, xếp trên thời trang và làm đẹp ở mức 22 tỷ USD và hàng tạp hóa chỉ ở mức 9 tỷ USD."
+      },
+      {
+        "en": "Following a sharp jump in 2020, all three categories continued rising steadily to reach 72 billion USD, 64 billion USD, and 45 billion USD respectively in 2024, representing a fivefold expansion for groceries.",
+        "vi": "Sau cú nhảy vọt vào năm 2020, cả ba ngành hàng tiếp tục tăng đều để đạt lần lượt 72 tỷ USD, 64 tỷ USD và 45 tỷ USD vào năm 2024, tương ứng mức mở rộng gấp năm lần đối với hàng tạp hóa."
+      },
+      {
+        "en": "In the table, digital wallets were the sole payment method to gain share, climbing from 18% in 2018 to 34% in 2021 and 47% in 2024.",
+        "vi": "Trong bảng số liệu, ví điện tử là phương thức thanh toán duy nhất tăng tỷ trọng, leo từ 18% năm 2018 lên 34% năm 2021 và 47% vào năm 2024."
+      },
+      {
+        "en": "Conversely, credit and debit cards fell from 54% to 38%, while bank transfers declined from 16% to 10% and cash on delivery shrank from 12% to 5%.",
+        "vi": "Ngược lại, thẻ tín dụng và thẻ ghi nợ giảm từ 54% xuống 38%, trong khi chuyển khoản ngân hàng giảm từ 16% xuống 10% và thanh toán tiền mặt khi nhận hàng thu hẹp từ 12% xuống 5%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "recording the fastest relative growth",
+        "lemma": "record the fastest relative growth",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận tốc độ tăng trưởng tương đối nhanh nhất",
+        "explanationVi": "Giúp tách bạch rõ đối tượng có giá trị cao nhất với đối tượng có tốc độ tăng tính theo tỷ lệ lớn nhất."
+      },
+      {
+        "term": "the primary checkout option",
+        "lemma": "the primary checkout option",
+        "pos": "phrase",
+        "viMeaning": "lựa chọn thanh toán hàng đầu",
+        "explanationVi": "Từ vựng sát ngữ cảnh thương mại điện tử, tự nhiên hơn cách nói the most used way to pay."
+      },
+      {
+        "term": "representing a fivefold expansion",
+        "lemma": "represent a fivefold expansion",
+        "pos": "phrase",
+        "viMeaning": "tương ứng mức mở rộng gấp năm lần",
+        "explanationVi": "Cấu trúc mệnh đề rút gọn nêu bật phép tính tỷ lệ (từ 9 tỷ lên 45 tỷ USD) ngay sau khi liệt kê số liệu."
+      },
+      {
+        "term": "were the sole payment method to gain share",
+        "lemma": "be the sole ... to gain share",
+        "pos": "phrase",
+        "viMeaning": "là phương thức thanh toán duy nhất tăng tỷ trọng",
+        "explanationVi": "Tính từ sole mang lại sắc thái trang trọng thay cho only trong các nhận xét mang tính loại trừ."
+      }
+    ]
+  },
+  {
+    "id": "wt1-150",
+    "promptVi": "Biểu đồ đường thể hiện lượng khách du lịch quốc tế đến Bồ Đào Nha từ ba khu vực trong giai đoạn 2016 đến 2024 cùng dự báo đến năm 2028, trong khi bảng số liệu so sánh thời gian lưu trú trung bình và mức chi tiêu hàng ngày của mỗi du khách vào năm 2018 và năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng khách du lịch đến Bồ Đào Nha (2016 đến 2028) và chỉ số lưu trú của du khách (2018 và 2024)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phân tích lượng khách quốc tế đến Bồ Đào Nha từ năm 2016 đến 2028 kèm thời gian lưu trú và chi tiêu mỗi ngày trong năm 2018 và 2024. Châu Âu vẫn là thị trường lớn nhất (dự báo đạt 13.0 triệu lượt năm 2028) và cả ba khu vực đều hướng tới mức kỷ lục mới sau cú sụt giảm năm 2020. Ngược lại, du khách đường dài từ Bắc Mỹ và châu Á - Thái Bình Dương lưu trú lâu hơn (6.2 đến 7.1 đêm) và chi tiêu mỗi ngày cao hơn nhiều so với khách châu Âu.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks international tourist arrivals to Portugal from three regions between 2016 and 2024 with forecasts to 2028, while the table compares average stay length and daily spending in 2018 and 2024.",
+        "vi": "Biểu đồ đường theo dõi lượng khách du lịch quốc tế đến Bồ Đào Nha từ ba khu vực trong giai đoạn 2016 đến 2024 kèm dự báo đến năm 2028, trong khi bảng số liệu so sánh thời gian lưu trú trung bình và mức chi tiêu hàng ngày vào năm 2018 và năm 2024."
+      },
+      {
+        "en": "Overall, Europe remained the dominant market and all three regions are projected to reach new highs by 2028 after the 2020 slump.",
+        "vi": "Nhìn chung, châu Âu vẫn là thị trường chủ lực và cả ba khu vực đều được dự báo sẽ đạt những mức cao mới vào năm 2028 sau cú sụt giảm năm 2020."
+      },
+      {
+        "en": "Conversely, long-haul tourists stayed longer and spent more daily than Europeans.",
+        "vi": "Ngược lại, khách du lịch đường dài lưu trú lâu hơn và chi tiêu mỗi ngày nhiều hơn so với du khách châu Âu."
+      },
+      {
+        "en": "European arrivals rose from 8.4 million in 2016 to 9.8 million in 2018, fell to 3.2 million in 2020, and rebounded to 11.2 million in 2024, with projections reaching 13.0 million in 2028.",
+        "vi": "Lượng khách châu Âu tăng từ 8.4 triệu lượt năm 2016 lên 9.8 triệu vào năm 2018, giảm xuống 3.2 triệu vào năm 2020 rồi phục hồi lên 11.2 triệu vào năm 2024, với mức dự báo đạt 13.0 triệu lượt vào năm 2028."
+      },
+      {
+        "en": "North American numbers more than doubled from 1.6 million to 3.4 million by 2024 and are forecast to hit 4.8 million in 2028, while Asia-Pacific arrivals are expected to grow from 1.7 million in 2024 to 2.9 million in 2028.",
+        "vi": "Số lượng khách Bắc Mỹ tăng hơn gấp đôi từ 1.6 triệu lên 3.4 triệu lượt vào năm 2024 và được dự báo chạm mức 4.8 triệu vào năm 2028, trong khi lượng khách châu Á - Thái Bình Dương dự kiến tăng từ 1.7 triệu năm 2024 lên 2.9 triệu vào năm 2028."
+      },
+      {
+        "en": "In the table, European stays shortened from 4.2 to 3.8 nights, though daily spend grew from 115 EUR to 138 EUR.",
+        "vi": "Trong bảng số liệu, số đêm lưu trú của khách châu Âu rút ngắn từ 4.2 xuống 3.8 đêm, mặc dù mức chi tiêu hàng ngày tăng từ 115 EUR lên 138 EUR."
+      },
+      {
+        "en": "Meanwhile, North American stays lengthened from 6.4 to 7.1 nights with 210 EUR daily spending in 2024, and Asia-Pacific visitors led spending at 225 EUR across 6.2 nights.",
+        "vi": "Trong khi đó, thời gian lưu trú của khách Bắc Mỹ kéo dài từ 6.4 lên 7.1 đêm với mức chi tiêu 210 EUR mỗi ngày vào năm 2024, còn du khách châu Á - Thái Bình Dương dẫn đầu về chi tiêu ở mức 225 EUR trong thời gian 6.2 đêm."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "are projected to reach new highs",
+        "lemma": "be projected to reach new highs",
+        "pos": "phrase",
+        "viMeaning": "được dự báo sẽ chạm các mức cao mới",
+        "explanationVi": "Cấu trúc bị động chuẩn mực để miêu tả số liệu tương lai mà không khẳng định chắc chắn như dữ kiện đã xảy ra."
+      },
+      {
+        "term": "are forecast to climb to",
+        "lemma": "be forecast to climb to",
+        "pos": "phrase",
+        "viMeaning": "được dự báo sẽ tăng lên mức",
+        "explanationVi": "Thay thế linh hoạt cho are projected to hoặc are expected to khi viết các đoạn có số liệu dự báo."
+      },
+      {
+        "term": "shortened slightly from 4.2 to 3.8 nights",
+        "lemma": "shorten slightly from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "rút ngắn nhẹ từ 4.2 xuống 3.8 đêm",
+        "explanationVi": "Động từ shorten (đối lập với lengthen) rất chính xác khi nói về sự thay đổi độ dài thời gian."
+      },
+      {
+        "term": "led daily expenditure at",
+        "lemma": "lead daily expenditure at",
+        "pos": "phrase",
+        "viMeaning": "dẫn đầu về mức chi tiêu hàng ngày ở mức",
+        "explanationVi": "Giúp nêu vị trí số một về chi tiêu một cách súc tích, tránh lặp lại cụm spent the most."
+      }
+    ]
+  }
+]

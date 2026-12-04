@@ -18,6 +18,8 @@
     "test:integration": "vitest run tests/integration",
     "test:e2e": "playwright test",
     "validate:content": "tsx --no-warnings=ExperimentalWarning scripts/validate-content.ts",
+    "build:translations-index": "tsx --no-warnings=ExperimentalWarning scripts/build-glossary-and-index.ts",
+    "validate:translations": "tsx --no-warnings=ExperimentalWarning scripts/validate-translations.ts",
     "build:visuals": "tsx --no-warnings=ExperimentalWarning scripts/build-visual-manifest.ts",
     "coverage:content": "tsx --no-warnings=ExperimentalWarning scripts/generate-reports.ts",
     "db:migrate": "tsx --no-warnings=ExperimentalWarning scripts/migrate-db.ts",

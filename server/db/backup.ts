@@ -22,6 +22,7 @@ export const BACKUP_TABLES = [
   "smart_review_items",
   "sentence_lab_attempts",
   "vocab_memory_dimensions",
+  "meta",
 ] as const;
 
 export async function exportUserBackup(db: DbAdapter): Promise<BackupBundle> {
@@ -47,8 +48,10 @@ export async function importUserBackup(
   let restoredRows = 0;
 
   for (const table of BACKUP_TABLES) {
-    statements.push({ sql: `DELETE FROM ${table}` });
-    const rows = bundle.tables[table];
+    if (table !== "meta") {
+      statements.push({ sql: `DELETE FROM ${table}` });
+    }
+    const rows = bundle.tables[table] ?? [];
     for (const row of rows) {
       const cols = Object.keys(row);
       if (cols.length === 0) continue;
@@ -58,7 +61,8 @@ export async function importUserBackup(
         }
       }
       const placeholders = cols.map(() => "?").join(", ");
-      const sql = `INSERT INTO ${table} (${cols.join(", ")}) VALUES (${placeholders})`;
+      const verb = table === "meta" ? "INSERT OR REPLACE" : "INSERT";
+      const sql = `${verb} INTO ${table} (${cols.join(", ")}) VALUES (${placeholders})`;
       const values: SqlParam[] = cols.map((c) => {
         const v = row[c];
         if (v === undefined || v === null) return null;

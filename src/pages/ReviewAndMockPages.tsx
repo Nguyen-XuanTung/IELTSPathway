@@ -9,6 +9,7 @@ import type { ReadinessReport } from "@shared/domain/readiness";
 import { AlertBanner, BandBadge, Button, Card, EmptyState, Tabs } from "../components/ui/Primitives";
 import { calculateOverallBand, calculateWritingCombinedBand } from "@shared/domain/ieltsScoring";
 import { getErrorRemediationPath } from "@shared/domain/knowledgeMap";
+import { InteractiveEnglishText } from "../components/bilingual/BilingualEngine";
 
 export function MockTestsPage() {
   const [tests, setTests] = useState<ReadingFullTest[]>([]);
@@ -464,12 +465,19 @@ export function ErrorNotebookPage() {
                 <div className="flex flex-wrap items-start justify-between gap-2">
                   <div className="space-y-1">
                     <div className="text-xs font-mono-num text-[var(--ink-muted)]">
-                      {err.skill} | {err.category} | Lặp {err.recurrenceCount} lần |{" "}
+                      {err.skill} | {err.category} | Lặp {err.recurrenceCount} lần | Chu kỳ ôn {err.intervalDays} ngày | Lịch kế tiếp {err.nextReviewAt.slice(0, 10)} |{" "}
                       {err.resolved ? "Đã khắc phục" : "Đang theo dõi"}
                     </div>
-                    <div>
-                      <span className="text-[var(--semantic-error)]">{err.originalText}</span> {"->"}{" "}
-                      <span className="text-[var(--semantic-ok)] font-medium">{err.correction}</span>
+                    {err.context && (
+                      <div className="text-xs text-[var(--ink-muted)]">Ngữ cảnh gốc: {err.context}</div>
+                    )}
+                    <div className="space-y-1">
+                      <div className="text-[var(--semantic-error)]">
+                        <InteractiveEnglishText text={err.originalText} contextLabel={`Lỗi: ${err.category}`} />
+                      </div>
+                      <div className="text-[var(--semantic-ok)] font-medium">
+                        <InteractiveEnglishText text={err.correction} contextLabel={`Bản sửa: ${err.category}`} />
+                      </div>
                     </div>
                     <div className="text-xs text-[var(--ink-secondary)]">{err.explanationVi}</div>
                   </div>
@@ -484,7 +492,12 @@ export function ErrorNotebookPage() {
                     Lý thuyết ngắn đúng trọng tâm: {remPath.node.simpleExampleFirst.ruleTakeawayVi}
                   </div>
                   <div className="font-editorial text-[var(--ink-primary)]">
-                    Ví dụ: {remPath.node.simpleExampleFirst.exampleEn}
+                    <span>Ví dụ: </span>
+                    <InteractiveEnglishText
+                      text={remPath.node.simpleExampleFirst.exampleEn}
+                      contextLabel={`Lý thuyết ${err.category}`}
+                      className="inline font-editorial"
+                    />
                   </div>
                 </div>
 

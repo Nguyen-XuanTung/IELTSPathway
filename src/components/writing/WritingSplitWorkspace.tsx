@@ -2,11 +2,20 @@ import { useEffect, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { Save, Sparkles, History, Eye, EyeOff, ArrowRight } from "lucide-react";
 import type { WritingTask1Item, WritingTask2Item } from "@shared/schemas/content";
+import type {
+  WritingTask1Translation,
+  WritingTask2Translation,
+} from "@shared/schemas/bilingual";
 import type { WritingTask2IdeaMap } from "@shared/schemas/visuals";
 import type { WritingReviewPayload } from "@shared/schemas/ai";
-import { getErrorRemediationPath } from "@shared/domain/knowledgeMap";
 import { countIeltsWords, diffWords } from "@shared/utils/text";
 import { apiGet, apiPost } from "../../lib/api";
+import { useItemTranslation } from "../../lib/translations";
+import {
+  BilingualModeBar,
+  BilingualTextBlock,
+  TopErrorList,
+} from "../bilingual/BilingualEngine";
 import { AlertBanner, BandBadge, BookmarkButton, Button, Card, DifficultyTag, Tabs, Timer } from "../ui/Primitives";
 import { Task1Visual } from "../charts/Task1Visual";
 import { IdeaBuilderPanel } from "./IdeaBuilderPanel";
@@ -27,7 +36,11 @@ const TASK1_GUIDED_MODES: { id: string; label: string; guideVi: string }[] = [
 ];
 
 export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
-  const { openTutor } = useAppContext();
+  const { openTutor, bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } =
+    useAppContext();
+  const { data: translation } = useItemTranslation<
+    WritingTask1Translation | WritingTask2Translation
+  >(item.id);
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const isTask1 = item.skill === "writing_task_1";
@@ -246,6 +259,14 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
         </div>
       </div>
 
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+        lockExamMode={mode === "exam"}
+      />
+
       {/* Mobile pane toggle between prompt/chart and editor */}
       <div className="lg:hidden sticky top-14 z-20 bg-[var(--bg-canvas)]/95 backdrop-blur py-1.5 border-b border-[var(--border-subtle)] grid grid-cols-2 gap-2">
         <button
@@ -279,12 +300,71 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
             mobilePane === "prompt" ? "block" : "hidden lg:block"
           } lg:col-span-5 space-y-4`}
         >
-          <Card>
-            <div className="text-xs font-semibold text-[var(--ink-muted)] mb-1">Đề bài chính thức</div>
-            <p className="font-editorial text-base leading-relaxed">{item.promptEn}</p>
+          <Card className="space-y-3">
+            <div className="text-xs font-semibold text-[var(--ink-muted)]">Đề bài chính thức</div>
+            <BilingualTextBlock
+              en={item.promptEn}
+              vi={translation?.promptVi}
+              mode={bilingualMode}
+              beginnerSupport={beginnerSupport}
+              isSubmitted={Boolean(review)}
+              lockExamMode={mode === "exam"}
+              contextLabel={`Writing ${item.id}`}
+              enClassName="font-editorial text-base leading-relaxed"
+            />
             {item.skill === "writing_task_1" && (
-              <div className="mt-4 overflow-x-auto">
+              <div className="mt-2 overflow-x-auto space-y-2.5">
                 <Task1Visual spec={item.visualSpec} allowPngExport={mode === "study"} interactive={mode === "study"} />
+                {mode !== "exam" &&
+                  bilingualMode !== "exam" &&
+                  (translation as WritingTask1Translation | null)?.visual && (
+                    <div className="p-2.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] text-xs space-y-1.5">
+                      <div className="font-semibold text-[var(--accent-primary)]">
+                        Giải nghĩa biểu đồ & thuật ngữ
+                      </div>
+                      <div>
+                        <strong>Tiêu đề:</strong>{" "}
+                        {(translation as WritingTask1Translation).visual!.titleVi}
+                      </div>
+                      {(translation as WritingTask1Translation).visual!.yLabelVi && (
+                        <div>
+                          <strong>Trục tung / Đơn vị:</strong>{" "}
+                          {(translation as WritingTask1Translation).visual!.yLabelVi}
+                          {(translation as WritingTask1Translation).visual!.unitVi
+                            ? ` (${(translation as WritingTask1Translation).visual!.unitVi})`
+                            : ""}
+                        </div>
+                      )}
+                      {Object.keys((translation as WritingTask1Translation).visual!.seriesVi).length > 0 && (
+                        <div className="flex flex-wrap gap-1.5 pt-0.5">
+                          {Object.entries(
+                            (translation as WritingTask1Translation).visual!.seriesVi,
+                          ).map(([enName, viName]) => (
+                            <span
+                              key={enName}
+                              className="px-2 py-0.5 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)]"
+                            >
+                              <strong>{enName}:</strong> {viName}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                      {Object.keys((translation as WritingTask1Translation).visual!.categoriesVi).length > 0 && (
+                        <div className="flex flex-wrap gap-1.5">
+                          {Object.entries(
+                            (translation as WritingTask1Translation).visual!.categoriesVi,
+                          ).map(([enCat, viCat]) => (
+                            <span
+                              key={enCat}
+                              className="px-2 py-0.5 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)]"
+                            >
+                              <strong>{enCat}:</strong> {viCat}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  )}
               </div>
             )}
           </Card>
@@ -396,9 +476,9 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
                   </div>
                 )}
                 {showModel && (
-                  <div className="p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] space-y-2 text-sm">
+                  <div className="p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] space-y-2.5 text-sm">
                     <div className="font-semibold text-[var(--accent-primary)]">
-                      Phân tích điểm ăn điểm trong bài mẫu (tham khảo để rút cấu trúc)
+                      Bài tham khảo (dùng để rút cấu trúc và cách diễn đạt, không học thuộc máy móc)
                     </div>
                     <div className="text-xs text-[var(--ink-secondary)] space-y-1 p-2.5 rounded bg-[var(--bg-subtle)]">
                       {isTask1 ? (
@@ -412,11 +492,26 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
                           <div><strong>Tránh bẫy lạc đề:</strong> {item.promptAnalysisVi.offTopicTrapVi}</div>
                         </>
                       )}
-                      <div><strong>Điểm giúp tăng band:</strong> {item.explanationVi}</div>
+                      <div><strong>Điểm giúp tăng chất lượng bài:</strong> {item.explanationVi}</div>
                     </div>
-                    <p className="whitespace-pre-line font-editorial leading-relaxed pt-1">
-                      {item.modelBand75En}
-                    </p>
+                    <BilingualTextBlock
+                      en={item.modelBand75En}
+                      vi={translation?.modelSummaryVi}
+                      sentences={translation?.modelSentences}
+                      mode={bilingualMode}
+                      beginnerSupport={beginnerSupport}
+                      isSubmitted={Boolean(review)}
+                      lockExamMode={false}
+                      annotations={
+                        isTask1
+                          ? (translation as WritingTask1Translation | null)?.usefulExpressions
+                          : (translation as WritingTask2Translation | null)?.usefulCollocations
+                      }
+                      enableSentenceToggle
+                      defaultRevealLabel="Xem nghĩa bài tham khảo"
+                      contextLabel={`Bài tham khảo ${item.id}`}
+                      enClassName="whitespace-pre-line font-editorial leading-relaxed pt-1"
+                    />
                   </div>
                 )}
               </Card>
@@ -594,32 +689,9 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
               {review.topErrors.length > 0 && (
                 <div className="space-y-2.5 text-sm">
                   <div className="font-semibold text-[var(--semantic-error)]">
-                    Tối đa 3 điểm quan trọng nhất cần sửa ngay (đã lưu vào Sổ lỗi sai):
+                    Các điểm quan trọng nhất cần sửa ngay (đã lưu vào Sổ lỗi sai):
                   </div>
-                  {review.topErrors.slice(0, 3).map((err, i) => {
-                    const microTheory = getErrorRemediationPath(err.category).node.simpleExampleFirst;
-                    return (
-                      <div
-                        key={i}
-                        className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-1.5"
-                      >
-                        <div className="text-xs font-mono-num text-[var(--ink-muted)]">
-                          Vấn đề {i + 1} | {err.category}
-                        </div>
-                        <div>
-                          <span className="text-[var(--semantic-error)]">{err.original}</span> {"->"}{" "}
-                          <span className="text-[var(--semantic-ok)] font-medium">{err.correction}</span>
-                        </div>
-                        <div className="text-xs text-[var(--ink-secondary)]">
-                          <strong>Nguyên nhân và cách sửa:</strong> {err.explanationVi}
-                        </div>
-                        <div className="p-2 rounded bg-[var(--bg-subtle)] text-xs text-[var(--ink-secondary)]">
-                          <strong>Kiến thức đúng trọng tâm:</strong> {microTheory.ruleTakeawayVi} (Ví dụ:{" "}
-                          <span className="font-editorial">{microTheory.exampleEn}</span>)
-                        </div>
-                      </div>
-                    );
-                  })}
+                  <TopErrorList errors={review.topErrors} />
                 </div>
               )}
 

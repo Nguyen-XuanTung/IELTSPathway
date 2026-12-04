@@ -157,10 +157,28 @@ export const FsrsCardStateSchema = z.object({
 });
 export type FsrsCardState = z.infer<typeof FsrsCardStateSchema>;
 
+import { BilingualModeSchema } from "./bilingual.js";
+
+export const ExamPreferencesSchema = z.object({
+  skippedTypes: z.array(z.string().max(60)).max(60).default([]),
+  diagnosticSkipped: z.boolean().default(false),
+  ratioSplit: z
+    .object({
+      practice: z.number().int().min(40).max(90),
+      fix: z.number().int().min(5).max(40),
+      theory: z.number().int().min(0).max(30),
+    })
+    .default({ practice: 70, fix: 20, theory: 10 }),
+  bilingualMode: BilingualModeSchema.default("on_demand"),
+  beginnerSupport: z.boolean().default(false),
+});
+export type ExamPreferences = z.infer<typeof ExamPreferencesSchema>;
+
 export const BackupBundleSchema = z.object({
   schemaVersion: z.union([z.literal(1), z.literal(2)]),
   exportedAt: z.string(),
   tables: z.object({
+    meta: z.array(z.record(z.unknown())).optional().default([]),
     learner_profile: z.array(z.record(z.unknown())),
     diagnostic_attempts: z.array(z.record(z.unknown())),
     study_plans: z.array(z.record(z.unknown())),

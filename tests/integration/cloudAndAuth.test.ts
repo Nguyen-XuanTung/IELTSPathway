@@ -387,6 +387,12 @@ describe("Cloudflare D1 Adapter, Content Repository & Single-User Auth", () => {
 
     expect(
       (
+        await app.request("/api/translations/index")
+      ).status,
+    ).toBe(401);
+
+    expect(
+      (
         await app.request("https://ielts.example.workers.dev/api/user/notes", {
           method: "POST",
           headers: {

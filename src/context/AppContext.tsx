@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from "react";
-import { apiGet, apiPatch, apiPost, setCsrfToken, setUnauthorizedHandler } from "../lib/api";
+import { apiGet, apiPatch, apiPost, apiPut, setCsrfToken, setUnauthorizedHandler } from "../lib/api";
+import type { BilingualMode } from "@shared/schemas/bilingual";
 import type { LearnerProfile } from "@shared/schemas/user";
 
 interface TutorContextTarget {
@@ -21,10 +22,14 @@ interface AppContextValue {
   profile: LearnerProfile | null;
   authStatus: AuthState;
   theme: "light" | "dark";
+  bilingualMode: BilingualMode;
+  beginnerSupport: boolean;
   focusMode: boolean;
   tutorOpen: boolean;
   tutorTarget: TutorContextTarget;
   toggleTheme: () => Promise<void>;
+  setBilingualMode: (mode: BilingualMode) => Promise<void>;
+  setBeginnerSupport: (enabled: boolean) => Promise<void>;
   setFocusMode: (value: boolean) => void;
   openTutor: (target?: TutorContextTarget) => void;
   closeTutor: () => void;
@@ -45,16 +50,55 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     username: null,
   });
   const [theme, setTheme] = useState<"light" | "dark">("light");
+  const [bilingualMode, setBilingualModeState] = useState<BilingualMode>(() => {
+    try {
+      const saved = localStorage.getItem("ielts_bilingual_mode");
+      if (saved === "bilingual" || saved === "on_demand" || saved === "independent" || saved === "exam") {
+        return saved;
+      }
+    } catch {
+      // ignore storage errors
+    }
+    return "on_demand";
+  });
+  const [beginnerSupport, setBeginnerSupportState] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem("ielts_beginner_support") === "true";
+    } catch {
+      return false;
+    }
+  });
   const [focusMode, setFocusMode] = useState(false);
   const [tutorOpen, setTutorOpen] = useState(false);
   const [tutorTarget, setTutorTarget] = useState<TutorContextTarget>({});
 
   const refreshProfile = useCallback(async () => {
     try {
-      const res = await apiGet<{ profile: LearnerProfile }>("/api/user/profile");
+      const [res, prefs] = await Promise.all([
+        apiGet<{ profile: LearnerProfile }>("/api/user/profile"),
+        apiGet<{ bilingualMode?: BilingualMode; beginnerSupport?: boolean }>(
+          "/api/user/preferences",
+        ).catch(() => null),
+      ]);
       setProfile(res.profile);
       setTheme(res.profile.theme);
       document.documentElement.setAttribute("data-theme", res.profile.theme);
+      if (prefs?.bilingualMode) {
+        setBilingualModeState(prefs.bilingualMode);
+        try {
+          localStorage.setItem("ielts_bilingual_mode", prefs.bilingualMode);
+        } catch {
+          // ignore
+        }
+      }
+      if (typeof prefs?.beginnerSupport === "boolean") {
+        setBeginnerSupportState(prefs.beginnerSupport);
+        try {
+          localStorage.setItem("ielts_beginner_support", String(prefs.beginnerSupport));
+        } catch {
+          // ignore
+        }
+      }
     } catch {
       // Keep default theme if request fails
     }
@@ -152,6 +196,34 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     }
   }, [theme]);
 
+  const setBilingualMode = useCallback(async (mode: BilingualMode) => {
+    setBilingualModeState(mode);
+    try {
+      localStorage.setItem("ielts_bilingual_mode", mode);
+    } catch {
+      // ignore
+    }
+    try {
+      await apiPut("/api/user/preferences", { bilingualMode: mode });
+    } catch {
+      // local setting still applies
+    }
+  }, []);
+
+  const setBeginnerSupport = useCallback(async (enabled: boolean) => {
+    setBeginnerSupportState(enabled);
+    try {
+      localStorage.setItem("ielts_beginner_support", String(enabled));
+    } catch {
+      // ignore
+    }
+    try {
+      await apiPut("/api/user/preferences", { beginnerSupport: enabled });
+    } catch {
+      // local setting still applies
+    }
+  }, []);
+
   const openTutor = useCallback((target?: TutorContextTarget) => {
     if (target) setTutorTarget(target);
     setTutorOpen(true);
@@ -165,10 +237,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         profile,
         authStatus,
         theme,
+        bilingualMode,
+        beginnerSupport,
         focusMode,
         tutorOpen,
         tutorTarget,
         toggleTheme,
+        setBilingualMode,
+        setBeginnerSupport,
         setFocusMode,
         openTutor,
         closeTutor,

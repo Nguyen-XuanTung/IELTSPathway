@@ -1,0 +1,907 @@
+[
+  {
+    "id": "wt1-001",
+    "promptVi": "Biểu đồ đường dưới đây minh họa tỷ lệ phần trăm tổng sản lượng điện được tạo ra từ bốn nguồn năng lượng tại Đức trong giai đoạn từ năm 2000 đến năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Sản lượng điện theo nguồn tại Đức (2000 đến 2020)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Tỷ trọng trong tổng sản lượng điện",
+      "unitVi": "%",
+      "categoriesVi": {
+        "2000": "2000",
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020"
+      },
+      "seriesVi": {
+        "Coal": "Than đá",
+        "Nuclear": "Điện hạt nhân",
+        "Natural gas": "Khí đốt tự nhiên",
+        "Renewables": "Năng lượng tái tạo"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh cơ cấu sản xuất điện ở Đức từ năm 2000 đến năm 2020. Điểm nổi bật là sự sụt giảm mạnh của than đá (từ 51% xuống 24%) và điện hạt nhân (từ 29% xuống 11%), trong khi năng lượng tái tạo tăng vọt từ 8% lên 48% để vượt qua than đá thành nguồn dẫn đầu, còn khí đốt tự nhiên chỉ tăng nhẹ từ 12% lên 17%.",
+    "modelSentences": [
+      {
+        "en": "The line graph compares the proportions of electricity produced from four different sources in Germany over a 20-year period from 2000 to 2020.",
+        "vi": "Biểu đồ đường so sánh tỷ trọng điện năng được sản xuất từ bốn nguồn khác nhau tại Đức trong giai đoạn 20 năm từ 2000 đến 2020."
+      },
+      {
+        "en": "Overall, reliance on coal and nuclear power declined substantially, whereas renewable energy experienced rapid growth to become the dominant electricity source by the end of the period.",
+        "vi": "Nhìn chung, sự phụ thuộc vào than đá và điện hạt nhân đã giảm đáng kể, trong khi năng lượng tái tạo tăng trưởng nhanh chóng để trở thành nguồn điện chủ đạo vào cuối giai đoạn."
+      },
+      {
+        "en": "Natural gas saw only a modest rise.",
+        "vi": "Khí đốt tự nhiên chỉ ghi nhận mức tăng khiêm tốn."
+      },
+      {
+        "en": "In 2000, coal accounted for just over half of total generation at 51%, making it the primary fuel.",
+        "vi": "Vào năm 2000, than đá chiếm hơn một nửa tổng sản lượng điện với 51%, qua đó trở thành nhiên liệu chính."
+      },
+      {
+        "en": "However, its share fell steadily to 42% in 2010 and dropped sharply to 24% in 2020.",
+        "vi": "Tuy nhiên, tỷ trọng của nguồn này giảm đều xuống còn 42% vào năm 2010 và lao dốc xuống mức 24% vào năm 2020."
+      },
+      {
+        "en": "Nuclear power followed a similar downward trajectory, decreasing from 29% at the start of the period to 22% in 2010 before falling further to 11% in 2020.",
+        "vi": "Điện hạt nhân cũng đi theo quỹ đạo suy giảm tương tự, hạ từ 29% vào đầu giai đoạn xuống 22% năm 2010 trước khi giảm tiếp xuống 11% vào năm 2020."
+      },
+      {
+        "en": "By contrast, renewables climbed dramatically from a mere 8% in 2000 to 21% in 2010, then accelerated to 34% in 2015 and reached 48% in 2020, overtaking coal.",
+        "vi": "Ngược lại, năng lượng tái tạo tăng mạnh từ mức chỉ 8% năm 2000 lên 21% năm 2010, sau đó tăng tốc lên 34% vào năm 2015 và đạt 48% vào năm 2020, vượt qua than đá."
+      },
+      {
+        "en": "Meanwhile, natural gas rose gradually from 12% to 17% across the two decades, remaining the smallest contributor by 2020.",
+        "vi": "Trong khi đó, khí đốt tự nhiên tăng dần từ 12% lên 17% trong suốt hai thập kỷ, tiếp tục là nguồn đóng góp nhỏ nhất tính đến năm 2020."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "accounted for just over half of",
+        "lemma": "account for just over half of",
+        "pos": "phrase",
+        "viMeaning": "chiếm nhỉnh hơn một nửa",
+        "explanationVi": "Dùng để nêu tỷ trọng lớn hơn 50% một chút trong biểu đồ cơ cấu, rất tự nhiên khi mô tả các mốc như 51% hay 52%."
+      },
+      {
+        "term": "followed a similar downward trajectory",
+        "lemma": "follow a similar downward trajectory",
+        "pos": "phrase",
+        "viMeaning": "đi theo quỹ đạo giảm tương tự",
+        "explanationVi": "Cụm từ học thuật giúp nối ý so sánh hai đối tượng cùng có xu hướng giảm mà không lặp lại động từ decrease hay fall."
+      },
+      {
+        "term": "climbed dramatically from a mere",
+        "lemma": "climb dramatically from a mere",
+        "pos": "phrase",
+        "viMeaning": "tăng vọt từ mức chỉ vỏn vẹn",
+        "explanationVi": "Từ a mere nhấn mạnh điểm xuất phát rất thấp trước khi số liệu tăng mạnh, tạo độ tương phản rõ nét."
+      },
+      {
+        "term": "overtaking coal by the end of the period",
+        "lemma": "overtake ... by the end of the period",
+        "pos": "phrase",
+        "viMeaning": "vượt qua ... vào cuối giai đoạn",
+        "explanationVi": "Thường dùng ở dạng phân từ hiện tại sau dấu phẩy để nhấn mạnh sự thay đổi thứ hạng giữa hai đường."
+      }
+    ]
+  },
+  {
+    "id": "wt1-002",
+    "promptVi": "Biểu đồ dưới đây cho thấy tỷ lệ hộ gia đình có kết nối internet tại nhà ở bốn quốc gia từ năm 2005 đến năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Tỷ lệ hộ gia đình có kết nối internet ở bốn quốc gia (2005 đến 2020)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Tỷ lệ hộ gia đình",
+      "unitVi": "%",
+      "categoriesVi": {
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020"
+      },
+      "seriesVi": {
+        "South Korea": "Hàn Quốc",
+        "Canada": "Canada",
+        "Brazil": "Brazil",
+        "Vietnam": "Việt Nam"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu mô tả tỷ lệ hộ gia đình có internet tại nhà ở Hàn Quốc, Canada, Brazil và Việt Nam từ năm 2005 đến năm 2020. Cả bốn nước đều ghi nhận mức tăng trưởng ổn định, trong đó Hàn Quốc và Canada duy trì tỷ lệ cao nhất và gần bão hòa vào năm 2020 (95% và 92%), còn Brazil và Việt Nam bứt phá nhanh từ xuất phát điểm thấp để thu hẹp đáng kể khoảng cách.",
+    "modelSentences": [
+      {
+        "en": "The line graph depicts changes in the percentage of households equipped with home internet access across four nations between 2005 and 2020.",
+        "vi": "Biểu đồ đường mô tả sự thay đổi về tỷ lệ phần trăm hộ gia đình được trang bị kết nối internet tại nhà ở bốn quốc gia từ năm 2005 đến năm 2020."
+      },
+      {
+        "en": "Overall, internet adoption expanded steadily in all four countries over the 15-year period.",
+        "vi": "Nhìn chung, mức độ phổ cập internet đã mở rộng đều đặn ở cả bốn nước trong giai đoạn 15 năm."
+      },
+      {
+        "en": "While South Korea and Canada consistently maintained the highest coverage, Brazil and Vietnam recorded the fastest rates of growth, substantially narrowing the initial gap.",
+        "vi": "Trong khi Hàn Quốc và Canada liên tục duy trì độ phủ cao nhất, Brazil và Việt Nam lại ghi nhận tốc độ tăng trưởng nhanh nhất, qua đó thu hẹp đáng kể khoảng cách ban đầu."
+      },
+      {
+        "en": "In 2005, South Korea led with 76% of households connected, followed by Canada at 64%.",
+        "vi": "Vào năm 2005, Hàn Quốc dẫn đầu với 76% số hộ gia đình được kết nối, theo sau là Canada ở mức 64%."
+      },
+      {
+        "en": "Both countries saw steady increases over the next decade, reaching 91% and 87% respectively in 2015.",
+        "vi": "Cả hai quốc gia đều tăng trưởng ổn định trong thập kỷ tiếp theo, lần lượt đạt 91% và 87% vào năm 2015."
+      },
+      {
+        "en": "By 2020, household connectivity in both nations had nearly saturated, standing at 95% in South Korea and 92% in Canada.",
+        "vi": "Đến năm 2020, tỷ lệ kết nối hộ gia đình tại hai nước này gần như bão hòa, đứng ở mức 95% tại Hàn Quốc và 92% tại Canada."
+      },
+      {
+        "en": "In contrast, Brazil and Vietnam began from much lower bases of 14% and 8% in 2005.",
+        "vi": "Ngược lại, Brazil và Việt Nam khởi đầu từ những mức nền thấp hơn nhiều, lần lượt là 14% và 8% vào năm 2005."
+      },
+      {
+        "en": "Penetration accelerated sharply after 2010, with Brazil climbing from 31% to 54% in 2015 and 74% in 2020.",
+        "vi": "Tỷ lệ phổ cập tăng tốc mạnh mẽ sau năm 2010, với Brazil tăng từ 31% lên 54% vào năm 2015 và đạt 74% vào năm 2020."
+      },
+      {
+        "en": "Vietnam followed a nearly identical upward path, jumping from 26% in 2010 to 71% by the final year.",
+        "vi": "Việt Nam cũng đi theo đà tăng gần như tương đồng, nhảy vọt từ 26% năm 2010 lên 71% vào năm cuối giai đoạn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "consistently maintained the highest coverage",
+        "lemma": "consistently maintain the highest coverage",
+        "pos": "phrase",
+        "viMeaning": "liên tục duy trì độ phủ cao nhất",
+        "explanationVi": "Dùng trạng từ consistently trước maintain để diễn đạt vị thế dẫn đầu không đổi xuyên suốt cả giai đoạn."
+      },
+      {
+        "term": "substantially narrowing the initial gap",
+        "lemma": "substantially narrow the initial gap",
+        "pos": "phrase",
+        "viMeaning": "thu hẹp đáng kể khoảng cách ban đầu",
+        "explanationVi": "Cụm phân từ rất hiệu quả trong phần overview khi nhóm có xuất phát điểm thấp tăng nhanh hơn nhóm dẫn đầu."
+      },
+      {
+        "term": "began from much lower bases",
+        "lemma": "begin from a much lower base",
+        "pos": "phrase",
+        "viMeaning": "khởi đầu từ mức nền thấp hơn nhiều",
+        "explanationVi": "Từ base trong Task 1 chỉ mốc xuất phát ban đầu, giúp tránh lặp lại start hoặc figure."
+      },
+      {
+        "term": "followed a nearly identical upward path",
+        "lemma": "follow a nearly identical upward path",
+        "pos": "phrase",
+        "viMeaning": "đi theo chiều hướng tăng gần như tương đồng",
+        "explanationVi": "Cách diễn đạt tự nhiên để gom hai đường có biến động tăng giống nhau vào một mạch so sánh."
+      }
+    ]
+  },
+  {
+    "id": "wt1-003",
+    "promptVi": "Biểu đồ đường dưới đây cung cấp thông tin về số lượng người đi làm hằng ngày bằng ba phương tiện giao thông khác nhau tại một thành phố ở châu Âu từ năm 1995 đến năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Số người đi làm hằng ngày theo phương tiện giao thông (1995 đến 2020)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Số người đi làm (nghìn người)",
+      "unitVi": "nghìn người đi làm",
+      "categoriesVi": {
+        "1995": "1995",
+        "2000": "2000",
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020"
+      },
+      "seriesVi": {
+        "Private car": "Ô tô cá nhân",
+        "Metro rail": "Tàu điện ngầm",
+        "Bicycle": "Xe đạp"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu phân tích lượng người đi làm hằng ngày tại một thành phố châu Âu bằng ô tô cá nhân, tàu điện ngầm và xe đạp giai đoạn 1995 đến 2020. Trong khi tàu điện ngầm và xe đạp tăng trưởng ổn định suốt 25 năm, ô tô cá nhân đạt đỉnh vào năm 2005 (245 nghìn) rồi giảm xuống còn 160 nghìn, nhường vị trí phổ biến nhất cho tàu điện ngầm (285 nghìn vào năm 2020).",
+    "modelSentences": [
+      {
+        "en": "The line graph illustrates daily commuter numbers across three modes of transport, namely private cars, metro rail, and bicycles, in a European city from 1995 to 2020.",
+        "vi": "Biểu đồ đường minh họa số lượng người đi làm hằng ngày theo ba loại hình giao thông, gồm ô tô cá nhân, tàu điện ngầm và xe đạp, tại một thành phố châu Âu từ năm 1995 đến năm 2020."
+      },
+      {
+        "en": "Overall, metro and bicycle commuting grew steadily throughout the 25-year period, whereas car travel peaked in the mid-2000s before declining.",
+        "vi": "Nhìn chung, việc đi làm bằng tàu điện ngầm và xe đạp tăng đều trong suốt giai đoạn 25 năm, trong khi việc di chuyển bằng ô tô đạt đỉnh vào giữa thập niên 2000 trước khi sụt giảm."
+      },
+      {
+        "en": "As a result, metro rail replaced private cars as the most popular commuting choice by the end of the timeframe.",
+        "vi": "Kết quả là tàu điện ngầm đã thay thế ô tô cá nhân để trở thành lựa chọn đi làm phổ biến nhất vào cuối khung thời gian."
+      },
+      {
+        "en": "In 1995, private cars carried 210 thousand commuters each day, well ahead of metro rail at 120 thousand.",
+        "vi": "Năm 1995, ô tô cá nhân phục vụ 210 nghìn lượt người đi làm mỗi ngày, bỏ xa tàu điện ngầm ở mức 120 nghìn."
+      },
+      {
+        "en": "Car usage rose to a peak of 245 thousand in 2005, but then reversed course and fell continuously to 160 thousand by 2020.",
+        "vi": "Mức sử dụng ô tô tăng lên đỉnh 245 nghìn vào năm 2005, nhưng sau đó đảo chiều và giảm liên tục xuống còn 160 nghìn vào năm 2020."
+      },
+      {
+        "en": "Conversely, metro patronage climbed consistently, reaching 215 thousand in 2010, overtaking cars shortly thereafter, and ending at 285 thousand in 2020.",
+        "vi": "Ngược lại, lượng hành khách đi tàu điện ngầm tăng bền bỉ, chạm mốc 215 nghìn vào năm 2010, vượt qua ô tô ngay sau đó và khép lại ở mức 285 nghìn vào năm 2020."
+      },
+      {
+        "en": "Bicycle commuting remained the least common option throughout, yet its popularity nearly tripled over the quarter-century.",
+        "vi": "Đi làm bằng xe đạp vẫn là lựa chọn ít phổ biến nhất trong suốt giai đoạn, song mức độ ưa chuộng của phương tiện này đã tăng gần gấp ba lần qua một phần tư thế kỷ."
+      },
+      {
+        "en": "Starting at 45 thousand riders in 1995, cycling grew modestly to 65 thousand in 2005 before accelerating to 130 thousand in 2020, substantially narrowing the gap with private car use.",
+        "vi": "Khởi đầu ở mức 45 nghìn người đi vào năm 1995, lượng người đi xe đạp tăng nhẹ lên 65 nghìn vào năm 2005 trước khi tăng tốc lên 130 nghìn vào năm 2020, thu hẹp đáng kể khoảng cách với ô tô cá nhân."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "peaked in the mid-2000s before declining",
+        "lemma": "peak in the mid-2000s before declining",
+        "pos": "phrase",
+        "viMeaning": "đạt đỉnh vào giữa thập niên 2000 trước khi giảm",
+        "explanationVi": "Mẫu câu chuẩn để tóm tắt xu hướng tăng rồi giảm trong phần overview mà không cần nêu số liệu chi tiết."
+      },
+      {
+        "term": "reversed course and fell continuously",
+        "lemma": "reverse course and fall continuously",
+        "pos": "phrase",
+        "viMeaning": "đảo chiều và giảm liên tục",
+        "explanationVi": "Cụm reverse course mang sắc thái học thuật cao hơn changed direction, rất hữu ích khi mô tả điểm ngoặt."
+      },
+      {
+        "term": "overtaking cars shortly thereafter",
+        "lemma": "overtake ... shortly thereafter",
+        "pos": "phrase",
+        "viMeaning": "vượt qua ... ngay sau đó",
+        "explanationVi": "Dùng shortly thereafter để chỉ mốc giao cắt diễn ra ngay sau một năm cụ thể trên biểu đồ."
+      },
+      {
+        "term": "closing the gap with",
+        "lemma": "close the gap with",
+        "pos": "phrase",
+        "viMeaning": "thu hẹp khoảng cách với",
+        "explanationVi": "Thay thế linh hoạt cho narrowing the gap with khi mô tả hai đường tiệm cận nhau hơn về cuối kỳ."
+      }
+    ]
+  },
+  {
+    "id": "wt1-004",
+    "promptVi": "Biểu đồ đường dưới đây thể hiện số lượng sinh viên quốc tế theo học ở bốn nhóm ngành tại một trường đại học của Úc từ năm 2010 đến năm 2020, kèm theo dự báo đến năm 2030. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Số sinh viên quốc tế nhập học theo nhóm ngành (2010 đến 2030)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Số sinh viên nhập học",
+      "unitVi": "sinh viên",
+      "categoriesVi": {
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020",
+        "2025": "2025",
+        "2030": "2030"
+      },
+      "seriesVi": {
+        "Computer Science": "Khoa học máy tính",
+        "Business": "Kinh doanh",
+        "Engineering": "Kỹ thuật",
+        "Humanities": "Nhân văn"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu trình bày số liệu thực tế (2010 đến 2020) và dự báo (đến 2030) về sinh viên quốc tế tại một đại học Úc ở bốn nhóm ngành. Khoa học máy tính tăng nhanh nhất và dự kiến vượt Kinh doanh để dẫn đầu với 5,600 sinh viên vào năm 2030, Kỹ thuật tăng đều lên 3,250, trong khi Kinh doanh giảm nhẹ sau đỉnh năm 2015 và Nhân văn tiếp tục thu hẹp xuống còn 700 sinh viên.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks international student enrolments across four academic disciplines at an Australian university from 2010 to 2020, along with forecasts through 2030.",
+        "vi": "Biểu đồ đường theo dõi số lượng sinh viên quốc tế nhập học ở bốn ngành đào tạo tại một trường đại học Úc từ năm 2010 đến năm 2020, cùng với các dự báo đến năm 2030."
+      },
+      {
+        "en": "Overall, Computer Science is the fastest-growing field and is expected to overtake Business as the most popular subject, whereas Humanities enrolments show a persistent decline.",
+        "vi": "Nhìn chung, Khoa học máy tính là lĩnh vực tăng trưởng nhanh nhất và được kỳ vọng sẽ vượt qua Kinh doanh để trở thành ngành học phổ biến nhất, trong khi số lượng đăng ký ngành Nhân văn cho thấy xu hướng giảm dai dẳng."
+      },
+      {
+        "en": "Engineering is predicted to maintain steady growth.",
+        "vi": "Ngành Kỹ thuật được dự đoán sẽ duy trì đà tăng trưởng ổn định."
+      },
+      {
+        "en": "In 2010, Business attracted the largest cohort at 3,400 students, peaking at 3,700 in 2015 before dipping to 3,550 in 2020.",
+        "vi": "Vào năm 2010, ngành Kinh doanh thu hút nhóm sinh viên đông nhất với 3,400 người, đạt đỉnh 3,700 vào năm 2015 trước khi giảm nhẹ xuống 3,550 vào năm 2020."
+      },
+      {
+        "en": "By 2030, its intake is projected to ease further to 3,300.",
+        "vi": "Đến năm 2030, chỉ tiêu tuyển sinh của ngành này được dự báo sẽ hạ tiếp xuống còn 3,300."
+      },
+      {
+        "en": "Conversely, Computer Science surged from 1,200 students in 2010 to 3,100 in 2020, and this figure is forecast to climb sharply to 5,600 by 2030, surpassing Business after 2020.",
+        "vi": "Ngược lại, Khoa học máy tính tăng mạnh từ 1,200 sinh viên năm 2010 lên 3,100 năm 2020, và con số này được dự báo sẽ leo vọt lên 5,600 vào năm 2030, vượt qua Kinh doanh sau năm 2020."
+      },
+      {
+        "en": "Meanwhile, Engineering rose steadily from 2,100 in 2010 to 2,750 in 2020, with numbers anticipated to reach 3,250 by 2030.",
+        "vi": "Trong khi đó, ngành Kỹ thuật tăng đều từ 2,100 năm 2010 lên 2,750 năm 2020, với số lượng dự kiến đạt 3,250 vào năm 2030."
+      },
+      {
+        "en": "In contrast, Humanities remained the smallest discipline, declining gradually from 950 in 2010 to 820 in 2020, and is expected to drop to 700 by the end of the forecast period.",
+        "vi": "Trái lại, Nhân văn vẫn là ngành nhỏ nhất, giảm dần từ 950 năm 2010 xuống 820 năm 2020, và dự kiến giảm xuống còn 700 vào cuối giai đoạn dự báo."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "along with forecasts through 2030",
+        "lemma": "along with forecasts through",
+        "pos": "phrase",
+        "viMeaning": "cùng với các dự báo đến năm",
+        "explanationVi": "Cụm nối gọn gàng ở câu mở bài khi biểu đồ kết hợp giữa số liệu quá khứ và số liệu ước tính tương lai."
+      },
+      {
+        "term": "attracted the largest cohort at",
+        "lemma": "attract the largest cohort at",
+        "pos": "phrase",
+        "viMeaning": "thu hút nhóm đông nhất ở mức",
+        "explanationVi": "Từ cohort dùng rất chuẩn cho nhóm học sinh, sinh viên hoặc người cùng khóa, giúp nâng tầm từ vựng giáo dục."
+      },
+      {
+        "term": "is projected to ease further to",
+        "lemma": "be projected to ease further to",
+        "pos": "phrase",
+        "viMeaning": "được dự báo sẽ giảm nhẹ thêm xuống",
+        "explanationVi": "Động từ ease diễn tả mức giảm nhẹ nhàng; kết hợp với be projected to để giữ đúng thì bị động dự báo."
+      },
+      {
+        "term": "with numbers anticipated to reach",
+        "lemma": "with numbers anticipated to reach",
+        "pos": "phrase",
+        "viMeaning": "với số lượng dự kiến đạt tới",
+        "explanationVi": "Cấu trúc with + N + V-ed giúp gộp thông tin dự báo tương lai vào cuối câu mà không cần tách câu mới."
+      }
+    ]
+  },
+  {
+    "id": "wt1-005",
+    "promptVi": "Biểu đồ đường dưới đây so sánh tỷ lệ tái chế rác thải sinh hoạt tại bốn thành phố châu Âu trong giai đoạn từ năm 2000 đến năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Tỷ lệ tái chế rác thải sinh hoạt tại bốn thành phố châu Âu (2000 đến 2020)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Tỷ lệ tái chế",
+      "unitVi": "%",
+      "categoriesVi": {
+        "2000": "2000",
+        "2005": "2005",
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020"
+      },
+      "seriesVi": {
+        "Munich": "Munich",
+        "Vienna": "Vienna",
+        "Madrid": "Madrid",
+        "Athens": "Athens"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh tỷ lệ tái chế rác thải sinh hoạt tại Munich, Vienna, Madrid và Athens từ năm 2000 đến năm 2020. Cả bốn thành phố đều cải thiện kết quả: Munich luôn đứng đầu (từ 48% lên 63%), Vienna tăng đều để thu hẹp khoảng cách lên 55%, Madrid có tốc độ tăng phần trăm mạnh nhất khi gần như tăng gấp ba lên 44%, còn Athens tiến triển chậm và vẫn xếp cuối ở mức 21%.",
+    "modelSentences": [
+      {
+        "en": "The line graph illustrates the proportion of household waste recycled in four European cities over a 20-year span from 2000 to 2020.",
+        "vi": "Biểu đồ đường minh họa tỷ lệ rác thải sinh hoạt được tái chế tại bốn thành phố châu Âu trong khoảng thời gian 20 năm từ 2000 đến 2020."
+      },
+      {
+        "en": "Overall, recycling rates increased across all four cities during the period.",
+        "vi": "Nhìn chung, tỷ lệ tái chế đều tăng lên ở cả bốn thành phố trong suốt giai đoạn này."
+      },
+      {
+        "en": "Munich consistently achieved the highest figure, whereas Athens remained far behind, despite modest progress.",
+        "vi": "Munich liên tục đạt tỷ lệ cao nhất, trong khi Athens vẫn tụt lại khá xa dù có cải thiện nhẹ."
+      },
+      {
+        "en": "Madrid experienced the steepest percentage growth.",
+        "vi": "Madrid là nơi ghi nhận mức tăng trưởng theo phần trăm dốc nhất."
+      },
+      {
+        "en": "In 2000, Munich already recycled nearly half of its household waste at 48%, compared with 35% in Vienna.",
+        "vi": "Năm 2000, Munich đã tái chế gần một nửa lượng rác thải sinh hoạt với 48%, so với mức 35% ở Vienna."
+      },
+      {
+        "en": "Both cities recorded steady improvements over the following two decades, though growth in Munich slowed after 2010, finishing at 63% in 2020.",
+        "vi": "Cả hai thành phố đều có sự cải thiện ổn định trong hai thập kỷ tiếp theo, dù tốc độ tăng ở Munich chậm lại sau năm 2010 và khép lại ở mức 63% vào năm 2020."
+      },
+      {
+        "en": "Vienna closed part of that gap, climbing smoothly to 55% by the final year.",
+        "vi": "Vienna đã thu hẹp được một phần khoảng cách đó, tăng đều đặn lên 55% vào năm cuối cùng."
+      },
+      {
+        "en": "Meanwhile, Madrid and Athens started from significantly lower positions, at 16% and 9% respectively in 2000.",
+        "vi": "Trong khi đó, Madrid và Athens khởi đầu từ những vị trí thấp hơn đáng kể, lần lượt ở mức 16% và 9% vào năm 2000."
+      },
+      {
+        "en": "Madrid expanded its recycling rate rapidly between 2005 and 2015, rising from 22% to 40% before reaching 44% in 2020, nearly tripling its initial share.",
+        "vi": "Madrid mở rộng tỷ lệ tái chế nhanh chóng từ năm 2005 đến năm 2015, tăng từ 22% lên 40% trước khi chạm 44% vào năm 2020, gần như tăng gấp ba lần tỷ lệ ban đầu."
+      },
+      {
+        "en": "By contrast, Athens saw only gradual gains, moving from 11% in 2005 to 21% in 2020.",
+        "vi": "Trái lại, Athens chỉ ghi nhận những bước tiến từ tốn, nhích từ 11% vào năm 2005 lên 21% vào năm 2020."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "over a 20-year span",
+        "lemma": "over a 20-year span",
+        "pos": "phrase",
+        "viMeaning": "trong khoảng thời gian 20 năm",
+        "explanationVi": "Biến thể tự nhiên của over a 20-year period để tránh lặp từ trong câu mở đầu hoặc overview."
+      },
+      {
+        "term": "closed part of that gap",
+        "lemma": "close part of that gap",
+        "pos": "phrase",
+        "viMeaning": "thu hẹp một phần khoảng cách đó",
+        "explanationVi": "Dùng từ part of để giữ tính chính xác khi một đối tượng tiến gần hơn nhưng chưa vượt qua đối tượng dẫn đầu."
+      },
+      {
+        "term": "nearly tripling its initial share",
+        "lemma": "nearly triple its initial share",
+        "pos": "phrase",
+        "viMeaning": "gần như tăng gấp ba tỷ lệ ban đầu",
+        "explanationVi": "Nêu phép so sánh bội số (gấp đôi, gấp ba) giúp phân tích thay đổi ấn tượng hơn thay vì chỉ liệt kê con số."
+      },
+      {
+        "term": "saw only gradual gains",
+        "lemma": "see only gradual gains",
+        "pos": "phrase",
+        "viMeaning": "chỉ ghi nhận mức tăng từ tốn",
+        "explanationVi": "Từ gains ở dạng số nhiều dùng để chỉ các bước tăng dần theo thời gian, kết hợp với only để làm nổi bật tốc độ chậm."
+      }
+    ]
+  },
+  {
+    "id": "wt1-006",
+    "promptVi": "Biểu đồ dưới đây cho thấy khối lượng cà phê xuất khẩu của bốn quốc gia sản xuất trong giai đoạn từ năm 2010 đến năm 2022, tính theo đơn vị triệu tấn. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng cà phê xuất khẩu của bốn quốc gia sản xuất (2010 đến 2022)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Khối lượng xuất khẩu (triệu tấn)",
+      "unitVi": "triệu tấn",
+      "categoriesVi": {
+        "2010": "2010",
+        "2013": "2013",
+        "2016": "2016",
+        "2019": "2019",
+        "2022": "2022"
+      },
+      "seriesVi": {
+        "Brazil": "Brazil",
+        "Vietnam": "Việt Nam",
+        "Colombia": "Colombia",
+        "Ethiopia": "Ethiopia"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh sản lượng cà phê xuất khẩu của Brazil, Việt Nam, Colombia và Ethiopia từ năm 2010 đến năm 2022. Cả bốn nước đều tăng khối lượng xuất khẩu xét chung toàn giai đoạn, với Brazil và Việt Nam giữ vững hai vị trí dẫn đầu vượt trội so với Colombia và Ethiopia dù có một vài nhịp chững nhẹ ở cuối kỳ.",
+    "modelSentences": [
+      {
+        "en": "The line chart compares annual coffee export volumes across four major producing nations between 2010 and 2022.",
+        "vi": "Biểu đồ đường so sánh khối lượng cà phê xuất khẩu hằng năm tại bốn quốc gia sản xuất lớn từ năm 2010 đến năm 2022."
+      },
+      {
+        "en": "Overall, export volumes grew in all four countries over the 12-year period, despite minor dips near the end for Brazil and Colombia.",
+        "vi": "Nhìn chung, sản lượng xuất khẩu đã tăng ở cả bốn quốc gia trong giai đoạn 12 năm, bất chấp những nhịp giảm nhẹ vào cuối kỳ đối với Brazil và Colombia."
+      },
+      {
+        "en": "Brazil and Vietnam dominated global shipments throughout, exporting several times more coffee than Colombia and Ethiopia.",
+        "vi": "Brazil và Việt Nam chi phối nguồn cung toàn cầu trong suốt giai đoạn, xuất khẩu lượng cà phê gấp nhiều lần so với Colombia và Ethiopia."
+      },
+      {
+        "en": "Brazil led comfortably from the outset, shipping 1.8 million tonnes in 2010 and rising steadily to a peak of 2.4 million tonnes in 2019 before edging down to 2.3 million tonnes in 2022.",
+        "vi": "Brazil dẫn đầu với cách biệt an toàn ngay từ đầu, xuất khẩu 1.8 triệu tấn vào năm 2010 và tăng đều lên đỉnh 2.4 triệu tấn vào năm 2019 trước khi nhích nhẹ xuống 2.3 triệu tấn vào năm 2022."
+      },
+      {
+        "en": "Vietnam occupied second place throughout, expanding from 1.2 million tonnes in 2010 to 1.7 million tonnes in 2016.",
+        "vi": "Việt Nam giữ vị trí thứ hai xuyên suốt giai đoạn, tăng từ 1.2 triệu tấn năm 2010 lên 1.7 triệu tấn vào năm 2016."
+      },
+      {
+        "en": "After a slight dip to 1.6 million tonnes in 2019, its exports rebounded to 1.8 million tonnes in 2022.",
+        "vi": "Sau khi giảm nhẹ xuống 1.6 triệu tấn vào năm 2019, lượng xuất khẩu của nước này đã phục hồi lên mức 1.8 triệu tấn vào năm 2022."
+      },
+      {
+        "en": "By comparison, Colombia and Ethiopia recorded much smaller volumes.",
+        "vi": "So sánh tương ứng, Colombia và Ethiopia ghi nhận các mức sản lượng nhỏ hơn nhiều."
+      },
+      {
+        "en": "Colombian exports rose from 0.5 million tonnes in 2010 to plateau at 0.8 million tonnes in 2016 and 2019, then slipped to 0.7 million tonnes in 2022.",
+        "vi": "Xuất khẩu của Colombia tăng từ 0.5 triệu tấn năm 2010 lên đi ngang ở mức 0.8 triệu tấn trong các năm 2016 và 2019, rồi giảm nhẹ xuống 0.7 triệu tấn vào năm 2022."
+      },
+      {
+        "en": "Ethiopia remained flat at 0.2 million tonnes until 2013, after which shipments climbed steadily to 0.5 million tonnes by 2022.",
+        "vi": "Ethiopia giữ nguyên ở mức 0.2 triệu tấn cho đến năm 2013, sau đó lượng hàng xuất khẩu tăng đều đặn lên 0.5 triệu tấn vào năm 2022."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "led comfortably from the outset",
+        "lemma": "lead comfortably from the outset",
+        "pos": "phrase",
+        "viMeaning": "dẫn đầu cách biệt ngay từ đầu",
+        "explanationVi": "Từ comfortably nhấn mạnh khoảng cách lớn so với nhóm bám đuổi, còn from the outset thay cho from the beginning."
+      },
+      {
+        "term": "before edging down to",
+        "lemma": "before edging down to",
+        "pos": "phrase",
+        "viMeaning": "trước khi nhích nhẹ xuống mức",
+        "explanationVi": "Động từ edge down diễn tả mức giảm rất nhỏ, phù hợp với thay đổi như từ 2.4 xuống 2.3 triệu tấn."
+      },
+      {
+        "term": "after a slight dip to",
+        "lemma": "after a slight dip to",
+        "pos": "phrase",
+        "viMeaning": "sau một nhịp giảm nhẹ xuống",
+        "explanationVi": "Cụm danh từ dùng ở đầu câu để chuyển tiếp mượt mà sang giai đoạn phục hồi phía sau."
+      },
+      {
+        "term": "plateau at 0.8 million tonnes",
+        "lemma": "plateau at",
+        "pos": "phrase",
+        "viMeaning": "đi ngang ở mức ổn định",
+        "explanationVi": "Động từ plateau mô tả trạng thái số liệu ngừng tăng và giữ nguyên trên một mặt bằng trong vài mốc thời gian."
+      }
+    ]
+  },
+  {
+    "id": "wt1-007",
+    "promptVi": "Biểu đồ đường dưới đây minh họa công suất lắp đặt thực tế và dự kiến của ba công nghệ năng lượng tái tạo trên toàn cầu từ năm 2010 đến năm 2030, tính bằng gigawatt (GW). Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Công suất lắp đặt năng lượng tái tạo toàn cầu theo công nghệ (2010 đến 2030)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Công suất lắp đặt (GW)",
+      "unitVi": "GW",
+      "categoriesVi": {
+        "2010": "2010",
+        "2015": "2015",
+        "2020": "2020",
+        "2025": "2025",
+        "2030": "2030"
+      },
+      "seriesVi": {
+        "Hydropower": "Thủy điện",
+        "Wind": "Điện gió",
+        "Solar PV": "Điện mặt trời (PV)"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu phân tích công suất lắp đặt toàn cầu của thủy điện, điện gió và điện mặt trời từ năm 2010 đến năm 2030. Cả ba công nghệ đều mở rộng đáng kể nhưng thứ hạng bị đảo ngược hoàn toàn: thủy điện từng dẫn đầu năm 2010 (920 GW) được dự báo sẽ tụt xuống thứ ba vào năm 2030 (1,450 GW), nhường ngôi đầu cho điện mặt trời (2,450 GW) và vị trí thứ hai cho điện gió (1,620 GW).",
+    "modelSentences": [
+      {
+        "en": "The line graph depicts global installed capacity for hydropower, wind, and solar PV between 2010 and 2020, together with projections up to 2030.",
+        "vi": "Biểu đồ đường mô tả công suất lắp đặt toàn cầu của thủy điện, điện gió và điện mặt trời từ năm 2010 đến năm 2020, kèm theo các dự báo đến năm 2030."
+      },
+      {
+        "en": "Overall, capacity across all three technologies is set to expand substantially, resulting in a complete reversal of rankings.",
+        "vi": "Nhìn chung, công suất của cả ba công nghệ đều được dự báo mở rộng mạnh mẽ, dẫn đến sự đảo ngược hoàn toàn về thứ hạng."
+      },
+      {
+        "en": "While hydropower dominated in 2010, solar PV is projected to surge into first place by 2030, with wind also overtaking hydropower.",
+        "vi": "Trong khi thủy điện chiếm ưu thế vào năm 2010, điện mặt trời được dự kiến sẽ vươn lên vị trí số một vào năm 2030, đồng thời điện gió cũng vượt qua thủy điện."
+      },
+      {
+        "en": "Solar PV and wind began from modest levels in 2010 at 40 GW and 180 GW respectively.",
+        "vi": "Điện mặt trời và điện gió khởi đầu từ các mức khiêm tốn vào năm 2010, lần lượt ở mức 40 GW và 180 GW."
+      },
+      {
+        "en": "Both technologies grew rapidly over the following decade, reaching nearly identical capacities by 2020 of 710 GW for solar and 730 GW for wind.",
+        "vi": "Cả hai công nghệ đều phát triển nhanh chóng trong thập kỷ tiếp theo, đạt mức công suất gần như tương đương vào năm 2020 với 710 GW cho điện mặt trời và 730 GW cho điện gió."
+      },
+      {
+        "en": "Thereafter, solar PV is forecast to accelerate sharply to 1,480 GW in 2025 and 2,450 GW in 2030.",
+        "vi": "Sau đó, điện mặt trời được dự báo tăng tốc mạnh mẽ lên 1,480 GW vào năm 2025 và 2,450 GW vào năm 2030."
+      },
+      {
+        "en": "Wind capacity is similarly expected to climb, reaching 1,620 GW by the end of the period.",
+        "vi": "Công suất điện gió cũng được kỳ vọng tăng lên tương tự, đạt mức 1,620 GW vào cuối giai đoạn."
+      },
+      {
+        "en": "By contrast, hydropower expanded at a steadier pace.",
+        "vi": "Ngược lại, thủy điện mở rộng với nhịp độ ổn định hơn."
+      },
+      {
+        "en": "Starting at 920 GW in 2010, it rose to 1,210 GW in 2020 and is predicted to reach 1,450 GW in 2030, falling behind both solar and wind.",
+        "vi": "Khởi điểm ở mức 920 GW năm 2010, công suất thủy điện tăng lên 1,210 GW năm 2020 và được dự đoán đạt 1,450 GW vào năm 2030, tụt lại phía sau cả điện mặt trời lẫn điện gió."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "resulting in a complete reversal of rankings",
+        "lemma": "result in a complete reversal of rankings",
+        "pos": "phrase",
+        "viMeaning": "dẫn đến sự đảo ngược hoàn toàn về thứ hạng",
+        "explanationVi": "Cụm kết quả dùng rất hiệu quả trong overview khi thứ tự đầu bảng và cuối bảng đổi chỗ cho nhau hoàn toàn."
+      },
+      {
+        "term": "is set to expand substantially",
+        "lemma": "be set to expand substantially",
+        "pos": "phrase",
+        "viMeaning": "được dự kiến sẽ mở rộng đáng kể",
+        "explanationVi": "Cấu trúc be set to + V dùng thay cho be expected to hoặc be projected to để tránh lặp cấu trúc dự báo."
+      },
+      {
+        "term": "reaching nearly identical capacities",
+        "lemma": "reach nearly identical capacities",
+        "pos": "phrase",
+        "viMeaning": "đạt mức công suất gần như ngang bằng",
+        "explanationVi": "Giúp nhóm hai số liệu sát nhau (như 710 GW và 730 GW) thành một điểm nhấn so sánh rõ ràng."
+      },
+      {
+        "term": "expanded at a steadier pace",
+        "lemma": "expand at a steadier pace",
+        "pos": "phrase",
+        "viMeaning": "mở rộng với nhịp độ ổn định hơn",
+        "explanationVi": "Dùng để đối lập một đường tăng chậm đều với những đường tăng vọt trong cùng biểu đồ."
+      }
+    ]
+  },
+  {
+    "id": "wt1-008",
+    "promptVi": "Biểu đồ đường dưới đây cho thấy lượng khách hằng năm tại ba chi nhánh thư viện công cộng ở một thành phố cỡ vừa từ năm 2014 đến năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng khách hằng năm tại ba chi nhánh thư viện công cộng (2014 đến 2024)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Lượng khách (nghìn lượt)",
+      "unitVi": "nghìn lượt khách",
+      "categoriesVi": {
+        "2014": "2014",
+        "2016": "2016",
+        "2018": "2018",
+        "2020": "2020",
+        "2022": "2022",
+        "2024": "2024"
+      },
+      "seriesVi": {
+        "Central Branch": "Chi nhánh Trung tâm",
+        "Northside Branch": "Chi nhánh Phía Bắc",
+        "Harbour Branch": "Chi nhánh Bến Cảng"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu theo dõi lượng khách tại ba chi nhánh thư viện từ năm 2014 đến năm 2024. Tất cả các chi nhánh đều giảm sâu vào năm 2020 rồi hồi phục đến năm 2024: chi nhánh Trung tâm luôn đông khách nhất (150 nghìn năm 2024), chi nhánh Phía Bắc là nơi duy nhất vượt mốc đỉnh trước năm 2020 (đạt 94 nghìn), còn chi nhánh Bến Cảng chỉ phục hồi một phần lên 48 nghìn.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks annual visitor numbers across three public library branches from 2014 to 2024.",
+        "vi": "Biểu đồ đường theo dõi số lượt khách hằng năm tại ba chi nhánh thư viện công cộng từ năm 2014 đến năm 2024."
+      },
+      {
+        "en": "Overall, all three branches experienced a sharp downturn in 2020 followed by a recovery through 2024.",
+        "vi": "Nhìn chung, cả ba chi nhánh đều trải qua một đợt sụt giảm mạnh vào năm 2020 và sau đó phục hồi cho đến năm 2024."
+      },
+      {
+        "en": "The Central Branch remained the busiest throughout, while Northside was the only branch to surpass its pre-2020 peak by the end of the period.",
+        "vi": "Chi nhánh Trung tâm luôn đông khách nhất trong suốt giai đoạn, trong khi chi nhánh Phía Bắc là nơi duy nhất vượt qua mức đỉnh trước năm 2020 vào cuối kỳ."
+      },
+      {
+        "en": "Between 2014 and 2018, attendance grew modestly at the Central and Northside branches, rising from 145 thousand to 160 thousand and from 82 thousand to 88 thousand respectively.",
+        "vi": "Từ năm 2014 đến năm 2018, lượng khách tăng nhẹ tại chi nhánh Trung tâm và chi nhánh Phía Bắc, lần lượt tăng từ 145 nghìn lên 160 nghìn và từ 82 nghìn lên 88 nghìn."
+      },
+      {
+        "en": "Over the same four years, Harbour Branch saw a gradual decline from 64 thousand to 55 thousand.",
+        "vi": "Trong cùng bốn năm đó, chi nhánh Bến Cảng ghi nhận mức giảm dần từ 64 nghìn xuống 55 nghìn."
+      },
+      {
+        "en": "In 2020, visitor numbers plummeted across the board, hitting lows of 58 thousand at Central, 34 thousand at Northside, and just 22 thousand at Harbour.",
+        "vi": "Vào năm 2020, lượng khách lao dốc đồng loạt, chạm đáy 58 nghìn tại Trung tâm, 34 nghìn tại Phía Bắc và chỉ 22 nghìn tại Bến Cảng."
+      },
+      {
+        "en": "After 2020, all branches regained visitors.",
+        "vi": "Sau năm 2020, tất cả các chi nhánh đều thu hút khách trở lại."
+      },
+      {
+        "en": "Central rebounded strongly to 118 thousand in 2022 and 150 thousand in 2024, approaching its earlier high.",
+        "vi": "Chi nhánh Trung tâm bật tăng mạnh lên 118 nghìn vào năm 2022 và 150 nghìn vào năm 2024, tiệm cận mức đỉnh trước đó."
+      },
+      {
+        "en": "Northside recovered even more completely, climbing to 94 thousand in 2024.",
+        "vi": "Chi nhánh Phía Bắc phục hồi còn trọn vẹn hơn nữa khi vươn lên 94 nghìn vào năm 2024."
+      },
+      {
+        "en": "By contrast, Harbour recovered only partially, ending at 48 thousand, still below its 2014 level.",
+        "vi": "Ngược lại, chi nhánh Bến Cảng chỉ hồi phục một phần, khép lại ở mức 48 nghìn, vẫn thấp hơn mức của năm 2014."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "experienced a sharp downturn",
+        "lemma": "experience a sharp downturn",
+        "pos": "phrase",
+        "viMeaning": "trải qua đợt sụt giảm mạnh",
+        "explanationVi": "Danh từ downturn chỉ một giai đoạn suy giảm rõ rệt của cả thị trường hoặc chuỗi số liệu theo năm."
+      },
+      {
+        "term": "visitor numbers plummeted across the board",
+        "lemma": "plummet across the board",
+        "pos": "phrase",
+        "viMeaning": "lượng khách lao dốc trên diện rộng",
+        "explanationVi": "Thành ngữ across the board diễn đạt tình trạng biến động xảy ra đồng loạt ở tất cả các nhóm hoặc địa điểm."
+      },
+      {
+        "term": "approaching its earlier high",
+        "lemma": "approach its earlier high",
+        "pos": "phrase",
+        "viMeaning": "tiệm cận mức đỉnh trước đó",
+        "explanationVi": "Cách diễn đạt súc tích khi số liệu hồi phục gần chạm lại kỷ lục cũ nhưng chưa vượt qua."
+      },
+      {
+        "term": "recovered only partially",
+        "lemma": "recover only partially",
+        "pos": "phrase",
+        "viMeaning": "chỉ phục hồi một phần",
+        "explanationVi": "Đặt only trước partially để nhấn mạnh mức độ hồi phục còn hạn chế so với trước khi sụt giảm."
+      }
+    ]
+  },
+  {
+    "id": "wt1-009",
+    "promptVi": "Biểu đồ đường dưới đây so sánh tỷ lệ khách hàng ngân hàng sử dụng ứng dụng ngân hàng di động theo bốn nhóm tuổi tại Vương quốc Anh từ năm 2015 đến năm 2023. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Mức độ sử dụng ngân hàng di động theo nhóm tuổi tại Anh (2015 đến 2023)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Tỷ lệ khách hàng ngân hàng",
+      "unitVi": "%",
+      "categoriesVi": {
+        "2015": "2015",
+        "2017": "2017",
+        "2019": "2019",
+        "2021": "2021",
+        "2023": "2023"
+      },
+      "seriesVi": {
+        "18-29": "18-29 tuổi",
+        "30-44": "30-44 tuổi",
+        "45-59": "45-59 tuổi",
+        "60+": "Từ 60 tuổi trở lên"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh tỷ lệ sử dụng ứng dụng ngân hàng di động của bốn nhóm tuổi tại Anh từ năm 2015 đến năm 2023. Mọi nhóm tuổi đều tăng đều đặn, trong đó hai nhóm trẻ nhất (18 đến 29 và 30 đến 44) duy trì tỷ lệ cao nhất và tiệm cận nhau vào năm 2023 (91% và 88%), còn nhóm từ 60 tuổi trở lên có tốc độ tăng tương đối nhanh nhất khi tăng gần gấp bốn lần từ 11% lên 43%.",
+    "modelSentences": [
+      {
+        "en": "The line chart compares mobile banking usage among UK bank customers across four age brackets between 2015 and 2023.",
+        "vi": "Biểu đồ đường so sánh tỷ lệ sử dụng ngân hàng di động trong nhóm khách hàng ngân hàng tại Anh qua bốn khung tuổi từ năm 2015 đến năm 2023."
+      },
+      {
+        "en": "Overall, mobile app adoption rose consistently in every age group over the eight-year period.",
+        "vi": "Nhìn chung, việc sử dụng ứng dụng di động đã tăng đều đặn ở mọi nhóm tuổi trong giai đoạn tám năm."
+      },
+      {
+        "en": "Younger customers recorded higher usage rates throughout, although the oldest age brackets also saw substantial relative gains.",
+        "vi": "Nhóm khách hàng trẻ tuổi ghi nhận tỷ lệ sử dụng cao hơn trong suốt giai đoạn, mặc dù các nhóm tuổi lớn hơn cũng có mức tăng tương đối đáng kể."
+      },
+      {
+        "en": "In 2015, 58% of customers aged 18 to 29 used mobile banking, ahead of the 30 to 44 bracket at 49%.",
+        "vi": "Năm 2015, có 58% khách hàng trong độ tuổi từ 18 đến 29 sử dụng ngân hàng di động, xếp trên nhóm từ 30 đến 44 tuổi ở mức 49%."
+      },
+      {
+        "en": "Both groups experienced steady expansion, reaching 78% and 72% respectively in 2019.",
+        "vi": "Cả hai nhóm đều tăng trưởng ổn định, lần lượt chạm mốc 78% và 72% vào năm 2019."
+      },
+      {
+        "en": "By 2023, adoption among the two youngest cohorts had converged closely, standing at 91% for 18 to 29 year-olds and 88% for those aged 30 to 44.",
+        "vi": "Đến năm 2023, tỷ lệ sử dụng ở hai nhóm tuổi trẻ nhất đã xích lại rất gần nhau, đạt 91% đối với nhóm 18 đến 29 tuổi và 88% đối với nhóm 30 đến 44 tuổi."
+      },
+      {
+        "en": "Usage among older customers started much lower but grew briskly.",
+        "vi": "Mức độ sử dụng ở nhóm khách hàng lớn tuổi khởi đầu thấp hơn nhiều nhưng tăng lên nhanh chóng."
+      },
+      {
+        "en": "The 45 to 59 group climbed from 28% in 2015 to 48% in 2019 and 69% in 2023.",
+        "vi": "Nhóm từ 45 đến 59 tuổi tăng từ 28% năm 2015 lên 48% năm 2019 và 69% vào năm 2023."
+      },
+      {
+        "en": "Meanwhile, adoption among customers aged 60 and over nearly quadrupled from 11% in 2015 to 43% in 2023, though this remained the lowest figure overall.",
+        "vi": "Trong khi đó, tỷ lệ sử dụng ở khách hàng từ 60 tuổi trở lên tăng gần gấp bốn lần từ 11% năm 2015 lên 43% vào năm 2023, dù đây vẫn là con số thấp nhất toàn bảng."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "across four age brackets",
+        "lemma": "across four age brackets",
+        "pos": "phrase",
+        "viMeaning": "qua bốn khung độ tuổi",
+        "explanationVi": "Cụm age brackets là cách paraphrase tự nhiên và chính xác cho age groups trong IELTS Writing Task 1."
+      },
+      {
+        "term": "had converged closely",
+        "lemma": "converge closely",
+        "pos": "phrase",
+        "viMeaning": "đã hội tụ sát lại gần nhau",
+        "explanationVi": "Động từ converge dùng rất hay khi hai đường có khoảng cách ban đầu dần tiến sát nhau về cuối giai đoạn."
+      },
+      {
+        "term": "grew briskly",
+        "lemma": "grow briskly",
+        "pos": "phrase",
+        "viMeaning": "tăng trưởng nhanh nhẹn, mạnh mẽ",
+        "explanationVi": "Trạng từ briskly mang sắc thái tăng nhanh nhưng ổn định, giúp đa dạng hóa vốn từ thay cho rapidly hay sharply."
+      },
+      {
+        "term": "nearly quadrupled from 11% to 43%",
+        "lemma": "nearly quadruple from ... to ...",
+        "pos": "phrase",
+        "viMeaning": "gần như tăng gấp bốn lần từ ... lên ...",
+        "explanationVi": "Dùng quadruple khi số liệu mới gấp khoảng bốn lần số liệu ban đầu, thể hiện kỹ năng xử lý tỷ lệ bội số."
+      }
+    ]
+  },
+  {
+    "id": "wt1-010",
+    "promptVi": "Biểu đồ đường dưới đây so sánh lượng khí thải carbon dioxide bình quân đầu người tại bốn quốc gia từ năm 1990 đến năm 2020, tính bằng tấn mét. Hãy tóm tắt thông tin bằng cách chọn lọc và trình bày những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng phát thải CO2 bình quân đầu người tại bốn quốc gia (1990 đến 2020)",
+      "xLabelVi": "Năm",
+      "yLabelVi": "Lượng phát thải (tấn mỗi người)",
+      "unitVi": "tấn mỗi người",
+      "categoriesVi": {
+        "1990": "1990",
+        "2000": "2000",
+        "2010": "2010",
+        "2020": "2020"
+      },
+      "seriesVi": {
+        "United States": "Hoa Kỳ",
+        "Germany": "Đức",
+        "China": "Trung Quốc",
+        "India": "Ấn Độ"
+      }
+    },
+    "modelSummaryVi": "Bài mẫu so sánh lượng phát thải CO2 bình quân đầu người tại Hoa Kỳ, Đức, Trung Quốc và Ấn Độ giai đoạn 1990 đến 2020. Xu hướng phân hóa rõ rệt giữa hai nhóm: Hoa Kỳ và Đức giảm đáng kể qua các thập kỷ, trong khi Trung Quốc và Ấn Độ lại tăng lên; Hoa Kỳ vẫn phát thải bình quân cao nhất dù đã giảm (13.7 tấn năm 2020), còn Trung Quốc tăng mạnh lên 7.6 tấn và vượt qua Đức (7.3 tấn).",
+    "modelSentences": [
+      {
+        "en": "The line graph illustrates per capita carbon dioxide emissions, measured in metric tonnes, across four countries from 1990 to 2020.",
+        "vi": "Biểu đồ đường minh họa lượng khí thải carbon dioxide bình quân đầu người, tính theo tấn mét, tại bốn quốc gia từ năm 1990 đến năm 2020."
+      },
+      {
+        "en": "Overall, emissions per person followed diverging paths: the United States and Germany reduced their levels over the period, whereas China and India saw upward trends.",
+        "vi": "Nhìn chung, lượng phát thải trên mỗi người đi theo những hướng trái ngược: Hoa Kỳ và Đức giảm dần mức phát thải trong suốt giai đoạn, trong khi Trung Quốc và Ấn Độ có xu hướng tăng."
+      },
+      {
+        "en": "Despite falling after 2000, the United States consistently recorded the highest per capita output, while China overtook Germany by 2020.",
+        "vi": "Dù giảm sau năm 2000, Hoa Kỳ vẫn liên tục ghi nhận mức phát thải bình quân đầu người cao nhất, trong khi Trung Quốc đã vượt qua Đức vào năm 2020."
+      },
+      {
+        "en": "In 1990, the United States emitted 19.4 tonnes per person, edging up to a peak of 20.1 tonnes in 2000 before declining steadily to 17.5 tonnes in 2010 and 13.7 tonnes in 2020.",
+        "vi": "Năm 1990, Hoa Kỳ thải ra 19.4 tấn mỗi người, nhích lên đỉnh 20.1 tấn vào năm 2000 trước khi giảm đều xuống 17.5 tấn năm 2010 và 13.7 tấn vào năm 2020."
+      },
+      {
+        "en": "Germany exhibited a continuous downward trend throughout the three decades, dropping from 12.0 tonnes per person in 1990 to 9.7 tonnes in 2010 and 7.3 tonnes in 2020.",
+        "vi": "Đức thể hiện xu hướng giảm liên tục trong suốt ba thập kỷ, hạ từ 12.0 tấn mỗi người vào năm 1990 xuống 9.7 tấn năm 2010 và 7.3 tấn năm 2020."
+      },
+      {
+        "en": "Conversely, China's per capita emissions rose modestly from 2.1 to 2.7 tonnes between 1990 and 2000, then surged to 6.5 tonnes in 2010 and reached 7.6 tonnes in 2020, narrowly surpassing Germany.",
+        "vi": "Ngược lại, lượng phát thải bình quân đầu người của Trung Quốc tăng nhẹ từ 2.1 lên 2.7 tấn từ năm 1990 đến năm 2000, sau đó tăng vọt lên 6.5 tấn vào năm 2010 và đạt 7.6 tấn vào năm 2020, vượt sát nút Đức."
+      },
+      {
+        "en": "India experienced steady but much smaller growth, climbing from 0.7 tonnes per person in 1990 to 1.8 tonnes in 2020.",
+        "vi": "Ấn Độ có mức tăng ổn định nhưng thấp hơn nhiều, nhích từ 0.7 tấn mỗi người vào năm 1990 lên 1.8 tấn vào năm 2020."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "followed diverging paths",
+        "lemma": "follow diverging paths",
+        "pos": "phrase",
+        "viMeaning": "đi theo những hướng phân hóa trái ngược",
+        "explanationVi": "Cụm từ đắt giá cho phần overview khi một nửa đối tượng tăng còn nửa kia giảm."
+      },
+      {
+        "term": "consistently recorded the highest per capita output",
+        "lemma": "consistently record the highest per capita output",
+        "pos": "phrase",
+        "viMeaning": "liên tục ghi nhận mức phát thải bình quân cao nhất",
+        "explanationVi": "Từ output kết hợp với per capita giúp paraphrase cho emissions per person một cách tự nhiên."
+      },
+      {
+        "term": "exhibited a continuous downward trend",
+        "lemma": "exhibit a continuous downward trend",
+        "pos": "phrase",
+        "viMeaning": "thể hiện xu hướng giảm liên tục",
+        "explanationVi": "Động từ exhibit mang văn phong trang trọng hơn showed, rất phù hợp cho câu mở đầu đoạn thân bài."
+      },
+      {
+        "term": "narrowly surpassing Germany",
+        "lemma": "narrowly surpass",
+        "pos": "phrase",
+        "viMeaning": "vượt qua một cách sát nút",
+        "explanationVi": "Dùng trạng từ narrowly khi hai con số vượt nhau với chênh lệch nhỏ, như 7.6 tấn so với 7.3 tấn."
+      }
+    ]
+  }
+]

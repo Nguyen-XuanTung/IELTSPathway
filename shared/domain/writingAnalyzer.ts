@@ -10,10 +10,21 @@ export interface OfflineWritingAnalysisInput {
 interface PatternDetector {
   regex: RegExp;
   category: ExaminerErrorItem["category"];
-  criterion: "Task Achievement / Task Response" | "Coherence and Cohesion" | "Lexical Resource" | "Grammatical Range and Accuracy";
+  criterion:
+    | "Task Achievement / Task Response"
+    | "Coherence and Cohesion"
+    | "Lexical Resource"
+    | "Grammatical Range and Accuracy";
   severity: ExaminerErrorItem["severity"];
+  problemLabelVi: string;
   explanationVi: string;
+  whyVi: string;
+  transferRuleVi: string;
+  examplePatternEn: string;
+  examplePatternVi: string;
   suggestion: (match: string) => string;
+  intendedMeaningVi?: (match: string) => string;
+  correctedVi?: (match: string, fixed: string) => string;
 }
 
 const VIET_L1_DETECTORS: PatternDetector[] = [
@@ -22,8 +33,15 @@ const VIET_L1_DETECTORS: PatternDetector[] = [
     category: "other",
     criterion: "Grammatical Range and Accuracy",
     severity: "high",
+    problemLabelVi: "Dùng thừa liên từ tương phản ('although ... but')",
     explanationVi:
       "Trong tiếng Anh không dùng cả 'although' và 'but' trong cùng một câu vì hai từ này đã mang nghĩa nhượng bộ.",
+    whyVi:
+      "Tiếng Việt hay nói 'Mặc dù... nhưng...', nhưng trong tiếng Anh 'although' đã nối hai mệnh đề nên thêm 'but' làm câu bị thừa từ nối.",
+    transferRuleVi:
+      "Chỉ giữ một liên từ: dùng 'Although A, B' HOẶC 'A, but B'. Không viết cả hai trong cùng một câu.",
+    examplePatternEn: "Although solar panels are expensive initially, they lower electricity bills.",
+    examplePatternVi: "Mặc dù pin mặt trời ban đầu đắt, chúng làm giảm hóa đơn tiền điện.",
     suggestion: (m) => m.replace(/\bbut\b/i, "").replace(/\s{2,}/g, " "),
   },
   {
@@ -31,17 +49,50 @@ const VIET_L1_DETECTORS: PatternDetector[] = [
     category: "other",
     criterion: "Grammatical Range and Accuracy",
     severity: "high",
+    problemLabelVi: "Dùng thừa cặp liên từ ('because ... so')",
     explanationVi:
       "Không dùng đồng thời 'because' và 'so' trong một câu. Chỉ giữ lại một từ nối nguyên nhân hoặc kết quả.",
+    whyVi:
+      "Dịch thẳng từ 'Vì... nên...' sang tiếng Anh tạo thành hai liên từ nối cho cùng một cặp mệnh đề.",
+    transferRuleVi:
+      "Chọn một cách: 'Because A, B' (bỏ 'so') HOẶC 'A, so B' (bỏ 'because').",
+    examplePatternEn: "Because rents rose steeply, many workers moved to outer suburbs.",
+    examplePatternVi: "Vì tiền thuê nhà tăng vọt, nhiều người lao động đã chuyển ra vùng ngoại ô.",
     suggestion: (m) => m.replace(/\bso\b/i, "").replace(/\s{2,}/g, " "),
+  },
+  {
+    regex: /\bthe number of\s+[a-z]+\s+(?:is|are|was|were)\s+(?:increased|decreased|declined|dropped|risen|fallen)\b/gi,
+    category: "tense_error",
+    criterion: "Grammatical Range and Accuracy",
+    severity: "high",
+    problemLabelVi: "Hòa hợp chủ vị và thể chủ động/bị động của động từ xu hướng",
+    explanationVi:
+      "Chủ ngữ chính là 'the number' (số ít) và động từ tăng/giảm tự nhiên (increase, decrease, decline, drop) không dùng ở thể bị động khi mô tả xu hướng.",
+    whyVi:
+      "Thứ nhất, 'number' mới là chủ ngữ chính (số ít) chứ không phải danh từ số nhiều đứng sau 'of'. Thứ hai, số liệu tự tăng hoặc giảm nên giữ ở thể chủ động, không chia 'was/were + V3'.",
+    transferRuleVi:
+      "Với cấu trúc 'the number of + N(số nhiều)', luôn chia động từ theo danh từ 'number' và giữ các động từ xu hướng (increase, rise, fall, decline) ở dạng chủ động.",
+    examplePatternEn: "The number of online shoppers rose steadily.",
+    examplePatternVi: "Số lượng người mua sắm trực tuyến đã tăng đều đặn.",
+    suggestion: (m) => m.replace(/\s+(?:is|are|was|were)\s+/i, " "),
+    intendedMeaningVi: () => "Bạn đang muốn diễn đạt rằng số lượng đối tượng này đã tăng hoặc giảm.",
+    correctedVi: (_m, fixed) =>
+      `Bản sửa chuẩn xác hơn: "${fixed}" diễn đạt đúng ngữ pháp việc số lượng tự tăng hoặc giảm.`,
   },
   {
     regex: /\b(is|are|was|were|been)\s+(happened|occurred|appeared|disappeared|risen|fallen)\b/gi,
     category: "tense_error",
     criterion: "Grammatical Range and Accuracy",
     severity: "high",
+    problemLabelVi: "Chia bị động sai cho nội động từ",
     explanationVi:
       "Các nội động từ như happen, occur, appear, rise, fall không chia ở dạng bị động với 'be + V3'.",
+    whyVi:
+      "Những động từ này không có tân ngữ tác động trực tiếp nên tiếng Anh luôn dùng ở dạng chủ động.",
+    transferRuleVi:
+      "Ghi nhớ nhóm nội động từ phổ biến: happen, occur, appear, disappear, rise, fall. Không bao giờ đặt is/are/was/were trước chúng như dạng bị động.",
+    examplePatternEn: "Serious flooding occurred in coastal towns.",
+    examplePatternVi: "Tình trạng ngập lụt nghiêm trọng đã xảy ra ở các thị trấn ven biển.",
     suggestion: (m) => m.replace(/^(is|are|was|were|been)\s+/i, ""),
   },
   {
@@ -49,8 +100,15 @@ const VIET_L1_DETECTORS: PatternDetector[] = [
     category: "countable_uncountable",
     criterion: "Grammatical Range and Accuracy",
     severity: "high",
+    problemLabelVi: "Thêm số nhiều 's' vào danh từ không đếm được",
     explanationVi:
       "Đây là danh từ không đếm được trong tiếng Anh học thuật nên không thêm 's' ở cuối.",
+    whyVi:
+      "Trong tiếng Anh, những danh từ chỉ khối thông tin/nghiên cứu/giao thông này luôn ở dạng không đếm được, không mang đuôi số nhiều.",
+    transferRuleVi:
+      "Khi muốn nói nhiều thông tin hoặc nghiên cứu, giữ nguyên dạng gốc và dùng từ chỉ lượng như 'much / a great deal of / pieces of' thay vì thêm -s.",
+    examplePatternEn: "Further research is needed before drawing conclusions.",
+    examplePatternVi: "Cần thêm nghiên cứu trước khi rút ra kết luận.",
     suggestion: (m) => m.slice(0, -1),
   },
   {
@@ -58,8 +116,15 @@ const VIET_L1_DETECTORS: PatternDetector[] = [
     category: "countable_uncountable",
     criterion: "Lexical Resource",
     severity: "medium",
+    problemLabelVi: "Nhầm lẫn 'amount of' với 'number of'",
     explanationVi:
       "'amount of' chỉ đi với danh từ không đếm được. Với danh từ đếm được số nhiều cần dùng 'number of'.",
+    whyVi:
+      "Các danh từ như people, students, visitors, cars đếm được từng đơn vị riêng lẻ nên phải đi với 'number of'.",
+    transferRuleVi:
+      "Đếm được từng chiếc/người -> a number of / the number of. Không đếm được (water, money, time) -> an amount of.",
+    examplePatternEn: "A growing number of commuters choose bicycles.",
+    examplePatternVi: "Ngày càng có nhiều người đi làm chọn xe đạp.",
     suggestion: (m) => m.replace(/amount of/i, "number of"),
   },
   {
@@ -67,8 +132,15 @@ const VIET_L1_DETECTORS: PatternDetector[] = [
     category: "unnatural_lexis",
     criterion: "Lexical Resource",
     severity: "medium",
+    problemLabelVi: "Diễn đạt thiếu tự nhiên khi nêu quan điểm cá nhân",
     explanationVi:
       "Người bản xứ không dùng 'according to me' để nêu quan điểm cá nhân. Hãy dùng 'in my view' hoặc 'from my perspective'.",
+    whyVi:
+      "'According to' chỉ dùng để trích dẫn nguồn khác hoặc người khác, không đi với 'me'.",
+    transferRuleVi:
+      "Khi muốn nói theo ý tôi, dùng cố định 'in my view', 'in my opinion' hoặc 'from my perspective'.",
+    examplePatternEn: "In my view, governments should invest more in public transit.",
+    examplePatternVi: "Theo quan điểm của tôi, chính phủ nên đầu tư nhiều hơn vào giao thông công cộng.",
     suggestion: () => "in my view",
   },
   {
@@ -76,8 +148,15 @@ const VIET_L1_DETECTORS: PatternDetector[] = [
     category: "other",
     criterion: "Grammatical Range and Accuracy",
     severity: "high",
+    problemLabelVi: "Thừa giới từ 'of' sau 'despite'",
     explanationVi:
       "'despite' đi trực tiếp với danh từ hoặc V-ing, không có giới từ 'of' đi kèm (chỉ 'in spite of' mới có 'of').",
+    whyVi:
+      "Nhiều người học trộn lẫn hai cụm đồng nghĩa 'despite' và 'in spite of'.",
+    transferRuleVi:
+      "Chỉ chọn một trong hai: 'despite + N/V-ing' HOẶC 'in spite of + N/V-ing', không trộn hai cụm lại.",
+    examplePatternEn: "Despite the high initial cost, solar panels save money over time.",
+    examplePatternVi: "Mặc dù chi phí ban đầu cao, pin mặt trời tiết kiệm tiền về lâu dài.",
     suggestion: () => "despite",
   },
   {
@@ -85,8 +164,15 @@ const VIET_L1_DETECTORS: PatternDetector[] = [
     category: "preposition_by_to",
     criterion: "Task Achievement / Task Response",
     severity: "medium",
+    problemLabelVi: "Kiểm tra giới từ mô tả khoảng thời gian và mức đích",
     explanationVi:
       "Kiểm tra lại giới từ 'to' (chỉ mức đích) và 'by' (chỉ mức chênh lệch tăng thêm hoặc giảm đi).",
+    whyVi:
+      "Khi đặt 'between ... and ...' cạnh mốc phần trăm, hãy bảo đảm con số đích là giá trị cuối kỳ chứ không phải mức chênh lệch.",
+    transferRuleVi:
+      "Tăng từ A lên B trong khoảng thời gian: rose from A to B between Year 1 and Year 2.",
+    examplePatternEn: "The proportion rose from 15% to 42% between 2010 and 2020.",
+    examplePatternVi: "Tỷ lệ đã tăng từ 15% lên 42% trong giai đoạn 2010 đến 2020.",
     suggestion: (m) => m,
   },
   {
@@ -94,20 +180,104 @@ const VIET_L1_DETECTORS: PatternDetector[] = [
     category: "percentage_vs_point",
     criterion: "Task Achievement / Task Response",
     severity: "medium",
+    problemLabelVi: "Nhầm giữa '%' và 'percentage points'",
     explanationVi:
       "Khi nói mức chênh lệch giữa hai số phần trăm (ví dụ từ 20% lên 25%), cần dùng 'percentage points' thay cho '%'.",
-    suggestion: (m) => m,
+    whyVi:
+      "Nếu viết 'increased by 5% from 20%', người đọc có thể hiểu là 20% tăng thêm 5% của chính nó thành 21%, thay vì thành 25%.",
+    transferRuleVi:
+      "Hiệu số của hai con số % luôn là 'percentage points' (điểm phần trăm), hoặc viết thẳng 'rose from 20% to 25%'.",
+    examplePatternEn: "The rate increased by 5 percentage points, from 20% to 25%.",
+    examplePatternVi: "Tỷ lệ đã tăng thêm 5 điểm phần trăm, từ 20% lên 25%.",
+    suggestion: (m) => m.replace(/%\s+from\b/i, " percentage points from"),
   },
   {
     regex: /\b(very|really)\s+(important|good|bad|big|small|many)\b/gi,
     category: "unnatural_lexis",
     criterion: "Lexical Resource",
     severity: "low",
+    problemLabelVi: "Từ vựng còn đơn giản ('very + tính từ thường')",
     explanationVi:
       "Trong văn viết học thuật, nên thay các cụm 'very + tính từ đơn giản' bằng tính từ chính xác theo ngữ cảnh (crucial, considerable, detrimental).",
-    suggestion: (m) => m,
+    whyVi:
+      "Dùng tính từ học thuật đúng sắc thái giúp câu súc tích và nâng điểm Lexical Resource hơn so với ghép 'very' liên tục.",
+    transferRuleVi:
+      "Thay 'very important' -> 'crucial / vital', 'very big' -> 'substantial / considerable', 'very bad' -> 'detrimental / severe'.",
+    examplePatternEn: "Affordable childcare plays a crucial role in workforce participation.",
+    examplePatternVi: "Dịch vụ giữ trẻ giá hợp lý đóng vai trò thiết yếu đối với sự tham gia lực lượng lao động.",
+    suggestion: (m) => {
+      const lower = m.toLowerCase();
+      if (lower.includes("important")) return "crucial";
+      if (lower.includes("good")) return "beneficial";
+      if (lower.includes("bad")) return "detrimental";
+      if (lower.includes("big")) return "substantial";
+      if (lower.includes("small")) return "negligible";
+      if (lower.includes("many")) return "numerous";
+      return m;
+    },
   },
 ];
+
+function findSentenceWithFragment(sentences: string[], fragment: string): string | undefined {
+  const lowerFrag = fragment.toLowerCase();
+  return sentences.find((s) => s.toLowerCase().includes(lowerFrag));
+}
+
+export function detectVietnameseL1Errors(
+  text: string,
+  firstCriterionName = "Task Response",
+): {
+  errors: ExaminerErrorItem[];
+  criterionNotes: Array<{ criterion: string; note: string }>;
+} {
+  const sentences = text
+    .split(/(?<=[.!?])\s+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const errors: ExaminerErrorItem[] = [];
+  const criterionNotes: Array<{ criterion: string; note: string }> = [];
+
+  for (const detector of VIET_L1_DETECTORS) {
+    const matches = text.match(detector.regex);
+    if (!matches) continue;
+    for (const m of matches.slice(0, 2)) {
+      const cleanMatch = m.trim();
+      const correction = detector.suggestion(cleanMatch);
+      const sentOrig = findSentenceWithFragment(sentences, cleanMatch);
+      const sentFixed =
+        sentOrig && correction !== cleanMatch
+          ? sentOrig.replace(cleanMatch, correction)
+          : undefined;
+      errors.push({
+        original: cleanMatch,
+        correction,
+        category: detector.category,
+        severity: detector.severity,
+        explanationVi: detector.explanationVi,
+        kind: "actual_error",
+        problemLabelVi: detector.problemLabelVi,
+        whyVi: detector.whyVi,
+        transferRuleVi: detector.transferRuleVi,
+        examplePatternEn: detector.examplePatternEn,
+        examplePatternVi: detector.examplePatternVi,
+        intendedMeaningVi: detector.intendedMeaningVi?.(cleanMatch),
+        correctedVi: detector.correctedVi?.(cleanMatch, correction),
+        sentenceOriginal: sentOrig,
+        sentenceCorrected: sentFixed,
+      });
+      const targetCrit =
+        detector.criterion === "Task Achievement / Task Response"
+          ? firstCriterionName
+          : detector.criterion;
+      criterionNotes.push({
+        criterion: targetCrit,
+        note: `${cleanMatch}: ${detector.explanationVi}`,
+      });
+    }
+  }
+
+  return { errors, criterionNotes };
+}
 
 const MECHANICAL_LINKERS = [
   "firstly",
@@ -150,26 +320,10 @@ export function analyzeWritingOffline(input: OfflineWritingAnalysisInput): Writi
   const firstCriterionName =
     input.taskType === "writing_task_1" ? "Task Achievement" : "Task Response";
 
-  for (const detector of VIET_L1_DETECTORS) {
-    const matches = text.match(detector.regex);
-    if (matches) {
-      for (const m of matches.slice(0, 2)) {
-        const cleanMatch = m.trim();
-        detectedErrors.push({
-          original: cleanMatch,
-          correction: detector.suggestion(cleanMatch),
-          category: detector.category,
-          severity: detector.severity,
-          explanationVi: detector.explanationVi,
-          kind: "actual_error",
-        });
-        const targetCrit =
-          detector.criterion === "Task Achievement / Task Response"
-            ? firstCriterionName
-            : detector.criterion;
-        criterionErrorMap[targetCrit]?.push(`${cleanMatch}: ${detector.explanationVi}`);
-      }
-    }
+  const l1Check = detectVietnameseL1Errors(text, firstCriterionName);
+  detectedErrors.push(...l1Check.errors);
+  for (const item of l1Check.criterionNotes) {
+    criterionErrorMap[item.criterion]?.push(item.note);
   }
 
   // Sentence-by-sentence diagnostics (length, comma-splice heuristic, detector hits)

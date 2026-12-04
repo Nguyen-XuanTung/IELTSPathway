@@ -1,0 +1,784 @@
+[
+  {
+    "id": "wt1-051",
+    "promptVi": "Bảng dưới đây cung cấp thông tin về các hệ thống đường sắt ngầm tại sáu thành phố lớn theo ba tiêu chí: năm khai trương, tổng chiều dài tuyến đường và lượng hành khách hằng năm.",
+    "visual": {
+      "titleVi": "Mạng lưới đường sắt ngầm tại sáu thành phố",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu so sánh sáu mạng lưới đường sắt ngầm tại các đô thị lớn về năm mở cửa, tổng chiều dài đường ray và lượng hành khách mỗi năm. Nhìn chung, các hệ thống lâu đời ở London và New York có tuyến đường dài nhất, trong khi hai hệ thống tại châu Á ở Tokyo và Seoul phục vụ lượng hành khách hằng năm lớn hơn đáng kể dù tuyến đường ở Tokyo ngắn hơn.",
+    "modelSentences": [
+      {
+        "en": "The table compares six major metropolitan underground railway networks in terms of their opening date, total track length, and yearly ridership.",
+        "vi": "Bảng số liệu so sánh sáu mạng lưới đường sắt ngầm tại các đô thị lớn xét về thời điểm mở cửa, tổng chiều dài đường ray và lượng hành khách hằng năm."
+      },
+      {
+        "en": "Overall, older networks in London and New York feature the longest routes, whereas the two Asian systems in Tokyo and Seoul carry significantly more passengers annually despite shorter track lengths in Tokyo's case.",
+        "vi": "Nhìn chung, các mạng lưới lâu đời hơn ở London và New York sở hữu những tuyến đường dài nhất, trong khi hai hệ thống tại châu Á ở Tokyo và Seoul vận chuyển lượng hành khách mỗi năm lớn hơn đáng kể dù chiều dài đường ray của Tokyo ngắn hơn."
+      },
+      {
+        "en": "Among the earliest systems, London opened first in 1863 and remains the longest at 402 km, transporting 1180 million passengers each year.",
+        "vi": "Trong số những hệ thống ra đời sớm nhất, London mở cửa đầu tiên vào năm 1863 và vẫn giữ vị trí dài nhất với 402 km, vận chuyển 1180 triệu lượt hành khách mỗi năm."
+      },
+      {
+        "en": "New York follows closely in route length at 399 km, having commenced operations in 1904, with a comparable annual ridership of 1120 million.",
+        "vi": "Theo sát về chiều dài tuyến là New York với 399 km, bắt đầu đi vào hoạt động từ năm 1904, cùng lượng hành khách hằng năm tương đương ở mức 1120 triệu lượt."
+      },
+      {
+        "en": "Paris launched in 1900 with a shorter 226 km network, yet it accommodates 1410 million riders per year, exceeding both London and New York.",
+        "vi": "Paris ra mắt năm 1900 với mạng lưới ngắn hơn chỉ dài 226 km, nhưng lại phục vụ tới 1410 triệu lượt khách mỗi năm, vượt qua cả London và New York."
+      },
+      {
+        "en": "In contrast, Madrid opened in 1919 and covers 294 km, but attracts the lowest passenger volume at just 650 million.",
+        "vi": "Trái lại, Madrid mở cửa năm 1919 và trải dài 294 km, song chỉ thu hút lượng hành khách thấp nhất ở mức 650 triệu lượt."
+      },
+      {
+        "en": "Meanwhile, Tokyo, inaugurated in 1927, has the shortest network at 195 km while recording the highest ridership at 2490 million.",
+        "vi": "Trong khi đó, Tokyo được khánh thành vào năm 1927 có mạng lưới ngắn nhất với 195 km nhưng lại ghi nhận lượng hành khách cao nhất, đạt 2490 triệu lượt."
+      },
+      {
+        "en": "Seoul, the newest network opened in 1974, spans 327 km and serves 2150 million commuters annually.",
+        "vi": "Seoul, mạng lưới mới nhất mở cửa vào năm 1974, trải dài 327 km và phục vụ 2150 triệu lượt người đi lại hằng năm."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "in terms of their opening date, total track length, and yearly ridership",
+        "lemma": "in terms of",
+        "pos": "phrase",
+        "viMeaning": "xét về thời điểm mở cửa, tổng chiều dài đường ray và lượng hành khách hằng năm",
+        "explanationVi": "Dùng cụm in terms of ở câu mở bài để liệt kê các tiêu chí so sánh một cách trang trọng và tự nhiên."
+      },
+      {
+        "term": "commenced operations in",
+        "lemma": "commence operations in",
+        "pos": "phrase",
+        "viMeaning": "bắt đầu đi vào hoạt động vào năm",
+        "explanationVi": "Cách diễn đạt học thuật thay thế cho opened in khi mô tả năm khai trương của một hệ thống hoặc cơ sở."
+      },
+      {
+        "term": "accommodates ... riders per year",
+        "lemma": "accommodate riders per year",
+        "pos": "phrase",
+        "viMeaning": "phục vụ ... lượt hành khách mỗi năm",
+        "explanationVi": "Động từ accommodate giúp đa dạng hóa cách diễn đạt bên cạnh transport hay carry khi nói về sức chứa và lượng khách."
+      },
+      {
+        "term": "while recording the highest ridership at",
+        "lemma": "record the highest ridership at",
+        "pos": "phrase",
+        "viMeaning": "trong khi ghi nhận lượng hành khách cao nhất ở mức",
+        "explanationVi": "Cấu trúc while + V-ing dùng để đối chiếu hai số liệu tương phản trong cùng một đối tượng."
+      }
+    ]
+  },
+  {
+    "id": "wt1-052",
+    "promptVi": "Bảng số liệu tóm tắt tỷ lệ biết chữ ở người trưởng thành, số năm đi học trung bình và GDP bình quân đầu người tại năm quốc gia đang phát triển trong năm 2022.",
+    "visual": {
+      "titleVi": "Tỷ lệ biết chữ, thời gian đi học và GDP bình quân đầu người tại năm quốc gia (2022)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu cung cấp thông tin về tỷ lệ biết chữ của người trưởng thành, số năm học chính quy trung bình và GDP bình quân đầu người ở năm quốc gia vào năm 2022. Nhìn chung, những nước có tỷ lệ biết chữ cao hơn và thời gian đi học dài hơn thường tạo ra sản lượng kinh tế bình quân đầu người lớn hơn, với Chile dẫn đầu vượt trội ở cả ba chỉ số, dù tỷ lệ biết chữ cao hơn không phải lúc nào cũng tương ứng với thu nhập cao hơn ở nhóm nước xếp sau.",
+    "modelSentences": [
+      {
+        "en": "The table provides data on adult literacy, average years of formal education, and GDP per capita across five countries in 2022.",
+        "vi": "Bảng số liệu cung cấp dữ liệu về tỷ lệ biết chữ ở người trưởng thành, số năm giáo dục chính quy trung bình và GDP bình quân đầu người tại năm quốc gia vào năm 2022."
+      },
+      {
+        "en": "Overall, nations with higher literacy rates and longer schooling tended to generate greater economic output per person, with Chile leading all three measures by a wide margin.",
+        "vi": "Nhìn chung, các quốc gia có tỷ lệ biết chữ cao hơn và thời gian đi học dài hơn có xu hướng tạo ra sản lượng kinh tế trên mỗi người lớn hơn, trong đó Chile dẫn đầu cả ba chỉ số với khoảng cách rất xa."
+      },
+      {
+        "en": "However, higher literacy did not always correspond to higher income among the lower-ranking countries.",
+        "vi": "Tuy nhiên, tỷ lệ biết chữ cao hơn không phải lúc nào cũng đi liền với thu nhập cao hơn trong nhóm các nước xếp hạng thấp hơn."
+      },
+      {
+        "en": "Chile recorded the strongest figures across the board, achieving a 97.1% literacy rate, 10.9 years of mean schooling, and a GDP per capita of 15.4 thousand USD.",
+        "vi": "Chile ghi nhận những con số cao nhất trên mọi phương diện, đạt tỷ lệ biết chữ 97.1%, trung bình 10.9 năm đi học và GDP bình quân đầu người ở mức 15.4 nghìn USD."
+      },
+      {
+        "en": "Although Indonesia and Vietnam matched Chile closely in literacy at 96.0% and 95.8% respectively, their average schooling durations were shorter, at 8.6 and 8.4 years, and their per-capita GDP stood at less than a third of Chile's level, at 4.8 thousand USD and 4.2 thousand USD.",
+        "vi": "Mặc dù Indonesia và Vietnam theo sát Chile về tỷ lệ biết chữ với lần lượt 96.0% và 95.8%, thời gian đi học trung bình của hai nước lại ngắn hơn, ở mức 8.6 và 8.4 năm, còn GDP bình quân đầu người chỉ bằng chưa đầy một phần ba mức của Chile, lần lượt đạt 4.8 nghìn USD và 4.2 nghìn USD."
+      },
+      {
+        "en": "In contrast, Kenya and Morocco lagged behind in educational attainment.",
+        "vi": "Ngược lại, Kenya và Morocco tụt lại phía sau về thành tựu giáo dục."
+      },
+      {
+        "en": "Kenya registered an 82.6% literacy rate and 6.7 years of schooling, yet posted the lowest GDP per capita at 2.1 thousand USD.",
+        "vi": "Kenya ghi nhận tỷ lệ biết chữ đạt 82.6% cùng 6.7 năm đi học, nhưng lại có mức GDP bình quân đầu người thấp nhất ở mức 2.1 nghìn USD."
+      },
+      {
+        "en": "Morocco had the lowest literacy rate at 75.9% and 6.1 years of schooling, but its income reached 3.6 thousand USD.",
+        "vi": "Morocco có tỷ lệ biết chữ thấp nhất ở mức 75.9% và 6.1 năm đi học, song thu nhập bình quân đầu người lại đạt 3.6 nghìn USD."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "recorded the strongest figures across the board",
+        "lemma": "record the strongest figures across the board",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận các con số cao nhất trên mọi phương diện",
+        "explanationVi": "Cụm across the board dùng rất hay khi một đối tượng dẫn đầu hoặc vượt trội ở tất cả các hạng mục trong bảng."
+      },
+      {
+        "term": "stood at less than a third of",
+        "lemma": "stand at less than a third of",
+        "pos": "phrase",
+        "viMeaning": "đứng ở mức chưa bằng một phần ba của",
+        "explanationVi": "Dùng phân số kèm less than để so sánh tỷ lệ chênh lệch rõ rệt, giúp nâng điểm Lexical Resource."
+      },
+      {
+        "term": "lagged behind in educational attainment",
+        "lemma": "lag behind in",
+        "pos": "phrase",
+        "viMeaning": "tụt lại phía sau về thành tựu giáo dục",
+        "explanationVi": "Cụm động từ lag behind in diễn tả nhóm có thành tích hoặc số liệu thấp hơn hẳn phần còn lại."
+      },
+      {
+        "term": "did not always correspond to higher income",
+        "lemma": "correspond to",
+        "pos": "phrase",
+        "viMeaning": "không phải lúc nào cũng tương ứng với thu nhập cao hơn",
+        "explanationVi": "Dùng để nêu ngoại lệ trong phần Overview hoặc thân bài khi xu hướng chung không đúng với mọi trường hợp."
+      }
+    ]
+  },
+  {
+    "id": "wt1-053",
+    "promptVi": "Bảng số liệu minh họa sản lượng sữa bò hằng năm, tính bằng triệu tấn, tại năm quốc gia sản xuất lớn trong các năm 2000, 2010 và 2020.",
+    "visual": {
+      "titleVi": "Sản lượng sữa bò hằng năm tại năm quốc gia (2000, 2010, 2020)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu so sánh lượng sữa bò sản xuất mỗi năm tại năm quốc gia trong ba mốc thời gian là 2000, 2010 và 2020. Nhìn chung, tất cả các nước đều ghi nhận mức tăng trưởng đều đặn trong giai đoạn 20 năm; Hoa Kỳ giữ vững vị trí sản xuất lớn nhất xuyên suốt, nhưng Ấn Độ đạt mức mở rộng ấn tượng nhất khi tăng gần gấp ba lần để gần bắt kịp Hoa Kỳ vào năm 2020.",
+    "modelSentences": [
+      {
+        "en": "The table compares the volume of cow milk produced each year in five countries, measured in million metric tonnes, across three points in time: 2000, 2010, and 2020.",
+        "vi": "Bảng số liệu so sánh lượng sữa bò được sản xuất hằng năm tại năm quốc gia, đo bằng triệu tấn, qua ba mốc thời gian: 2000, 2010 và 2020."
+      },
+      {
+        "en": "Overall, every nation experienced steady growth in dairy output over the 20-year period.",
+        "vi": "Nhìn chung, mọi quốc gia đều ghi nhận sự tăng trưởng ổn định về sản lượng sữa trong suốt giai đoạn 20 năm."
+      },
+      {
+        "en": "While the United States remained the largest producer throughout, India recorded the most dramatic expansion, nearly tripling its output to almost match the US by 2020.",
+        "vi": "Trong khi Hoa Kỳ vẫn là nước sản xuất lớn nhất xuyên suốt giai đoạn, Ấn Độ ghi nhận sự mở rộng mạnh mẽ nhất khi tăng gần gấp ba lần sản lượng để gần như bắt kịp Hoa Kỳ vào năm 2020."
+      },
+      {
+        "en": "In 2000, the United States led by a substantial margin at 76.0 million tonnes, more than double India's 33.0 million tonnes.",
+        "vi": "Vào năm 2000, Hoa Kỳ dẫn đầu với khoảng cách rất lớn ở mức 76.0 triệu tấn, nhiều hơn gấp đôi mức 33.0 triệu tấn của Ấn Độ."
+      },
+      {
+        "en": "US production rose consistently to 87.5 million tonnes in 2010 and reached 101.3 million tonnes in 2020.",
+        "vi": "Sản lượng của Hoa Kỳ tăng đều lên 87.5 triệu tấn vào năm 2010 và đạt 101.3 triệu tấn vào năm 2020."
+      },
+      {
+        "en": "By comparison, India surged to 54.9 million tonnes in 2010 before climbing sharply to 96.4 million tonnes a decade later.",
+        "vi": "So sánh với mức đó, Ấn Độ tăng vọt lên 54.9 triệu tấn vào năm 2010 trước khi tiếp tục leo mạnh lên 96.4 triệu tấn một thập kỷ sau."
+      },
+      {
+        "en": "Among the remaining producers, Brazil grew from 20.4 million tonnes in 2000 to 30.7 million tonnes in 2010, overtaking Germany's 29.6 million tonnes, and finished at 36.5 million tonnes in 2020.",
+        "vi": "Trong số các nước sản xuất còn lại, Brazil tăng từ 20.4 triệu tấn năm 2000 lên 30.7 triệu tấn năm 2010, vượt qua mức 29.6 triệu tấn của Đức, rồi kết thúc ở mức 36.5 triệu tấn vào năm 2020."
+      },
+      {
+        "en": "Germany posted the slowest growth, edging up from 28.3 to 33.2 million tonnes, whereas New Zealand remained the smallest producer despite expanding from 12.2 to 21.9 million tonnes.",
+        "vi": "Đức ghi nhận mức tăng trưởng chậm nhất khi nhích nhẹ từ 28.3 lên 33.2 triệu tấn, trong khi New Zealand vẫn là nước có sản lượng nhỏ nhất dù đã mở rộng từ 12.2 lên 21.9 triệu tấn."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "experienced steady growth over the 20-year period",
+        "lemma": "experience steady growth",
+        "pos": "phrase",
+        "viMeaning": "trải qua sự tăng trưởng ổn định trong suốt giai đoạn 20 năm",
+        "explanationVi": "Mẫu câu kinh điển cho Overview trong các bài xu hướng theo thời gian, kết hợp động từ experience với cụm danh từ."
+      },
+      {
+        "term": "led by a substantial margin at",
+        "lemma": "lead by a substantial margin at",
+        "pos": "phrase",
+        "viMeaning": "dẫn đầu với khoảng cách đáng kể ở mức",
+        "explanationVi": "Dùng để nhấn mạnh vị trí số một bỏ xa các đối tượng đứng sau, theo sau bởi giới từ at và số liệu cụ thể."
+      },
+      {
+        "term": "nearly tripling its output to almost match",
+        "lemma": "nearly triple output to almost match",
+        "pos": "phrase",
+        "viMeaning": "tăng gần gấp ba sản lượng để gần như bắt kịp",
+        "explanationVi": "Kết hợp phân từ hiện tại (V-ing) để chỉ kết quả của mức tăng đột biến, giúp câu văn gọn và mạch lạc."
+      },
+      {
+        "term": "posted the slowest growth, edging up from",
+        "lemma": "edge up from",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức tăng chậm nhất, nhích nhẹ từ",
+        "explanationVi": "Cụm động từ edge up diễn tả sự tăng nhẹ và chậm, tránh lặp lại các từ quen thuộc như increase slightly."
+      }
+    ]
+  },
+  {
+    "id": "wt1-054",
+    "promptVi": "Bảng số liệu cho thấy lượng hành khách (tính bằng triệu lượt) tại năm sân bay quốc tế lớn trong các năm 2018, 2020 và 2023, cùng với tỷ lệ phần trăm lượng khách năm 2023 so với mức năm 2018.",
+    "visual": {
+      "titleVi": "Lưu lượng hành khách tại các sân bay quốc tế (2018, 2020, 2023)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu trình bày lượng hành khách hằng năm tại năm sân bay quốc tế lớn trong các năm 2018, 2020 và 2023 kèm mức phục hồi năm 2023 so với năm 2018. Nhìn chung, cả năm trung tâm hàng không đều sụt giảm nghiêm trọng vào năm 2020 rồi phục hồi mạnh vào năm 2023, dù chưa nơi nào trở lại hoàn toàn mức năm 2018; Atlanta luôn đông đúc nhất, còn hai sân bay châu Á phục hồi chậm hơn.",
+    "modelSentences": [
+      {
+        "en": "The table details annual passenger numbers in millions at five major international airports in 2018, 2020, and 2023, together with 2023 traffic expressed as a proportion of 2018 figures.",
+        "vi": "Bảng số liệu trình bày chi tiết lượng hành khách hằng năm theo đơn vị triệu lượt tại năm sân bay quốc tế lớn vào các năm 2018, 2020 và 2023, cùng với lưu lượng năm 2023 được tính theo tỷ lệ so với số liệu năm 2018."
+      },
+      {
+        "en": "Overall, all five hubs experienced a severe downturn in 2020 followed by a strong rebound in 2023, though none fully regained their 2018 volume.",
+        "vi": "Nhìn chung, cả năm đầu mối hàng không đều trải qua sự suy giảm nghiêm trọng vào năm 2020 trước khi phục hồi mạnh mẽ vào năm 2023, mặc dù không sân bay nào khôi phục hoàn toàn lượng khách của năm 2018."
+      },
+      {
+        "en": "Atlanta remained the busiest airport throughout, while the two Asian hubs recovered more slowly than their counterparts elsewhere.",
+        "vi": "Atlanta vẫn là sân bay bận rộn nhất trong suốt giai đoạn, trong khi hai sân bay tại châu Á phục hồi chậm hơn so với các sân bay ở khu vực khác."
+      },
+      {
+        "en": "Three airports returned to nearly 98% or higher of their pre-drop totals by 2023.",
+        "vi": "Ba sân bay đã trở lại mức gần 98% hoặc cao hơn so với tổng lượng khách trước đợt sụt giảm vào năm 2023."
+      },
+      {
+        "en": "Atlanta fell from 107.4 million passengers in 2018 to 42.9 million in 2020 before recovering to 104.7 million (97.5%).",
+        "vi": "Atlanta giảm từ 107.4 triệu hành khách năm 2018 xuống còn 42.9 triệu vào năm 2020 trước khi phục hồi lên mức 104.7 triệu (97.5%)."
+      },
+      {
+        "en": "Similarly, Dubai plunged from 89.1 to 25.9 million and rebounded to 87.0 million (97.6%).",
+        "vi": "Tương tự, Dubai lao dốc từ 89.1 xuống 25.9 triệu và bật tăng trở lại lên 87.0 triệu (97.6%)."
+      },
+      {
+        "en": "London Heathrow achieved the strongest recovery rate at 98.9%, climbing back from 22.1 million in 2020 to 79.2 million in 2023, just shy of its 80.1 million peak.",
+        "vi": "London Heathrow đạt tỷ lệ phục hồi cao nhất ở mức 98.9%, tăng trở lại từ 22.1 triệu năm 2020 lên 79.2 triệu vào năm 2023, chỉ kém một chút so với đỉnh 80.1 triệu trước đó."
+      },
+      {
+        "en": "By contrast, Tokyo Haneda dropped from 87.1 to 31.2 million and reached 78.7 million in 2023 (90.4%), falling behind Heathrow.",
+        "vi": "Ngược lại, Tokyo Haneda giảm từ 87.1 xuống 31.2 triệu và đạt 78.7 triệu vào năm 2023 (90.4%), tụt xuống sau Heathrow."
+      },
+      {
+        "en": "Singapore Changi saw the sharpest slump to 11.8 million in 2020 and recovered to 58.9 million (89.8%).",
+        "vi": "Singapore Changi chứng kiến cú lao dốc mạnh nhất xuống còn 11.8 triệu vào năm 2020 và phục hồi lên mức 58.9 triệu (89.8%)."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "experienced a severe downturn followed by a strong rebound",
+        "lemma": "experience a severe downturn followed by a strong rebound",
+        "pos": "phrase",
+        "viMeaning": "trải qua đợt suy giảm nghiêm trọng rồi phục hồi mạnh mẽ",
+        "explanationVi": "Rất hiệu quả khi mô tả đồ thị hình chữ V có cú giảm sâu rồi bật tăng nhanh ngay sau đó."
+      },
+      {
+        "term": "expressed as a proportion of",
+        "lemma": "express as a proportion of",
+        "pos": "phrase",
+        "viMeaning": "được thể hiện dưới dạng tỷ lệ so với",
+        "explanationVi": "Cách diễn đạt chuẩn xác trong câu mở bài để paraphrase cụm as a percentage of."
+      },
+      {
+        "term": "just shy of its ... peak",
+        "lemma": "just shy of a peak",
+        "pos": "phrase",
+        "viMeaning": "chỉ kém một chút so với mức đỉnh",
+        "explanationVi": "Cụm just shy of là thành ngữ học thuật gọn nhẹ thay cho slightly below khi mô tả số liệu gần chạm mốc."
+      },
+      {
+        "term": "achieved the strongest recovery rate at",
+        "lemma": "achieve the strongest recovery rate at",
+        "pos": "phrase",
+        "viMeaning": "đạt tỷ lệ phục hồi cao nhất ở mức",
+        "explanationVi": "Dùng để làm nổi bật đối tượng dẫn đầu về mức độ hồi phục sau giai đoạn suy giảm."
+      }
+    ]
+  },
+  {
+    "id": "wt1-055",
+    "promptVi": "Bảng số liệu so sánh mức học phí đại học trung bình hằng năm dành cho sinh viên trong nước và sinh viên quốc tế, cùng với chi phí sinh hoạt ước tính mỗi năm, tại năm quốc gia vào năm 2023.",
+    "visual": {
+      "titleVi": "Học phí đại học và chi phí sinh hoạt hằng năm (2023)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu minh họa học phí đại học trung bình hằng năm cho sinh viên bản địa và quốc tế cùng chi phí sinh hoạt ước tính ở năm nước vào năm 2023. Nhìn chung, sinh viên quốc tế phải đóng học phí cao hơn rõ rệt tại bốn quốc gia nói tiếng Anh, trong khi Đức gần như miễn phí giáo dục đại học; chi phí sinh hoạt ít chênh lệch hơn, với Hoa Kỳ đắt đỏ nhất.",
+    "modelSentences": [
+      {
+        "en": "The table illustrates average yearly university tuition fees for local and overseas undergraduates, alongside estimated annual living expenses, across five nations in 2023.",
+        "vi": "Bảng số liệu minh họa mức học phí đại học trung bình mỗi năm đối với sinh viên bậc cử nhân trong nước và nước ngoài, bên cạnh chi phí sinh hoạt ước tính hằng năm, tại năm quốc gia vào năm 2023."
+      },
+      {
+        "en": "Overall, international students faced markedly higher tuition charges than domestic learners in all four English-speaking countries, whereas Germany offered virtually free higher education.",
+        "vi": "Nhìn chung, sinh viên quốc tế phải chịu mức học phí cao hơn rõ rệt so với sinh viên trong nước ở cả bốn quốc gia nói tiếng Anh, trong khi Đức cung cấp nền giáo dục đại học gần như miễn phí."
+      },
+      {
+        "en": "Living expenses varied far less dramatically across the five destinations, with the United States proving the costliest overall.",
+        "vi": "Chi phí sinh hoạt biến động ít chênh lệch hơn nhiều giữa năm điểm đến, trong đó Hoa Kỳ là nơi đắt đỏ nhất xét trên tổng thể."
+      },
+      {
+        "en": "In terms of tuition, the United States charged overseas students the highest annual fee at 34.8 thousand USD, more than triple its domestic rate of 11.2 thousand USD.",
+        "vi": "Xét về học phí, Hoa Kỳ thu của sinh viên nước ngoài mức phí hằng năm cao nhất là 34.8 nghìn USD, cao hơn gấp ba lần mức dành cho sinh viên trong nước là 11.2 nghìn USD."
+      },
+      {
+        "en": "Interestingly, the United Kingdom had the highest domestic tuition at 11.6 thousand USD, though its international fee (26.2 thousand USD) trailed both the US and Australia (29.4 thousand USD overseas versus 7.5 thousand USD locally).",
+        "vi": "Đáng chú ý, Vương quốc Anh có mức học phí trong nước cao nhất ở mức 11.6 nghìn USD, dù học phí quốc tế của nước này (26.2 nghìn USD) xếp sau cả Hoa Kỳ lẫn Úc (29.4 nghìn USD cho sinh viên nước ngoài so với 7.5 nghìn USD cho sinh viên bản địa)."
+      },
+      {
+        "en": "Canada was more affordable at 5.4 and 24.5 thousand USD respectively, while Germany levied no tuition on domestic students (0.0) and only 0.8 thousand USD on international entrants.",
+        "vi": "Canada có mức phí phải chăng hơn với lần lượt 5.4 và 24.5 nghìn USD, trong khi Đức không thu học phí đối với sinh viên trong nước (0.0) và chỉ thu 0.8 nghìn USD đối với sinh viên quốc tế mới nhập học."
+      },
+      {
+        "en": "Living costs showed a narrower spread, peaking at 16.5 thousand USD in the US, followed by Australia (15.8), the UK (14.9), Canada (13.2), and Germany (11.4).",
+        "vi": "Chi phí sinh hoạt có biên độ chênh lệch hẹp hơn, đạt đỉnh 16.5 nghìn USD tại Hoa Kỳ, theo sau là Úc (15.8), Vương quốc Anh (14.9), Canada (13.2) và Đức (11.4)."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "faced markedly higher tuition charges than",
+        "lemma": "face markedly higher charges than",
+        "pos": "phrase",
+        "viMeaning": "phải chịu mức học phí cao hơn rõ rệt so với",
+        "explanationVi": "Từ markedly nhấn mạnh sự chênh lệch lớn một cách tự nhiên hơn nhiều so với very much."
+      },
+      {
+        "term": "offered virtually free higher education",
+        "lemma": "offer virtually free higher education",
+        "pos": "phrase",
+        "viMeaning": "cung cấp giáo dục đại học gần như miễn phí",
+        "explanationVi": "Phó từ virtually (gần như) giúp mô tả chính xác những số liệu cực nhỏ như 0.0 và 0.8 mà không nói quá."
+      },
+      {
+        "term": "trailed both ... and ...",
+        "lemma": "trail both ... and ...",
+        "pos": "phrase",
+        "viMeaning": "xếp sau cả ... lẫn ...",
+        "explanationVi": "Động từ trail rất hữu ích để thay thế cho was lower than khi so sánh thứ hạng hai hay nhiều đối tượng."
+      },
+      {
+        "term": "showed a narrower spread, peaking at",
+        "lemma": "show a narrower spread",
+        "pos": "phrase",
+        "viMeaning": "cho thấy biên độ chênh lệch hẹp hơn, đạt đỉnh ở mức",
+        "explanationVi": "Cụm narrower spread diễn tả phạm vi dao động giữa giá trị cao nhất và thấp nhất không quá rộng."
+      }
+    ]
+  },
+  {
+    "id": "wt1-056",
+    "promptVi": "Bảng số liệu hiển thị tỷ lệ phần trăm hộ gia đình sở hữu ít nhất một chiếc xe đạp tại năm quốc gia châu Âu vào năm 2010 và 2020, cùng với các số liệu dự báo cho năm 2030.",
+    "visual": {
+      "titleVi": "Tỷ lệ hộ gia đình sở hữu xe đạp tại năm quốc gia châu Âu",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu so sánh tỷ lệ hộ gia đình có ít nhất một chiếc xe đạp ở năm quốc gia châu Âu vào năm 2010 và 2020 cùng dự báo cho năm 2030. Nhìn chung, tỷ lệ sở hữu xe đạp tăng ở cả năm nước từ 2010 đến 2020 và được dự đoán tiếp tục tăng tới năm 2030; Hà Lan và Đan Mạch dẫn đầu cách biệt, còn Pháp và Đức có tốc độ tăng dốc hơn.",
+    "modelSentences": [
+      {
+        "en": "The table compares the proportion of households with at least one bicycle across five European nations in 2010 and 2020, along with projections for 2030.",
+        "vi": "Bảng số liệu so sánh tỷ lệ hộ gia đình có ít nhất một chiếc xe đạp tại năm quốc gia châu Âu vào năm 2010 và 2020, cùng với các dự báo cho năm 2030."
+      },
+      {
+        "en": "Overall, bicycle ownership rose across all five countries between 2010 and 2020 and is forecast to grow further by 2030.",
+        "vi": "Nhìn chung, tỷ lệ sở hữu xe đạp đã tăng lên ở cả năm quốc gia trong giai đoạn từ 2010 đến 2020 và được dự báo sẽ tiếp tục gia tăng vào năm 2030."
+      },
+      {
+        "en": "The Netherlands and Denmark consistently led by a clear margin, while France and Germany exhibited steeper upward trajectories.",
+        "vi": "Hà Lan và Đan Mạch luôn dẫn đầu với khoảng cách rõ rệt, trong khi Pháp và Đức cho thấy quỹ đạo đi lên dốc hơn."
+      },
+      {
+        "en": "In the top-tier nations, ownership levels were already high and changed only gradually.",
+        "vi": "Ở nhóm các quốc gia đứng đầu, mức độ sở hữu vốn đã cao sẵn và chỉ thay đổi từ từ."
+      },
+      {
+        "en": "In the Netherlands, 84% of households owned a bicycle in 2010, inching up to 86% in 2020 and projected to reach 88% in 2030.",
+        "vi": "Tại Hà Lan, 84% hộ gia đình sở hữu xe đạp vào năm 2010, nhích nhẹ lên 86% vào năm 2020 và được dự kiến đạt 88% vào năm 2030."
+      },
+      {
+        "en": "Denmark followed an identical pattern, climbing from 79% to 81% over the first decade and anticipated to hit 83% by 2030.",
+        "vi": "Đan Mạch lặp lại mô hình tương tự khi tăng từ 79% lên 81% trong thập kỷ đầu tiên và được dự đoán chạm mốc 83% vào năm 2030."
+      },
+      {
+        "en": "By contrast, the remaining three countries saw faster or lower-base expansion.",
+        "vi": "Ngược lại, ba quốc gia còn lại chứng kiến tốc độ mở rộng nhanh hơn hoặc xuất phát từ nền thấp hơn."
+      },
+      {
+        "en": "Germany rose from 62% in 2010 to 68% in 2020, with a projected figure of 74% in 2030.",
+        "vi": "Đức tăng từ 62% vào năm 2010 lên 68% vào năm 2020, với con số dự báo đạt 74% vào năm 2030."
+      },
+      {
+        "en": "France recorded the largest overall gain, jumping from 41% to 49% before a predicted rise to 58%.",
+        "vi": "Pháp ghi nhận mức tăng tổng thể lớn nhất, nhảy vọt từ 41% lên 49% trước khi được dự báo tăng lên 58%."
+      },
+      {
+        "en": "Italy remained the lowest throughout, growing modestly from 35% to 38% and expected to reach 43%.",
+        "vi": "Ý duy trì mức thấp nhất xuyên suốt giai đoạn, tăng khiêm tốn từ 35% lên 38% và được kỳ vọng đạt 43%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "exhibited steeper upward trajectories",
+        "lemma": "exhibit steeper upward trajectories",
+        "pos": "phrase",
+        "viMeaning": "cho thấy quỹ đạo đi lên dốc hơn",
+        "explanationVi": "Cách diễn đạt nâng cao thay cho increased more quickly, rất ăn điểm ở tiêu chí từ vựng học thuật."
+      },
+      {
+        "term": "inching up to ... and projected to reach",
+        "lemma": "inch up to ... and projected to reach",
+        "pos": "phrase",
+        "viMeaning": "nhích nhẹ lên ... và được dự kiến đạt",
+        "explanationVi": "Kết hợp mô tả số liệu thực tế bằng inch up với cụm bị động rút gọn projected to cho số liệu tương lai."
+      },
+      {
+        "term": "followed an identical pattern",
+        "lemma": "follow an identical pattern",
+        "pos": "phrase",
+        "viMeaning": "lặp lại mô hình tương tự",
+        "explanationVi": "Dùng để liên kết hai đối tượng có biên độ thay đổi giống hệt nhau (cùng tăng 2% mỗi giai đoạn)."
+      },
+      {
+        "term": "recorded the largest overall gain",
+        "lemma": "record the largest overall gain",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức tăng tổng thể lớn nhất",
+        "explanationVi": "Danh từ gain dùng thay cho increase để nói về mức tăng ròng tính từ đầu đến cuối giai đoạn."
+      }
+    ]
+  },
+  {
+    "id": "wt1-057",
+    "promptVi": "Bảng số liệu trình bày mức lương trung bình hằng năm của năm ngành nghề theo ba cấp độ kinh nghiệm là mới vào nghề, giữa sự nghiệp và cấp cao tại Úc trong năm 2023.",
+    "visual": {
+      "titleVi": "Mức lương trung bình hằng năm theo cấp độ kinh nghiệm tại Úc (2023)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu so sánh thu nhập hằng năm trung bình của năm nghề nghiệp ở ba giai đoạn sự nghiệp tại Úc năm 2023 (đơn vị nghìn USD). Nhìn chung, tiền lương tăng mạnh theo thâm niên ở mọi ngành và khoảng cách thu nhập nới rộng rõ rệt ở các bậc cao hơn; các vị trí kỹ sư luôn trả lương cao nhất, trong khi quản lý bán lẻ nhận mức thấp nhất.",
+    "modelSentences": [
+      {
+        "en": "The table compares average yearly earnings across five professions at three career stages in Australia in 2023, measured in thousands of USD.",
+        "vi": "Bảng số liệu so sánh mức thu nhập hằng năm trung bình của năm ngành nghề ở ba giai đoạn sự nghiệp tại Úc vào năm 2023, tính theo đơn vị nghìn USD."
+      },
+      {
+        "en": "Overall, salaries rose substantially with seniority across all occupations, though the pay gap widened markedly at higher tiers.",
+        "vi": "Nhìn chung, tiền lương tăng đáng kể theo thâm niên ở tất cả các ngành nghề, dù khoảng cách thu nhập nới rộng rõ rệt ở những cấp bậc cao hơn."
+      },
+      {
+        "en": "Engineering roles commanded the highest salaries throughout, whereas retail management consistently offered the lowest remuneration.",
+        "vi": "Các vai trò kỹ thuật luôn nhận mức lương cao nhất xuyên suốt ba cấp độ, trong khi ngành quản lý bán lẻ luôn trả mức thù lao thấp nhất."
+      },
+      {
+        "en": "The two engineering professions outperformed the other fields at every level and more than doubled their starting pay by the senior stage.",
+        "vi": "Hai ngành kỹ thuật vượt trội hơn các lĩnh vực khác ở mọi cấp độ và có mức thu nhập tăng hơn gấp đôi so với lương khởi điểm khi lên cấp cao."
+      },
+      {
+        "en": "Software engineers earned the most, starting at 58 thousand USD, rising to 86 thousand mid-career, and reaching 124 thousand at senior level.",
+        "vi": "Kỹ sư phần mềm có thu nhập cao nhất, khởi đầu ở mức 58 nghìn USD, tăng lên 86 nghìn vào giai đoạn giữa sự nghiệp và đạt 124 nghìn ở cấp cao."
+      },
+      {
+        "en": "Civil engineers followed closely, moving from 54 thousand at entry level to 78 thousand mid-career and 108 thousand in senior roles.",
+        "vi": "Kỹ sư xây dựng theo sát phía sau, tăng từ 54 nghìn ở bậc mới vào nghề lên 78 nghìn ở giữa sự nghiệp và 108 nghìn ở các vị trí cấp cao."
+      },
+      {
+        "en": "By contrast, progression was noticeably flatter in education, healthcare, and retail.",
+        "vi": "Ngược lại, đà tăng lương ở các lĩnh vực giáo dục, y tế và bán lẻ bằng phẳng hơn rõ rệt."
+      },
+      {
+        "en": "Secondary teachers began slightly ahead of registered nurses at 50 thousand compared with 49 thousand USD, yet nurses overtook them at mid-career (64 versus 62 thousand) and senior tier (79 versus 74 thousand).",
+        "vi": "Giáo viên trung học khởi đầu nhỉnh hơn một chút so với điều dưỡng viên có chứng chỉ hành nghề ở mức 50 nghìn so với 49 nghìn USD, nhưng điều dưỡng viên đã vượt lên ở giai đoạn giữa sự nghiệp (64 so với 62 nghìn) và cấp cao (79 so với 74 nghìn)."
+      },
+      {
+        "en": "Retail managers earned the least across all brackets, progressing from 42 to 53 and 66 thousand USD.",
+        "vi": "Quản lý bán lẻ có mức thu nhập thấp nhất ở mọi bậc lương, tăng lần lượt từ 42 lên 53 và 66 nghìn USD."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "the pay gap widened markedly at higher career tiers",
+        "lemma": "the pay gap widens at higher career tiers",
+        "pos": "phrase",
+        "viMeaning": "khoảng cách thu nhập nới rộng rõ rệt ở các bậc sự nghiệp cao hơn",
+        "explanationVi": "Dùng để khái quát sự phân hóa mạnh giữa nhóm dẫn đầu và nhóm xếp sau khi xét theo cấp bậc."
+      },
+      {
+        "term": "commanded the highest salaries throughout",
+        "lemma": "command the highest salaries throughout",
+        "pos": "phrase",
+        "viMeaning": "luôn nắm giữ mức lương cao nhất xuyên suốt",
+        "explanationVi": "Collocation tự nhiên trong văn phong kinh tế và việc làm, hay hơn nhiều so với got the highest salaries."
+      },
+      {
+        "term": "progression was noticeably flatter in",
+        "lemma": "progression is noticeably flatter in",
+        "pos": "phrase",
+        "viMeaning": "đà thăng tiến về lương bằng phẳng hơn rõ rệt ở",
+        "explanationVi": "Tính từ flatter mô tả mức tăng ít dốc và chậm hơn giữa các bậc so sánh."
+      },
+      {
+        "term": "earned the least across all brackets",
+        "lemma": "earn the least across all brackets",
+        "pos": "phrase",
+        "viMeaning": "kiếm được ít nhất ở tất cả các nhóm",
+        "explanationVi": "Từ brackets dùng linh hoạt để chỉ các nhóm phân loại như nhóm tuổi hoặc bậc lương."
+      }
+    ]
+  },
+  {
+    "id": "wt1-058",
+    "promptVi": "Bảng số liệu thống kê tỷ lệ phần trăm người sở hữu điện thoại thông minh thuộc bốn nhóm tuổi sử dụng năm tính năng được chọn hằng ngày.",
+    "visual": {
+      "titleVi": "Tỷ lệ sử dụng các tính năng điện thoại thông minh hằng ngày theo nhóm tuổi",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu minh họa tỷ lệ người dùng điện thoại thông minh ở bốn nhóm tuổi truy cập năm tính năng cụ thể mỗi ngày. Nhìn chung, ứng dụng nhắn tin phổ biến nhất ở mọi độ tuổi trong khi mức độ sử dụng hằng ngày giảm mạnh ở nhóm từ 65 tuổi trở lên; người trưởng thành trẻ tuổi dẫn đầu về giải trí và mạng xã hội, còn nhóm 25 đến 44 tuổi đứng đầu ở các tiện ích thiết thực.",
+    "modelSentences": [
+      {
+        "en": "The table illustrates the proportion of smartphone users across four age brackets who access five specific functions daily.",
+        "vi": "Bảng số liệu minh họa tỷ lệ người dùng điện thoại thông minh thuộc bốn nhóm tuổi sử dụng năm chức năng cụ thể hằng ngày."
+      },
+      {
+        "en": "Overall, messaging applications are the most widely used feature across every age group, whereas daily engagement drops sharply among those aged 65 and older.",
+        "vi": "Nhìn chung, các ứng dụng nhắn tin là tính năng được sử dụng rộng rãi nhất ở mọi nhóm tuổi, trong khi tần suất sử dụng hằng ngày giảm mạnh ở nhóm từ 65 tuổi trở lên."
+      },
+      {
+        "en": "Furthermore, the youngest adults dominate entertainment and social features, while those aged 25 to 44 lead in practical utilities.",
+        "vi": "Hơn nữa, nhóm người trưởng thành trẻ nhất chiếm ưu thế ở các tính năng giải trí và mạng xã hội, trong khi những người từ 25 đến 44 tuổi dẫn đầu ở các tiện ích thiết thực."
+      },
+      {
+        "en": "Usage of messaging, social media, and video streaming declines steadily with age.",
+        "vi": "Mức độ sử dụng ứng dụng nhắn tin, mạng xã hội và xem video trực tuyến giảm dần đều theo độ tuổi."
+      },
+      {
+        "en": "Messaging apps maintain high popularity across the board, used daily by 96% of 18-to-24-year-olds and 94% of 25-to-44-year-olds, before easing to 85% among 45-to-64-year-olds and 68% among seniors.",
+        "vi": "Các ứng dụng nhắn tin duy trì mức độ phổ biến cao ở mọi nhóm, được 96% người trong độ tuổi 18 đến 24 và 94% người từ 25 đến 44 sử dụng hằng ngày, trước khi giảm nhẹ xuống còn 85% ở nhóm 45 đến 64 tuổi và 68% ở người cao tuổi."
+      },
+      {
+        "en": "By contrast, social media and video streaming fall steeply from 91% and 84% respectively in the youngest cohort to just 27% and 18% in the 65+ group.",
+        "vi": "Ngược lại, mạng xã hội và xem video trực tuyến sụt giảm mạnh từ lần lượt 91% và 84% ở nhóm tuổi trẻ nhất xuống chỉ còn 27% và 18% ở nhóm trên 65 tuổi."
+      },
+      {
+        "en": "In contrast, mobile banking and navigation maps peak among users aged 25 to 44, at 79% and 72% respectively.",
+        "vi": "Trái lại, ngân hàng di động và bản đồ chỉ đường đạt đỉnh ở nhóm người dùng từ 25 đến 44 tuổi, lần lượt ở mức 79% và 72%."
+      },
+      {
+        "en": "Figures for the 18-24 and 45-64 brackets are fairly similar for both banking (64% and 62%) and maps (58% and 55%), while seniors lag behind at 34% and 29%.",
+        "vi": "Số liệu của nhóm 18 đến 24 tuổi và 45 đến 64 tuổi khá tương đồng ở cả ứng dụng ngân hàng (64% và 62%) lẫn bản đồ (58% và 55%), trong khi người cao tuổi tụt lại phía sau với 34% và 29%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "maintain high popularity across the board",
+        "lemma": "maintain high popularity across the board",
+        "pos": "phrase",
+        "viMeaning": "duy trì mức độ phổ biến cao ở mọi nhóm",
+        "explanationVi": "Phù hợp để mô tả một hạng mục luôn có tỷ lệ sử dụng cao ở tất cả các nhóm tuổi."
+      },
+      {
+        "term": "declines steadily with age",
+        "lemma": "decline steadily with age",
+        "pos": "phrase",
+        "viMeaning": "giảm đều đặn theo độ tuổi",
+        "explanationVi": "Cách viết câu chủ đề ngắn gọn cho đoạn thân bài nhóm các xu hướng cùng đi xuống theo tuổi tác."
+      },
+      {
+        "term": "lead in practical utilities",
+        "lemma": "lead in practical utilities",
+        "pos": "phrase",
+        "viMeaning": "dẫn đầu ở các tiện ích thiết thực",
+        "explanationVi": "Gom nhóm các tính năng như ngân hàng và bản đồ dưới cụm danh từ khái quát practical utilities giúp câu Overview súc tích hơn."
+      },
+      {
+        "term": "fall steeply from ... to just ...",
+        "lemma": "fall steeply from ... to just ...",
+        "pos": "phrase",
+        "viMeaning": "giảm mạnh từ ... xuống chỉ còn ...",
+        "explanationVi": "Thêm từ just trước số liệu cuối làm nổi bật sự chênh lệch lớn giữa nhóm cao nhất và thấp nhất."
+      }
+    ]
+  },
+  {
+    "id": "wt1-059",
+    "promptVi": "Bảng số liệu cung cấp thông tin về lượng thực phẩm lãng phí tại hộ gia đình ở năm quốc gia vào năm 2021, được đo theo tổng khối lượng, lượng lãng phí trên mỗi người và tỷ trọng trên tổng nguồn cung thực phẩm.",
+    "visual": {
+      "titleVi": "Lượng thực phẩm lãng phí tại hộ gia đình ở năm quốc gia (2021)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu so sánh lượng thực phẩm lãng phí ở hộ gia đình tại năm quốc gia năm 2021 theo tổng lượng, bình quân đầu người và tỷ lệ trên tổng nguồn cung. Nhìn chung, có sự tương phản rõ rệt giữa tổng lượng và số liệu bình quân: Trung Quốc và Ấn Độ thải ra tổng khối lượng lớn nhất, nhưng Úc và Vương quốc Anh lại lãng phí nhiều nhất tính theo đầu người và đánh mất tỷ trọng lớn nhất trong nguồn cung thực phẩm.",
+    "modelSentences": [
+      {
+        "en": "The table compares household food waste across five nations in 2021 by aggregate volume, per-person waste, and share of total food supply.",
+        "vi": "Bảng số liệu so sánh lượng thực phẩm lãng phí từ hộ gia đình tại năm quốc gia vào năm 2021 xét theo tổng khối lượng, lượng lãng phí bình quân đầu người và tỷ trọng trên tổng nguồn cung thực phẩm."
+      },
+      {
+        "en": "Overall, there was a sharp contrast between total waste and per-capita figures: China and India generated the largest overall volumes, yet Australia and the United Kingdom recorded the highest per-person waste and lost the greatest shares of their food supply.",
+        "vi": "Nhìn chung, có sự đối lập rõ rệt giữa tổng lượng rác thải thực phẩm và số liệu bình quân đầu người: Trung Quốc và Ấn Độ tạo ra tổng khối lượng lớn nhất, nhưng Úc và Vương quốc Anh lại ghi nhận mức lãng phí trên mỗi người cao nhất đồng thời thất thoát tỷ trọng lớn nhất từ nguồn cung thực phẩm của mình."
+      },
+      {
+        "en": "In total tonnage, China topped the list at 91.6 million tonnes, followed by India at 68.8 million tonnes.",
+        "vi": "Xét về tổng sản lượng theo tấn, Trung Quốc đứng đầu danh sách với 91.6 triệu tấn, theo sau là Ấn Độ với 68.8 triệu tấn."
+      },
+      {
+        "en": "Despite these massive totals, individual waste in both countries remained relatively restrained.",
+        "vi": "Bất chấp các con số tổng khổng lồ này, mức lãng phí của từng cá nhân ở cả hai quốc gia vẫn tương đối tiết chế."
+      },
+      {
+        "en": "Residents in China discarded 64 kg per person, or 14.2% of food supply, while India posted the lowest per-capita figure at 50 kg and the smallest supply share at 11.5%.",
+        "vi": "Người dân tại Trung Quốc bỏ đi 64 kg mỗi người, tương đương 14.2% nguồn cung thực phẩm, trong khi Ấn Độ ghi nhận mức bình quân đầu người thấp nhất ở mức 50 kg và tỷ trọng nguồn cung nhỏ nhất ở mức 11.5%."
+      },
+      {
+        "en": "Conversely, the three Western countries produced smaller aggregate quantities but higher proportions relative to supply.",
+        "vi": "Ngược lại, ba quốc gia phương Tây tạo ra tổng khối lượng nhỏ hơn nhưng chiếm tỷ lệ cao hơn so với nguồn cung."
+      },
+      {
+        "en": "The United States wasted 19.4 million tonnes (59 kg per person), representing 17.8% of supply.",
+        "vi": "Hoa Kỳ lãng phí 19.4 triệu tấn (59 kg mỗi người), chiếm 17.8% nguồn cung."
+      },
+      {
+        "en": "The UK discarded 5.2 million tonnes yet averaged 77 kg per person (16.4%), while Australia generated just 2.5 million tonnes while recording the highest per-capita waste (98 kg) and supply loss (19.6%).",
+        "vi": "Vương quốc Anh thải bỏ 5.2 triệu tấn nhưng đạt mức trung bình 77 kg mỗi người (16.4%), trong khi Úc chỉ tạo ra 2.5 triệu tấn nhưng lại ghi nhận mức lãng phí bình quân đầu người (98 kg) và tỷ lệ thất thoát nguồn cung (19.6%) cao nhất."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "a sharp contrast between total waste and per-capita figures",
+        "lemma": "a sharp contrast between ... and ...",
+        "pos": "phrase",
+        "viMeaning": "sự đối lập rõ rệt giữa tổng lượng lãng phí và số liệu bình quân đầu người",
+        "explanationVi": "Cụm từ đắt giá cho phần Overview khi bảng số liệu có sự đảo ngược thứ hạng giữa giá trị tuyệt đối và giá trị bình quân."
+      },
+      {
+        "term": "topped the list at",
+        "lemma": "top the list at",
+        "pos": "phrase",
+        "viMeaning": "đứng đầu danh sách ở mức",
+        "explanationVi": "Cách diễn đạt ngắn gọn, tự nhiên thay cho had the highest figure."
+      },
+      {
+        "term": "equating to ... of food supply",
+        "lemma": "equate to ... of food supply",
+        "pos": "phrase",
+        "viMeaning": "tương đương với ... nguồn cung thực phẩm",
+        "explanationVi": "Dùng để quy đổi hoặc giải thích thêm ý nghĩa tỷ lệ phần trăm ngay sau con số tuyệt đối."
+      },
+      {
+        "term": "generated ... in total while recording the highest",
+        "lemma": "generate ... in total while recording the highest",
+        "pos": "phrase",
+        "viMeaning": "tạo ra tổng cộng ... trong khi ghi nhận mức cao nhất về",
+        "explanationVi": "Giúp nối hai vế tương phản của cùng một quốc gia trong một câu phức mượt mà."
+      }
+    ]
+  },
+  {
+    "id": "wt1-060",
+    "promptVi": "Bảng số liệu so sánh giá lắp đặt pin mặt trời dân dụng trung bình (tính bằng USD trên mỗi watt) tại năm quốc gia vào các năm 2014, 2019 và 2024, cùng với công suất lắp đặt tích lũy (tính bằng gigawatt) tính đến năm 2024.",
+    "visual": {
+      "titleVi": "Giá lắp đặt điện mặt trời dân dụng (giai đoạn 2014 đến 2024) và công suất năm 2024",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bảng số liệu trình bày chi phí lắp đặt điện mặt trời dân dụng trung bình (USD mỗi watt) ở năm quốc gia vào các năm 2014, 2019 và 2024 cùng công suất tích lũy năm 2024. Nhìn chung, giá điện mặt trời giảm mạnh ở mọi quốc gia trong thập kỷ qua với Ấn Độ và Trung Quốc rẻ nhất còn Hoa Kỳ đắt nhất; đến năm 2024, Trung Quốc dẫn đầu áp đảo về tổng công suất dù giá rẻ hơn ở Ấn Độ không đồng nghĩa với quy mô lắp đặt lớn nhất.",
+    "modelSentences": [
+      {
+        "en": "The table details average residential solar installation costs, in USD per watt, across five nations in 2014, 2019, and 2024, together with cumulative installed capacity in gigawatts in 2024.",
+        "vi": "Bảng số liệu nêu chi tiết chi phí lắp đặt điện mặt trời dân dụng trung bình, tính bằng USD trên mỗi watt, tại năm quốc gia vào các năm 2014, 2019 và 2024, cùng với công suất lắp đặt tích lũy theo đơn vị gigawatt vào năm 2024."
+      },
+      {
+        "en": "Overall, solar prices fell substantially across every country over the decade, with India and China remaining the cheapest markets and the United States the costliest.",
+        "vi": "Nhìn chung, giá điện mặt trời đã giảm đáng kể ở mọi quốc gia trong suốt thập kỷ, trong đó Ấn Độ và Trung Quốc vẫn là hai thị trường rẻ nhất còn Hoa Kỳ đắt đỏ nhất."
+      },
+      {
+        "en": "By 2024, China had built a massive lead in total capacity, whereas cheaper pricing in India did not translate into the largest installed base.",
+        "vi": "Tính đến năm 2024, Trung Quốc đã tạo dựng vị thế dẫn đầu áp đảo về tổng công suất, trong khi mức giá rẻ hơn tại Ấn Độ lại không chuyển hóa thành quy mô lắp đặt lớn nhất."
+      },
+      {
+        "en": "Between 2014 and 2024, prices dropped by roughly two-thirds in India and China, declining from 1.60 to 0.52 USD per watt in India and from 1.85 to 0.58 USD per watt in China.",
+        "vi": "Trong giai đoạn từ 2014 đến 2024, giá thành giảm khoảng hai phần ba ở Ấn Độ và Trung Quốc, hạ từ 1.60 xuống 0.52 USD mỗi watt tại Ấn Độ và từ 1.85 xuống 0.58 USD mỗi watt tại Trung Quốc."
+      },
+      {
+        "en": "Germany and Japan experienced steadier reductions, falling from 2.35 to 1.30 USD and from 3.10 to 1.75 USD per watt respectively.",
+        "vi": "Đức và Nhật Bản ghi nhận mức giảm ổn định hơn, lần lượt hạ từ 2.35 xuống 1.30 USD và từ 3.10 xuống 1.75 USD mỗi watt."
+      },
+      {
+        "en": "Although US installation costs decreased from 3.70 to 2.40 USD per watt, they remained over four times higher than India's 2024 rate.",
+        "vi": "Mặc dù chi phí lắp đặt tại Hoa Kỳ đã giảm từ 3.70 xuống 2.40 USD mỗi watt, mức giá này vẫn cao hơn gấp bốn lần so với mức giá năm 2024 của Ấn Độ."
+      },
+      {
+        "en": "In terms of 2024 capacity, China dominated at 710 GW, more than triple the US total of 195 GW.",
+        "vi": "Xét về công suất năm 2024, Trung Quốc thống trị với 710 GW, nhiều hơn gấp ba lần tổng công suất 195 GW của Hoa Kỳ."
+      },
+      {
+        "en": "Japan (98 GW), Germany (92 GW), and India (85 GW) recorded comparable, much smaller capacities.",
+        "vi": "Nhật Bản (98 GW), Đức (92 GW) và Ấn Độ (85 GW) ghi nhận mức công suất tương đương nhau và nhỏ hơn nhiều."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "built a massive lead in total capacity",
+        "lemma": "build a massive lead in",
+        "pos": "phrase",
+        "viMeaning": "tạo dựng khoảng cách dẫn đầu rất lớn về tổng công suất",
+        "explanationVi": "Cách diễn đạt mạnh mẽ khi một quốc gia vượt xa hoàn toàn các nước còn lại về quy mô."
+      },
+      {
+        "term": "dropped by roughly two-thirds",
+        "lemma": "drop by roughly two-thirds",
+        "pos": "phrase",
+        "viMeaning": "giảm khoảng hai phần ba",
+        "explanationVi": "Sử dụng phân số kèm trạng từ ước lượng roughly giúp biến đổi dữ liệu thô thành nhận xét sắc bén hơn."
+      },
+      {
+        "term": "did not translate into the largest installed base",
+        "lemma": "translate into",
+        "pos": "phrase",
+        "viMeaning": "không chuyển hóa thành quy mô lắp đặt lớn nhất",
+        "explanationVi": "Động từ translate into dùng để chỉ việc một lợi thế (như giá rẻ) có dẫn đến kết quả tương ứng hay không."
+      },
+      {
+        "term": "remained over four times higher than",
+        "lemma": "remain over four times higher than",
+        "pos": "phrase",
+        "viMeaning": "vẫn cao hơn gấp bốn lần so với",
+        "explanationVi": "Kết hợp so sánh số lần (four times higher) với động từ remain để nhấn mạnh chênh lệch vẫn tồn tại sau khi giảm."
+      }
+    ]
+  }
+]

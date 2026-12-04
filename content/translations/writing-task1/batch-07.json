@@ -1,0 +1,776 @@
+[
+  {
+    "id": "wt1-061",
+    "promptVi": "Bảng dưới đây cho thấy sản lượng hàng hóa được vận chuyển bằng bốn phương thức khác nhau tại một quốc gia châu Âu từ năm 1990 đến năm 2020 (đơn vị: triệu tấn). Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Sản lượng hàng hóa vận chuyển theo phương thức (1990 đến 2020)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu tóm tắt bảng số liệu về sản lượng hàng hóa vận chuyển qua bốn phương thức tại một quốc gia châu Âu từ năm 1990 đến năm 2020. Nhìn chung, vận tải đường bộ luôn chiếm ưu thế vượt trội và ghi nhận mức tăng tuyệt đối lớn nhất, đường thủy nội địa và đường ống tăng trưởng đều đặn, trong khi đường sắt là phương thức duy nhất suy giảm ròng dù có phục hồi nhẹ vào cuối giai đoạn.",
+    "modelSentences": [
+      {
+        "en": "The table compares the volume of freight carried by four transport modes in a European nation across four selected years between 1990 and 2020.",
+        "vi": "Bảng số liệu so sánh khối lượng hàng hóa được vận chuyển bằng bốn phương thức giao thông tại một quốc gia châu Âu qua bốn năm được chọn từ 1990 đến 2020."
+      },
+      {
+        "en": "Overall, road haulage remained by far the dominant mode throughout the thirty-year period and recorded the largest absolute expansion.",
+        "vi": "Nhìn chung, vận tải đường bộ vẫn giữ vững vị thế áp đảo trong suốt giai đoạn ba mươi năm và ghi nhận mức tăng tuyệt đối lớn nhất."
+      },
+      {
+        "en": "Inland water and pipeline transport also grew steadily, whereas rail was the only category to experience a net decline.",
+        "vi": "Vận tải đường thủy nội địa và đường ống cũng tăng trưởng đều đặn, trong khi đường sắt là nhóm duy nhất chứng kiến sự sụt giảm ròng."
+      },
+      {
+        "en": "Road freight stood at 420 million tonnes in 1990 before rising consistently to 510 million tonnes in 2000 and 615 million tonnes in 2010, eventually reaching 680 million tonnes in 2020.",
+        "vi": "Vận tải hàng hóa đường bộ đạt mức 420 triệu tấn vào năm 1990 trước khi tăng liên tục lên 510 triệu tấn vào năm 2000 và 615 triệu tấn vào năm 2010, rồi đạt 680 triệu tấn vào năm 2020."
+      },
+      {
+        "en": "By contrast, rail transport dropped from 180 million tonnes in 1990 to 155 million tonnes in 2000 and hit a low of 140 million tonnes in 2010, after which it recovered modestly to 165 million tonnes.",
+        "vi": "Ngược lại, vận tải đường sắt giảm từ 180 triệu tấn năm 1990 xuống 155 triệu tấn năm 2000 và chạm mức thấp nhất là 140 triệu tấn vào năm 2010, sau đó phục hồi nhẹ lên 165 triệu tấn."
+      },
+      {
+        "en": "The two smallest categories showed gradual upward trajectories.",
+        "vi": "Hai nhóm nhỏ nhất đều cho thấy xu hướng tăng dần qua thời gian."
+      },
+      {
+        "en": "Goods moved via inland waterways climbed from 95 million tonnes in 1990 to 120 million tonnes in 2020.",
+        "vi": "Lượng hàng hóa vận chuyển qua đường thủy nội địa tăng từ 95 triệu tấn năm 1990 lên 120 triệu tấn vào năm 2020."
+      },
+      {
+        "en": "Meanwhile, pipeline volume expanded by more than half over the period, increasing from 60 million tonnes to 92 million tonnes, though it remained roughly one-seventh of road freight in 2020.",
+        "vi": "Trong khi đó, khối lượng vận chuyển qua đường ống tăng hơn một nửa trong giai đoạn này, từ 60 triệu tấn lên 92 triệu tấn, dù vẫn chỉ bằng khoảng một phần bảy so với vận tải đường bộ vào năm 2020."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "remained by far the dominant mode",
+        "lemma": "remain by far the dominant mode",
+        "pos": "phrase",
+        "viMeaning": "vẫn là phương thức chiếm ưu thế vượt trội",
+        "explanationVi": "Dùng 'by far' để nhấn mạnh mức độ chênh lệch lớn khi miêu tả hạng mục dẫn đầu trong bảng hoặc biểu đồ."
+      },
+      {
+        "term": "recorded the largest absolute expansion",
+        "lemma": "record the largest absolute expansion",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức tăng tuyệt đối lớn nhất",
+        "explanationVi": "Phân biệt mức tăng tuyệt đối (số lượng thực tế tăng thêm) với mức tăng tương đối (tỷ lệ phần trăm) trong IELTS Writing Task 1."
+      },
+      {
+        "term": "hit a low of ... before recovering modestly",
+        "lemma": "hit a low of ... before recovering modestly",
+        "pos": "phrase",
+        "viMeaning": "chạm đáy ở mức ... trước khi phục hồi nhẹ",
+        "explanationVi": "Cấu trúc hay để miêu tả xu hướng giảm xuống điểm thấp nhất rồi tăng trở lại ở mức độ vừa phải."
+      },
+      {
+        "term": "expanded by more than half over the period",
+        "lemma": "expand by more than half over the period",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn một nửa trong suốt giai đoạn",
+        "explanationVi": "Diễn đạt tỷ lệ tăng trưởng bằng phân số thay cho số phần trăm cụ thể để đa dạng hóa từ vựng."
+      }
+    ]
+  },
+  {
+    "id": "wt1-062",
+    "promptVi": "Bảng dưới đây cho thấy doanh số bán vé xem phim (tính bằng triệu vé) theo năm nhóm tuổi tại bốn quốc gia vào năm 2019. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Doanh số bán vé xem phim theo nhóm tuổi năm 2019",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu tóm tắt doanh số vé xem phim tại Úc, Canada, Đức và Nhật Bản theo năm nhóm tuổi trong năm 2019. Nhìn chung, Nhật Bản dẫn đầu ở mọi nhóm tuổi trong khi Úc luôn ở mức thấp nhất, và nhóm thanh niên từ 15 đến 24 tuổi chiếm lượng vé bán ra cao nhất ở cả bốn nước.",
+    "modelSentences": [
+      {
+        "en": "The table compares the number of cinema tickets sold across five age brackets in Australia, Canada, Germany, and Japan in 2019.",
+        "vi": "Bảng số liệu so sánh số lượng vé xem phim bán ra theo năm nhóm tuổi tại Úc, Canada, Đức và Nhật Bản vào năm 2019."
+      },
+      {
+        "en": "Overall, Japan recorded the highest ticket sales in every age category, whereas Australia consistently registered the lowest figures.",
+        "vi": "Nhìn chung, Nhật Bản ghi nhận doanh số bán vé cao nhất ở mọi nhóm tuổi, trong khi Úc luôn đạt mức thấp nhất."
+      },
+      {
+        "en": "Across all four nations, young adults aged 15 to 24 accounted for the largest volume of sales, and attendance generally declined with age.",
+        "vi": "Tại cả bốn quốc gia, nhóm thanh niên từ 15 đến 24 tuổi chiếm lượng vé bán ra lớn nhất và lượt đi xem phim nhìn chung giảm dần theo độ tuổi."
+      },
+      {
+        "en": "In the two youngest cohorts, Japan led with 48 million tickets sold to 15-24 year olds and 42 million to the 25-34 group.",
+        "vi": "Ở hai nhóm tuổi trẻ nhất, Nhật Bản dẫn đầu với 48 triệu vé bán cho nhóm 15-24 tuổi và 42 triệu vé cho nhóm 25-34 tuổi."
+      },
+      {
+        "en": "Canada followed with 41 million and 35 million respectively, narrowly ahead of Germany at 38 million and 34 million.",
+        "vi": "Canada theo sau với lần lượt 41 triệu và 35 triệu vé, nhỉnh hơn đôi chút so với Đức ở mức 38 triệu và 34 triệu vé."
+      },
+      {
+        "en": "Australia trailed behind at 32 million and 28 million.",
+        "vi": "Úc tụt lại phía sau với 32 triệu và 28 triệu vé."
+      },
+      {
+        "en": "Among viewers aged 35 and over, country gaps widened sharply.",
+        "vi": "Trong nhóm khán giả từ 35 tuổi trở lên, khoảng cách giữa các quốc gia nới rộng rõ rệt."
+      },
+      {
+        "en": "Sales for the 35-44 bracket ranged from 18 million in Australia to 31 million in Japan.",
+        "vi": "Doanh số của nhóm 35-44 tuổi dao động từ 18 triệu vé tại Úc đến 31 triệu vé tại Nhật Bản."
+      },
+      {
+        "en": "In the oldest group (55+), purchases fell to just 9 million in Australia, 11 million in Canada, and 16 million in Germany, whereas Japan maintained a strong 29 million, exceeding its 45-54 figure of 26 million.",
+        "vi": "Ở nhóm lớn tuổi nhất (55+), lượng vé mua giảm xuống chỉ còn 9 triệu ở Úc, 11 triệu ở Canada và 16 triệu ở Đức, trong khi Nhật Bản vẫn giữ vững mức cao là 29 triệu vé, vượt qua con số 26 triệu của nhóm 45-54 tuổi tại nước này."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "consistently registered the lowest figures",
+        "lemma": "consistently register the lowest figures",
+        "pos": "phrase",
+        "viMeaning": "luôn ghi nhận các số liệu thấp nhất",
+        "explanationVi": "Dùng 'consistently' trước động từ 'register' hoặc 'record' để nhấn mạnh xu hướng lặp lại ổn định qua mọi hạng mục."
+      },
+      {
+        "term": "narrowly ahead of",
+        "lemma": "narrowly ahead of",
+        "pos": "phrase",
+        "viMeaning": "nhỉnh hơn một chút so với",
+        "explanationVi": "Cụm từ súc tích để so sánh hai đối tượng có số liệu chênh lệch không đáng kể."
+      },
+      {
+        "term": "country gaps widened sharply",
+        "lemma": "country gaps widen sharply",
+        "pos": "phrase",
+        "viMeaning": "khoảng cách giữa các quốc gia nới rộng rõ rệt",
+        "explanationVi": "Dùng khi chênh lệch số liệu giữa các nước tăng mạnh ở một nhóm hoặc giai đoạn cụ thể."
+      },
+      {
+        "term": "exceeding its ... figure of",
+        "lemma": "exceed its ... figure of",
+        "pos": "phrase",
+        "viMeaning": "vượt qua con số ... của chính nó",
+        "explanationVi": "Cấu trúc phân từ giúp gộp thông tin so sánh nội bộ ngay cuối câu mà vẫn mạch lạc."
+      }
+    ]
+  },
+  {
+    "id": "wt1-063",
+    "promptVi": "Bảng dưới đây cho thấy số lượt mượn tài liệu từ một hệ thống thư viện công cộng thành phố theo từng loại tài liệu vào các năm 2008, 2013, 2018 và 2023 (đơn vị: nghìn lượt). Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượt mượn thư viện công cộng theo danh mục (2008 đến 2023)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu phân tích sự thay đổi về lượt mượn tài liệu theo năm danh mục tại một hệ thống thư viện công cộng từ năm 2008 đến năm 2023. Nhìn chung, nhu cầu dịch chuyển mạnh sang sách điện tử và sách nói, đưa sách điện tử từ vị trí thấp nhất lên dẫn đầu vào năm 2023, trong khi sách in cho người lớn giảm liên tục còn sách thiếu nhi tăng nhẹ.",
+    "modelSentences": [
+      {
+        "en": "The table details annual borrowing figures across five categories in a municipal public library network at five-year intervals from 2008 to 2023.",
+        "vi": "Bảng số liệu trình bày chi tiết số lượt mượn hằng năm qua năm danh mục tại một mạng lưới thư viện công cộng thành phố theo chu kỳ năm năm từ 2008 đến 2023."
+      },
+      {
+        "en": "Overall, library demand shifted markedly toward digital and audio formats, with e-books rising from the least borrowed option to the top category by 2023.",
+        "vi": "Nhìn chung, nhu cầu sử dụng thư viện dịch chuyển rõ rệt sang các định dạng kỹ thuật số và âm thanh, trong đó sách điện tử vươn từ lựa chọn ít được mượn nhất lên vị trí dẫn đầu vào năm 2023."
+      },
+      {
+        "en": "Conversely, traditional adult print books fell steadily, while children's books saw modest growth.",
+        "vi": "Ngược lại, sách in truyền thống dành cho người lớn giảm đều đặn, trong khi sách thiếu nhi ghi nhận mức tăng trưởng khiêm tốn."
+      },
+      {
+        "en": "Digital e-books experienced the most dramatic surge, climbing from just 15 thousand loans in 2008 to 80 thousand in 2013 and 190 thousand in 2018, before reaching 310 thousand in 2023.",
+        "vi": "Sách điện tử kỹ thuật số chứng kiến mức tăng vọt ấn tượng nhất, tăng từ chỉ 15 nghìn lượt mượn năm 2008 lên 80 nghìn vào năm 2013 và 190 nghìn vào năm 2018, trước khi chạm mốc 310 nghìn lượt vào năm 2023."
+      },
+      {
+        "en": "Audiobooks followed a similar upward path on a smaller scale, more than tripling from 45 thousand to 140 thousand over the fifteen-year span.",
+        "vi": "Sách nói đi theo quỹ đạo tăng tương tự ở quy mô nhỏ hơn, tăng hơn gấp ba lần từ 45 nghìn lên 140 nghìn lượt trong khoảng thời gian mười lăm năm."
+      },
+      {
+        "en": "By contrast, adult fiction dropped continuously from a peak of 320 thousand loans in 2008 to 210 thousand in 2023, while adult non-fiction declined from 185 thousand to 115 thousand.",
+        "vi": "Trái lại, sách tiểu thuyết người lớn giảm liên tục từ mức đỉnh 320 nghìn lượt năm 2008 xuống còn 210 nghìn lượt vào năm 2023, còn sách phi hư cấu cho người lớn giảm từ 185 nghìn xuống 115 nghìn lượt."
+      },
+      {
+        "en": "Bucking the downward trend in print materials, children's books rose gradually from 240 thousand to 285 thousand, finishing second overall in 2023.",
+        "vi": "Đi ngược lại xu hướng giảm của tài liệu in, sách thiếu nhi tăng dần từ 240 nghìn lên 285 nghìn lượt và đứng thứ hai toàn bảng vào năm 2023."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "at five-year intervals",
+        "lemma": "at five-year intervals",
+        "pos": "phrase",
+        "viMeaning": "theo các mốc cách nhau năm năm",
+        "explanationVi": "Cách diễn đạt chuẩn xác khi bảng hoặc biểu đồ thống kê số liệu theo chu kỳ năm đều đặn."
+      },
+      {
+        "term": "more than tripling over the fifteen-year span",
+        "lemma": "more than triple over the fifteen-year span",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn gấp ba lần trong khoảng thời gian mười lăm năm",
+        "explanationVi": "Dùng động từ 'triple' kèm 'more than' để mô tả mức tăng gấp bội một cách cô đọng."
+      },
+      {
+        "term": "bucking the downward trend",
+        "lemma": "buck the downward trend",
+        "pos": "phrase",
+        "viMeaning": "đi ngược lại xu hướng đi xuống",
+        "explanationVi": "Cụm từ ăn điểm cao để giới thiệu một hạng mục tăng trưởng trái ngược với chiều giảm chung."
+      },
+      {
+        "term": "finishing second overall",
+        "lemma": "finish second overall",
+        "pos": "phrase",
+        "viMeaning": "xếp thứ hai chung cuộc",
+        "explanationVi": "Thường đặt ở cuối câu dưới dạng mệnh đề phân từ để chốt thứ hạng cuối kỳ của một đối tượng."
+      }
+    ]
+  },
+  {
+    "id": "wt1-064",
+    "promptVi": "Bảng dưới đây cho thấy tổng diện tích rừng (tính bằng triệu héc-ta) tại sáu khu vực trên thế giới từ năm 1990 đến năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Diện tích rừng toàn cầu theo khu vực (1990 đến 2020)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu tóm tắt sự biến động diện tích rừng tại sáu khu vực trên thế giới từ năm 1990 đến năm 2020. Nhìn chung, châu Âu luôn sở hữu diện tích rừng lớn nhất và tăng nhẹ, trong khi châu Đại Dương chiếm tỷ trọng nhỏ nhất; nạn phá rừng diễn ra nghiêm trọng ở Nam Mỹ và châu Phi, còn châu Á tăng thêm diện tích rừng sau năm 2000 và hai khu vực còn lại gần như đi ngang.",
+    "modelSentences": [
+      {
+        "en": "The table illustrates changes in total forest cover across six global regions at ten-year intervals between 1990 and 2020.",
+        "vi": "Bảng số liệu minh họa những thay đổi về tổng độ che phủ rừng tại sáu khu vực trên toàn cầu theo từng mốc mười năm từ 1990 đến 2020."
+      },
+      {
+        "en": "Overall, Europe consistently held the largest forested area and expanded slightly, whereas Oceania accounted for the smallest share.",
+        "vi": "Nhìn chung, châu Âu luôn nắm giữ diện tích rừng lớn nhất và mở rộng nhẹ, trong khi châu Đại Dương chiếm phần nhỏ nhất."
+      },
+      {
+        "en": "Substantial deforestation occurred in South America and Africa, while Asia gained woodland after 2000 and the remaining two regions stayed almost flat.",
+        "vi": "Tình trạng phá rừng đáng kể đã diễn ra ở Nam Mỹ và châu Phi, trong khi châu Á tăng thêm diện tích rừng sau năm 2000 và hai khu vực còn lại gần như giữ nguyên."
+      },
+      {
+        "en": "South America recorded the sharpest reduction, losing 129 million hectares as coverage fell steadily from 973 million in 1990 to 922 million in 2000 and 844 million in 2020.",
+        "vi": "Nam Mỹ ghi nhận mức suy giảm mạnh nhất, mất đi 129 triệu héc-ta khi độ che phủ giảm đều từ 973 triệu năm 1990 xuống 922 triệu năm 2000 và 844 triệu vào năm 2020."
+      },
+      {
+        "en": "Africa experienced a comparable contraction, dropping continuously from 742 million hectares to 636 million hectares over the thirty years.",
+        "vi": "Châu Phi trải qua mức thu hẹp tương đương, giảm liên tục từ 742 triệu héc-ta xuống còn 636 triệu héc-ta trong suốt ba mươi năm."
+      },
+      {
+        "en": "In contrast, Europe's forest area edged up from 994 million hectares in 1990 to 1017 million in 2020.",
+        "vi": "Ngược lại, diện tích rừng của châu Âu nhích nhẹ từ 994 triệu héc-ta năm 1990 lên 1017 triệu héc-ta vào năm 2020."
+      },
+      {
+        "en": "Asia remained virtually level between 1990 and 2000 (585 million and 587 million hectares) before rising to 622 million by 2020.",
+        "vi": "Châu Á gần như đi ngang trong giai đoạn từ 1990 đến 2000 (585 triệu và 587 triệu héc-ta) trước khi tăng lên 622 triệu héc-ta vào năm 2020."
+      },
+      {
+        "en": "Meanwhile, North America hovered between 752 million and 755 million hectares, and Oceania stayed within a narrow band of 181 million to 185 million hectares.",
+        "vi": "Trong khi đó, Bắc Mỹ dao động quanh mức 752 triệu đến 755 triệu héc-ta, còn châu Đại Dương duy trì trong biên độ hẹp từ 181 triệu đến 185 triệu héc-ta."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "substantial deforestation occurred in",
+        "lemma": "substantial deforestation occur in",
+        "pos": "phrase",
+        "viMeaning": "tình trạng phá rừng đáng kể đã diễn ra ở",
+        "explanationVi": "Diễn đạt hiện tượng suy giảm diện tích rừng bằng thuật ngữ chuyên ngành chính xác thay vì chỉ dùng 'decreased'."
+      },
+      {
+        "term": "experienced a comparable contraction",
+        "lemma": "experience a comparable contraction",
+        "pos": "phrase",
+        "viMeaning": "trải qua mức thu hẹp tương đương",
+        "explanationVi": "Dùng 'contraction' (sự thu hẹp) để thay thế cho 'decrease' khi nói về diện tích hoặc quy mô."
+      },
+      {
+        "term": "remained virtually level before rising",
+        "lemma": "remain virtually level before rising",
+        "pos": "phrase",
+        "viMeaning": "gần như đi ngang trước khi tăng lên",
+        "explanationVi": "Kết hợp mô tả giai đoạn ổn định ngắn rồi chuyển sang xu hướng tăng ngay trong một mệnh đề."
+      },
+      {
+        "term": "stayed within a narrow band of",
+        "lemma": "stay within a narrow band of",
+        "pos": "phrase",
+        "viMeaning": "duy trì trong biên độ hẹp từ ... đến",
+        "explanationVi": "Rất hữu ích khi số liệu chỉ biến động rất nhẹ trong một khoảng giá trị nhỏ."
+      }
+    ]
+  },
+  {
+    "id": "wt1-065",
+    "promptVi": "Biểu đồ đường dưới đây cho thấy công suất điện mặt trời và điện gió lắp đặt mới hằng năm trên toàn cầu từ năm 2015 đến năm 2023, trong khi biểu đồ cột so sánh vốn đầu tư vào điện mặt trời và điện gió tại bốn thị trường lớn vào năm 2023. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Công suất năng lượng tái tạo lắp đặt mới toàn cầu (2015 đến 2023) và vốn đầu tư năm 2023",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu mô tả biểu đồ kép về công suất điện mặt trời và điện gió bổ sung hằng năm trên toàn cầu (2015 đến 2023) cùng mức đầu tư năm 2023 tại bốn thị trường lớn. Nhìn chung, điện mặt trời tăng trưởng nhanh hơn hẳn điện gió sau khi vượt qua nguồn năng lượng này trong giai đoạn 2015 đến 2017, và vào năm 2023 Trung Quốc là nhà đầu tư lớn nhất ở cả hai lĩnh vực.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks global annual additions to solar and wind power capacity between 2015 and 2023, while the bar chart compares investment in both sectors across four markets in 2023.",
+        "vi": "Biểu đồ đường theo dõi công suất bổ sung hằng năm cho điện mặt trời và điện gió trên toàn cầu từ năm 2015 đến năm 2023, trong khi biểu đồ cột so sánh vốn đầu tư vào cả hai lĩnh vực tại bốn thị trường trong năm 2023."
+      },
+      {
+        "en": "Overall, solar capacity expanded far more rapidly than wind after overtaking it between 2015 and 2017.",
+        "vi": "Nhìn chung, công suất điện mặt trời mở rộng nhanh hơn rất nhiều so với điện gió sau khi vượt qua lĩnh vực này trong giai đoạn từ 2015 đến 2017."
+      },
+      {
+        "en": "In 2023, China was by far the largest investor in both technologies, and solar attracted more funding than wind in every market shown.",
+        "vi": "Vào năm 2023, Trung Quốc là nhà đầu tư lớn nhất vượt trội ở cả hai công nghệ, và điện mặt trời thu hút nhiều vốn hơn điện gió tại mọi thị trường được thống kê."
+      },
+      {
+        "en": "In 2015, new wind installations stood at 63 GW, slightly ahead of solar at 50 GW.",
+        "vi": "Năm 2015, công suất lắp đặt điện gió mới đạt 63 GW, nhỉnh hơn đôi chút so với mức 50 GW của điện mặt trời."
+      },
+      {
+        "en": "However, wind capacity dipped to 52 GW in 2017 before climbing steadily to 116 GW by 2023.",
+        "vi": "Tuy nhiên, công suất điện gió giảm nhẹ xuống 52 GW vào năm 2017 trước khi tăng đều đặn lên 116 GW vào năm 2023."
+      },
+      {
+        "en": "Over the same period, solar additions surged nearly sevenfold, rising to 115 GW in 2019, 168 GW in 2021, and 345 GW in 2023.",
+        "vi": "Trong cùng giai đoạn, công suất điện mặt trời bổ sung tăng vọt gần gấp bảy lần, lên 115 GW năm 2019, 168 GW năm 2021 và 345 GW vào năm 2023."
+      },
+      {
+        "en": "Turning to 2023 investment, China allocated 290 billion USD to solar and 145 billion USD to wind, more than double Europe's figures of 120 billion and 110 billion USD respectively.",
+        "vi": "Xét về vốn đầu tư năm 2023, Trung Quốc rót 290 tỷ USD vào điện mặt trời và 145 tỷ USD vào điện gió, cao hơn gấp đôi so với mức lần lượt là 120 tỷ và 110 tỷ USD của châu Âu."
+      },
+      {
+        "en": "The USA spent 115 billion USD on solar and 75 billion USD on wind, whereas India recorded the lowest outlays at 42 billion and 22 billion USD.",
+        "vi": "Mỹ chi 115 tỷ USD cho điện mặt trời và 75 tỷ USD cho điện gió, trong khi Ấn Độ ghi nhận mức chi thấp nhất ở mức 42 tỷ và 22 tỷ USD."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "after overtaking it between",
+        "lemma": "after overtaking it between",
+        "pos": "phrase",
+        "viMeaning": "sau khi vượt qua nó trong khoảng",
+        "explanationVi": "Dùng để nêu rõ thời điểm một đường trên biểu đồ cắt lên và vượt qua đường còn lại."
+      },
+      {
+        "term": "surged nearly sevenfold",
+        "lemma": "surge nearly sevenfold",
+        "pos": "phrase",
+        "viMeaning": "tăng vọt gần gấp bảy lần",
+        "explanationVi": "Kết hợp động từ mạnh 'surge' với hậu tố '-fold' để diễn đạt mức tăng gấp nhiều lần rất tự nhiên."
+      },
+      {
+        "term": "turning to ... investment",
+        "lemma": "turning to ... investment",
+        "pos": "phrase",
+        "viMeaning": "chuyển sang số liệu đầu tư",
+        "explanationVi": "Cụm chuyển đoạn rõ ràng khi chuyển từ phân tích biểu đồ thứ nhất sang biểu đồ thứ hai trong bài Mixed Charts."
+      },
+      {
+        "term": "recorded the lowest outlays at",
+        "lemma": "record the lowest outlays at",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức chi tiêu thấp nhất ở mức",
+        "explanationVi": "Từ 'outlays' là từ đồng nghĩa trang trọng cho 'spending' hoặc 'investment' khi nói về vốn chi ra."
+      }
+    ]
+  },
+  {
+    "id": "wt1-066",
+    "promptVi": "Biểu đồ cột dưới đây cho thấy lượng nước sinh hoạt tiêu thụ trung bình hằng ngày trên mỗi người tại bốn thành phố vào năm 2010 và năm 2022, trong khi biểu đồ tròn minh họa cơ cấu sử dụng nước sinh hoạt trung bình theo mục đích vào năm 2022. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Lượng nước sinh hoạt hằng ngày (2010 và 2022) và cơ cấu sử dụng năm 2022",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu tổng hợp thông tin từ biểu đồ cột về lượng nước sinh hoạt bình quân đầu người mỗi ngày tại bốn thành phố (2010 và 2022) và biểu đồ tròn phân bổ mục đích dùng nước năm 2022. Nhìn chung, mức tiêu thụ giảm ở cả bốn thành phố với Toronto dùng nhiều nhất và London tiết kiệm nhất, trong khi tắm rửa và xả bồn cầu chiếm tới ba phần năm tổng lượng nước sinh hoạt năm 2022.",
+    "modelSentences": [
+      {
+        "en": "The bar chart compares average daily water consumption per resident in four cities in 2010 and 2022, while the pie chart breaks down household water use by purpose in 2022.",
+        "vi": "Biểu đồ cột so sánh lượng nước tiêu thụ trung bình mỗi ngày trên một cư dân tại bốn thành phố vào năm 2010 và năm 2022, trong khi biểu đồ tròn phân tích cơ cấu sử dụng nước sinh hoạt theo mục đích trong năm 2022."
+      },
+      {
+        "en": "Overall, per-capita water usage declined across all four cities over the twelve-year period, with Toronto remaining the heaviest user and London the most economical.",
+        "vi": "Nhìn chung, lượng nước sử dụng bình quân đầu người đã giảm ở cả bốn thành phố trong giai đoạn mười hai năm, trong đó Toronto vẫn là nơi tiêu thụ nhiều nhất và London là thành phố tiết kiệm nhất."
+      },
+      {
+        "en": "Regarding usage patterns in 2022, bathing and toilet flushing together absorbed three-fifths of all domestic water.",
+        "vi": "Về cơ cấu sử dụng năm 2022, hoạt động tắm rửa và xả bồn cầu cộng lại chiếm tới ba phần năm tổng lượng nước sinh hoạt."
+      },
+      {
+        "en": "In 2010, Toronto residents used an average of 265 litres per day, ahead of Tokyo at 240 litres and Melbourne at 210 litres.",
+        "vi": "Năm 2010, người dân Toronto sử dụng trung bình 265 lít mỗi ngày, cao hơn Tokyo với 240 lít và Melbourne với 210 lít."
+      },
+      {
+        "en": "By 2022, consumption had fallen to 230 litres in Toronto, 215 litres in Tokyo, and 175 litres in Melbourne.",
+        "vi": "Đến năm 2022, mức tiêu thụ đã giảm xuống còn 230 lít tại Toronto, 215 lít tại Tokyo và 175 lít tại Melbourne."
+      },
+      {
+        "en": "London recorded both the lowest demand and the smallest reduction, edging down from 155 to 142 litres per person daily.",
+        "vi": "London ghi nhận cả nhu cầu thấp nhất lẫn mức giảm ít nhất, chỉ hạ nhẹ từ 155 xuống 142 lít mỗi người mỗi ngày."
+      },
+      {
+        "en": "According to the 2022 breakdown, showering and bathing constituted the largest single share at 34%, followed by toilet flushing at 26%.",
+        "vi": "Theo số liệu phân bổ năm 2022, việc tắm vòi sen và tắm bồn chiếm tỷ trọng đơn lẻ lớn nhất với 34%, tiếp theo là xả bồn cầu với 26%."
+      },
+      {
+        "en": "Laundry accounted for nearly one-fifth (18%), whereas kitchen and drinking needs took 12%.",
+        "vi": "Giặt giũ chiếm gần một phần năm (18%), trong khi nhu cầu nấu nướng và ăn uống chiếm 12%."
+      },
+      {
+        "en": "Outdoor watering represented the smallest proportion, at just 10%.",
+        "vi": "Tưới tiêu ngoài trời chiếm tỷ lệ nhỏ nhất, chỉ ở mức 10%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "remaining the heaviest user and ... the most economical",
+        "lemma": "remain the heaviest user and ... the most economical",
+        "pos": "phrase",
+        "viMeaning": "vẫn là nơi tiêu thụ nhiều nhất và ... tiết kiệm nhất",
+        "explanationVi": "Cách đối chiếu hai thái cực (cao nhất và thấp nhất) bằng cặp tính từ tự nhiên theo ngữ cảnh."
+      },
+      {
+        "term": "together absorbed three-fifths of",
+        "lemma": "together absorb three-fifths of",
+        "pos": "phrase",
+        "viMeaning": "cộng lại chiếm ba phần năm tổng số",
+        "explanationVi": "Gộp hai hạng mục lớn trong biểu đồ tròn và quy đổi thành phân số (60% = three-fifths) giúp phần Overview súc tích hơn."
+      },
+      {
+        "term": "edging down from ... to",
+        "lemma": "edge down from ... to",
+        "pos": "phrase",
+        "viMeaning": "giảm nhẹ từ ... xuống",
+        "explanationVi": "Diễn tả mức giảm chậm và nhỏ một cách tinh tế hơn 'decreased slightly'."
+      },
+      {
+        "term": "constituted the largest single share at",
+        "lemma": "constitute the largest single share at",
+        "pos": "phrase",
+        "viMeaning": "chiếm tỷ trọng đơn lẻ lớn nhất ở mức",
+        "explanationVi": "Dùng 'constitute' để tránh lặp lại quá nhiều động từ 'account for' trong bài miêu tả biểu đồ tròn."
+      }
+    ]
+  },
+  {
+    "id": "wt1-067",
+    "promptVi": "Biểu đồ đường dưới đây cho thấy tỷ lệ sinh viên tốt nghiệp đại học có việc làm toàn thời gian trong vòng sáu tháng sau khi ra trường ở ba ngành học từ năm 2014 đến năm 2022, trong khi bảng số liệu trình bày mức lương khởi điểm trung vị hằng năm (tính bằng nghìn USD) của chính các nhóm ngành này. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Tỷ lệ việc làm toàn thời gian và mức lương khởi điểm của sinh viên tốt nghiệp (2014 đến 2022)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu đối chiếu tỷ lệ có việc làm toàn thời gian sau sáu tháng tốt nghiệp và mức lương khởi điểm trung vị của ba khối ngành từ năm 2014 đến năm 2022. Nhìn chung, sinh viên ngành y tế luôn có tỷ lệ việc làm cao nhất và không bị ảnh hưởng bởi đợt suy giảm năm 2020 như kỹ thuật và nhân văn; dù lương khởi điểm tăng ở cả ba ngành, kỹ thuật luôn dẫn đầu về thu nhập còn nhân văn đứng cuối ở cả hai tiêu chí.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks full-time employment rates within six months of graduation across three academic fields from 2014 to 2022, while the table displays their median starting salaries.",
+        "vi": "Biểu đồ đường theo dõi tỷ lệ có việc làm toàn thời gian trong vòng sáu tháng sau khi tốt nghiệp ở ba lĩnh vực học thuật từ năm 2014 đến năm 2022, trong khi bảng số liệu hiển thị mức lương khởi điểm trung vị của các ngành này."
+      },
+      {
+        "en": "Overall, healthcare graduates consistently enjoyed the highest employment rate and avoided the 2020 downturn that affected engineering and humanities.",
+        "vi": "Nhìn chung, sinh viên tốt nghiệp ngành y tế luôn đạt tỷ lệ việc làm cao nhất và tránh được đợt sụt giảm năm 2020 vốn ảnh hưởng đến ngành kỹ thuật và nhân văn."
+      },
+      {
+        "en": "Although starting pay rose across all three disciplines, engineering commanded the highest salaries throughout, whereas humanities trailed behind on both metrics.",
+        "vi": "Mặc dù mức lương khởi điểm tăng lên ở cả ba ngành học, ngành kỹ thuật luôn mang lại mức lương cao nhất trong suốt giai đoạn, trong khi ngành nhân văn tụt lại phía sau ở cả hai chỉ số."
+      },
+      {
+        "en": "Between 2014 and 2022, healthcare employment climbed steadily without interruption from 85% to 93%.",
+        "vi": "Từ năm 2014 đến năm 2022, tỷ lệ việc làm ngành y tế tăng đều đặn không gián đoạn từ 85% lên 93%."
+      },
+      {
+        "en": "Engineering rose from 78% in 2014 to 83% in 2018, dipped sharply to 74% in 2020, and rebounded to 86% in 2022.",
+        "vi": "Ngành kỹ thuật tăng từ 78% năm 2014 lên 83% năm 2018, sụt mạnh xuống 74% vào năm 2020 rồi bật tăng trở lại mức 86% vào năm 2022."
+      },
+      {
+        "en": "Humanities followed a similar trajectory at a much lower level, edging up from 58% to 62% before falling to 51% in 2020 and recovering to 61%.",
+        "vi": "Ngành nhân văn đi theo quỹ đạo tương tự ở mức thấp hơn nhiều, nhích lên từ 58% lên 62% trước khi giảm xuống 51% vào năm 2020 và phục hồi lên mức 61%."
+      },
+      {
+        "en": "In terms of pay, median starting salaries in engineering increased from 62 thousand USD in 2014 to 68 thousand in 2018 and 76 thousand in 2022.",
+        "vi": "Xét về thu nhập, mức lương khởi điểm trung vị ngành kỹ thuật tăng từ 62 nghìn USD năm 2014 lên 68 nghìn USD năm 2018 và đạt 76 nghìn USD vào năm 2022."
+      },
+      {
+        "en": "Healthcare graduates earned slightly less, rising from 58 thousand to 72 thousand USD, while humanities pay grew more modestly from 41 thousand to 48 thousand USD.",
+        "vi": "Sinh viên tốt nghiệp ngành y tế kiếm được ít hơn một chút, tăng từ 58 nghìn lên 72 nghìn USD, trong khi mức lương ngành nhân văn tăng khiêm tốn hơn từ 41 nghìn lên 48 nghìn USD."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "avoided the 2020 downturn that affected",
+        "lemma": "avoid the 2020 downturn that affected",
+        "pos": "phrase",
+        "viMeaning": "tránh được đợt sụt giảm năm 2020 vốn ảnh hưởng đến",
+        "explanationVi": "Cách nói sắc sảo để làm nổi bật điểm khác biệt của một đối tượng miễn nhiễm trước cú sốc chung."
+      },
+      {
+        "term": "commanded the highest salaries",
+        "lemma": "command the highest salaries",
+        "pos": "phrase",
+        "viMeaning": "đạt được mức lương cao nhất",
+        "explanationVi": "Collocation tự nhiên ở trình độ cao khi nói về việc một ngành nghề nhận được mức thu nhập vượt trội."
+      },
+      {
+        "term": "trailed behind on both metrics",
+        "lemma": "trail behind on both metrics",
+        "pos": "phrase",
+        "viMeaning": "tụt lại phía sau ở cả hai chỉ số",
+        "explanationVi": "Rất gọn gàng trong bài Mixed Charts khi một đối tượng đứng cuối ở cả hai biểu đồ."
+      },
+      {
+        "term": "climbed steadily without interruption",
+        "lemma": "climb steadily without interruption",
+        "pos": "phrase",
+        "viMeaning": "tăng đều đặn không hề gián đoạn",
+        "explanationVi": "Nhấn mạnh đường xu hướng đi lên liên tục không có nhịp giảm nào trong suốt giai đoạn."
+      }
+    ]
+  },
+  {
+    "id": "wt1-068",
+    "promptVi": "Biểu đồ đường dưới đây minh họa sản lượng cà phê hằng năm tại Brazil, Việt Nam và Colombia từ năm 2000 đến năm 2020, trong khi biểu đồ cột ngang cho thấy năm thị trường nhập khẩu cà phê hàng đầu vào năm 2020 (đơn vị: triệu bao 60kg). Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Sản lượng cà phê (2000 đến 2020) và các thị trường nhập khẩu hàng đầu (2020)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu kết hợp phân tích sản lượng cà phê hằng năm tại Brazil, Việt Nam và Colombia (2000 đến 2020) với năm thị trường nhập khẩu lớn nhất năm 2020. Nhìn chung, Brazil thống trị nguồn cung toàn cầu và tăng hơn gấp đôi sản lượng, Việt Nam cùng Colombia tăng chậm hơn rồi chững lại, còn về phía cầu thì Liên minh châu Âu và Mỹ chiếm phần lớn lượng nhập khẩu.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks annual coffee output in Brazil, Vietnam, and Colombia between 2000 and 2020, while the bar chart ranks the five largest importing markets in 2020.",
+        "vi": "Biểu đồ đường theo dõi sản lượng cà phê hằng năm của Brazil, Việt Nam và Colombia từ năm 2000 đến năm 2020, trong khi biểu đồ cột xếp hạng năm thị trường nhập khẩu lớn nhất vào năm 2020."
+      },
+      {
+        "en": "Overall, Brazil dominated global production and more than doubled its output over the period, while Vietnam and Colombia experienced slower growth before plateauing.",
+        "vi": "Nhìn chung, Brazil thống trị sản lượng toàn cầu và tăng hơn gấp đôi sản lượng trong giai đoạn này, trong khi Việt Nam và Colombia tăng trưởng chậm hơn trước khi chững lại."
+      },
+      {
+        "en": "On the demand side, the European Union and the USA accounted for the vast majority of imports compared with the three smaller markets.",
+        "vi": "Về phía nhu cầu, Liên minh châu Âu và Mỹ chiếm phần áp đảo trong tổng lượng nhập khẩu so với ba thị trường nhỏ hơn."
+      },
+      {
+        "en": "Brazil's harvest grew from 31 million 60kg bags in 2000 to 48 million in 2010 and 50 million in 2015, before surging to 63 million bags in 2020.",
+        "vi": "Sản lượng thu hoạch của Brazil tăng từ 31 triệu bao 60kg vào năm 2000 lên 48 triệu bao năm 2010 và 50 triệu bao năm 2015, trước khi tăng vọt lên 63 triệu bao vào năm 2020."
+      },
+      {
+        "en": "Vietnam ranked second throughout, dipping slightly from 15 million bags in 2000 to 14 million in 2005, then climbing to 29 million bags by 2015 and remaining steady thereafter.",
+        "vi": "Việt Nam giữ vị trí thứ hai trong suốt giai đoạn, giảm nhẹ từ 15 triệu bao năm 2000 xuống 14 triệu bao năm 2005, sau đó tăng lên 29 triệu bao vào năm 2015 và duy trì ổn định từ đó về sau."
+      },
+      {
+        "en": "Colombia fluctuated narrowly between 9 million and 14 million bags, finishing at 14 million in both 2015 and 2020.",
+        "vi": "Colombia biến động trong biên độ hẹp từ 9 triệu đến 14 triệu bao, dừng ở mức 14 triệu bao vào cả năm 2015 lẫn năm 2020."
+      },
+      {
+        "en": "In 2020, the European Union imported 46 million bags, well above the USA at 27 million.",
+        "vi": "Năm 2020, Liên minh châu Âu nhập khẩu 46 triệu bao, cao hơn hẳn mức 27 triệu bao của Mỹ."
+      },
+      {
+        "en": "By contrast, Japan, Russia, and Canada bought far smaller volumes, at 7 million, 5 million, and 4 million bags respectively.",
+        "vi": "Ngược lại, Nhật Bản, Nga và Canada mua vào với khối lượng nhỏ hơn nhiều, lần lượt đạt 7 triệu, 5 triệu và 4 triệu bao."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "more than doubled its output",
+        "lemma": "more than double its output",
+        "pos": "phrase",
+        "viMeaning": "tăng hơn gấp đôi sản lượng",
+        "explanationVi": "Cách diễn đạt súc tích khi số liệu cuối kỳ lớn hơn hai lần số liệu đầu kỳ."
+      },
+      {
+        "term": "before plateauing",
+        "lemma": "before plateauing",
+        "pos": "phrase",
+        "viMeaning": "trước khi chững lại đi ngang",
+        "explanationVi": "Động từ 'plateau' mô tả trạng thái số liệu ngừng tăng và giữ nguyên ở một mặt bằng ổn định."
+      },
+      {
+        "term": "remaining steady thereafter",
+        "lemma": "remain steady thereafter",
+        "pos": "phrase",
+        "viMeaning": "duy trì ổn định sau đó",
+        "explanationVi": "Dùng 'thereafter' thay cho 'after that' giúp câu văn trang trọng và tự nhiên hơn ở Band 7+."
+      },
+      {
+        "term": "accounted for the vast majority of",
+        "lemma": "account for the vast majority of",
+        "pos": "phrase",
+        "viMeaning": "chiếm đại đa số hoặc phần áp đảo",
+        "explanationVi": "Cụm từ chuẩn xác để khái quát tỷ trọng áp đảo của một hoặc hai nhóm dẫn đầu."
+      }
+    ]
+  },
+  {
+    "id": "wt1-069",
+    "promptVi": "Biểu đồ cột dưới đây so sánh thời gian đi làm một chiều trung bình hằng ngày tại bốn thành phố vào năm 2012 và năm 2022, trong khi các biểu đồ tròn thể hiện tỷ lệ người đi làm theo phương tiện chính tại các thành phố này trong cùng hai năm đó. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Thời gian đi làm và thị phần phương tiện giao thông (2012 và 2022)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu tóm tắt thời gian di chuyển một chiều trung bình mỗi ngày và cơ cấu phương tiện đi làm chính tại bốn thành phố vào hai năm 2012 và 2022. Nhìn chung, thời gian đi làm đều kéo dài thêm ở mọi thành phố với Seoul lâu nhất và Sydney ngắn nhất, đồng thời tỷ lệ phụ thuộc vào ô tô cá nhân giảm mạnh nhường chỗ cho giao thông công cộng, đi bộ, đạp xe và làm việc từ xa.",
+    "modelSentences": [
+      {
+        "en": "The bar chart compares average one-way daily commuting durations in four cities in 2012 and 2022, while the pie charts illustrate the distribution of commuters by primary transport mode across both years.",
+        "vi": "Biểu đồ cột so sánh thời lượng đi làm một chiều trung bình hằng ngày tại bốn thành phố vào năm 2012 và năm 2022, trong khi các biểu đồ tròn minh họa sự phân bổ người đi làm theo phương tiện giao thông chính trong cả hai năm."
+      },
+      {
+        "en": "Overall, commuting times lengthened in every city, with Seoul recording the longest journeys and Sydney the shortest.",
+        "vi": "Nhìn chung, thời gian đi làm kéo dài hơn ở mọi thành phố, trong đó Seoul ghi nhận hành trình dài nhất còn Sydney ngắn nhất."
+      },
+      {
+        "en": "Simultaneously, private car reliance fell substantially, whereas public transit, active travel, and remote options all gained share.",
+        "vi": "Đồng thời, mức độ phụ thuộc vào ô tô cá nhân giảm đáng kể, trong khi giao thông công cộng, hình thức di chuyển chủ động và làm việc từ xa đều tăng thị phần."
+      },
+      {
+        "en": "In 2012, average travel times stood at 49 minutes in Seoul and 44 minutes in London, compared with 38 minutes in Singapore and 35 minutes in Sydney.",
+        "vi": "Năm 2012, thời gian di chuyển trung bình ở mức 49 phút tại Seoul và 44 phút tại London, so với 38 phút tại Singapore và 35 phút tại Sydney."
+      },
+      {
+        "en": "By 2022, each city saw an increase of three to five minutes, bringing figures to 54 minutes in Seoul, 48 in London, 41 in Singapore, and 39 in Sydney.",
+        "vi": "Đến năm 2022, mỗi thành phố đều tăng thêm từ ba đến năm phút, đưa các con số lên 54 phút tại Seoul, 48 phút tại London, 41 phút tại Singapore và 39 phút tại Sydney."
+      },
+      {
+        "en": "Turning to mode shares, public transit remained the leading choice, edging up from 42% in 2012 to 45% in 2022.",
+        "vi": "Xét về tỷ trọng phương tiện, giao thông công cộng tiếp tục là lựa chọn hàng đầu, nhích nhẹ từ 42% năm 2012 lên 45% vào năm 2022."
+      },
+      {
+        "en": "By contrast, private car usage dropped by 10 percentage points, from 38% to 28%.",
+        "vi": "Ngược lại, việc sử dụng ô tô cá nhân giảm 10 điểm phần trăm, từ 38% xuống 28%."
+      },
+      {
+        "en": "Walking and cycling rose from 14% to 17%, while remote or other arrangements expanded from 6% to 10%.",
+        "vi": "Đi bộ và đạp xe tăng từ 14% lên 17%, trong khi hình thức làm việc từ xa hoặc các phương án khác tăng từ 6% lên 10%."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "commuting times lengthened in every city",
+        "lemma": "commuting times lengthen in every city",
+        "pos": "phrase",
+        "viMeaning": "thời gian đi làm kéo dài hơn ở mọi thành phố",
+        "explanationVi": "Động từ 'lengthen' giúp diễn đạt sự tăng lên về mặt thời gian tự nhiên hơn 'increased'."
+      },
+      {
+        "term": "private car reliance fell substantially",
+        "lemma": "private car reliance fall substantially",
+        "pos": "phrase",
+        "viMeaning": "sự phụ thuộc vào ô tô cá nhân giảm đáng kể",
+        "explanationVi": "Dùng danh từ 'reliance' để nâng cao vốn từ vựng học thuật khi nói về tỷ lệ sử dụng phương tiện."
+      },
+      {
+        "term": "dropped by 10 percentage points",
+        "lemma": "drop by 10 percentage points",
+        "pos": "phrase",
+        "viMeaning": "giảm 10 điểm phần trăm",
+        "explanationVi": "Phân biệt chính xác 'percentage points' (hiệu số giữa hai mốc phần trăm, ví dụ 38% trừ 28%) với 'percent' (%) để tránh mất điểm tiêu chí Lexical Resource."
+      },
+      {
+        "term": "saw an increase of three to five minutes",
+        "lemma": "see an increase of three to five minutes",
+        "pos": "phrase",
+        "viMeaning": "ghi nhận mức tăng từ ba đến năm phút",
+        "explanationVi": "Cấu trúc 'see an increase of + khoảng giá trị' giúp tóm tắt mức thay đổi chung của nhiều thành phố cùng lúc."
+      }
+    ]
+  },
+  {
+    "id": "wt1-070",
+    "promptVi": "Biểu đồ đường dưới đây cho thấy tỷ lệ tái chế rác thải đô thị (%) tại bốn quốc gia từ năm 2005 đến năm 2020, trong khi bảng số liệu so sánh lượng rác thải đô thị phát sinh hằng năm bình quân đầu người (tính bằng kg) vào năm 2005 và năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra các so sánh phù hợp.",
+    "visual": {
+      "titleVi": "Tỷ lệ tái chế rác thải đô thị (2005 đến 2020) và lượng rác thải bình quân đầu người (2005 so với 2020)",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Bài mẫu đối chiếu tỷ lệ tái chế rác thải đô thị từ năm 2005 đến năm 2020 và lượng rác phát sinh bình quân đầu người giữa năm 2005 và năm 2020 tại bốn quốc gia. Nhìn chung, Đức và Hàn Quốc luôn đạt tỷ lệ tái chế cao nhất, Anh có bước tiến nhanh nhất và là nước duy nhất giảm lượng rác bình quân đầu người, trong khi Mỹ xả rác nhiều nhất trên đầu người nhưng lại có tỷ lệ tái chế thấp nhất vào năm 2020.",
+    "modelSentences": [
+      {
+        "en": "The line graph tracks municipal recycling rates in Germany, South Korea, the UK, and the USA from 2005 to 2020, while the table compares annual waste generated per person in 2005 and 2020.",
+        "vi": "Biểu đồ đường theo dõi tỷ lệ tái chế rác thải đô thị tại Đức, Hàn Quốc, Anh và Mỹ từ năm 2005 đến năm 2020, trong khi bảng số liệu so sánh lượng rác phát sinh hằng năm trên mỗi người vào năm 2005 và năm 2020."
+      },
+      {
+        "en": "Overall, Germany and South Korea consistently achieved the highest recycling shares, while the UK recorded the fastest improvement and was the only nation to cut per-capita waste.",
+        "vi": "Nhìn chung, Đức và Hàn Quốc luôn đạt tỷ lệ tái chế cao nhất, trong khi Anh ghi nhận tốc độ cải thiện nhanh nhất và là quốc gia duy nhất cắt giảm được lượng rác bình quân đầu người."
+      },
+      {
+        "en": "Conversely, the USA produced the most rubbish per resident yet had the lowest recycling rate by 2020.",
+        "vi": "Ngược lại, Mỹ tạo ra nhiều rác thải nhất trên mỗi cư dân nhưng lại có tỷ lệ tái chế thấp nhất vào năm 2020."
+      },
+      {
+        "en": "Between 2005 and 2020, Germany's recycling rate rose from 58% to 67%, followed by South Korea, which climbed from 49% to 62%.",
+        "vi": "Từ năm 2005 đến năm 2020, tỷ lệ tái chế của Đức tăng từ 58% lên 67%, theo sau là Hàn Quốc với mức tăng từ 49% lên 62%."
+      },
+      {
+        "en": "Starting from last place at 27% in 2005, the UK surged to 40% in 2010 and reached 45% in 2020.",
+        "vi": "Xuất phát ở vị trí cuối bảng với 27% vào năm 2005, Anh tăng vọt lên 40% vào năm 2010 và đạt 45% vào năm 2020."
+      },
+      {
+        "en": "By contrast, the USA edged up from 31% to 35% in 2015 before slipping to 32%.",
+        "vi": "Trái lại, Mỹ chỉ nhích nhẹ từ 31% lên 35% vào năm 2015 trước khi trượt xuống mức 32%."
+      },
+      {
+        "en": "Regarding waste volume, US output per capita grew from 750 kg in 2005 to 811 kg in 2020, nearly double South Korea's 380 kg and 415 kg.",
+        "vi": "Về khối lượng rác thải, lượng rác bình quân đầu người của Mỹ tăng từ 750 kg năm 2005 lên 811 kg vào năm 2020, gần gấp đôi mức 380 kg và 415 kg của Hàn Quốc."
+      },
+      {
+        "en": "Germany's waste rose from 565 kg to 632 kg, whereas the UK reduced its figure from 580 kg to 463 kg.",
+        "vi": "Lượng rác của Đức tăng từ 565 kg lên 632 kg, trong khi Anh giảm con số của mình từ 580 kg xuống còn 463 kg."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "achieved the highest recycling shares",
+        "lemma": "achieve the highest recycling shares",
+        "pos": "phrase",
+        "viMeaning": "đạt được tỷ lệ tái chế cao nhất",
+        "explanationVi": "Dùng 'shares' thay thế linh hoạt cho 'rates' hoặc 'proportions' khi nói về số liệu phần trăm."
+      },
+      {
+        "term": "starting from the lowest position at",
+        "lemma": "start from the lowest position at",
+        "pos": "phrase",
+        "viMeaning": "xuất phát từ vị trí thấp nhất ở mức",
+        "explanationVi": "Cụm phân từ mở đầu câu rất mạch lạc để nhấn mạnh sự bứt phá của một đối tượng từ đáy bảng."
+      },
+      {
+        "term": "before slipping back to",
+        "lemma": "before slipping back to",
+        "pos": "phrase",
+        "viMeaning": "trước khi trượt trở lại mức",
+        "explanationVi": "Diễn đạt sự sụt giảm nhẹ sau một đợt tăng ngắn hạn."
+      },
+      {
+        "term": "cut its figure substantially from ... to",
+        "lemma": "cut its figure substantially from ... to",
+        "pos": "phrase",
+        "viMeaning": "cắt giảm đáng kể con số từ ... xuống",
+        "explanationVi": "Động từ 'cut' kết hợp với 'figure' giúp câu văn súc tích, tránh lặp danh từ chuyên ngành dài dòng."
+      }
+    ]
+  }
+]

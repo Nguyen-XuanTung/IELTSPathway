@@ -3,6 +3,7 @@ import { ArrowDown, ArrowUp, Plus, Trash2, ArrowRight } from "lucide-react";
 import type { WritingTask2IdeaMap } from "@shared/schemas/visuals";
 import { IdeaMapSvg } from "../visuals/IdeaMapSvg";
 import { Button, Card } from "../ui/Primitives";
+import { InteractiveEnglishText } from "../bilingual/BilingualEngine";
 
 type Branch = WritingTask2IdeaMap["branches"][number];
 
@@ -185,8 +186,23 @@ export function IdeaBuilderPanel({
                     </button>
                   </div>
                 </div>
-                <div className="text-[var(--ink-secondary)]">
-                  <strong>Giải thích:</strong> {br.explanationEn} | <strong>Ví dụ:</strong> {br.exampleEn}
+                <div className="text-[var(--ink-secondary)] space-y-1">
+                  <div>
+                    <strong>Giải thích:</strong>{" "}
+                    <InteractiveEnglishText
+                      text={br.explanationEn}
+                      contextLabel="Idea Builder"
+                      className="inline"
+                    />
+                  </div>
+                  <div>
+                    <strong>Ví dụ:</strong>{" "}
+                    <InteractiveEnglishText
+                      text={br.exampleEn}
+                      contextLabel="Idea Builder Ví dụ"
+                      className="inline"
+                    />
+                  </div>
                 </div>
               </div>
             ))}
@@ -242,7 +258,12 @@ export function IdeaBuilderPanel({
               className="w-full p-2 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)]"
             />
             <div className="text-[var(--ink-muted)]">
-              <strong>Từ vựng chủ đề gợi ý:</strong> {mapState.topicVocabulary.join(", ")}
+              <strong>Từ vựng chủ đề gợi ý (bấm vào từ để tra nghĩa & lưu):</strong>{" "}
+              <InteractiveEnglishText
+                text={mapState.topicVocabulary.join(", ")}
+                contextLabel="Topic Vocabulary Idea Builder"
+                className="inline"
+              />
             </div>
           </div>
         </div>

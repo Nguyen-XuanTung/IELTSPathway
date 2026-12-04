@@ -1,0 +1,756 @@
+[
+  {
+    "id": "wt1-081",
+    "promptVi": "Các bản đồ dưới đây cho thấy những thay đổi đã diễn ra tại ngôi làng ven biển Portbay từ năm 1990 đến năm 2020. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Làng ven biển Portbay: năm 1990 và năm 2020",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai bản đồ minh họa quá trình chuyển đổi của làng ven biển Portbay từ năm 1990 đến năm 2020. Nhìn chung, ngôi làng được thương mại hóa mạnh mẽ, chuyển mình từ một cộng đồng đánh cá và làm nông yên tĩnh thành điểm du lịch hiện đại nhưng vẫn giữ lại mạng lưới đường cơ bản. Ở phía bắc đường ven biển, các ngôi nhà nhỏ và vùng đất nông nghiệp rộng lớn đã nhường chỗ cho căn hộ nghỉ dưỡng, khách sạn khu nghỉ dưỡng lớn cùng bãi đỗ xe mới. Ở phía nam dọc theo biển Portbay, tuyến đường ven biển được mở rộng thành đường dạo bộ, chợ cá trở thành chuỗi nhà hàng hải sản, cầu cảng gỗ phát triển thành bến du thuyền và rừng tự nhiên được cải tạo thành công viên bãi biển công cộng.",
+    "modelSentences": [
+      {
+        "en": "The two maps illustrate how the coastal village of Portbay changed between 1990 and 2020.",
+        "vi": "Hai bản đồ minh họa những thay đổi của ngôi làng ven biển Portbay trong giai đoạn từ năm 1990 đến năm 2020."
+      },
+      {
+        "en": "Overall, the settlement underwent extensive commercialisation, shifting from a quiet fishing and farming community to a modern tourist destination while retaining its basic road layout.",
+        "vi": "Nhìn chung, khu dân cư này đã trải qua quá trình thương mại hóa sâu rộng, chuyển từ một cộng đồng đánh bắt cá và làm nông yên bình thành một điểm đến du lịch hiện đại trong khi vẫn giữ nguyên bố cục đường sá cơ bản."
+      },
+      {
+        "en": "Looking first at the area north of the coastal road, the small cottages in the north-west were demolished and replaced by holiday apartments by 2020.",
+        "vi": "Xét trước hết khu vực phía bắc con đường ven biển, những ngôi nhà tranh nhỏ ở phía tây bắc đã bị phá bỏ và thay thế bằng các căn hộ nghỉ dưỡng vào năm 2020."
+      },
+      {
+        "en": "To the east, the extensive farmland that previously occupied the north-eastern section disappeared completely, making way for a large resort hotel alongside a new car park in the far corner.",
+        "vi": "Về phía đông, vùng đất nông nghiệp rộng lớn từng chiếm phần đông bắc đã biến mất hoàn toàn, nhường chỗ cho một khách sạn khu nghỉ dưỡng lớn cùng một bãi đỗ xe mới ở góc xa."
+      },
+      {
+        "en": "Further south along Portbay Sea, significant upgrades took place as well.",
+        "vi": "Xuống xa hơn về phía nam dọc theo biển Portbay, nhiều nâng cấp đáng kể cũng đã diễn ra."
+      },
+      {
+        "en": "The original coastal road was widened and paved into a promenade.",
+        "vi": "Con đường ven biển ban đầu đã được mở rộng và lát nền thành một tuyến đường dạo bộ."
+      },
+      {
+        "en": "Below this route, the old fish market in the south-west was converted into seafood restaurants, while the wooden jetty jutting into the water was expanded into a yacht marina.",
+        "vi": "Bên dưới tuyến đường này, khu chợ cá cũ ở phía tây nam đã được chuyển đổi thành các nhà hàng hải sản, trong khi cầu cảng gỗ nhô ra mặt nước được mở rộng thành bến du thuyền."
+      },
+      {
+        "en": "Finally, the natural woodland in the south-east was cleared and landscaped into a public beach park.",
+        "vi": "Cuối cùng, khu rừng tự nhiên ở phía đông nam đã được phát quang và quy hoạch cảnh quan thành một công viên bãi biển công cộng."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "underwent extensive commercialisation",
+        "lemma": "undergo extensive commercialisation",
+        "pos": "phrase",
+        "viMeaning": "trải qua quá trình thương mại hóa sâu rộng",
+        "explanationVi": "Dùng ở phần Overview của dạng Map để khái quát sự chuyển đổi từ khu dân cư nông thôn sang khu du lịch hoặc thương mại."
+      },
+      {
+        "term": "making way for",
+        "lemma": "make way for",
+        "pos": "phrase",
+        "viMeaning": "nhường chỗ cho",
+        "explanationVi": "Cấu trúc phân từ phổ biến giúp nối mượt việc một công trình cũ biến mất để nhường chỗ cho công trình mới."
+      },
+      {
+        "term": "jutting into the water",
+        "lemma": "jut into the water",
+        "pos": "phrase",
+        "viMeaning": "nhô ra mặt nước",
+        "explanationVi": "Miêu tả chính xác vị trí của cầu cảng, bến tàu hoặc mũi đất hướng ra biển hay sông."
+      },
+      {
+        "term": "was cleared and landscaped into",
+        "lemma": "be cleared and landscaped into",
+        "pos": "phrase",
+        "viMeaning": "được phát quang và cải tạo cảnh quan thành",
+        "explanationVi": "Thường dùng khi mô tả rừng cây hoặc bãi đất tự nhiên được dọn sạch để xây công viên hay khu giải trí."
+      }
+    ]
+  },
+  {
+    "id": "wt1-082",
+    "promptVi": "Hai sơ đồ minh họa bố cục khuôn viên Đại học Greenwood vào năm 2005 và sau đợt tái quy hoạch hoàn tất vào năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Khuôn viên Đại học Greenwood: năm 2005 và năm 2025",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai bản đồ so sánh bố cục khuôn viên Đại học Greenwood giữa năm 2005 và năm 2025 sau tái quy hoạch. Nhìn chung, khuôn viên trở nên thân thiện với người đi bộ và chú trọng học thuật hơn, với các cơ sở học tập được mở rộng cùng trung tâm sinh viên mới chiếm phần lớn bãi cỏ trung tâm trước đây. Thư viện được nới rộng, bãi đỗ xe lối vào phía nam trở thành quảng trường đi bộ, khu khoa học mở rộng về phía nam và nhà xe đạp được thay bằng trạm trung chuyển, trong khi sân thể thao phía tây bắc và tòa nhà nghệ thuật phía đông vẫn giữ nguyên.",
+    "modelSentences": [
+      {
+        "en": "The maps compare the layout of Greenwood University campus in 2005 with its redeveloped form in 2025.",
+        "vi": "Hai bản đồ so sánh bố cục khuôn viên Đại học Greenwood vào năm 2005 với diện mạo sau tái quy hoạch vào năm 2025."
+      },
+      {
+        "en": "Overall, the university became more pedestrian-friendly and academically focused, with expanded learning facilities and a new student hub occupying much of the former central green space.",
+        "vi": "Nhìn chung, trường đại học trở nên thân thiện với người đi bộ và tập trung vào học thuật hơn, với các cơ sở học tập được mở rộng cùng một trung tâm sinh viên mới chiếm phần lớn mảng xanh trung tâm trước đây."
+      },
+      {
+        "en": "Along the central axis from north to south, the small library was enlarged to accommodate more space.",
+        "vi": "Dọc theo trục trung tâm từ bắc xuống nam, thư viện nhỏ đã được mở rộng để tăng thêm diện tích."
+      },
+      {
+        "en": "Immediately below it, the expansive central lawn was reduced to a smaller garden in order to construct a dedicated student hub on its southern half.",
+        "vi": "Ngay bên dưới đó, bãi cỏ trung tâm rộng lớn đã bị thu hẹp thành một khu vườn nhỏ hơn nhằm xây dựng trung tâm sinh viên chuyên biệt trên nửa phía nam của bãi cỏ."
+      },
+      {
+        "en": "At the main southern entrance, the old surface car park was completely removed and turned into a pedestrian plaza.",
+        "vi": "Tại cổng vào chính phía nam, bãi đỗ xe lộ thiên cũ đã bị dỡ bỏ hoàn toàn và biến thành một quảng trường dành cho người đi bộ."
+      },
+      {
+        "en": "Turning to the eastern and western wings, two features remained untouched: the sports field in the north-west corner and the arts building along the eastern boundary.",
+        "vi": "Chuyển sang hai cánh đông và tây, hai hạng mục vẫn giữ nguyên hiện trạng: sân thể thao ở góc tây bắc và tòa nhà nghệ thuật dọc theo ranh giới phía đông."
+      },
+      {
+        "en": "In contrast, the science block on the west side was extended southwards into a larger science wing, while the bike sheds in the south-east were replaced by a new transit stop.",
+        "vi": "Ngược lại, khối nhà khoa học ở phía tây được mở rộng về phía nam thành một khu khoa học lớn hơn, trong khi các nhà để xe đạp ở phía đông nam được thay thế bằng một trạm trung chuyển mới."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "along the central axis",
+        "lemma": "along the central axis",
+        "pos": "phrase",
+        "viMeaning": "dọc theo trục trung tâm",
+        "explanationVi": "Cách định vị không gian rất mạch lạc khi mô tả các công trình xếp thẳng hàng từ bắc xuống nam hoặc từ đông sang tây."
+      },
+      {
+        "term": "remained untouched",
+        "lemma": "remain untouched",
+        "pos": "phrase",
+        "viMeaning": "vẫn giữ nguyên không thay đổi",
+        "explanationVi": "Dùng để nhóm các công trình không bị chỉnh sửa trên bản đồ, giúp tăng tính đối chiếu."
+      },
+      {
+        "term": "reduced to a smaller garden",
+        "lemma": "reduce to a smaller garden",
+        "pos": "phrase",
+        "viMeaning": "bị thu hẹp thành một khu vườn nhỏ hơn",
+        "explanationVi": "Miêu tả diện tích đất trống hoặc công viên bị cắt giảm để nhường chỗ cho công trình mới."
+      },
+      {
+        "term": "turned into a pedestrian plaza",
+        "lemma": "turn into a pedestrian plaza",
+        "pos": "phrase",
+        "viMeaning": "được biến thành quảng trường đi bộ",
+        "explanationVi": "Cụm động từ tự nhiên chỉ sự chuyển đổi mục đích sử dụng của bãi đỗ xe hoặc đường giao thông cũ."
+      }
+    ]
+  },
+  {
+    "id": "wt1-083",
+    "promptVi": "Các bản quy hoạch minh họa cách một khu vực bến cảng công nghiệp ở Eastport đã được chuyển đổi từ năm 1985 đến năm 2015. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Bến cảng công nghiệp Eastport: năm 1985 và năm 2015",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai bản quy hoạch mô tả quá trình tái thiết khu bến cảng công nghiệp ở Eastport trong giai đoạn 30 năm từ năm 1985 đến năm 2015. Nhìn chung, toàn bộ cơ sở bốc dỡ hàng nặng đã bị loại bỏ để nhường chỗ cho khu dân cư, văn hóa và giải trí với hệ thống giao thông hành khách hiện đại. Đường Docklands mở rộng thành đại lộ, tuyến đường sắt thành tàu điện nhẹ, các nhà kho cũ được cải tạo thành căn hộ gác xép, còn bãi than, cần cẩu và bến tàu hàng lần lượt biến thành bảo tàng hàng hải, quán cà phê ven sông, lối đi bộ xanh cùng bến phà mới.",
+    "modelSentences": [
+      {
+        "en": "The two plans depict the regeneration of an industrial dockland area in Eastport over a thirty-year period from 1985 to 2015.",
+        "vi": "Hai bản quy hoạch mô tả quá trình tái thiết một khu vực bến cảng công nghiệp ở Eastport trong khoảng thời gian 30 năm từ năm 1985 đến năm 2015."
+      },
+      {
+        "en": "Overall, all heavy cargo facilities were eliminated as the site was transformed into a residential, cultural, and leisure quarter served by modernised passenger transport links.",
+        "vi": "Nhìn chung, toàn bộ các cơ sở hàng hóa nặng đã bị xóa bỏ khi khu đất được chuyển đổi thành một khu vực dân cư, văn hóa và giải trí với các tuyến giao thông hành khách được hiện đại hóa."
+      },
+      {
+        "en": "Along the northern edge, Docklands Road was upgraded into a wide boulevard, while the parallel railway line directly to its south was converted into a light rail route.",
+        "vi": "Dọc theo rìa phía bắc, đường Docklands đã được nâng cấp thành một đại lộ rộng, trong khi tuyến đường sắt song song ngay phía nam con đường được chuyển đổi thành tuyến đường sắt nhẹ."
+      },
+      {
+        "en": "In the central zone, the old industrial warehouses on the western side were repurposed into loft apartments rather than being demolished.",
+        "vi": "Tại khu vực trung tâm, các nhà kho công nghiệp cũ ở phía tây đã được tái sử dụng thành các căn hộ gác xép thay vì bị phá dỡ."
+      },
+      {
+        "en": "Moving eastwards, the former coal yard gave way to a maritime museum, and the cargo cranes at the eastern end were dismantled to make room for waterfront cafes.",
+        "vi": "Di chuyển về phía đông, bãi than cũ nhường chỗ cho một bảo tàng hàng hải, và các cần cẩu hàng hóa ở đầu phía đông đã bị tháo dỡ để lấy mặt bằng cho các quán cà phê ven bờ."
+      },
+      {
+        "en": "Along the southern perimeter bordering the river estuary, the former shipping quay was redeveloped into a green riverside walkway for pedestrians.",
+        "vi": "Dọc theo ranh giới phía nam giáp cửa sông, bến tàu chở hàng trước đây đã được tái phát triển thành một lối đi bộ ven sông rợp bóng cây xanh dành cho người đi bộ."
+      },
+      {
+        "en": "In addition, a new ferry terminal was constructed in the south-eastern corner, extending slightly out into the river.",
+        "vi": "Ngoài ra, một bến phà mới đã được xây dựng ở góc đông nam, vươn nhẹ ra phía lòng sông."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "heavy cargo facilities were eliminated",
+        "lemma": "eliminate heavy cargo facilities",
+        "pos": "phrase",
+        "viMeaning": "các cơ sở bốc dỡ hàng nặng bị loại bỏ",
+        "explanationVi": "Cụm từ học thuật phù hợp để khái quát sự rút lui của công nghiệp nặng trong đề Map về khu cảng hoặc nhà máy."
+      },
+      {
+        "term": "were repurposed into",
+        "lemma": "be repurposed into",
+        "pos": "phrase",
+        "viMeaning": "được chuyển đổi công năng thành",
+        "explanationVi": "Nhấn mạnh công trình cũ vẫn được giữ khung kiến trúc nhưng đổi mục đích sử dụng (khác với bị phá bỏ)."
+      },
+      {
+        "term": "gave way to",
+        "lemma": "give way to",
+        "pos": "phrase",
+        "viMeaning": "nhường chỗ cho",
+        "explanationVi": "Động từ chủ động giúp đa dạng hóa câu thay cho cấu trúc bị động lặp lại như was replaced by."
+      },
+      {
+        "term": "dismantled to make room for",
+        "lemma": "dismantle to make room for",
+        "pos": "phrase",
+        "viMeaning": "bị tháo dỡ để lấy chỗ cho",
+        "explanationVi": "Dùng chính xác cho máy móc, cần cẩu hoặc kết cấu kim loại thay vì demolished (thường dùng cho tòa nhà)."
+      }
+    ]
+  },
+  {
+    "id": "wt1-084",
+    "promptVi": "Các bản đồ so sánh bố cục Công viên Thành phố Victoria vào năm 2000 với thiết kế hiện tại. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Công viên Thành phố Victoria: năm 2000 và hiện tại",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai bản đồ so sánh bố cục Công viên Thành phố Victoria năm 2000 với hiện tại. Nhìn chung, dù vẫn giữ cổng phía bắc và vườn hoa hồng phía tây, công viên đã được hiện đại hóa đáng kể khi nhiều tiện ích văn hóa và giải trí năng động thay thế cho các không gian xanh yên tĩnh. Ở trung tâm và phía tây, lối đi quanh co trở thành đường hoa, đài phun nước thành nhà hát ngoài trời, còn sân quần vợt nhường chỗ cho sân chơi trẻ em; ở toàn bộ nửa phía đông, ao nhỏ được mở rộng thành hồ chèo thuyền và bãi cỏ thành khu trượt ván.",
+    "modelSentences": [
+      {
+        "en": "The two maps compare the layout of Victoria City Park in 2000 with its present-day arrangement.",
+        "vi": "Hai bản đồ so sánh bố cục của Công viên Thành phố Victoria vào năm 2000 với cách bố trí hiện nay."
+      },
+      {
+        "en": "Overall, while the park retains its main northern entrance and western rose garden, it has been substantially modernised with new cultural and active leisure facilities replacing quieter green spaces.",
+        "vi": "Nhìn chung, mặc dù công viên vẫn giữ lại cổng chính phía bắc và vườn hoa hồng phía tây, nơi đây đã được hiện đại hóa đáng kể với các tiện ích văn hóa và giải trí năng động mới thay thế cho những không gian xanh yên tĩnh hơn."
+      },
+      {
+        "en": "In the central section and on the western side, the north gate remains unchanged, though the winding path leading south from it has been redesigned as a flower walk.",
+        "vi": "Tại khu vực trung tâm và phía tây, cổng bắc vẫn không thay đổi, dù lối đi quanh co dẫn xuống phía nam từ cổng này đã được thiết kế lại thành một con đường hoa."
+      },
+      {
+        "en": "At the heart of the park, the old central fountain has been removed to make way for an open-air amphitheatre.",
+        "vi": "Ở chính giữa công viên, đài phun nước trung tâm cũ đã bị dỡ bỏ để nhường chỗ cho một nhà hát vòng tròn ngoài trời."
+      },
+      {
+        "en": "To the west, the rose garden stays in its original position, whereas the tennis courts in the south-west have been replaced by a children's playground.",
+        "vi": "Về phía tây, vườn hoa hồng vẫn ở vị trí ban đầu, trong khi các sân quần vợt ở phía tây nam đã được thay thế bằng một khu vui chơi trẻ em."
+      },
+      {
+        "en": "Across the eastern half of the park, every feature has been transformed.",
+        "vi": "Trên khắp nửa phía đông của công viên, mọi hạng mục đều đã được biến đổi."
+      },
+      {
+        "en": "The small pond in the north-east has been enlarged into a boating lake, while the open grassland in the south-eastern corner has been converted into a dedicated skate zone.",
+        "vi": "Ao nhỏ ở phía đông bắc đã được mở rộng thành một hồ chèo thuyền, trong khi bãi cỏ thoáng ở góc đông nam được chuyển đổi thành một khu trượt ván chuyên biệt."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "present-day arrangement",
+        "lemma": "present-day arrangement",
+        "pos": "phrase",
+        "viMeaning": "cách bố trí hiện nay",
+        "explanationVi": "Cụm danh từ trang trọng để paraphrase 'current design' khi mô tả bản đồ hiện tại."
+      },
+      {
+        "term": "substantially modernised",
+        "lemma": "substantially modernise",
+        "pos": "phrase",
+        "viMeaning": "được hiện đại hóa đáng kể",
+        "explanationVi": "Phó từ 'substantially' kết hợp với 'modernised' giúp mô tả mức độ thay đổi lớn một cách tự nhiên."
+      },
+      {
+        "term": "at the heart of the park",
+        "lemma": "at the heart of the park",
+        "pos": "phrase",
+        "viMeaning": "tại khu vực trung tâm công viên",
+        "explanationVi": "Cách diễn đạt hình ảnh và tự nhiên hơn 'in the centre of the park' để chỉ điểm chính giữa bản đồ."
+      },
+      {
+        "term": "has been enlarged into",
+        "lemma": "be enlarged into",
+        "pos": "phrase",
+        "viMeaning": "đã được mở rộng thành",
+        "explanationVi": "Lưu ý dùng thì hiện tại hoàn thành bị động khi so sánh quá khứ với hiện tại (present)."
+      }
+    ]
+  },
+  {
+    "id": "wt1-085",
+    "promptVi": "Các sơ đồ mặt bằng dưới đây cho thấy tầng trệt của Bảo tàng Lịch sử Quốc gia vào năm 2010 và sau đợt cải tạo vào năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Tầng trệt Bảo tàng Lịch sử Quốc gia: năm 2010 và năm 2024",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai sơ đồ mặt bằng minh họa những thay đổi ở tầng trệt Bảo tàng Lịch sử Quốc gia giữa năm 2010 và năm 2024. Nhìn chung, hai phòng trưng bày chính ở hai bên giữ nguyên vị trí, trong khi toàn bộ khu hậu cần phía sau chuyển thành tiện ích công cộng, còn lối vào và sảnh trung tâm được hiện đại hóa. Quầy vé truyền thống được thay bằng ki ốt tự phục vụ, sảnh trung tâm nâng cấp thành sảnh điêu khắc, phòng kho trở thành khu công nghệ tương tác, phòng gửi đồ thành thang máy và cầu thang, còn văn phòng nhân viên thành quán cà phê và cửa hàng bảo tàng.",
+    "modelSentences": [
+      {
+        "en": "The two floorplans illustrate changes made to the ground floor of the National History Museum between 2010 and its renovation in 2024.",
+        "vi": "Hai sơ đồ mặt bằng minh họa những thay đổi tại tầng trệt của Bảo tàng Lịch sử Quốc gia trong giai đoạn từ năm 2010 đến đợt cải tạo năm 2024."
+      },
+      {
+        "en": "Overall, while the two core exhibition halls remained intact, all back-of-house rooms at the rear were repurposed into public amenities, and the entrance and central hall were modernised.",
+        "vi": "Nhìn chung, trong khi hai phòng trưng bày cốt lõi vẫn giữ nguyên vẹn, toàn bộ các phòng hậu cần ở phía sau đã được chuyển đổi công năng thành các tiện ích công cộng, còn lối vào và sảnh trung tâm được hiện đại hóa."
+      },
+      {
+        "en": "In the front and central sections, the main entrance at the southern end saw its traditional ticket desk replaced by self-service digital kiosks.",
+        "vi": "Tại khu vực phía trước và trung tâm, lối vào chính ở đầu phía nam chứng kiến quầy bán vé truyền thống được thay thế bằng các ki ốt kỹ thuật số tự phục vụ."
+      },
+      {
+        "en": "Directly behind the entrance, the central atrium was upgraded into a dedicated sculpture atrium.",
+        "vi": "Ngay phía sau lối vào, giếng trời trung tâm đã được nâng cấp thành một sảnh trưng bày điêu khắc chuyên biệt."
+      },
+      {
+        "en": "Flanking this central space, both the Ancient History room on the western wing and the Medieval Gallery on the eastern wing remained in their original positions.",
+        "vi": "Nằm hai bên không gian trung tâm này, cả phòng Lịch sử Cổ đại ở cánh tây lẫn Phòng trưng bày Trung cổ ở cánh đông đều giữ nguyên vị trí ban đầu."
+      },
+      {
+        "en": "By contrast, the northern rear of the building underwent complete redevelopment.",
+        "vi": "Trái lại, phần phía sau hướng bắc của tòa nhà đã trải qua cuộc tái quy hoạch toàn diện."
+      },
+      {
+        "en": "The former storage room in the north-west corner was transformed into an interactive tech zone, while the central cloakroom was replaced with a lift and stairs.",
+        "vi": "Phòng kho cũ ở góc tây bắc đã được biến thành một khu công nghệ tương tác, trong khi phòng gửi đồ ở giữa được thay thế bằng thang máy và cầu thang bộ."
+      },
+      {
+        "en": "Finally, the staff offices in the north-eastern section were converted into a museum cafe and shop.",
+        "vi": "Cuối cùng, các văn phòng nhân viên ở khu vực đông bắc đã được chuyển đổi thành quán cà phê và cửa hàng lưu niệm của bảo tàng."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "back-of-house rooms at the rear",
+        "lemma": "back-of-house room at the rear",
+        "pos": "phrase",
+        "viMeaning": "các phòng hậu cần ở phía sau",
+        "explanationVi": "Thuật ngữ chuẩn để gom nhóm phòng kho, phòng nhân viên, phòng gửi đồ trong đề sơ đồ mặt bằng tòa nhà."
+      },
+      {
+        "term": "flanking this central space",
+        "lemma": "flank a central space",
+        "pos": "phrase",
+        "viMeaning": "nằm hai bên không gian trung tâm này",
+        "explanationVi": "Cấu trúc phân từ mở đầu câu rất hiệu quả khi mô tả hai phòng nằm đối xứng ở cánh trái và cánh phải."
+      },
+      {
+        "term": "remained intact",
+        "lemma": "remain intact",
+        "pos": "phrase",
+        "viMeaning": "vẫn giữ nguyên vẹn",
+        "explanationVi": "Biến thể từ vựng hay cho 'stayed the same' khi nói về các phòng không bị cải tạo."
+      },
+      {
+        "term": "saw its traditional ticket desk replaced by",
+        "lemma": "see something replaced by",
+        "pos": "phrase",
+        "viMeaning": "chứng kiến quầy vé truyền thống được thay thế bằng",
+        "explanationVi": "Cấu trúc 'place + saw + object + past participle' giúp câu văn biến hóa linh hoạt hơn câu bị động thông thường."
+      }
+    ]
+  },
+  {
+    "id": "wt1-086",
+    "promptVi": "Các sơ đồ trình bày bố cục hiện tại của Nhà ga Sân bay Westfield và kế hoạch tái quy hoạch dự kiến thực hiện cho năm 2030. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Nhà ga Sân bay Westfield: hiện tại và dự kiến năm 2030",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai bản quy hoạch trình bày bố cục hiện nay của Nhà ga Sân bay Westfield cùng phương án mở rộng dự kiến hoàn thành vào năm 2030. Nhìn chung, nhà ga sẽ được nâng cấp quy mô lớn nhằm tăng công suất và hiện đại hóa, nổi bật là tăng gấp đôi số cổng lên máy bay và bổ sung kết nối đường sắt, trong khi chỉ khu nhận hành lý giữ nguyên. Đường trả khách có thêm tuyến tàu, sảnh làm thủ tục mở rộng sang hai bên, khu an ninh tự động hóa kèm phòng chờ VIP mới ở phía đông, phòng chờ hiện tại thành cầu nối trên cao và khu miễn thuế rộng hơn, còn dãy cổng mở rộng từ Cổng 1 đến 4 lên Cổng 1 đến 8.",
+    "modelSentences": [
+      {
+        "en": "The two plans show the existing layout of Westfield Airport Terminal alongside a proposed expansion due for completion in 2030.",
+        "vi": "Hai bản quy hoạch cho thấy bố cục hiện có của Nhà ga Sân bay Westfield cùng với phương án mở rộng dự kiến hoàn thành vào năm 2030."
+      },
+      {
+        "en": "Overall, the terminal is set to undergo major capacity enlargement and modernisation, most notably doubling the number of boarding gates and adding a rail connection, while only the baggage claim area remains untouched.",
+        "vi": "Nhìn chung, nhà ga sẽ trải qua đợt mở rộng công suất và hiện đại hóa quy mô lớn, đáng chú ý nhất là tăng gấp đôi số lượng cổng lên máy bay và bổ sung tuyến kết nối đường sắt, trong khi chỉ khu vực nhận hành lý vẫn giữ nguyên."
+      },
+      {
+        "en": "In the southern section where passengers arrive, the current drop-off road will be supplemented by a new rail link.",
+        "vi": "Tại khu vực phía nam nơi hành khách đến, làn đường trả khách hiện tại sẽ được bổ sung thêm một tuyến đường sắt mới."
+      },
+      {
+        "en": "Immediately inside, the check-in hall is planned to expand horizontally across both sides.",
+        "vi": "Ngay bên trong, sảnh làm thủ tục được lên kế hoạch mở rộng theo chiều ngang sang cả hai phía."
+      },
+      {
+        "en": "Further north, the central security check will be upgraded to an automated security zone, flanked by the existing baggage claim on the west and a brand-new VIP lounge to be built on the east.",
+        "vi": "Lên xa hơn về phía bắc, khu kiểm tra an ninh trung tâm sẽ được nâng cấp thành khu an ninh tự động, nằm giữa khu nhận hành lý hiện hữu ở phía tây và một phòng chờ VIP hoàn toàn mới được xây dựng ở phía đông."
+      },
+      {
+        "en": "Beyond security, the departure section will also be enlarged.",
+        "vi": "Qua khu vực an ninh, khu khởi hành cũng sẽ được nới rộng."
+      },
+      {
+        "en": "The present lounge is scheduled to be converted into a wider skybridge and duty-free area.",
+        "vi": "Phòng chờ hiện tại dự kiến sẽ được chuyển đổi thành cầu nối trên cao và khu mua sắm miễn thuế rộng lớn hơn."
+      },
+      {
+        "en": "Along the northern perimeter, the current row of Gates 1 to 4 will be extended across the full width of the terminal to accommodate Gates 1 to 8.",
+        "vi": "Dọc theo ranh giới phía bắc, dãy cổng hiện tại từ Cổng 1 đến 4 sẽ được kéo dài trên toàn bộ chiều ngang nhà ga để bố trí từ Cổng 1 đến 8."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "due for completion in 2030",
+        "lemma": "due for completion in",
+        "pos": "phrase",
+        "viMeaning": "dự kiến hoàn thành vào năm 2030",
+        "explanationVi": "Cụm từ tự nhiên ở câu mở bài hoặc overview cho dạng Map tương lai có mốc năm cụ thể."
+      },
+      {
+        "term": "is set to undergo major capacity enlargement",
+        "lemma": "be set to undergo major capacity enlargement",
+        "pos": "phrase",
+        "viMeaning": "sắp trải qua đợt mở rộng công suất quy mô lớn",
+        "explanationVi": "Diễn đạt kế hoạch chắc chắn trong tương lai với sắc thái trang trọng, tránh lặp 'will'."
+      },
+      {
+        "term": "will be supplemented by",
+        "lemma": "be supplemented by",
+        "pos": "phrase",
+        "viMeaning": "sẽ được bổ sung thêm bởi",
+        "explanationVi": "Dùng khi một tiện ích cũ vẫn giữ lại nhưng có thêm hạng mục mới hỗ trợ bên cạnh."
+      },
+      {
+        "term": "is scheduled to be converted into",
+        "lemma": "be scheduled to be converted into",
+        "pos": "phrase",
+        "viMeaning": "được lên lịch chuyển đổi thành",
+        "explanationVi": "Cấu trúc bị động thì tương lai hoặc kế hoạch chuẩn mực cho bản đồ quy hoạch."
+      }
+    ]
+  },
+  {
+    "id": "wt1-087",
+    "promptVi": "Các bản đồ cho thấy sự phát triển của thị trấn ngoại ô Oakridge trong giai đoạn 40 năm từ năm 1975 đến năm 2015. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Thị trấn ngoại ô Oakridge: năm 1975 và năm 2015",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai bản đồ mô tả sự chuyển mình của thị trấn ngoại ô Oakridge trong 40 năm từ năm 1975 đến năm 2015. Nhìn chung, Oakridge phát triển thành khu dân cư và thương mại đông đúc hơn trên phần đất nông nghiệp và rừng tự nhiên trước kia, chỉ giữ nguyên trường tiểu học địa phương. Phố High được chuyển thành phố đi bộ, đất nông nghiệp phía tây bắc thành khu thương mại, bưu điện và các cửa hàng góc phố gộp thành trung tâm mua sắm, nhà ở phía đông phát triển thành khu đô thị dày đặc hơn, đường làng thành đường vành đai và rừng phía đông nam thành công viên cộng đồng.",
+    "modelSentences": [
+      {
+        "en": "The two maps depict the transformation of the suburban town of Oakridge over a 40-year period from 1975 to 2015.",
+        "vi": "Hai bản đồ mô tả sự biến đổi của thị trấn ngoại ô Oakridge trong giai đoạn 40 năm từ năm 1975 đến năm 2015."
+      },
+      {
+        "en": "Overall, Oakridge grew into a denser commercial and residential settlement at the expense of open farmland and natural woodland, leaving only the local primary school unchanged.",
+        "vi": "Nhìn chung, Oakridge đã phát triển thành một khu định cư thương mại và dân cư đông đúc hơn bằng cách đánh đổi đất nông nghiệp rộng mở và rừng tự nhiên, chỉ để lại trường tiểu học địa phương không thay đổi."
+      },
+      {
+        "en": "Bisecting the town from north to south, the original High Street was pedestrianised by 2015.",
+        "vi": "Chia đôi thị trấn theo hướng từ bắc xuống nam, trục phố High ban đầu đã được chuyển thành phố đi bộ vào năm 2015."
+      },
+      {
+        "en": "To the west of this route, the farmland in the north-west was cleared for a modern business park, while the small post office and corner shops further south were consolidated and enlarged into a shopping centre.",
+        "vi": "Ở phía tây tuyến đường này, đất nông nghiệp tại khu vực tây bắc đã được giải phóng mặt bằng để xây khu thương mại hiện đại, trong khi bưu điện nhỏ và các cửa hàng góc phố ở xa hơn về phía nam được gộp lại và mở rộng thành trung tâm mua sắm."
+      },
+      {
+        "en": "In contrast, the primary school in the south-western corner remained exactly as it was in 1975.",
+        "vi": "Ngược lại, trường tiểu học ở góc tây nam vẫn giữ nguyên chính xác như hiện trạng năm 1975."
+      },
+      {
+        "en": "On the eastern side of the town, the scattered detached houses were expanded into a larger, denser housing estate.",
+        "vi": "Ở phía đông thị trấn, những ngôi nhà biệt lập nằm rải rác đã được mở rộng thành một khu nhà ở lớn hơn và có mật độ dày đặc hơn."
+      },
+      {
+        "en": "Immediately south of this residential area, the narrow country lane was upgraded into a ring road, and the natural woods in the south-east were reshaped into a landscaped community park.",
+        "vi": "Ngay phía nam khu dân cư này, con đường làng nhỏ hẹp đã được nâng cấp thành đường vành đai, và khu rừng tự nhiên ở phía đông nam được quy hoạch lại thành công viên cộng đồng có cảnh quan."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "at the expense of",
+        "lemma": "at the expense of",
+        "pos": "phrase",
+        "viMeaning": "trên sự đánh đổi hoặc thu hẹp của",
+        "explanationVi": "Cụm giới từ cực kỳ hữu ích ở phần Overview để chỉ sự mở rộng đô thị lấy đi không gian xanh hoặc đất nông nghiệp."
+      },
+      {
+        "term": "bisecting the town from north to south",
+        "lemma": "bisect something from north to south",
+        "pos": "phrase",
+        "viMeaning": "chia đôi thị trấn từ bắc xuống nam",
+        "explanationVi": "Động từ 'bisect' giúp mô tả chính xác con đường, dòng sông hoặc đường ray chạy xuyên qua giữa bản đồ."
+      },
+      {
+        "term": "was pedestrianised",
+        "lemma": "be pedestrianised",
+        "pos": "phrase",
+        "viMeaning": "đã được chuyển thành phố đi bộ",
+        "explanationVi": "Từ vựng chuyên dụng trong mô tả quy hoạch đô thị khi một tuyến đường cấm xe cơ giới."
+      },
+      {
+        "term": "consolidated and enlarged into",
+        "lemma": "consolidate and enlarge into",
+        "pos": "phrase",
+        "viMeaning": "được hợp nhất và mở rộng thành",
+        "explanationVi": "Dùng khi nhiều cửa hàng hay công trình nhỏ lẻ bị gộp thành một khu phức hợp lớn hơn."
+      }
+    ]
+  },
+  {
+    "id": "wt1-088",
+    "promptVi": "Hai bản đồ phác thảo cách bố trí hiện tại của khu vực Bến cảng Brigton cùng với kế hoạch tái quy hoạch trong tương lai của hội đồng thành phố. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Bến cảng Brigton: hiện tại và quy hoạch tương lai",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai bản đồ trình bày bố cục hiện tại của Bến cảng Brigton cùng đề xuất tái quy hoạch của hội đồng thành phố. Nhìn chung, khu vực này dự kiến chuyển đổi từ vùng cảng chức năng và bãi đỗ xe sang khu ven biển văn hóa phục vụ du lịch, kết hợp tuyến tàu điện dọc ranh giới phía nam. Đê chắn sóng bằng đá sẽ được kéo dài thành bến du thuyền cỡ lớn, xưởng sửa chữa tàu thành lối dạo bộ ven biển, nhà hải quan cũ thành trung tâm văn hóa, bãi đỗ xe lớn nhường chỗ cho khách sạn và quảng trường công cộng, còn đường Harbour được bổ sung tuyến xe điện song song.",
+    "modelSentences": [
+      {
+        "en": "The maps outline the current layout of Brigton Harbourfront together with the council's proposed redevelopment plan.",
+        "vi": "Hai bản đồ phác thảo bố cục hiện tại của khu Bến cảng Brigton cùng với kế hoạch tái phát triển được hội đồng đề xuất."
+      },
+      {
+        "en": "Overall, the area is planned to transition from a functional maritime and parking zone into a tourist-oriented cultural waterfront, supported by upgraded rail transit along its southern boundary.",
+        "vi": "Nhìn chung, khu vực này được quy hoạch để chuyển đổi từ một khu vực hàng hải chức năng và bãi đỗ xe thành một khu vực ven mặt nước mang tính văn hóa hướng tới du khách, được hỗ trợ bởi tuyến đường sắt nâng cấp dọc ranh giới phía nam."
+      },
+      {
+        "en": "Directly bordering the open harbour in the north, the existing stone breakwater is set to be extended eastwards and rebuilt as a cruise berth.",
+        "vi": "Giáp trực tiếp với vùng cảng mở ở phía bắc, đê chắn sóng bằng đá hiện hữu dự kiến sẽ được kéo dài về phía đông và xây dựng lại thành bến neo đậu tàu du lịch biển."
+      },
+      {
+        "en": "Along the waterfront strip from west to east, the current boat repair yard will be cleared to make way for a landscaped coastal promenade.",
+        "vi": "Dọc theo dải ven biển từ tây sang đông, xưởng sửa chữa tàu thuyền hiện tại sẽ được dọn sạch mặt bằng để nhường chỗ cho một tuyến đường dạo bộ ven biển có cảnh quan."
+      },
+      {
+        "en": "Adjacent to it in the central zone, the old customs house is scheduled to be renovated and repurposed as a cultural centre.",
+        "vi": "Liền kề với đó ở khu vực trung tâm, tòa nhà hải quan cũ dự kiến sẽ được tu sửa và chuyển đổi công năng thành một trung tâm văn hóa."
+      },
+      {
+        "en": "Further east, the large surface car park currently occupying the eastern plot will be removed to allow for a modern hotel and public plaza.",
+        "vi": "Xa hơn về phía đông, bãi đỗ xe lộ thiên lớn hiện đang chiếm khu đất phía đông sẽ bị dỡ bỏ để xây dựng một khách sạn hiện đại và quảng trường công cộng."
+      },
+      {
+        "en": "Finally, along the southern edge, Harbour Road will remain in place but is proposed to incorporate a new tramway running parallel to the road.",
+        "vi": "Cuối cùng, dọc theo rìa phía nam, đường Harbour vẫn được giữ nguyên vị trí nhưng được đề xuất tích hợp thêm một tuyến xe điện mới chạy song song với mặt đường."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "functional maritime and parking zone",
+        "lemma": "functional maritime and parking zone",
+        "pos": "phrase",
+        "viMeaning": "khu vực cảng chức năng và bãi đỗ xe",
+        "explanationVi": "Cụm danh từ cô đọng giúp tóm tắt bản chất hiện trạng của khu cảng trước khi đối chiếu với phương án du lịch hóa."
+      },
+      {
+        "term": "is set to be extended eastwards",
+        "lemma": "be set to be extended eastwards",
+        "pos": "phrase",
+        "viMeaning": "dự kiến được kéo dài về phía đông",
+        "explanationVi": "Kết hợp cấu trúc dự báo tương lai với trạng từ chỉ hướng ('eastwards') rất tự nhiên."
+      },
+      {
+        "term": "renovated and repurposed as",
+        "lemma": "renovate and repurpose as",
+        "pos": "phrase",
+        "viMeaning": "được tu sửa và tái sử dụng làm",
+        "explanationVi": "Dùng khi một công trình lịch sử hoặc kiến trúc cũ được giữ lại, tân trang và đổi chức năng."
+      },
+      {
+        "term": "is proposed to incorporate",
+        "lemma": "be proposed to incorporate",
+        "pos": "phrase",
+        "viMeaning": "được đề xuất tích hợp thêm",
+        "explanationVi": "Phù hợp để mô tả một tuyến đường hoặc công trình giữ nguyên nhưng được bổ sung thêm hạng mục mới."
+      }
+    ]
+  },
+  {
+    "id": "wt1-089",
+    "promptVi": "Các sơ đồ mô tả những thay đổi tại khuôn viên Trường Trung học Riverside từ năm 1998 đến năm 2018. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Khuôn viên Trường Trung học Riverside: năm 1998 và năm 2018",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Hai sơ đồ minh họa cách khuôn viên Trường Trung học Riverside được tái quy hoạch trong giai đoạn 20 năm từ năm 1998 đến năm 2018. Nhìn chung, khối phòng học chính, cổng trường và bãi để xe đạp không đổi, nhưng nhà trường có thêm các cơ sở thể thao, ăn uống và khoa học hiện đại chủ yếu bằng cách tận dụng không gian ngoài trời. Sân cỏ phía bắc được chia đôi thành sân cỏ nhân tạo mọi thời tiết ở phía tây và phòng thí nghiệm khoa học kèm vườn trường ở phía đông, sân sỏi phía tây thành nhà thi đấu thể thao trong nhà, còn căng tin cũ được nâng cấp thành nhà ăn hiện đại.",
+    "modelSentences": [
+      {
+        "en": "The two diagrams illustrate how the grounds of Riverside High School were redeveloped over a twenty-year period between 1998 and 2018.",
+        "vi": "Hai sơ đồ minh họa cách khuôn viên của Trường Trung học Riverside đã được tái quy hoạch trong giai đoạn 20 năm từ năm 1998 đến năm 2018."
+      },
+      {
+        "en": "Overall, while the main teaching block, entrance gate, and bicycle parking remained unaltered, the school gained modernised sports, dining, and science facilities largely at the expense of open outdoor space.",
+        "vi": "Nhìn chung, trong khi khối giảng dạy chính, cổng ra vào và khu để xe đạp vẫn giữ nguyên không đổi, nhà trường đã bổ sung các cơ sở thể thao, ăn uống và khoa học hiện đại hóa chủ yếu bằng cách thu hẹp không gian trống ngoài trời."
+      },
+      {
+        "en": "Across the northern portion of the grounds, the large grass playing field present in 1998 was split into two distinct sections by 2018.",
+        "vi": "Trên khắp phần phía bắc của khuôn viên, sân chơi cỏ rộng lớn có từ năm 1998 đã được chia thành hai khu vực riêng biệt vào năm 2018."
+      },
+      {
+        "en": "Its western half was resurfaced with synthetic turf to create an all-weather pitch, whereas the eastern half was developed into a new science lab accompanied by an adjacent school garden.",
+        "vi": "Nửa phía tây của sân được trải lại mặt bằng cỏ nhân tạo để tạo thành sân thể thao thích ứng mọi thời tiết, trong khi nửa phía đông được phát triển thành phòng thí nghiệm khoa học mới kèm theo một khu vườn trường liền kề."
+      },
+      {
+        "en": "Further south, the core infrastructure stayed intact, with the southern school gate, the central teaching block, and the bike racks on the eastern side all remaining in place.",
+        "vi": "Xuống xa hơn về phía nam, hạ tầng cốt lõi vẫn giữ nguyên vẹn, với cổng trường phía nam, khối phòng học trung tâm và giá để xe đạp ở phía đông đều còn nguyên tại chỗ."
+      },
+      {
+        "en": "However, the gravel yard on the western side was built over to form an indoor sports hall.",
+        "vi": "Tuy nhiên, khoảng sân rải sỏi ở phía tây đã được xây dựng lấp kín để tạo thành một nhà thi đấu thể thao trong nhà."
+      },
+      {
+        "en": "Finally, in the south-eastern corner, the former canteen was upgraded and rebranded as a modern dining hall.",
+        "vi": "Cuối cùng, ở góc đông nam, căng tin cũ đã được nâng cấp và đổi tên thành một khu nhà ăn hiện đại."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "remained unaltered",
+        "lemma": "remain unaltered",
+        "pos": "phrase",
+        "viMeaning": "vẫn giữ nguyên không đổi",
+        "explanationVi": "Cụm từ đồng nghĩa trang trọng với 'stayed the same', hữu ích để tránh lặp từ trong bài Map."
+      },
+      {
+        "term": "split into two distinct sections",
+        "lemma": "split into two distinct sections",
+        "pos": "phrase",
+        "viMeaning": "được chia thành hai khu vực riêng biệt",
+        "explanationVi": "Diễn đạt rõ ràng khi một bãi đất lớn hoặc sân chơi cũ bị phân tách thành hai công trình mới."
+      },
+      {
+        "term": "was resurfaced to create",
+        "lemma": "be resurfaced to create",
+        "pos": "phrase",
+        "viMeaning": "được trải lại bề mặt để tạo thành",
+        "explanationVi": "Động từ chính xác cho việc thay mặt sân cỏ tự nhiên thành cỏ nhân tạo hoặc đường đất thành đường nhựa."
+      },
+      {
+        "term": "stayed intact",
+        "lemma": "stay intact",
+        "pos": "phrase",
+        "viMeaning": "vẫn còn nguyên vẹn",
+        "explanationVi": "Cụm từ ngắn gọn để khẳng định nhiều hạng mục giữ nguyên vị trí và công năng."
+      }
+    ]
+  },
+  {
+    "id": "wt1-090",
+    "promptVi": "Sơ đồ minh họa quy trình tuần hoàn qua đó các chai thủy tinh đã qua sử dụng được tái chế và sản xuất thành vật chứa mới. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo những đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visual": {
+      "titleVi": "Quy trình tái chế chai thủy tinh khép kín",
+      "xLabelVi": "",
+      "yLabelVi": "",
+      "unitVi": "",
+      "categoriesVi": {},
+      "seriesVi": {}
+    },
+    "modelSummaryVi": "Sơ đồ mô tả quy trình khép kín tái chế chai thủy tinh bỏ đi thành chai mới. Nhìn chung, chu trình gồm sáu công đoạn chính, bắt đầu từ thu gom và sơ chế thủy tinh phế liệu đến xử lý nhiệt tạo hình và phân phối bán lẻ trước khi lặp lại vòng mới. Chai cũ được phân loại theo màu, chuyển tới nhà máy, rửa sạch tạp chất, nghiền thành mảnh thủy tinh vụn, nung chảy ở 1,500 độ C, đổ khuôn tạo chai mới và đưa ra cửa hàng bán lẻ để người tiêu dùng hoàn trả sau khi sử dụng.",
+    "modelSentences": [
+      {
+        "en": "The diagram depicts the closed-loop process by which discarded glass bottles are recycled into new containers.",
+        "vi": "Sơ đồ mô tả quy trình khép kín qua đó những chai thủy tinh bị loại bỏ được tái chế thành các vật chứa mới."
+      },
+      {
+        "en": "Overall, the cycle comprises six main stages, beginning with the collection and preparation of waste glass and ending with thermal remoulding and retail distribution before the loop repeats.",
+        "vi": "Nhìn chung, chu trình gồm sáu công đoạn chính, bắt đầu bằng việc thu gom và sơ chế thủy tinh phế liệu và kết thúc bằng công đoạn nung đúc lại bằng nhiệt và phân phối bán lẻ trước khi vòng tuần hoàn lặp lại."
+      },
+      {
+        "en": "Initially, used bottles are deposited into colour-sorted collection bins and transported to a processing facility.",
+        "vi": "Ban đầu, các chai đã qua sử dụng được bỏ vào thùng thu gom phân loại theo màu sắc và vận chuyển đến cơ sở xử lý."
+      },
+      {
+        "en": "At the second stage, the glass is thoroughly washed to remove dirt and surface impurities.",
+        "vi": "Ở công đoạn thứ hai, thủy tinh được rửa kỹ để loại bỏ bụi bẩn và tạp chất trên bề mặt."
+      },
+      {
+        "en": "Once cleaned, the bottles are crushed and ground into small fragments known as cullet.",
+        "vi": "Sau khi được làm sạch, các chai thủy tinh được đập vỡ và nghiền thành những mảnh nhỏ gọi là thủy tinh vụn."
+      },
+      {
+        "en": "The second half of the cycle involves heat treatment and manufacturing.",
+        "vi": "Nửa sau của chu trình bao gồm công đoạn xử lý nhiệt và sản xuất."
+      },
+      {
+        "en": "The cullet is fed into a high-temperature furnace and melted at 1,500 degrees Celsius to produce molten glass.",
+        "vi": "Thủy tinh vụn được đưa vào lò nung nhiệt độ cao và nấu chảy ở mức 1,500 độ C để tạo ra thủy tinh nóng chảy."
+      },
+      {
+        "en": "This liquid is then poured into moulds, where it is shaped into brand-new bottles.",
+        "vi": "Chất lỏng này sau đó được rót vào các khuôn, nơi nó được tạo hình thành những chiếc chai hoàn toàn mới."
+      },
+      {
+        "en": "In the final stage, the finished containers are filled, distributed, and sold in shops.",
+        "vi": "Ở công đoạn cuối cùng, các sản phẩm hoàn thiện được chiết rót, phân phối và bày bán tại các cửa hàng."
+      },
+      {
+        "en": "After consumers use the products, the empty bottles are returned to collection bins, allowing the recycling cycle to begin anew.",
+        "vi": "Sau khi người tiêu dùng sử dụng sản phẩm, những chiếc chai rỗng được trả lại các thùng thu gom, cho phép chu trình tái chế bắt đầu lại từ đầu."
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "term": "closed-loop process",
+        "lemma": "closed-loop process",
+        "pos": "phrase",
+        "viMeaning": "quy trình khép kín",
+        "explanationVi": "Cụm danh từ đắt giá cho phần mở bài hoặc Overview của dạng Process tuần hoàn (tái chế)."
+      },
+      {
+        "term": "Once cleaned",
+        "lemma": "once cleaned",
+        "pos": "phrase",
+        "viMeaning": "sau khi được làm sạch",
+        "explanationVi": "Mệnh đề rút gọn với 'Once + past participle' giúp nối các bước liên tiếp gọn gàng, tránh lặp 'After that'."
+      },
+      {
+        "term": "fragments known as cullet",
+        "lemma": "fragment known as cullet",
+        "pos": "phrase",
+        "viMeaning": "những mảnh nhỏ gọi là thủy tinh vụn",
+        "explanationVi": "Cách giải thích thuật ngữ chuyên ngành ngay trong câu bằng mệnh đề quan hệ rút gọn 'known as'."
+      },
+      {
+        "term": "allowing the recycling cycle to begin anew",
+        "lemma": "allow the cycle to begin anew",
+        "pos": "phrase",
+        "viMeaning": "cho phép chu trình tái chế bắt đầu lại từ đầu",
+        "explanationVi": "Cụm phân từ khép bài rất tự nhiên cho dạng biểu đồ tuần hoàn (cyclical process)."
+      }
+    ]
+  }
+]

@@ -5,7 +5,11 @@ import { AlertBanner, BandBadge, Button, Card, Tabs } from "../components/ui/Pri
 import { Task1Visual } from "../components/charts/Task1Visual";
 import { SpeakingRecorder } from "../components/speaking/SpeakingRecorder";
 import type { DiagnosticPack } from "@shared/schemas/content";
+import type { DiagnosticTranslation } from "@shared/schemas/bilingual";
 import type { DiagnosticResult } from "@shared/schemas/user";
+import { useAppContext } from "../context/AppContext";
+import { useItemTranslation } from "../lib/translations";
+import { BilingualModeBar, BilingualTextBlock } from "../components/bilingual/BilingualEngine";
 
 const SUBSKILL_LABELS: Record<string, string> = {
   wt1_overview: "Writing Task 1 Overview",
@@ -22,6 +26,8 @@ const SUBSKILL_LABELS: Record<string, string> = {
 };
 
 export function DiagnosticPage() {
+  const { bilingualMode, setBilingualMode, beginnerSupport, setBeginnerSupport } = useAppContext();
+  const { data: diagTranslation } = useItemTranslation<DiagnosticTranslation>("diagnostic-v1");
   const [searchParams] = useSearchParams();
   const [mode, setMode] = useState<"quick" | "full">(
     searchParams.get("mode") === "quick" ? "quick" : "full",
@@ -88,6 +94,13 @@ export function DiagnosticPage() {
         </div>
       </div>
 
+      <BilingualModeBar
+        mode={bilingualMode}
+        onModeChange={setBilingualMode}
+        beginnerSupport={beginnerSupport}
+        onBeginnerSupportChange={setBeginnerSupport}
+      />
+
       {latest && (
         <Card className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
@@ -134,50 +147,84 @@ export function DiagnosticPage() {
       <Card className="space-y-4">
         <h2 className="text-lg font-semibold">Phần 1: Ngữ pháp, từ vựng chủ động và Paraphrase</h2>
         <div className="space-y-3">
-          {(mode === "quick" ? pack.objectiveItems.slice(0, 6) : pack.objectiveItems).map((item, idx) => (
-            <div key={item.id} className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-2 text-sm">
-              <div className="font-medium">
-                Câu {idx + 1}: {item.promptVi}
+          {(mode === "quick" ? pack.objectiveItems.slice(0, 6) : pack.objectiveItems).map((item, idx) => {
+            const objTr = diagTranslation?.objectiveItems.find((o) => o.id === item.id);
+            return (
+              <div key={item.id} className="p-3 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] space-y-2 text-sm">
+                <div className="font-medium">
+                  Câu {idx + 1}: {item.promptVi}
+                </div>
+                <BilingualTextBlock
+                  en={item.stimulusEn}
+                  vi={objTr?.stimulusVi}
+                  mode={bilingualMode}
+                  beginnerSupport={beginnerSupport}
+                  contextLabel={`Diagnostic ${item.id}`}
+                  enClassName="text-[var(--ink-secondary)] font-editorial"
+                />
+                <div className="flex flex-wrap gap-2">
+                  {item.options.map((opt) => (
+                    <label
+                      key={opt}
+                      className="inline-flex items-center gap-1.5 px-3 py-1 rounded border border-[var(--border-subtle)] cursor-pointer"
+                    >
+                      <input
+                        type="radio"
+                        name={`diag-obj-${item.id}`}
+                        checked={objectiveAnswers[item.id] === opt}
+                        onChange={() => setObjectiveAnswers((p) => ({ ...p, [item.id]: opt }))}
+                      />
+                      <span>
+                        {opt}
+                        {bilingualMode === "bilingual" && objTr?.optionsVi?.[opt]
+                          ? ` (${objTr.optionsVi[opt]})`
+                          : ""}
+                      </span>
+                    </label>
+                  ))}
+                </div>
               </div>
-              <div className="text-[var(--ink-secondary)] font-editorial">{item.stimulusEn}</div>
-              <div className="flex flex-wrap gap-2">
-                {item.options.map((opt) => (
-                  <label
-                    key={opt}
-                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded border border-[var(--border-subtle)] cursor-pointer"
-                  >
-                    <input
-                      type="radio"
-                      name={`diag-obj-${item.id}`}
-                      checked={objectiveAnswers[item.id] === opt}
-                      onChange={() => setObjectiveAnswers((p) => ({ ...p, [item.id]: opt }))}
-                    />
-                    <span>{opt}</span>
-                  </label>
-                ))}
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </Card>
 
       <Card className="space-y-4">
         <h2 className="text-lg font-semibold">Phần 2: Đọc hiểu Academic Reading (TFNG & chi tiết)</h2>
-        <div className="reading-prose space-y-2 p-3 rounded bg-[var(--bg-canvas)] border border-[var(--border-subtle)]">
-          {pack.readingPassage.paragraphs.map((p) => (
-            <p key={p.label}>
-              <strong>[{p.label}]</strong> {p.text}
-            </p>
-          ))}
+        <div className="reading-prose space-y-3 p-3 rounded bg-[var(--bg-canvas)] border border-[var(--border-subtle)]">
+          {pack.readingPassage.paragraphs.map((p) => {
+            const paraTr = diagTranslation?.readingPassage.paragraphs.find((tp) => tp.label === p.label);
+            return (
+              <div key={p.label} className="space-y-1">
+                <div className="text-xs font-bold text-[var(--accent-primary)]">Đoạn {p.label}</div>
+                <BilingualTextBlock
+                  en={p.text}
+                  vi={paraTr?.vi}
+                  sentences={paraTr?.sentences}
+                  mode={bilingualMode}
+                  beginnerSupport={beginnerSupport}
+                  enableSentenceToggle
+                  contextLabel={`Diagnostic Đoạn ${p.label}`}
+                />
+              </div>
+            );
+          })}
         </div>
         <div className="space-y-3">
           {(mode === "quick" ? pack.readingPassage.questions.slice(0, 4) : pack.readingPassage.questions).map((q) => {
             const opts = q.options ?? (q.type === "tfng" ? ["TRUE", "FALSE", "NOT GIVEN"] : undefined);
+            const qTr = diagTranslation?.readingPassage.questions.find((tq) => tq.id === q.id);
             return (
               <div key={q.id} className="p-3 rounded border border-[var(--border-subtle)] text-sm space-y-2">
-                <div className="font-medium">
-                  Câu {q.number}: {q.prompt}
-                </div>
+                <div className="font-medium text-xs text-[var(--ink-muted)]">Câu {q.number}</div>
+                <BilingualTextBlock
+                  en={q.prompt}
+                  vi={qTr?.promptVi}
+                  mode={bilingualMode}
+                  beginnerSupport={beginnerSupport}
+                  contextLabel={`Diagnostic Câu ${q.number}`}
+                  enClassName="font-medium text-sm"
+                />
                 {opts ? (
                   <div className="flex flex-wrap gap-2">
                     {opts.map((opt) => (
@@ -212,7 +259,19 @@ export function DiagnosticPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
             <Card className="space-y-3">
               <h2 className="text-lg font-semibold">Phần 3: Phân tích biểu đồ và viết Overview (Task 1)</h2>
-              <p className="text-sm">{pack.wt1OverviewPrompt.promptEn}</p>
+              <BilingualTextBlock
+                en={pack.wt1OverviewPrompt.promptEn}
+                vi={diagTranslation?.wt1PromptVi}
+                mode={bilingualMode}
+                beginnerSupport={beginnerSupport}
+                contextLabel="Diagnostic Task 1"
+                enClassName="text-sm"
+              />
+              {diagTranslation?.wt1Visual && bilingualMode !== "exam" && (
+                <div className="text-xs rounded bg-[var(--bg-subtle)] px-2.5 py-1.5 text-[var(--ink-secondary)]">
+                  Biểu đồ: <strong>{diagTranslation.wt1Visual.titleVi}</strong>
+                </div>
+              )}
               <Task1Visual spec={pack.wt1OverviewPrompt.visualSpec} />
               <textarea
                 rows={5}

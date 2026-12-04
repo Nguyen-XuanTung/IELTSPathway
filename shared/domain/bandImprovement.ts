@@ -251,7 +251,9 @@ export interface BandBoosterStrategy {
   whyImpactVi: string;
   howToFixVi: string;
   beforeEn: string;
+  beforeVi: string;
   afterEn: string;
+  afterVi: string;
   quickCheck: {
     promptVi: string;
     options: string[];
@@ -273,7 +275,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Theo thang Task Achievement, thiếu Overview rõ ràng làm điểm phần nội dung khó vượt quá mức 5.0 đến 6.0.",
     howToFixVi: "Viết ngay một đoạn ngắn 2 câu bắt đầu bằng Overall, chỉ nêu nhóm nào cao nhất, thấp nhất và xu hướng tăng giảm tổng quát.",
     beforeEn: "In 2010 solar energy was 15% and by 2020 it rose to 45% while coal was 60% and dropped to 20%.",
+    beforeVi: "Năm 2010 năng lượng mặt trời là 15% và đến 2020 tăng lên 45% trong khi than đá là 60% và giảm xuống 20%. Lỗi ở đây là chép thẳng số liệu ngay từ đầu, thiếu câu khái quát xu hướng.",
     afterEn: "Overall, renewable energy saw a clear upward trend over the decade, whereas coal fell steadily and lost its leading position.",
+    afterVi: "Nhìn chung, năng lượng tái tạo có xu hướng tăng rõ rệt trong thập kỷ này, trong khi than đá giảm đều và đánh mất vị trí dẫn đầu.",
     quickCheck: {
       promptVi: "Câu nào dưới đây phù hợp đưa vào đoạn Overview của Writing Task 1?",
       options: [
@@ -296,7 +300,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Sai số liệu và đơn vị gây hiểu nhầm dữ liệu gốc, trực tiếp hạ điểm Task Achievement và Lexical Resource.",
     howToFixVi: "Chốt từ mốc A lên B: dùng rose from A to B hoặc increased by (B - A). Với số %, khoảng cách B - A dùng percentage points.",
     beforeEn: "The rate rose from 20% to 30%, an increase by 10%.",
+    beforeVi: "Tỷ lệ tăng từ 20% lên 30%, tức tăng thêm 10%. Dùng 'by 10%' dễ bị hiểu nhầm là tăng 10% của 20%.",
     afterEn: "The rate rose from 20% to 30%, representing an increase of 10 percentage points.",
+    afterVi: "Tỷ lệ tăng từ 20% lên 30%, tương ứng mức tăng 10 điểm phần trăm.",
     quickCheck: {
       promptVi: "Tỷ lệ thất nghiệp tăng từ 4% lên 6%. Cách diễn đạt nào đúng?",
       options: [
@@ -319,7 +325,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Bài viết thiếu chọn lọc và không tạo được sự so sánh giữa các nhóm đối tượng.",
     howToFixVi: "Chia thân bài thành Body 1 cho nhóm tăng hoặc nhóm dẫn đầu, Body 2 cho nhóm giảm hoặc nhóm thấp hơn, kèm câu so sánh chéo.",
     beforeEn: "In 2000 A was 10 and B was 30. In 2005 A was 15 and B was 28. In 2010 A was 22 and B was 24.",
+    beforeVi: "Năm 2000 A là 10 và B là 30. Năm 2005 A là 15 và B là 28. Năm 2010 A là 22 và B là 24. Lỗi là kể lể từng mốc, không gom nhóm so sánh.",
     afterEn: "Group A more than doubled from 10 in 2000 to 22 by 2010. By contrast, Group B gradually declined from 30 to 24 over the same period.",
+    afterVi: "Nhóm A tăng hơn gấp đôi từ 10 vào năm 2000 lên 22 vào năm 2010. Ngược lại, nhóm B giảm dần từ 30 xuống 24 trong cùng giai đoạn.",
     quickCheck: {
       promptVi: "Khi bảng có 6 quốc gia qua 3 năm, cách chia thân bài hiệu quả nhất là gì?",
       options: [
@@ -342,7 +350,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Trả lời thiếu một phần yêu cầu đề giữ điểm Task Response ở mức thấp dù từ vựng tốt.",
     howToFixVi: "Dành 2 phút đầu gạch chân 3 thứ: chủ đề chính, giới hạn phạm vi và chính xác câu hỏi cần trả lời, rồi mới lập hai ý tương ứng hai đoạn.",
     beforeEn: "Technology helps students learn faster everywhere and replaces traditional books completely.",
+    beforeVi: "Công nghệ giúp học sinh học nhanh hơn ở mọi nơi và thay thế hoàn toàn sách truyền thống. Câu này khẳng định cực đoan và chưa cân đối hai mặt vấn đề.",
     afterEn: "While online platforms accelerate basic fact-checking, printed books and classroom dialogue still provide deeper guided comprehension.",
+    afterVi: "Trong khi nền tảng trực tuyến đẩy nhanh việc tra cứu thông tin cơ bản, sách in và trao đổi trên lớp vẫn giúp người học hiểu sâu có định hướng hơn.",
     quickCheck: {
       promptVi: "Với đề Discuss both views and give your own opinion, cần làm gì?",
       options: [
@@ -365,7 +375,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Các ý chưa được mở rộng làm luận điểm rời rạc, thiếu sức thuyết phục ở band 7.0.",
     howToFixVi: "Mỗi đoạn thân bài chỉ giữ 1 ý chính: viết 1 câu nêu ý, 2 câu giải thích cơ chế tác động, 1 câu ví dụ thật và 1 câu chốt hệ quả.",
     beforeEn: "Remote work saves time and reduces stress. Workers are also happier and companies save office rent.",
+    beforeVi: "Làm việc từ xa tiết kiệm thời gian và giảm căng thẳng. Nhân viên cũng vui hơn và công ty tiết kiệm tiền thuê văn phòng. Vấn đề là liệt kê nhiều ý ngắn rời rạc, thiếu giải thích vì sao.",
     afterEn: "Working from home eliminates daily commuting, which returns up to two hours of rest each day. As a result, employees begin focused tasks with higher energy, as seen in hybrid teams across major cities.",
+    afterVi: "Làm việc tại nhà loại bỏ việc đi lại hàng ngày, giúp người lao động có thêm tới hai giờ nghỉ ngơi mỗi ngày. Nhờ vậy, nhân viên bắt đầu công việc tập trung với nhiều năng lượng hơn, như thấy ở các nhóm làm việc kết hợp tại nhiều thành phố lớn.",
     quickCheck: {
       promptVi: "Thân bài Task 2 tốt ở band 7.0 thường có đặc điểm nào?",
       options: [
@@ -388,7 +400,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Dùng từ nối cứng nhắc và lặp lại khiến mạch văn kém tự nhiên ở mức 7.0 trở lên.",
     howToFixVi: "Dùng this trend, such subsidies, the resulting congestion để nối câu sau bám vào danh từ của câu trước.",
     beforeEn: "Firstly, traffic increases pollution. Moreover, this is bad. Furthermore, people get sick.",
+    beforeVi: "Thứ nhất, giao thông làm tăng ô nhiễm. Hơn nữa, điều này thật tệ. Thêm vào đó, mọi người bị ốm. Cách viết này lạm dụng từ nối liệt kê, câu ngắn đơn điệu.",
     afterEn: "Heavy commuter traffic emits concentrated exhaust fumes along dense streets. This prolonged exposure raises respiratory risks for nearby residents.",
+    afterVi: "Lưu lượng xe cộ đi làm đông đúc thải ra lượng khí thải đậm đặc dọc các tuyến phố chật hẹp. Việc tiếp xúc kéo dài này làm tăng nguy cơ mắc bệnh hô hấp cho cư dân xung quanh.",
     quickCheck: {
       promptVi: "Cách nối hai câu nào tự nhiên hơn cho mục tiêu Coherence 7.0+?",
       options: [
@@ -411,7 +425,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Lỗi hệ thống lặp đi lặp lại làm điểm Grammatical Range and Accuracy chững lại ở 5.5 đến 6.0.",
     howToFixVi: "Đọc ngược từng câu 3 phút cuối bài chỉ để kiểm tra đúng 3 thứ: danh từ đếm được số ít có từ đứng trước chưa, chủ ngữ khớp động từ chưa, tăng giảm giữ thể chủ động chưa.",
     beforeEn: "Government should build public park because urban population were increased rapidly.",
+    beforeVi: "Chính phủ nên xây công viên công cộng vì dân số đô thị đã bị tăng nhanh. Câu này thiếu mạo từ 'The', thiếu 's' ở 'parks' và dùng sai bị động 'were increased'.",
     afterEn: "The government should build more public parks because the urban population increased rapidly.",
+    afterVi: "Chính phủ nên xây dựng thêm các công viên công cộng vì dân số đô thị đã tăng lên nhanh chóng.",
     quickCheck: {
       promptVi: "Câu nào đúng ngữ pháp khi tả số liệu tăng lên?",
       options: [
@@ -434,7 +450,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "True/False/Not Given xuất hiện liên tục trong mọi đề Reading, sai 3 đến 4 câu kéo tụt band đọc rõ rệt.",
     howToFixVi: "Chỉ chọn FALSE khi bài đọc viết câu trực tiếp phủ nhận hoặc đối lập rõ ý câu hỏi. Nếu chỉ bàn cùng chủ đề nhưng không nhắc tới so sánh hoặc chi tiết được hỏi, chọn NOT GIVEN.",
     beforeEn: "Bài đọc: Solar panels became cheaper after 2015. Câu hỏi: Solar panels became more popular than wind turbines after 2015. -> Chọn nhầm FALSE.",
+    beforeVi: "Pin mặt trời rẻ hơn sau năm 2015 so với câu hỏi pin mặt trời phổ biến hơn tua-bin gió. Lỗi thường gặp là tự suy diễn rồi chọn FALSE.",
     afterEn: "Bài đọc không hề so sánh solar với wind turbine. Thiếu dữ kiện so sánh -> NOT GIVEN.",
+    afterVi: "Chỉ chọn FALSE khi bài đọc phủ nhận trực tiếp; không có thông tin so sánh giữa hai đối tượng thì phải chọn NOT GIVEN.",
     quickCheck: {
       promptVi: "Bài đọc: The museum opened on weekdays only until 2018. Câu hỏi: The museum was closed on Saturdays in 2017. Chọn đáp án nào?",
       options: ["TRUE", "FALSE", "NOT GIVEN"],
@@ -454,7 +472,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Đáp án nhiễu thường lấy chính từ trong ví dụ nhỏ của đoạn, khiến người đọc lướt mất nhiều điểm liền.",
     howToFixVi: "Đọc câu mở đầu, câu chuyển tiếp và câu chốt để tóm ý chính của cả đoạn bằng vài chữ tiếng Việt trước khi nhìn danh sách tiêu đề.",
     beforeEn: "Đoạn văn dùng 1 ví dụ về chi phí đường sắt để minh họa cho gánh nặng ngân sách thành phố -> Chọn nhầm heading chỉ nói về tàu hỏa.",
+    beforeVi: "Bị một ví dụ nhỏ về đường sắt thu hút nên chọn nhầm tiêu đề nói riêng về tàu hỏa.",
     afterEn: "Tóm ý cả đoạn: áp lực tài chính hạ tầng đô thị -> Chọn heading khớp mục đích chính của đoạn.",
+    afterVi: "Luôn hỏi cả đoạn dùng ví dụ đó để chứng minh điều gì rồi mới chọn tiêu đề bao quát toàn đoạn.",
     quickCheck: {
       promptVi: "Bước nào giúp tránh bẫy trùng từ khi làm Matching Headings?",
       options: [
@@ -477,7 +497,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Mất điểm đáng tiếc ở các câu điền từ vốn dễ ăn điểm và bị hụt giờ ở Passage 3.",
     howToFixVi: "Khoanh tròn giới hạn NO MORE THAN TWO WORDS ngay trước khi đọc, và chuyển từ khóa câu hỏi sang nghĩa tương đương hoặc dạng từ khác.",
     beforeEn: "Đề yêu cầu ONE WORD ONLY -> Điền 'the rapid growth' -> Mất điểm dù hiểu đúng ý.",
+    beforeVi: "Chọn nhầm cả cụm 3 từ 'the rapid growth' dù giới hạn chỉ cho phép điền một từ.",
     afterEn: "Đọc kỹ giới hạn, lấy đúng danh từ cốt lõi 'growth' khớp ngữ pháp chỗ trống.",
+    afterVi: "Luôn đếm lại số từ và kiểm tra xem từ điền vào chỗ trống có khớp vai trò danh từ/động từ hay không.",
     quickCheck: {
       promptVi: "Nếu đề ghi NO MORE THAN TWO WORDS AND/OR A NUMBER, đáp án nào hợp lệ?",
       options: ["15 percent", "roughly around 15 percent"],
@@ -497,7 +519,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Không có đủ độ dài tự nhiên để thể hiện ngữ pháp và vốn từ, hạn chế điểm Fluency and Coherence.",
     howToFixVi: "Với mọi câu hỏi, trả lời thẳng trong câu đầu, thêm ngay vế giải thích với because hoặc since và chèn 1 ví dụ quen thuộc trong đời sống hàng ngày.",
     beforeEn: "Yes, I like coffee.",
+    beforeVi: "Vâng, tôi thích cà phê. Câu trả lời này quá cụt, chưa đưa lý do hay bối cảnh.",
     afterEn: "Yes, I drink a small cup of black coffee most mornings because it helps me wake up quickly before reading news or starting study tasks.",
+    afterVi: "Có, hầu như sáng nào tôi cũng uống một tách cà phê đen nhỏ vì nó giúp tôi tỉnh táo nhanh trước khi đọc tin tức hoặc bắt đầu giờ học.",
     quickCheck: {
       promptVi: "Độ dài tự nhiên thường phù hợp nhất cho một câu hỏi Speaking Part 1 là khoảng bao lâu?",
       options: [
@@ -520,7 +544,9 @@ export const BAND_BOOSTER_STRATEGIES: BandBoosterStrategy[] = [
     whyImpactVi: "Khựng lâu và câu mở đầu học thuộc làm giảm sự tự nhiên; khẳng định tuyệt đối thiếu sắc thái phân tích học thuật.",
     howToFixVi: "Dùng từ giảm mức độ như in many cases, tend to, generally speaking khi phân tích vấn đề xã hội, và sửa ngay bằng I mean hoặc actually nếu lỡ nhầm thì.",
     beforeEn: "Nowadays, everyone always uses smartphones and nobody reads paper books anymore.",
+    beforeVi: "Ngày nay ai cũng luôn dùng điện thoại và chẳng còn ai đọc sách giấy nữa. Câu này khẳng định tuyệt đối thiếu tự nhiên và dễ mất tính khách quan.",
     afterEn: "In many urban areas, commuters tend to read on phones during busy trips, although plenty of readers still buy printed novels on weekends.",
+    afterVi: "Ở nhiều khu vực thành thị, người đi làm thường có xu hướng đọc trên điện thoại khi di chuyển bận rộn, mặc dù vẫn có nhiều độc giả mua tiểu thuyết giấy vào cuối tuần.",
     quickCheck: {
       promptVi: "Khi nói nhầm thì ở giữa câu Part 2 hoặc Part 3, cách xử lý tốt nhất là gì?",
       options: [
