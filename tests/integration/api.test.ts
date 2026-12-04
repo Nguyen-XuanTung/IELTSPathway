@@ -23,9 +23,9 @@ describe("Backend API & SQLite Integration", () => {
 
   it("runs diagnostic -> generates study plan -> saves writing draft -> imports Manual Gemini Ultra -> auto-captures errors -> exports & restores backup", async () => {
     const dbPath = makeTempDbPath();
-    const db = openAppDatabase(dbPath);
+    const db = await openAppDatabase(dbPath);
     cleanups.push(() => {
-      db.close();
+      void db.close();
       fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
     });
 
@@ -133,32 +133,34 @@ describe("Backend API & SQLite Integration", () => {
     expect(spJson.review.criteria.pronunciation).toBeNull();
 
     // 7. Backup export & restore round-trip
-    const bundle = exportUserBackup(db);
+    const bundle = await exportUserBackup(db);
     const db2Path = makeTempDbPath();
-    const db2 = openAppDatabase(db2Path);
+    const db2 = await openAppDatabase(db2Path);
     cleanups.push(() => {
-      db2.close();
+      void db2.close();
       fs.rmSync(path.dirname(db2Path), { recursive: true, force: true });
     });
-    const restored = importUserBackup(db2, bundle);
+    const restored = await importUserBackup(db2, bundle);
     expect(restored.restoredRows).toBeGreaterThan(0);
-    const profile2 = db2.prepare("SELECT manual_listening_band FROM learner_profile WHERE id = 'default'").get() as {
-      manual_listening_band: number;
-    };
-    expect(profile2.manual_listening_band).toBe(6.5);
+    const profile2 = await db2.queryOne<{ manual_listening_band: number }>(
+      "SELECT manual_listening_band FROM learner_profile WHERE id = 'default'",
+    );
+    expect(profile2?.manual_listening_band).toBe(6.5);
   });
 
   it("enforces Gemini API retry, caching, budget cap, and server-side key isolation", async () => {
     const dbPath = makeTempDbPath();
-    const db = openAppDatabase(dbPath);
+    const db = await openAppDatabase(dbPath);
     cleanups.push(() => {
-      db.close();
+      void db.close();
       fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
       delete process.env.GEMINI_API_KEY;
     });
 
-    process.env.GEMINI_API_KEY = "AIzaTestFakeServerOnlyKey123456";
-    db.prepare("UPDATE learner_profile SET ai_live_enabled = 1, ai_budget_monthly_usd = 1.0 WHERE id = 'default'").run();
+    process.env.GEMINI_API_KEY = "test-fake-server-only-key-123456";
+    await db.execute(
+      "UPDATE learner_profile SET ai_live_enabled = 1, ai_budget_monthly_usd = 1.0 WHERE id = 'default'",
+    );
 
     let callCount = 0;
     const mockFetch = vi.fn(async () => {
@@ -194,7 +196,7 @@ describe("Backend API & SQLite Integration", () => {
     expect(callCount).toBe(2);
 
     // Budget cap blocks further uncached calls
-    db.prepare("UPDATE learner_profile SET ai_budget_monthly_usd = 0.0 WHERE id = 'default'").run();
+    await db.execute("UPDATE learner_profile SET ai_budget_monthly_usd = 0.0 WHERE id = 'default'");
     await expect(provider.complete("sys", "new prompt", "simplify")).rejects.toThrow(/ngân sách/);
 
     // Verify /api/user/profile never leaks the raw API key
@@ -202,14 +204,14 @@ describe("Backend API & SQLite Integration", () => {
     const app = createApiApp({ db, contentRepo, geminiProvider: provider });
     const profRes = await app.request("/api/user/profile");
     const profText = await profRes.text();
-    expect(profText).not.toContain("AIzaTestFakeServerOnlyKey123456");
+    expect(profText).not.toContain("test-fake-server-only-key-123456");
   });
 
   it("supports Smart Review transfer cards, Band Improvement bottlenecks, Speaking Stories, Sentence Lab, and A4 PDF Workbook export", async () => {
     const dbPath = makeTempDbPath();
-    const db = openAppDatabase(dbPath);
+    const db = await openAppDatabase(dbPath);
     cleanups.push(() => {
-      db.close();
+      void db.close();
       fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
     });
 
@@ -309,9 +311,9 @@ describe("Backend API & SQLite Integration", () => {
 
   it("serves Unseen 40Q Reading without answer leaks, computes Readiness, builds Daily English, throttles FSRS backlog & restores v1 backups", async () => {
     const dbPath = makeTempDbPath();
-    const db = openAppDatabase(dbPath);
+    const db = await openAppDatabase(dbPath);
     cleanups.push(() => {
-      db.close();
+      void db.close();
       fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
     });
 
@@ -377,13 +379,13 @@ describe("Backend API & SQLite Integration", () => {
 
     // 4. 7-dimension memory tracking + backlog throttling under heavy overdue queue
     const pastIso = new Date(Date.now() - 3 * 86400000).toISOString();
-    const insertDue = db.prepare(
-      `INSERT INTO fsrs_cards (card_key, vocab_id, mode, stability, difficulty, elapsed_days, scheduled_days, reps, lapses, state, last_review_at, due_at)
-       VALUES (?, ?, 'active', 2.0, 5.0, 1, 1, 1, 0, 'review', ?, ?)`,
-    );
     const vocabSlice = contentRepo.getBank().vocabulary.slice(0, 36);
     for (const v of vocabSlice) {
-      insertDue.run(`${v.id}::active`, v.id, pastIso, pastIso);
+      await db.execute(
+        `INSERT INTO fsrs_cards (card_key, vocab_id, mode, stability, difficulty, elapsed_days, scheduled_days, reps, lapses, state, last_review_at, due_at)
+         VALUES (?, ?, 'active', 2.0, 5.0, 1, 1, 1, 0, 'review', ?, ?)`,
+        [`${v.id}::active`, v.id, pastIso, pastIso],
+      );
     }
 
     const dueHeavyRes = await app.request("/api/vocabulary/due?mode=active");
@@ -450,7 +452,7 @@ describe("Backend API & SQLite Integration", () => {
         personal_notes: [],
       },
     };
-    const v1Restore = importUserBackup(db, v1LegacyBackup);
+    const v1Restore = await importUserBackup(db, v1LegacyBackup);
     expect(v1Restore.restoredRows).toBe(1);
   });
 });

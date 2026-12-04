@@ -1,6 +1,6 @@
 # IELTS Pathway 7.5
 
-Nền tảng web học IELTS Academic local-first dành cho người học Việt Nam từ trình độ band 5.5 hướng tới mục tiêu Overall 7.5 hoặc cao hơn. Hệ thống tập trung sâu vào Academic Writing (Task 1, Task 2 và luyện câu), Academic Reading, Speaking (Part 1, 2, 3 và phản xạ tình huống), Grammar, Vocabulary, Pronunciation và ôn tập chuyển hóa lỗi sai cá nhân.
+Nền tảng web học IELTS Academic dành cho người học Việt Nam từ trình độ band 5.5 hướng tới mục tiêu Overall 7.5 hoặc cao hơn, hỗ trợ cả chế độ chạy local-first trên máy tính và triển khai cloud cá nhân 0 đồng trên GitHub + Render Free + Turso Free. Hệ thống tập trung sâu vào Academic Writing (Task 1, Task 2 và luyện câu), Academic Reading, Speaking (Part 1, 2, 3 và phản xạ tình huống), Grammar, Vocabulary, Pronunciation và ôn tập chuyển hóa lỗi sai cá nhân.
 
 ## 1. Tính năng chính đã triển khai
 
@@ -57,10 +57,13 @@ Mở trình duyệt tại `http://127.0.0.1:3000`.
 ## 4. Cấu hình tùy chọn
 
 - **Chế độ không cần API Key (mặc định)**: Toàn bộ bài học, kiểm tra Reading, phân tích câu/lỗi Writing, FSRS, Smart Review, xuất PDF A4 và chế độ **Gemini Ultra thủ công** hoạt động đầy đủ ngay sau khi khởi động.
-- **Tích hợp Gemini API (tùy chọn)**: Có thể nhập API key trong trang **Cài đặt** (`/settings`) hoặc đặt biến môi trường `GEMINI_API_KEY`. Khóa chỉ được lưu phía server tại `data/.secrets.json`, áp dụng rate limit, timeout 30 giây, cache SQLite và giới hạn ngân sách tháng.
-- **Đồng bộ mở rộng và sao lưu**: Mặc định chạy local-first với SQLite (`data/ielts-pathway.db`), hỗ trợ xuất/nhập bản sao lưu JSON (tương thích cả định dạng v1 lẫn v2). Kiến trúc `SyncAdapter` sẵn sàng mở rộng kết nối Supabase khi cấu hình `SUPABASE_URL` và `SUPABASE_ANON_KEY`.
+- **Tích hợp Gemini API tùy chọn**: Mặc định tắt trên cloud. Có thể nhập API key trong trang **Cài đặt** khi chạy local (`data/.secrets.json`), hoặc cấu hình biến môi trường `GEMINI_API_KEY` phía server trên Render. Khóa không bao giờ gửi xuống trình duyệt và áp dụng giới hạn chi phí tháng.
+- **Lưu trữ bền vững và sao lưu**: Chạy local với SQLite (`data/ielts-pathway.db`) hoặc chạy cloud với Turso Free (`@libsql/client`), tách riêng chỉ mục FTS5 học liệu trên RAM khi khởi động. Hỗ trợ xuất/nhập bản sao lưu JSON (tương thích cả định dạng v1 lẫn v2) và bảo vệ toàn bộ dữ liệu bằng đăng nhập single-user.
 
 ## 5. Tài liệu dự án
+
+- [Kiến trúc hệ thống](ARCHITECTURE.md)
+- [Đánh giá bảo mật](SECURITY_REVIEW.md)
 
 - [Phương pháp học và cơ sở sư phạm](LEARNING_METHODOLOGY.md)
 - [Hướng dẫn sử dụng tiếng Việt](USER_GUIDE_VI.md)

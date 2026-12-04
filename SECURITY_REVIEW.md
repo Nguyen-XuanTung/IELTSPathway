@@ -1,10 +1,17 @@
 # Báo cáo đánh giá bảo mật (Security Review)
 
-Tài liệu này tổng hợp kết quả rà soát bảo mật ứng dụng IELTS Pathway 7.5 ở mô hình chạy cục bộ (local-first trên Windows) và tùy chọn tích hợp Gemini API.
+Tài liệu này tổng hợp kết quả rà soát bảo mật ứng dụng IELTS Pathway 7.5 cho cả chế độ chạy local và chế độ cloud cá nhân (Render + Turso + xác thực single-user).
 
-## 1. Bảo vệ khóa bí mật và API Key
+## 1. Xác thực single-user và kiểm soát truy cập API
 
-- **Lưu trữ khóa phía server**: Nếu người dùng nhập Gemini API key trong mục Cài đặt, API `POST /api/user/ai-key` chỉ ghi khóa vào tệp `data/.secrets.json` phía server (đã đưa vào `.gitignore`) hoặc đọc từ biến môi trường `GEMINI_API_KEY`.
+- **Khóa công khai khi triển khai cloud**: Mọi endpoint `/api/*` đọc hoặc ghi dữ liệu cá nhân, cấu hình AI, backup và nội dung đều yêu cầu phiên đăng nhập hợp lệ ngoại trừ `GET /api/health` (chỉ trả thông tin tối thiểu không nhạy cảm) và `/api/auth/*`.
+- **Fail-closed**: Khi `AUTH_REQUIRED=true` (mặc định ở `production` / `RENDER=true`) mà thiếu `AUTH_USERNAME`, `AUTH_PASSWORD_HASH` hoặc `SESSION_SECRET`, toàn bộ API được bảo vệ trả `503` thay vì mở công khai. Không có mật khẩu mặc định và không có route đăng ký tài khoản công khai.
+- **Lưu trữ mật khẩu và phiên**: Mật khẩu băm bằng `crypto.scrypt` với salt ngẫu nhiên và kiểm tra bằng `crypto.timingSafeEqual`. Phiên lưu token băm SHA-256 trong bảng `auth_sessions` với cookie `HttpOnly`, `SameSite=Lax`, bật cờ `Secure` trên HTTPS, thời hạn 14 ngày và thu hồi ngay khi đăng xuất.
+- **Chống vét cạn mật khẩu và CSRF**: Giới hạn 5 lần đăng nhập sai trong 15 phút theo IP (trả `429 Retry-After`). Mọi yêu cầu `POST`, `PATCH`, `DELETE` đều kiểm tra cùng origin (`Origin`/`Referer`) và mã `X-CSRF-Token`.
+
+## 2. Bảo vệ khóa bí mật và API Key
+
+- **Lưu trữ khóa phía server**: Mặc định tắt Gemini API trên cloud. API `POST /api/user/ai-key` chỉ cho phép ghi tệp `data/.secrets.json` (đã nằm trong `.gitignore`) ở chế độ local; trên cloud trả thông báo hướng dẫn đặt biến bí mật `GEMINI_API_KEY` trực tiếp trên Render.
 - **Không lộ khóa xuống trình duyệt**: API `GET /api/user/profile` chỉ trả về cờ boolean `hasServerKey: true | false`, tuyệt đối không gửi chuỗi khóa về frontend. Đã có kiểm thử tích hợp xác nhận phản hồi API không chứa giá trị khóa.
 - **Không dùng cookie hay phiên đăng nhập không chính thức**: Hệ thống không dùng phương thức trái phép để gọi Gemini Ultra; chế độ Gemini Ultra thủ công hoạt động bằng cách sao chép prompt và dán phản hồi do chính người học thực hiện.
 

@@ -176,6 +176,22 @@ test.describe("IELTS Pathway 7.5 End-to-End Journeys", () => {
       expect(overflow).toBe(false);
     }
 
+    // Mobile Reading pane toggle & Writing responsive chart check on 375px viewport
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto("/reading/workspace/rd-001");
+    await expect(page.getByRole("button", { name: /^Bài đọc$/i })).toBeVisible();
+    await page.getByRole("button", { name: /Câu hỏi \(/i }).click();
+    await expect(page.getByRole("button", { name: /Nộp bài và xem bằng chứng/i })).toBeVisible();
+
+    await page.goto("/writing/workspace/task-1/wt1-001");
+    const wt1Overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > window.innerWidth + 2,
+    );
+    expect(wt1Overflow).toBe(false);
+
+    const manifestRes = await page.request.get("/manifest.webmanifest");
+    expect(manifestRes.status()).toBe(200);
+
     const lightBtn = page.getByRole("button", { name: /Chuyển sang giao diện sáng/i });
     if (await lightBtn.isVisible().catch(() => false)) {
       await lightBtn.click();

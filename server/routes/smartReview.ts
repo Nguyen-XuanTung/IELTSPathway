@@ -1,6 +1,6 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import type { ContentRepository } from "../db/contentRepository.js";
 import { scheduleFsrsCard, type FsrsRating } from "../../shared/domain/fsrs.js";
 import { normalizeAnswer } from "../../shared/utils/text.js";
@@ -19,7 +19,7 @@ const REVIEW_DOMAINS = [
   "pronunciation",
 ] as const;
 
-export function createSmartReviewRoutes(contentRepo: ContentRepository, db: DatabaseSync) {
+export function createSmartReviewRoutes(contentRepo: ContentRepository, db: DbAdapter) {
   const app = new Hono();
 
   function mapErrorCategoryToDomain(category: string, skill: string): string {
@@ -37,30 +37,29 @@ export function createSmartReviewRoutes(contentRepo: ContentRepository, db: Data
     return "sentence_structure";
   }
 
-  // Sync active errors from error_notebook into fresh-context transfer cards
-  app.post("/sync", (c) => {
-    const errors = db
-      .prepare("SELECT * FROM error_notebook WHERE resolved = 0 ORDER BY recurrence_count DESC LIMIT 30")
-      .all() as {
-      id: string;
-      original_text: string;
-      category: string;
-      correction: string;
-      explanation_vi: string;
-      skill: string;
-    }[];
+  app.post("/sync", async (c) => {
+    const [errors, existingRows] = await Promise.all([
+      db.queryAll<{
+        id: string;
+        original_text: string;
+        category: string;
+        correction: string;
+        explanation_vi: string;
+        skill: string;
+      }>("SELECT * FROM error_notebook WHERE resolved = 0 ORDER BY recurrence_count DESC LIMIT 30"),
+      db.queryAll<{ source_error_id: string }>(
+        "SELECT source_error_id FROM smart_review_items WHERE source_error_id IS NOT NULL",
+      ),
+    ]);
 
+    const existingIds = new Set(existingRows.map((r) => r.source_error_id));
     const bankExercises = contentRepo.getBank().exercises;
     let created = 0;
 
     for (const err of errors) {
-      const existing = db
-        .prepare("SELECT id FROM smart_review_items WHERE source_error_id = ? LIMIT 1")
-        .get(err.id);
-      if (existing) continue;
+      if (existingIds.has(err.id)) continue;
 
       const domain = mapErrorCategoryToDomain(err.category, err.skill);
-      // Find a DIFFERENT exercise sharing the same errorCategory or skill (transfer learning!)
       const transferEx =
         bankExercises.find(
           (ex) =>
@@ -73,23 +72,24 @@ export function createSmartReviewRoutes(contentRepo: ContentRepository, db: Data
       const id = `sr-${crypto.randomUUID().slice(0, 8)}`;
       const nowIso = new Date().toISOString();
 
-      db.prepare(
+      await db.execute(
         `INSERT INTO smart_review_items
          (id, domain, source_error_id, knowledge_tag, prompt_vi, stimulus_en, accepted_answers_json,
           explanation_vi, stability, difficulty, scheduled_days, reps, lapses, state, last_review_at, due_at, transfer_passed)
          VALUES (?, ?, ?, ?, ?, ?, ?, ?, 0, 5, 0, 0, 0, 'new', NULL, ?, 0)`,
-      ).run(
-        id,
-        domain,
-        err.id,
-        err.category,
-        transferEx
-          ? `Áp dụng kiến thức '${err.category}' vào ngữ cảnh mới: ${transferEx.promptVi}`
-          : `Viết lại phương án sửa đúng cho nhóm lỗi '${err.category}':`,
-        transferEx ? transferEx.stimulusEn : err.original_text,
-        JSON.stringify(transferEx ? transferEx.acceptedAnswers : [err.correction]),
-        transferEx ? transferEx.explanationVi : err.explanation_vi,
-        nowIso,
+        [
+          id,
+          domain,
+          err.id,
+          err.category,
+          transferEx
+            ? `Áp dụng kiến thức '${err.category}' vào ngữ cảnh mới: ${transferEx.promptVi}`
+            : `Viết lại phương án sửa đúng cho nhóm lỗi '${err.category}':`,
+          transferEx ? transferEx.stimulusEn : err.original_text,
+          JSON.stringify(transferEx ? transferEx.acceptedAnswers : [err.correction]),
+          transferEx ? transferEx.explanationVi : err.explanation_vi,
+          nowIso,
+        ],
       );
       created++;
     }
@@ -97,24 +97,28 @@ export function createSmartReviewRoutes(contentRepo: ContentRepository, db: Data
     return c.json({ synced: created });
   });
 
-  app.get("/due", (c) => {
+  app.get("/due", async (c) => {
     const domain = c.req.query("domain") ?? "all";
     const nowIso = new Date().toISOString();
 
-    const rows =
+    const [rows, allCounts] = await Promise.all([
       domain !== "all"
-        ? (db
-            .prepare("SELECT * FROM smart_review_items WHERE due_at <= ? AND domain = ? ORDER BY due_at ASC LIMIT 30")
-            .all(nowIso, domain) as Record<string, unknown>[])
-        : (db
-            .prepare("SELECT * FROM smart_review_items WHERE due_at <= ? ORDER BY due_at ASC LIMIT 30")
-            .all(nowIso) as Record<string, unknown>[]);
+        ? db.queryAll<Record<string, unknown>>(
+            "SELECT * FROM smart_review_items WHERE due_at <= ? AND domain = ? ORDER BY due_at ASC LIMIT 30",
+            [nowIso, domain],
+          )
+        : db.queryAll<Record<string, unknown>>(
+            "SELECT * FROM smart_review_items WHERE due_at <= ? ORDER BY due_at ASC LIMIT 30",
+            [nowIso],
+          ),
+      db.queryAll<{ domain: string; cnt: number }>(
+        "SELECT domain, COUNT(*) AS cnt FROM smart_review_items WHERE due_at <= ? GROUP BY domain",
+        [nowIso],
+      ),
+    ]);
 
     const countsByDomain: Record<string, number> = {};
     for (const d of REVIEW_DOMAINS) countsByDomain[d] = 0;
-    const allCounts = db
-      .prepare("SELECT domain, COUNT(*) AS cnt FROM smart_review_items WHERE due_at <= ? GROUP BY domain")
-      .all(nowIso) as { domain: string; cnt: number }[];
     for (const r of allCounts) countsByDomain[r.domain] = Number(r.cnt);
 
     return c.json({
@@ -141,9 +145,10 @@ export function createSmartReviewRoutes(contentRepo: ContentRepository, db: Data
   app.post("/:id/submit", async (c) => {
     const id = c.req.param("id");
     const body = (await c.req.json()) as { answerText?: string; rating?: FsrsRating };
-    const row = db
-      .prepare("SELECT * FROM smart_review_items WHERE id = ?")
-      .get(id) as Record<string, unknown> | undefined;
+    const row = await db.queryOne<Record<string, unknown>>(
+      "SELECT * FROM smart_review_items WHERE id = ?",
+      [id],
+    );
     if (!row) return c.json({ error: "Không tìm thấy mục ôn tập." }, 404);
 
     const accepted = JSON.parse(String(row.accepted_answers_json)) as string[];
@@ -172,22 +177,23 @@ export function createSmartReviewRoutes(contentRepo: ContentRepository, db: Data
     const next = scheduleFsrsCard(card, rating);
     const transferPassed = isCorrect && next.reps >= 2 ? 1 : Number(row.transfer_passed);
 
-    db.prepare(
+    await db.execute(
       `UPDATE smart_review_items
        SET stability = ?, difficulty = ?, scheduled_days = ?, reps = ?, lapses = ?,
            state = ?, last_review_at = ?, due_at = ?, transfer_passed = ?
        WHERE id = ?`,
-    ).run(
-      next.stability,
-      next.difficulty,
-      next.scheduledDays,
-      next.reps,
-      next.lapses,
-      next.state,
-      next.lastReviewAt,
-      next.dueAt,
-      transferPassed,
-      id,
+      [
+        next.stability,
+        next.difficulty,
+        next.scheduledDays,
+        next.reps,
+        next.lapses,
+        next.state,
+        next.lastReviewAt,
+        next.dueAt,
+        transferPassed,
+        id,
+      ],
     );
 
     return c.json({

@@ -1,6 +1,6 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import type { ContentRepository } from "../db/contentRepository.js";
 import { UserRepository } from "../db/userRepository.js";
 import { generateAdaptiveStudyPlan } from "../../shared/domain/adaptivePlan.js";
@@ -9,7 +9,7 @@ import { analyzeWritingOffline } from "../../shared/domain/writingAnalyzer.js";
 import { normalizeAnswer } from "../../shared/utils/text.js";
 import type { DiagnosticResult, SubskillKey, SubskillRating } from "../../shared/schemas/user.js";
 
-export function createDiagnosticRoutes(contentRepo: ContentRepository, db: DatabaseSync) {
+export function createDiagnosticRoutes(contentRepo: ContentRepository, db: DbAdapter) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
@@ -19,8 +19,8 @@ export function createDiagnosticRoutes(contentRepo: ContentRepository, db: Datab
     return c.json(pack);
   });
 
-  app.get("/latest", (c) => {
-    return c.json({ result: userRepo.getLatestDiagnostic() });
+  app.get("/latest", async (c) => {
+    return c.json({ result: await userRepo.getLatestDiagnostic() });
   });
 
   app.post("/submit", async (c) => {
@@ -169,13 +169,13 @@ export function createDiagnosticRoutes(contentRepo: ContentRepository, db: Datab
       isEstimated: true,
     };
 
-    userRepo.saveDiagnostic(result);
+    await userRepo.saveDiagnostic(result);
 
     // Auto-log missed grammar/vocab objective items into error notebook
     for (const item of pack.objectiveItems) {
       const userAns = objectiveAnswers[item.id] ?? "";
       if (userAns && normalizeAnswer(userAns) !== normalizeAnswer(item.correctAnswer)) {
-        userRepo.addOrIncrementError({
+        await userRepo.addOrIncrementError({
           originalText: `${item.stimulusEn} -> chọn "${userAns}"`,
           category:
             item.subskill === "grammar_articles"
@@ -196,9 +196,11 @@ export function createDiagnosticRoutes(contentRepo: ContentRepository, db: Datab
       }
     }
 
-    const profile = userRepo.getProfile();
-    const dueErrors = userRepo.listErrors({ dueOnly: true, resolved: false });
-    const fsrsStats = userRepo.getFsrsStats();
+    const [profile, dueErrors, fsrsStats] = await Promise.all([
+      userRepo.getProfile(),
+      userRepo.listErrors({ dueOnly: true, resolved: false }),
+      userRepo.getFsrsStats(),
+    ]);
     const plan = generateAdaptiveStudyPlan({
       dailyMinutes: profile.dailyMinutes,
       subskillRatings,
@@ -206,7 +208,7 @@ export function createDiagnosticRoutes(contentRepo: ContentRepository, db: Datab
       dueErrorCount: dueErrors.length,
       recurringErrorCategories: dueErrors.map((e) => e.category),
     });
-    userRepo.saveStudyPlan(plan);
+    await userRepo.saveStudyPlan(plan);
 
     return c.json({ result, plan });
   });

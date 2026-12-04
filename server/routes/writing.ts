@@ -1,6 +1,6 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import type { ContentRepository } from "../db/contentRepository.js";
 import { UserRepository } from "../db/userRepository.js";
 import { TutorService } from "../ai/tutorService.js";
@@ -11,28 +11,32 @@ import type { WritingTask1Item, WritingTask2Item } from "../../shared/schemas/co
 
 export function createWritingRoutes(
   contentRepo: ContentRepository,
-  db: DatabaseSync,
+  db: DbAdapter,
   tutorService: TutorService,
 ) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
-  app.get("/draft/:taskId", (c) => {
+  app.get("/draft/:taskId", async (c) => {
     const taskId = c.req.param("taskId");
-    const draft = db
-      .prepare("SELECT * FROM writing_drafts WHERE task_id = ? ORDER BY updated_at DESC LIMIT 1")
-      .get(taskId) as Record<string, unknown> | undefined;
+    const draft = await db.queryOne<Record<string, unknown>>(
+      "SELECT * FROM writing_drafts WHERE task_id = ? ORDER BY updated_at DESC LIMIT 1",
+      [taskId],
+    );
 
     if (!draft) {
       return c.json({ draft: null, revisions: [], reviews: [] });
     }
 
-    const revisions = db
-      .prepare("SELECT * FROM writing_revisions WHERE draft_id = ? ORDER BY version_number DESC")
-      .all(String(draft.id));
-    const reviews = db
-      .prepare("SELECT * FROM writing_reviews WHERE draft_id = ? ORDER BY created_at DESC")
-      .all(String(draft.id));
+    const [revisions, reviews] = await Promise.all([
+      db.queryAll(
+        "SELECT * FROM writing_revisions WHERE draft_id = ? ORDER BY version_number DESC",
+        [String(draft.id)],
+      ),
+      db.queryAll("SELECT * FROM writing_reviews WHERE draft_id = ? ORDER BY created_at DESC", [
+        String(draft.id),
+      ]),
+    ]);
 
     return c.json({ draft, revisions, reviews });
   });
@@ -52,46 +56,50 @@ export function createWritingRoutes(
     const wordCount = countIeltsWords(body.text);
     const now = new Date().toISOString();
 
-    const existing = db
-      .prepare("SELECT * FROM writing_drafts WHERE task_id = ? LIMIT 1")
-      .get(body.taskId) as { id: string; first_draft: string } | undefined;
+    const existing = await db.queryOne<{ id: string; first_draft: string }>(
+      "SELECT id, first_draft FROM writing_drafts WHERE task_id = ? LIMIT 1",
+      [body.taskId],
+    );
 
     const draftId = existing?.id ?? body.id ?? `wd-${crypto.randomUUID().slice(0, 8)}`;
     const firstDraft = existing?.first_draft?.trim() ? existing.first_draft : body.text;
 
-    db.prepare(
+    await db.execute(
       `INSERT OR REPLACE INTO writing_drafts
        (id, task_id, task_type, mode, outline_json, first_draft, current_text, word_count, elapsed_seconds, updated_at)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-    ).run(
-      draftId,
-      body.taskId,
-      body.taskType,
-      body.mode,
-      JSON.stringify(body.outline ?? {}),
-      firstDraft,
-      body.text,
-      wordCount,
-      body.elapsedSeconds ?? 0,
-      now,
+      [
+        draftId,
+        body.taskId,
+        body.taskType,
+        body.mode,
+        JSON.stringify(body.outline ?? {}),
+        firstDraft,
+        body.text,
+        wordCount,
+        body.elapsedSeconds ?? 0,
+        now,
+      ],
     );
 
     if (body.saveRevision) {
-      const countRow = db
-        .prepare("SELECT COALESCE(MAX(version_number), 0) AS maxVer FROM writing_revisions WHERE draft_id = ?")
-        .get(draftId) as { maxVer: number };
-      const nextVer = Number(countRow.maxVer) + 1;
-      db.prepare(
+      const countRow = await db.queryOne<{ maxVer: number }>(
+        "SELECT COALESCE(MAX(version_number), 0) AS maxVer FROM writing_revisions WHERE draft_id = ?",
+        [draftId],
+      );
+      const nextVer = Number(countRow?.maxVer ?? 0) + 1;
+      await db.execute(
         `INSERT INTO writing_revisions (id, draft_id, task_id, version_number, text_snapshot, word_count, created_at)
          VALUES (?, ?, ?, ?, ?, ?, ?)`,
-      ).run(
-        `wrev-${crypto.randomUUID().slice(0, 8)}`,
-        draftId,
-        body.taskId,
-        nextVer,
-        body.text,
-        wordCount,
-        now,
+        [
+          `wrev-${crypto.randomUUID().slice(0, 8)}`,
+          draftId,
+          body.taskId,
+          nextVer,
+          body.text,
+          wordCount,
+          now,
+        ],
       );
     }
 
@@ -129,23 +137,23 @@ export function createWritingRoutes(
     });
 
     const reviewId = `wrevw-${crypto.randomUUID().slice(0, 8)}`;
-    db.prepare(
+    await db.execute(
       `INSERT INTO writing_reviews (id, draft_id, task_id, source, estimated_band, review_json, created_at)
        VALUES (?, ?, ?, ?, ?, ?, ?)`,
-    ).run(
-      reviewId,
-      body.draftId,
-      body.taskId,
-      review.source,
-      review.estimatedBand ?? 0,
-      JSON.stringify(review),
-      new Date().toISOString(),
+      [
+        reviewId,
+        body.draftId,
+        body.taskId,
+        review.source,
+        review.estimatedBand ?? 0,
+        JSON.stringify(review),
+        new Date().toISOString(),
+      ],
     );
 
-    // Auto-record actual errors in Error Notebook
     for (const err of review.topErrors) {
       if (err.kind === "actual_error") {
-        userRepo.addOrIncrementError({
+        await userRepo.addOrIncrementError({
           originalText: err.original,
           category: err.category,
           correction: err.correction,
@@ -205,22 +213,23 @@ export function createWritingRoutes(
 
     if (body.confirmSave) {
       const reviewId = `wrevw-${crypto.randomUUID().slice(0, 8)}`;
-      db.prepare(
+      await db.execute(
         `INSERT INTO writing_reviews (id, draft_id, task_id, source, estimated_band, review_json, created_at)
          VALUES (?, ?, ?, ?, ?, ?, ?)`,
-      ).run(
-        reviewId,
-        body.draftId,
-        body.taskId,
-        "manual_gemini_ultra",
-        parsed.review.estimatedBand,
-        JSON.stringify(parsed.review),
-        new Date().toISOString(),
+        [
+          reviewId,
+          body.draftId,
+          body.taskId,
+          "manual_gemini_ultra",
+          parsed.review.estimatedBand ?? 0,
+          JSON.stringify(parsed.review),
+          new Date().toISOString(),
+        ],
       );
 
       for (const err of parsed.review.topErrors) {
         if (err.kind === "actual_error") {
-          userRepo.addOrIncrementError({
+          await userRepo.addOrIncrementError({
             originalText: err.original,
             category: err.category,
             correction: err.correction,
@@ -231,7 +240,13 @@ export function createWritingRoutes(
           });
         }
       }
-      return c.json({ ok: true, saved: true, reviewId, review: parsed.review, warnings: parsed.warnings });
+      return c.json({
+        ok: true,
+        saved: true,
+        reviewId,
+        review: parsed.review,
+        warnings: parsed.warnings,
+      });
     }
 
     return c.json({ ok: true, saved: false, review: parsed.review, warnings: parsed.warnings });
@@ -245,10 +260,18 @@ export function createWritingRoutes(
       passed: boolean;
     };
     const id = `sl-${crypto.randomUUID().slice(0, 8)}`;
-    db.prepare(
+    await db.execute(
       `INSERT INTO sentence_lab_attempts (id, exercise_id, exercise_type, user_text, passed, created_at)
        VALUES (?, ?, ?, ?, ?, ?)`,
-    ).run(id, body.exerciseId, body.exerciseType, body.userText, body.passed ? 1 : 0, new Date().toISOString());
+      [
+        id,
+        body.exerciseId,
+        body.exerciseType,
+        body.userText,
+        body.passed ? 1 : 0,
+        new Date().toISOString(),
+      ],
+    );
     return c.json({ id, passed: body.passed });
   });
 

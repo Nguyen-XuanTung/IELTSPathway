@@ -1,20 +1,21 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import { UserRepository } from "../db/userRepository.js";
 import { TutorService } from "../ai/tutorService.js";
 
-export function createSpeakingRoutes(db: DatabaseSync, tutorService: TutorService) {
+export function createSpeakingRoutes(db: DbAdapter, tutorService: TutorService) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
-  app.get("/attempts", (c) => {
+  app.get("/attempts", async (c) => {
     const promptId = c.req.query("promptId");
     const rows = promptId
-      ? db
-          .prepare("SELECT * FROM speaking_attempts WHERE prompt_id = ? ORDER BY created_at DESC LIMIT 20")
-          .all(promptId)
-      : db.prepare("SELECT * FROM speaking_attempts ORDER BY created_at DESC LIMIT 30").all();
+      ? await db.queryAll(
+          "SELECT * FROM speaking_attempts WHERE prompt_id = ? ORDER BY created_at DESC LIMIT 20",
+          [promptId],
+        )
+      : await db.queryAll("SELECT * FROM speaking_attempts ORDER BY created_at DESC LIMIT 30");
     return c.json({ items: rows });
   });
 
@@ -38,25 +39,26 @@ export function createSpeakingRoutes(db: DatabaseSync, tutorService: TutorServic
 
     const id = `sp-${crypto.randomUUID().slice(0, 8)}`;
     const now = new Date().toISOString();
-    db.prepare(
+    await db.execute(
       `INSERT INTO speaking_attempts
        (id, prompt_id, part, mode, transcript, notes, audio_key, duration_seconds, review_json, created_at)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-    ).run(
-      id,
-      body.promptId,
-      body.part,
-      body.mode,
-      body.transcript,
-      body.notes ?? "",
-      body.audioKey ?? null,
-      body.durationSeconds ?? 0,
-      JSON.stringify(review),
-      now,
+      [
+        id,
+        body.promptId,
+        body.part,
+        body.mode,
+        body.transcript,
+        body.notes ?? "",
+        body.audioKey ?? null,
+        body.durationSeconds ?? 0,
+        JSON.stringify(review),
+        now,
+      ],
     );
 
     for (const err of review.topErrors) {
-      userRepo.addOrIncrementError({
+      await userRepo.addOrIncrementError({
         originalText: err.original,
         category: err.category,
         correction: err.correction,
@@ -70,10 +72,10 @@ export function createSpeakingRoutes(db: DatabaseSync, tutorService: TutorServic
     return c.json({ id, review, createdAt: now });
   });
 
-  app.get("/stories", (c) => {
-    const rows = db
-      .prepare("SELECT * FROM speaking_stories ORDER BY updated_at DESC")
-      .all() as Record<string, unknown>[];
+  app.get("/stories", async (c) => {
+    const rows = await db.queryAll<Record<string, unknown>>(
+      "SELECT * FROM speaking_stories ORDER BY updated_at DESC",
+    );
     return c.json({
       items: rows.map((r) => ({
         id: String(r.id),
@@ -98,24 +100,25 @@ export function createSpeakingRoutes(db: DatabaseSync, tutorService: TutorServic
     };
     const id = body.id || `story-${crypto.randomUUID().slice(0, 8)}`;
     const now = new Date().toISOString();
-    db.prepare(
+    await db.execute(
       `INSERT OR REPLACE INTO speaking_stories
        (id, category, title, story_notes_vi, english_keywords_json, linked_cue_cards_json, updated_at)
        VALUES (?, ?, ?, ?, ?, ?, ?)`,
-    ).run(
-      id,
-      body.category,
-      body.title.trim() || "Trải nghiệm cá nhân",
-      body.storyNotesVi,
-      JSON.stringify(body.englishKeywords ?? []),
-      JSON.stringify(body.linkedCueCards ?? []),
-      now,
+      [
+        id,
+        body.category,
+        body.title.trim() || "Trải nghiệm cá nhân",
+        body.storyNotesVi,
+        JSON.stringify(body.englishKeywords ?? []),
+        JSON.stringify(body.linkedCueCards ?? []),
+        now,
+      ],
     );
     return c.json({ id, updatedAt: now });
   });
 
-  app.delete("/stories/:id", (c) => {
-    db.prepare("DELETE FROM speaking_stories WHERE id = ?").run(c.req.param("id"));
+  app.delete("/stories/:id", async (c) => {
+    await db.execute("DELETE FROM speaking_stories WHERE id = ?", [c.req.param("id")]);
     return c.json({ ok: true });
   });
 

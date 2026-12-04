@@ -2,7 +2,7 @@ import { Hono } from "hono";
 import type { DatabaseSync } from "node:sqlite";
 import type { ContentRepository } from "../db/contentRepository.js";
 
-export function createContentRoutes(contentRepo: ContentRepository, db: DatabaseSync) {
+export function createContentRoutes(contentRepo: ContentRepository, ftsDb: DatabaseSync) {
   const app = new Hono();
 
   app.get("/counts", (c) => {
@@ -13,7 +13,7 @@ export function createContentRoutes(contentRepo: ContentRepository, db: Database
     const q = c.req.query("q") ?? "";
     const skill = c.req.query("skill") ?? "all";
     if (!q.trim()) return c.json({ items: [] });
-    const items = contentRepo.searchFts(db, q, skill, 40);
+    const items = contentRepo.searchFts(ftsDb, q, skill, 40);
     return c.json({ items });
   });
 

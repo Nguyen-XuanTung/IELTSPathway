@@ -1,14 +1,17 @@
 # Kiến trúc kỹ thuật (Architecture)
 
-Tài liệu mô tả kiến trúc hệ thống của nền tảng IELTS Pathway 7.5 theo định hướng local-first trên Windows, tách bạch rõ domain logic, dữ liệu giáo trình, giao diện người dùng, lưu trữ bền vững và tầng AI provider.
+Tài liệu mô tả kiến trúc hệ thống của nền tảng IELTS Pathway 7.5 hỗ trợ hai chế độ lưu trữ qua `DbAdapter`: SQLite cục bộ trên máy cá nhân và Turso Cloud (`@libsql/client`) khi triển khai trên Render Free, tách bạch domain logic, dữ liệu giáo trình, xác thực single-user và tầng AI provider.
 
 ## 1. Tổng quan công nghệ
 
-- **Frontend**: React 19 + TypeScript (`strict: true`) + Vite + Tailwind CSS v4 + React Router v7 + Lucide React.
-- **Backend API & Static Host**: Hono (`@hono/node-server`) chạy trên Node 24 (`v24.14.0`).
-- **Database local-first**: SQLite tích hợp sẵn trong Node 24 (`node:sqlite` `DatabaseSync`) bật chế độ `WAL` và chỉ mục tìm kiếm toàn văn `FTS5`. Tệp dữ liệu nằm tại `data/ielts-pathway.db`.
-- **Audio local storage**: Ghi âm Speaking và Pronunciation được lưu hoàn toàn tại trình duyệt qua IndexedDB (`src/lib/audioStore.ts`), không tải lên máy chủ bên ngoài nếu người học chưa cho phép.
-- **Schema Validation**: Zod (`shared/schemas/`) dùng chung cho cả backend, frontend và pipeline kiểm định nội dung.
+- **Frontend**: React 19 + TypeScript (`strict: true`) + Vite + Tailwind CSS v4 + React Router v7 + Lucide React + PWA Web App Manifest.
+- **Backend API & Static Host**: Hono (`@hono/node-server`) chạy trên Node 24 (`v24.14.0`), phục vụ cùng origin để đơn giản hóa cookie bảo mật.
+- **Tầng cơ sở dữ liệu kép (`DbAdapter`)**:
+  - `LocalSqliteAdapter`: Dùng `node:sqlite` bật `WAL` và `PRAGMA foreign_keys = ON` tại `data/ielts-pathway.db`.
+  - `TursoCloudAdapter`: Dùng `@libsql/client` kết nối Turso Free cloud database khi `DB_MODE=turso` hoặc triển khai trên Render, từ chối chạy nếu thiếu cấu hình thay vì âm thầm ghi xuống đĩa tạm.
+- **Chỉ mục tìm kiếm toàn văn FTS5 tách riêng**: Tạo trên RAM (`:memory:`) từ dữ liệu JSON bất biến trong `content/` mỗi lần khởi động để tìm kiếm nhanh mà không ghi dữ liệu thừa lên cloud database.
+- **Audio local storage**: Ghi âm Speaking và Pronunciation được lưu hoàn toàn tại trình duyệt qua IndexedDB (`src/lib/audioStore.ts`), không tự động tải tệp âm thanh lên cloud.
+- **Schema Validation**: Zod (`shared/schemas/`) dùng chung cho backend, frontend và pipeline kiểm định nội dung.
 
 ## 2. Phân tách tầng (Separation of Concerns)
 
@@ -28,11 +31,14 @@ shared/
     text.ts             # Dem tu chuan IELTS va word-level diff cho ban viet lai
 content/            # Du lieu giao trinh JSON theo lo, kiem dinh doc lap truoc khi phat hanh
 server/
+  auth/
+    authService.ts      # Xac thuc single-user scrypt, rate limit, session token va CSRF
   db/
-    sqlite.ts           # Khoi tao schema SQLite, migration, FTS5, backup export/import
+    adapter.ts          # Giao dien DbAdapter, LocalSqliteAdapter, TursoCloudAdapter va ephemeral FTS5
+    sqlite.ts           # Migration theo phien ban (idempotent) va backup export/import an toan
     contentRepository.ts# Nap va cache content bank phia server, tim kiem FTS5, phan trang
     userRepository.ts   # CRUD ho so, lo trinh, nhap bai viet, ket qua doc/noi, FSRS, so loi sai
-    syncAdapter.ts      # Interface SyncAdapter (mac dinh LocalOnly, san sang mo rong Supabase)
+    syncAdapter.ts      # Bao cao trang thai dong bo cloud vs du lieu cuc bo tren thiet bi
   ai/
     provider.ts         # Interface AIProvider va OfflineTutorProvider
     geminiProvider.ts   # Goi Gemini API phia server: rate limit, timeout, retry, cache, ngan sach
@@ -71,4 +77,4 @@ src/
 ## 5. Khả năng sao lưu và mở rộng đồng bộ
 
 - Người dùng có thể xuất toàn bộ dữ liệu học tập ra một tệp JSON có kiểm định schema và khôi phục lại an toàn trong giao dịch SQLite (`BEGIN ... COMMIT`).
-- `SyncAdapter` được tách thành giao diện độc lập để có thể gắn Supabase Auth + Sync trong tương lai khi cung cấp biến môi trường `SUPABASE_URL` và `SUPABASE_ANON_KEY`, không làm ảnh hưởng trải nghiệm local-first.
+- `SYNC & MIGRATION`: Bảng `schema_migrations` và `auth_sessions` được khởi tạo bằng migration idempotent; dữ liệu người dùng có thể xuất JSON và khôi phục nguyên vẹn từ bản local lên bản cloud qua giao dịch cơ sở dữ liệu.

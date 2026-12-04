@@ -1,31 +1,36 @@
 import { Hono } from "hono";
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import type { ContentRepository } from "../db/contentRepository.js";
 import { UserRepository } from "../db/userRepository.js";
 import {
   computeBacklogThrottle,
+  createEmptyDimensionProgress,
   isWordTrulyMastered,
   type FsrsRating,
   type VocabMemoryDimension,
 } from "../../shared/domain/fsrs.js";
 
-export function createVocabularyRoutes(contentRepo: ContentRepository, db: DatabaseSync) {
+export function createVocabularyRoutes(contentRepo: ContentRepository, db: DbAdapter) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
-  app.get("/due", (c) => {
+  app.get("/due", async (c) => {
     const mode = c.req.query("mode") as "passive" | "active" | undefined;
-    const dueCards = userRepo.listDueFsrsCards(40);
+    const [dueCards, profile, fsrsStats, dueErrors, dueSmartCount, dimMap] = await Promise.all([
+      userRepo.listDueFsrsCards(40),
+      userRepo.getProfile(),
+      userRepo.getFsrsStats(),
+      userRepo.listErrors({ resolved: false, dueOnly: true }),
+      userRepo.getDueSmartReviewCount(),
+      userRepo.getAllVocabDimensionsMap(),
+    ]);
+
     const vocabList = contentRepo.getBank().vocabulary;
     const vocabMap = new Map(vocabList.map((v) => [v.id, v]));
-    const profile = userRepo.getProfile();
-    const fsrsStats = userRepo.getFsrsStats();
-    const dueErrorsCount = userRepo.listErrors({ resolved: false, dueOnly: true }).length;
-    const dueSmartCount = userRepo.getDueSmartReviewCount();
 
     const throttle = computeBacklogThrottle({
       dueVocabCount: fsrsStats.due,
-      dueErrorCount: dueErrorsCount,
+      dueErrorCount: dueErrors.length,
       dueSmartReviewCount: dueSmartCount,
       dailyMinutes: profile.dailyMinutes,
     });
@@ -35,37 +40,40 @@ export function createVocabularyRoutes(contentRepo: ContentRepository, db: Datab
       .map((card) => ({
         card,
         vocab: vocabMap.get(card.vocabId) ?? null,
-        dimensions: userRepo.getVocabDimensions(card.vocabId),
+        dimensions: dimMap.get(card.vocabId) ?? createEmptyDimensionProgress(card.vocabId),
       }))
       .filter((x) => x.vocab !== null);
 
-    // Apply adaptive backlog throttling before appending fresh unseen words
     if (throttle.maxNewVocab > 0 && enriched.length < 15) {
-      const studiedIds = new Set(
-        (
-          db.prepare("SELECT DISTINCT vocab_id FROM fsrs_cards").all() as { vocab_id: string }[]
-        ).map((r) => r.vocab_id),
+      const studiedRows = await db.queryAll<{ vocab_id: string }>(
+        "SELECT DISTINCT vocab_id FROM fsrs_cards",
       );
+      const studiedIds = new Set(studiedRows.map((r) => r.vocab_id));
       let addedNew = 0;
       for (const v of vocabList) {
         if (enriched.length >= 15 || addedNew >= throttle.maxNewVocab) break;
         if (!studiedIds.has(v.id)) {
-          const card = userRepo.getOrCreateFsrsCard(v.id, mode ?? "passive");
+          const card = await userRepo.getOrCreateFsrsCard(v.id, mode ?? "passive");
           enriched.push({
             card,
             vocab: v,
-            dimensions: userRepo.getVocabDimensions(v.id),
+            dimensions: dimMap.get(v.id) ?? createEmptyDimensionProgress(v.id),
           });
           addedNew++;
         }
       }
     }
 
+    const [statsAfter, dimensionSummary] = await Promise.all([
+      userRepo.getFsrsStats(),
+      userRepo.getVocabDimensionSummary(),
+    ]);
+
     return c.json({
       items: enriched,
-      stats: userRepo.getFsrsStats(),
+      stats: statsAfter,
       throttle,
-      dimensionSummary: userRepo.getVocabDimensionSummary(),
+      dimensionSummary,
     });
   });
 
@@ -78,15 +86,15 @@ export function createVocabularyRoutes(contentRepo: ContentRepository, db: Datab
       productionText?: string;
     };
 
-    const updated = userRepo.reviewFsrsCard(body.vocabId, body.mode, body.rating);
+    const updated = await userRepo.reviewFsrsCard(body.vocabId, body.mode, body.rating);
     const chosenDim: VocabMemoryDimension =
       body.dimension ?? (body.mode === "passive" ? "recognition" : "active_recall");
 
-    let dims = userRepo.getVocabDimensions(body.vocabId);
+    let dims = await userRepo.getVocabDimensions(body.vocabId);
     if (body.rating >= 3) {
-      dims = userRepo.recordVocabDimensionHit(body.vocabId, chosenDim);
+      dims = await userRepo.recordVocabDimensionHit(body.vocabId, chosenDim);
       if (body.productionText && body.productionText.trim().split(/\s+/).length >= 5) {
-        dims = userRepo.recordVocabDimensionHit(body.vocabId, "sentence_production");
+        dims = await userRepo.recordVocabDimensionHit(body.vocabId, "sentence_production");
       }
     }
 
@@ -95,7 +103,7 @@ export function createVocabularyRoutes(contentRepo: ContentRepository, db: Datab
         | { word: string; viMeaning: string; collocations: string[]; commonErrorVi: string }
         | null;
       if (entry) {
-        userRepo.addOrIncrementError({
+        await userRepo.addOrIncrementError({
           originalText: entry.word,
           category: "collocation_error",
           correction: entry.collocations[0] ?? entry.word,
@@ -109,7 +117,7 @@ export function createVocabularyRoutes(contentRepo: ContentRepository, db: Datab
 
     return c.json({
       card: updated,
-      stats: userRepo.getFsrsStats(),
+      stats: await userRepo.getFsrsStats(),
       dimensions: dims,
       trulyMastered: isWordTrulyMastered(updated, dims),
     });

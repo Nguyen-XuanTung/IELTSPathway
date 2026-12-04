@@ -20,11 +20,15 @@
     "validate:content": "tsx --no-warnings=ExperimentalWarning scripts/validate-content.ts",
     "build:visuals": "tsx --no-warnings=ExperimentalWarning scripts/build-visual-manifest.ts",
     "coverage:content": "tsx --no-warnings=ExperimentalWarning scripts/generate-reports.ts",
+    "db:migrate": "tsx --no-warnings=ExperimentalWarning scripts/migrate-db.ts",
     "db:seed": "tsx --no-warnings=ExperimentalWarning scripts/seed-content-index.ts",
+    "auth:hash-password": "tsx scripts/hash-password.ts",
+    "verify:prod": "tsx scripts/verify-production.ts",
     "screenshots": "tsx --no-warnings=ExperimentalWarning scripts/capture-screenshots.ts"
   },
   "dependencies": {
     "@hono/node-server": "^1.13.7",
+    "@libsql/client": "^0.18.0",
     "hono": "^4.6.15",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",

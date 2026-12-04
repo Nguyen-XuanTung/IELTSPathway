@@ -49,6 +49,7 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
   const [ultraOpen, setUltraOpen] = useState(false);
   const [timerRunning, setTimerRunning] = useState(false);
   const [task1GuideMode, setTask1GuideMode] = useState<string>("read_chart");
+  const [mobilePane, setMobilePane] = useState<"prompt" | "editor">("prompt");
 
   const wordCount = countIeltsWords(text);
 
@@ -199,14 +200,44 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
         </div>
       </div>
 
+      {/* Mobile pane toggle between prompt/chart and editor */}
+      <div className="lg:hidden sticky top-14 z-20 bg-[var(--bg-canvas)]/95 backdrop-blur py-1.5 border-b border-[var(--border-subtle)] grid grid-cols-2 gap-2">
+        <button
+          type="button"
+          onClick={() => setMobilePane("prompt")}
+          className={`min-h-[40px] px-3 py-1.5 text-sm font-medium rounded-md border cursor-pointer ${
+            mobilePane === "prompt"
+              ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
+              : "bg-[var(--bg-surface)] border-[var(--border-strong)] text-[var(--ink-secondary)]"
+          }`}
+        >
+          {isTask1 ? "Đề và biểu đồ" : "Đề và dàn ý"}
+        </button>
+        <button
+          type="button"
+          onClick={() => setMobilePane("editor")}
+          className={`min-h-[40px] px-3 py-1.5 text-sm font-medium rounded-md border cursor-pointer ${
+            mobilePane === "editor"
+              ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
+              : "bg-[var(--bg-surface)] border-[var(--border-strong)] text-[var(--ink-secondary)]"
+          }`}
+        >
+          Bài viết ({wordCount} từ)
+        </button>
+      </div>
+
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Left pane: Prompt, visual chart, outline & study hints */}
-        <div className="lg:col-span-5 space-y-4">
+        <div
+          className={`${
+            mobilePane === "prompt" ? "block" : "hidden lg:block"
+          } lg:col-span-5 space-y-4`}
+        >
           <Card>
             <div className="text-xs font-semibold text-[var(--ink-muted)] mb-1">Đề bài chính thức</div>
             <p className="font-editorial text-base leading-relaxed">{item.promptEn}</p>
             {item.skill === "writing_task_1" && (
-              <div className="mt-4">
+              <div className="mt-4 overflow-x-auto">
                 <Task1Visual spec={item.visualSpec} allowPngExport={mode === "study"} interactive={mode === "study"} />
               </div>
             )}
@@ -339,7 +370,11 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
         </div>
 
         {/* Right pane: Essay editor, word count, actions, review & rewrite diff */}
-        <div className="lg:col-span-7 space-y-4">
+        <div
+          className={`${
+            mobilePane === "editor" ? "block" : "hidden lg:block"
+          } lg:col-span-7 space-y-4`}
+        >
           <Card className="space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
               <div className="flex items-center gap-3">

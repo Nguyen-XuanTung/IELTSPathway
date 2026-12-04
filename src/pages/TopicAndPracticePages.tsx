@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { FileDown, Printer } from "lucide-react";
-import { apiGet, apiPost } from "../lib/api";
+import { apiFetchRaw, apiGet, apiPost } from "../lib/api";
 import type { MicroExercise, TopicChapter } from "@shared/schemas/content";
 import type { TopicVisualSpec } from "@shared/schemas/visuals";
 import { AlertBanner, BookmarkButton, Button, Card, DifficultyTag, Tabs } from "../components/ui/Primitives";
@@ -208,7 +208,7 @@ export function PracticeBankPage() {
     setPdfError("");
     setPdfBusy(true);
     try {
-      const res = await fetch("/api/workbook/preview", {
+      const res = await apiFetchRaw("/api/workbook/preview", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ skills: pdfSkills, difficulty: pdfDifficulty, count: pdfCount }),
@@ -226,14 +226,21 @@ export function PracticeBankPage() {
     setPdfError("");
     setPdfBusy(true);
     try {
-      const res = await fetch("/api/workbook/pdf", {
+      const res = await apiFetchRaw("/api/workbook/pdf", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ skills: pdfSkills, difficulty: pdfDifficulty, count: pdfCount }),
       });
       if (!res.ok) {
-        const msg = await res.text();
-        throw new Error(msg || `HTTP ${res.status}`);
+        const text = await res.text();
+        let errMsg = text || `HTTP ${res.status}`;
+        try {
+          const parsed = JSON.parse(text) as { error?: string };
+          if (parsed.error) errMsg = parsed.error;
+        } catch {
+          // keep raw text
+        }
+        throw new Error(errMsg);
       }
       const blob = await res.blob();
       const url = URL.createObjectURL(blob);

@@ -1,4 +1,4 @@
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import type { SpeakingReviewPayload, WritingReviewPayload } from "../../shared/schemas/ai.js";
 import { analyzeWritingOffline } from "../../shared/domain/writingAnalyzer.js";
 import { countIeltsWords } from "../../shared/utils/text.js";
@@ -11,14 +11,14 @@ export class TutorService {
   private offline = new OfflineTutorProvider();
 
   constructor(
-    db: DatabaseSync,
+    db: DbAdapter,
     private geminiProvider?: GeminiApiProvider,
   ) {
     this.geminiProvider = geminiProvider ?? new GeminiApiProvider({ db });
   }
 
-  private getProvider(preferLive: boolean): AIProvider {
-    if (preferLive && this.geminiProvider?.isConfigured()) {
+  private async getProvider(preferLive: boolean): Promise<AIProvider> {
+    if (preferLive && this.geminiProvider && (await this.geminiProvider.isConfigured())) {
       return this.geminiProvider;
     }
     return this.offline;
@@ -26,11 +26,10 @@ export class TutorService {
 
   async ask(ctx: TutorContextPayload, preferLive = true): Promise<AiCompletionResult> {
     const { systemPrompt, userPrompt } = buildTutorPrompts(ctx);
-    const provider = this.getProvider(preferLive);
+    const provider = await this.getProvider(preferLive);
     try {
       return await provider.complete(systemPrompt, userPrompt, ctx.mode);
     } catch {
-      // Fall back gracefully to offline tutor if Gemini API fails or budget is exceeded
       return this.offline.complete(systemPrompt, userPrompt, ctx.mode);
     }
   }
@@ -48,7 +47,7 @@ export class TutorService {
       essayText: input.essayText,
     });
 
-    if (input.preferLive && this.geminiProvider?.isConfigured()) {
+    if (input.preferLive && this.geminiProvider && (await this.geminiProvider.isConfigured())) {
       const { systemPrompt, userPrompt } = buildTutorPrompts({
         mode: "grade",
         skill: input.taskType,

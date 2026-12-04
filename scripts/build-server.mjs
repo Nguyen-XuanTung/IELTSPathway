@@ -9,10 +9,10 @@ await build({
   outfile: "dist/server/index.js",
   bundle: true,
   platform: "node",
-  target: "node22",
+  target: "node24",
   format: "esm",
   sourcemap: false,
-  external: ["node:sqlite", "node:*", "@playwright/test", "playwright", "playwright-core"],
+  external: ["node:sqlite", "node:*", "@libsql/client", "@playwright/test", "playwright", "playwright-core"],
   banner: {
     js: 'import { createRequire as __esbuildCreateRequire } from "node:module"; const require = __esbuildCreateRequire(import.meta.url);',
   },

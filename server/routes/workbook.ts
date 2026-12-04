@@ -1,5 +1,5 @@
 import { Hono } from "hono";
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import type { ContentRepository } from "../db/contentRepository.js";
 import type { Task1VisualSpec } from "../../shared/schemas/content.js";
 
@@ -105,11 +105,11 @@ export interface WorkbookRequest {
   count?: number;
 }
 
-export function buildWorkbookHtml(
+export async function buildWorkbookHtml(
   contentRepo: ContentRepository,
-  db: DatabaseSync,
+  db: DbAdapter,
   req: WorkbookRequest,
-): string {
+): Promise<string> {
   const bank = contentRepo.getBank();
   const skills = req.skills.length > 0 ? req.skills : ["grammar", "vocabulary", "writing_task_1"];
   const limit = Math.min(24, Math.max(3, req.count ?? 8));
@@ -230,9 +230,12 @@ export function buildWorkbookHtml(
         itemIdx++;
       }
     } else if (sk === "personal_errors") {
-      const errs = db
-        .prepare("SELECT * FROM error_notebook WHERE resolved = 0 ORDER BY recurrence_count DESC LIMIT 6")
-        .all() as { original_text: string; correction: string; explanation_vi: string; category: string }[];
+      const errs = await db.queryAll<{
+        original_text: string;
+        correction: string;
+        explanation_vi: string;
+        category: string;
+      }>("SELECT * FROM error_notebook WHERE resolved = 0 ORDER BY recurrence_count DESC LIMIT 6");
       for (const err of errs) {
         frontSections.push(`
           <div class="q-block">
@@ -287,18 +290,18 @@ export function buildWorkbookHtml(
 </html>`;
 }
 
-export function createWorkbookRoutes(contentRepo: ContentRepository, db: DatabaseSync) {
+export function createWorkbookRoutes(contentRepo: ContentRepository, db: DbAdapter) {
   const app = new Hono();
 
   app.post("/preview", async (c) => {
     const body = (await c.req.json()) as WorkbookRequest;
-    const html = buildWorkbookHtml(contentRepo, db, body);
+    const html = await buildWorkbookHtml(contentRepo, db, body);
     return c.html(html);
   });
 
   app.post("/pdf", async (c) => {
     const body = (await c.req.json()) as WorkbookRequest;
-    const html = buildWorkbookHtml(contentRepo, db, body);
+    const html = await buildWorkbookHtml(contentRepo, db, body);
 
     try {
       const { chromium } = await import("@playwright/test");
@@ -321,15 +324,13 @@ export function createWorkbookRoutes(contentRepo: ContentRepository, db: Databas
       } finally {
         await browser.close();
       }
-    } catch (err) {
+    } catch {
       return c.json(
         {
           error:
-            err instanceof Error
-              ? `Không thể xuất PDF trên máy chủ: ${err.message}`
-              : "Không thể tạo PDF.",
+            "Máy chủ hiện chưa cài trình duyệt Chromium để xuất PDF trực tiếp. Hãy dùng nút Xem trước bản in rồi chọn In hoặc Lưu thành PDF trên trình duyệt.",
         },
-        500,
+        503,
       );
     }
   });

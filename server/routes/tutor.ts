@@ -1,5 +1,5 @@
 import { Hono } from "hono";
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import type { ContentRepository } from "../db/contentRepository.js";
 import { UserRepository } from "../db/userRepository.js";
 import { TutorService } from "../ai/tutorService.js";
@@ -8,7 +8,7 @@ import type { ReadingPassage, WritingTask1Item } from "../../shared/schemas/cont
 
 export function createTutorRoutes(
   contentRepo: ContentRepository,
-  db: DatabaseSync,
+  db: DbAdapter,
   tutorService: TutorService,
 ) {
   const app = new Hono();
@@ -49,14 +49,17 @@ export function createTutorRoutes(
       }
     }
 
-    const latestDiag = userRepo.getLatestDiagnostic();
+    const [latestDiag, activeErrors] = await Promise.all([
+      userRepo.getLatestDiagnostic(),
+      userRepo.listErrors({ resolved: false }),
+    ]);
+
     const weakSubskills = latestDiag
       ? Object.entries(latestDiag.subskillRatings)
           .filter(([, r]) => r === "yeu" || r === "trung_binh")
           .map(([k]) => k)
       : [];
-    const recentErrors = userRepo
-      .listErrors({ resolved: false })
+    const recentErrors = activeErrors
       .slice(0, 5)
       .map((e) => `${e.category}: ${e.originalText} -> ${e.correction}`);
 

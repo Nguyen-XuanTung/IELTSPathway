@@ -26,7 +26,7 @@ export interface AiCompletionResult {
 
 export interface AIProvider {
   readonly name: "offline" | "gemini_api";
-  isConfigured(): boolean;
+  isConfigured(): boolean | Promise<boolean>;
   complete(systemPrompt: string, userPrompt: string, mode: TutorMode): Promise<AiCompletionResult>;
 }
 

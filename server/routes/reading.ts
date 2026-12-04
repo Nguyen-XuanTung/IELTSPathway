@@ -1,17 +1,17 @@
 import crypto from "node:crypto";
 import { Hono } from "hono";
-import type { DatabaseSync } from "node:sqlite";
+import type { DbAdapter } from "../db/adapter.js";
 import type { ContentRepository } from "../db/contentRepository.js";
 import { UserRepository } from "../db/userRepository.js";
 import { convertAcademicReadingRawToBand } from "../../shared/domain/ieltsScoring.js";
 import { countIeltsWords, normalizeAnswer } from "../../shared/utils/text.js";
 import type { ReadingFullTest, ReadingPassage } from "../../shared/schemas/content.js";
 
-export function createReadingRoutes(contentRepo: ContentRepository, db: DatabaseSync) {
+export function createReadingRoutes(contentRepo: ContentRepository, db: DbAdapter) {
   const app = new Hono();
   const userRepo = new UserRepository(db);
 
-  app.get("/unseen", (c) => {
+  app.get("/unseen", async (c) => {
     const pack = contentRepo.getUnseenReadiness();
     if (!pack) {
       return c.json({ error: "Chưa có bộ đánh giá Reading độc lập." }, 404);
@@ -28,11 +28,14 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: Database
         wordLimit: q.wordLimit,
       })),
     }));
-    const latestAttempt = db
-      .prepare(
-        "SELECT id, raw_score, total_questions, updated_at FROM reading_attempts WHERE kind = 'unseen_readiness' AND submitted = 1 ORDER BY updated_at DESC LIMIT 1",
-      )
-      .get() as { id: string; raw_score: number | null; total_questions: number; updated_at: string } | undefined;
+    const latestAttempt = await db.queryOne<{
+      id: string;
+      raw_score: number | null;
+      total_questions: number;
+      updated_at: string;
+    }>(
+      "SELECT id, raw_score, total_questions, updated_at FROM reading_attempts WHERE kind = 'unseen_readiness' AND submitted = 1 ORDER BY updated_at DESC LIMIT 1",
+    );
 
     return c.json({
       kind: "unseen_readiness",
@@ -97,7 +100,7 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: Database
               : q.type === "tfng" || q.type === "ynng"
                 ? "tfng_confusion"
                 : "missed_paraphrase";
-          userRepo.addOrIncrementError({
+          await userRepo.addOrIncrementError({
             originalText: `Câu ${q.number} (${p.id}): "${rawUser}"`,
             category: cat,
             correction: q.acceptedAnswers[0] ?? "",
@@ -125,24 +128,25 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: Database
     const band = convertAcademicReadingRawToBand(rawScore);
     const id = `unseen-ra-${crypto.randomUUID().slice(0, 8)}`;
     const now = new Date().toISOString();
-    db.prepare(
+    await db.execute(
       `INSERT INTO reading_attempts
        (id, passage_or_test_id, kind, mode, answers_json, flagged_json, highlights_json, notes_json,
         raw_score, total_questions, elapsed_seconds, submitted, created_at, updated_at)
        VALUES (?, ?, 'unseen_readiness', ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?)`,
-    ).run(
-      id,
-      pack.readingTest.id,
-      body.mode ?? "exam",
-      JSON.stringify(body.answers ?? {}),
-      JSON.stringify(body.flagged ?? []),
-      JSON.stringify(body.highlights ?? []),
-      JSON.stringify(body.notes ?? {}),
-      rawScore,
-      totalQuestions,
-      body.elapsedSeconds ?? 0,
-      now,
-      now,
+      [
+        id,
+        pack.readingTest.id,
+        body.mode ?? "exam",
+        JSON.stringify(body.answers ?? {}),
+        JSON.stringify(body.flagged ?? []),
+        JSON.stringify(body.highlights ?? []),
+        JSON.stringify(body.notes ?? {}),
+        rawScore,
+        totalQuestions,
+        body.elapsedSeconds ?? 0,
+        now,
+        now,
+      ],
     );
 
     return c.json({
@@ -156,13 +160,12 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: Database
     });
   });
 
-  app.get("/attempt/:targetId", (c) => {
+  app.get("/attempt/:targetId", async (c) => {
     const targetId = c.req.param("targetId");
-    const row = db
-      .prepare(
-        "SELECT * FROM reading_attempts WHERE passage_or_test_id = ? ORDER BY updated_at DESC LIMIT 1",
-      )
-      .get(targetId);
+    const row = await db.queryOne(
+      "SELECT * FROM reading_attempts WHERE passage_or_test_id = ? ORDER BY updated_at DESC LIMIT 1",
+      [targetId],
+    );
     return c.json({ attempt: row ?? null });
   });
 
@@ -180,34 +183,34 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: Database
       elapsedSeconds: number;
     };
 
-    const existing = db
-      .prepare(
-        "SELECT id FROM reading_attempts WHERE passage_or_test_id = ? AND submitted = 0 ORDER BY updated_at DESC LIMIT 1",
-      )
-      .get(body.targetId) as { id: string } | undefined;
+    const existing = await db.queryOne<{ id: string }>(
+      "SELECT id FROM reading_attempts WHERE passage_or_test_id = ? AND submitted = 0 ORDER BY updated_at DESC LIMIT 1",
+      [body.targetId],
+    );
 
     const id = body.id ?? existing?.id ?? `ra-${crypto.randomUUID().slice(0, 8)}`;
     const now = new Date().toISOString();
 
-    db.prepare(
+    await db.execute(
       `INSERT OR REPLACE INTO reading_attempts
        (id, passage_or_test_id, kind, mode, answers_json, flagged_json, highlights_json, notes_json,
         raw_score, total_questions, elapsed_seconds, submitted, created_at, updated_at)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, 0, COALESCE((SELECT created_at FROM reading_attempts WHERE id = ?), ?), ?)`,
-    ).run(
-      id,
-      body.targetId,
-      body.kind,
-      body.mode,
-      JSON.stringify(body.answers ?? {}),
-      JSON.stringify(body.flagged ?? []),
-      JSON.stringify(body.highlights ?? []),
-      JSON.stringify(body.notes ?? {}),
-      body.totalQuestions,
-      body.elapsedSeconds ?? 0,
-      id,
-      now,
-      now,
+      [
+        id,
+        body.targetId,
+        body.kind,
+        body.mode,
+        JSON.stringify(body.answers ?? {}),
+        JSON.stringify(body.flagged ?? []),
+        JSON.stringify(body.highlights ?? []),
+        JSON.stringify(body.notes ?? {}),
+        body.totalQuestions,
+        body.elapsedSeconds ?? 0,
+        id,
+        now,
+        now,
+      ],
     );
 
     return c.json({ id, updatedAt: now });
@@ -272,7 +275,7 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: Database
               : q.type === "tfng" || q.type === "ynng"
                 ? "tfng_confusion"
                 : "missed_paraphrase";
-          userRepo.addOrIncrementError({
+          await userRepo.addOrIncrementError({
             originalText: `Câu ${q.number} (${p.id}): "${rawUser}"`,
             category: cat,
             correction: q.acceptedAnswers[0] ?? "",
@@ -305,26 +308,27 @@ export function createReadingRoutes(contentRepo: ContentRepository, db: Database
 
     const id = body.id ?? `ra-${crypto.randomUUID().slice(0, 8)}`;
     const now = new Date().toISOString();
-    db.prepare(
+    await db.execute(
       `INSERT OR REPLACE INTO reading_attempts
        (id, passage_or_test_id, kind, mode, answers_json, flagged_json, highlights_json, notes_json,
         raw_score, total_questions, elapsed_seconds, submitted, created_at, updated_at)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, COALESCE((SELECT created_at FROM reading_attempts WHERE id = ?), ?), ?)`,
-    ).run(
-      id,
-      body.targetId,
-      body.kind,
-      body.mode,
-      JSON.stringify(body.answers ?? {}),
-      JSON.stringify(body.flagged ?? []),
-      JSON.stringify(body.highlights ?? []),
-      JSON.stringify(body.notes ?? {}),
-      rawScore,
-      totalQuestions,
-      body.elapsedSeconds ?? 0,
-      id,
-      now,
-      now,
+      [
+        id,
+        body.targetId,
+        body.kind,
+        body.mode,
+        JSON.stringify(body.answers ?? {}),
+        JSON.stringify(body.flagged ?? []),
+        JSON.stringify(body.highlights ?? []),
+        JSON.stringify(body.notes ?? {}),
+        rawScore,
+        totalQuestions,
+        body.elapsedSeconds ?? 0,
+        id,
+        now,
+        now,
+      ],
     );
 
     return c.json({

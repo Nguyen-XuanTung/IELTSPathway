@@ -1,8 +1,8 @@
-import { openAppDatabase } from "../server/db/sqlite.js";
+import { createEphemeralContentFtsDb } from "../server/db/adapter.js";
 import { ContentRepository } from "../server/db/contentRepository.js";
 
-const db = openAppDatabase();
+const ftsDb = createEphemeralContentFtsDb();
 const repo = new ContentRepository();
-const indexed = repo.rebuildFtsIndex(db);
-console.log(`Seeded FTS5 content index with ${indexed} entries.`);
-db.close();
+const indexed = repo.rebuildFtsIndex(ftsDb);
+console.log(`Built ephemeral FTS5 content index with ${indexed} entries.`);
+ftsDb.close();

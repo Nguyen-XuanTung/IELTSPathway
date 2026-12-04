@@ -7,8 +7,41 @@ export class ApiError extends Error {
   }
 }
 
-export async function apiRequest<T>(url: string, init?: RequestInit): Promise<T> {
+let currentCsrfToken: string | null = null;
+let unauthorizedHandler: (() => void) | null = null;
+
+export function setCsrfToken(token: string | null): void {
+  currentCsrfToken = token;
+}
+
+export function setUnauthorizedHandler(handler: (() => void) | null): void {
+  unauthorizedHandler = handler;
+}
+
+export async function apiFetchRaw(url: string, init?: RequestInit): Promise<Response> {
+  const headers = new Headers(init?.headers ?? {});
+  if (!headers.has("Content-Type") && init?.body !== undefined) {
+    headers.set("Content-Type", "application/json");
+  }
+  const method = (init?.method ?? "GET").toUpperCase();
+  if (currentCsrfToken && method !== "GET" && method !== "HEAD") {
+    headers.set("X-CSRF-Token", currentCsrfToken);
+  }
+
   const res = await fetch(url, {
+    ...init,
+    credentials: "same-origin",
+    headers,
+  });
+
+  if (res.status === 401 && url !== "/api/auth/login" && url !== "/api/auth/status") {
+    unauthorizedHandler?.();
+  }
+  return res;
+}
+
+export async function apiRequest<T>(url: string, init?: RequestInit): Promise<T> {
+  const res = await apiFetchRaw(url, {
     ...init,
     headers: {
       "Content-Type": "application/json",

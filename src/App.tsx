@@ -1,7 +1,8 @@
 import { lazy, Suspense } from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
-import { AppProvider } from "./context/AppContext";
+import { AppProvider, useAppContext } from "./context/AppContext";
 import { AppShell } from "./components/layout/AppShell";
+import { LoginView } from "./components/auth/LoginView";
 import { DashboardPage } from "./pages/DashboardPage";
 import { StudyPlanPage } from "./pages/StudyPlanPage";
 import { DiagnosticPage } from "./pages/DiagnosticPage";
@@ -93,11 +94,29 @@ const SettingsPage = lazy(() =>
   import("./pages/UtilityPages").then((m) => ({ default: m.SettingsPage })),
 );
 
+function AuthGate({ children }: { children: React.ReactNode }) {
+  const { authStatus } = useAppContext();
+
+  if (authStatus.loading) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-[var(--bg-canvas)] text-sm text-[var(--ink-secondary)]">
+        Đang kiểm tra phiên đăng nhập...
+      </div>
+    );
+  }
+
+  if (authStatus.authRequired && !authStatus.authenticated) {
+    return <LoginView configured={authStatus.configured} />;
+  }
+
+  return <AppShell>{children}</AppShell>;
+}
+
 export function App() {
   return (
     <BrowserRouter>
       <AppProvider>
-        <AppShell>
+        <AuthGate>
           <Suspense fallback={<div className="p-6 text-sm text-[var(--ink-secondary)]">Đang tải trang học...</div>}>
             <Routes>
               <Route path="/" element={<DashboardPage />} />
@@ -135,7 +154,7 @@ export function App() {
               <Route path="/settings" element={<SettingsPage />} />
             </Routes>
           </Suspense>
-        </AppShell>
+        </AuthGate>
       </AppProvider>
     </BrowserRouter>
   );

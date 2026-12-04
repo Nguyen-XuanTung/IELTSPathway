@@ -56,7 +56,14 @@ export function SpeakingRecorder({
     setMicError("");
     setSttNotice("");
 
-    if (!navigator.mediaDevices?.getUserMedia) {
+    if (!window.isSecureContext && window.location.hostname !== "localhost" && window.location.hostname !== "127.0.0.1") {
+      setMicError(
+        "Trình duyệt chỉ cho phép thu âm qua HTTPS. Bạn vẫn có thể gõ hoặc dán transcript câu trả lời bên dưới để luyện và lưu tiến độ.",
+      );
+      return;
+    }
+
+    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
       setMicError(
         "Trình duyệt hiện tại không hỗ trợ thu âm trực tiếp. Bạn vẫn có thể gõ hoặc dán transcript câu trả lời bên dưới để luyện và lưu tiến độ.",
       );
@@ -65,14 +72,23 @@ export function SpeakingRecorder({
 
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const recorder = new MediaRecorder(stream);
+      const preferredTypes = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"];
+      const supportedType =
+        typeof MediaRecorder.isTypeSupported === "function"
+          ? preferredTypes.find((t) => MediaRecorder.isTypeSupported(t))
+          : undefined;
+      const recorder = supportedType
+        ? new MediaRecorder(stream, { mimeType: supportedType })
+        : new MediaRecorder(stream);
       chunksRef.current = [];
       recorder.ondataavailable = (e) => {
         if (e.data.size > 0) chunksRef.current.push(e.data);
       };
       recorder.onstop = async () => {
         stream.getTracks().forEach((t) => t.stop());
-        const blob = new Blob(chunksRef.current, { type: "audio/webm" });
+        const blob = new Blob(chunksRef.current, {
+          type: recorder.mimeType || supportedType || "audio/webm",
+        });
         const key = `rec-${promptId}-${Date.now()}`;
         try {
           await saveAudioBlob(key, blob);
@@ -225,6 +241,9 @@ export function SpeakingRecorder({
 
       {micError && <AlertBanner tone="warn">{micError}</AlertBanner>}
       {sttNotice && <AlertBanner tone="info">{sttNotice}</AlertBanner>}
+      <p className="text-xs text-[var(--ink-muted)]">
+        Bản thu âm micro lưu trong IndexedDB trên thiết bị này để phát lại; transcript và nhận xét được đồng bộ lên tài khoản của bạn.
+      </p>
 
       <div className="space-y-1">
         <label htmlFor={`transcript-${promptId}`} className="text-xs font-semibold text-[var(--ink-secondary)] block">

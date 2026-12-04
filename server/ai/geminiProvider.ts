@@ -1,17 +1,23 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
-import type { DatabaseSync } from "node:sqlite";
 import type { TutorMode } from "../../shared/schemas/ai.js";
+import type { DbAdapter } from "../db/adapter.js";
 import type { AIProvider, AiCompletionResult } from "./provider.js";
 
 const SECRETS_PATH = path.resolve("data/.secrets.json");
 
-export function readServerGeminiApiKey(): string | null {
-  if (process.env.GEMINI_API_KEY?.trim()) {
-    return process.env.GEMINI_API_KEY.trim();
+export function isCloudRuntime(env: Record<string, string | undefined> = process.env): boolean {
+  return env.NODE_ENV === "production" || env.RENDER === "true" || env.DB_MODE === "turso";
+}
+
+export function readServerGeminiApiKey(
+  env: Record<string, string | undefined> = process.env,
+): string | null {
+  if (env.GEMINI_API_KEY?.trim()) {
+    return env.GEMINI_API_KEY.trim();
   }
-  if (fs.existsSync(SECRETS_PATH)) {
+  if (!isCloudRuntime(env) && fs.existsSync(SECRETS_PATH)) {
     try {
       const parsed = JSON.parse(fs.readFileSync(SECRETS_PATH, "utf-8")) as {
         geminiApiKey?: string;
@@ -24,7 +30,15 @@ export function readServerGeminiApiKey(): string | null {
   return null;
 }
 
-export function writeServerGeminiApiKey(apiKey: string | null): void {
+export function writeServerGeminiApiKey(
+  apiKey: string | null,
+  env: Record<string, string | undefined> = process.env,
+): void {
+  if (isCloudRuntime(env)) {
+    throw new Error(
+      "Trên môi trường cloud, hãy cấu hình GEMINI_API_KEY bằng biến môi trường bí mật trên Render.",
+    );
+  }
   fs.mkdirSync(path.dirname(SECRETS_PATH), { recursive: true });
   if (!apiKey || !apiKey.trim()) {
     if (fs.existsSync(SECRETS_PATH)) {
@@ -40,7 +54,7 @@ export function writeServerGeminiApiKey(apiKey: string | null): void {
 }
 
 export interface GeminiProviderOptions {
-  db: DatabaseSync;
+  db: DbAdapter;
   model?: string;
   timeoutMs?: number;
   maxRetries?: number;
@@ -65,28 +79,28 @@ export class GeminiApiProvider implements AIProvider {
     this.fetchImpl = opts.fetchImpl ?? fetch;
   }
 
-  isConfigured(): boolean {
+  async isConfigured(): Promise<boolean> {
     const key = readServerGeminiApiKey();
-    const profile = this.opts.db
-      .prepare("SELECT ai_live_enabled FROM learner_profile WHERE id = 'default'")
-      .get() as { ai_live_enabled: number } | undefined;
-    return Boolean(key && profile?.ai_live_enabled === 1);
+    if (!key) return false;
+    const profile = await this.opts.db.queryOne<{ ai_live_enabled: number }>(
+      "SELECT ai_live_enabled FROM learner_profile WHERE id = 'default'",
+    );
+    return Number(profile?.ai_live_enabled ?? 0) === 1;
   }
 
-  getMonthlySpendUsd(): number {
+  async getMonthlySpendUsd(): Promise<number> {
     const monthPrefix = new Date().toISOString().slice(0, 7);
-    const row = this.opts.db
-      .prepare(
-        "SELECT COALESCE(SUM(estimated_cost_usd), 0) AS total FROM ai_usage_log WHERE created_at LIKE ?",
-      )
-      .get(`${monthPrefix}%`) as { total: number };
-    return Number(row.total ?? 0);
+    const row = await this.opts.db.queryOne<{ total: number }>(
+      "SELECT COALESCE(SUM(estimated_cost_usd), 0) AS total FROM ai_usage_log WHERE created_at LIKE ?",
+      [`${monthPrefix}%`],
+    );
+    return Number(row?.total ?? 0);
   }
 
-  getMonthlyBudgetUsd(): number {
-    const row = this.opts.db
-      .prepare("SELECT ai_budget_monthly_usd FROM learner_profile WHERE id = 'default'")
-      .get() as { ai_budget_monthly_usd: number } | undefined;
+  async getMonthlyBudgetUsd(): Promise<number> {
+    const row = await this.opts.db.queryOne<{ ai_budget_monthly_usd: number }>(
+      "SELECT ai_budget_monthly_usd FROM learner_profile WHERE id = 'default'",
+    );
     return Number(row?.ai_budget_monthly_usd ?? 5);
   }
 
@@ -100,15 +114,16 @@ export class GeminiApiProvider implements AIProvider {
       throw new Error("Gemini API key chưa được cấu hình ở phía server.");
     }
 
-    const profile = this.opts.db
-      .prepare("SELECT ai_live_enabled, ai_budget_monthly_usd FROM learner_profile WHERE id = 'default'")
-      .get() as { ai_live_enabled: number; ai_budget_monthly_usd: number } | undefined;
+    const profile = await this.opts.db.queryOne<{
+      ai_live_enabled: number;
+      ai_budget_monthly_usd: number;
+    }>("SELECT ai_live_enabled, ai_budget_monthly_usd FROM learner_profile WHERE id = 'default'");
 
-    if (!profile || profile.ai_live_enabled !== 1) {
+    if (!profile || Number(profile.ai_live_enabled) !== 1) {
       throw new Error("Chế độ gọi Gemini API trực tiếp đang tắt trong Cài đặt.");
     }
 
-    const spent = this.getMonthlySpendUsd();
+    const spent = await this.getMonthlySpendUsd();
     const budget = Number(profile.ai_budget_monthly_usd ?? 5);
     if (spent >= budget) {
       throw new Error(
@@ -122,9 +137,10 @@ export class GeminiApiProvider implements AIProvider {
       .update(`${this.model}|${mode}|${systemPrompt}|${userPrompt}`)
       .digest("hex");
 
-    const cachedRow = this.opts.db
-      .prepare("SELECT response_json FROM ai_cache WHERE cache_key = ?")
-      .get(cacheKey) as { response_json: string } | undefined;
+    const cachedRow = await this.opts.db.queryOne<{ response_json: string }>(
+      "SELECT response_json FROM ai_cache WHERE cache_key = ?",
+      [cacheKey],
+    );
 
     if (cachedRow) {
       const parsed = JSON.parse(cachedRow.response_json) as { text: string };
@@ -194,18 +210,15 @@ export class GeminiApiProvider implements AIProvider {
 
         const promptTokens = Number(data.usageMetadata?.promptTokenCount ?? 0);
         const outputTokens = Number(data.usageMetadata?.candidatesTokenCount ?? 0);
-        // Conservative estimate for flash pricing ($0.15/1M input, $0.60/1M output)
         const estimatedCostUsd = Number(
           ((promptTokens * 0.15 + outputTokens * 0.6) / 1_000_000).toFixed(6),
         );
 
         const nowIso = new Date().toISOString();
-        this.opts.db
-          .prepare(
-            `INSERT INTO ai_usage_log (id, mode, model, prompt_tokens, output_tokens, estimated_cost_usd, created_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?)`,
-          )
-          .run(
+        await this.opts.db.execute(
+          `INSERT INTO ai_usage_log (id, mode, model, prompt_tokens, output_tokens, estimated_cost_usd, created_at)
+           VALUES (?, ?, ?, ?, ?, ?, ?)`,
+          [
             `ai-${crypto.randomUUID().slice(0, 8)}`,
             mode,
             this.model,
@@ -213,11 +226,13 @@ export class GeminiApiProvider implements AIProvider {
             outputTokens,
             estimatedCostUsd,
             nowIso,
-          );
+          ],
+        );
 
-        this.opts.db
-          .prepare("INSERT OR REPLACE INTO ai_cache (cache_key, response_json, created_at) VALUES (?, ?, ?)")
-          .run(cacheKey, JSON.stringify({ text }), nowIso);
+        await this.opts.db.execute(
+          "INSERT OR REPLACE INTO ai_cache (cache_key, response_json, created_at) VALUES (?, ?, ?)",
+          [cacheKey, JSON.stringify({ text }), nowIso],
+        );
 
         return {
           text,

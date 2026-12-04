@@ -289,18 +289,28 @@ export function SettingsPage() {
   const [aiStatus, setAiStatus] = useState<{
     hasServerKey: boolean;
     liveEnabled: boolean;
+    cloudManaged?: boolean;
     monthlyCalls: number;
     monthlyCostUsd: number;
     monthlyBudgetUsd: number;
+  } | null>(null);
+  const [syncStatus, setSyncStatus] = useState<{
+    mode: string;
+    persistentCloud: boolean;
   } | null>(null);
   const [apiKeyInput, setApiKeyInput] = useState("");
   const [budgetInput, setBudgetInput] = useState("5");
   const [statusMsg, setStatusMsg] = useState("");
 
   const load = useCallback(async () => {
-    const res = await apiGet<{ profile: LearnerProfile; aiStatus: typeof aiStatus }>("/api/user/profile");
+    const res = await apiGet<{
+      profile: LearnerProfile;
+      aiStatus: typeof aiStatus;
+      syncStatus?: typeof syncStatus;
+    }>("/api/user/profile");
     setProfile(res.profile);
     setAiStatus(res.aiStatus);
+    setSyncStatus(res.syncStatus ?? null);
     setBudgetInput(String(res.profile.aiBudgetMonthlyUsd));
   }, []);
 
@@ -404,18 +414,24 @@ export function SettingsPage() {
             Trạng thái key server: {aiStatus.hasServerKey ? "Đã có key" : "Chưa cấu hình"} | Chi phí tháng này: ${aiStatus.monthlyCostUsd.toFixed(4)} / ${aiStatus.monthlyBudgetUsd.toFixed(2)} ({aiStatus.monthlyCalls} lượt gọi)
           </div>
         )}
-        <div className="flex flex-wrap gap-2">
-          <input
-            type="password"
-            value={apiKeyInput}
-            onChange={(e) => setApiKeyInput(e.target.value)}
-            placeholder="Nhập Gemini API key (hoặc để trống để xóa key)"
-            className="flex-1 min-w-[240px] px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)]"
-          />
-          <Button variant="secondary" size="sm" onClick={saveGeminiKey}>
-            Cập nhật key server
-          </Button>
-        </div>
+        {aiStatus?.cloudManaged ? (
+          <div className="p-3 rounded bg-[var(--bg-subtle)] text-xs text-[var(--ink-secondary)]">
+            Trên bản cloud, API key không thể ghi xuống ổ đĩa tạm. Nếu muốn bật Gemini API sau này, hãy thêm biến bí mật GEMINI_API_KEY trong phần Environment trên Render rồi bật công tắc bên dưới.
+          </div>
+        ) : (
+          <div className="flex flex-wrap gap-2">
+            <input
+              type="password"
+              value={apiKeyInput}
+              onChange={(e) => setApiKeyInput(e.target.value)}
+              placeholder="Nhập Gemini API key (hoặc để trống để xóa key)"
+              className="flex-1 min-w-[240px] px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)]"
+            />
+            <Button variant="secondary" size="sm" onClick={saveGeminiKey}>
+              Cập nhật key server
+            </Button>
+          </div>
+        )}
         <div className="flex flex-wrap items-center gap-4">
           <label className="inline-flex items-center gap-2 cursor-pointer">
             <input
@@ -440,7 +456,14 @@ export function SettingsPage() {
       </Card>
 
       <Card className="space-y-3 text-sm">
-        <h2 className="text-lg font-semibold">Sao lưu và khôi phục dữ liệu cá nhân (Local-first)</h2>
+        <h2 className="text-lg font-semibold">Sao lưu và đồng bộ dữ liệu cá nhân</h2>
+        {syncStatus && (
+          <AlertBanner tone={syncStatus.persistentCloud ? "ok" : "info"}>
+            {syncStatus.persistentCloud
+              ? "Đang chạy trên Turso Cloud Database. Hồ sơ, bài viết, FSRS, sổ lỗi sai, điểm Reading và transcript Speaking được đồng bộ giữa điện thoại, máy tính bảng và máy tính. Bản thu âm micro lưu cục bộ trong IndexedDB của từng trình duyệt."
+              : "Đang chạy ở chế độ SQLite Local trên máy tính. Bạn có thể xuất tệp sao lưu JSON rồi nhập sang bản cloud để chuyển toàn bộ tiến độ."}
+          </AlertBanner>
+        )}
         <p className="text-xs text-[var(--ink-secondary)]">
           Xuất toàn bộ tiến độ, nháp bài viết, lịch sử FSRS và Sổ lỗi sai ra tệp JSON để sao lưu hoặc chuyển máy.
         </p>

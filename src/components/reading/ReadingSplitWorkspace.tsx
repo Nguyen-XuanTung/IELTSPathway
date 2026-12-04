@@ -107,6 +107,7 @@ export function ReadingSplitWorkspace({
   const [notes, setNotes] = useState<Record<string, string>>({});
   const [noteInput, setNoteInput] = useState("");
   const [timerRunning, setTimerRunning] = useState(false);
+  const [mobilePane, setMobilePane] = useState<"passage" | "questions">("passage");
   const [selectedQuestionId, setSelectedQuestionId] = useState<string | null>(null);
   const [activeParaphrasePair, setActiveParaphrasePair] = useState<{
     questionId: string;
@@ -165,6 +166,7 @@ export function ReadingSplitWorkspace({
 
   function focusEvidence(item: BreakdownItem) {
     setSelectedQuestionId(item.questionId);
+    setMobilePane("passage");
     const pIdx = passages.findIndex((p) => p.id === item.passageId);
     if (pIdx !== -1 && pIdx !== activePassageIdx) {
       setActivePassageIdx(pIdx);
@@ -327,9 +329,39 @@ export function ReadingSplitWorkspace({
         })}
       </div>
 
+      {/* Mobile view switcher between passage and questions */}
+      <div className="lg:hidden sticky top-14 z-20 bg-[var(--bg-canvas)]/95 backdrop-blur py-1.5 border-b border-[var(--border-subtle)] grid grid-cols-2 gap-2">
+        <button
+          type="button"
+          onClick={() => setMobilePane("passage")}
+          className={`min-h-[40px] px-3 py-1.5 text-sm font-medium rounded-md border cursor-pointer ${
+            mobilePane === "passage"
+              ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
+              : "bg-[var(--bg-surface)] border-[var(--border-strong)] text-[var(--ink-secondary)]"
+          }`}
+        >
+          Bài đọc
+        </button>
+        <button
+          type="button"
+          onClick={() => setMobilePane("questions")}
+          className={`min-h-[40px] px-3 py-1.5 text-sm font-medium rounded-md border cursor-pointer ${
+            mobilePane === "questions"
+              ? "bg-[var(--accent-primary)] text-white border-[var(--accent-primary)]"
+              : "bg-[var(--bg-surface)] border-[var(--border-strong)] text-[var(--ink-secondary)]"
+          }`}
+        >
+          Câu hỏi ({Object.values(answers).filter((a) => a.trim().length > 0).length}/{allQuestions.length})
+        </button>
+      </div>
+
       {/* Split Workspace: Passage Left | Questions & Review Right */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-        <div className="lg:col-span-6 lg:sticky lg:top-16 lg:max-h-[78vh] lg:overflow-y-auto space-y-4">
+        <div
+          className={`${
+            mobilePane === "passage" ? "block" : "hidden lg:block"
+          } lg:col-span-6 lg:sticky lg:top-16 lg:max-h-[78vh] lg:overflow-y-auto space-y-4`}
+        >
           <Card className="space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--border-subtle)]">
               <div>
@@ -402,7 +434,11 @@ export function ReadingSplitWorkspace({
           </Card>
         </div>
 
-        <div className="lg:col-span-6 space-y-3">
+        <div
+          className={`${
+            mobilePane === "questions" ? "block" : "hidden lg:block"
+          } lg:col-span-6 space-y-3`}
+        >
           {currentPassage.questions.map((q) => {
             const val = answers[q.id] ?? "";
             const wc = val.trim() ? countIeltsWords(val) : 0;

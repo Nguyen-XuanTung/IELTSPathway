@@ -28,6 +28,7 @@ import {
   Minimize2,
   Menu,
   X,
+  LogOut,
 } from "lucide-react";
 import { useAppContext } from "../../context/AppContext";
 import { ContextualAiTutorDrawer } from "../tutor/ContextualAiTutorDrawer";
@@ -88,7 +89,8 @@ const NAV_GROUPS: { title: string; items: NavItem[] }[] = [
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
-  const { theme, toggleTheme, focusMode, setFocusMode, openTutor } = useAppContext();
+  const { authStatus, logout, theme, toggleTheme, focusMode, setFocusMode, openTutor } =
+    useAppContext();
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [quickQuery, setQuickQuery] = useState("");
   const navigate = useNavigate();
@@ -246,17 +248,29 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             >
               {theme === "light" ? <Moon className="w-4 h-4" /> : <Sun className="w-4 h-4" />}
             </button>
+            {authStatus.authRequired && authStatus.authenticated && (
+              <button
+                type="button"
+                onClick={logout}
+                aria-label="Đăng xuất"
+                title="Đăng xuất"
+                className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs rounded-md border border-[var(--border-strong)] hover:bg-[var(--bg-subtle)] text-[var(--ink-secondary)] cursor-pointer"
+              >
+                <LogOut className="w-4 h-4" aria-hidden="true" />
+                <span className="hidden md:inline">Đăng xuất</span>
+              </button>
+            )}
           </div>
         </header>
 
-        <main className="flex-1 p-4 lg:p-6 pb-20 lg:pb-8 max-w-[1440px] w-full mx-auto">
+        <main className="flex-1 p-4 lg:p-6 pb-24 lg:pb-8 max-w-[1440px] w-full mx-auto">
           {children}
         </main>
 
         {/* Mobile bottom quick navigation (max 5 items) */}
         <nav
           aria-label="Điều hướng nhanh trên di động"
-          className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[var(--bg-surface)] border-t border-[var(--border-subtle)] grid grid-cols-5 text-xs"
+          className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[var(--bg-surface)] border-t border-[var(--border-subtle)] grid grid-cols-5 text-xs pb-[env(safe-area-inset-bottom)]"
         >
           {[
             { to: "/", label: "Hôm nay", icon: LayoutDashboard },
@@ -272,7 +286,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 to={item.to}
                 end={item.to === "/"}
                 className={({ isActive }) =>
-                  `flex flex-col items-center justify-center py-2 gap-0.5 ${
+                  `flex flex-col items-center justify-center min-h-[52px] py-2 gap-0.5 ${
                     isActive ? "text-[var(--accent-primary)] font-semibold" : "text-[var(--ink-secondary)]"
                   }`
                 }
