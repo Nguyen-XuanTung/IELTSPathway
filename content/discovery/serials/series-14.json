@@ -1,0 +1,963 @@
+[
+  {
+    "id": "serial-ser-14",
+    "seriesId": "ser-14",
+    "title": "The Spice Merchant's Compass",
+    "genre": "historical_fiction",
+    "primaryLevel": "independent",
+    "premiseEn": "Two museum conservation interns cleaning a brass mariner's box uncover a coastal trade route map split across three wooden inlays.",
+    "premiseVi": "Hai thực tập sinh bảo tồn bảo tàng khi làm sạch một chiếc hộp hàng hải bằng đồng đã phát hiện bản đồ tuyến giao thương ven biển được tách thành ba mảnh gỗ khảm.",
+    "coverVisualId": "vis-story-162",
+    "storyBible": {
+      "characters": [
+        {
+          "name": "Nadia Chen",
+          "roleEn": "Museum conservation intern specializing in historic brass and navigation instruments",
+          "traitsEn": "Patient, methodical with delicate tools, curious about inscriptions"
+        },
+        {
+          "name": "Julian Alvarez",
+          "roleEn": "Museum conservation intern specializing in historic woodwork and inlays",
+          "traitsEn": "Observant, steady-handed, skilled at matching wood grain and joinery"
+        },
+        {
+          "name": "Harriet Vance",
+          "roleEn": "Senior maritime curator overseeing the nineteenth-century spice trade collection",
+          "traitsEn": "Knowledgeable, supportive mentor, deeply familiar with archival shipping ledgers"
+        }
+      ],
+      "relationshipsEn": [
+        "Nadia Chen and Julian Alvarez work side by side on weekend conservation tasks in the museum lab.",
+        "Harriet Vance supervises both interns and guides their archival research into nineteenth-century maritime trade.",
+        "Nadia's metalwork findings and Julian's wood inlay analysis complement Harriet's historical ledger records."
+      ],
+      "settingEn": "The harbor museum conservation laboratory, maritime archive vault, and spice-route exhibition gallery over a rainy autumn weekend.",
+      "timelineSummaryEn": "Friday evening brass cleaning reveals three cedar inlays; Saturday morning coastal alignment reveals an empty slot and a clove symbol pointing into blank water; Saturday afternoon vault ledger links the box to Captain Mercer and a 1922 dividers case; Saturday night pinholes and rim engraving reveal a shifted north marker; Sunday morning second case supplies the missing brass index plate; Sunday afternoon wind notes decode the safe spice-trade cove; Monday morning the museum displays the united artifacts.",
+      "coreConflictEn": "Decoding the coastal trade route map split across three wooden inlays and verifying its historical authenticity before Monday morning's museum board inspection.",
+      "targetVocabulary": [
+        "tarnish",
+        "inlay",
+        "mariner",
+        "latch",
+        "ledger",
+        "anchorage",
+        "shoal",
+        "engraving",
+        "manifest",
+        "conservation"
+      ],
+      "chapterLevels": [
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent"
+      ]
+    },
+    "chapters": [
+      {
+        "id": "ser-14-ch1",
+        "chapterNumber": 1,
+        "title": "Beneath the Brass Tarnish",
+        "level": "independent",
+        "wordCount": 151,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Opening chapter of the series.",
+        "previousRecapVi": "Chương mở đầu giới thiệu phòng thí nghiệm bảo tồn của bảo tàng và hai thực tập sinh.",
+        "paragraphs": [
+          {
+            "id": "ser-14-ch1-p1",
+            "originalEn": "Rain tapped steadily against the tall windows of the harbor museum lab as Nadia Chen tilted an 1840s brass mariner's box beneath her desk lamp. Greenish tarnish clung to every corner of the hinged lid. Across the workbench, Julian Alvarez sorted soft brushes while waiting to examine the timber frame inside.",
+            "simpleEn": "Rain hit the museum lab windows while Nadia Chen looked at an old brass box under her lamp. Green stains covered the corners of the lid. Across the table, Julian Alvarez prepared soft brushes to inspect the wood inside.",
+            "meaningChunks": [
+              {
+                "chunkEn": "tapped steadily against",
+                "roleOrMeaningVi": "gõ đều đặn lên bề mặt kính (gợi không khí yên tĩnh và tập trung trong phòng làm việc)",
+                "simpleNoteEn": "Describes the steady sound of rain on the window."
+              },
+              {
+                "chunkEn": "clung to every corner",
+                "roleOrMeaningVi": "bám chặt vào từng góc cạnh lâu năm",
+                "simpleNoteEn": "Shows the tarnish was old and hard to clean."
+              }
+            ],
+            "viMeaning": "Mưa gõ đều đặn lên những ô cửa sổ cao của phòng thí nghiệm bảo tàng cảng biển khi Nadia Chen nghiêng chiếc hộp hàng hải bằng đồng từ thập niên 1840 dưới ánh đèn bàn. Lớp gỉ xanh bám chặt vào từng góc của chiếc nắp có bản lề. Phía bên kia bàn làm việc, Julian Alvarez phân loại những chiếc cọ mềm trong lúc chờ kiểm tra khung gỗ bên trong.",
+            "vocabNotes": [
+              {
+                "termEn": "tarnish",
+                "meaningInContextVi": "lớp gỉ hoặc vết xỉn màu trên bề mặt kim loại cũ",
+                "simpleEn": "a thin layer of discoloration that forms on old metal",
+                "collocationEn": "greenish tarnish"
+              },
+              {
+                "termEn": "mariner",
+                "meaningInContextVi": "thủy thủ hoặc người đi biển",
+                "simpleEn": "a sailor who navigates ships across the sea"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch1-p2",
+            "originalEn": "Using a wooden pick dipped in mild solvent, Nadia carefully cleared salt crust from a tiny side latch that had stayed hidden for decades. With a faint click, the brass floor of the box lifted upward, revealing a narrow compartment lined with dark cedar. Neither intern had expected a false bottom.",
+            "simpleEn": "Nadia used a small wooden tool to clean salt off a hidden side catch. The catch clicked open, and the brass floor lifted up. Underneath, they found a secret space lined with dark cedar wood.",
+            "meaningChunks": [
+              {
+                "chunkEn": "stayed hidden for decades",
+                "roleOrMeaningVi": "đã bị che khuất suốt nhiều thập kỷ",
+                "simpleNoteEn": "Emphasizes how long nobody noticed the secret latch."
+              },
+              {
+                "chunkEn": "revealing a narrow compartment",
+                "roleOrMeaningVi": "để lộ ra một ngăn chứa hẹp bên dưới",
+                "simpleNoteEn": "Introduces the hidden space inside the box."
+              }
+            ],
+            "viMeaning": "Dùng chiếc que gỗ thấm dung dịch tẩy nhẹ, Nadia cẩn thận cạy lớp muối đóng cặn khỏi một chiếc chốt nhỏ bên hông vốn đã bị che khuất suốt nhiều thập kỷ. Sau một tiếng tách khẽ, đáy đồng của chiếc hộp bật lên, để lộ một ngăn hẹp lót gỗ tuyết tùng sẫm màu. Cả hai thực tập sinh đều không ngờ bên trong lại có một lớp đáy giả.",
+            "vocabNotes": [
+              {
+                "termEn": "latch",
+                "meaningInContextVi": "chốt gài nhỏ giữ nắp hoặc ngăn bí mật",
+                "simpleEn": "a small metal catch that holds a door or lid shut",
+                "collocationEn": "side latch"
+              },
+              {
+                "termEn": "false bottom",
+                "meaningInContextVi": "đáy giả dùng để giấu ngăn bí mật bên dưới",
+                "simpleEn": "a hidden extra floor inside a box used to conceal items"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch1-p3",
+            "originalEn": "Julian leaned over the bench and lifted three thin wooden inlays from the velvet groove. Under magnification, fine dark lines crossed the pale grain like rivers meeting a curving coast. Faint compass bearings and spice-port initials marked each edge, suggesting the three pieces once formed a single maritime chart.",
+            "simpleEn": "Julian picked up three thin pieces of carved wood from the secret space. Through a magnifying glass, the lines on the wood looked like coastlines and rivers. Small compass numbers and port letters showed the three pieces belonged to one sea map.",
+            "meaningChunks": [
+              {
+                "chunkEn": "Under magnification",
+                "roleOrMeaningVi": "khi soi dưới kính phóng đại để nhìn rõ chi tiết nhỏ",
+                "simpleNoteEn": "Explains how they saw the tiny carved lines."
+              },
+              {
+                "chunkEn": "once formed a single maritime chart",
+                "roleOrMeaningVi": "từng ghép lại thành một hải đồ hoàn chỉnh",
+                "simpleNoteEn": "Connects the three separate wood pieces into one map."
+              }
+            ],
+            "viMeaning": "Julian cúi sát mặt bàn và nhấc ba mảnh gỗ khảm mỏng từ rãnh lót nhung lên. Dưới kính phóng đại, những đường nét mảnh sẫm màu cắt ngang thớ gỗ sáng như các dòng sông đổ ra bờ biển uốn lượn. Những góc phương vị mờ và chữ viết tắt của các cảng gia vị hiện rõ ở mép gỗ, cho thấy ba mảnh này từng tạo thành một hải đồ duy nhất.",
+            "vocabNotes": [
+              {
+                "termEn": "inlay",
+                "meaningInContextVi": "mảnh gỗ hoặc vật liệu được khảm chìm vào bề mặt khác",
+                "simpleEn": "a decorative piece of wood or metal set flush into another surface",
+                "collocationEn": "wooden inlays"
+              },
+              {
+                "termEn": "compass bearing",
+                "meaningInContextVi": "góc phương vị đo bằng la bàn để định hướng trên biển",
+                "simpleEn": "a direction measured in degrees using a compass"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-14-ch1-q1",
+            "type": "cause_effect",
+            "promptEn": "What caused the secret compartment inside the brass box to open?",
+            "promptVi": "Điều gì đã khiến ngăn bí mật bên trong chiếc hộp đồng mở ra?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Julian pried off the dark cedar wood frame with a metal knife."
+              },
+              {
+                "id": "b",
+                "textEn": "Nadia cleaned salt crust off a hidden side latch, which released the false bottom."
+              },
+              {
+                "id": "c",
+                "textEn": "The museum lamp warmed the old brass hinges until the lid opened."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Nadia removed dried salt from a tiny side latch, and that made the false brass floor lift up.",
+            "explanationVi": "Nadia đã làm sạch lớp muối đóng cặn trên chiếc chốt nhỏ bên hông, nhờ vậy lớp đáy đồng giả mới bật mở."
+          }
+        ],
+        "retellingPromptEn": "Retell how Nadia and Julian discovered the false bottom of the brass mariner's box and what was carved onto the three wooden inlays."
+      },
+      {
+        "id": "ser-14-ch2",
+        "chapterNumber": 2,
+        "title": "Fragments of a Coast",
+        "level": "independent",
+        "wordCount": 161,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "While cleaning an 1840s brass mariner's box, Nadia and Julian unlocked a false bottom and found three carved wooden inlays showing a coastal map.",
+        "previousRecapVi": "Khi làm sạch chiếc hộp hàng hải bằng đồng từ thập niên 1840, Nadia và Julian mở được đáy giả và tìm thấy ba mảnh gỗ khảm khắc bản đồ bờ biển.",
+        "paragraphs": [
+          {
+            "id": "ser-14-ch2-p1",
+            "originalEn": "On Saturday morning, Julian arranged the three cedar strips on clean cotton paper while Nadia adjusted an angled task light to cast sharp shadows across the carvings. When set side by side, the three inlays locked along a curved peninsula, yet the middle strip carried an empty circular recess carved straight into its center.",
+            "simpleEn": "On Saturday morning, Julian placed the three wood pieces on white paper under a bright side light. All three pieces fit together along a curved coast, but the middle piece had an empty round hole carved right into it.",
+            "meaningChunks": [
+              {
+                "chunkEn": "to cast sharp shadows",
+                "roleOrMeaningVi": "để hắt bóng sắc nét giúp các vết khắc nổi rõ hơn",
+                "simpleNoteEn": "A conservation technique for reading faint carvings."
+              },
+              {
+                "chunkEn": "an empty circular recess",
+                "roleOrMeaningVi": "một hốc tròn trống rỗng được khoét lõm vào gỗ",
+                "simpleNoteEn": "Shows a fitting or marker is missing from the middle strip."
+              }
+            ],
+            "viMeaning": "Vào sáng thứ Bảy, Julian xếp ba thanh gỗ tuyết tùng lên tờ giấy bông sạch trong khi Nadia chỉnh ngọn đèn chiếu xiên để tạo bóng rõ nét dọc theo các đường khắc. Khi đặt cạnh nhau, cả ba mảnh khảm khớp liền dọc theo một bán đảo cong, nhưng thanh ở giữa lại có một hốc tròn trống được khoét thẳng vào chính tâm.",
+            "vocabNotes": [
+              {
+                "termEn": "peninsula",
+                "meaningInContextVi": "bán đảo vươn ra biển trên bản đồ",
+                "simpleEn": "a piece of land surrounded by water on three sides"
+              },
+              {
+                "termEn": "recess",
+                "meaningInContextVi": "phần khoét lõm vào bề mặt để lắp ghép chi tiết khác",
+                "simpleEn": "a hollowed space set back into a surface"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch2-p2",
+            "originalEn": "Nadia traced the empty socket with her gloved finger and realized the wooden map was only half of a navigation key. Every river mouth and trade port stopped short at the round gap, leaving no clue how to read the compass lines. Without whatever piece belonged in that slot, sailors could never trust the route.",
+            "simpleEn": "Nadia checked the round slot and saw that the wooden map was missing a key part. The coastal lines stopped near the empty space, so nobody could read the true directions without the missing piece.",
+            "meaningChunks": [
+              {
+                "chunkEn": "only half of a navigation key",
+                "roleOrMeaningVi": "mới chỉ là một nửa của bộ giải mã đường biển",
+                "simpleNoteEn": "Explains why the map alone cannot be read yet."
+              },
+              {
+                "chunkEn": "stopped short at the round gap",
+                "roleOrMeaningVi": "đứt đoạn ngay tại khoảng hốc tròn đó",
+                "simpleNoteEn": "Points out where the guiding lines end."
+              }
+            ],
+            "viMeaning": "Nadia lần theo ổ khớp trống bằng ngón tay đeo găng và nhận ra tấm bản đồ gỗ mới chỉ là một nửa của chìa khóa dẫn đường. Mọi cửa sông và cảng buôn đều dừng lại ngay trước khoảng hốc tròn, không để lại manh mối nào về cách đọc các đường la bàn. Nếu thiếu chi tiết vốn nằm trong khe đó, thủy thủ không bao giờ dám tin vào lộ trình.",
+            "vocabNotes": [
+              {
+                "termEn": "socket",
+                "meaningInContextVi": "ổ khớp hoặc lỗ lõm để gắn một chi tiết vừa khít",
+                "simpleEn": "a hollow opening shaped to hold another part"
+              },
+              {
+                "termEn": "stop short",
+                "meaningInContextVi": "dừng lại đột ngột trước một điểm nào đó",
+                "simpleEn": "to end suddenly before reaching the expected place"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch2-p3",
+            "originalEn": "Before packing the strips away, Julian spotted a tiny carved emblem beside the eastern bay: a dried clove bud crossed by an anchor, followed by the number 114. Because the museum board inspection was scheduled for Monday morning, Nadia suggested taking pencil rubbings straight to senior curator Harriet Vance in Vault Four.",
+            "simpleEn": "Before putting the pieces away, Julian noticed a small symbol near the eastern bay: a clove bud over an anchor and the number 114. Since museum directors were visiting on Monday, Nadia decided to take paper copies of the carvings to curator Harriet Vance.",
+            "meaningChunks": [
+              {
+                "chunkEn": "Before packing the strips away",
+                "roleOrMeaningVi": "trước khi cất gọn các mảnh gỗ lại vào khay",
+                "simpleNoteEn": "Sets the timing right at the end of their inspection."
+              },
+              {
+                "chunkEn": "scheduled for Monday morning",
+                "roleOrMeaningVi": "đã được ấn định vào sáng thứ Hai",
+                "simpleNoteEn": "Gives them a clear weekend deadline."
+              }
+            ],
+            "viMeaning": "Trước khi cất các thanh gỗ đi, Julian phát hiện một biểu tượng nhỏ được khắc cạnh vịnh phía đông: hình nụ đinh hương bắt chéo với mỏ neo, theo sau là con số 114. Vì buổi kiểm tra của hội đồng bảo tàng đã được lên lịch vào sáng thứ Hai, Nadia đề xuất mang bản rập bút chì đến gặp trực tiếp giám tuyển cấp cao Harriet Vance tại Kho Bốn.",
+            "vocabNotes": [
+              {
+                "termEn": "emblem",
+                "meaningInContextVi": "biểu tượng đặc trưng khắc trên vật phẩm",
+                "simpleEn": "a small design or symbol that represents a group or trade"
+              },
+              {
+                "termEn": "rubbing",
+                "meaningInContextVi": "bản sao nét khắc bằng cách đặt giấy lên trên rồi tô chì",
+                "simpleEn": "an image made by rubbing pencil over paper placed on a carved surface",
+                "collocationEn": "pencil rubbings"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-14-ch2-q1",
+            "type": "inference",
+            "promptEn": "Why could Nadia and Julian not read the full trade route even though all three wooden inlays matched along the coast?",
+            "promptVi": "Vì sao Nadia và Julian vẫn chưa thể đọc trọn vẹn tuyến giao thương dù cả ba mảnh gỗ khảm đã khớp theo đường bờ biển?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The middle inlay had an empty circular recess missing the piece needed to interpret the compass lines."
+              },
+              {
+                "id": "b",
+                "textEn": "The carvings were painted over with thick green tarnish from the brass lid."
+              },
+              {
+                "id": "c",
+                "textEn": "Harriet Vance kept the eastern wooden inlay locked inside Vault Four."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "All three wood pieces lined up, but the middle strip had a circular hole where a key part was missing.",
+            "explanationVi": "Cả ba mảnh gỗ đã ghép liền đường bờ biển, nhưng thanh giữa có một hốc tròn trống thiếu bộ phận giải mã các đường la bàn."
+          }
+        ],
+        "retellingPromptEn": "Describe what happened when Julian aligned the three wooden inlays and what missing detail led them to consult Harriet Vance."
+      },
+      {
+        "id": "ser-14-ch3",
+        "chapterNumber": 3,
+        "title": "The Ledger in Vault Four",
+        "level": "independent",
+        "wordCount": 155,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Julian aligned the three wooden inlays and found an empty circular gap plus a clove-and-anchor mark with 114, so Nadia proposed consulting Harriet Vance.",
+        "previousRecapVi": "Julian ghép khít ba mảnh gỗ khảm và thấy một hốc tròn trống cùng ký hiệu nụ đinh hương và số 114, nên Nadia đề nghị mang bản rập đến hỏi Harriet Vance.",
+        "paragraphs": [
+          {
+            "id": "ser-14-ch3-p1",
+            "originalEn": "Down in the cool basement of Vault Four, Harriet Vance laid the interns' pencil rubbings beside a wall of oak filing cabinets. She recognized the crossed clove and anchor immediately as the personal trade mark of Captain Thomas Mercer, a coastal merchant who sailed spice brigs during the 1840s.",
+            "simpleEn": "In the cool basement archive, Harriet Vance placed the paper rubbings on a table. She knew the clove-and-anchor symbol right away. It belonged to Captain Thomas Mercer, a spice trader from the 1840s.",
+            "meaningChunks": [
+              {
+                "chunkEn": "recognized ... immediately as",
+                "roleOrMeaningVi": "nhận ra ngay lập tức đây chính là dấu hiệu của",
+                "simpleNoteEn": "Shows Harriet's deep knowledge of archive history."
+              },
+              {
+                "chunkEn": "personal trade mark",
+                "roleOrMeaningVi": "dấu ấn giao thương riêng biệt của một thương nhân",
+                "simpleNoteEn": "A private stamp used on cargo and ship tools."
+              }
+            ],
+            "viMeaning": "Dưới tầng hầm mát lạnh của Kho Bốn, Harriet Vance đặt những bản rập bút chì của hai thực tập sinh cạnh dãy tủ hồ sơ bằng gỗ sồi. Bà nhận ra ngay biểu tượng đinh hương bắt chéo mỏ neo là dấu ấn giao thương riêng của thuyền trưởng Thomas Mercer, một thương nhân ven biển từng điều khiển các tàu buôn gia vị vào thập niên 1840.",
+            "vocabNotes": [
+              {
+                "termEn": "vault",
+                "meaningInContextVi": "phòng kho lưu trữ an toàn dưới tầng hầm bảo tàng",
+                "simpleEn": "a secure room used to store valuable records or artifacts"
+              },
+              {
+                "termEn": "brig",
+                "meaningInContextVi": "loại thuyền buồm hai cột buồm phổ biến thế kỷ XIX",
+                "simpleEn": "a two-masted wooden sailing ship used for trade"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch3-p2",
+            "originalEn": "Harriet unlocked a glass drawer and lifted out a salt-stained 1843 cargo ledger bound in cracked leather. Nadia turned the brittle pages carefully until she reached an autumn manifest listing nutmeg, black pepper, and camphor. Beside the column of weights, Mercer had written a hurried note about locking his route chart.",
+            "simpleEn": "Harriet opened a locked drawer and took out an old 1843 ship book. Nadia gently turned the dry pages until she found a list of nutmeg, pepper, and camphor. Next to the numbers, Mercer had written a note about securing his sea map.",
+            "meaningChunks": [
+              {
+                "chunkEn": "turned the brittle pages carefully",
+                "roleOrMeaningVi": "lật giở từng trang giấy giòn cũ một cách nâng niu",
+                "simpleNoteEn": "Shows how fragile the 1843 ledger is."
+              },
+              {
+                "chunkEn": "a hurried note about",
+                "roleOrMeaningVi": "dòng ghi chú vội vàng đề cập đến việc",
+                "simpleNoteEn": "Suggests the captain wrote it in urgent circumstances."
+              }
+            ],
+            "viMeaning": "Harriet mở khóa một ngăn tủ kính và lấy ra cuốn sổ cái hàng hóa năm 1843 ố muối, đóng bìa da nứt nẻ. Nadia cẩn thận lật từng trang giấy giòn cho đến khi thấy bản kê khai mùa thu ghi nhục đậu khấu, tiêu đen và long não. Bên cạnh cột trọng lượng, Mercer đã viết vội một dòng ghi chú về việc khóa mã tấm hải đồ của mình.",
+            "vocabNotes": [
+              {
+                "termEn": "ledger",
+                "meaningInContextVi": "sổ cái ghi chép giao dịch và hàng hóa trên tàu",
+                "simpleEn": "a book used to record financial accounts or cargo",
+                "collocationEn": "cargo ledger"
+              },
+              {
+                "termEn": "manifest",
+                "meaningInContextVi": "bản kê khai chi tiết hàng hóa chuyên chở",
+                "simpleEn": "an official list of goods carried on a ship"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch3-p3",
+            "originalEn": "According to the entry dated November 1843, rival traders had begun shadowing Mercer's vessel before monsoon storms arrived. To protect his safest coastal shortcuts, Mercer kept the three cedar inlays inside his mariner's box while hiding the brass pointer ring elsewhere. Julian checked the donation file and saw a second Mercer gift listed in 1922.",
+            "simpleEn": "The November 1843 note said rival ships were following Mercer before the storm season. To protect his sea shortcuts, he left the three wood pieces in his box and hid the brass pointer separately. Julian checked the museum list and noticed Mercer's family gave a second item in 1922.",
+            "meaningChunks": [
+              {
+                "chunkEn": "had begun shadowing Mercer's vessel",
+                "roleOrMeaningVi": "đã bắt đầu bám đuôi theo dõi con tàu của Mercer",
+                "simpleNoteEn": "Explains why the captain hid the decoding pointer."
+              },
+              {
+                "chunkEn": "hiding the brass pointer ring elsewhere",
+                "roleOrMeaningVi": "giấu chiếc vòng kim chỉ hướng bằng đồng ở một nơi khác",
+                "simpleNoteEn": "Gives a clue about what fits the empty round slot."
+              }
+            ],
+            "viMeaning": "Theo dòng ghi chép đề tháng 11 năm 1843, các thương nhân đối thủ đã bắt đầu bám theo con tàu của Mercer trước khi mùa bão gió mùa ập đến. Để bảo vệ những tuyến đường tắt an toàn nhất ven bờ, Mercer giữ ba mảnh khảm gỗ tuyết tùng trong chiếc hộp hàng hải còn chiếc vòng kim chỉ hướng bằng đồng thì cất riêng nơi khác. Julian kiểm tra hồ sơ hiến tặng và thấy gia đình Mercer từng trao một món đồ thứ hai vào năm 1922.",
+            "vocabNotes": [
+              {
+                "termEn": "shadow",
+                "meaningInContextVi": "bí mật theo dõi hoặc bám đuôi tàu khác",
+                "simpleEn": "to follow someone or a ship secretly"
+              },
+              {
+                "termEn": "monsoon",
+                "meaningInContextVi": "gió mùa kèm mưa bão lớn theo mùa ở vùng biển",
+                "simpleEn": "a seasonal wind system bringing heavy rain and storms"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-14-ch3-q1",
+            "type": "event_order",
+            "promptEn": "Which sequence correctly describes how the team connected the map to the 1922 donation?",
+            "promptVi": "Trình tự nào mô tả đúng cách nhóm nghiên cứu lần ra mối liên hệ với hiện vật hiến tặng năm 1922?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Julian checked the 1922 file first, then Harriet recognized the clove symbol."
+              },
+              {
+                "id": "b",
+                "textEn": "Harriet identified Mercer's mark, Nadia read the 1843 ledger note, and Julian found a second Mercer donation in the file."
+              },
+              {
+                "id": "c",
+                "textEn": "Nadia found the brass pointer ring in Vault Four before reading the cargo manifest."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "First Harriet identified the mark, then Nadia read Mercer's note in the 1843 ledger, and finally Julian spotted the 1922 gift.",
+            "explanationVi": "Đầu tiên Harriet nhận ra dấu ấn của Mercer, tiếp đó Nadia đọc ghi chú trong sổ cái năm 1843, và cuối cùng Julian tìm thấy hồ sơ món quà năm 1922."
+          }
+        ],
+        "retellingPromptEn": "Summarize what Harriet Vance explained about Captain Mercer's trade mark and what Nadia and Julian learned from the 1843 cargo ledger."
+      },
+      {
+        "id": "ser-14-ch4",
+        "chapterNumber": 4,
+        "title": "Salt and Cedar",
+        "level": "independent",
+        "wordCount": 161,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Harriet identified Captain Thomas Mercer's mark in an 1843 ledger, revealing that Mercer separated his brass pointer ring from the three cedar inlays.",
+        "previousRecapVi": "Harriet xác định dấu ấn của thuyền trưởng Thomas Mercer trong sổ cái năm 1843, cho biết ông đã tách rời vòng kim chỉ hướng bằng đồng khỏi ba mảnh gỗ khảm.",
+        "paragraphs": [
+          {
+            "id": "ser-14-ch4-p1",
+            "originalEn": "While Harriet searched the storage index for the 1922 artifact, Julian and Nadia returned upstairs to examine the three inlays more closely. Under a raking lamp, Julian spotted two tiny pinholes drilled around the empty circular recess, worn smooth by years of turning a metal dial. Fresh cedar scent still lingered inside the groove.",
+            "simpleEn": "While Harriet looked for the 1922 item, Julian and Nadia went back to inspect the three wood strips again. Under side light, Julian saw two tiny holes around the round slot, worn smooth from turning a metal pointer.",
+            "meaningChunks": [
+              {
+                "chunkEn": "Under a raking lamp",
+                "roleOrMeaningVi": "dưới ánh đèn chiếu là là sát bề mặt gỗ",
+                "simpleNoteEn": "Technique used to reveal shallow surface marks."
+              },
+              {
+                "chunkEn": "worn smooth by years of turning",
+                "roleOrMeaningVi": "bị mài nhẵn bóng qua nhiều năm xoay chuyển",
+                "simpleNoteEn": "Proves the brass pointer was used regularly at sea."
+              }
+            ],
+            "viMeaning": "Trong lúc Harriet tra mục lục kho lưu trữ để tìm hiện vật năm 1922, Julian và Nadia quay lên tầng kiểm tra kỹ hơn ba mảnh gỗ khảm. Dưới ánh đèn rọi xiên sát mặt gỗ, Julian phát hiện hai lỗ ghim nhỏ xíu được khoan quanh hốc tròn trống, đã mòn nhẵn do nhiều năm xoay một mặt đồng hồ kim loại. Mùi tuyết tùng dịu nhẹ vẫn còn vương lại trong rãnh gỗ.",
+            "vocabNotes": [
+              {
+                "termEn": "worn smooth",
+                "meaningInContextVi": "bị mài mòn trở nên nhẵn bóng do cọ xát lâu ngày",
+                "simpleEn": "made smooth through repeated rubbing or movement"
+              },
+              {
+                "termEn": "linger",
+                "meaningInContextVi": "vương vấn hoặc lưu lại bền lâu",
+                "simpleEn": "to stay in a place longer than expected"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch4-p2",
+            "originalEn": "Meanwhile, Nadia brushed the inner brass rim that normally held the compass glass in place. Beneath a thin coat of blackened wax, delicate engraving circled the metal ring in merchant shorthand. By holding a mirror beside the rim, she slowly read out four short lines describing a safe anchorage behind twin limestone islands.",
+            "simpleEn": "At the same time, Nadia cleaned the inside brass ring of the compass. Under dark wax, she found tiny carved words written in trader shorthand. She used a small mirror to read four lines about a safe harbor behind two white stone islands.",
+            "meaningChunks": [
+              {
+                "chunkEn": "Beneath a thin coat of blackened wax",
+                "roleOrMeaningVi": "bên dưới lớp sáp đen mỏng phủ bảo vệ",
+                "simpleNoteEn": "Shows the writing was intentionally sealed and hidden."
+              },
+              {
+                "chunkEn": "merchant shorthand",
+                "roleOrMeaningVi": "kiểu viết tắt riêng dùng trong giới thương nhân",
+                "simpleNoteEn": "Abbreviated writing only insiders could quickly read."
+              }
+            ],
+            "viMeaning": "Trong lúc đó, Nadia chải sạch vành đồng bên trong vốn dùng để giữ mặt kính la bàn. Dưới lớp sáp mỏng đã ngả đen, những nét khắc tinh xảo chạy vòng quanh chiếc nhẫn kim loại bằng kiểu viết tắt của thương nhân. Nhờ đặt một chiếc gương nhỏ bên cạnh vành đồng, cô đọc chậm rãi bốn câu ngắn tả một vũng neo đậu an toàn phía sau hai hòn đảo đá vôi song sinh.",
+            "vocabNotes": [
+              {
+                "termEn": "engraving",
+                "meaningInContextVi": "chữ hoặc hoa văn được khắc chìm trên kim loại",
+                "simpleEn": "words or designs cut into a hard surface like metal"
+              },
+              {
+                "termEn": "anchorage",
+                "meaningInContextVi": "vùng nước kín gió thích hợp để tàu thuyền thả neo",
+                "simpleEn": "a sheltered place in water where ships can safely drop anchor"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch4-p3",
+            "originalEn": "Julian jotted the verse into their lab notebook and lined it up beside the wooden inlays. The poem warned sailors to shift true north eighteen degrees past the red clay cliffs before turning toward the white reef marker. Everything now depended on whether Harriet could locate the missing brass pointer inside the 1922 case.",
+            "simpleEn": "Julian wrote the poem in their notebook next to the wooden pieces. The poem told sailors to turn eighteen degrees past the red cliffs toward a white reef. Now they needed Harriet to find the missing brass pointer in the 1922 case.",
+            "meaningChunks": [
+              {
+                "chunkEn": "lined it up beside",
+                "roleOrMeaningVi": "đặt đối chiếu song song ngay bên cạnh",
+                "simpleNoteEn": "Shows Julian comparing written clues with the wooden map."
+              },
+              {
+                "chunkEn": "Everything now depended on whether",
+                "roleOrMeaningVi": "mọi hy vọng lúc này đều phụ thuộc vào việc liệu",
+                "simpleNoteEn": "Raises suspense before Harriet returns."
+              }
+            ],
+            "viMeaning": "Julian ghi nhanh bài thơ ngắn vào sổ tay phòng thí nghiệm rồi đặt đối chiếu cạnh các mảnh gỗ khảm. Bài thơ căn dặn thủy thủ chỉnh hướng bắc thực mười tám độ sau khi qua những vách đất sét đỏ rồi mới rẽ về mốc đá ngầm trắng. Mọi việc lúc này phụ thuộc vào việc Harriet có tìm thấy kim chỉ hướng bằng đồng trong chiếc hộp năm 1922 hay không.",
+            "vocabNotes": [
+              {
+                "termEn": "jot",
+                "meaningInContextVi": "ghi chú nhanh vài dòng ngắn",
+                "simpleEn": "to write something down quickly"
+              },
+              {
+                "termEn": "reef",
+                "meaningInContextVi": "dải đá ngầm hoặc san hô gần mặt biển",
+                "simpleEn": "a ridge of rock or coral near the surface of the sea"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-14-ch4-q1",
+            "type": "paraphrase_match",
+            "promptEn": "Which statement best matches what Nadia uncovered inside the brass compass rim?",
+            "promptVi": "Câu nào diễn đạt đúng nhất điều Nadia phát hiện bên trong vành đồng của la bàn?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "A silver coin stamped with the ship's sailing date."
+              },
+              {
+                "id": "b",
+                "textEn": "Short engraved lines hidden under wax that described a sheltered bay near twin limestone islands."
+              },
+              {
+                "id": "c",
+                "textEn": "A written receipt listing the wages of Mercer's ship crew."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Under dark wax on the brass rim, Nadia found engraved shorthand lines describing a safe anchorage behind twin limestone islands.",
+            "explanationVi": "Dưới lớp sáp đen trên vành đồng, Nadia đọc được những dòng khắc viết tắt mô tả vũng neo đậu kín gió sau hai đảo đá vôi."
+          }
+        ],
+        "retellingPromptEn": "Retell what Julian noticed around the circular recess and what hidden verse Nadia read inside the brass compass ring."
+      },
+      {
+        "id": "ser-14-ch5",
+        "chapterNumber": 5,
+        "title": "A Missing Seam",
+        "level": "independent",
+        "wordCount": 158,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Julian found worn pinholes around the circular gap, while Nadia discovered an engraved compass verse mentioning twin limestone islands and an eighteen-degree shift.",
+        "previousRecapVi": "Julian tìm thấy hai lỗ ghim mòn quanh hốc tròn, còn Nadia phát hiện bài thơ khắc nhắc đến hai đảo đá vôi và độ lệch mười tám độ.",
+        "paragraphs": [
+          {
+            "id": "ser-14-ch5-p1",
+            "originalEn": "Early on Sunday morning, Harriet walked into the conservation lab carrying an archival tray wrapped in acid-free paper. Resting inside was a small brass dividers case donated by Thomas Mercer's granddaughter in 1922. Although its outer clasp was bent, the cedar lid smelled faintly of the same resin as the mariner's box.",
+            "simpleEn": "On Sunday morning, Harriet brought a small brass dividers case to the lab. Mercer's granddaughter had given it to the museum in 1922. The metal clasp was bent, but the wood lid smelled like the cedar in the first box.",
+            "meaningChunks": [
+              {
+                "chunkEn": "wrapped in acid-free paper",
+                "roleOrMeaningVi": "được bọc cẩn thận trong giấy bảo quản không chứa axit",
+                "simpleNoteEn": "Standard museum care to protect old metal and wood."
+              },
+              {
+                "chunkEn": "smelled faintly of the same resin",
+                "roleOrMeaningVi": "thoang thoảng cùng một mùi nhựa gỗ đặc trưng",
+                "simpleNoteEn": "Sensory clue linking the two boxes from the same workshop."
+              }
+            ],
+            "viMeaning": "Sáng sớm Chủ nhật, Harriet bước vào phòng thí nghiệm bảo tồn với một khay lưu trữ bọc giấy không axit. Nằm bên trong là chiếc hộp đựng compa đo hải đồ nhỏ bằng đồng do cháu gái của Thomas Mercer hiến tặng năm 1922. Dù móc gài bên ngoài đã bị cong, phần nắp gỗ tuyết tùng vẫn thoang thoảng mùi nhựa gỗ giống hệt chiếc hộp hàng hải đầu tiên.",
+            "vocabNotes": [
+              {
+                "termEn": "dividers",
+                "meaningInContextVi": "dụng cụ compa hai chân nhọn dùng để đo khoảng cách trên hải đồ",
+                "simpleEn": "a hinged measuring tool used by sailors to measure distances on charts"
+              },
+              {
+                "termEn": "resin",
+                "meaningInContextVi": "nhựa thơm tự nhiên có trong gỗ tuyết tùng",
+                "simpleEn": "a sticky natural substance produced by certain trees"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch5-p2",
+            "originalEn": "Julian slid a bone spatula gently beneath a loose velvet pad inside the lid of the dividers case. Out slipped a flat circular brass index plate engraved with eighteen-degree ticks and twin locking pins. When he lowered it into the central recess of the three wooden inlays, every degree mark aligned across the wood.",
+            "simpleEn": "Julian carefully lifted a loose velvet pad inside the lid. Underneath it, he found a round brass pointer plate with eighteen-degree marks and two small pins. When he placed it in the middle hole of the three wooden inlays, every line matched.",
+            "meaningChunks": [
+              {
+                "chunkEn": "engraved with eighteen-degree ticks",
+                "roleOrMeaningVi": "được khắc các vạch chia mười tám độ tinh xảo",
+                "simpleNoteEn": "Matches the eighteen-degree instruction in the brass rim poem."
+              },
+              {
+                "chunkEn": "aligned across the wood",
+                "roleOrMeaningVi": "khớp thẳng hàng qua cả ba mảnh gỗ khảm",
+                "simpleNoteEn": "Confirms the missing key piece fits the three inlays."
+              }
+            ],
+            "viMeaning": "Julian khéo léo luồn chiếc bay bằng xương bên dưới miếng đệm nhung bị bung trong nắp hộp compa. Một đĩa chỉ hướng phẳng hình tròn bằng đồng trượt ra, trên mặt khắc các vạch mười tám độ cùng hai chốt khóa nhỏ. Khi anh đặt nó vào hốc tròn chính giữa của ba mảnh gỗ khảm, mọi vạch độ đều khớp thẳng tắp qua mặt gỗ.",
+            "vocabNotes": [
+              {
+                "termEn": "spatula",
+                "meaningInContextVi": "dụng cụ lưỡi dẹt mỏng dùng trong phòng bảo tồn",
+                "simpleEn": "a flat thin tool used to lift delicate objects safely"
+              },
+              {
+                "termEn": "index plate",
+                "meaningInContextVi": "đĩa chia độ dùng để căn chỉnh góc hướng trên hải đồ",
+                "simpleEn": "a marked circular metal plate used to measure angles or align lines"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch5-p3",
+            "originalEn": "Nadia turned the brass index plate eighteen degrees east as the compass verse instructed. Instantly, two hairline arrows crossed above the carved reef to mark a narrow channel threading between jagged winter shoals. What had looked like three incomplete wood scraps was actually a precision navigation key built to outsmart dangerous tides.",
+            "simpleEn": "Nadia turned the brass plate eighteen degrees east just as the poem said. At once, two thin arrows pointed to a narrow safe channel between dangerous shallow rocks. Together, the three wood inlays and brass plate formed a clever sea guide.",
+            "meaningChunks": [
+              {
+                "chunkEn": "threading between jagged winter shoals",
+                "roleOrMeaningVi": "luồn lách qua giữa các bãi cạn lởm chởm vào mùa đông",
+                "simpleNoteEn": "Shows how narrow and precise the safe route was."
+              },
+              {
+                "chunkEn": "built to outsmart dangerous tides",
+                "roleOrMeaningVi": "được thiết kế khéo léo để vượt qua những con nước thủy triều hiểm trở",
+                "simpleNoteEn": "Explains the practical purpose of Mercer's split map."
+              }
+            ],
+            "viMeaning": "Nadia xoay đĩa chỉ hướng bằng đồng mười tám độ về phía đông đúng như câu thơ trên la bàn chỉ dẫn. Ngay lập tức, hai mũi tên mảnh giao nhau phía trên dải đá ngầm khắc gỗ, đánh dấu một lạch nước hẹp luồn lách giữa những bãi cạn lởm chởm mùa đông. Ba mảnh gỗ tưởng như rời rạc hóa ra lại là chìa khóa dẫn đường tinh xảo nhằm vượt qua những con nước nguy hiểm.",
+            "vocabNotes": [
+              {
+                "termEn": "shoal",
+                "meaningInContextVi": "bãi cạn nguy hiểm nơi nước nông dễ làm mắc cạn tàu",
+                "simpleEn": "a shallow area of sand or rock in the sea that threatens ships"
+              },
+              {
+                "termEn": "outsmart",
+                "meaningInContextVi": "ứng phó khôn ngoan để vượt qua trở ngại hoặc đối thủ",
+                "simpleEn": "to defeat a difficulty or rival using clever planning"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-14-ch5-q1",
+            "type": "cause_effect",
+            "promptEn": "What happened once Nadia rotated the brass index plate eighteen degrees east inside the three wooden inlays?",
+            "promptVi": "Điều gì xảy ra khi Nadia xoay đĩa chỉ hướng bằng đồng mười tám độ về phía đông bên trong ba mảnh gỗ khảm?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Two hairline arrows crossed to mark a narrow safe channel between the winter shoals."
+              },
+              {
+                "id": "b",
+                "textEn": "The cedar lid broke apart along the grain lines."
+              },
+              {
+                "id": "c",
+                "textEn": "A second velvet pad fell out of the mariner's box."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Turning the plate eighteen degrees east lined up two arrows that showed a safe narrow channel through the winter shoals.",
+            "explanationVi": "Khi xoay đĩa mười tám độ về hướng đông, hai mũi tên mảnh giao nhau để chỉ ra lạch nước hẹp an toàn xuyên qua các bãi cạn mùa đông."
+          }
+        ],
+        "retellingPromptEn": "Explain how Harriet and Julian found the brass index plate and how rotating it unlocked the route on the three wooden inlays."
+      },
+      {
+        "id": "ser-14-ch6",
+        "chapterNumber": 6,
+        "title": "Reading the Old Wind",
+        "level": "independent",
+        "wordCount": 157,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Harriet brought the 1922 dividers case, where Julian found the brass index plate that completed the three wooden inlays when turned eighteen degrees east.",
+        "previousRecapVi": "Harriet mang đến chiếc hộp compa năm 1922, nơi Julian tìm thấy đĩa chỉ hướng bằng đồng giúp giải mã trọn vẹn ba mảnh gỗ khảm khi xoay mười tám độ đông.",
+        "paragraphs": [
+          {
+            "id": "ser-14-ch6-p1",
+            "originalEn": "On Sunday afternoon, the team laid a modern nautical chart beside Mercer's three cedar inlays and the 1843 ledger. Using the 114-degree bearing and the twin islands as anchor points, Nadia aligned the carved coastline with a sheltered bay fifty miles south of the old colonial harbor. Every depth sounding matched modern reef surveys.",
+            "simpleEn": "On Sunday afternoon, they placed a modern sea map next to Mercer's three wood pieces and his ledger. Using the 114-degree mark and the two islands, Nadia matched the old map to a quiet bay fifty miles south of the main port. The water depths matched modern records.",
+            "meaningChunks": [
+              {
+                "chunkEn": "as anchor points",
+                "roleOrMeaningVi": "làm các điểm mốc cố định để đối chiếu tọa độ",
+                "simpleNoteEn": "Means fixed reference points on a map."
+              },
+              {
+                "chunkEn": "matched modern reef surveys",
+                "roleOrMeaningVi": "trùng khớp với các khảo sát đá ngầm thời hiện đại",
+                "simpleNoteEn": "Proves Mercer's 1840s carving was geographically accurate."
+              }
+            ],
+            "viMeaning": "Chiều Chủ nhật, cả nhóm trải một tấm hải đồ hiện đại bên cạnh ba mảnh gỗ tuyết tùng của Mercer và cuốn sổ cái năm 1843. Sử dụng góc phương vị 114 độ và hai hòn đảo làm điểm mốc, Nadia đối chiếu đường bờ biển khắc gỗ với một vịnh kín gió cách cảng thuộc địa cũ năm mươi dặm về phía nam. Từng số đo độ sâu đều trùng khớp với các khảo sát đá ngầm ngày nay.",
+            "vocabNotes": [
+              {
+                "termEn": "nautical chart",
+                "meaningInContextVi": "hải đồ dùng cho tàu thuyền ghi rõ độ sâu và đá ngầm",
+                "simpleEn": "a detailed map of coastal waters for sailors"
+              },
+              {
+                "termEn": "sounding",
+                "meaningInContextVi": "phép đo hoặc chỉ số độ sâu của nước biển",
+                "simpleEn": "a measurement of how deep the water is"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch6-p2",
+            "originalEn": "Harriet pointed to marginal notes in the ledger explaining why Mercer avoided the main port during late autumn. Heavy harbor taxes and corrupt customs delays often ruined fresh spice cargoes while ships sat waiting for fair wind. Instead, Mercer traded directly with coastal boatbuilders who stored nutmeg and pepper in dry hillside sheds.",
+            "simpleEn": "Harriet read notes in the ledger showing why Mercer skipped the busy port in autumn. High taxes and slow harbor checks could spoil spices while ships waited. Instead, he traded directly with local boatbuilders who kept spices dry on the hills.",
+            "meaningChunks": [
+              {
+                "chunkEn": "ruined fresh spice cargoes",
+                "roleOrMeaningVi": "làm hư hỏng các lô gia vị tươi do ẩm mốc khi chờ đợi",
+                "simpleNoteEn": "Explains the financial risk of waiting in the main port."
+              },
+              {
+                "chunkEn": "stored ... in dry hillside sheds",
+                "roleOrMeaningVi": "bảo quản khô ráo trong các nhà kho trên sườn đồi",
+                "simpleNoteEn": "Shows smart local storage away from damp docks."
+              }
+            ],
+            "viMeaning": "Harriet chỉ vào những dòng ghi chú bên lề sổ cái giải thích lý do Mercer tránh ghé cảng chính vào cuối mùa thu. Thuế cảng nặng nề cùng sự chậm trễ tiêu cực ở hải quan thường khiến các lô gia vị tươi bị hỏng trong lúc tàu phải nằm chờ gió thuận. Thay vào đó, Mercer giao thương trực tiếp với những người đóng thuyền ven biển vốn cất giữ nhục đậu khấu và tiêu trong các nhà kho khô ráo trên sườn đồi.",
+            "vocabNotes": [
+              {
+                "termEn": "cargo",
+                "meaningInContextVi": "hàng hóa được chuyên chở bằng tàu thủy",
+                "simpleEn": "goods carried by a ship or vehicle"
+              },
+              {
+                "termEn": "customs",
+                "meaningInContextVi": "cơ quan hải quan kiểm tra và thu thuế hàng hóa",
+                "simpleEn": "the port office that inspects and taxes incoming goods"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch6-p3",
+            "originalEn": "Julian smiled as the real story came into focus. Contrary to waterfront rumors about sunken treasure, Captain Mercer had never hidden chests of gold in that cove. His split wooden map protected honest livelihoods, helping small crews sail safely through winter squalls and deliver unspoiled spices before competitors reached market.",
+            "simpleEn": "Julian smiled as the truth became clear. Mercer did not hide gold in that bay, despite old dock stories. His split wooden map protected real sailors and local traders, helping them cross winter storms safely and sell fresh spices in time.",
+            "meaningChunks": [
+              {
+                "chunkEn": "came into focus",
+                "roleOrMeaningVi": "dần trở nên sáng tỏ và rõ ràng toàn cảnh",
+                "simpleNoteEn": "Metaphor from photography meaning clearly understood."
+              },
+              {
+                "chunkEn": "protected honest livelihoods",
+                "roleOrMeaningVi": "bảo vệ kế sinh nhai chân chính của thủy thủ và người dân",
+                "simpleNoteEn": "Contrasts real working people with treasure-hunter myths."
+              }
+            ],
+            "viMeaning": "Julian mỉm cười khi câu chuyện thật sự dần hiện rõ. Trái ngược với những lời đồn ven bến cảng về kho báu chìm dưới đáy biển, thuyền trưởng Mercer chưa từng giấu hòm vàng nào trong vũng vịnh đó. Tấm bản đồ gỗ tách mảnh của ông nhằm bảo vệ kế sinh nhai lương thiện, giúp các thủy thủ đoàn nhỏ vượt qua những cơn giông mùa đông an toàn và giao gia vị còn nguyên chất lượng trước khi đối thủ kịp ra chợ.",
+            "vocabNotes": [
+              {
+                "termEn": "livelihood",
+                "meaningInContextVi": "kế sinh nhai, nguồn thu nhập nuôi sống gia đình",
+                "simpleEn": "the work a person does to earn money and live"
+              },
+              {
+                "termEn": "squall",
+                "meaningInContextVi": "cơn gió giật mạnh bất ngờ kèm mưa trên biển",
+                "simpleEn": "a sudden strong wind and storm at sea"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-14-ch6-q1",
+            "type": "inference",
+            "promptEn": "What did the team conclude was the true purpose of Mercer's hidden coastal route?",
+            "promptVi": "Cả nhóm đã rút ra kết luận gì về mục đích thực sự của tuyến đường ven biển bí mật của Mercer?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "To mark the underwater site where a pirate ship had sunk with gold."
+              },
+              {
+                "id": "b",
+                "textEn": "To avoid main-port delays and taxes so sailors could trade fresh spices safely with coastal builders."
+              },
+              {
+                "id": "c",
+                "textEn": "To train new museum interns on how to read modern nautical charts."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "The ledger showed Mercer bypassed main-port taxes and delays to keep spices dry and trade safely in a sheltered cove.",
+            "explanationVi": "Sổ cái cho thấy Mercer tránh thuế và sự chậm trễ ở cảng chính để giữ gia vị khô ráo và giao thương an toàn tại vịnh kín."
+          }
+        ],
+        "retellingPromptEn": "Retell how Nadia, Julian, and Harriet verified the cove on a modern chart and discovered why Captain Mercer kept the trade route secret."
+      },
+      {
+        "id": "ser-14-ch7",
+        "chapterNumber": 7,
+        "title": "Monday's Showcase",
+        "level": "independent",
+        "wordCount": 160,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "By matching the three wooden inlays and brass index plate to a modern chart and ledger notes, the team proved Mercer used the cove for safe spice trading.",
+        "previousRecapVi": "Khi đối chiếu ba mảnh gỗ khảm và đĩa chỉ hướng với hải đồ hiện đại cùng sổ cái, cả nhóm chứng minh Mercer dùng vịnh kín để buôn gia vị an toàn.",
+        "paragraphs": [
+          {
+            "id": "ser-14-ch7-p1",
+            "originalEn": "At nine o'clock on Monday morning, museum board members gathered around a felt-lined display table in the maritime gallery. Harriet Vance introduced the weekend discovery with quiet pride before stepping aside for her two interns. Under soft museum lighting, the restored brass mariner's box gleamed beside the smaller dividers case without a trace of harsh abrasion.",
+            "simpleEn": "At nine on Monday morning, the museum board met in the sea gallery. Harriet Vance introduced the discovery and let her two interns speak. Under the gallery lights, both cleaned brass boxes shone gently without scratches.",
+            "meaningChunks": [
+              {
+                "chunkEn": "introduced ... with quiet pride",
+                "roleOrMeaningVi": "giới thiệu đầy tự hào nhưng điềm đạm trước hội đồng",
+                "simpleNoteEn": "Shows Harriet's respect for the interns' work."
+              },
+              {
+                "chunkEn": "without a trace of harsh abrasion",
+                "roleOrMeaningVi": "không hề để lại dấu vết trầy xước do đánh bóng mạnh tay",
+                "simpleNoteEn": "Highlights careful conservation skill."
+              }
+            ],
+            "viMeaning": "Đúng chín giờ sáng thứ Hai, các thành viên hội đồng bảo tàng tập trung quanh chiếc bàn trưng bày lót nỉ tại phòng triển lãm hàng hải. Harriet Vance giới thiệu phát hiện cuối tuần với niềm tự hào điềm đạm rồi nhường lời cho hai thực tập sinh của mình. Dưới ánh đèn dịu của bảo tàng, chiếc hộp hàng hải bằng đồng được phục chế tỏa sáng nhẹ nhàng bên cạnh hộp compa nhỏ mà không hề có vết trầy xước thô bạo nào.",
+            "vocabNotes": [
+              {
+                "termEn": "abrasion",
+                "meaningInContextVi": "vết mài mòn hoặc trầy xước do cọ xát mạnh",
+                "simpleEn": "surface damage caused by scraping or rubbing"
+              },
+              {
+                "termEn": "gleam",
+                "meaningInContextVi": "ánh lên vẻ sáng bóng dịu nhẹ",
+                "simpleEn": "to shine softly and clearly"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch7-p2",
+            "originalEn": "Nadia demonstrated how cleaning the corroded latch had unlocked the false bottom and angled a small mirror toward the engraved compass verse. Then Julian seated the brass index plate cleanly inside the three wooden inlays on a custom archival mount, letting the board trace the spice route to the twin islands.",
+            "simpleEn": "Nadia showed how cleaning the side latch opened the hidden bottom and used a mirror to show the poem inside the compass. Next, Julian set the brass plate into the three wooden inlays so visitors could follow the spice route to the islands.",
+            "meaningChunks": [
+              {
+                "chunkEn": "on a custom archival mount",
+                "roleOrMeaningVi": "trên giá đỡ trưng bày chế tác riêng theo chuẩn lưu trữ",
+                "simpleNoteEn": "Protects delicate wood and brass during public exhibition."
+              },
+              {
+                "chunkEn": "trace the spice route",
+                "roleOrMeaningVi": "lần theo tuyến đường gia vị ven biển trên bản đồ",
+                "simpleNoteEn": "Invites viewers to follow the sailors' journey visually."
+              }
+            ],
+            "viMeaning": "Nadia trình bày cách làm sạch chiếc chốt bị ăn mòn để mở ra lớp đáy giả, đồng thời xoay chiếc gương nhỏ hướng vào bài thơ khắc trong vành la bàn. Tiếp đó, Julian đặt gọn đĩa chỉ hướng bằng đồng vào chính giữa ba mảnh gỗ khảm trên giá đỡ lưu trữ chế tác riêng, giúp hội đồng lần theo tuyến đường gia vị tới cặp đảo song sinh.",
+            "vocabNotes": [
+              {
+                "termEn": "corroded",
+                "meaningInContextVi": "bị ăn mòn hoặc gỉ sét do muối và thời gian",
+                "simpleEn": "slowly damaged by rust, salt, or chemical reaction"
+              },
+              {
+                "termEn": "mount",
+                "meaningInContextVi": "khung hoặc đế nâng đỡ hiện vật khi trưng bày",
+                "simpleEn": "a support frame used to hold and display an object safely"
+              }
+            ]
+          },
+          {
+            "id": "ser-14-ch7-p3",
+            "originalEn": "Instead of locking the 1922 dividers case back into distant storage, the board voted unanimously to display both brass instruments side by side in the permanent spice-route gallery. As visitors began filing through the doors, Nadia and Julian shared a quiet nod, knowing careful conservation had reunited a forgotten chapter of coastal history.",
+            "simpleEn": "Instead of putting the 1922 case back in storage, the board agreed to display both brass boxes together forever. When the first visitors walked in, Nadia and Julian nodded happily, proud that their careful work brought a lost sea story back together.",
+            "meaningChunks": [
+              {
+                "chunkEn": "voted unanimously to display",
+                "roleOrMeaningVi": "nhất trí hoàn toàn biểu quyết đưa ra trưng bày",
+                "simpleNoteEn": "Every board member agreed with the idea."
+              },
+              {
+                "chunkEn": "reunited a forgotten chapter",
+                "roleOrMeaningVi": "nối lại một trang lịch sử từng bị lãng quên",
+                "simpleNoteEn": "Closes the story by connecting object preservation with human history."
+              }
+            ],
+            "viMeaning": "Thay vì khóa cất chiếc hộp compa năm 1922 trở lại kho xa, hội đồng đã nhất trí biểu quyết trưng bày cả hai dụng cụ đồng cạnh nhau tại phòng triển lãm tuyến đường gia vị cố định. Khi những vị khách đầu tiên bắt đầu bước qua cửa, Nadia và Julian trao nhau cái gật đầu lặng lẽ, hiểu rằng công việc bảo tồn tỉ mỉ đã nối lại một chương lịch sử ven biển từng bị lãng quên.",
+            "vocabNotes": [
+              {
+                "termEn": "unanimously",
+                "meaningInContextVi": "với sự đồng thuận hoàn toàn của tất cả thành viên",
+                "simpleEn": "with complete agreement from every person involved"
+              },
+              {
+                "termEn": "conservation",
+                "meaningInContextVi": "công tác bảo tồn và phục chế hiện vật lịch sử",
+                "simpleEn": "the careful protection and repair of historical objects"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-14-ch7-q1",
+            "type": "event_order",
+            "promptEn": "What happened right after Nadia and Julian presented their conservation findings to the museum board?",
+            "promptVi": "Điều gì xảy ra ngay sau khi Nadia và Julian trình bày kết quả bảo tồn trước hội đồng bảo tàng?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The board sent the 1922 dividers case back to the basement vault."
+              },
+              {
+                "id": "b",
+                "textEn": "The board voted unanimously to display both brass instruments together in the permanent spice-route gallery."
+              },
+              {
+                "id": "c",
+                "textEn": "Harriet asked the interns to separate the wooden strips again for storage."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "After seeing the restored boxes and united map, the board voted to keep both pieces on permanent display side by side.",
+            "explanationVi": "Sau khi xem hai chiếc hộp phục chế và bản đồ hoàn chỉnh, hội đồng đã nhất trí trưng bày cả hai hiện vật cạnh nhau lâu dài."
+          }
+        ],
+        "retellingPromptEn": "Retell how Nadia and Julian presented their findings on Monday morning and what decision the museum board made about the two brass cases."
+      }
+    ]
+  }
+]

@@ -1,0 +1,2039 @@
+[
+  {
+    "id": "vid-217",
+    "videoId": "h6j_ixGnpiY",
+    "canonicalUrl": "https://www.youtube.com/watch?v=h6j_ixGnpiY",
+    "title": "How Image Watermarking Works - Computerphile",
+    "channel": "Computerphile",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "digital_security",
+    "categoryKey": "technology",
+    "language": "en",
+    "accent": "british",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Digital images often need invisible marks to show who made them or whether they were edited. Today we look at how engineers hide data inside pictures.",
+    "warmUpVi": "Hình ảnh kỹ thuật số thường cần dấu hiệu ẩn để xác định nguồn gốc hoặc kiểm tra chỉnh sửa. Hôm nay chúng ta tìm hiểu cách kỹ sư nhúng dữ liệu vào trong ảnh.",
+    "summaryEn": "Dr Mike Pound introduces image watermarking using Adobe's TrustMark as an example. He compares watermarking with steganography, explains why simple bit methods and metadata have limits, and outlines deep learning encoder-decoder detection.",
+    "summaryVi": "Tiến sĩ Mike Pound giới thiệu kỹ thuật thủy vân hình ảnh qua ví dụ TrustMark của Adobe. Video so sánh thủy vân với kỹ thuật giấu tin, giải thích hạn chế của siêu dữ liệu và bit ít ý nghĩa nhất, đồng thời trình bày mô hình học sâu để nhúng và phát hiện dấu ẩn.",
+    "learningObjectivesVi": [
+      "Hiểu sự khác biệt giữa thủy vân hình ảnh, siêu dữ liệu và kỹ thuật giấu tin",
+      "Nắm được lý do các phương pháp học sâu được dùng để nhúng và đọc thủy vân bền vững"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "embed information into",
+        "simpleEn": "place data inside another file or object so it stays hidden or attached",
+        "viMeaning": "nhúng thông tin vào bên trong",
+        "exampleEn": "Software engineers can embed information into digital photos to verify their origin.",
+        "exampleVi": "Kỹ sư phần mềm có thể nhúng thông tin vào ảnh kỹ thuật số để xác minh nguồn gốc.",
+        "collocationEn": "embed information"
+      },
+      {
+        "chunkEn": "pros and cons",
+        "simpleEn": "the advantages and disadvantages of a method or choice",
+        "viMeaning": "ưu điểm và nhược điểm",
+        "exampleEn": "Every technical approach has pros and cons depending on how images are shared.",
+        "exampleVi": "Mỗi giải pháp kỹ thuật đều có ưu điểm và nhược điểm tùy vào cách chia sẻ hình ảnh.",
+        "collocationEn": "weigh the pros and cons"
+      },
+      {
+        "chunkEn": "metadata limitations",
+        "simpleEn": "weaknesses in extra file details because they can be easily removed",
+        "viMeaning": "những hạn chế của siêu dữ liệu",
+        "exampleEn": "Social media platforms often strip file headers, which shows clear metadata limitations.",
+        "exampleVi": "Các nền tảng mạng xã hội thường xóa phần đầu tệp, cho thấy rõ những hạn chế của siêu dữ liệu.",
+        "collocationEn": "technical limitations"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid217-1",
+        "type": "paraphrase_match",
+        "promptEn": "According to the video description, what does an image watermark primarily do?",
+        "promptVi": "Theo mô tả video, thủy vân hình ảnh chủ yếu dùng để làm gì?",
+        "options": [
+          { "id": "a", "textEn": "It embeds information directly into a picture" },
+          { "id": "b", "textEn": "It compresses a video file for faster streaming" },
+          { "id": "c", "textEn": "It converts raw photographs into plain text documents" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description explicitly defines image watermarks as a way to embed information into a picture.",
+        "explanationVi": "Mô tả nêu rõ thủy vân hình ảnh là cách nhúng thông tin vào một bức ảnh."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid217-1",
+        "sentenceEn": "Image watermarks are a practical way to embed information directly into a picture.",
+        "prosodyNoteVi": "Nhấn mạnh cụm 'practical way' và 'embed information', ngắt nhẹ sau 'way' để câu giải thích rõ ràng.",
+        "viMeaning": "Thủy vân hình ảnh là một cách thực tế để nhúng thông tin trực tiếp vào một bức ảnh."
+      }
+    ],
+    "retellingPrompts": [
+      "Explain the topics listed in Dr Mike Pound's overview of image watermarking, from metadata limits to deep learning detection."
+    ],
+    "discussionPrompts": [
+      "Should platforms require invisible watermarks on AI-generated images so viewers know where they came from?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Sharing photos and using digital media",
+      "speakingPart3Questions": [
+        "Why has verifying the authenticity of online images become more important in recent years?"
+      ],
+      "writingTask2PromptEn": "Some people believe digital platforms should label or watermark all edited and AI-generated images. To what extent do you agree or disagree?",
+      "playbookIdeaKeywords": ["digital authenticity", "image provenance", "technical safeguards"],
+      "playbookSentencePatterns": [
+        "Embedding verification data inside media files helps address concerns about manipulated images."
+      ]
+    }
+  },
+  {
+    "id": "vid-218",
+    "videoId": "9Q9WAe_aqPs",
+    "canonicalUrl": "https://www.youtube.com/watch?v=9Q9WAe_aqPs",
+    "title": "Is the Electoral College Broken?: Crash Course US Government #5",
+    "channel": "CrashCourse",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "us_elections",
+    "categoryKey": "history",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "independent",
+    "speechRate": "natural_fast",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Different countries choose their leaders in different ways. Understanding how indirect voting works helps you follow debates about fairness in elections.",
+    "warmUpVi": "Mỗi quốc gia có cách bầu chọn lãnh đạo khác nhau. Hiểu cơ chế bầu cử gián tiếp giúp bạn theo dõi các cuộc tranh luận về tính công bằng trong bầu cử.",
+    "summaryEn": "This Crash Course US Government episode examines public dissatisfaction with how presidents are elected in the United States. It explains how the Electoral College works, how electors are picked, why critics question the system, and possible reforms.",
+    "summaryVi": "Tập Crash Course về chính phủ Mỹ này phân tích sự bất mãn của công chúng đối với cách bầu tổng thống Hoa Kỳ. Nội dung giải thích cách Đại cử tri đoàn vận hành, cách chọn đại cử tri, các tranh cãi xoay quanh hệ thống và những hướng cải thiện khả thi.",
+    "learningObjectivesVi": [
+      "Hiểu cơ chế hoạt động cơ bản và cách chọn đại cử tri trong Đại cử tri đoàn của Mỹ",
+      "Nắm được lý do một bộ phận cử tri đặt câu hỏi về hệ thống bầu cử này và các đề xuất cải cách"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "voice dissatisfaction with",
+        "simpleEn": "publicly express that you are unhappy about a rule or situation",
+        "viMeaning": "bày tỏ sự không hài lòng về",
+        "exampleEn": "Many citizens voice dissatisfaction with voting procedures that seem outdated.",
+        "exampleVi": "Nhiều công dân bày tỏ sự không hài lòng về các quy trình bỏ phiếu có vẻ lỗi thời.",
+        "collocationEn": "voice dissatisfaction"
+      },
+      {
+        "chunkEn": "unpack how something works",
+        "simpleEn": "explain a complicated process step by step in a clear way",
+        "viMeaning": "phân tích rõ cách một hệ thống vận hành",
+        "exampleEn": "The host takes several minutes to unpack how the electoral system works.",
+        "exampleVi": "Người dẫn chương trình dành vài phút để phân tích rõ cách hệ thống bầu cử vận hành.",
+        "collocationEn": "unpack a concept"
+      },
+      {
+        "chunkEn": "possible solutions",
+        "simpleEn": "ideas or reforms that could fix a problem",
+        "viMeaning": "những giải pháp khả thi",
+        "exampleEn": "Lawmakers debated possible solutions to make regional representation fairer.",
+        "exampleVi": "Các nhà lập pháp đã tranh luận về những giải pháp khả thi để đại diện vùng miền công bằng hơn.",
+        "collocationEn": "propose possible solutions"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid218-1",
+        "type": "cause_effect",
+        "promptEn": "Why does the episode examine possible solutions for U.S. presidential elections?",
+        "promptVi": "Vì sao tập này xem xét các giải pháp cải thiện cho cuộc bầu cử tổng thống Mỹ?",
+        "options": [
+          { "id": "a", "textEn": "Because more people are voicing dissatisfaction with the current system" },
+          { "id": "b", "textEn": "Because the country recently abolished all state elections" },
+          { "id": "c", "textEn": "Because electors are now selected through an online lottery" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description states that more people are voicing dissatisfaction with how presidents are elected, prompting a look at controversies and solutions.",
+        "explanationVi": "Mô tả cho biết ngày càng nhiều người bày tỏ sự không hài lòng với cách bầu tổng thống, nên tập này xem xét tranh cãi và các giải pháp."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid218-1",
+        "sentenceEn": "More and more people are voicing dissatisfaction with the way presidents are elected.",
+        "prosodyNoteVi": "Đọc nối tự nhiên cụm 'more and more', nhấn mạnh 'dissatisfaction' và 'elected' ở cuối câu.",
+        "viMeaning": "Ngày càng có nhiều người bày tỏ sự không hài lòng với cách bầu chọn tổng thống."
+      }
+    ],
+    "retellingPrompts": [
+      "Summarize the main questions this Crash Course episode covers about the Electoral College."
+    ],
+    "discussionPrompts": [
+      "In a large country, should every single vote count equally nationwide, or should smaller regions keep extra representation?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "News and civic life",
+      "speakingPart3Questions": [
+        "Why do some political institutions remain unchanged even when many citizens question them?"
+      ],
+      "writingTask2PromptEn": "Some people argue that traditional election systems protect regional balance, while others think direct popular voting is fairer. Discuss both views and give your opinion.",
+      "playbookIdeaKeywords": ["civic participation", "electoral reform", "regional representation"],
+      "playbookSentencePatterns": [
+        "When citizens voice dissatisfaction with established institutions, debates about reform often follow."
+      ]
+    }
+  },
+  {
+    "id": "vid-219",
+    "videoId": "2wx65QIg65Q",
+    "canonicalUrl": "https://www.youtube.com/watch?v=2wx65QIg65Q",
+    "title": "Do Welsh People Prefer To Drink Tea or Coffee? | Easy Welsh 10",
+    "channel": "Easy Languages",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "welsh_culture",
+    "categoryKey": "culture",
+    "language": "en",
+    "accent": "international",
+    "estimatedDifficulty": "foundation",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Street interviews are a great way to hear real people talk about daily habits like drinking tea or coffee.",
+    "warmUpVi": "Các cuộc phỏng vấn đường phố là cách tuyệt vời để nghe người dân nói về thói quen hằng ngày như uống trà hay cà phê.",
+    "summaryEn": "This Easy Languages street interview episode explores whether Welsh people prefer tea or coffee. Based on the title and channel metadata, it features everyday conversations from the Easy Languages series.",
+    "summaryVi": "Tập phỏng vấn đường phố của Easy Languages này tìm hiểu xem người dân xứ Wales thích uống trà hay cà phê hơn. Dựa trên tiêu đề và thông tin kênh, video thuộc chuỗi hội thoại đời thường của Easy Languages.",
+    "learningObjectivesVi": [
+      "Làm quen với câu hỏi khảo sát đơn giản về sở thích đồ uống hằng ngày",
+      "Thực hành diễn đạt lựa chọn giữa hai thói quen phổ biến bằng tiếng Anh tự nhiên"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "prefer to drink",
+        "simpleEn": "like one beverage more than another",
+        "viMeaning": "thích uống hơn",
+        "exampleEn": "Many office workers prefer to drink coffee in the morning and tea in the afternoon.",
+        "exampleVi": "Nhiều nhân viên văn phòng thích uống cà phê vào buổi sáng và trà vào buổi chiều.",
+        "collocationEn": "prefer to"
+      },
+      {
+        "chunkEn": "street interviews",
+        "simpleEn": "short questions asked to ordinary people passing by outdoors",
+        "viMeaning": "phỏng vấn đường phố",
+        "exampleEn": "Street interviews let learners hear natural everyday answers.",
+        "exampleVi": "Các cuộc phỏng vấn đường phố giúp người học nghe những câu trả lời tự nhiên hằng ngày.",
+        "collocationEn": "conduct street interviews"
+      },
+      {
+        "chunkEn": "everyday preference",
+        "simpleEn": "a small daily choice about what someone likes better",
+        "viMeaning": "sở thích hằng ngày",
+        "exampleEn": "Choosing between tea and coffee is an everyday preference shaped by culture.",
+        "exampleVi": "Chọn giữa trà và cà phê là một sở thích hằng ngày chịu ảnh hưởng của văn hóa.",
+        "collocationEn": "personal preference"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid219-1",
+        "type": "paraphrase_match",
+        "promptEn": "Based on the video title and channel, what is the topic of this Easy Languages episode?",
+        "promptVi": "Dựa trên tiêu đề và tên kênh, chủ đề của tập Easy Languages này là gì?",
+        "options": [
+          { "id": "a", "textEn": "Asking Welsh people whether they prefer drinking tea or coffee" },
+          { "id": "b", "textEn": "Teaching professional baristas how to roast coffee beans" },
+          { "id": "c", "textEn": "Explaining the history of ancient European trade routes" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The title directly asks whether Welsh people prefer to drink tea or coffee, in an Easy Languages street-interview series.",
+        "explanationVi": "Tiêu đề đặt câu hỏi trực tiếp xem người xứ Wales thích uống trà hay cà phê trong loạt video phỏng vấn đường phố của Easy Languages."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid219-1",
+        "sentenceEn": "Do you usually prefer to drink tea or coffee when you wake up?",
+        "prosodyNoteVi": "Lên giọng nhẹ ở cuối câu hỏi lựa chọn và nhấn vào hai danh từ 'tea' và 'coffee'.",
+        "viMeaning": "Bạn thường thích uống trà hay cà phê hơn khi mới thức dậy?"
+      }
+    ],
+    "retellingPrompts": [
+      "Describe the question being explored in this Easy Languages video and how people usually explain their drink preferences."
+    ],
+    "discussionPrompts": [
+      "Do people in your hometown drink tea or coffee more often, and has that habit changed across generations?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Tea, coffee, and daily drinks",
+      "speakingPart3Questions": [
+        "How do café culture and traditional tea habits reflect broader social changes?"
+      ],
+      "writingTask2PromptEn": "Modern coffee chains have become popular in many countries with strong tea traditions. Is this a positive or negative development?",
+      "playbookIdeaKeywords": ["daily habits", "cultural traditions", "social routines"],
+      "playbookSentencePatterns": [
+        "For many people, choosing between tea and coffee depends on both family habits and work routines."
+      ]
+    }
+  },
+  {
+    "id": "vid-220",
+    "videoId": "Uc7H-NDqZB0",
+    "canonicalUrl": "https://www.youtube.com/watch?v=Uc7H-NDqZB0",
+    "title": "Street Pastors Blackwood",
+    "channel": "Kristian Mock",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "community_support",
+    "categoryKey": "psychology",
+    "language": "en",
+    "accent": "british",
+    "estimatedDifficulty": "developing",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Many towns rely on local volunteers who look out for neighbors and help keep public spaces safe and welcoming.",
+    "warmUpVi": "Nhiều thị trấn dựa vào các tình nguyện viên địa phương để quan tâm hàng xóm và giữ không gian công cộng an toàn, thân thiện.",
+    "summaryEn": "Based on the video title and short description, this clip focuses on Street Pastors Blackwood, a community outreach topic. Because the published description gives only the title topic, watch the player directly for specific stories and details.",
+    "summaryVi": "Dựa theo tiêu đề và mô tả ngắn, video xoay quanh chủ đề Street Pastors Blackwood, một hoạt động hỗ trợ cộng đồng tại địa phương. Do phần mô tả gốc chỉ nêu tên chủ đề, bạn cần xem trực tiếp trên trình phát để nắm các câu chuyện và chi tiết cụ thể.",
+    "learningObjectivesVi": [
+      "Mở rộng vốn từ vựng về hoạt động tình nguyện và hỗ trợ cộng đồng địa phương",
+      "Luyện cách đặt câu hỏi và tóm tắt thông tin khi tài liệu giới thiệu ban đầu còn ngắn gọn"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "local community",
+        "simpleEn": "the people who live in the same town or neighborhood",
+        "viMeaning": "cộng đồng địa phương",
+        "exampleEn": "Volunteer groups play a caring role in supporting the local community.",
+        "exampleVi": "Các nhóm tình nguyện đóng vai trò quan tâm và hỗ trợ cộng đồng địa phương.",
+        "collocationEn": "support the local community"
+      },
+      {
+        "chunkEn": "look out for",
+        "simpleEn": "watch carefully to make sure someone stays safe",
+        "viMeaning": "quan tâm, để mắt giúp đỡ",
+        "exampleEn": "Trained volunteers walk around town at night to look out for people who need help.",
+        "exampleVi": "Các tình nguyện viên được tập huấn đi quanh thị trấn vào buổi tối để giúp đỡ những người cần hỗ trợ.",
+        "collocationEn": "look out for each other"
+      },
+      {
+        "chunkEn": "outreach work",
+        "simpleEn": "organized help offered directly to people in public places",
+        "viMeaning": "công tác tiếp cận hỗ trợ cộng đồng",
+        "exampleEn": "Consistent outreach work builds trust between residents and volunteers.",
+        "exampleVi": "Công tác tiếp cận cộng đồng đều đặn giúp xây dựng niềm tin giữa cư dân và tình nguyện viên.",
+        "collocationEn": "community outreach"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid220-1",
+        "type": "inference",
+        "promptEn": "What can we verify from the video's title and description before watching?",
+        "promptVi": "Từ tiêu đề và mô tả video, chúng ta có thể xác nhận điều gì trước khi xem?",
+        "options": [
+          { "id": "a", "textEn": "The video is about Street Pastors Blackwood, while detailed contents are not listed in the description" },
+          { "id": "b", "textEn": "The video is an official financial report from a national bank" },
+          { "id": "c", "textEn": "The description provides a five-chapter timeline of European history" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description only states 'This video is about Street Pastors Blackwood', so specific details come from watching the video itself.",
+        "explanationVi": "Phần mô tả chỉ ghi rằng video nói về Street Pastors Blackwood, nên các chi tiết cụ thể cần xem trực tiếp trong video."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid220-1",
+        "sentenceEn": "Community volunteers can make a quiet town feel safer and more welcoming at night.",
+        "prosodyNoteVi": "Ngắt nhẹ sau 'volunteers' và nhấn vào 'safer', 'more welcoming' để thể hiện sự trân trọng.",
+        "viMeaning": "Tình nguyện viên cộng đồng có thể khiến một thị trấn yên bình trở nên an toàn và thân thiện hơn vào ban đêm."
+      }
+    ],
+    "retellingPrompts": [
+      "After watching the clip, explain who the volunteers in Blackwood are and how they help people in the area."
+    ],
+    "discussionPrompts": [
+      "What kinds of volunteer groups make the biggest difference in neighborhoods where you live?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Volunteering and neighborhood life",
+      "speakingPart3Questions": [
+        "Why are community-led support groups sometimes more approachable than official authorities?"
+      ],
+      "writingTask2PromptEn": "In many cities, local volunteers help care for vulnerable people in public spaces. Should governments fund these groups more generously?",
+      "playbookIdeaKeywords": ["volunteer support", "social cohesion", "neighborhood safety"],
+      "playbookSentencePatterns": [
+        "Grassroots volunteer networks often respond flexibly to everyday needs in local neighborhoods."
+      ]
+    }
+  },
+  {
+    "id": "vid-221",
+    "videoId": "nCJQZHBkSsU",
+    "canonicalUrl": "https://www.youtube.com/watch?v=nCJQZHBkSsU",
+    "title": "Progress 97 Cargo Ship Docking",
+    "channel": "NASA",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "space_docking",
+    "categoryKey": "astronomy",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Astronauts aboard the International Space Station need regular shipments of food, tools, and science gear delivered from Earth.",
+    "warmUpVi": "Các phi hành gia trên Trạm Vũ trụ Quốc tế cần được tiếp tế thường xuyên thực phẩm, dụng cụ và thiết bị khoa học từ Trái Đất.",
+    "summaryEn": "NASA covers the approach and autonomous docking of the unpiloted Roscosmos Progress 97 resupply spacecraft at the International Space Station after a two-day flight. The description also highlights over 25 years of continuous human presence and research aboard the station.",
+    "summaryVi": "NASA ghi lại quá trình tiếp cận và ghép nối tự động của tàu tiếp tế không người lái Roscosmos Progress 97 với Trạm Vũ trụ Quốc tế sau hành trình hai ngày. Mô tả cũng nhấn mạnh hơn 25 năm con người sống và nghiên cứu liên tục trên trạm.",
+    "learningObjectivesVi": [
+      "Hiểu cách tàu tiếp tế không người lái tiếp cận và ghép nối tự động với trạm vũ trụ",
+      "Nắm được cụm từ mô tả nghiên cứu khoa học và sự hiện diện liên tục ngoài không gian"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "autonomously dock",
+        "simpleEn": "connect two spacecraft automatically without a pilot steering by hand",
+        "viMeaning": "ghép nối tự động",
+        "exampleEn": "Modern cargo spacecraft can autonomously dock with the space station using onboard sensors.",
+        "exampleVi": "Tàu chở hàng hiện đại có thể ghép nối tự động với trạm vũ trụ nhờ các cảm biến trên tàu.",
+        "collocationEn": "dock with the station"
+      },
+      {
+        "chunkEn": "resupply spacecraft",
+        "simpleEn": "a space vehicle built to carry food, water, fuel, and equipment to astronauts",
+        "viMeaning": "tàu vũ trụ tiếp tế",
+        "exampleEn": "Every resupply spacecraft carries essential materials for ongoing experiments.",
+        "exampleVi": "Mỗi tàu vũ trụ tiếp tế đều mang theo vật tư thiết yếu cho các thí nghiệm đang diễn ra.",
+        "collocationEn": "unpiloted resupply spacecraft"
+      },
+      {
+        "chunkEn": "research breakthroughs",
+        "simpleEn": "important new scientific discoveries made through careful study",
+        "viMeaning": "những bước đột phá nghiên cứu",
+        "exampleEn": "Microgravity laboratories enable research breakthroughs that are difficult on Earth.",
+        "exampleVi": "Phòng thí nghiệm vi trọng lực giúp tạo ra những bước đột phá nghiên cứu khó thực hiện trên Trái Đất.",
+        "collocationEn": "make research breakthroughs"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid221-1",
+        "type": "paraphrase_match",
+        "promptEn": "What does the description say about how Progress 97 connects to the International Space Station?",
+        "promptVi": "Mô tả cho biết tàu Progress 97 kết nối với Trạm Vũ trụ Quốc tế bằng cách nào?",
+        "options": [
+          { "id": "a", "textEn": "It is unpiloted and docks autonomously after a two-day journey" },
+          { "id": "b", "textEn": "A crew of three pilots lands it manually on a runway" },
+          { "id": "c", "textEn": "It remains in orbit for two months before returning unloaded" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "NASA describes Progress 97 as an unpiloted resupply spacecraft that autonomously docks after a two-day journey.",
+        "explanationVi": "NASA mô tả Progress 97 là tàu tiếp tế không người lái tự động ghép nối sau hành trình hai ngày."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid221-1",
+        "sentenceEn": "For more than twenty-five years, people have lived and worked continuously aboard the International Space Station.",
+        "prosodyNoteVi": "Ngắt rõ sau 'twenty-five years', nhấn nhẹ vào 'continuously' và 'International Space Station'.",
+        "viMeaning": "Trong hơn 25 năm, con người đã sinh sống và làm việc liên tục trên Trạm Vũ trụ Quốc tế."
+      }
+    ],
+    "retellingPrompts": [
+      "Summarize the Progress 97 resupply mission and why continuous work aboard the space station matters."
+    ],
+    "discussionPrompts": [
+      "Why is international cooperation still important for space exploration and orbital research?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Space and science news",
+      "speakingPart3Questions": [
+        "Do the scientific benefits of maintaining a space station justify the high cost of resupply missions?"
+      ],
+      "writingTask2PromptEn": "Some people think space research brings valuable breakthroughs, while others believe governments should focus solely on problems on Earth. Discuss both views and give your opinion.",
+      "playbookIdeaKeywords": ["space logistics", "scientific breakthroughs", "international cooperation"],
+      "playbookSentencePatterns": [
+        "Autonomous supply missions keep long-term orbital laboratories operating safely and efficiently."
+      ]
+    }
+  },
+  {
+    "id": "vid-222",
+    "videoId": "FMJrEzK1wz4",
+    "canonicalUrl": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
+    "title": "\"No-one was close to solving The Riemann Hypothesis\" - Numberphile",
+    "channel": "Numberphile",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "prime_numbers",
+    "categoryKey": "mathematics",
+    "language": "en",
+    "accent": "british",
+    "estimatedDifficulty": "advanced",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Some famous math problems stay unsolved for generations, yet trying to solve them helps mathematicians discover new ideas.",
+    "warmUpVi": "Một số bài toán nổi tiếng vẫn chưa có lời giải qua nhiều thế hệ, nhưng nỗ lực giải chúng giúp các nhà toán học tìm ra nhiều ý tưởng mới.",
+    "summaryEn": "Numberphile speaks with Oxford mathematician and Fields Medalist James Maynard about attempts to prove the Riemann Hypothesis. The video focuses on his perspective as a prime numbers expert on how close anyone has come to a proof.",
+    "summaryVi": "Kênh Numberphile trò chuyện với nhà toán học Đại học Oxford và chủ nhân Huy chương Fields là James Maynard về các nỗ lực chứng minh Giả thuyết Riemann. Video tập trung vào góc nhìn của chuyên gia số nguyên tố này về mức độ tiến gần tới lời giải.",
+    "learningObjectivesVi": [
+      "Làm quen với cách diễn đạt của các nhà nghiên cứu khi nói về một bài toán mở nổi tiếng",
+      "Học các cụm từ thảo luận về chuyên gia học thuật, bằng chứng toán học và tiến trình nghiên cứu"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "close to solving",
+        "simpleEn": "nearly finding the correct answer or proof to a difficult problem",
+        "viMeaning": "tiến gần đến việc giải quyết",
+        "exampleEn": "Researchers admitted they were still not close to solving the century-old puzzle.",
+        "exampleVi": "Các nhà nghiên cứu thừa nhận họ vẫn chưa tiến gần đến việc giải bài toán tồn tại cả thế kỷ này.",
+        "collocationEn": "close to a solution"
+      },
+      {
+        "chunkEn": "expert on",
+        "simpleEn": "someone with deep specialist knowledge in a particular subject",
+        "viMeaning": "chuyên gia về lĩnh vực nào đó",
+        "exampleEn": "She is widely recognized as an expert on prime number distribution.",
+        "exampleVi": "Bà được công nhận rộng rãi là chuyên gia về phân bố số nguyên tố.",
+        "collocationEn": "leading expert on"
+      },
+      {
+        "chunkEn": "based at",
+        "simpleEn": "working or doing research at a specific university or institute",
+        "viMeaning": "công tác tại",
+        "exampleEn": "Professor Maynard is based at the University of Oxford.",
+        "exampleVi": "Giáo sư Maynard hiện công tác tại Đại học Oxford.",
+        "collocationEn": "based at a university"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid222-1",
+        "type": "paraphrase_match",
+        "promptEn": "Who discusses the Riemann Hypothesis proof in this Numberphile video?",
+        "promptVi": "Ai là người thảo luận về chứng minh Giả thuyết Riemann trong video Numberphile này?",
+        "options": [
+          { "id": "a", "textEn": "James Maynard, a Fields Medalist and prime numbers expert at Oxford" },
+          { "id": "b", "textEn": "A team of software engineers building a video game" },
+          { "id": "c", "textEn": "A secondary school student presenting a geometry homework project" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description introduces James Maynard as a Fields Medalist, prime numbers expert, and professor based at the University of Oxford.",
+        "explanationVi": "Mô tả giới thiệu James Maynard là chủ nhân Huy chương Fields, chuyên gia về số nguyên tố và giáo sư tại Đại học Oxford."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid222-1",
+        "sentenceEn": "Even leading experts agree that nobody has come close to proving the hypothesis yet.",
+        "prosodyNoteVi": "Nhấn vào 'leading experts' và 'close to proving', hạ giọng chắc chắn ở từ 'yet'.",
+        "viMeaning": "Ngay cả các chuyên gia hàng đầu cũng đồng ý rằng chưa ai tiến gần đến việc chứng minh giả thuyết này."
+      }
+    ],
+    "retellingPrompts": [
+      "Introduce James Maynard and explain what question this Numberphile interview explores."
+    ],
+    "discussionPrompts": [
+      "Why do mathematicians keep working on famous unsolved problems when practical applications may take decades to appear?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Mathematics and problem solving",
+      "speakingPart3Questions": [
+        "What value does pure theoretical research have for society compared with applied technology?"
+      ],
+      "writingTask2PromptEn": "Governments should invest more in pure mathematics and fundamental science even when there is no immediate commercial benefit. Do you agree or disagree?",
+      "playbookIdeaKeywords": ["pure research", "unsolved problems", "academic expertise"],
+      "playbookSentencePatterns": [
+        "Even when a foundational problem remains unsolved, investigating it deepens theoretical understanding."
+      ]
+    }
+  },
+  {
+    "id": "vid-223",
+    "videoId": "t9PF8V132Y4",
+    "canonicalUrl": "https://www.youtube.com/watch?v=t9PF8V132Y4",
+    "title": "Walmart’s New Plan to Defeat Amazon",
+    "channel": "PolyMatter",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "retail_competition",
+    "categoryKey": "geography",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Large retail companies compete not only on prices, but also on stores, warehouses, and delivery speed.",
+    "warmUpVi": "Các tập đoàn bán lẻ lớn cạnh tranh không chỉ bằng giá cả mà còn qua mạng lưới cửa hàng, kho bãi và tốc độ giao hàng.",
+    "summaryEn": "PolyMatter examines Walmart's strategy for competing with Amazon, as reflected in the video title. Because the snippet mainly lists links and source references, watch the video to follow the specific business and logistics arguments.",
+    "summaryVi": "Kênh PolyMatter phân tích chiến lược mới của Walmart nhằm cạnh tranh với Amazon, đúng như tiêu đề video nêu ra. Do phần trích mô tả chủ yếu chứa liên kết và tài liệu nguồn, bạn hãy xem video để theo dõi các lập luận cụ thể về kinh doanh và hậu cần.",
+    "learningObjectivesVi": [
+      "Nắm bắt từ vựng cơ bản về cạnh tranh chiến lược giữa các nhà bán lẻ lớn",
+      "Luyện kỹ năng tóm tắt mục tiêu kinh doanh và lợi thế cạnh tranh khi xem video phân tích"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "compete head-to-head",
+        "simpleEn": "rival another company directly in the same market",
+        "viMeaning": "cạnh tranh trực diện",
+        "exampleEn": "Traditional stores have redesigned delivery networks to compete head-to-head with online giants.",
+        "exampleVi": "Các chuỗi cửa hàng truyền thống đã thiết kế lại mạng lưới giao hàng để cạnh tranh trực diện với các gã khổng lồ trực tuyến.",
+        "collocationEn": "direct competition"
+      },
+      {
+        "chunkEn": "new plan to",
+        "simpleEn": "a fresh strategy designed to achieve a major business goal",
+        "viMeaning": "kế hoạch mới nhằm",
+        "exampleEn": "Analysts closely studied the retailer's new plan to win back online shoppers.",
+        "exampleVi": "Giới phân tích theo dõi sát kế hoạch mới của nhà bán lẻ nhằm thu hút lại người mua hàng trực tuyến.",
+        "collocationEn": "launch a new plan"
+      },
+      {
+        "chunkEn": "delivery logistics",
+        "simpleEn": "the planning and movement of goods from warehouses to customers",
+        "viMeaning": "hậu cần giao hàng",
+        "exampleEn": "Fast delivery logistics often decide which shopping platform customers choose.",
+        "exampleVi": "Hậu cần giao hàng nhanh thường quyết định khách hàng chọn nền tảng mua sắm nào.",
+        "collocationEn": "improve logistics"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid223-1",
+        "type": "inference",
+        "promptEn": "What is the central topic indicated by the video's title?",
+        "promptVi": "Chủ đề trọng tâm được thể hiện qua tiêu đề video là gì?",
+        "options": [
+          { "id": "a", "textEn": "Walmart's new strategy to compete against and beat Amazon" },
+          { "id": "b", "textEn": "How small local farms grow organic vegetables" },
+          { "id": "c", "textEn": "A tutorial on building personal websites from scratch" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The title 'Walmart’s New Plan to Defeat Amazon' directly identifies corporate retail competition between Walmart and Amazon.",
+        "explanationVi": "Tiêu đề nêu trực tiếp kế hoạch mới của Walmart nhằm cạnh tranh và vượt qua Amazon."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid223-1",
+        "sentenceEn": "Large retail companies have to adapt their delivery networks when shopping habits shift online.",
+        "prosodyNoteVi": "Ngắt nhẹ sau 'networks' để tách vế nguyên nhân và điều kiện rõ ràng.",
+        "viMeaning": "Các công ty bán lẻ lớn phải điều chỉnh mạng lưới giao hàng khi thói quen mua sắm chuyển sang trực tuyến."
+      }
+    ],
+    "retellingPrompts": [
+      "After watching PolyMatter's analysis, explain the key strengths Walmart uses in its plan to challenge Amazon."
+    ],
+    "discussionPrompts": [
+      "Do you prefer buying everyday goods from physical stores or online marketplaces, and why?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Shopping habits and online delivery",
+      "speakingPart3Questions": [
+        "How has competition between major online and physical retailers affected local shops?"
+      ],
+      "writingTask2PromptEn": "The rise of massive retail corporations and online delivery platforms has changed how people shop. Are the effects mostly positive or negative for consumers?",
+      "playbookIdeaKeywords": ["retail competition", "supply chains", "consumer convenience"],
+      "playbookSentencePatterns": [
+        "As e-commerce expands, established chains are forced to rethink how stores and warehouses work together."
+      ]
+    }
+  },
+  {
+    "id": "vid-224",
+    "videoId": "awV7FP9sAHE",
+    "canonicalUrl": "https://www.youtube.com/watch?v=awV7FP9sAHE",
+    "title": "Whatever Happened to Fire Escapes?",
+    "channel": "Practical Engineering",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "building_safety",
+    "categoryKey": "engineering",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Older city buildings often have metal stairs attached to their outside walls, while modern buildings look very different. Engineering rules change as safety designs improve.",
+    "warmUpVi": "Những tòa nhà cũ ở thành phố thường có cầu thang sắt gắn bên ngoài tường, trong khi công trình hiện đại trông rất khác. Quy chuẩn kỹ thuật thay đổi khi thiết kế an toàn được cải tiến.",
+    "summaryEn": "Practical Engineering explores why external fire escapes are becoming rare in modern construction. The description notes that writing building regulations involves messy tradeoffs rather than a single right answer, with each rule affecting buildings differently.",
+    "summaryVi": "Kênh Practical Engineering tìm hiểu vì sao cầu thang thoát hiểm gắn ngoài trời ngày càng trở nên hiếm thấy ở công trình mới. Mô tả nhấn mạnh rằng việc soạn thảo quy chuẩn xây dựng luôn đòi hỏi sự đánh đổi phức tạp thay vì một đáp án đúng duy nhất.",
+    "learningObjectivesVi": [
+      "Hiểu lý do cầu thang thoát hiểm bên ngoài dần trở thành thiết kế của quá khứ",
+      "Nắm được cách diễn đạt về quy chuẩn xây dựng và sự đánh đổi trong thiết kế kỹ thuật"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "a thing of the past",
+        "simpleEn": "something that used to be common but is rarely seen or used today",
+        "viMeaning": "điều thuộc về quá khứ",
+        "exampleEn": "External metal fire escapes are gradually becoming a thing of the past in new developments.",
+        "exampleVi": "Cầu thang thoát hiểm kim loại gắn ngoài đang dần trở thành điều thuộc về quá khứ ở các khu xây dựng mới.",
+        "collocationEn": "become a thing of the past"
+      },
+      {
+        "chunkEn": "building regulations",
+        "simpleEn": "official safety and design rules that architects and builders must follow",
+        "viMeaning": "quy chuẩn xây dựng",
+        "exampleEn": "Updated building regulations aim to protect residents during emergencies.",
+        "exampleVi": "Các quy chuẩn xây dựng được cập nhật nhằm bảo vệ cư dân trong tình huống khẩn cấp.",
+        "collocationEn": "strict building regulations"
+      },
+      {
+        "chunkEn": "involve tradeoffs",
+        "simpleEn": "require balancing competing advantages and disadvantages",
+        "viMeaning": "đòi hỏi sự đánh đổi",
+        "exampleEn": "Engineering standards often involve tradeoffs between cost, space, and safety.",
+        "exampleVi": "Các tiêu chuẩn kỹ thuật thường đòi hỏi sự đánh đổi giữa chi phí, không gian và độ an toàn.",
+        "collocationEn": "design tradeoffs"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid224-1",
+        "type": "paraphrase_match",
+        "promptEn": "What point does the description make about writing building regulations?",
+        "promptVi": "Mô tả nêu nhận định gì về việc xây dựng các quy chuẩn công trình?",
+        "options": [
+          { "id": "a", "textEn": "It is a messy process with tradeoffs rather than one simple right answer" },
+          { "id": "b", "textEn": "Every building around the world uses identical fire safety stairs" },
+          { "id": "c", "textEn": "Old external fire escapes are now mandatory on every new skyscraper" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description explains that writing building regulations is messy, rarely has a single right answer, and involves tradeoffs that affect buildings differently.",
+        "explanationVi": "Mô tả giải thích việc viết quy chuẩn xây dựng rất phức tạp, hiếm khi có một đáp án đúng duy nhất mà luôn gồm các đánh đổi khác nhau."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid224-1",
+        "sentenceEn": "Writing building regulations is a complex process with tradeoffs that affect every structure differently.",
+        "prosodyNoteVi": "Nhấn vào 'complex process' và 'tradeoffs', giữ nhịp đều ở cụm cuối 'differently'.",
+        "viMeaning": "Việc xây dựng quy chuẩn công trình là một quá trình phức tạp với những sự đánh đổi tác động khác nhau đến từng tòa nhà."
+      }
+    ],
+    "retellingPrompts": [
+      "Explain why external fire escapes are disappearing and what Practical Engineering notes about building codes and tradeoffs."
+    ],
+    "discussionPrompts": [
+      "When cities update safety codes, how should they balance preserving historic buildings with modern safety standards?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Buildings and architecture in your city",
+      "speakingPart3Questions": [
+        "Why is it important for governments to update building safety regulations over time?"
+      ],
+      "writingTask2PromptEn": "Some people believe historic city buildings should be preserved in their original style, while others argue modern safety and efficiency upgrades must come first. Discuss both views.",
+      "playbookIdeaKeywords": ["urban safety", "regulatory tradeoffs", "architectural design"],
+      "playbookSentencePatterns": [
+        "Setting practical safety standards rarely offers a single ideal solution because every design involves tradeoffs."
+      ]
+    }
+  },
+  {
+    "id": "vid-225",
+    "videoId": "fRFtKdojTf4",
+    "canonicalUrl": "https://www.youtube.com/watch?v=fRFtKdojTf4",
+    "title": "Too tired to speak English? | $5 Black Friday",
+    "channel": "Rachel's English",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "english_fluency",
+    "categoryKey": "pronunciation",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "foundation",
+    "speechRate": "slow_clear",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Many learners notice that speaking a second language feels much harder late at night when their energy is low.",
+    "warmUpVi": "Nhiều người học nhận thấy việc nói ngoại ngữ trở nên khó khăn hơn hẳn vào cuối ngày khi năng lượng đã cạn.",
+    "summaryEn": "Rachel addresses why speaking English feels harder at the end of a long day when learners are tired and a second language takes extra mental effort. The video also promotes a Black Friday anniversary offer for Rachel's English Academy focused on making pronunciation a habit.",
+    "summaryVi": "Cô Rachel giải thích vì sao việc nói tiếng Anh trở nên khó hơn vào cuối một ngày dài, khi người học mệt mỏi và ngôn ngữ thứ hai đòi hỏi thêm nhiều năng lượng. Video cũng giới thiệu ưu đãi Black Friday cho khóa học luyện phát âm thành thói quen của Rachel's English Academy.",
+    "learningObjectivesVi": [
+      "Hiểu vì sao sự mệt mỏi cuối ngày làm giảm độ trôi chảy khi nói ngoại ngữ",
+      "Nắm các cụm từ nói về thói quen phát âm và nỗ lực tinh thần khi giao tiếp"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "at the end of a long day",
+        "simpleEn": "late in the evening after many hours of work or study",
+        "viMeaning": "vào cuối một ngày dài",
+        "exampleEn": "Speaking clearly at the end of a long day can feel exhausting in a second language.",
+        "exampleVi": "Nói rõ ràng vào cuối một ngày dài có thể gây mệt mỏi khi dùng ngôn ngữ thứ hai.",
+        "collocationEn": "a long day"
+      },
+      {
+        "chunkEn": "take extra energy",
+        "simpleEn": "require more effort and focus than usual",
+        "viMeaning": "tốn thêm năng lượng",
+        "exampleEn": "Translating every sentence in your head tends to take extra energy.",
+        "exampleVi": "Việc dịch từng câu trong đầu thường tốn thêm rất nhiều năng lượng.",
+        "collocationEn": "require extra effort"
+      },
+      {
+        "chunkEn": "become a habit",
+        "simpleEn": "turn into something you do smoothly without needing to think hard",
+        "viMeaning": "trở thành thói quen",
+        "exampleEn": "Daily short practice helps good pronunciation become a habit.",
+        "exampleVi": "Luyện tập ngắn mỗi ngày giúp phát âm chuẩn trở thành thói quen.",
+        "collocationEn": "build a daily habit"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid225-1",
+        "type": "cause_effect",
+        "promptEn": "According to the description, why does speaking English become harder when you are tired?",
+        "promptVi": "Theo mô tả, vì sao việc nói tiếng Anh trở nên khó hơn khi bạn mệt mỏi?",
+        "options": [
+          { "id": "a", "textEn": "Because speaking a second language takes extra energy when you are tired" },
+          { "id": "b", "textEn": "Because English grammar rules change every evening" },
+          { "id": "c", "textEn": "Because native speakers stop using pronunciation after sunset" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description explains that at the end of a long day when you are tired, a second language takes extra energy unless speaking becomes a habit.",
+        "explanationVi": "Mô tả nêu rằng vào cuối ngày dài khi mệt mỏi, ngôn ngữ thứ hai tiêu tốn thêm năng lượng nếu chưa thành thói quen."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid225-1",
+        "sentenceEn": "When you are tired at the end of a long day, speaking a second language takes extra energy.",
+        "prosodyNoteVi": "Ngắt nhẹ sau 'long day', nhấn rõ vào 'tired', 'second language' và 'extra energy'.",
+        "viMeaning": "Khi bạn mệt mỏi vào cuối một ngày dài, việc nói ngôn ngữ thứ hai tốn thêm rất nhiều năng lượng."
+      }
+    ],
+    "retellingPrompts": [
+      "Explain Rachel's point about tiredness, mental energy, and turning English pronunciation into a habit."
+    ],
+    "discussionPrompts": [
+      "What time of day do you speak English most comfortably, and how do you practice when you feel tired?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Daily routines and energy levels",
+      "speakingPart3Questions": [
+        "Why is consistent daily practice often more effective for language learners than long weekend study sessions?"
+      ],
+      "writingTask2PromptEn": "Some learners focus mainly on memorizing grammar rules, while others spend more time practicing pronunciation and speaking habits. Which approach is more effective?",
+      "playbookIdeaKeywords": ["speaking habits", "cognitive load", "consistent practice"],
+      "playbookSentencePatterns": [
+        "Once pronunciation patterns become automatic, learners spend far less mental energy forming sentences."
+      ]
+    }
+  },
+  {
+    "id": "vid-226",
+    "videoId": "rCM6dvK2Hjg",
+    "canonicalUrl": "https://www.youtube.com/watch?v=rCM6dvK2Hjg",
+    "title": "NASA’s Next Monster Telescope",
+    "channel": "Real Engineering",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "space_telescopes",
+    "categoryKey": "engineering",
+    "language": "en",
+    "accent": "international",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Space telescopes allow astronomers to look far back into cosmic history without Earth's atmosphere blurring the view.",
+    "warmUpVi": "Kính viễn vọng không gian giúp các nhà thiên văn quan sát sâu vào lịch sử vũ trụ mà không bị khí quyển Trái Đất làm mờ hình ảnh.",
+    "summaryEn": "Real Engineering focuses on the engineering of NASA's next major space telescope, identified in the Nebula video slug in the description as the Nancy Grace Roman Space Telescope. Watch the video directly to explore the optical and spacecraft design details.",
+    "summaryVi": "Kênh Real Engineering tìm hiểu kỹ thuật chế tạo kính viễn vọng không gian lớn tiếp theo của NASA, được ghi trong đường dẫn Nebula ở phần mô tả là Kính viễn vọng Không gian Nancy Grace Roman. Hãy xem trực tiếp video để nắm chi tiết về thiết kế quang học và tàu vũ trụ.",
+    "learningObjectivesVi": [
+      "Nhận biết tên dự án kính viễn vọng tiếp theo của NASA từ thông tin gốc",
+      "Làm quen với từ vựng mô tả kỹ thuật hàng không vũ trụ và công cụ quan sát thiên văn"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "space observatory",
+        "simpleEn": "a telescope placed in space to study stars, galaxies, and planets",
+        "viMeaning": "đài quan sát không gian",
+        "exampleEn": "Building a new space observatory requires years of precision optical testing.",
+        "exampleVi": "Chế tạo một đài quan sát không gian mới đòi hỏi nhiều năm thử nghiệm quang học chính xác.",
+        "collocationEn": "launch a space observatory"
+      },
+      {
+        "chunkEn": "engineering challenge",
+        "simpleEn": "a difficult technical problem that designers must solve safely",
+        "viMeaning": "thách thức kỹ thuật",
+        "exampleEn": "Keeping sensitive mirrors stable in space is a major engineering challenge.",
+        "exampleVi": "Giữ cho các tấm gương nhạy cảm ổn định ngoài không gian là một thách thức kỹ thuật lớn.",
+        "collocationEn": "overcome an engineering challenge"
+      },
+      {
+        "chunkEn": "deep space",
+        "simpleEn": "the vast region of the universe far beyond Earth and the Moon",
+        "viMeaning": "vũ trụ sâu thẳm",
+        "exampleEn": "Powerful telescopes capture faint light traveling from deep space.",
+        "exampleVi": "Các kính viễn vọng mạnh thu nhận ánh sáng yếu ớt truyền từ vũ trụ sâu thẳm.",
+        "collocationEn": "explore deep space"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid226-1",
+        "type": "inference",
+        "promptEn": "Which NASA telescope does the description's Nebula link identify as the subject of this video?",
+        "promptVi": "Đường dẫn Nebula trong phần mô tả xác định video này nói về kính viễn vọng nào của NASA?",
+        "options": [
+          { "id": "a", "textEn": "The Nancy Grace Roman telescope" },
+          { "id": "b", "textEn": "An underwater ocean sonar buoy" },
+          { "id": "c", "textEn": "A pocket microscope for school biology labs" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The Nebula link in the description specifically names 'the-insane-engineering-of-the-nancy-grace-roman-telescope'.",
+        "explanationVi": "Đường dẫn Nebula trong mô tả nhắc rõ tên kính viễn vọng Nancy Grace Roman."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid226-1",
+        "sentenceEn": "Designing a massive space telescope pushes precision engineering to new limits.",
+        "prosodyNoteVi": "Nhấn vào 'massive space telescope' và 'new limits', giữ nhịp dứt khoát.",
+        "viMeaning": "Việc thiết kế một kính viễn vọng không gian khổng lồ đưa kỹ thuật chính xác đến những giới hạn mới."
+      }
+    ],
+    "retellingPrompts": [
+      "After watching, describe what makes the Nancy Grace Roman telescope different from earlier observatories."
+    ],
+    "discussionPrompts": [
+      "Why do space agencies keep designing larger or wider-field telescopes even after previous missions succeeded?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Astronomy and looking at the night sky",
+      "speakingPart3Questions": [
+        "How does public interest in space photography inspire young people to study engineering or science?"
+      ],
+      "writingTask2PromptEn": "Large scientific projects like space telescopes cost billions of dollars. Is this money well spent on expanding human knowledge?",
+      "playbookIdeaKeywords": ["space engineering", "precision optics", "scientific curiosity"],
+      "playbookSentencePatterns": [
+        "Each new generation of space observatories relies on advances in optics, materials, and thermal control."
+      ]
+    }
+  },
+  {
+    "id": "vid-227",
+    "videoId": "WtQ64nSbdY4",
+    "canonicalUrl": "https://www.youtube.com/watch?v=WtQ64nSbdY4",
+    "title": "What Everyone Sees... But I Don't (The Johari Window) - Smarter Every Day 314",
+    "channel": "SmarterEveryDay",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "self_awareness",
+    "categoryKey": "engineering",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "developing",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Sometimes other people notice habits or strengths in us that we do not notice ourselves. A simple model called the Johari Window helps explain those blind spots.",
+    "warmUpVi": "Đôi khi người khác nhận ra ở chúng ta những thói quen hoặc điểm mạnh mà chính ta không tự thấy. Mô hình Cửa sổ Johari giúp lý giải các điểm mù này.",
+    "summaryEn": "SmarterEveryDay episode 314 focuses on the Johari Window, exploring what others can see about us that we ourselves miss. The description includes a link to a printable Johari Window worksheet alongside sponsor information.",
+    "summaryVi": "Tập 314 của SmarterEveryDay khai thác mô hình Cửa sổ Johari, nói về những điều người khác nhìn thấy ở ta nhưng bản thân ta lại không nhận ra. Mô tả cũng đính kèm liên kết tới bản in Cửa sổ Johari để người xem thực hành.",
+    "learningObjectivesVi": [
+      "Làm quen với khái niệm Cửa sổ Johari và ý tưởng về điểm mù trong nhận thức bản thân",
+      "Học cách diễn đạt về phản hồi từ người khác và sự tự nhận thức"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "blind spot",
+        "simpleEn": "something about your behavior or thinking that others notice but you miss",
+        "viMeaning": "điểm mù trong nhận thức",
+        "exampleEn": "Honest feedback from friends can reveal a blind spot in how we communicate.",
+        "exampleVi": "Phản hồi chân thành từ bạn bè có thể giúp ta nhận ra một điểm mù trong cách giao tiếp.",
+        "collocationEn": "personal blind spot"
+      },
+      {
+        "chunkEn": "see yourself clearly",
+        "simpleEn": "understand your own habits, strengths, and weaknesses honestly",
+        "viMeaning": "nhìn nhận bản thân rõ ràng",
+        "exampleEn": "Reflection exercises help people see themselves clearly in team settings.",
+        "exampleVi": "Các bài tập tự suy ngẫm giúp mọi người nhìn nhận bản thân rõ ràng hơn khi làm việc nhóm.",
+        "collocationEn": "self-reflection"
+      },
+      {
+        "chunkEn": "open to feedback",
+        "simpleEn": "willing to listen calmly when others share observations about you",
+        "viMeaning": "cởi mở đón nhận góp ý",
+        "exampleEn": "Being open to feedback helps learners improve much faster.",
+        "exampleVi": "Cởi mở đón nhận góp ý giúp người học tiến bộ nhanh hơn nhiều.",
+        "collocationEn": "constructive feedback"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid227-1",
+        "type": "inference",
+        "promptEn": "What concept does this SmarterEveryDay episode examine?",
+        "promptVi": "Tập SmarterEveryDay này tìm hiểu khái niệm nào?",
+        "options": [
+          { "id": "a", "textEn": "The Johari Window, focusing on things everyone else sees that you do not" },
+          { "id": "b", "textEn": "How glass windows are manufactured in industrial factories" },
+          { "id": "c", "textEn": "Why weather forecasts differ between coastal and mountain towns" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The title and printable worksheet link clearly identify the Johari Window and what others see that we do not.",
+        "explanationVi": "Tiêu đề và liên kết bảng thực hành trong mô tả cho thấy video nói về Cửa sổ Johari và những điều người khác thấy nhưng ta không tự nhận ra."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid227-1",
+        "sentenceEn": "Sometimes the people around us notice habits that stay completely hidden from our own view.",
+        "prosodyNoteVi": "Nhấn nhẹ vào 'notice habits' và 'completely hidden' để làm nổi bật sự đối lập.",
+        "viMeaning": "Đôi khi những người xung quanh nhận ra các thói quen hoàn toàn khuất khỏi góc nhìn của chính chúng ta."
+      }
+    ],
+    "retellingPrompts": [
+      "Explain what the Johari Window tries to illustrate after watching this episode."
+    ],
+    "discussionPrompts": [
+      "Why can it feel uncomfortable to hear honest observations from friends or coworkers, even when they want to help?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Friends and personal strengths",
+      "speakingPart3Questions": [
+        "How does feedback from peers help people develop better communication skills?"
+      ],
+      "writingTask2PromptEn": "Self-awareness is just as important as technical skill for career success. To what extent do you agree or disagree?",
+      "playbookIdeaKeywords": ["self-awareness", "peer feedback", "personal blind spots"],
+      "playbookSentencePatterns": [
+        "Comparing our own perspective with how others experience us is a practical way to uncover blind spots."
+      ]
+    }
+  },
+  {
+    "id": "vid-228",
+    "videoId": "SRTivV6GlJw",
+    "canonicalUrl": "https://www.youtube.com/watch?v=SRTivV6GlJw",
+    "title": "The most teachable moments might happen when parents aren’t there #TEDTalks",
+    "channel": "TED",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "child_independence",
+    "categoryKey": "culture",
+    "language": "en",
+    "accent": "international",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Children often learn confidence by solving small everyday problems on their own without an adult stepping in right away.",
+    "warmUpVi": "Trẻ em thường học được sự tự tin khi tự giải quyết các vấn đề nhỏ hằng ngày mà không có người lớn can thiệp ngay lập tức.",
+    "summaryEn": "Speaker Lenore Skenazy, cofounder of Let Grow, argues that constant adult supervision and micromanaging playtime have increased anxiety for both kids and parents. With humor, she highlights the benefits of giving children more free-range independence.",
+    "summaryVi": "Diễn giả Lenore Skenazy, đồng sáng lập tổ chức Let Grow, cho rằng việc người lớn giám sát quá chặt và kiểm soát giờ chơi đã làm gia tăng lo âu cho cả trẻ em lẫn phụ huynh. Với giọng điệu hài hước, bà nêu bật lợi ích khi cho trẻ tự lập nhiều hơn.",
+    "learningObjectivesVi": [
+      "Nắm được lập luận về tác động của việc bảo bọc quá mức lên sự lo âu của trẻ và cha mẹ",
+      "Học từ vựng miêu tả tính tự lập của trẻ nhỏ và phong cách nuôi dạy con"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "teachable moments",
+        "simpleEn": "everyday situations where someone naturally learns an important life lesson",
+        "viMeaning": "những khoảnh khắc giúp học hỏi tự nhiên",
+        "exampleEn": "Small disagreements during play often become valuable teachable moments for kids.",
+        "exampleVi": "Những bất đồng nhỏ khi vui chơi thường trở thành khoảnh khắc học hỏi quý giá cho trẻ.",
+        "collocationEn": "valuable teachable moment"
+      },
+      {
+        "chunkEn": "crisis of anxiety",
+        "simpleEn": "a widespread situation where many people feel constant worry and stress",
+        "viMeaning": "cuộc khủng hoảng lo âu",
+        "exampleEn": "Over-scheduling every free hour can contribute to a crisis of anxiety among students.",
+        "exampleVi": "Việc sắp lịch kín từng giờ rảnh có thể góp phần gây ra tình trạng lo âu ở học sinh.",
+        "collocationEn": "childhood anxiety"
+      },
+      {
+        "chunkEn": "childhood independence",
+        "simpleEn": "giving young people safe space to make decisions and act on their own",
+        "viMeaning": "sự tự lập thời thơ ấu",
+        "exampleEn": "Walking short errands nearby is one way families encourage childhood independence.",
+        "exampleVi": "Tự đi làm những việc vặt gần nhà là một cách các gia đình khuyến khích sự tự lập cho trẻ.",
+        "collocationEn": "normalize independence"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid228-1",
+        "type": "cause_effect",
+        "promptEn": "According to Lenore Skenazy in the description, what has constant hovering and micromanaging playtime created?",
+        "promptVi": "Theo phần mô tả về bài nói của Lenore Skenazy, việc người lớn giám sát và kiểm soát giờ chơi liên tục đã dẫn tới điều gì?",
+        "options": [
+          { "id": "a", "textEn": "A crisis of anxiety in both children and parents" },
+          { "id": "b", "textEn": "A sharp drop in school enrollment across cities" },
+          { "id": "c", "textEn": "Complete independence for toddlers before age three" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description states that micromanaging playtime, hovering, and texting have created a crisis of anxiety in both children and parents.",
+        "explanationVi": "Mô tả nêu rõ việc kiểm soát giờ chơi, giám sát sát sao và nhắn tin liên tục đã tạo ra cuộc khủng hoảng lo âu cho cả trẻ em lẫn phụ huynh."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid228-1",
+        "sentenceEn": "Giving children a little more room to explore builds confidence in both kids and parents.",
+        "prosodyNoteVi": "Ngắt nhẹ sau 'explore', nhấn mạnh 'confidence' và hai danh từ 'kids', 'parents'.",
+        "viMeaning": "Cho trẻ thêm một chút không gian tự khám phá sẽ xây dựng sự tự tin cho cả trẻ em lẫn phụ huynh."
+      }
+    ],
+    "retellingPrompts": [
+      "Summarize Lenore Skenazy's concern about over-parenting and her case for normalizing childhood independence."
+    ],
+    "discussionPrompts": [
+      "At what age should children be allowed to walk to school or solve minor conflicts without adults stepping in?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Childhood games and growing up",
+      "speakingPart3Questions": [
+        "Why do modern parents often worry more about letting children play outdoors unsupervised than past generations did?"
+      ],
+      "writingTask2PromptEn": "In many countries, children today have less unstructured free time and independence than previous generations. Why is this happening, and is it a positive or negative trend?",
+      "playbookIdeaKeywords": ["childhood independence", "overprotective parenting", "resilience"],
+      "playbookSentencePatterns": [
+        "When adults step back from minor challenges, children gain the confidence to solve problems independently."
+      ]
+    }
+  },
+  {
+    "id": "vid-229",
+    "videoId": "1jPdehG3Hms",
+    "canonicalUrl": "https://www.youtube.com/watch?v=1jPdehG3Hms",
+    "title": "Claude AI Solved The Secret Of Black Holes",
+    "channel": "Two Minute Papers",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "ai_physics",
+    "categoryKey": "artificial_intelligence",
+    "language": "en",
+    "accent": "international",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Scientists are starting to test whether AI assistants can help with difficult physics and math calculations.",
+    "warmUpVi": "Các nhà khoa học đang bắt đầu thử nghiệm xem trợ lý AI có thể hỗ trợ những phép tính vật lý và toán học phức tạp hay không.",
+    "summaryEn": "Two Minute Papers discusses research connecting Claude AI with black hole physics, referencing Anthropic's published research page and an academic paper link in the description. Watch the video to see what specific calculations or physics results the paper presents.",
+    "summaryVi": "Kênh Two Minute Papers giới thiệu nghiên cứu liên quan đến việc ứng dụng Claude AI trong vật lý hố đen, có dẫn liên kết bài nghiên cứu của Anthropic và bài báo khoa học trong phần mô tả. Hãy xem video để biết cụ thể mô hình AI hỗ trợ phép tính hay kết quả nào.",
+    "learningObjectivesVi": [
+      "Làm quen với cách theo dõi và kiểm chứng tin tức khoa học về AI qua bài báo gốc",
+      "Học các cụm từ thảo luận về hợp tác giữa trí tuệ nhân tạo và nghiên cứu vật lý lý thuyết"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "black hole physics",
+        "simpleEn": "the scientific study of gravity and space around collapsed massive stars",
+        "viMeaning": "vật lý hố đen",
+        "exampleEn": "Researchers tested whether AI models could assist with equations in black hole physics.",
+        "exampleVi": "Các nhà nghiên cứu đã thử nghiệm xem mô hình AI có thể hỗ trợ giải phương trình trong vật lý hố đen hay không.",
+        "collocationEn": "theoretical physics"
+      },
+      {
+        "chunkEn": "scientific paper",
+        "simpleEn": "a formal written report where researchers share methods and results",
+        "viMeaning": "bài báo khoa học",
+        "exampleEn": "Reading the original scientific paper helps viewers check what a headline actually claims.",
+        "exampleVi": "Đọc bài báo khoa học gốc giúp người xem kiểm chứng nội dung thực sự sau một tiêu đề.",
+        "collocationEn": "publish a paper"
+      },
+      {
+        "chunkEn": "assist researchers",
+        "simpleEn": "help scientists explore ideas, write code, or check calculations",
+        "viMeaning": "hỗ trợ các nhà nghiên cứu",
+        "exampleEn": "New AI tools may assist researchers by speeding up symbolic derivations.",
+        "exampleVi": "Các công cụ AI mới có thể hỗ trợ nhà nghiên cứu bằng cách đẩy nhanh quá trình biến đổi công thức.",
+        "collocationEn": "AI research assistant"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid229-1",
+        "type": "inference",
+        "promptEn": "What primary sources are linked in the description to support this Two Minute Papers episode?",
+        "promptVi": "Phần mô tả của tập Two Minute Papers này dẫn nguồn gốc nào để minh chứng cho chủ đề?",
+        "options": [
+          { "id": "a", "textEn": "An Anthropic research post and a paper on Claude black hole physics" },
+          { "id": "b", "textEn": "A cooking blog with recipes for kitchen baking" },
+          { "id": "c", "textEn": "A travel brochure about national parks in Canada" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description links to Anthropic's research article on Claude black hole physics and a research paper archive URL.",
+        "explanationVi": "Mô tả dẫn liên kết tới bài nghiên cứu của Anthropic về Claude và vật lý hố đen cùng đường dẫn bài báo khoa học."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid229-1",
+        "sentenceEn": "Scientists are testing how language models can assist with complex equations in physics.",
+        "prosodyNoteVi": "Nhấn vào 'language models', 'assist' và 'complex equations' để giữ mạch câu rõ ràng.",
+        "viMeaning": "Các nhà khoa học đang thử nghiệm cách mô hình ngôn ngữ có thể hỗ trợ giải các phương trình phức tạp trong vật lý."
+      }
+    ],
+    "retellingPrompts": [
+      "After watching, explain what specific task Claude AI performed in the black hole physics paper."
+    ],
+    "discussionPrompts": [
+      "How carefully should science media explain AI breakthroughs so headlines do not exaggerate what the software actually did?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Artificial intelligence and science news",
+      "speakingPart3Questions": [
+        "Can AI tools meaningfully contribute to scientific discovery, or should humans remain responsible for verifying every conclusion?"
+      ],
+      "writingTask2PromptEn": "Artificial intelligence is increasingly used in academic and scientific research. What are the main benefits and risks of relying on AI in research?",
+      "playbookIdeaKeywords": ["AI research tools", "scientific verification", "human oversight"],
+      "playbookSentencePatterns": [
+        "While AI systems can accelerate technical calculations, human scientists must verify the physical meaning of every result."
+      ]
+    }
+  },
+  {
+    "id": "vid-230",
+    "videoId": "uuYpEPqCYYs",
+    "canonicalUrl": "https://www.youtube.com/watch?v=uuYpEPqCYYs",
+    "title": "How to Pronounce: Studying pauses and connections",
+    "channel": "VOA Learning English",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "connected_speech",
+    "categoryKey": "life_skills",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "foundation",
+    "speechRate": "slow_clear",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Clear spoken English depends not only on individual sounds, but also on where speakers pause and how they link words together.",
+    "warmUpVi": "Nói tiếng Anh rõ ràng không chỉ phụ thuộc vào từng âm đơn lẻ mà còn ở chỗ người nói ngắt nghỉ và nối âm như thế nào.",
+    "summaryEn": "VOA Learning English presents a pronunciation lesson focused on studying pauses and connections in spoken English. The channel aims to help learners worldwide build vocabulary, strengthen speaking skills, and communicate effectively at work, school, and in daily life.",
+    "summaryVi": "VOA Learning English giới thiệu bài học phát âm tập trung vào việc quan sát cách ngắt nghỉ và nối từ trong tiếng Anh nói. Kênh hướng tới việc giúp người học toàn cầu mở rộng từ vựng, rèn kỹ năng nói và giao tiếp hiệu quả trong công việc, học tập và đời sống.",
+    "learningObjectivesVi": [
+      "Nhận biết tầm quan trọng của việc ngắt nhịp và nối âm khi luyện phát âm tiếng Anh",
+      "Áp dụng kỹ thuật nghe và bắt chước chỗ ngắt câu trong giao tiếp hằng ngày"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "pauses and connections",
+        "simpleEn": "short breaks between word groups and smooth links between words",
+        "viMeaning": "chỗ ngắt nghỉ và cách nối âm",
+        "exampleEn": "Paying attention to pauses and connections makes long sentences much easier to follow.",
+        "exampleVi": "Chú ý tới chỗ ngắt nghỉ và cách nối âm giúp câu dài trở nên dễ theo dõi hơn nhiều.",
+        "collocationEn": "natural pauses"
+      },
+      {
+        "chunkEn": "strengthen speaking skills",
+        "simpleEn": "practice in a focused way so your spoken communication becomes clearer",
+        "viMeaning": "củng cố kỹ năng nói",
+        "exampleEn": "Short shadowing exercises can steadily strengthen speaking skills.",
+        "exampleVi": "Các bài tập nhại theo ngắn có thể giúp củng cố kỹ năng nói một cách đều đặn.",
+        "collocationEn": "speaking skills"
+      },
+      {
+        "chunkEn": "work, school, and everyday life",
+        "simpleEn": "all the main real-world situations where people need to communicate",
+        "viMeaning": "công việc, trường học và đời sống hằng ngày",
+        "exampleEn": "Clear rhythm helps you communicate with confidence at work, school, and everyday life.",
+        "exampleVi": "Nhịp điệu rõ ràng giúp bạn giao tiếp tự tin trong công việc, trường học và đời sống hằng ngày.",
+        "collocationEn": "everyday life"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid230-1",
+        "type": "paraphrase_match",
+        "promptEn": "What specific pronunciation focus does the title highlight?",
+        "promptVi": "Tiêu đề video nhấn mạnh trọng tâm phát âm cụ thể nào?",
+        "options": [
+          { "id": "a", "textEn": "Studying pauses and connections between spoken words" },
+          { "id": "b", "textEn": "Memorizing silent letters in medieval English poetry" },
+          { "id": "c", "textEn": "Writing formal business emails without contractions" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The title 'How to Pronounce: Studying pauses and connections' clearly identifies pauses and word connections as the lesson focus.",
+        "explanationVi": "Tiêu đề nêu rõ trọng tâm bài học là nghiên cứu chỗ ngắt nghỉ và sự nối kết giữa các từ khi phát âm."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid230-1",
+        "sentenceEn": "Studying pauses and connections helps you speak clearly for work, school, and everyday life.",
+        "prosodyNoteVi": "Ngắt nhẹ sau 'connections', đọc liền mạch cụm liệt kê 'work, school, and everyday life' với ngữ điệu lên nhẹ ở hai mục đầu.",
+        "viMeaning": "Việc học cách ngắt nghỉ và nối âm giúp bạn nói rõ ràng trong công việc, trường học và đời sống hằng ngày."
+      }
+    ],
+    "retellingPrompts": [
+      "Explain why studying pauses and word connections improves both listening comprehension and speaking clarity."
+    ],
+    "discussionPrompts": [
+      "Do you find individual English sounds or fast word linking harder when listening to news broadcasts?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Learning pronunciation and speaking clearly",
+      "speakingPart3Questions": [
+        "Why is rhythm and pausing often more important for clear communication than having a native-like accent?"
+      ],
+      "writingTask2PromptEn": "Some language classes focus heavily on accent reduction, while others prioritize clear communication and natural pacing. Which goal is more practical for learners?",
+      "playbookIdeaKeywords": ["speech rhythm", "connected speech", "intelligibility"],
+      "playbookSentencePatterns": [
+        "Using natural pauses between ideas gives listeners time to process key information."
+      ]
+    }
+  },
+  {
+    "id": "vid-231",
+    "videoId": "xlNKNnXdtN4",
+    "canonicalUrl": "https://www.youtube.com/watch?v=xlNKNnXdtN4",
+    "title": "These ponds help support half the people on Earth",
+    "channel": "Veritasium",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "earth_resources",
+    "categoryKey": "physics",
+    "language": "en",
+    "accent": "international",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Bright blue evaporation ponds in dry desert areas look unusual from the sky, yet they play a surprisingly large role in global supply chains.",
+    "warmUpVi": "Những hồ bay hơi màu xanh sáng giữa vùng sa mạc khô cằn trông rất lạ mắt từ trên cao, nhưng lại đóng vai trò lớn bất ngờ trong chuỗi cung ứng toàn cầu.",
+    "summaryEn": "Veritasium investigates bright electric blue ponds located in the middle of the Utah desert. The title and description ask why they keep changing color and how they help support half of Earth's population.",
+    "summaryVi": "Kênh Veritasium tìm hiểu về những hồ nước màu xanh dương rực rỡ nằm giữa sa mạc Utah. Tiêu đề và mô tả đặt câu hỏi vì sao màu nước của chúng liên tục thay đổi và vì sao những hồ này góp phần nuôi sống một nửa dân số Trái Đất.",
+    "learningObjectivesVi": [
+      "Làm quen với cách đặt câu hỏi khoa học gợi tò mò về hiện tượng tự nhiên và sản xuất tài nguyên",
+      "Thực hành diễn đạt mối liên hệ giữa khoáng sản, màu sắc vật lý và đời sống toàn cầu"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "in the middle of",
+        "simpleEn": "located deep inside an area, far from cities or the edges",
+        "viMeaning": "ở ngay giữa",
+        "exampleEn": "Bright blue evaporation ponds sit in the middle of the dry Utah desert.",
+        "exampleVi": "Những hồ bay hơi màu xanh sáng nằm ngay giữa vùng sa mạc khô hạn ở Utah.",
+        "collocationEn": "middle of the desert"
+      },
+      {
+        "chunkEn": "keep changing color",
+        "simpleEn": "shift repeatedly from one shade to another over time",
+        "viMeaning": "liên tục thay đổi màu sắc",
+        "exampleEn": "Visitors wonder why the mineral pools keep changing color across the seasons.",
+        "exampleVi": "Du khách thắc mắc vì sao các hồ khoáng này liên tục thay đổi màu sắc qua các mùa.",
+        "collocationEn": "change color"
+      },
+      {
+        "chunkEn": "support half the population",
+        "simpleEn": "provide essential resources needed to feed or sustain billions of people",
+        "viMeaning": "góp phần nuôi sống một nửa dân số",
+        "exampleEn": "Key agricultural minerals help support half the population on Earth.",
+        "exampleVi": "Những khoáng chất nông nghiệp thiết yếu góp phần nuôi sống một nửa dân số Trái Đất.",
+        "collocationEn": "global food supply"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid231-1",
+        "type": "paraphrase_match",
+        "promptEn": "What two questions does the video description ask about the ponds in Utah?",
+        "promptVi": "Phần mô tả đặt ra hai câu hỏi nào về những hồ nước ở bang Utah?",
+        "options": [
+          { "id": "a", "textEn": "What the electric blue ponds are and why they keep changing color" },
+          { "id": "b", "textEn": "How deep-sea submarines explore underground caves" },
+          { "id": "c", "textEn": "Why coastal storms freeze freshwater rivers in summer" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description directly asks: 'What are these electric blue ponds in the middle of the Utah desert? And why do they keep changing color?'",
+        "explanationVi": "Mô tả đặt trực tiếp hai câu hỏi: những hồ xanh ở sa mạc Utah là gì và vì sao chúng liên tục đổi màu."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid231-1",
+        "sentenceEn": "What are these electric blue ponds in the Utah desert, and why do they keep changing color?",
+        "prosodyNoteVi": "Ngắt nhẹ ở dấu phẩy trước 'and', lên nhẹ ở 'desert' rồi hạ xuống tự nhiên ở cuối câu hỏi có từ để hỏi.",
+        "viMeaning": "Những hồ nước xanh rực giữa sa mạc Utah này là gì, và vì sao chúng liên tục đổi màu?"
+      }
+    ],
+    "retellingPrompts": [
+      "After watching Veritasium's explanation, describe what is inside the Utah ponds and why they matter globally."
+    ],
+    "discussionPrompts": [
+      "How can modern industries extract essential minerals from deserts while protecting fragile local ecosystems?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Nature, landscapes, and natural resources",
+      "speakingPart3Questions": [
+        "How dependent is modern food production on mineral extraction and industrial chemistry?"
+      ],
+      "writingTask2PromptEn": "Global agriculture depends heavily on mined minerals and fertilizers to feed growing populations, yet extraction affects local environments. How should societies balance these demands?",
+      "playbookIdeaKeywords": ["natural resources", "desert ecosystems", "global agriculture"],
+      "playbookSentencePatterns": [
+        "Unusual industrial landscapes often reveal hidden links between local geology and global food security."
+      ]
+    }
+  },
+  {
+    "id": "vid-232",
+    "videoId": "e2f8Pe0vIXM",
+    "canonicalUrl": "https://www.youtube.com/watch?v=e2f8Pe0vIXM",
+    "title": "Trophies From The Hunt For Knowledge",
+    "channel": "Vsauce",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "scientific_curiosity",
+    "categoryKey": "what_if",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Humans love collecting physical objects that remind us of scientific discoveries and curious puzzles.",
+    "warmUpVi": "Con người thích sưu tầm những vật phẩm hữu hình gợi nhắc về các khám phá khoa học và những câu đố đầy tò mò.",
+    "summaryEn": "This Vsauce video is titled 'Trophies From The Hunt For Knowledge', and its description snippet contains a link to Curiosity Box. Watch the video directly to see which scientific objects, ideas, or artifacts Michael showcases.",
+    "summaryVi": "Video của Vsauce có tiêu đề 'Trophies From The Hunt For Knowledge' và phần trích mô tả dẫn liên kết tới Curiosity Box. Bạn hãy xem trực tiếp trên trình phát để biết cụ thể những món đồ hay ý tưởng khoa học nào được giới thiệu.",
+    "learningObjectivesVi": [
+      "Mở rộng vốn từ vựng về sự tò mò khoa học và cách lưu giữ tri thức qua hiện vật",
+      "Luyện kỹ năng dự đoán nội dung dựa trên ẩn dụ trong tiêu đề tiếng Anh"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "hunt for knowledge",
+        "simpleEn": "the active, curious search to discover how the world works",
+        "viMeaning": "hành trình săn tìm tri thức",
+        "exampleEn": "Telescopes and fossils are lasting symbols of humanity's hunt for knowledge.",
+        "exampleVi": "Kính thiên văn và hóa thạch là những biểu tượng lâu bền cho hành trình săn tìm tri thức của nhân loại.",
+        "collocationEn": "search for knowledge"
+      },
+      {
+        "chunkEn": "spark curiosity",
+        "simpleEn": "make someone eager to ask questions and learn more",
+        "viMeaning": "khơi gợi sự tò mò",
+        "exampleEn": "Hands-on science toys often spark curiosity in both children and adults.",
+        "exampleVi": "Các món đồ chơi khoa học thực nghiệm thường khơi gợi sự tò mò ở cả trẻ em lẫn người lớn.",
+        "collocationEn": "curiosity about science"
+      },
+      {
+        "chunkEn": "tangible reminder",
+        "simpleEn": "a real object you can touch that recalls an idea or achievement",
+        "viMeaning": "vật gợi nhắc hữu hình",
+        "exampleEn": "A museum specimen serves as a tangible reminder of a scientific breakthrough.",
+        "exampleVi": "Một mẫu vật bảo tàng đóng vai trò như vật gợi nhắc hữu hình về một bước tiến khoa học.",
+        "collocationEn": "physical artifact"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid232-1",
+        "type": "inference",
+        "promptEn": "What is verifiable from the metadata for this Vsauce video before watching?",
+        "promptVi": "Từ thông tin gốc của video Vsauce này, điều nào có thể xác nhận trước khi xem?",
+        "options": [
+          { "id": "a", "textEn": "Its title is 'Trophies From The Hunt For Knowledge' and the description links to Curiosity Box" },
+          { "id": "b", "textEn": "It is a live weather broadcast from Antarctica" },
+          { "id": "c", "textEn": "Its description lists ten cooking recipes for holidays" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The verified title is 'Trophies From The Hunt For Knowledge' and the description snippet contains only the Curiosity Box link.",
+        "explanationVi": "Tiêu đề được xác nhận là 'Trophies From The Hunt For Knowledge' và phần trích mô tả chỉ chứa đường dẫn tới Curiosity Box."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid232-1",
+        "sentenceEn": "Physical objects can become lasting trophies from humanity's long hunt for knowledge.",
+        "prosodyNoteVi": "Nhấn vào 'lasting trophies' và 'hunt for knowledge' để tạo âm điệu truyền cảm.",
+        "viMeaning": "Những vật thể hữu hình có thể trở thành chiến lợi phẩm lâu bền từ hành trình dài tìm kiếm tri thức của nhân loại."
+      }
+    ],
+    "retellingPrompts": [
+      "After watching the Vsauce clip, name one item shown and explain the scientific idea behind it."
+    ],
+    "discussionPrompts": [
+      "Do physical science kits or museum objects help people remember concepts better than digital screens alone?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Museums, collecting, and science hobbies",
+      "speakingPart3Questions": [
+        "Why do people enjoy collecting physical objects tied to history or science in an increasingly digital age?"
+      ],
+      "writingTask2PromptEn": "Hands-on experiments and physical exhibits teach science more effectively than reading textbooks alone. To what extent do you agree or disagree?",
+      "playbookIdeaKeywords": ["scientific curiosity", "hands-on learning", "tangible artifacts"],
+      "playbookSentencePatterns": [
+        "Handling physical demonstrations turns abstract scientific principles into memorable experiences."
+      ]
+    }
+  },
+  {
+    "id": "vid-233",
+    "videoId": "vIGub9r4a2o",
+    "canonicalUrl": "https://www.youtube.com/watch?v=vIGub9r4a2o",
+    "title": "America's Most Illegal Military Base",
+    "channel": "Wendover Productions",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "military_geopolitics",
+    "categoryKey": "economics",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Overseas military bases often raise complicated questions about international law, logistics, and treaties between countries.",
+    "warmUpVi": "Các căn cứ quân sự ở nước ngoài thường kéo theo nhiều câu hỏi phức tạp về luật pháp quốc tế, hậu cần và các hiệp ước giữa các quốc gia.",
+    "summaryEn": "Wendover Productions examines a controversial U.S. military base described in the title as 'America's Most Illegal Military Base'. Because the description snippet mainly provides sponsor and social links, watch the video to see the legal and geographic context presented.",
+    "summaryVi": "Kênh Wendover Productions phân tích một căn cứ quân sự gây tranh cãi của Mỹ được gọi trong tiêu đề là căn cứ bất hợp pháp nhất của Hoa Kỳ. Do phần trích mô tả chủ yếu gồm thông tin tài trợ và mạng xã hội, bạn cần xem video để nắm rõ bối cảnh pháp lý và địa lý.",
+    "learningObjectivesVi": [
+      "Mở rộng từ vựng về chủ quyền lãnh thổ, hiệp ước và hậu cần căn cứ quân sự",
+      "Luyện cách phân biệt giữa tiêu đề thu hút chú ý và chi tiết lập luận cần kiểm chứng trong video"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "international treaty",
+        "simpleEn": "a formal written agreement signed between two or more countries",
+        "viMeaning": "hiệp ước quốc tế",
+        "exampleEn": "Overseas installations usually operate under the terms of an international treaty.",
+        "exampleVi": "Các cơ sở ở nước ngoài thường hoạt động theo điều khoản của một hiệp ước quốc tế.",
+        "collocationEn": "sign an international treaty"
+      },
+      {
+        "chunkEn": "legal dispute",
+        "simpleEn": "a disagreement over what the law allows or requires",
+        "viMeaning": "tranh chấp pháp lý",
+        "exampleEn": "Questions about land use and jurisdiction can lead to a long legal dispute.",
+        "exampleVi": "Những câu hỏi về quyền sử dụng đất và thẩm quyền tài phán có thể dẫn đến tranh chấp pháp lý kéo dài.",
+        "collocationEn": "resolve a legal dispute"
+      },
+      {
+        "chunkEn": "strategic location",
+        "simpleEn": "a place that gives strong geographic advantages for transport or defense",
+        "viMeaning": "vị trí chiến lược",
+        "exampleEn": "Islands along major shipping lanes often hold a strategic location.",
+        "exampleVi": "Các hòn đảo nằm dọc tuyến hàng hải lớn thường nắm giữ vị trí chiến lược.",
+        "collocationEn": "geographically strategic"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid233-1",
+        "type": "inference",
+        "promptEn": "What is the main subject indicated by the title of this Wendover Productions video?",
+        "promptVi": "Chủ đề chính được nêu qua tiêu đề video của Wendover Productions là gì?",
+        "options": [
+          { "id": "a", "textEn": "A controversial U.S. military base and the reasons it is called illegal" },
+          { "id": "b", "textEn": "How commercial airlines design passenger seating maps" },
+          { "id": "c", "textEn": "The migration patterns of Arctic seabirds" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The title 'America's Most Illegal Military Base' points directly to a U.S. military base with disputed legal status, while specific details require watching the video.",
+        "explanationVi": "Tiêu đề đề cập trực tiếp tới một căn cứ quân sự gây tranh cãi về tính hợp pháp của Mỹ; các chi tiết cụ thể cần xem trực tiếp trong video."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid233-1",
+        "sentenceEn": "Maintaining overseas bases involves complex treaties, logistics, and long-standing legal debates.",
+        "prosodyNoteVi": "Đọc rõ danh sách ba danh từ 'treaties, logistics, and long-standing legal debates', ngắt nhẹ giữa các mục.",
+        "viMeaning": "Việc duy trì các căn cứ ở nước ngoài liên quan đến những hiệp ước phức tạp, hậu cần và các tranh luận pháp lý lâu dài."
+      }
+    ],
+    "retellingPrompts": [
+      "After watching Wendover's video, explain where this base is located and why its legal status is controversial."
+    ],
+    "discussionPrompts": [
+      "How should international courts or treaties resolve disputes when historical agreements conflict with modern sovereignty claims?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Geography and world news",
+      "speakingPart3Questions": [
+        "Why do historical borders and old treaties still create international disagreements today?"
+      ],
+      "writingTask2PromptEn": "International organizations should have stronger power to resolve territorial and legal disputes between nations. To what extent do you agree or disagree?",
+      "playbookIdeaKeywords": ["sovereignty", "international law", "strategic geography"],
+      "playbookSentencePatterns": [
+        "Historical agreements made decades ago often become sources of legal tension when political realities change."
+      ]
+    }
+  },
+  {
+    "id": "vid-234",
+    "videoId": "31kyER-8dak",
+    "canonicalUrl": "https://www.youtube.com/watch?v=31kyER-8dak",
+    "title": "What if you try to sandwich a cube between two portals?",
+    "channel": "minutephysics",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "physics_paradoxes",
+    "categoryKey": "physics",
+    "language": "en",
+    "accent": "american",
+    "estimatedDifficulty": "developing",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Thought experiments use imaginary setups like portals to test how space, geometry, and solid objects behave.",
+    "warmUpVi": "Các thí nghiệm tư duy dùng những tình huống giả định như cổng dịch chuyển để kiểm tra cách không gian, hình học và vật rắn vận hành.",
+    "summaryEn": "minutephysics explores a thought experiment about trying to sandwich a cube between two portals. To explain why the object cannot keep passing through, the description uses the example of extending a piston into a portal until it comes back and hits itself from behind, noting there is no 'inside' of a portal.",
+    "summaryVi": "Kênh minutephysics phân tích thí nghiệm tư duy về việc kẹp một khối lập phương giữa hai cổng dịch chuyển. Để giải thích vì sao vật không thể tiếp tục đi xuyên qua, mô tả lấy ví dụ đẩy một pít-tông qua cổng cho tới khi đầu pít-tông quay lại chạm vào chính đuôi của nó vì bên trong cổng không có không gian riêng.",
+    "learningObjectivesVi": [
+      "Hiểu cách dùng thí nghiệm tư duy để giải thích một nghịch lý hình học và vật lý",
+      "Nắm các cụm từ mô tả chuyển động, va chạm và không gian liên thông"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "hits itself from behind",
+        "simpleEn": "comes back around and collides with its own back end",
+        "viMeaning": "va vào chính phía sau của nó",
+        "exampleEn": "When the rod loops through the portal, the front end hits itself from behind.",
+        "exampleVi": "Khi thanh đẩy đi vòng qua cổng dịch chuyển, đầu trước sẽ va vào chính phía sau của nó.",
+        "collocationEn": "collide with"
+      },
+      {
+        "chunkEn": "sandwich between",
+        "simpleEn": "press or squeeze an object tightly between two surfaces",
+        "viMeaning": "kẹp chặt vào giữa",
+        "exampleEn": "The puzzle asks what happens if you sandwich a solid block between two moving walls.",
+        "exampleVi": "Câu đố đặt ra điều gì xảy ra nếu bạn kẹp chặt một khối rắn giữa hai bức tường đang tiến vào.",
+        "collocationEn": "squeeze between"
+      },
+      {
+        "chunkEn": "thought experiment",
+        "simpleEn": "an imaginary scenario used to reason through physics or logic rules",
+        "viMeaning": "thí nghiệm tư duy",
+        "exampleEn": "A simple thought experiment can make abstract geometry easier to picture.",
+        "exampleVi": "Một thí nghiệm tư duy đơn giản có thể giúp hình dung hình học trừu tượng dễ dàng hơn.",
+        "collocationEn": "conduct a thought experiment"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid234-1",
+        "type": "cause_effect",
+        "promptEn": "In the piston example from the description, why can't the piston keep extending into the portal?",
+        "promptVi": "Trong ví dụ về pít-tông ở phần mô tả, vì sao pít-tông không thể tiếp tục đẩy sâu mãi vào trong cổng?",
+        "options": [
+          { "id": "a", "textEn": "Because there is no 'inside' of the portal, so the piston comes back and hits itself from behind" },
+          { "id": "b", "textEn": "Because portals immediately melt metal objects on contact" },
+          { "id": "c", "textEn": "Because gravity reverses and launches the piston into orbit" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description states that the piston eventually comes back and hits itself from behind because there is no 'inside' of the portal.",
+        "explanationVi": "Mô tả giải thích rằng pít-tông sẽ vòng lại và chạm vào chính phía sau nó vì cổng dịch chuyển không có phần 'bên trong' riêng."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid234-1",
+        "sentenceEn": "The piston cannot keep extending into the portal because it comes back and hits itself from behind.",
+        "prosodyNoteVi": "Ngắt nhẹ trước 'because', nhấn mạnh 'cannot keep extending' và 'hits itself from behind'.",
+        "viMeaning": "Pít-tông không thể tiếp tục đẩy vào cổng vì nó quay vòng lại và va vào chính phía sau của mình."
+      }
+    ],
+    "retellingPrompts": [
+      "Use the piston analogy from minutephysics to explain what happens when you try to trap a cube between two portals."
+    ],
+    "discussionPrompts": [
+      "Why do puzzles inspired by video games often help students enjoy physics and geometry more?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Puzzles, games, and science videos",
+      "speakingPart3Questions": [
+        "How can visual analogies and playful thought experiments help teachers explain difficult science concepts?"
+      ],
+      "writingTask2PromptEn": "Visual simulations and educational videos are more effective than traditional lectures for teaching science. To what extent do you agree or disagree?",
+      "playbookIdeaKeywords": ["thought experiments", "visual reasoning", "science communication"],
+      "playbookSentencePatterns": [
+        "Using concrete analogies allows learners to test counterintuitive ideas step by step."
+      ]
+    }
+  },
+  {
+    "id": "vid-235",
+    "videoId": "nt-j9ui8MGY",
+    "canonicalUrl": "https://www.youtube.com/watch?v=nt-j9ui8MGY",
+    "title": "The Truth About Bisexuality",
+    "channel": "AsapSCIENCE",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "evolutionary_biology",
+    "categoryKey": "human_body",
+    "language": "en",
+    "accent": "international",
+    "estimatedDifficulty": "independent",
+    "speechRate": "natural_fast",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Biologists study genetic and evolutionary factors to understand why diverse traits persist across human and animal populations.",
+    "warmUpVi": "Các nhà sinh học nghiên cứu yếu tố di truyền và tiến hóa để lý giải vì sao nhiều đặc điểm đa dạng vẫn tồn tại xuyên suốt các quần thể người và động vật.",
+    "summaryEn": "AsapSCIENCE explores scientific research on genetics, bisexuality, and homosexuality in humans and animals. The description mentions biological concepts including bisexual genes, kin selection, and the 'gay uncle hypothesis' as possible evolutionary explanations.",
+    "summaryVi": "Kênh AsapSCIENCE trình bày các nghiên cứu khoa học về di truyền học, song tính và đồng tính ở người cũng như động vật. Mô tả nhắc đến các khái niệm sinh học như chọn lọc theo họ hàng và giả thuyết 'người chú đồng tính' nhằm giải thích từ góc độ tiến hóa.",
+    "learningObjectivesVi": [
+      "Hiểu cách các nhà sinh học tiến hóa giải thích sự tồn tại của các đặc điểm đa dạng trong tự nhiên",
+      "Nắm được từ vựng học thuật về di truyền học và chọn lọc theo họ hàng"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "biological factors",
+        "simpleEn": "genetic, hormonal, or bodily influences that affect living organisms",
+        "viMeaning": "các yếu tố sinh học",
+        "exampleEn": "Scientists investigate how biological factors interact across different species.",
+        "exampleVi": "Các nhà khoa học nghiên cứu cách những yếu tố sinh học tương tác ở nhiều loài khác nhau.",
+        "collocationEn": "genetic and biological factors"
+      },
+      {
+        "chunkEn": "kin selection",
+        "simpleEn": "an evolutionary process where helping close relatives survive passes on shared genes",
+        "viMeaning": "chọn lọc theo họ hàng",
+        "exampleEn": "Biologists use kin selection to explain cooperative behavior within family groups.",
+        "exampleVi": "Các nhà sinh học dùng khái niệm chọn lọc theo họ hàng để giải thích hành vi hợp tác trong nhóm gia đình.",
+        "collocationEn": "evolutionary selection"
+      },
+      {
+        "chunkEn": "linked to",
+        "simpleEn": "connected with or partly explained by another factor",
+        "viMeaning": "có liên hệ với",
+        "exampleEn": "Complex human traits are rarely caused by one gene and are linked to multiple factors.",
+        "exampleVi": "Các đặc điểm phức tạp ở người hiếm khi do một gen đơn lẻ quyết định mà có liên hệ với nhiều yếu tố.",
+        "collocationEn": "closely linked to"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid235-1",
+        "type": "paraphrase_match",
+        "promptEn": "Which biological concepts are mentioned in the video description to explain why these traits appear in animals and humans?",
+        "promptVi": "Những khái niệm sinh học nào được nêu trong mô tả để giải thích các đặc điểm này ở động vật và con người?",
+        "options": [
+          { "id": "a", "textEn": "Bisexual genes, kin selection, and the 'gay uncle hypothesis'" },
+          { "id": "b", "textEn": "Plate tectonics and volcanic mineral cycles" },
+          { "id": "c", "textEn": "Seasonal daylight changes in solar panel output" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description explicitly lists bisexual genes, kin selection, the 'gay uncle hypothesis', and other biological factors.",
+        "explanationVi": "Mô tả nêu rõ gen song tính, chọn lọc theo họ hàng, giả thuyết 'người chú đồng tính' và các yếu tố sinh học khác."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid235-1",
+        "sentenceEn": "Evolutionary biologists study kin selection and other biological factors across both humans and animals.",
+        "prosodyNoteVi": "Nhấn rõ cụm 'Evolutionary biologists' và 'kin selection', giữ giọng khách quan, mạch lạc.",
+        "viMeaning": "Các nhà sinh học tiến hóa nghiên cứu chọn lọc theo họ hàng và những yếu tố sinh học khác ở cả người và động vật."
+      }
+    ],
+    "retellingPrompts": [
+      "Summarize the biological ideas mentioned in AsapSCIENCE's overview of genetics, kin selection, and diversity in nature."
+    ],
+    "discussionPrompts": [
+      "Why is it helpful for public science channels to explain genetics and evolution in accessible, visual language?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Biology and science documentaries",
+      "speakingPart3Questions": [
+        "How does understanding evolutionary biology help societies replace misconceptions with scientific evidence?"
+      ],
+      "writingTask2PromptEn": "Public understanding of biology and genetics is often shaped more by online videos than by formal schooling. Is this a positive development?",
+      "playbookIdeaKeywords": ["evolutionary biology", "genetic diversity", "science literacy"],
+      "playbookSentencePatterns": [
+        "Modern genetics shows that human diversity reflects complex biological and evolutionary mechanisms rather than simple single causes."
+      ]
+    }
+  },
+  {
+    "id": "vid-236",
+    "videoId": "rWXTARdR6C4",
+    "canonicalUrl": "https://www.youtube.com/watch?v=rWXTARdR6C4",
+    "title": "Dinner, a spa treatment, and a sunbed session... not a bad day for a Mola mola | BBC Earth",
+    "channel": "BBC Earth",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "marine_life",
+    "categoryKey": "animals",
+    "language": "en",
+    "accent": "british",
+    "estimatedDifficulty": "developing",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "Ocean animals sometimes cooperate in surprising ways, such as smaller fish cleaning parasites off giant sea creatures.",
+    "warmUpVi": "Các loài sinh vật biển đôi khi hợp tác theo những cách thú vị, như cá nhỏ giúp làm sạch ký sinh trùng cho những loài cá khổng lồ.",
+    "summaryEn": "This BBC Earth clip from Blue Planet III follows giant ocean sunfish (Mola mola) rising from 200 meters deep to feed on jellyfish. They then gather in floating kelp where halfmoon fish clean off troublesome parasites, before soaking up sunlight at the surface and returning to the depths.",
+    "summaryVi": "Đoạn phim của BBC Earth trong loạt Blue Planet III theo chân loài cá mặt trăng khổng lồ (Mola mola) bơi từ độ sâu 200m lên săn sứa. Sau đó chúng tập trung quanh đám tảo bẹ nổi để cá halfmoon rỉa sạch ký sinh trùng phiền toái, rồi phơi nắng trên mặt biển trước khi lặn xuống vùng nước sâu.",
+    "learningObjectivesVi": [
+      "Hiểu chu trình kiếm ăn, làm sạch ký sinh trùng và sưởi nắng của cá mặt trăng đại dương",
+      "Học các cụm động từ và từ vựng miêu tả hành vi cộng sinh của sinh vật biển"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "feast on",
+        "simpleEn": "eat a large, enjoyable meal of a particular food",
+        "viMeaning": "đánh chén, ăn thỏa thích",
+        "exampleEn": "Ocean sunfish travel up from deep water to feast on drifting jellyfish.",
+        "exampleVi": "Cá mặt trăng đại dương bơi từ vùng nước sâu lên để đánh chén sứa trôi nổi.",
+        "collocationEn": "feast on prey"
+      },
+      {
+        "chunkEn": "pick off",
+        "simpleEn": "remove small unwanted things one by one",
+        "viMeaning": "nhặt bỏ, rỉa sạch",
+        "exampleEn": "Smaller cleaner fish gather around kelp beds to pick off parasites from larger hosts.",
+        "exampleVi": "Các loài cá làm sạch nhỏ tụ tập quanh bãi tảo bẹ để rỉa sạch ký sinh trùng trên cơ thể cá lớn.",
+        "collocationEn": "pick off parasites"
+      },
+      {
+        "chunkEn": "soak up the sun",
+        "simpleEn": "rest near the surface or outdoors to absorb warmth from sunlight",
+        "viMeaning": "tắm nắng, sưởi nắng",
+        "exampleEn": "After feeding in cold deep water, the giant fish floats flat to soak up the sun.",
+        "exampleVi": "Sau khi kiếm ăn dưới vùng nước sâu lạnh giá, con cá khổng lồ nổi ngang mình để sưởi nắng.",
+        "collocationEn": "soak up sunlight"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid236-1",
+        "type": "paraphrase_match",
+        "promptEn": "Why do the giant ocean sunfish gather among floating kelp in the BBC Earth clip?",
+        "promptVi": "Trong đoạn phim BBC Earth, vì sao cá mặt trăng khổng lồ tập trung quanh đám tảo bẹ nổi?",
+        "options": [
+          { "id": "a", "textEn": "So halfmoon fish can pick off troublesome parasites from them" },
+          { "id": "b", "textEn": "To build underground nests out of coral rock" },
+          { "id": "c", "textEn": "To escape warm surface water during winter" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description says they gather among floating kelp for pampering as halfmoon fish pick off troublesome parasites.",
+        "explanationVi": "Mô tả cho biết chúng tập trung quanh đám tảo bẹ nổi để cá halfmoon rỉa sạch các ký sinh trùng gây khó chịu."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid236-1",
+        "sentenceEn": "After travelling up from two hundred meters deep, these giant sunfish gather among floating kelp.",
+        "prosodyNoteVi": "Ngắt nhẹ sau 'meters deep', đọc mượt cụm 'giant sunfish' và nhấn nhẹ vào 'floating kelp'.",
+        "viMeaning": "Sau khi bơi từ độ sâu 200 mét lên, những con cá mặt trăng khổng lồ này tụ họp giữa đám tảo bẹ nổi."
+      }
+    ],
+    "retellingPrompts": [
+      "Retell the three parts of the Mola mola's day described by BBC Earth: feeding, parasite cleaning, and sunbathing."
+    ],
+    "discussionPrompts": [
+      "What makes wildlife documentaries effective at helping people care about ocean conservation?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Oceans, sea animals, and nature documentaries",
+      "speakingPart3Questions": [
+        "Why is it important to protect marine habitats like kelp forests and open ocean zones?"
+      ],
+      "writingTask2PromptEn": "Human activity puts pressure on ocean ecosystems around the world. What are the main threats to marine wildlife, and how can they be reduced?",
+      "playbookIdeaKeywords": ["marine ecosystems", "symbiotic relationships", "ocean conservation"],
+      "playbookSentencePatterns": [
+        "Different marine species often depend on one another in delicate relationships that sustain ocean health."
+      ]
+    }
+  },
+  {
+    "id": "vid-237",
+    "videoId": "WqrwAFs-fq0",
+    "canonicalUrl": "https://www.youtube.com/watch?v=WqrwAFs-fq0",
+    "title": "Multiplayer Gaming & Flight Simulation - Computerphile",
+    "channel": "Computerphile",
+    "durationLabel": "Xem trên trình phát YouTube",
+    "durationMinutes": 0,
+    "topic": "game_networking",
+    "categoryKey": "technology",
+    "language": "en",
+    "accent": "british",
+    "estimatedDifficulty": "independent",
+    "speechRate": "moderate",
+    "captionAvailability": "player_controlled_unverified",
+    "captionLanguages": ["en"],
+    "captionSourceNoteVi": "Phụ đề tiếng Anh hoặc bản dịch tự động phụ thuộc cài đặt CC trực tiếp trên trình phát YouTube của video gốc.",
+    "embedStatus": "verified_oembed",
+    "availability": "available",
+    "verificationScope": "oembed_and_description_verified",
+    "lastVerifiedDate": "2026-12-06",
+    "warmUpSimpleEn": "When several people play a flight simulator together online, computers must share positions and actions smoothly over the internet.",
+    "warmUpVi": "Khi nhiều người cùng chơi trình mô phỏng bay trực tuyến, các máy tính phải trao đổi vị trí và thao tác thật mượt qua mạng.",
+    "summaryEn": "Dr Julian Onions joins Computerphile to discuss the programming challenges of building a multiplayer game, using a flight simulator as his example. The talk focuses on practical network questions such as what data to send, when to send it, and how often updates should happen.",
+    "summaryVi": "Tiến sĩ Julian Onions cùng Computerphile bàn về những thách thức lập trình khi xây dựng trò chơi nhiều người chơi qua ví dụ trình mô phỏng bay. Cuộc trao đổi xoay quanh các câu hỏi mạng thực tế như nên gửi dữ liệu gì, gửi vào lúc nào và tần suất cập nhật bao nhiêu là hợp lý.",
+    "learningObjectivesVi": [
+      "Hiểu ba câu hỏi cốt lõi về truyền dữ liệu trong lập trình trò chơi nhiều người chơi",
+      "Làm quen với từ vựng kỹ thuật về mô phỏng bay, tần suất cập nhật và độ trễ mạng"
+    ],
+    "usefulChunks": [
+      {
+        "chunkEn": "the complexities of",
+        "simpleEn": "the many connected details that make a task difficult to design",
+        "viMeaning": "những điểm phức tạp của",
+        "exampleEn": "Synchronizing moving aircraft highlights the complexities of real-time networking.",
+        "exampleVi": "Việc đồng bộ các máy bay đang di chuyển cho thấy rõ những điểm phức tạp của mạng thời gian thực.",
+        "collocationEn": "technical complexities"
+      },
+      {
+        "chunkEn": "flight simulator",
+        "simpleEn": "software that recreates the controls and physics of flying an aircraft",
+        "viMeaning": "trình mô phỏng bay",
+        "exampleEn": "Pilots and hobbyists alike use a flight simulator to practice maneuvers safely.",
+        "exampleVi": "Cả phi công lẫn người đam mê đều dùng trình mô phỏng bay để luyện thao tác bay an toàn.",
+        "collocationEn": "run a simulator"
+      },
+      {
+        "chunkEn": "how often to send",
+        "simpleEn": "deciding the frequency of network packets so motion stays smooth without overload",
+        "viMeaning": "tần suất gửi dữ liệu",
+        "exampleEn": "Developers must balance accuracy against bandwidth when choosing how often to send updates.",
+        "exampleVi": "Nhà phát triển phải cân bằng giữa độ chính xác và băng thông khi chọn tần suất gửi cập nhật.",
+        "collocationEn": "update frequency"
+      }
+    ],
+    "meaningChecks": [
+      {
+        "id": "mc-vid237-1",
+        "type": "paraphrase_match",
+        "promptEn": "According to the description, what networking questions does Dr Julian Onions examine using a flight simulator?",
+        "promptVi": "Theo mô tả, Tiến sĩ Julian Onions phân tích những câu hỏi mạng nào thông qua ví dụ trình mô phỏng bay?",
+        "options": [
+          { "id": "a", "textEn": "What data to send, when to send it, and how often" },
+          { "id": "b", "textEn": "How to paint physical aircraft wings and design airport lounges" },
+          { "id": "c", "textEn": "Why paper boarding passes replaced digital mobile tickets" }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The description explicitly lists the questions: 'What data do you send? When do you send it & how often?'",
+        "explanationVi": "Mô tả liệt kê rõ ba câu hỏi: gửi dữ liệu gì, gửi khi nào và với tần suất bao lâu."
+      }
+    ],
+    "shadowingPrompts": [
+      {
+        "id": "sp-vid237-1",
+        "sentenceEn": "When coding a multiplayer flight simulator, you have to decide what data to send and how often.",
+        "prosodyNoteVi": "Ngắt nhẹ sau 'flight simulator', nhấn vào các từ hỏi 'what data' và 'how often'.",
+        "viMeaning": "Khi lập trình trình mô phỏng bay nhiều người chơi, bạn phải quyết định gửi dữ liệu gì và với tần suất nào."
+      }
+    ],
+    "retellingPrompts": [
+      "Summarize the key multiplayer networking decisions Dr Julian Onions explores using flight simulation."
+    ],
+    "discussionPrompts": [
+      "What happens to user experience when online games or shared virtual classrooms suffer from slow network updates?"
+    ],
+    "ieltsBridge": {
+      "speakingPart1Topic": "Video games and computer simulations",
+      "speakingPart3Questions": [
+        "How have realistic computer simulations changed training in fields like aviation and medicine?"
+      ],
+      "writingTask2PromptEn": "Computer simulations are increasingly used to train professionals in high-risk jobs. What are the advantages and limitations of relying on simulations?",
+      "playbookIdeaKeywords": ["real-time networking", "virtual simulation", "bandwidth efficiency"],
+      "playbookSentencePatterns": [
+        "Designing responsive multiplayer software requires sending just enough state data to keep every user synchronized."
+      ]
+    }
+  }
+]

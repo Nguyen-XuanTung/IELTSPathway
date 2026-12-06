@@ -76,18 +76,18 @@ Tạo tự động từ `scripts/generate-reports.ts`. Phân biệt rõ số lư
 - Kho Speaking cá nhân: 420 câu trả lời Part 1 (240 kế thừa + 180 mới), 32 Personal Story blueprints linh hoạt ghép 310 Cue Card mappings (120 nối với thẻ gốc + 190 thẻ mới), 542 câu trả lời Part 3 (500 kế thừa + 42 mới).
 - Luyện trí nhớ và biến tấu: 5 mô hình đoạn văn, 1.500 bài luyện nhỏ (10 dạng bài, 5 chặng FSRS) và 36 đề chưa gặp (giai đoạn 6).
 
-## 6. Học liệu bổ sung trong English Discovery (`/discover`) và 4 trụ cột (`v1.2.0`)
+## 6. Học liệu bổ sung trong English Discovery (`/discover`) và 4 trụ cột (`v1.3.0`)
 
 Xác minh `0 lỗi` qua `npm run validate:discovery`:
 
-- Watch & Speak (Video giáo dục YouTube đã kiểm định `oEmbed` + phạm vi mô tả gốc): `132` video (trích từ tập `389` video công khai đã kiểm tra HTTP 200 oEmbed; mục tiêu mở rộng nhiều đợt dài hạn: `600`).
-- Story Library & Graded Readers: `110` truyện ngắn độc lập (đếm trung thực mỗi cốt truyện đúng 1 lần; mục tiêu dài hạn: `600`), với `176` phiên bản cấp độ `foundation` / `developing` / `independent` / `advanced`.
-- Truyện nhiều chương có Story Bible: `10` bộ truyện, `70` chương (mục tiêu dài hạn: `50` bộ / `300` chương).
-- Discover the World: `110` bài đọc khám phá tự nhiên, khoa học, văn hóa, công nghệ (mục tiêu dài hạn: `500`).
-- What If? English Edition: `54` bài thí nghiệm tư tưởng khoa học kèm giả định và cảnh báo mô hình tư tưởng (mục tiêu dài hạn: `200`).
-- Cụm từ trong ngữ cảnh (Vocabulary in Context + đồng bộ FSRS-4.5): `820` cụm từ kèm nguyên câu ngữ cảnh gốc (mục tiêu dài hạn: `5.000`).
-- Shadowing Studio (Web Speech TTS + ghi âm IndexedDB cục bộ): `255` bài luyện nhịp ngắt cụm và nối âm (mục tiêu dài hạn: `1.200`).
-- Kể lại & Thảo luận (Retell & Discuss 10 định dạng): `255` đề luyện phản xạ diễn đạt lại (mục tiêu dài hạn: `1.200`).
-- Bài tập hiểu nghĩa trực tiếp (Meaning Exercises 10 định dạng): `528` câu hỏi và tình huống hiểu ngữ cảnh (mục tiêu dài hạn: `6.000`).
-- Bộ sưu tập chủ đề hẹp (Narrow Reading & Listening): `24` bộ kết nối chéo video, truyện, bài đọc thế giới và cụm từ.
-- Sơ đồ SVG ngữ nghĩa tải lười (`public/assets/visuals/discovery/`): `294` sơ đồ (mục tiêu dài hạn: `2.000`).
+- Watch & Speak (Video giáo dục YouTube đã kiểm định `oEmbed` + phạm vi mô tả gốc): `389` video (toàn bộ `389` video công khai đã kiểm tra HTTP 200 oEmbed; trần mở rộng dài hạn: `600`).
+- Story Library & Graded Readers: `200` truyện ngắn độc lập (đếm trung thực mỗi cốt truyện đúng 1 lần; trần mở rộng dài hạn: `600`), với `373` phiên bản cấp độ `foundation` / `developing` / `independent` / `advanced`.
+- Truyện nhiều chương có Story Bible: `20` bộ truyện, `140` chương (trần mở rộng dài hạn: `50` bộ / `300` chương).
+- Discover the World: `210` bài đọc khám phá tự nhiên, khoa học, văn hóa, công nghệ (trần mở rộng dài hạn: `500`).
+- What If? English Edition: `106` bài thí nghiệm tư tưởng khoa học kèm giả định và cảnh báo mô hình tư tưởng (trần mở rộng dài hạn: `200`).
+- Cụm từ trong ngữ cảnh (Vocabulary in Context + đồng bộ FSRS-4.5): `1.640` cụm từ kèm nguyên câu ngữ cảnh gốc (trần mở rộng dài hạn: `5.000`).
+- Shadowing Studio (Web Speech TTS + ghi âm IndexedDB cục bộ): `510` bài luyện nhịp ngắt cụm và nối âm (trần mở rộng dài hạn: `1.200`).
+- Kể lại & Thảo luận (Retell & Discuss 10 định dạng): `510` đề luyện phản xạ diễn đạt lại (trần mở rộng dài hạn: `1.200`).
+- Bài tập hiểu nghĩa trực tiếp (Meaning Exercises 10 định dạng): `1.056` câu hỏi và tình huống hiểu ngữ cảnh (trần mở rộng dài hạn: `6.000`).
+- Bộ sưu tập chủ đề hẹp (Narrow Reading & Listening): `48` bộ kết nối chéo video, truyện, bài đọc thế giới và cụm từ.
+- Sơ đồ SVG ngữ nghĩa tải lười (`public/assets/visuals/discovery/`): `530` sơ đồ (trần mở rộng dài hạn: `2.000`).

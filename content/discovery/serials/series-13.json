@@ -1,0 +1,964 @@
+[
+  {
+    "id": "serial-ser-13",
+    "seriesId": "ser-13",
+    "title": "Frost Line Station Seven",
+    "genre": "science_fiction",
+    "primaryLevel": "independent",
+    "premiseEn": "Three glaciologists at an automated subpolar weather station notice their deep-ice acoustic sensors recording rhythmic subterranean pulses.",
+    "premiseVi": "Ba nhà băng học tại một trạm thời tiết cận cực tự động phát hiện các cảm biến âm thanh dưới lớp băng sâu đang ghi lại những nhịp rung có quy luật từ lòng đất.",
+    "coverVisualId": "vis-story-132",
+    "storyBible": {
+      "characters": [
+        {
+          "name": "Nadia Lindqvist",
+          "roleEn": "Lead glaciologist and acoustic telemetry specialist at Frost Line Station Seven",
+          "traitsEn": "Analytical, patient, attentive to subtle mathematical patterns in sensor logs"
+        },
+        {
+          "name": "Marcus Chen",
+          "roleEn": "Subsurface radar and borehole instrumentation engineer",
+          "traitsEn": "Pragmatic, resourceful, skeptical of extraordinary claims until hardware confirms them"
+        },
+        {
+          "name": "Soren Halvorsen",
+          "roleEn": "Cryosphere geophysicist and station safety coordinator",
+          "traitsEn": "Methodical, cautious, protective of crew safety and long-term environmental records"
+        }
+      ],
+      "relationshipsEn": [
+        "Nadia Lindqvist leads the acoustic monitoring program and relies on Marcus Chen to maintain the borehole hardware.",
+        "Marcus Chen frequently debates Nadia Lindqvist's interpretations until physical measurements settle their disagreement.",
+        "Soren Halvorsen balances Nadia's curiosity and Marcus's technical ambition with strict safety and archival protocols."
+      ],
+      "settingEn": "Frost Line Station Seven, a compact automated subpolar research outpost perched on a thick coastal ice shelf during late polar autumn.",
+      "timelineSummaryEn": "Day 1 evening: acoustic sensors detect a 47-second subterranean pulse; Day 2 morning: seismic triangulation locates a geometric chamber beneath bedrock; Day 2 afternoon: fiber probe reveals warm conduit and frequency shift; Day 3: micro-rover films crystalline basalt walls; Day 4: hydrophone reveals a pressure-sensing grid; Day 5: triple-beat warning stabilizes a major ice fracture; Day 6: team seals data and protects the site.",
+      "coreConflictEn": "Determining whether the rhythmic pulses beneath the ice shelf represent a hazardous geological shift or an unknown artificial mechanism before a major shelf fracture occurs.",
+      "targetVocabulary": [
+        "subterranean",
+        "telemetry",
+        "resonance",
+        "triangulate",
+        "conduit",
+        "hydrophone",
+        "barometric",
+        "fracture"
+      ],
+      "chapterLevels": [
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent"
+      ]
+    },
+    "chapters": [
+      {
+        "id": "ser-13-ch1",
+        "chapterNumber": 1,
+        "title": "Pulses Beneath the Shelf",
+        "level": "independent",
+        "wordCount": 159,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Opening chapter introducing the subpolar station and the three glaciologists.",
+        "previousRecapVi": "Chương mở đầu giới thiệu bối cảnh trạm nghiên cứu cận cực và ba nhà băng học.",
+        "paragraphs": [
+          {
+            "id": "ser-13-ch1-p1",
+            "originalEn": "Just past midnight, wind rattled the aluminum shutters of Frost Line Station Seven while Nadia Lindqvist reviewed the evening telemetry feed. Her deep-ice acoustic sensors, anchored four hundred meters below the snowpack, were tracing an unexpectedly clean waveform. Every forty-seven seconds, a low subterranean pulse rose through the glacial column with the precision of a calibrated metronome.",
+            "simpleEn": "Just after midnight, Nadia checked the sensor data inside the cold research station. Her deep sound sensors under four hundred meters of ice were recording a very steady beat. Every forty-seven seconds, a clear pulse came up from deep underground.",
+            "meaningChunks": [
+              {
+                "chunkEn": "anchored four hundred meters below the snowpack",
+                "roleOrMeaningVi": "được neo cố định sâu bốn trăm mét bên dưới lớp tuyết nén",
+                "simpleNoteEn": "Explains how deep the listening devices are placed inside the ice."
+              },
+              {
+                "chunkEn": "with the precision of a calibrated metronome",
+                "roleOrMeaningVi": "chính xác đều đặn như một máy đếm nhịp đã được hiệu chỉnh",
+                "simpleNoteEn": "Emphasizes that the underground sound is unusually regular."
+              }
+            ],
+            "viMeaning": "Vừa qua nửa đêm, gió thổi rung những tấm cửa chớp bằng nhôm của trạm nghiên cứu số 7 trong lúc Nadia Lindqvist kiểm tra dữ liệu truyền về buổi tối. Các cảm biến âm thanh băng sâu được neo ở độ sâu bốn trăm mét dưới lớp tuyết nén đang ghi lại một dạng sóng rõ nét đến bất ngờ. Cứ mỗi bốn mươi bảy giây, một xung rung trầm từ lòng đất lại dội lên qua tầng băng với độ chính xác như một máy đếm nhịp đã được hiệu chỉnh.",
+            "vocabNotes": [
+              {
+                "termEn": "telemetry",
+                "meaningInContextVi": "dữ liệu đo đạc được truyền tự động từ cảm biến từ xa",
+                "simpleEn": "data collected by sensors and sent automatically to a computer",
+                "collocationEn": "telemetry feed"
+              },
+              {
+                "termEn": "subterranean",
+                "meaningInContextVi": "nằm sâu hoặc phát ra từ bên dưới mặt đất",
+                "simpleEn": "existing or happening far beneath the ground",
+                "collocationEn": "subterranean pulse"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch1-p2",
+            "originalEn": "Across the narrow lab table, Marcus Chen set down his mug and frowned at the scrolling graph. He suggested the station's automated wind turbines might be transferring mechanical resonance down the steel power mast into the ice. Soren Halvorsen checked the structural log, noting that gust speeds had dropped by half since dusk without altering the signal.",
+            "simpleEn": "Marcus looked at the moving graph and thought the station's wind turbines might be shaking the ice. However, Soren checked the wind records and saw that the wind had become much calmer while the beat stayed the same.",
+            "meaningChunks": [
+              {
+                "chunkEn": "transferring mechanical resonance",
+                "roleOrMeaningVi": "truyền dao động cơ học cộng hưởng xuống bên dưới",
+                "simpleNoteEn": "Offers a normal equipment-based explanation for the vibration."
+              },
+              {
+                "chunkEn": "without altering the signal",
+                "roleOrMeaningVi": "mà không làm thay đổi tín hiệu chút nào",
+                "simpleNoteEn": "Shows the wind speed change had no effect on the pulses."
+              }
+            ],
+            "viMeaning": "Phía bên kia chiếc bàn phòng thí nghiệm hẹp, Marcus Chen đặt cốc xuống và nhíu mày nhìn biểu đồ đang chạy. Anh cho rằng các tua-bin gió tự động của trạm có thể đang truyền dao động cộng hưởng cơ học theo cột điện thép xuống lớp băng. Soren Halvorsen kiểm tra nhật ký kết cấu và nhận thấy tốc độ gió giật đã giảm một nửa từ chập tối nhưng tín hiệu vẫn không hề thay đổi.",
+            "vocabNotes": [
+              {
+                "termEn": "resonance",
+                "meaningInContextVi": "hiện tượng cộng hưởng khiến vật thể rung mạnh theo tần số",
+                "simpleEn": "a vibration created when one moving object makes another vibrate",
+                "collocationEn": "mechanical resonance"
+              },
+              {
+                "termEn": "alter",
+                "meaningInContextVi": "làm biến đổi hoặc thay đổi đặc tính",
+                "simpleEn": "to change something slightly or noticeably"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch1-p3",
+            "originalEn": "To rule out surface interference completely, Marcus toggled the station onto silent battery backup for ten full minutes. The turbine brakes locked, and the hum of the heating fans faded into polar stillness. On Nadia's monitor, the crisp forty-seven-second peaks marched steadily across the screen.",
+            "simpleEn": "To test his idea, Marcus turned off the turbines and ran the station on quiet batteries for ten minutes. Everything inside became completely silent, yet the forty-seven-second pulses kept appearing on Nadia's screen.",
+            "meaningChunks": [
+              {
+                "chunkEn": "To rule out surface interference",
+                "roleOrMeaningVi": "để loại trừ hoàn toàn nhiễu động từ thiết bị trên mặt đất",
+                "simpleNoteEn": "States the scientific purpose of shutting down the turbines."
+              },
+              {
+                "chunkEn": "marched steadily across the screen",
+                "roleOrMeaningVi": "nối đuôi nhau xuất hiện đều đặn trên màn hình",
+                "simpleNoteEn": "Visualizes the repeating peaks continuing without interruption."
+              }
+            ],
+            "viMeaning": "Để loại trừ hoàn toàn nhiễu động từ bề mặt, Marcus chuyển toàn bộ trạm sang nguồn pin dự phòng yên tĩnh trong trọn vẹn mười phút. Phanh tua-bin khóa lại, và tiếng rì rầm của quạt sưởi tan vào sự tĩnh lặng vùng cực. Trên màn hình của Nadia, những đỉnh sóng sắc nét cách nhau bốn mươi bảy giây vẫn đều đặn nối tiếp nhau xuất hiện.",
+            "vocabNotes": [
+              {
+                "termEn": "rule out",
+                "meaningInContextVi": "loại trừ một khả năng hay giả thuyết",
+                "simpleEn": "to prove that one possible cause is not the real reason",
+                "collocationEn": "rule out interference"
+              },
+              {
+                "termEn": "peak",
+                "meaningInContextVi": "đỉnh cao nhất của một nhịp sóng trên biểu đồ",
+                "simpleEn": "the highest point on a graph line"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-13-ch1-q1",
+            "type": "cause_effect",
+            "promptEn": "Why did Marcus switch the station onto battery backup for ten minutes?",
+            "promptVi": "Vì sao Marcus chuyển trạm sang chạy bằng pin dự phòng trong mười phút?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Because the wind turbines had broken during a heavy storm."
+              },
+              {
+                "id": "b",
+                "textEn": "To test whether the station's surface machinery was causing the underground pulses."
+              },
+              {
+                "id": "c",
+                "textEn": "To save electrical power before the sun went down."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Marcus wanted to shut down the turbines and fans to prove whether surface equipment caused the 47-second signal.",
+            "explanationVi": "Marcus muốn tắt tua-bin và quạt để kiểm chứng xem máy móc trên bề mặt có phải nguyên nhân gây ra tín hiệu 47 giây hay không."
+          }
+        ],
+        "retellingPromptEn": "Retell how Nadia detected the 47-second pulse and how the team proved the station's wind turbines were not causing it."
+      },
+      {
+        "id": "ser-13-ch2",
+        "chapterNumber": 2,
+        "title": "Mapping the Echo",
+        "level": "independent",
+        "wordCount": 152,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "After shutting down the station's turbines, the three scientists confirmed the 47-second pulse came from deep beneath the ice.",
+        "previousRecapVi": "Sau khi tắt các tua-bin của trạm, ba nhà khoa học xác nhận xung rung 47 giây phát ra từ sâu bên dưới lớp băng.",
+        "paragraphs": [
+          {
+            "id": "ser-13-ch2-p1",
+            "originalEn": "At first light, Soren Halvorsen zipped his insulated parka and hauled three portable seismic nodes onto the wind-scoured ridge behind the outpost. To triangulate the origin accurately, the crew first synchronized each node with the station's atomic clock. Only after confirming microsecond alignment did Soren plant the spiked receivers in a wide triangle across the crust.",
+            "simpleEn": "In the morning, Soren carried three small earthquake sensors outside onto the icy ridge. First, they matched each sensor's timer to the station's master clock. Then Soren pushed the sensors into the hard snow in a triangle shape.",
+            "meaningChunks": [
+              {
+                "chunkEn": "To triangulate the origin accurately",
+                "roleOrMeaningVi": "để định vị chính xác điểm phát ra nguồn rung bằng tam giác đo đạc",
+                "simpleNoteEn": "Explains why three separate points are needed to find the source."
+              },
+              {
+                "chunkEn": "confirming microsecond alignment",
+                "roleOrMeaningVi": "xác nhận các đồng hồ đã khớp đến từng phần triệu giây",
+                "simpleNoteEn": "Shows the extreme timing accuracy required for sound mapping."
+              }
+            ],
+            "viMeaning": "Khi ánh sáng ban ngày vừa ló dạng, Soren Halvorsen kéo khóa chiếc áo khoác cách nhiệt và mang ba trạm thu địa chấn di động ra dải băng lộng gió phía sau khu nhà chính. Để định vị chính xác nguồn phát, cả nhóm trước tiên đồng bộ từng thiết bị với đồng hồ nguyên tử của trạm. Chỉ sau khi chắc chắn độ lệch đã khớp tới từng phần triệu giây, Soren mới cắm các đầu thu xuống lớp vỏ băng theo hình tam giác rộng.",
+            "vocabNotes": [
+              {
+                "termEn": "triangulate",
+                "meaningInContextVi": "xác định vị trí dựa trên góc và thời gian từ ba điểm đo",
+                "simpleEn": "to find an exact location using measurements from three different points"
+              },
+              {
+                "termEn": "synchronize",
+                "meaningInContextVi": "đồng bộ hóa thời gian giữa các thiết bị",
+                "simpleEn": "to make clocks or devices show the exact same time"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch2-p2",
+            "originalEn": "Back inside the warm module, Nadia Lindqvist recorded twelve consecutive pulse intervals across all three receivers. By comparing the tiny arrival delays between the western and eastern spikes, she narrowed the focal point to a zone three hundred meters beneath the bedrock floor. That placed the source well below the frozen glacier itself.",
+            "simpleEn": "Inside the station, Nadia recorded twelve beats in a row from all three sensors. Comparing the slight time differences showed that the signal came from three hundred meters under the solid rock beneath the ice.",
+            "meaningChunks": [
+              {
+                "chunkEn": "tiny arrival delays",
+                "roleOrMeaningVi": "độ trễ rất nhỏ khi sóng âm chạm tới từng đầu thu",
+                "simpleNoteEn": "The time gap reveals which sensor is closer to the source."
+              },
+              {
+                "chunkEn": "well below the frozen glacier itself",
+                "roleOrMeaningVi": "nằm sâu hơn hẳn tầng băng của sông băng phía trên",
+                "simpleNoteEn": "Rules out ice cracking because the source lies inside rock."
+              }
+            ],
+            "viMeaning": "Trở lại bên trong khoang trạm ấm áp, Nadia Lindqvist ghi lại mười hai chu kỳ nhịp liên tiếp trên cả ba đầu thu. Bằng cách so sánh độ trễ cực nhỏ khi sóng đến mũi thu phía tây và phía đông, cô khoanh vùng được tâm phát tín hiệu ở độ sâu ba trăm mét dưới nền đá gốc. Điều đó đặt nguồn phát nằm sâu hơn hẳn bản thân khối băng đóng băng phía trên.",
+            "vocabNotes": [
+              {
+                "termEn": "consecutive",
+                "meaningInContextVi": "liên tiếp nhau không bị ngắt quãng",
+                "simpleEn": "following one after another without a break",
+                "collocationEn": "consecutive intervals"
+              },
+              {
+                "termEn": "bedrock",
+                "meaningInContextVi": "tầng đá gốc cứng nằm bên dưới lớp băng hoặc đất",
+                "simpleEn": "the solid rock layer underneath ice, sand, or soil"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch2-p3",
+            "originalEn": "Marcus Chen immediately wheeled the ground-penetrating radar sled directly over the calculated coordinates. As the high-frequency scan returned to the console, the three researchers fell quiet. Instead of a jagged meltwater cavern, the radar outlined a smooth, spherical chamber suspended inside dense basalt.",
+            "simpleEn": "Marcus pushed the radar sled straight to the spot Nadia had found. When the scan appeared on the computer, everyone went quiet. Instead of an uneven natural cave, the radar showed a smooth round room inside the rock.",
+            "meaningChunks": [
+              {
+                "chunkEn": "over the calculated coordinates",
+                "roleOrMeaningVi": "ngay phía trên tọa độ vừa tính toán được",
+                "simpleNoteEn": "Directs the radar scan to the exact spot from Nadia's math."
+              },
+              {
+                "chunkEn": "a smooth, spherical chamber",
+                "roleOrMeaningVi": "một khoang trống hình cầu nhẵn mịn khác thường",
+                "simpleNoteEn": "Contrasts an artificial shape with a rough natural cave."
+              }
+            ],
+            "viMeaning": "Marcus Chen lập tức đẩy xe trượt ra-đa xuyên đất tới đúng tọa độ vừa tính toán. Khi hình ảnh quét tần số cao hiện lên bảng điều khiển, cả ba nhà nghiên cứu bỗng lặng đi. Thay vì một hang nước tan lởm chởm tự nhiên, màn hình ra-đa phác họa một khoang hình cầu nhẵn nhụi nằm lọt giữa tầng đá bazan đặc.",
+            "vocabNotes": [
+              {
+                "termEn": "coordinates",
+                "meaningInContextVi": "bộ tọa độ xác định vị trí chính xác trên bản đồ",
+                "simpleEn": "numbers used to show an exact place on a map or grid"
+              },
+              {
+                "termEn": "spherical",
+                "meaningInContextVi": "có dạng hình cầu tròn đều",
+                "simpleEn": "shaped like a round ball"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-13-ch2-q1",
+            "type": "event_order",
+            "promptEn": "What was the correct order of steps the crew took to locate the chamber?",
+            "promptVi": "Đâu là trình tự đúng các bước mà nhóm nghiên cứu đã thực hiện để xác định vị trí khoang ngầm?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "They synced the seismic nodes, recorded twelve pulses to find the spot, and then scanned it with radar."
+              },
+              {
+                "id": "b",
+                "textEn": "They scanned the whole ridge with radar first, then planted three nodes without checking the clocks."
+              },
+              {
+                "id": "c",
+                "textEn": "They drilled into the basalt first and then placed the receivers inside the chamber."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "First Soren synced and planted the seismic nodes, second Nadia analyzed twelve pulses to locate the spot, and third Marcus scanned it with radar.",
+            "explanationVi": "Đầu tiên Soren đồng bộ và đặt ba đầu thu địa chấn, tiếp theo Nadia phân tích mười hai nhịp rung để tìm tọa độ, và cuối cùng Marcus dùng ra-đa quét đúng vị trí đó."
+          }
+        ],
+        "retellingPromptEn": "Explain step by step how Soren, Nadia, and Marcus located the spherical chamber beneath the bedrock."
+      },
+      {
+        "id": "ser-13-ch3",
+        "chapterNumber": 3,
+        "title": "The Thermal Anomaly",
+        "level": "independent",
+        "wordCount": 149,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Using three seismic sensors and radar, the team discovered a smooth round chamber three hundred meters beneath the bedrock.",
+        "previousRecapVi": "Nhờ ba cảm biến địa chấn và ra-đa, cả nhóm phát hiện một khoang tròn nhẵn mịn sâu ba trăm mét dưới nền đá gốc.",
+        "paragraphs": [
+          {
+            "id": "ser-13-ch3-p1",
+            "originalEn": "Before authorizing any new drilling, Soren Halvorsen spent an hour combing through regional geological surveys and thermal satellite archives. Neither dataset showed active volcanic vents or magma pockets anywhere within four hundred kilometers of Frost Line Station Seven. Whatever occupied that deep chamber was not powered by standard geothermal heat.",
+            "simpleEn": "Before allowing anyone to drill, Soren checked old geology maps and satellite heat images. There were no volcanoes or hot underground rock anywhere near the station, so normal Earth heat could not explain the chamber.",
+            "meaningChunks": [
+              {
+                "chunkEn": "Before authorizing any new drilling",
+                "roleOrMeaningVi": "trước khi cho phép thực hiện bất kỳ mũi khoan mới nào",
+                "simpleNoteEn": "Reflects Soren's cautious leadership and safety rules."
+              },
+              {
+                "chunkEn": "combing through regional geological surveys",
+                "roleOrMeaningVi": "rà soát tỉ mỉ toàn bộ hồ sơ khảo sát địa chất khu vực",
+                "simpleNoteEn": "Means searching old scientific records very carefully."
+              }
+            ],
+            "viMeaning": "Trước khi cho phép bất kỳ hoạt động khoan mới nào, Soren Halvorsen dành một giờ rà soát tỉ mỉ các hồ sơ khảo sát địa chất khu vực và kho dữ liệu vệ tinh nhiệt. Không bộ dữ liệu nào ghi nhận miệng núi lửa hoạt động hay túi mắc-ma trong phạm vi bốn trăm ki-lô-mét quanh trạm. Bất cứ thứ gì nằm trong khoang sâu kia đều không vận hành bằng nguồn địa nhiệt thông thường.",
+            "vocabNotes": [
+              {
+                "termEn": "authorize",
+                "meaningInContextVi": "phê duyệt hoặc cấp phép chính thức",
+                "simpleEn": "to give official permission for something to happen"
+              },
+              {
+                "termEn": "geothermal",
+                "meaningInContextVi": "liên quan đến nguồn nhiệt tự nhiên từ lòng đất",
+                "simpleEn": "connected with natural heat produced inside the Earth"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch3-p2",
+            "originalEn": "Meanwhile, Nadia Lindqvist lowered an optical fiber probe down an old calibration borehole drilled three summers earlier. At the bottom edge of the ice, the probe's thermometer jumped slightly above freezing as liquid brine seeped along a mineral-lined conduit. Even through dense frost, faint amber reflections flickered in the water far below.",
+            "simpleEn": "At the same time, Nadia sent a thin light sensor down an older test hole in the ice. Near the rock bottom, the temperature rose slightly above freezing in a narrow salty channel, and faint yellow light blinked underwater.",
+            "meaningChunks": [
+              {
+                "chunkEn": "seeped along a mineral-lined conduit",
+                "roleOrMeaningVi": "rỉ chảy dọc theo một đường ống dẫn phủ khoáng chất",
+                "simpleNoteEn": "Describes liquid moving slowly through an unusual stone channel."
+              },
+              {
+                "chunkEn": "faint amber reflections flickered",
+                "roleOrMeaningVi": "những tia phản chiếu màu hổ phách nhấp nháy yếu ớt",
+                "simpleNoteEn": "Hints at unexpected light deep under the glacier."
+              }
+            ],
+            "viMeaning": "Trong lúc đó, Nadia Lindqvist thả một đầu dò sợi quang xuống lỗ khoan hiệu chỉnh cũ đã được khoan từ ba mùa hè trước. Tại rìa đáy lớp băng, nhiệt kế của đầu dò nhích lên hơi cao hơn điểm đóng băng khi dòng nước muối lỏng rỉ chảy dọc theo một đường ống dẫn phủ đầy khoáng chất. Ngay cả qua lớp sương giá dày đặc, những vệt sáng màu hổ phách mờ nhạt vẫn lập lòe dưới làn nước sâu.",
+            "vocabNotes": [
+              {
+                "termEn": "conduit",
+                "meaningInContextVi": "đường ống hoặc khe dẫn dòng chất lỏng",
+                "simpleEn": "a tube or narrow passage that carries water or cables"
+              },
+              {
+                "termEn": "brine",
+                "meaningInContextVi": "nước có độ mặn rất cao nên khó đóng băng",
+                "simpleEn": "water containing a high amount of salt"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch3-p3",
+            "originalEn": "When Marcus Chen ran a second surface radar sweep to measure the conduit's width, the acoustic monitor beside Nadia chimed softly. Immediately, the underground pulse doubled in speed, shifting from forty-seven seconds to twenty-three. The hidden chamber was not merely humming blindly; it had noticed their scan.",
+            "simpleEn": "When Marcus used the radar a second time to measure the narrow passage, the sound monitor beeped. Right away, the underground beat sped up from forty-seven seconds to twenty-three seconds, showing it had reacted to their radar.",
+            "meaningChunks": [
+              {
+                "chunkEn": "not merely humming blindly",
+                "roleOrMeaningVi": "không chỉ đơn thuần phát tiếng ngân vô định",
+                "simpleNoteEn": "Marks the turning point from natural puzzle to responsive system."
+              },
+              {
+                "chunkEn": "it had noticed their scan",
+                "roleOrMeaningVi": "nó đã nhận ra đợt quét ra-đa của họ",
+                "simpleNoteEn": "Shows direct cause and reaction between the radar and the chamber."
+              }
+            ],
+            "viMeaning": "Khi Marcus Chen thực hiện lượt quét ra-đa bề mặt thứ hai để đo bề rộng đường ống dẫn, thiết bị theo dõi âm thanh bên cạnh Nadia khẽ reo lên. Ngay lập tức, nhịp rung dưới lòng đất tăng gấp đôi tốc độ, chuyển từ bốn mươi bảy giây sang hai mươi ba giây. Khoang ngầm bí ẩn không chỉ phát ra âm thanh một cách máy móc; nó đã nhận ra đợt quét của họ.",
+            "vocabNotes": [
+              {
+                "termEn": "chime",
+                "meaningInContextVi": "phát ra tiếng chuông báo nhẹ nhàng",
+                "simpleEn": "to make a short, clear ringing sound"
+              },
+              {
+                "termEn": "merely",
+                "meaningInContextVi": "chỉ đơn thuần là như vậy mà thôi",
+                "simpleEn": "only, or nothing more than"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-13-ch3-q1",
+            "type": "inference",
+            "promptEn": "What can the researchers infer when the pulse interval drops from 47 seconds to 23 seconds during the radar sweep?",
+            "promptVi": "Các nhà nghiên cứu có thể suy luận điều gì khi chu kỳ nhịp giảm từ 47 giây xuống 23 giây đúng lúc quét ra-đa?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The radar battery is nearly empty and causing display errors."
+              },
+              {
+                "id": "b",
+                "textEn": "Whatever is inside the chamber can detect and respond to external radar signals."
+              },
+              {
+                "id": "c",
+                "textEn": "An active volcano is about to erupt beneath the calibration borehole."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "The timing doubled right when Marcus swept the chamber with radar, showing a direct response rather than random natural noise.",
+            "explanationVi": "Tần suất nhịp tăng gấp đôi ngay khi Marcus quét ra-đa vào khoang ngầm, cho thấy có phản ứng trực tiếp chứ không phải nhiễu tự nhiên ngẫu nhiên."
+          }
+        ],
+        "retellingPromptEn": "Summarize what Soren found in the geological archives, what Nadia saw in the borehole, and how the pulse reacted to Marcus's radar."
+      },
+      {
+        "id": "ser-13-ch4",
+        "chapterNumber": 4,
+        "title": "The Borehole Descent",
+        "level": "independent",
+        "wordCount": 168,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "After Nadia found warm salty water in an old borehole, the underground pulse sped up right when Marcus ran a radar scan.",
+        "previousRecapVi": "Sau khi Nadia phát hiện dòng nước muối ấm trong lỗ khoan cũ, nhịp rung ngầm tăng tốc ngay khi Marcus quét ra-đa.",
+        "paragraphs": [
+          {
+            "id": "ser-13-ch4-p1",
+            "originalEn": "Knowing the conduit connected directly to the deep chamber, Marcus Chen spent the evening reinforcing the station's electric winch assembly. He fitted a cylindrical micro-rover with a cold-light camera and a sensitive hydrophone designed for subzero pressure. Because radio signals cannot penetrate thick glacial ice, the slender fiber cable served as the rover's only lifeline.",
+            "simpleEn": "Because the salty channel led straight toward the chamber, Marcus strengthened the winch and prepared a tiny tube-shaped robot with a camera and underwater microphone. Radio waves cannot pass through thick ice, so a thin fiber wire connected the robot to the lab.",
+            "meaningChunks": [
+              {
+                "chunkEn": "designed for subzero pressure",
+                "roleOrMeaningVi": "được chế tạo riêng để chịu áp suất ở nhiệt độ dưới không độ",
+                "simpleNoteEn": "Shows the specialized engineering needed for deep icy water."
+              },
+              {
+                "chunkEn": "served as the rover's only lifeline",
+                "roleOrMeaningVi": "đóng vai trò sợi dây liên lạc và cứu hộ duy nhất của rô-bốt",
+                "simpleNoteEn": "Highlights the risk if the thin cable snaps."
+              }
+            ],
+            "viMeaning": "Biết rằng đường ống dẫn thông thẳng xuống khoang sâu, Marcus Chen dành trọn buổi tối gia cố cụm tời điện của trạm. Anh lắp cho chiếc rô-bốt thu nhỏ hình trụ một máy quay ánh sáng lạnh cùng ống nghe thủy âm độ nhạy cao chịu được áp suất dưới không độ. Vì sóng vô tuyến không thể xuyên qua lớp băng dày, sợi cáp quang mảnh mai trở thành đường dây kết nối duy nhất của thiết bị.",
+            "vocabNotes": [
+              {
+                "termEn": "hydrophone",
+                "meaningInContextVi": "thiết bị thu âm chuyên dụng hoạt động dưới nước",
+                "simpleEn": "a microphone built to record sounds underwater"
+              },
+              {
+                "termEn": "penetrate",
+                "meaningInContextVi": "xuyên qua một lớp vật chất dày",
+                "simpleEn": "to pass through or enter something solid"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch4-p2",
+            "originalEn": "Soren Halvorsen monitored cable tension carefully as the micro-rover slipped down the narrow ice shaft and entered the mineral-lined tunnel. Twenty minutes into the descent, the camera cleared a bend in the rock and illuminated carved basalt walls. Concentric crystalline rings ran cleanly around the passage, pulsing with soft amber light whenever an acoustic wave passed.",
+            "simpleEn": "Soren watched the cable tension while the small robot moved down into the stone tunnel. After twenty minutes, its camera showed smooth carved rock walls with glowing crystal rings that lit up each time a sound wave traveled past.",
+            "meaningChunks": [
+              {
+                "chunkEn": "monitored cable tension carefully",
+                "roleOrMeaningVi": "theo dõi sát sao độ căng của dây cáp",
+                "simpleNoteEn": "Shows Soren guarding against the cable getting stuck."
+              },
+              {
+                "chunkEn": "Concentric crystalline rings",
+                "roleOrMeaningVi": "những vòng tinh thể đồng tâm xếp đều quanh thành ống",
+                "simpleNoteEn": "Describes intricate circular mineral patterns along the tunnel."
+              }
+            ],
+            "viMeaning": "Soren Halvorsen theo dõi sát sao độ căng của dây cáp khi chiếc rô-bốt trượt xuống giếng băng hẹp và tiến vào đường hầm phủ khoáng chất. Sau hai mươi phút hạ độ sâu, máy quay vượt qua một khúc quanh trong lòng đá và chiếu sáng những bức tường bazan được chạm khắc. Các vòng tinh thể đồng tâm chạy đều quanh lối đi, phát ra ánh sáng hổ phách dịu nhẹ mỗi khi có sóng âm lướt qua.",
+            "vocabNotes": [
+              {
+                "termEn": "descent",
+                "meaningInContextVi": "quá trình đi xuống hoặc hạ sâu xuống dưới",
+                "simpleEn": "the act of moving downward to a lower place"
+              },
+              {
+                "termEn": "concentric",
+                "meaningInContextVi": "đồng tâm, cùng chung một tâm điểm",
+                "simpleEn": "describing circles that share the same center point"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch4-p3",
+            "originalEn": "At the threshold of the spherical chamber, the rover hovered above a still pool where warm brine met a lattice of dark metallic pillars. Nadia Lindqvist leaned close to the monitor, noting that every pillar sat completely free of corrosion despite centuries of saltwater contact. Yet the twenty-three-second beat had now settled back into its calmer rhythm.",
+            "simpleEn": "At the entrance to the round room, the robot floated over quiet salty water filled with dark metal columns. Nadia saw that the columns had zero rust even after sitting in salt water for ages, and the fast beat had calmed back down.",
+            "meaningChunks": [
+              {
+                "chunkEn": "completely free of corrosion",
+                "roleOrMeaningVi": "hoàn toàn không có dấu hiệu bị ăn mòn hay gỉ sét",
+                "simpleNoteEn": "Signals advanced materials far stronger than ordinary steel."
+              },
+              {
+                "chunkEn": "settled back into its calmer rhythm",
+                "roleOrMeaningVi": "đã ổn định trở lại nhịp điệu êm dịu ban đầu",
+                "simpleNoteEn": "Shows the chamber accepted the quiet camera probe without alarm."
+              }
+            ],
+            "viMeaning": "Ngay ngưỡng cửa của khoang hình cầu, rô-bốt dừng lơ lửng phía trên một hồ nước tĩnh lặng nơi dòng nước muối ấm gặp một mạng lưới trụ kim loại sẫm màu. Nadia Lindqvist ghé sát màn hình và nhận thấy mọi cột trụ đều hoàn toàn không bị ăn mòn dù tiếp xúc với nước mặn suốt nhiều thế kỷ. Lúc này, nhịp đập hai mươi ba giây đã dịu xuống và trở về tiết tấu bình ổn hơn.",
+            "vocabNotes": [
+              {
+                "termEn": "threshold",
+                "meaningInContextVi": "ngưỡng cửa hoặc ranh giới bước vào một không gian mới",
+                "simpleEn": "the entrance or doorway leading into a room or area"
+              },
+              {
+                "termEn": "corrosion",
+                "meaningInContextVi": "sự ăn mòn hoặc gỉ sét kim loại theo thời gian",
+                "simpleEn": "slow damage to metal caused by water, salt, or air"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-13-ch4-q1",
+            "type": "paraphrase_match",
+            "promptEn": "Which sentence best matches the meaning of 'the slender fiber cable served as the rover's only lifeline'?",
+            "promptVi": "Câu nào diễn đạt sát nghĩa nhất cụm 'the slender fiber cable served as the rover's only lifeline'?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The thin wire was the sole connection keeping the robot linked to the station."
+              },
+              {
+                "id": "b",
+                "textEn": "The robot used thick steel ropes to climb up the basalt walls."
+              },
+              {
+                "id": "c",
+                "textEn": "Radio antennas inside the ice guided the robot back to the surface."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Because radio signals could not travel through ice, the thin fiber cable was the only link controlling and retrieving the rover.",
+            "explanationVi": "Do sóng vô tuyến không xuyên qua được lớp băng, sợi cáp quang mảnh là kết nối duy nhất giúp điều khiển và kéo rô-bốt lên."
+          }
+        ],
+        "retellingPromptEn": "Describe how Marcus sent the micro-rover down the borehole and what the camera revealed inside the chamber."
+      },
+      {
+        "id": "ser-13-ch5",
+        "chapterNumber": 5,
+        "title": "A Living Frequency",
+        "level": "independent",
+        "wordCount": 158,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Marcus lowered a tethered micro-rover into the conduit, filming glowing crystal rings and rust-free metal pillars inside the chamber.",
+        "previousRecapVi": "Marcus thả rô-bốt có dây cáp xuống đường ống, ghi hình các vòng tinh thể phát sáng và những trụ kim loại không gỉ trong khoang ngầm.",
+        "paragraphs": [
+          {
+            "id": "ser-13-ch5-p1",
+            "originalEn": "As dawn painted the ice shelf pale violet, Nadia Lindqvist isolated the audio files recorded by the rover's submerged hydrophone. Through noise-canceling headphones, she realized each pulse was not a single dull thump, but a rich layered chord. Tiny shifts in pitch rose and fell smoothly whenever snow weight shifted overhead.",
+            "simpleEn": "At dawn, Nadia listened carefully to the underwater recordings from the robot. She noticed each beat was not one simple noise, but several musical tones blended together. Those tones changed slightly whenever the weight of snow above moved.",
+            "meaningChunks": [
+              {
+                "chunkEn": "not a single dull thump, but a rich layered chord",
+                "roleOrMeaningVi": "không phải một tiếng đập đơn lẻ mà là một hợp âm nhiều tầng sắc nét",
+                "simpleNoteEn": "Reveals complex harmonic structure inside each pulse."
+              },
+              {
+                "chunkEn": "whenever snow weight shifted overhead",
+                "roleOrMeaningVi": "mỗi khi tải trọng tuyết phía trên có sự dịch chuyển",
+                "simpleNoteEn": "Links the sound directly to physical glacier pressure."
+              }
+            ],
+            "viMeaning": "Khi bình minh nhuộm thềm băng thành sắc tím nhạt, Nadia Lindqvist tách riêng các tệp âm thanh do ống nghe thủy âm của rô-bốt ghi lại. Qua tai nghe chống ồn, cô nhận ra mỗi nhịp rung không phải một tiếng đập đơn điệu, mà là một hợp âm đa tầng phong phú. Những biến thiên tinh tế về cao độ lên xuống nhịp nhàng mỗi khi tải trọng tuyết phía trên dịch chuyển.",
+            "vocabNotes": [
+              {
+                "termEn": "isolate",
+                "meaningInContextVi": "tách riêng một tín hiệu hoặc dữ liệu để phân tích kỹ",
+                "simpleEn": "to separate one sound or factor so you can study it alone"
+              },
+              {
+                "termEn": "chord",
+                "meaningInContextVi": "hợp âm gồm nhiều nốt hoặc tần số vang lên cùng lúc",
+                "simpleEn": "three or more musical tones sounded together"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch5-p2",
+            "originalEn": "Soren Halvorsen pulled up the station's automated barometric logs and laid them side by side with Nadia's acoustic spectrogram. Every sudden drop in air pressure matched a subtle rise in the chamber's harmonic tempo within ninety seconds. Rather than transmitting messages outward, the submerged pillars were measuring stress across the entire coastal ice sheet.",
+            "simpleEn": "Soren placed the station's air pressure charts next to Nadia's sound graph. Every drop in air pressure matched a faster beat in the chamber ninety seconds later. The pillars were tracking weight and pressure across the whole ice shelf.",
+            "meaningChunks": [
+              {
+                "chunkEn": "laid them side by side",
+                "roleOrMeaningVi": "đặt hai biểu đồ song song để đối chiếu trực tiếp",
+                "simpleNoteEn": "Describes comparing two datasets visually."
+              },
+              {
+                "chunkEn": "measuring stress across the entire coastal ice sheet",
+                "roleOrMeaningVi": "đo lường áp lực dồn nén trên toàn bộ dải băng ven biển",
+                "simpleNoteEn": "Explains the practical purpose of the subterranean system."
+              }
+            ],
+            "viMeaning": "Soren Halvorsen mở nhật ký khí áp tự động của trạm và đặt song song với biểu đồ phổ âm thanh của Nadia. Mọi đợt tụt giảm áp suất không khí đều khớp với sự tăng nhẹ nhịp điệu hòa âm trong khoang ngầm chỉ trong vòng chín mươi giây. Thay vì phát thông điệp ra bên ngoài, những trụ kim loại ngầm đang đo đạc ứng suất trên toàn bộ dải băng ven biển.",
+            "vocabNotes": [
+              {
+                "termEn": "barometric",
+                "meaningInContextVi": "thuộc về phép đo áp suất khí quyển",
+                "simpleEn": "related to measuring the weight and pressure of the air",
+                "collocationEn": "barometric logs"
+              },
+              {
+                "termEn": "submerged",
+                "meaningInContextVi": "chìm hoàn toàn dưới mặt nước",
+                "simpleEn": "completely under the surface of water"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch5-p3",
+            "originalEn": "Marcus Chen leaned over the console, staring at the twin graphs in disbelief. If the ancient chamber functioned as a geological stabilizer, whoever engineered it had built a sensor grid thousands of years before human weather stations existed. Before they could celebrate the discovery, a sharp crimson alert flashed on Soren's strain monitor.",
+            "simpleEn": "Marcus stared at the matching charts in amazement. Someone had built an ancient ice-monitoring machine thousands of years before modern stations existed. Before anyone could relax, a red warning light flashed on Soren's ice-stress screen.",
+            "meaningChunks": [
+              {
+                "chunkEn": "functioned as a geological stabilizer",
+                "roleOrMeaningVi": "vận hành như một hệ thống giữ ổn định địa chất",
+                "simpleNoteEn": "Proposes what the ancient mechanism actually does."
+              },
+              {
+                "chunkEn": "a sharp crimson alert flashed",
+                "roleOrMeaningVi": "một cảnh báo đỏ rực bất ngờ nhấp nháy",
+                "simpleNoteEn": "Creates sudden urgency at the end of the chapter."
+              }
+            ],
+            "viMeaning": "Marcus Chen nghiêng người qua bảng điều khiển, nhìn chằm chằm hai biểu đồ song song đầy kinh ngạc. Nếu khoang ngầm cổ xưa ấy hoạt động như một bộ ổn định địa chất, chủ nhân thiết kế ra nó đã dựng nên mạng lưới cảm biến hàng nghìn năm trước khi các trạm thời tiết của con người ra đời. Chưa kịp ăn mừng phát hiện lớn, một tín hiệu cảnh báo đỏ rực bất ngờ nhấp nháy trên màn hình đo biến dạng của Soren.",
+            "vocabNotes": [
+              {
+                "termEn": "disbelief",
+                "meaningInContextVi": "cảm giác sửng sốt, khó tin trước sự thật",
+                "simpleEn": "a feeling of amazement when something is hard to accept as true",
+                "collocationEn": "in disbelief"
+              },
+              {
+                "termEn": "stabilizer",
+                "meaningInContextVi": "thiết bị giúp giữ cân bằng và hạn chế rung lắc",
+                "simpleEn": "a device that keeps a structure steady and safe"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-13-ch5-q1",
+            "type": "cause_effect",
+            "promptEn": "Why did Nadia and Soren conclude that the underground pillars were monitoring the ice sheet?",
+            "promptVi": "Vì sao Nadia và Soren kết luận rằng các trụ ngầm đang theo dõi dải băng?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Because the pillars glowed red whenever the station heaters turned on."
+              },
+              {
+                "id": "b",
+                "textEn": "Because the pitch and tempo of the chords changed reliably in response to snow load and air pressure shifts."
+              },
+              {
+                "id": "c",
+                "textEn": "Because an old radio message inside the station described the machine."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "The sound tones and timing matched every shift in snow weight and barometric pressure within ninety seconds.",
+            "explanationVi": "Cao độ và tiết tấu của hợp âm thay đổi tương ứng với từng biến động của tải trọng tuyết và áp suất khí quyển trong vòng chín mươi giây."
+          }
+        ],
+        "retellingPromptEn": "Retell how Nadia and Soren connected the hydrophone chords to barometric logs, and what interrupted their discovery."
+      },
+      {
+        "id": "ser-13-ch6",
+        "chapterNumber": 6,
+        "title": "The Fracture Warning",
+        "level": "independent",
+        "wordCount": 163,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Nadia and Soren proved the ancient pillars tracked air pressure and ice weight, but a red warning alert suddenly flashed.",
+        "previousRecapVi": "Nadia và Soren chứng minh các trụ cổ xưa theo dõi áp suất khí quyển và tải trọng băng, nhưng một cảnh báo đỏ bất ngờ bật sáng.",
+        "paragraphs": [
+          {
+            "id": "ser-13-ch6-p1",
+            "originalEn": "Two kilometers east of Frost Line Station Seven, deep strain gauges registered a shear fracture opening rapidly along the base of the ice shelf. Inside the lab, the subterranean chords accelerated from calm intervals into an urgent triple-beat cadence. Floor panels vibrated beneath Marcus Chen's boots as the ice sheet groaned under mounting tidal pressure.",
+            "simpleEn": "Two kilometers east of the station, sensors showed a huge crack starting deep under the ice shelf. At the same time, the underground beats speeded up into a fast three-pulse pattern while the floor shook under Marcus's boots.",
+            "meaningChunks": [
+              {
+                "chunkEn": "registered a shear fracture opening rapidly",
+                "roleOrMeaningVi": "ghi nhận một vết nứt trượt đang mở rộng nhanh chóng",
+                "simpleNoteEn": "Describes dangerous sideways cracking deep inside the ice."
+              },
+              {
+                "chunkEn": "groaned under mounting tidal pressure",
+                "roleOrMeaningVi": "rên rỉ dưới áp lực thủy triều ngày một dâng cao",
+                "simpleNoteEn": "Personifies the heavy glacier straining against ocean force."
+              }
+            ],
+            "viMeaning": "Cách trạm nghiên cứu hai ki-lô-mét về phía đông, các cảm biến đo biến dạng tầng sâu ghi nhận một vết nứt trượt đang mở rộng nhanh chóng dọc theo chân thềm băng. Bên trong phòng thí nghiệm, những hợp âm dưới lòng đất tăng tốc từ chu kỳ êm dịu sang nhịp ba dồn dập đầy khẩn cấp. Sàn nhà rung lên dưới đế giày của Marcus Chen khi cả khối băng rên rỉ dưới áp lực thủy triều ngày một tăng.",
+            "vocabNotes": [
+              {
+                "termEn": "fracture",
+                "meaningInContextVi": "vết nứt gãy lớn trong băng hoặc đá",
+                "simpleEn": "a break or crack in a hard surface such as rock or ice"
+              },
+              {
+                "termEn": "cadence",
+                "meaningInContextVi": "nhịp điệu hoặc tiết tấu lặp lại của âm thanh",
+                "simpleEn": "a regular beat or flow of sound"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch6-p2",
+            "originalEn": "Soren Halvorsen grabbed the emergency radio, fearing the surging pulses from the chamber might shatter the weakened shelf completely. Before he could issue an evacuation call, Nadia Lindqvist pointed urgently toward the rover's live pressure readout. Rather than shaking the glacier apart, the chamber's rapid triple beats were venting pressurized brine into side channels to relieve tension.",
+            "simpleEn": "Soren reached for the radio because he worried the loud pulses might break the ice shelf. Before he called for rescue, Nadia showed him the robot's water pressure chart, proving the fast pulses were actually releasing pressure safely.",
+            "meaningChunks": [
+              {
+                "chunkEn": "issue an evacuation call",
+                "roleOrMeaningVi": "phát lệnh sơ tán khẩn cấp khỏi trạm",
+                "simpleNoteEn": "Shows how close Soren was to abandoning the station."
+              },
+              {
+                "chunkEn": "venting pressurized brine into side channels",
+                "roleOrMeaningVi": "xả dòng nước muối nén áp cao sang các rãnh phụ bên cạnh",
+                "simpleNoteEn": "Explains the physical mechanism easing stress under the ice."
+              }
+            ],
+            "viMeaning": "Soren Halvorsen chộp lấy bộ đàm khẩn cấp vì lo ngại các nhịp xung dâng cao từ khoang ngầm sẽ làm vỡ nát phần thềm băng đang suy yếu. Trước khi anh kịp phát lệnh sơ tán, Nadia Lindqvist vội vã chỉ vào chỉ số áp suất trực tiếp từ rô-bốt. Thay vì đánh sập khối băng, nhịp ba dồn dập của khoang ngầm đang xả dòng nước muối áp suất cao sang các rãnh phụ để giải tỏa lực căng.",
+            "vocabNotes": [
+              {
+                "termEn": "evacuation",
+                "meaningInContextVi": "việc sơ tán khẩn cấp khỏi khu vực nguy hiểm",
+                "simpleEn": "moving people out of a dangerous place to safety"
+              },
+              {
+                "termEn": "relieve tension",
+                "meaningInContextVi": "giải tỏa sức ép hoặc lực căng tích tụ",
+                "simpleEn": "to reduce strong physical pressure before something breaks",
+                "collocationEn": "relieve tension"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch6-p3",
+            "originalEn": "Holding his breath, Marcus watched the eastern strain curve peak, wobble, and gradually slope back toward safe limits. Through the hydrophone, the crystalline rings chimed one final resonant sweep as brine channels equalized beneath the bedrock. Within twelve minutes, the distant fracture stabilized, sparing both the coastal shelf and the station.",
+            "simpleEn": "Marcus watched the danger curve reach its highest point and slowly drop back down to safety. Twelve minutes later, the water pressure balanced out and the crack stopped spreading, saving the ice shelf and the station.",
+            "meaningChunks": [
+              {
+                "chunkEn": "peak, wobble, and gradually slope back",
+                "roleOrMeaningVi": "đạt đỉnh, dao động nhẹ rồi dần hạ xuống mức an toàn",
+                "simpleNoteEn": "Traces the crisis passing step by step on the graph."
+              },
+              {
+                "chunkEn": "sparing both the coastal shelf and the station",
+                "roleOrMeaningVi": "giữ an toàn cho cả thềm băng ven biển lẫn trạm nghiên cứu",
+                "simpleNoteEn": "Shows the protective outcome of the chamber's action."
+              }
+            ],
+            "viMeaning": "Nín thở theo dõi, Marcus nhìn đường cong biến dạng phía đông chạm đỉnh, chao đảo nhẹ rồi từ từ hạ xuống ngưỡng an toàn. Qua ống nghe thủy âm, các vòng tinh thể ngân lên một dải âm vang cuối cùng khi hệ thống rãnh nước muối cân bằng áp suất dưới nền đá gốc. Chỉ trong mười hai phút, vết nứt phía xa ổn định trở lại, giữ an toàn cho cả thềm băng ven biển lẫn trạm nghiên cứu.",
+            "vocabNotes": [
+              {
+                "termEn": "equalize",
+                "meaningInContextVi": "cân bằng lại mức áp suất giữa các khoang",
+                "simpleEn": "to become balanced or equal on all sides"
+              },
+              {
+                "termEn": "spare",
+                "meaningInContextVi": "giúp tránh khỏi tổn hại hoặc thảm họa",
+                "simpleEn": "to save someone or something from harm or damage"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-13-ch6-q1",
+            "type": "inference",
+            "promptEn": "Why did Nadia stop Soren from calling an immediate evacuation?",
+            "promptVi": "Vì sao Nadia ngăn Soren phát lệnh sơ tán ngay lập tức?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Because the emergency radio antenna had frozen over in the wind."
+              },
+              {
+                "id": "b",
+                "textEn": "Because the rover's pressure data showed the chamber was actively relieving stress rather than causing the fracture."
+              },
+              {
+                "id": "c",
+                "textEn": "Because Marcus had already packed the equipment for departure."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Nadia proved from the rover's live readout that the fast triple beats were venting brine to lower pressure and prevent a collapse.",
+            "explanationVi": "Nadia chứng minh qua chỉ số trực tiếp từ rô-bốt rằng nhịp ba nhanh đang xả nước muối để giảm áp suất và ngăn thềm băng sụp đổ."
+          }
+        ],
+        "retellingPromptEn": "Retell how the deep fracture formed two kilometers away and how the chamber's triple-beat pulses stabilized the ice shelf."
+      },
+      {
+        "id": "ser-13-ch7",
+        "chapterNumber": 7,
+        "title": "Guardians of the Frost Line",
+        "level": "independent",
+        "wordCount": 160,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "When a major crack threatened the ice shelf, the chamber's rapid pulses vented brine and stabilized the fracture within twelve minutes.",
+        "previousRecapVi": "Khi một vết nứt lớn đe dọa thềm băng, những nhịp xung nhanh của khoang ngầm đã xả nước muối và ổn định vết nứt trong mười hai phút.",
+        "paragraphs": [
+          {
+            "id": "ser-13-ch7-p1",
+            "originalEn": "Once the strain monitors stayed green for two consecutive hours, Marcus Chen engaged the winch and retrieved the micro-rover safely. Fresh ice was already sealing the upper borehole walls behind it, closing the brief window into the hidden tunnel. After drying the titanium casing, Marcus archived every high-definition frame onto encrypted station drives.",
+            "simpleEn": "After the safety screens stayed calm for two hours, Marcus pulled the small robot back up. Freezing water was already closing the narrow ice hole behind it. He dried the robot and saved all its video files on locked drives.",
+            "meaningChunks": [
+              {
+                "chunkEn": "closing the brief window into the hidden tunnel",
+                "roleOrMeaningVi": "khép lại khoảng thời gian ngắn ngủi tiếp cận đường hầm ẩn giấu",
+                "simpleNoteEn": "Uses a metaphor for the freezing borehole sealing shut."
+              },
+              {
+                "chunkEn": "archived every high-definition frame",
+                "roleOrMeaningVi": "lưu trữ toàn bộ từng khung hình độ nét cao",
+                "simpleNoteEn": "Emphasizes preserving complete visual proof of the chamber."
+              }
+            ],
+            "viMeaning": "Khi các màn hình đo biến dạng giữ mức xanh an toàn suốt hai giờ liên tiếp, Marcus Chen khởi động tời và thu hồi chiếc rô-bốt lên mặt băng nguyên vẹn. Lớp băng mới đã bắt đầu bịt kín thành lỗ khoan phía trên ngay sau thiết bị, khép lại cánh cửa ngắn ngủi dẫn xuống đường hầm ẩn giấu. Sau khi lau khô lớp vỏ ti-tan, Marcus lưu trữ toàn bộ khung hình độ nét cao vào các ổ cứng mã hóa của trạm.",
+            "vocabNotes": [
+              {
+                "termEn": "retrieve",
+                "meaningInContextVi": "thu hồi thiết bị từ nơi sâu hoặc khó tiếp cận",
+                "simpleEn": "to bring something back safely from a place"
+              },
+              {
+                "termEn": "encrypted",
+                "meaningInContextVi": "được mã hóa để bảo vệ dữ liệu khỏi truy cập trái phép",
+                "simpleEn": "locked with a digital code so outsiders cannot read it"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch7-p2",
+            "originalEn": "Around the lab table, the three glaciologists debated how much of their discovery to transmit to the polar institute. Soren Halvorsen warned that commercial mining teams might try drilling straight into the basalt if exact coordinates leaked publicly. Nadia Lindqvist proposed sharing the full acoustic science while locking the precise location under international environmental protection.",
+            "simpleEn": "The three scientists discussed what to report to the main research center. Soren worried mining companies might drill into the rock if the exact spot became public. Nadia suggested sharing the scientific data while keeping the exact location secret for protection.",
+            "meaningChunks": [
+              {
+                "chunkEn": "if exact coordinates leaked publicly",
+                "roleOrMeaningVi": "nếu tọa độ chính xác bị rò rỉ ra công chúng",
+                "simpleNoteEn": "Explains the danger of reckless commercial drilling."
+              },
+              {
+                "chunkEn": "sharing the full acoustic science",
+                "roleOrMeaningVi": "chia sẻ trọn vẹn dữ liệu khoa học về âm thanh",
+                "simpleNoteEn": "Balances scientific honesty with site conservation."
+              }
+            ],
+            "viMeaning": "Quanh chiếc bàn phòng thí nghiệm, ba nhà băng học thảo luận xem nên gửi bao nhiêu phần trong phát hiện này về viện nghiên cứu vùng cực. Soren Halvorsen cảnh báo các đội khai khoáng thương mại có thể tìm cách khoan thẳng vào tầng đá bazan nếu tọa độ chính xác bị lộ ra ngoài. Nadia Lindqvist đề xuất công bố đầy đủ dữ liệu khoa học âm học nhưng khóa chặt vị trí cụ thể dưới quy chế bảo vệ môi trường quốc tế.",
+            "vocabNotes": [
+              {
+                "termEn": "commercial",
+                "meaningInContextVi": "mang tính thương mại hoặc tìm kiếm lợi nhuận",
+                "simpleEn": "done mainly to make money or run a business"
+              },
+              {
+                "termEn": "precise",
+                "meaningInContextVi": "chính xác tuyệt đối đến từng chi tiết",
+                "simpleEn": "exact and completely accurate"
+              }
+            ]
+          },
+          {
+            "id": "ser-13-ch7-p3",
+            "originalEn": "By evening, their verified telemetry report cleared the satellite uplink, leaving the ancient chamber undisturbed beneath three hundred meters of rock. Nadia brewed hot tea as deep polar twilight settled peacefully over the curved snowdrifts outside. Beneath their insulated boots, the steady forty-seven-second pulse continued its quiet watch over the frost line.",
+            "simpleEn": "By evening, they sent their careful scientific report by satellite, keeping the ancient room safe underground. Nadia made hot tea while dark blue evening fell outside. Far below their boots, the calm forty-seven-second beat continued protecting the ice.",
+            "meaningChunks": [
+              {
+                "chunkEn": "leaving the ancient chamber undisturbed",
+                "roleOrMeaningVi": "giữ nguyên vẹn khoang ngầm cổ xưa không bị xâm phạm",
+                "simpleNoteEn": "Confirms their protective choice succeeded."
+              },
+              {
+                "chunkEn": "continued its quiet watch over the frost line",
+                "roleOrMeaningVi": "tiếp tục lặng lẽ canh giữ vùng ranh giới băng giá",
+                "simpleNoteEn": "Brings the story full circle to the opening pulse and title."
+              }
+            ],
+            "viMeaning": "Đến tối, bản báo cáo dữ liệu đã kiểm chứng của họ truyền qua vệ tinh thành công, giữ cho khoang ngầm cổ xưa nguyên vẹn dưới ba trăm mét đá. Nadia pha trà nóng khi hoàng hôn vùng cực buông xuống êm ả trên những cồn tuyết uốn lượn bên ngoài. Phía dưới đôi ủng cách nhiệt của họ, nhịp xung bốn mươi bảy giây vẫn đều đặn tiếp tục sứ mệnh canh giữ lặng lẽ nơi ranh giới băng giá.",
+            "vocabNotes": [
+              {
+                "termEn": "uplink",
+                "meaningInContextVi": "kết nối truyền dữ liệu từ trạm mặt đất lên vệ tinh",
+                "simpleEn": "a wireless connection that sends data up to a satellite"
+              },
+              {
+                "termEn": "undisturbed",
+                "meaningInContextVi": "không bị tác động hay làm xáo trộn",
+                "simpleEn": "left calm and untouched in its natural state"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-13-ch7-q1",
+            "type": "paraphrase_match",
+            "promptEn": "Which option best captures Nadia's proposal for reporting the discovery?",
+            "promptVi": "Lựa chọn nào diễn đạt đúng nhất đề xuất của Nadia về việc báo cáo phát hiện này?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Publish the scientific findings while protecting the exact coordinates from commercial exploitation."
+              },
+              {
+                "id": "b",
+                "textEn": "Delete all recordings from the rover so no one ever learns about the pulses."
+              },
+              {
+                "id": "c",
+                "textEn": "Invite mining engineers to widen the borehole immediately."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Nadia suggested sharing the acoustic science openly while locking the precise location under environmental protection.",
+            "explanationVi": "Nadia đề nghị công bố dữ liệu khoa học về âm thanh nhưng giữ kín tọa độ chính xác dưới diện bảo vệ môi trường."
+          }
+        ],
+        "retellingPromptEn": "Summarize how the three glaciologists retrieved the rover, protected the chamber's coordinates, and closed their mission at Frost Line Station Seven."
+      }
+    ]
+  }
+]

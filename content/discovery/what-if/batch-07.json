@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "whatif-055",
+    "kind": "what_if",
+    "domain": "astronomy",
+    "title": "What If Earth Rotated Twice as Fast?",
+    "questionHookEn": "If Earth suddenly spun twice as fast on its axis, what would actually happen to our days, oceans, and weather?",
+    "questionHookVi": "Nếu Trái Đất đột ngột quay quanh trục nhanh gấp đôi, điều gì sẽ thực sự xảy ra với ngày đêm, đại dương và thời tiết của chúng ta?",
+    "assumptionsEn": [
+      "Earth's rotation period shrinks from 24 hours to 12 hours without breaking the planet's crust apart during the speed change.",
+      "Earth continues orbiting the Sun at the same distance and keeps the same atmospheric composition."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-055",
+    "sections": [
+      {
+        "id": "wi055-s1",
+        "originalEn": "Doubling Earth's spin rate would shrink a full day and night from 24 hours to just 12 hours, while raising surface speed at the equator from about 465 meters per second to 930 meters per second. Because outward centrifugal acceleration grows with the square of rotation speed, it would become four times stronger at the equator, pulling ocean water slightly toward low latitudes and making the planet bulge more around its middle.",
+        "simpleEn": "If Earth spun twice as fast, one full day and night would last only 12 hours. Faster spinning would also push ocean water toward the equator and make the middle of Earth bulge outward a little more.",
+        "meaningChunks": [
+          {
+            "chunkEn": "grows with the square of rotation speed",
+            "roleOrMeaningVi": "mô tả quy luật toán học: lực ly tâm tăng theo bình phương tốc độ quay"
+          },
+          {
+            "chunkEn": "pulling ocean water slightly toward low latitudes",
+            "roleOrMeaningVi": "diễn tả hệ quả địa lý: kéo nước biển dồn nhẹ về phía vùng xích đạo"
+          }
+        ],
+        "viMeaning": "Tăng gấp đôi tốc độ tự quay của Trái Đất sẽ rút ngắn một chu kỳ ngày và đêm từ 24 giờ xuống chỉ còn 12 giờ, đồng thời nâng tốc độ bề mặt tại xích đạo từ khoảng 465 mét mỗi giây lên 930 mét mỗi giây. Vì gia tốc ly tâm hướng ra ngoài tăng theo bình phương tốc độ quay, lực này sẽ mạnh gấp bốn lần tại xích đạo, kéo nước biển dồn nhẹ về các vĩ độ thấp và khiến hành tinh phình rộng hơn quanh phần giữa.",
+        "vocabNotes": [
+          {
+            "termEn": "centrifugal acceleration",
+            "meaningInContextVi": "gia tốc ly tâm đẩy vật chất ra xa trục quay",
+            "simpleEn": "the outward push felt by anything moving in a circle",
+            "collocationEn": "stronger centrifugal acceleration at the equator"
+          },
+          {
+            "termEn": "bulge",
+            "meaningInContextVi": "phình ra, nhô rộng ra ở phần giữa",
+            "simpleEn": "to curve or swell outward beyond a normal shape",
+            "collocationEn": "make the planet bulge"
+          }
+        ]
+      },
+      {
+        "id": "wi055-s2",
+        "originalEn": "A faster spin would also double the Coriolis effect, bending moving air and ocean currents much more sharply away from straight paths. Wide tropical wind belts would break into narrower bands of fierce jet streams and tighter cyclones, while humans, animals, and plants would struggle as their 24-hour biological clocks clashed with rapid 6-hour days and 6-hour nights.",
+        "simpleEn": "Faster rotation would bend winds and storms much more sharply, creating stronger jet streams and tighter cyclones. Living things would also feel confused because their natural 24-hour body clocks would not match 6-hour days and nights.",
+        "meaningChunks": [
+          {
+            "chunkEn": "bending moving air and ocean currents much more sharply",
+            "roleOrMeaningVi": "nêu cơ chế khí quyển: làm dòng khí và hải lưu lệch hướng gắt hơn nhiều"
+          },
+          {
+            "chunkEn": "clashed with rapid 6-hour days and 6-hour nights",
+            "roleOrMeaningVi": "chỉ sự xung đột sinh học giữa đồng hồ cơ thể và chu kỳ sáng tối quá ngắn"
+          }
+        ],
+        "viMeaning": "Tốc độ quay nhanh hơn cũng làm hiệu ứng Coriolis mạnh gấp đôi, khiến các luồng gió và dòng hải lưu bị bẻ cong gắt hơn nhiều so với đường thẳng. Những đới gió nhiệt đới rộng lớn sẽ tách thành các dải dòng tia hẹp nhưng dữ dội cùng xoáy thuận thu gọn hơn, trong khi con người, động vật và thực vật sẽ gặp khó khăn vì đồng hồ sinh học 24 giờ va chạm với chu kỳ 6 giờ ngày và 6 giờ đêm diễn ra quá nhanh.",
+        "vocabNotes": [
+          {
+            "termEn": "biological clock",
+            "meaningInContextVi": "đồng hồ sinh học điều khiển nhịp ngủ và hoạt động",
+            "simpleEn": "an inner timing system inside living things that tracks day and night",
+            "collocationEn": "disrupt a 24-hour biological clock"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "At Earth's equator (radius ~6,378 km), surface speed doubles from ~465 m/s to ~930 m/s, raising centrifugal acceleration from ~0.034 m/s^2 to ~0.136 m/s^2 (about 1.4% of gravity), which shifts sea level by kilometers toward low latitudes without flinging objects into space.",
+    "sources": [
+      {
+        "title": "Planetary Rotation, Centrifugal Force, and Atmospheric Circulation",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi055-q1",
+        "type": "inference",
+        "promptEn": "Why would equatorial sea levels rise if Earth rotated twice as fast?",
+        "promptVi": "Vì sao mực nước biển quanh xích đạo sẽ dâng cao nếu Trái Đất quay nhanh gấp đôi?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Stronger outward centrifugal acceleration at low latitudes pulls water toward the equator."
+          },
+          {
+            "id": "b",
+            "textEn": "Six-hour nights freeze all polar oceans into dry sand."
+          },
+          {
+            "id": "c",
+            "textEn": "Earth's distance from the Sun doubles every 12 hours."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Spinning twice as fast makes the outward centrifugal push four times stronger, drawing ocean water toward the equator.",
+        "explanationVi": "Quay nhanh gấp đôi làm lực ly tâm hướng ra ngoài mạnh gấp bốn lần, kéo nước biển dồn về vùng xích đạo."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How might city schedules and school hours work if a day lasted only 12 hours?",
+      "Which animals or plants do you think would adapt fastest to shorter light and dark cycles?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How do natural day-and-night cycles shape human work habits and health?",
+        "Why is it useful for scientists to study extreme climate models even when they seem unlikely?"
+      ],
+      "playbookIdeaKeywords": [
+        "circadian rhythm",
+        "planetary rotation",
+        "extreme weather patterns"
+      ]
+    }
+  },
+  {
+    "id": "whatif-056",
+    "kind": "what_if",
+    "domain": "physics",
+    "title": "What If Clouds Were Solid Enough to Walk On?",
+    "questionHookEn": "If clouds suddenly became solid enough to support human footsteps, what would actually happen in the sky?",
+    "questionHookVi": "Nếu những đám mây đột ngột trở nên đủ rắn chắc để đỡ bước chân con người, điều gì sẽ thực sự xảy ra trên bầu trời?",
+    "assumptionsEn": [
+      "Water droplets inside a typical cumulus cloud bond into a rigid, weight-bearing solid lattice.",
+      "Gravity and atmospheric air pressure continue acting normally on everything around the cloud."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-056",
+    "sections": [
+      {
+        "id": "wi056-s1",
+        "originalEn": "A normal puffy cumulus cloud feels airy because it holds only about half a gram of liquid water per cubic meter, making it roughly as light as the surrounding air. To hold up a 70-kilogram person without sinking, a cloud surface would need a rigid solid structure strong enough to resist sharp foot pressure, yet thin enough not to collapse under its own weight.",
+        "simpleEn": "Real clouds float because they hold only a tiny bit of water spread through light air. To hold up a walking person, a cloud would need a tough solid frame that does not break under heavy footsteps.",
+        "meaningChunks": [
+          {
+            "chunkEn": "holds only about half a gram of liquid water per cubic meter",
+            "roleOrMeaningVi": "cung cấp số liệu mật độ: cho thấy mây thật chứa rất ít nước nên cực nhẹ"
+          },
+          {
+            "chunkEn": "strong enough to resist sharp foot pressure",
+            "roleOrMeaningVi": "nêu điều kiện cơ học: đủ cứng để không lún nát dưới áp lực bàn chân"
+          }
+        ],
+        "viMeaning": "Một đám mây tích xốp thông thường có vẻ nhẹ bẫng vì nó chỉ chứa khoảng nửa gam nước lỏng trong mỗi mét khối, khiến mật độ của nó gần bằng không khí xung quanh. Để nâng đỡ một người nặng 70 kilôgam mà không bị chìm lún, bề mặt đám mây phải có cấu trúc rắn cứng cáp đủ sức chịu áp lực tập trung từ bước chân, nhưng đồng thời đủ nhẹ để không tự sụp xuống dưới trọng lượng của chính nó.",
+        "vocabNotes": [
+          {
+            "termEn": "cubic meter",
+            "meaningInContextVi": "mét khối, đơn vị đo thể tích trong không gian",
+            "simpleEn": "the space inside a cube that measures one meter on every side",
+            "collocationEn": "water per cubic meter"
+          },
+          {
+            "termEn": "collapse under its own weight",
+            "meaningInContextVi": "tự sụp đổ do không chịu nổi sức nặng của bản thân",
+            "simpleEn": "to fall down because an object is too heavy for its own frame",
+            "collocationEn": "a structure collapses under its own weight"
+          }
+        ]
+      },
+      {
+        "id": "wi056-s2",
+        "originalEn": "Here is the catch: a cloud made of solid ice or dense foam heavier than air could no longer float by buoyancy, so gravity would pull huge frozen slabs crashing toward the ground. Even if a magical force kept them floating two kilometers up, hikers walking across them would face freezing winds, thin oxygen, and slippery ice crystals ready to crack into falling hail.",
+        "simpleEn": "However, a heavy solid cloud could not float in thin air and would crash down to Earth. Even if it somehow stayed in the sky, walking on it would be freezing cold, low on oxygen, and dangerously slippery.",
+        "meaningChunks": [
+          {
+            "chunkEn": "could no longer float by buoyancy",
+            "roleOrMeaningVi": "chỉ ra mâu thuẫn vật lý: vật rắn nặng hơn không khí sẽ mất khả năng lơ lửng"
+          },
+          {
+            "chunkEn": "ready to crack into falling hail",
+            "roleOrMeaningVi": "cảnh báo hệ quả trực tiếp: bề mặt băng dễ nứt vỡ thành mưa đá rơi xuống đất"
+          }
+        ],
+        "viMeaning": "Điểm vướng mắc nằm ở chỗ một đám mây làm từ băng rắn hoặc bọt đặc nặng hơn không khí sẽ không thể lơ lửng nhờ lực đẩy Archimedes nữa, nên trọng lực sẽ kéo những mảng đóng băng khổng lồ lao xuống mặt đất. Ngay cả khi một lực vô hình giữ chúng trôi nổi ở độ cao hai kilôgam trên trời, người đi bộ trên đó vẫn phải đối mặt với gió rét buốt, không khí loãng thiếu oxy và các tinh thể băng trơn trượt rất dễ nứt thành mưa đá rơi xuống.",
+        "vocabNotes": [
+          {
+            "termEn": "buoyancy",
+            "meaningInContextVi": "lực đẩy giúp vật nhẹ nổi hoặc lơ lửng trong chất lưu",
+            "simpleEn": "the upward force that keeps light things floating in water or air",
+            "collocationEn": "float by buoyancy"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Typical cumulus cloud liquid water content is ~0.5 g/m^3, so a 500 m-wide cloud weighs around 500 metric tons distributed over a vast volume of air. If compressed or frozen into a load-bearing solid denser than air (~1.2 kg/m^3 at sea level), buoyancy fails unless an external lifting force supports it.",
+    "sources": [
+      {
+        "title": "Cloud Liquid Water Content and Atmospheric Buoyancy",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi056-q1",
+        "type": "inference",
+        "promptEn": "Why could a truly solid cloud not stay floating in the sky under normal physics?",
+        "promptVi": "Vì sao một đám mây thực sự rắn chắc không thể tiếp tục lơ lửng trên bầu trời theo vật lý thông thường?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "A solid structure dense enough to support footsteps would be heavier than surrounding air and fall."
+          },
+          {
+            "id": "b",
+            "textEn": "Sunlight immediately turns all solid ice into green gas."
+          },
+          {
+            "id": "c",
+            "textEn": "Gravity stops working above one kilometer from the ground."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "An object denser than air cannot float on buoyancy, so a heavy solid cloud would fall toward the ground.",
+        "explanationVi": "Một vật có khối lượng riêng lớn hơn không khí không thể lơ lửng nhờ lực đẩy khí quyển nên đám mây rắn nặng sẽ rơi xuống đất."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do clouds look so solid from an airplane window even though they are mostly empty air?",
+      "If humans ever built floating platforms high in the sky, what survival gear would visitors need?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How do visual illusions in nature sometimes mislead our understanding of science?",
+        "What challenges make building structures at extreme altitudes so difficult?"
+      ],
+      "playbookIdeaKeywords": [
+        "buoyancy and density",
+        "high-altitude conditions",
+        "material strength"
+      ]
+    }
+  },
+  {
+    "id": "whatif-057",
+    "kind": "what_if",
+    "domain": "physics",
+    "title": "What If Rain Fell in One Giant Drop?",
+    "questionHookEn": "If an entire rainstorm combined into a single giant drop instead of billions of tiny droplets, what would actually happen?",
+    "questionHookVi": "Nếu cả một cơn mưa dồn lại thành một giọt nước khổng lồ duy nhất thay vì hàng tỷ hạt nhỏ, điều gì sẽ thực sự xảy ra?",
+    "assumptionsEn": [
+      "One billion kilograms of storm water holds together as a single sphere roughly 1.2 kilometers across and drops from 2 kilometers high.",
+      "Surface tension somehow prevents air drag from tearing the giant water ball into mist during its fall."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-057",
+    "sections": [
+      {
+        "id": "wi057-s1",
+        "originalEn": "Ordinary raindrops stay harmless because air friction breaks apart any drop wider than about five millimeters, keeping its top falling speed near nine meters per second. When water is merged into one massive sphere more than a kilometer wide, its weight grows far faster than its outer surface area, so air resistance barely slows it down as it accelerates toward Earth.",
+        "simpleEn": "Normal raindrops stay tiny because air pushes them apart and slows them down. A giant kilometer-wide water ball is so heavy compared to its surface that air barely slows it down at all.",
+        "meaningChunks": [
+          {
+            "chunkEn": "its weight grows far faster than its outer surface area",
+            "roleOrMeaningVi": "giải thích nguyên lý tỷ lệ: thể tích và trọng lượng tăng nhanh hơn nhiều so với diện tích cản gió"
+          },
+          {
+            "chunkEn": "air resistance barely slows it down as it accelerates",
+            "roleOrMeaningVi": "nêu hệ quả động lực học: sức cản không khí hầu như không hãm nổi đà rơi tăng tốc"
+          }
+        ],
+        "viMeaning": "Những hạt mưa bình thường vẫn vô hại vì ma sát không khí sẽ xé nhỏ mọi giọt nước rộng hơn khoảng năm milimét, giữ tốc độ rơi tối đa của chúng quanh mức chín mét mỗi giây. Khi nước gộp lại thành một khối cầu khổng lồ rộng hơn một kilômét, trọng lượng của nó tăng nhanh hơn rất nhiều so với diện tích bề mặt bên ngoài, khiến lực cản không khí hầu như không thể hãm lại đà rơi tăng tốc xuống Trái Đất.",
+        "vocabNotes": [
+          {
+            "termEn": "surface area",
+            "meaningInContextVi": "diện tích bề mặt tiếp xúc với không khí xung quanh",
+            "simpleEn": "the total outside area covering an object",
+            "collocationEn": "grow faster than surface area"
+          },
+          {
+            "termEn": "air resistance",
+            "meaningInContextVi": "lực cản của không khí tác động lên vật đang rơi",
+            "simpleEn": "the pushing force of air that slows moving objects",
+            "collocationEn": "overcome air resistance"
+          }
+        ]
+      },
+      {
+        "id": "wi057-s2",
+        "originalEn": "Falling from two kilometers up, that single water mass would slam into the ground at roughly 180 meters per second, carrying the kinetic energy of a major explosive blast. Instead of gently soaking soil, the impact would carve a deep crater, flatten trees and buildings with a shockwave of pushed air, and send a towering wall of floodwater rushing across the landscape.",
+        "simpleEn": "Dropping from two kilometers high, the giant water ball would hit the ground at huge speed with explosive force. It would dig a crater, knock down buildings with wind blasts, and send a huge flood rushing outward.",
+        "meaningChunks": [
+          {
+            "chunkEn": "carrying the kinetic energy of a major explosive blast",
+            "roleOrMeaningVi": "so sánh quy mô năng lượng: động năng va chạm tương đương một vụ nổ lớn"
+          },
+          {
+            "chunkEn": "send a towering wall of floodwater rushing across the landscape",
+            "roleOrMeaningVi": "mô tả hậu quả lan rộng: tạo thành bức tường nước lũ dâng cao tràn khắp khu vực"
+          }
+        ],
+        "viMeaning": "Rơi từ độ cao hai kilômét, khối nước duy nhất đó sẽ đập xuống mặt đất với vận tốc xấp xỉ 180 mét mỗi giây, mang theo động năng tương đương một vụ nổ lớn. Thay vì thấm nhẹ nhàng vào đất, cú va chạm sẽ khoét một hố sâu, san phẳng cây cối và nhà cửa bằng sóng xung kích của luồng khí bị nén ép, đồng thời đẩy một bức tường nước lũ cao ngất tràn qua toàn bộ vùng đất xung quanh.",
+        "vocabNotes": [
+          {
+            "termEn": "kinetic energy",
+            "meaningInContextVi": "động năng sinh ra do vật có khối lượng đang chuyển động nhanh",
+            "simpleEn": "the energy an object has because it is moving",
+            "collocationEn": "carry huge kinetic energy"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "A 10^9 kg sphere of water (radius ~620 m) falling 2,000 m converts gravitational potential energy m*g*h into roughly 2 x 10^13 joules (about 4.7 kilotons of TNT equivalent), reaching ~198 m/s in vacuum and ~170-190 m/s even with air drag.",
+    "sources": [
+      {
+        "title": "Terminal Velocity, Scaling Laws, and Impact Energy",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi057-q1",
+        "type": "inference",
+        "promptEn": "Why are tiny raindrops safe while one giant drop of the same storm water would be destructive?",
+        "promptVi": "Vì sao các hạt mưa nhỏ lại an toàn trong khi một giọt khổng lồ chứa cùng lượng nước lại có sức tàn phá?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Air drag slows tiny drops to low speed and spreads energy across space and time, whereas one giant drop falls extremely fast onto a single spot."
+          },
+          {
+            "id": "b",
+            "textEn": "Tiny raindrops lose all their mass before touching the ground."
+          },
+          {
+            "id": "c",
+            "textEn": "Giant drops turn into solid metal while passing through clouds."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Small drops have high surface area compared to their weight, so air slows them down, while a giant drop accelerates violently into one place.",
+        "explanationVi": "Hạt nhỏ có diện tích tiếp xúc lớn so với trọng lượng nên bị không khí hãm chậm lại và phân tán năng lượng, còn giọt khổng lồ lao xuống cực nhanh vào một điểm duy nhất."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where else in nature does breaking a large force into millions of tiny pieces protect life on Earth?",
+      "How does understanding scaling laws help engineers design safer bridges and vehicles?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why do extreme weather events often cause more damage than steady, moderate weather?",
+        "How can urban drainage systems be designed to handle sudden heavy rainfall?"
+      ],
+      "playbookIdeaKeywords": [
+        "energy distribution",
+        "flood mitigation",
+        "scaling laws"
+      ]
+    }
+  },
+  {
+    "id": "whatif-058",
+    "kind": "what_if",
+    "domain": "geography",
+    "title": "What If Mountains Could Grow 30 km Tall?",
+    "questionHookEn": "If tectonic forces pushed mountain ranges 30 kilometers into the sky, what would actually happen to Earth's crust and climate?",
+    "questionHookVi": "Nếu các lực kiến tạo đẩy những dãy núi vươn cao tới 30 kilômét lên bầu trời, điều gì sẽ thực sự xảy ra với vỏ Trái Đất và khí hậu?",
+    "assumptionsEn": [
+      "Planetary rock becomes roughly four times stiffer and stronger so a 30-kilometer mountain does not sink immediately into the mantle.",
+      "Earth keeps its current gravity, ocean volume, and atmospheric air mass."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-whatif-058",
+    "sections": [
+      {
+        "id": "wi058-s1",
+        "originalEn": "On real Earth, Mount Everest stops near nine kilometers high because rock at the bottom of a taller peak heats up, softens, and spreads sideways under crushing weight, much like cold honey. Supporting a 30-kilometer ridge would require far stronger crustal rock or weaker gravity so the mountain base neither melts nor sinks deeply into the underlying mantle.",
+        "simpleEn": "On our Earth, mountains cannot grow much taller than Mount Everest because heavy rock at the bottom slowly squishes outward. To stand 30 kilometers high, the rock beneath would have to be much stronger.",
+        "meaningChunks": [
+          {
+            "chunkEn": "softens, and spreads sideways under crushing weight",
+            "roleOrMeaningVi": "mô tả giới hạn địa chất: đá ở chân núi bị nén nặng nên mềm ra và chảy dẹt sang hai bên"
+          },
+          {
+            "chunkEn": "neither melts nor sinks deeply into the underlying mantle",
+            "roleOrMeaningVi": "nêu điều kiện ổn định: chân núi không bị nóng chảy hay lún sâu xuống lớp phủ"
+          }
+        ],
+        "viMeaning": "Trên Trái Đất thực tế, đỉnh Everest dừng lại quanh độ cao chín kilômét vì lớp đá dưới chân một ngọn núi cao hơn sẽ nóng lên, mềm đi và tràn ngang ra dưới sức nặng khổng lồ, gần giống như mật ong đặc. Để chống đỡ một sống núi cao 30 kilômét, đá vỏ Trái Đất phải cứng hơn nhiều hoặc trọng lực phải yếu hơn để chân núi không bị chảy nhão hay lún sâu vào lớp phủ bên dưới.",
+        "vocabNotes": [
+          {
+            "termEn": "mantle",
+            "meaningInContextVi": "lớp phủ đá nóng nằm giữa vỏ và lõi Trái Đất",
+            "simpleEn": "the thick, hot rock layer beneath Earth's outer crust",
+            "collocationEn": "sink into the mantle"
+          },
+          {
+            "termEn": "crushing weight",
+            "meaningInContextVi": "trọng lượng nén ép cực lớn từ phía trên",
+            "simpleEn": "extremely heavy downward pressure that can deform rock",
+            "collocationEn": "spread under crushing weight"
+          }
+        ]
+      },
+      {
+        "id": "wi058-s2",
+        "originalEn": "Once built, a 30-kilometer peak would pierce straight through the weather-filled troposphere and stand deep inside the dry, freezing stratosphere, where air pressure drops below two percent of sea level. Such colossal walls would block planetary wind streams completely, forcing heavy rain onto one side while turning vast continental interiors behind them into bone-dry rain-shadow deserts.",
+        "simpleEn": "A 30-kilometer mountain would reach high into the stratosphere, where the air is thin and freezing cold. Huge mountain walls would block global winds, dumping heavy rain on one side and leaving huge deserts on the other.",
+        "meaningChunks": [
+          {
+            "chunkEn": "pierce straight through the weather-filled troposphere",
+            "roleOrMeaningVi": "nhấn mạnh độ cao vượt ngưỡng: xuyên thủng tầng đối lưu nơi hình thành mây mưa"
+          },
+          {
+            "chunkEn": "turning vast continental interiors behind them into bone-dry rain-shadow deserts",
+            "roleOrMeaningVi": "chỉ hệ quả khí hậu quy mô lục địa: chắn hết hơi ẩm khiến vùng khuất gió hóa sa mạc khô cằn"
+          }
+        ],
+        "viMeaning": "Một khi hình thành, ngọn núi cao 30 kilômét sẽ xuyên thẳng qua tầng đối lưu chứa đầy mây mưa để vươn sâu vào tầng bình lưu khô lạnh, nơi áp suất không khí giảm xuống dưới hai phần trăm so với mực nước biển. Những bức tường khổng lồ như vậy sẽ chặn đứng các luồng gió toàn cầu, trút mưa lớn xuống một sườn đón gió và biến những vùng nội địa rộng lớn phía sau thành các hoang mạc khuất mưa khô khốc.",
+        "vocabNotes": [
+          {
+            "termEn": "stratosphere",
+            "meaningInContextVi": "tầng bình lưu khô và rất loãng nằm phía trên tầng đối lưu",
+            "simpleEn": "the calm, dry upper layer of air above normal clouds",
+            "collocationEn": "reach deep into the stratosphere"
+          },
+          {
+            "termEn": "rain-shadow desert",
+            "meaningInContextVi": "vùng hoang mạc hình thành ở sườn khuất gió ẩm của dãy núi",
+            "simpleEn": "a dry area behind high mountains that block wet ocean winds",
+            "collocationEn": "form a rain-shadow desert"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Atmospheric pressure drops roughly exponentially with a scale height near 8 km, so at 30 km altitude pressure is around 1-2% of sea level (~12 hPa) and ambient temperatures sit near -45 to -50 degrees Celsius, far above typical cloud tops.",
+    "sources": [
+      {
+        "title": "Isostasy, Crustal Strength, and Atmospheric Scale Height",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi058-q1",
+        "type": "inference",
+        "promptEn": "What limits real mountains on Earth from reaching 30 kilometers in height?",
+        "promptVi": "Yếu tố nào ngăn các ngọn núi thật trên Trái Đất đạt tới độ cao 30 kilômét?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Deep rock at the base deforms and spreads under extreme weight and heat."
+          },
+          {
+            "id": "b",
+            "textEn": "Strong winds blow the rock off into outer space above 9 kilometers."
+          },
+          {
+            "id": "c",
+            "textEn": "Oceans always rise higher than any mountain peak."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Beneath a huge mountain, rock gets squeezed and heated until it softens and spreads out, limiting peak height.",
+        "explanationVi": "Dưới chân núi quá cao, đá bị ép và nung nóng đến mức mềm ra rồi tràn ngang, giới hạn chiều cao tối đa của đỉnh núi."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why can Mars support a 21-kilometer volcano like Olympus Mons while Earth cannot?",
+      "How do real mountain ranges like the Himalayas already shape rainfall and life across Asia?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How does geography influence where large human civilizations develop?",
+        "In what ways do natural barriers affect climate and agriculture in different regions?"
+      ],
+      "playbookIdeaKeywords": [
+        "rain-shadow effect",
+        "plate tectonics",
+        "regional climate barriers"
+      ]
+    }
+  },
+  {
+    "id": "whatif-059",
+    "kind": "what_if",
+    "domain": "nature",
+    "title": "What If Oceans Were Freshwater?",
+    "questionHookEn": "If every drop of salt vanished from Earth's oceans overnight, what would actually happen to marine life and global weather?",
+    "questionHookVi": "Nếu toàn bộ muối biến mất khỏi các đại dương trên Trái Đất chỉ sau một đêm, điều gì sẽ thực sự xảy ra với sinh vật biển và thời tiết toàn cầu?",
+    "assumptionsEn": [
+      "All dissolved ocean salts disappear instantaneously while total ocean water volume remains unchanged.",
+      "Sunlight, Earth's rotation, and land continents stay exactly as they are today."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-059",
+    "sections": [
+      {
+        "id": "wi059-s1",
+        "originalEn": "Seawater normally holds about 35 grams of dissolved salt in every liter, making it roughly 2.5 percent denser than freshwater and protecting marine cells from swelling. If the oceans suddenly turned fresh, osmotic pressure would drive water rushing straight into the bodies of ocean fish, jellyfish, and plankton, causing rapid cellular damage and collapsing marine food webs.",
+        "simpleEn": "Ocean water normally contains salt that keeps sea creatures in healthy balance. If the oceans turned to freshwater overnight, water would flood into the cells of ocean fish and plankton, harming them quickly.",
+        "meaningChunks": [
+          {
+            "chunkEn": "osmotic pressure would drive water rushing straight into the bodies",
+            "roleOrMeaningVi": "mô tả phản ứng sinh lý: áp suất thẩm thấu đẩy nước tràn mạnh vào tế bào sinh vật biển"
+          },
+          {
+            "chunkEn": "collapsing marine food webs",
+            "roleOrMeaningVi": "chỉ hậu quả sinh thái dây chuyền: làm sụp đổ toàn bộ mạng lưới thức ăn đại dương"
+          }
+        ],
+        "viMeaning": "Nước biển thông thường chứa khoảng 35 gam muối hòa tan trong mỗi lít, giúp nó nặng hơn nước ngọt khoảng 2,5 phần trăm và bảo vệ tế bào sinh vật biển khỏi bị trương phồng. Nếu các đại dương đột ngột biến thành nước ngọt, áp suất thẩm thấu sẽ đẩy nước tràn thẳng vào cơ thể cá biển, sứa và sinh vật phù du, gây tổn thương tế bào nhanh chóng và làm sụp đổ các chuỗi thức ăn dưới đại dương.",
+        "vocabNotes": [
+          {
+            "termEn": "osmotic pressure",
+            "meaningInContextVi": "áp suất thẩm thấu kéo nước đi qua màng tế bào từ nơi loãng sang nơi đặc",
+            "simpleEn": "the natural force that pulls water across cell walls toward saltier fluids",
+            "collocationEn": "suffer from osmotic pressure"
+          },
+          {
+            "termEn": "food web",
+            "meaningInContextVi": "mạng lưới thức ăn liên kết các loài trong hệ sinh thái",
+            "simpleEn": "the connected system showing who eats whom in nature",
+            "collocationEn": "collapse marine food webs"
+          }
+        ]
+      },
+      {
+        "id": "wi059-s2",
+        "originalEn": "Physics across the planet would shift too, because losing salt raises water's freezing point from minus 1.8 degrees Celsius back to zero degrees and weakens density differences between water layers. Polar seas would freeze into wider ice sheets that reflect more sunlight, while deep currents powered by cold, salty sinking water would slow down, altering heat transport toward cooler coastal regions.",
+        "simpleEn": "Without salt, ocean water would freeze more easily at zero degrees Celsius, creating wider polar sea ice. Deep ocean currents that carry warmth around the globe would also weaken, changing regional temperatures.",
+        "meaningChunks": [
+          {
+            "chunkEn": "raises water's freezing point from minus 1.8 degrees Celsius back to zero",
+            "roleOrMeaningVi": "nêu thay đổi vật lý: mất muối khiến nước biển đóng băng ở nhiệt độ cao hơn"
+          },
+          {
+            "chunkEn": "deep currents powered by cold, salty sinking water would slow down",
+            "roleOrMeaningVi": "giải thích cơ chế khí hậu: dòng hải lưu sâu mất động lực chìm do thiếu độ mặn"
+          }
+        ],
+        "viMeaning": "Các quy luật vật lý trên khắp hành tinh cũng thay đổi theo, bởi việc mất muối làm điểm đóng băng của nước tăng từ âm 1,8 độ C trở lại mức không độ và làm suy yếu sự chênh lệch mật độ giữa các tầng nước. Các vùng biển cực sẽ đóng băng thành những mảng rộng hơn phản xạ nhiều ánh sáng mặt trời hơn, trong khi các dòng hải lưu sâu vốn chạy nhờ nước mặn lạnh chìm xuống sẽ chậm lại, làm thay đổi quá trình truyền nhiệt tới những vùng ven biển ôn đới.",
+        "vocabNotes": [
+          {
+            "termEn": "freezing point",
+            "meaningInContextVi": "nhiệt độ mà tại đó chất lỏng bắt đầu hóa thành băng",
+            "simpleEn": "the temperature at which a liquid turns into solid ice",
+            "collocationEn": "raise the freezing point"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Average ocean salinity is ~35 ppt (35 g/kg), adding ~25 kg/m^3 to density and depressing the freezing point to ~-1.8 C. Removing salt drops sea density by ~2.5% (raising sea level slightly via thermal-haline expansion) and removes haline-driven deep water formation.",
+    "sources": [
+      {
+        "title": "Seawater Salinity, Osmoregulation, and Thermohaline Circulation",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi059-q1",
+        "type": "inference",
+        "promptEn": "Why would polar oceans freeze more easily if seawater lost all its salt?",
+        "promptVi": "Vì sao các đại dương vùng cực sẽ dễ đóng băng hơn nếu nước biển mất hết muối?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Salt lowers water's freezing point, so pure freshwater freezes at a warmer temperature of zero degrees Celsius."
+          },
+          {
+            "id": "b",
+            "textEn": "Freshwater absorbs no heat from volcanoes at the equator."
+          },
+          {
+            "id": "c",
+            "textEn": "Fish swimming near the surface normally melt sea ice with body heat."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Dissolved salt keeps seawater liquid below zero degrees Celsius; without salt, ocean water freezes right at zero degrees.",
+        "explanationVi": "Muối hòa tan giúp nước biển giữ trạng thái lỏng dưới 0 độ C; khi hết muối, nước sẽ đóng băng ngay tại 0 độ C."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What common plants or animals can survive in both freshwater rivers and salty coastal waters?",
+      "Could humans simply drink ocean water if it turned fresh, or would other pollution issues still matter?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why is protecting ocean biodiversity important for people living far inland?",
+        "How might changes in ocean currents affect coastal cities and farming?"
+      ],
+      "playbookIdeaKeywords": [
+        "marine ecosystems",
+        "thermohaline circulation",
+        "freshwater scarcity"
+      ]
+    }
+  },
+  {
+    "id": "whatif-060",
+    "kind": "what_if",
+    "domain": "engineering",
+    "title": "What If Lightning Struck the Same Tower Every Minute?",
+    "questionHookEn": "If a tall steel tower were struck by a full lightning bolt every 60 seconds, what would actually happen to the structure and its power potential?",
+    "questionHookVi": "Nếu một tòa tháp thép cao liên tục bị một tia sét đánh trúng mỗi 60 giây, điều gì sẽ thực sự xảy ra với công trình và khả năng khai thác điện?",
+    "assumptionsEn": [
+      "Every minute, a standard cloud-to-ground strike delivering roughly 15 coulombs of charge hits the tower's top lightning rod.",
+      "The tower has heavy-duty copper grounding cables buried deep in moist soil."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-060",
+    "sections": [
+      {
+        "id": "wi060-s1",
+        "originalEn": "A single cloud-to-ground lightning bolt heats a narrow air channel near 30,000 kelvin and sends tens of thousands of amperes surging downward for a fraction of a millisecond. With thick copper grounding lines, a well-built tower would route most current safely into the earth, though non-stop thermal shocks every minute would gradually pit the metal tip and stress nearby concrete joints.",
+        "simpleEn": "Each lightning bolt carries huge electrical current and extreme heat for a tiny fraction of a second. Thick copper wires could guide the electricity safely underground, but constant hits would slowly damage the tower's metal tip.",
+        "meaningChunks": [
+          {
+            "chunkEn": "route most current safely into the earth",
+            "roleOrMeaningVi": "mô tả chức năng bảo vệ: dẫn phần lớn dòng điện an toàn xuống lòng đất"
+          },
+          {
+            "chunkEn": "gradually pit the metal tip and stress nearby concrete joints",
+            "roleOrMeaningVi": "chỉ hư hại tích tụ: làm rỗ đầu kim loại và gây mỏi kết cấu bê tông"
+          }
+        ],
+        "viMeaning": "Mỗi tia sét đánh từ mây xuống đất nung nóng một luồng khí hẹp lên gần 30.000 độ kelvin và phóng hàng chục nghìn ampe chạy xuống trong một phần rất nhỏ của mili giây. Nhờ hệ thống dây đồng tiếp địa cỡ lớn, một tòa tháp được thiết kế chuẩn xác có thể dẫn phần lớn dòng điện an toàn xuống đất, dù các cú sốc nhiệt liên tục mỗi phút sẽ dần làm rỗ đỉnh kim loại và gây ứng suất lên các mối nối bê tông xung quanh.",
+        "vocabNotes": [
+          {
+            "termEn": "grounding line",
+            "meaningInContextVi": "dây tiếp địa dẫn dòng điện sét đi thẳng xuống đất",
+            "simpleEn": "a thick metal cable that safely carries dangerous electricity into the ground",
+            "collocationEn": "install heavy grounding lines"
+          },
+          {
+            "termEn": "thermal shock",
+            "meaningInContextVi": "sốc nhiệt do vật liệu bị nung nóng và nguội đi quá đột ngột",
+            "simpleEn": "stress inside a material caused by sudden extreme heating or cooling",
+            "collocationEn": "withstand repeated thermal shock"
+          }
+        ]
+      },
+      {
+        "id": "wi060-s2",
+        "originalEn": "Many people imagine harvesting that strike rate to power an entire city, yet most of a bolt's energy escapes along the miles-long air path as blinding light and thunder before touching the spire. Even capturing every bit reaching the tower would yield only modest average power, while continuous high-voltage sparks would fill the surrounding air with sharp-smelling ozone and nitrogen oxides.",
+        "simpleEn": "Even if engineers tried to catch all that electricity, most of a bolt's energy turns into thunder and bright light in the sky before hitting the tower. The nonstop sparks would also create strong-smelling ozone gas around the building.",
+        "meaningChunks": [
+          {
+            "chunkEn": "escapes along the miles-long air path as blinding light and thunder",
+            "roleOrMeaningVi": "giải thích lý do thất thoát: phần lớn năng lượng sét tiêu tán thành ánh sáng và tiếng sấm giữa trời"
+          },
+          {
+            "chunkEn": "yield only modest average power",
+            "roleOrMeaningVi": "đánh giá thực tế kỹ thuật: công suất điện trung bình thu được không quá lớn"
+          }
+        ],
+        "viMeaning": "Nhiều người hình dung có thể thu nguồn sét dày đặc ấy để cấp điện cho cả một thành phố, nhưng phần lớn năng lượng của tia sét đã thoát ra dọc quãng đường không khí dài hàng dặm dưới dạng ánh sáng chói lòa và tiếng sấm trước khi chạm tới ngọn tháp. Ngay cả khi thu toàn bộ phần chạm tháp, công suất trung bình vẫn khá khiêm tốn, trong khi những tia lửa cao thế liên tục sẽ làm không khí quanh đó nồng mùi khí ozone và các oxit nitơ.",
+        "vocabNotes": [
+          {
+            "termEn": "harvest",
+            "meaningInContextVi": "thu giữ và chuyển hóa nguồn năng lượng tự nhiên để sử dụng",
+            "simpleEn": "to collect energy or resources so people can use them",
+            "collocationEn": "harvest lightning energy"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "A typical bolt carries ~5 x 10^8 J total, mostly dissipated heating the air channel; perhaps 10^6 to 10^7 J reaches the ground target. Averaged over 60 seconds, 5 x 10^6 J/60 s is roughly 80 kW, enough for dozens of homes rather than a city, and extremely hard to store in microsecond pulses.",
+    "sources": [
+      {
+        "title": "Lightning Current, Grounding Engineering, and Pulse Energy",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi060-q1",
+        "type": "inference",
+        "promptEn": "Why would harvesting lightning every minute still struggle to power a large city?",
+        "promptVi": "Vì sao việc thu sét đánh mỗi phút vẫn khó đủ sức cấp điện cho một thành phố lớn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Most energy is lost heating the sky into light and thunder, leaving limited average power arriving in tiny bursts."
+          },
+          {
+            "id": "b",
+            "textEn": "Copper wires absorb light and turn electricity back into clouds."
+          },
+          {
+            "id": "c",
+            "textEn": "Lightning carries zero electrical charge once it touches metal."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Most of a bolt's energy escapes in the air as heat, light, and sound, and the remaining bursts average out to modest power.",
+        "explanationVi": "Phần lớn năng lượng tia sét đã tiêu tán trong không khí thành nhiệt, ánh sáng và tiếng sấm, nên lượng điện còn lại tính trung bình không quá lớn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why are steady energy sources like wind turbines or solar panels easier to connect to grids than sudden bursts like lightning?",
+      "How do real tall towers like the CN Tower or Burj Khalifa survive dozens of real lightning strikes every year?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "What makes storing renewable energy one of the biggest challenges in modern engineering?",
+        "Why should governments weigh both practical limits and exciting ideas when funding clean energy research?"
+      ],
+      "playbookIdeaKeywords": [
+        "energy storage",
+        "power grid stability",
+        "engineering feasibility"
+      ]
+    }
+  },
+  {
+    "id": "whatif-061",
+    "kind": "what_if",
+    "domain": "physics",
+    "title": "What If Sound Traveled as Fast as Light?",
+    "questionHookEn": "If sound waves raced through the air at the speed of light, what would actually happen to storms, music, and human speech?",
+    "questionHookVi": "Nếu sóng âm lao qua không khí nhanh ngang tốc độ ánh sáng, điều gì sẽ thực sự xảy ra với giông bão, âm nhạc và giọng nói con người?",
+    "assumptionsEn": [
+      "Sound waves propagate through Earth's atmosphere at nearly 300,000 kilometers per second instead of 343 meters per second.",
+      "Human ears and vocal cords remain their normal biological size."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-whatif-061",
+    "sections": [
+      {
+        "id": "wi061-s1",
+        "originalEn": "In ordinary air, sound creeps at 343 meters per second because gas molecules must bump into neighbors one by one to pass vibrations forward, whereas light flies nearly 900,000 times faster. For sound to match light speed, air molecules would have to bounce with unimaginable stiffness, turning our soft atmosphere into a medium utterly unlike any real gas.",
+        "simpleEn": "Normal sound moves slowly compared to light because air molecules must bump into each other to carry vibrations. For sound to travel as fast as light, air would have to behave like an impossibly stiff material.",
+        "meaningChunks": [
+          {
+            "chunkEn": "bump into neighbors one by one to pass vibrations forward",
+            "roleOrMeaningVi": "giải thích cơ chế truyền âm: các phân tử khí va chạm nối tiếp nhau để truyền rung động"
+          },
+          {
+            "chunkEn": "bounce with unimaginable stiffness",
+            "roleOrMeaningVi": "nêu điều kiện vật lý cực hạn: đòi hỏi độ cứng đàn hồi phi thực tế của môi trường"
+          }
+        ],
+        "viMeaning": "Trong không khí bình thường, âm thanh di chuyển chậm ở mức 343 mét mỗi giây vì các phân tử khí phải lần lượt va chạm vào phân tử lân cận để truyền dao động đi tiếp, trong khi ánh sáng bay nhanh gấp gần 900.000 lần. Để âm thanh đạt tốc độ ngang ánh sáng, các phân tử khí sẽ phải nảy bật với độ cứng khó tưởng tượng, biến bầu khí quyển mềm mại của chúng ta thành một môi trường hoàn toàn khác xa bất kỳ chất khí có thật nào.",
+        "vocabNotes": [
+          {
+            "termEn": "propagate",
+            "meaningInContextVi": "lan truyền sóng hoặc dao động qua một môi trường",
+            "simpleEn": "to travel outward through air, water, or another material",
+            "collocationEn": "sound waves propagate through air"
+          },
+          {
+            "termEn": "stiffness",
+            "meaningInContextVi": "độ cứng chống lại sự biến dạng khi có lực nén",
+            "simpleEn": "how strongly a material resists bending or squeezing",
+            "collocationEn": "extreme stiffness of a medium"
+          }
+        ]
+      },
+      {
+        "id": "wi061-s2",
+        "originalEn": "Even if human ears survived that physical change, everyday life would sound completely strange: thunder would crack at the exact instant lightning flashed, ending the trick of counting seconds to judge storm distance, and echoes across canyons would vanish. Because resonant frequency equals wave speed divided by wavelength, normal throats, flutes, and guitar strings would produce pitches nearly a million times higher, far above anything humans could hear.",
+        "simpleEn": "If sound moved as fast as light, thunder would boom at the exact same moment as lightning, and echoes would disappear. Worse still, normal voices and musical instruments would ring at super high pitches far beyond human hearing.",
+        "meaningChunks": [
+          {
+            "chunkEn": "ending the trick of counting seconds to judge storm distance",
+            "roleOrMeaningVi": "liên hệ đời sống: không còn độ trễ giữa chớp và sấm để ước lượng khoảng cách bão"
+          },
+          {
+            "chunkEn": "produce pitches nearly a million times higher",
+            "roleOrMeaningVi": "nêu hệ quả âm học: tần số cộng hưởng tăng vọt gần một triệu lần vượt ngưỡng nghe"
+          }
+        ],
+        "viMeaning": "Ngay cả khi đôi tai con người chịu được sự thay đổi vật lý ấy, cuộc sống hằng ngày vẫn trở nên vô cùng kỳ lạ: tiếng sấm sẽ nổ vang đúng khoảnh khắc tia chớp lóe sáng, chấm dứt mẹo đếm giây để đoán khoảng cách cơn bão, và tiếng vang giữa các hẻm núi sẽ biến mất. Vì tần số cộng hưởng bằng tốc độ sóng chia cho bước sóng, cổ họng bình thường, ống sáo hay dây đàn guitar đều sẽ phát ra cao độ cao gấp gần một triệu lần, vượt xa mọi âm thanh tai người có thể nghe thấy.",
+        "vocabNotes": [
+          {
+            "termEn": "wavelength",
+            "meaningInContextVi": "bước sóng, khoảng cách giữa hai đỉnh sóng liên tiếp",
+            "simpleEn": "the length from one wave peak to the next",
+            "collocationEn": "speed divided by wavelength"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "The speed ratio c / c_sound is roughly (3 x 10^8 m/s) / 343 m/s = ~875,000. For a fixed vocal tract or pipe length L, fundamental frequency f = v / (2L) scales directly with wave speed, shifting a 200 Hz voice toward ~175 MHz, well into radio-frequency territory.",
+    "sources": [
+      {
+        "title": "Acoustic Wave Speed, Resonance, and Wavelength Scaling",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi061-q1",
+        "type": "inference",
+        "promptEn": "Why would musical instruments like flutes become impossible for humans to hear if sound traveled at light speed?",
+        "promptVi": "Vì sao các nhạc cụ như ống sáo sẽ trở nên không thể nghe thấy với tai người nếu âm thanh truyền nhanh bằng ánh sáng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "For the same pipe size, wave frequency scales with wave speed, pushing notes far above human hearing."
+          },
+          {
+            "id": "b",
+            "textEn": "Light waves permanently freeze metal and wooden pipes shut."
+          },
+          {
+            "id": "c",
+            "textEn": "Sound traveling at light speed carries zero air vibration."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because frequency equals speed divided by wavelength, increasing wave speed by nearly a million times raises pitch far past our ears' limit.",
+        "explanationVi": "Do tần số bằng tốc độ chia bước sóng, việc tăng tốc độ truyền âm lên gần một triệu lần đẩy cao độ vượt xa ngưỡng thính giác con người."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What everyday safety warnings rely on the delay between seeing something and hearing it?",
+      "How do orchestras and stadiums already adjust for the small natural delay of real sound?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How does sound design shape people's emotional experience in public spaces and entertainment?",
+        "Why is understanding basic wave physics useful in architecture and city planning?"
+      ],
+      "playbookIdeaKeywords": [
+        "acoustic resonance",
+        "sensory perception",
+        "wave propagation"
+      ]
+    }
+  },
+  {
+    "id": "whatif-062",
+    "kind": "what_if",
+    "domain": "geography",
+    "title": "What If Compasses Flipped Overnight?",
+    "questionHookEn": "If Earth's magnetic poles swapped places overnight so every compass pointed south, what would actually happen?",
+    "questionHookVi": "Nếu hai cực từ của Trái Đất hoán đổi vị trí chỉ sau một đêm khiến mọi la bàn chỉ về hướng nam, điều gì sẽ thực sự xảy ra?",
+    "assumptionsEn": [
+      "Earth's geomagnetic dipole reverses polarity within 24 hours without changing Earth's spin axis or tilt.",
+      "Field strength briefly dips during the flip and quickly returns to modern levels in the opposite direction."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-062",
+    "sections": [
+      {
+        "id": "wi062-s1",
+        "originalEn": "Earth's magnetic field is generated by swirling liquid iron deep in the outer core and naturally reverses every few hundred thousand years, though usually over millennia rather than a single night. If a flip happened overnight, the Sun would still rise in the east and seasons would stay unchanged, yet painted north arrows on every pocket compass would immediately swing toward Antarctica.",
+        "simpleEn": "Earth's magnetic field comes from liquid iron deep underground and slowly flips over long ages. If it flipped overnight, the Sun would still rise normally in the east, but compass needles marked north would point south toward Antarctica.",
+        "meaningChunks": [
+          {
+            "chunkEn": "generated by swirling liquid iron deep in the outer core",
+            "roleOrMeaningVi": "giải thích nguồn gốc địa từ: được tạo ra bởi dòng sắt lỏng chuyển động ở lõi ngoài"
+          },
+          {
+            "chunkEn": "Sun would still rise in the east and seasons would stay unchanged",
+            "roleOrMeaningVi": "phân biệt rõ hiện tượng: trục quay Trái Đất không đổi nên hướng mọc của Mặt Trời vẫn giữ nguyên"
+          }
+        ],
+        "viMeaning": "Từ trường Trái Đất được tạo ra bởi dòng sắt lỏng cuộn xoáy sâu trong lõi ngoài và vốn tự nhiên đảo chiều sau mỗi vài trăm nghìn năm, dù thường kéo dài hàng thiên niên kỷ chứ không diễn ra trong một đêm. Nếu sự đảo cực xảy ra qua đêm, Mặt Trời vẫn mọc ở hướng đông và các mùa vẫn giữ nguyên, nhưng mũi tên ghi chữ bắc trên mọi chiếc la bàn bỏ túi sẽ lập tức xoay về phía Nam Cực.",
+        "vocabNotes": [
+          {
+            "termEn": "outer core",
+            "meaningInContextVi": "lớp lõi ngoài bằng kim loại lỏng bao quanh lõi trong đặc của Trái Đất",
+            "simpleEn": "the hot liquid iron layer deep inside the Earth",
+            "collocationEn": "swirling liquid iron in the outer core"
+          },
+          {
+            "termEn": "reverse polarity",
+            "meaningInContextVi": "đảo ngược hai cực bắc và nam của từ trường",
+            "simpleEn": "to switch magnetic north and south poles completely",
+            "collocationEn": "magnetic poles reverse polarity"
+          }
+        ]
+      },
+      {
+        "id": "wi062-s2",
+        "originalEn": "During the brief dip in magnetic shielding, satellites and high-voltage grids could face minor radiation bursts and bright auroras might glow over unusually low latitudes. On the surface, smartphone map apps relying solely on magnetic chips would confuse directions until updated against satellite positioning, while migratory birds and sea turtles using internal magnetic sensors could lose their seasonal routes temporarily.",
+        "simpleEn": "While the magnetic shield weakened briefly, satellites might face extra radiation and colorful auroras could appear closer to the equator. Map apps using magnetic sensors would point the wrong way until fixed, and migrating birds and turtles could briefly lose their paths.",
+        "meaningChunks": [
+          {
+            "chunkEn": "map apps relying solely on magnetic chips would confuse directions",
+            "roleOrMeaningVi": "nêu tác động công nghệ: ứng dụng bản đồ dùng cảm biến từ bị xoay sai hướng"
+          },
+          {
+            "chunkEn": "migratory birds and sea turtles using internal magnetic sensors could lose their seasonal routes",
+            "roleOrMeaningVi": "chỉ ảnh hưởng sinh học: động vật di cư dùng cảm giác từ trường bị lạc đường tạm thời"
+          }
+        ],
+        "viMeaning": "Trong khoảng thời gian ngắn lá chắn từ trường suy yếu khi đảo chiều, các vệ tinh và lưới điện cao thế có thể hứng chịu những đợt bức xạ nhỏ, còn cực quang rực rỡ có thể tỏa sáng ở những vĩ độ thấp bất thường. Trên mặt đất, các ứng dụng bản đồ điện thoại chỉ dựa vào cảm biến từ sẽ báo sai phương hướng cho tới khi hiệu chỉnh lại theo định vị vệ tinh, trong khi chim di cư và rùa biển vốn định hướng bằng cảm quan từ trường nội tại có thể tạm thời lạc mất tuyến đường theo mùa.",
+        "vocabNotes": [
+          {
+            "termEn": "migratory",
+            "meaningInContextVi": "có tập tính di cư theo mùa giữa các vùng",
+            "simpleEn": "moving from one region to another each season to breed or find food",
+            "collocationEn": "migratory birds and sea turtles"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Paleomagnetic records in ocean floor basalt confirm Earth's magnetic poles have flipped hundreds of times over geological history; GPS navigation uses satellite orbital geometry rather than magnetism, though digital magnetometers require software sign inversion.",
+    "sources": [
+      {
+        "title": "Geomagnetic Reversals, Navigation, and Animal Magnetoreception",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi062-q1",
+        "type": "inference",
+        "promptEn": "If compasses suddenly pointed south, why would the Sun still rise in the east?",
+        "promptVi": "Nếu la bàn đột ngột chỉ về hướng nam, vì sao Mặt Trời vẫn mọc ở hướng đông?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Sunrise direction depends on Earth's physical spin axis, not on its magnetic poles."
+          },
+          {
+            "id": "b",
+            "textEn": "The Sun also reverses its orbit around the Moon every night."
+          },
+          {
+            "id": "c",
+            "textEn": "Pocket compasses control the speed of sunlight through space."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Geographic east and west come from how Earth spins in space, while compasses follow magnetic iron currents inside Earth.",
+        "explanationVi": "Hướng đông tây địa lý phụ thuộc vào chiều tự quay của Trái Đất trong không gian, còn la bàn chỉ phản ứng với từ trường sinh ra trong lòng hành tinh."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How much do modern travelers rely on electronic navigation instead of natural clues like the Sun and stars?",
+      "Why do scientists study ancient ocean rocks to learn about past magnetic flips?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "What risks arise when society depends heavily on satellite-based technology for transport and communication?",
+        "How do animal migration patterns show the hidden links between biology and Earth's physical environment?"
+      ],
+      "playbookIdeaKeywords": [
+        "geomagnetic field",
+        "animal navigation",
+        "infrastructure resilience"
+      ]
+    }
+  },
+  {
+    "id": "whatif-063",
+    "kind": "what_if",
+    "domain": "environment",
+    "title": "What If Snow Never Melted in Cities?",
+    "questionHookEn": "If snow falling inside city boundaries refused to melt even under summer sunshine, what would actually happen to urban life?",
+    "questionHookVi": "Nếu tuyết rơi trong phạm vi đô thị không bao giờ tan chảy ngay cả dưới nắng hè, điều gì sẽ thực sự xảy ra với đời sống thành phố?",
+    "assumptionsEn": [
+      "Snow crystals inside urban areas remain frozen permanently regardless of air temperature, salt, or sunlight.",
+      "Surrounding countryside and rivers keep normal seasonal melting."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-063",
+    "sections": [
+      {
+        "id": "wi063-s1",
+        "originalEn": "Fresh snow reflects roughly 75 to 85 percent of incoming sunlight back into space, whereas dark asphalt streets absorb nearly 90 percent as heat. If urban snow never melted, bright white rooftops and roadways would sharply reduce summer urban heat islands, cooling city air by bounce-back reflection even as the trapped snow itself stayed icy.",
+        "simpleEn": "Bright snow bounces most sunlight back into the sky, unlike dark roads that soak up heat. If snow never melted in cities, white streets and roofs would bounce away sunlight and make summer city air noticeably cooler.",
+        "meaningChunks": [
+          {
+            "chunkEn": "reflects roughly 75 to 85 percent of incoming sunlight",
+            "roleOrMeaningVi": "nêu tính chất bức xạ: tuyết trắng phản xạ phần lớn ánh nắng thay vì hấp thụ nhiệt"
+          },
+          {
+            "chunkEn": "sharply reduce summer urban heat islands",
+            "roleOrMeaningVi": "chỉ hiệu ứng môi trường: làm giảm mạnh hiện tượng đảo nhiệt đô thị vào mùa hè"
+          }
+        ],
+        "viMeaning": "Tuyết mới rơi phản xạ khoảng 75 đến 85 phần trăm lượng ánh sáng mặt trời chiếu xuống trở lại không gian, trong khi mặt đường nhựa tối màu hấp thụ gần 90 phần trăm thành nhiệt. Nếu tuyết đô thị không bao giờ tan, các mái nhà và tuyến phố trắng xóa sẽ làm giảm mạnh hiệu ứng đảo nhiệt đô thị vào mùa hè, giúp không khí thành phố mát hơn nhờ phản xạ bức xạ ngay cả khi lớp tuyết vẫn đóng băng.",
+        "vocabNotes": [
+          {
+            "termEn": "urban heat island",
+            "meaningInContextVi": "hiện tượng khu vực thành phố nóng hơn vùng nông thôn xung quanh",
+            "simpleEn": "the effect where cities stay warmer than nearby countryside because concrete and dark roads hold heat",
+            "collocationEn": "reduce summer urban heat islands"
+          },
+          {
+            "termEn": "asphalt",
+            "meaningInContextVi": "nhựa đường màu sẫm dùng để trải mặt phố",
+            "simpleEn": "the dark, hard mixture used to pave roads",
+            "collocationEn": "dark asphalt streets"
+          }
+        ]
+      },
+      {
+        "id": "wi063-s2",
+        "originalEn": "Logistics would quickly overwhelm city budgets, because each winter storm would leave permanent tons of solid weight piling on flat roofs and sealing storm drains shut. Municipal crews would have to shovel and truck every kilogram of snow outside city borders into the warm countryside to melt, while compacted ice layers left behind would crack water pipes and starve street trees of liquid soil moisture.",
+        "simpleEn": "Cities would face huge cleanup trouble because snow from every winter would pile up forever on roofs and streets. Workers would have to haul all that snow outside the city to melt, or heavy ice would break pipes and keep water away from tree roots.",
+        "meaningChunks": [
+          {
+            "chunkEn": "shovel and truck every kilogram of snow outside city borders",
+            "roleOrMeaningVi": "mô tả gánh nặng vận hành: buộc phải xúc và chở toàn bộ tuyết ra ngoài ranh giới thành phố"
+          },
+          {
+            "chunkEn": "starve street trees of liquid soil moisture",
+            "roleOrMeaningVi": "nêu tác động sinh thái đô thị: lớp băng bịt kín khiến rễ cây thiếu nước lỏng"
+          }
+        ],
+        "viMeaning": "Công tác hậu cần sẽ nhanh chóng làm quá tải ngân sách đô thị, bởi mỗi trận bão tuyết mùa đông lại để thêm hàng tấn trọng lượng vĩnh viễn chồng lên mái nhà bằng và bịt kín các miệng cống thoát nước. Lực lượng công ích sẽ phải xúc và chở từng kilôgam tuyết ra khỏi ranh giới thành phố để đổ ở vùng ngoại ô ấm áp cho tan chảy, trong khi lớp băng nén sót lại sẽ làm nứt vỡ đường ống nước ngầm và khiến cây xanh đường phố thiếu độ ẩm lỏng trong đất.",
+        "vocabNotes": [
+          {
+            "termEn": "compacted",
+            "meaningInContextVi": "bị nén chặt lại thành lớp đặc và cứng",
+            "simpleEn": "pressed tightly together into a dense, hard layer",
+            "collocationEn": "compacted ice layers"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Fresh snow albedo sits near 0.80 versus ~0.10 for asphalt. A single 30 cm snowfall over a 100 km^2 city at ~150 kg/m^3 density equals 4.5 million metric tons of snow, requiring roughly 225,000 large dump-truck trips to export beyond city limits.",
+    "sources": [
+      {
+        "title": "Surface Albedo, Urban Heat Islands, and Snow Load Mechanics",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi063-q1",
+        "type": "inference",
+        "promptEn": "Why would non-melting snow cool city air during summer even before winter storms piled up?",
+        "promptVi": "Vì sao tuyết không tan sẽ làm mát không khí thành phố vào mùa hè ngay cả trước khi tích tụ quá dày?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "White snow reflects most sunlight away instead of letting dark pavement absorb heat."
+          },
+          {
+            "id": "b",
+            "textEn": "Snow creates strong hurricane winds that blow away clouds."
+          },
+          {
+            "id": "c",
+            "textEn": "Asphalt automatically turns into grass underneath snow."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Snow has high reflectivity, bouncing away sunlight that dark streets would normally turn into heat.",
+        "explanationVi": "Tuyết trắng có độ phản xạ rất cao, đẩy ngược phần lớn ánh nắng đi thay vì để mặt đường tối màu hấp thụ thành nhiệt."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do real cities already use bright white roofs or green parks to reduce summer heat?",
+      "What happens to real urban budgets after unusually heavy winter snowstorms?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How can modern cities adapt their architecture to cope with rising summer temperatures?",
+        "Why is waste and snow removal often an underestimated cost of running large cities?"
+      ],
+      "playbookIdeaKeywords": [
+        "surface albedo",
+        "urban heat island",
+        "municipal infrastructure"
+      ]
+    }
+  },
+  {
+    "id": "whatif-064",
+    "kind": "what_if",
+    "domain": "physics",
+    "title": "What If Bicycles Had Zero Rolling Resistance?",
+    "questionHookEn": "If bicycle tires rolled on roads with zero rolling resistance, what would actually happen to speed, effort, and safety?",
+    "questionHookVi": "Nếu lốp xe đạp lăn trên mặt đường với lực cản lăn bằng không, điều gì sẽ thực sự xảy ra với tốc độ, sức đạp và độ an toàn?",
+    "assumptionsEn": [
+      "Tires deform and bounce with zero energy loss while still gripping the road sideways for steering and braking.",
+      "Air resistance, gravity on hills, and bicycle chain efficiency behave normally."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-064",
+    "sections": [
+      {
+        "id": "wi064-s1",
+        "originalEn": "On a normal bicycle, riders spend energy against two main forces: rolling resistance caused by rubber tires squishing slightly against pavement, and aerodynamic drag from pushing air aside. Removing rolling resistance completely makes flat cruising at low speeds feel almost effortless, letting a single pedal stroke carry a rider smoothly down quiet streets for surprisingly long distances.",
+        "simpleEn": "A rider normally fights two forces: soft tires squishing on the road and air pushing back. With zero rolling resistance, slow riding on flat streets would feel almost effortless and a bike would glide much farther.",
+        "meaningChunks": [
+          {
+            "chunkEn": "caused by rubber tires squishing slightly against pavement",
+            "roleOrMeaningVi": "chỉ nguyên nhân vật lý: cao su lốp bị nén bẹp nhẹ khi tiếp xúc mặt đường"
+          },
+          {
+            "chunkEn": "makes flat cruising at low speeds feel almost effortless",
+            "roleOrMeaningVi": "mô tả trải nghiệm đạp xe: đi đường bằng ở tốc độ chậm gần như không tốn sức"
+          }
+        ],
+        "viMeaning": "Trên một chiếc xe đạp thông thường, người lái phải tốn sức để thắng hai lực cản chính: lực cản lăn sinh ra do lốp cao su bị nén bẹp nhẹ xuống mặt đường, và lực cản khí động học do phải rẽ không khí sang hai bên. Việc loại bỏ hoàn toàn lực cản lăn sẽ khiến việc chạy đều trên đường bằng ở tốc độ thấp gần như nhẹ tênh, giúp chỉ một cú đạp cũng đưa người lái lướt êm qua quãng đường dài đáng kinh ngạc trên những con phố yên ả.",
+        "vocabNotes": [
+          {
+            "termEn": "rolling resistance",
+            "meaningInContextVi": "lực cản lăn sinh ra do biến dạng giữa bánh xe và mặt đường",
+            "simpleEn": "the drag force created when a soft tire flattens slightly as it rolls",
+            "collocationEn": "reduce rolling resistance"
+          },
+          {
+            "termEn": "aerodynamic drag",
+            "meaningInContextVi": "lực cản của không khí tác dụng ngược chiều chuyển động",
+            "simpleEn": "the pushing force of air resisting a moving rider or vehicle",
+            "collocationEn": "overcome aerodynamic drag"
+          }
+        ]
+      },
+      {
+        "id": "wi064-s2",
+        "originalEn": "However, zero rolling resistance would not bring infinite speed, because air drag grows rapidly with the square of velocity and quickly dominates above 20 kilometers per hour. Riders could go faster only by tucking low to shrink their body profile, while reliable brakes would become more vital than ever since bikes would no longer slow down naturally on smooth, slightly tilted roads.",
+        "simpleEn": "Still, bikes would not reach endless speed because air drag gets much stronger as you go faster. Riders would need to lean low to cut through the wind, and strong brakes would be extra important because the bike would hardly slow down on its own.",
+        "meaningChunks": [
+          {
+            "chunkEn": "grows rapidly with the square of velocity",
+            "roleOrMeaningVi": "nêu quy luật lực cản khí: tăng rất nhanh theo bình phương vận tốc"
+          },
+          {
+            "chunkEn": "bikes would no longer slow down naturally on smooth, slightly tilted roads",
+            "roleOrMeaningVi": "cảnh báo an toàn: xe không tự giảm tốc trên mặt đường dốc nhẹ nên phanh càng thiết yếu"
+          }
+        ],
+        "viMeaning": "Tuy nhiên, lực cản lăn bằng không vẫn không thể tạo ra tốc độ vô hạn, vì lực cản không khí tăng rất nhanh theo bình phương vận tốc và lập tức chiếm ưu thế khi vượt quá 20 kilômét mỗi giờ. Người đi xe chỉ có thể chạy nhanh hơn bằng cách cúi thấp người để thu gọn tiết diện cản gió, đồng thời bộ phanh tin cậy sẽ trở nên sống còn hơn bao giờ hết do xe không còn tự chậm lại trên những con đường phẳng hơi dốc nhẹ.",
+        "vocabNotes": [
+          {
+            "termEn": "tuck low",
+            "meaningInContextVi": "cúi thấp sát ghi đông để giảm diện tích đón gió",
+            "simpleEn": "to crouch down closely over the handlebars to cut through air",
+            "collocationEn": "tuck low to reduce wind drag"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "For an 80 kg rider-bike system, typical road tire rolling resistance (C_rr ~ 0.004) absorbs ~3.1 N (~17 W at 20 km/h), while aerodynamic drag scales as 0.5*rho*CdA*v^2 and already exceeds 35 W at 20 km/h and 220 W at 35 km/h.",
+    "sources": [
+      {
+        "title": "Cycling Power Equation: Rolling Resistance vs. Aerodynamic Drag",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi064-q1",
+        "type": "inference",
+        "promptEn": "Why could a bicycle still not accelerate endlessly on a flat road even with zero rolling resistance?",
+        "promptVi": "Vì sao một chiếc xe đạp vẫn không thể tăng tốc mãi mãi trên đường bằng ngay cả khi lực cản lăn bằng không?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Aerodynamic air drag rises rapidly with speed and limits top velocity."
+          },
+          {
+            "id": "b",
+            "textEn": "Pedals stop turning whenever rolling resistance reaches zero."
+          },
+          {
+            "id": "c",
+            "textEn": "Gravity pushes backward on flat roads once bikes exceed 20 km/h."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Even without tire friction, pushing air out of the way grows much harder at higher speeds and stops further acceleration.",
+        "explanationVi": "Ngay cả khi không còn ma sát lăn của lốp, lực cản không khí tăng vọt theo tốc độ vẫn chặn đứng khả năng tăng tốc mãi mãi."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do competitive cyclists care so much about clothing, helmet shape, and body posture?",
+      "Would zero-resistance tires make city cycling safer or harder to control in busy traffic?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How can cities encourage more commuters to choose bicycles over private cars?",
+        "In what ways do small engineering improvements change everyday transport efficiency?"
+      ],
+      "playbookIdeaKeywords": [
+        "aerodynamic efficiency",
+        "active commuting",
+        "braking safety"
+      ]
+    }
+  }
+]

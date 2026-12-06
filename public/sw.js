@@ -1,4 +1,4 @@
-const CACHE_VERSION = "ielts-pathway-v1.3.0";
+const CACHE_VERSION = "ielts-pathway-v1.3.1";
 const SHELL_ASSETS = [
   "/manifest.webmanifest",
   "/icons/icon-192.png",

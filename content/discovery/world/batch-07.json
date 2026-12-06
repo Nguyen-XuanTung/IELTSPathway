@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "world-131",
+    "kind": "discover_world",
+    "domain": "biology",
+    "title": "How Tiny Algae Power Giant Coral Reefs",
+    "questionHookEn": "How can rock-hard coral reefs thrive in clear tropical oceans that hold very few nutrients?",
+    "questionHookVi": "Làm thế nào những rạn san hô cứng như đá có thể phát triển mạnh mẽ ở vùng biển nhiệt đới trong xanh vốn rất nghèo dinh dưỡng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-131",
+    "sections": [
+      {
+        "id": "w131-s1",
+        "originalEn": "Reef-building corals are animals, yet most of their daily energy comes from microscopic algae living safely inside their transparent cells. Using sunlight that filters through shallow seawater, these algae photosynthesize and pass sugars and amino acids directly to their coral hosts.",
+        "simpleEn": "Corals are animals, but tiny algae live inside their cells and make food from sunlight. The algae share most of that sugar with the coral to help it grow.",
+        "meaningChunks": [
+          {
+            "chunkEn": "microscopic algae living safely inside their transparent cells",
+            "roleOrMeaningVi": "chỉ loài tảo siêu nhỏ sống cộng sinh bên trong lớp tế bào trong suốt của san hô để nhận được sự che chở",
+            "simpleNoteEn": "Describes where the symbiotic algae reside."
+          },
+          {
+            "chunkEn": "pass sugars and amino acids directly to their coral hosts",
+            "roleOrMeaningVi": "diễn tả việc tảo chuyển giao trực tiếp đường và axit amin làm nguồn nuôi dưỡng cho vật chủ san hô",
+            "simpleNoteEn": "Explains the chemical benefit the coral receives."
+          }
+        ],
+        "viMeaning": "San hô tạo rạn là động vật, nhưng phần lớn năng lượng hằng ngày của chúng lại đến từ các loài tảo siêu nhỏ sống an toàn bên trong lớp tế bào trong suốt. Nhờ ánh sáng mặt trời xuyên qua vùng nước biển nông, những loài tảo này quang hợp và truyền trực tiếp đường cùng axit amin cho san hô vật chủ.",
+        "vocabNotes": [
+          {
+            "termEn": "reef-building coral",
+            "meaningInContextVi": "san hô tạo rạn",
+            "simpleEn": "a type of coral that produces hard limestone skeletons to form reefs",
+            "collocationEn": "reef-building coral colonies"
+          },
+          {
+            "termEn": "photosynthesize",
+            "meaningInContextVi": "quang hợp để tạo chất dinh dưỡng từ ánh sáng",
+            "simpleEn": "to make food using sunlight, water, and carbon dioxide",
+            "collocationEn": "photosynthesize efficiently"
+          }
+        ]
+      },
+      {
+        "id": "w131-s2",
+        "originalEn": "In return, the coral supplies shelter and carbon dioxide plus nitrogen waste that the algae need as fertilizer. However, when ocean temperatures rise too high for too long, this partnership breaks down, causing the coral to expel its colorful algae and turn pale white in a stress event called bleaching.",
+        "simpleEn": "In exchange, the coral gives the algae a home and waste nutrients. If the ocean gets too warm, the coral pushes the algae out and turns white, which is called coral bleaching.",
+        "meaningChunks": [
+          {
+            "chunkEn": "supplies shelter and carbon dioxide plus nitrogen waste",
+            "roleOrMeaningVi": "nêu những thứ san hô cung cấp lại cho tảo gồm nơi trú ẩn, khí cacbonic và chất thải chứa nitơ",
+            "simpleNoteEn": "Shows the coral's half of the mutual exchange."
+          },
+          {
+            "chunkEn": "expel its colorful algae and turn pale white",
+            "roleOrMeaningVi": "mô tả hiện tượng san hô đẩy tảo cộng sinh ra ngoài khiến khung xương đá vôi trắng bệch lộ ra",
+            "simpleNoteEn": "Explains what happens visually during bleaching."
+          }
+        ],
+        "viMeaning": "Đổi lại, san hô cung cấp nơi trú ẩn, khí cacbonic cùng chất thải chứa nitơ mà tảo cần như nguồn phân bón. Tuy nhiên, khi nhiệt độ đại dương tăng quá cao trong thời gian dài, mối hợp tác này đổ vỡ, khiến san hô đẩy lớp tảo nhiều màu sắc ra ngoài và trở nên trắng bệch trong một hiện tượng căng thẳng gọi là tẩy trắng san hô.",
+        "vocabNotes": [
+          {
+            "termEn": "expel",
+            "meaningInContextVi": "đẩy ra ngoài, trục xuất khỏi cơ thể",
+            "simpleEn": "to force something out from inside",
+            "collocationEn": "expel symbiotic algae"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Marine biology consensus confirms that Symbiodiniaceae dinoflagellates supply up to 90 percent of a shallow-water coral's metabolic energy, and heat stress disrupts their photosynthetic machinery before bleaching occurs.",
+    "sources": [
+      {
+        "title": "Zooxanthellae: Corals Tutorial",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh học biển đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w131-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does coral turn white during a marine heatwave?",
+        "promptVi": "Vì sao san hô chuyển sang màu trắng trong một đợt nắng nóng đại dương?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Salt levels instantly dissolve the coral's limestone skeleton."
+          },
+          {
+            "id": "b",
+            "textEn": "Heat stress breaks the partnership and causes the coral to expel its colorful algae."
+          },
+          {
+            "id": "c",
+            "textEn": "Deep ocean fish eat all the outer tissue off the reef."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Coral tissue is mostly clear; its bright colors come from the algae living inside it. When heat stresses the coral, it expels the algae and looks white.",
+        "explanationVi": "Mô san hô vốn gần như trong suốt, còn màu sắc rực rỡ là do tảo sống bên trong tạo nên. Khi bị sốc nhiệt, san hô đẩy tảo ra ngoài nên lộ màu trắng của bộ xương đá vôi."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What does coral symbiosis teach us about mutual cooperation in ecosystems?",
+      "How might coastal communities be affected if major coral reefs continue to bleach?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Coral reefs support vast marine biodiversity yet face severe damage from warming oceans. What are the main consequences of reef loss, and what measures can protect marine habitats?",
+      "speakingPart3Questions": [
+        "Why is it difficult for governments to protect ocean ecosystems compared with land parks?",
+        "Should tourism near fragile coral reefs be strictly limited?"
+      ],
+      "playbookIdeaKeywords": [
+        "symbiotic relationship",
+        "thermal stress",
+        "marine biodiversity"
+      ],
+      "playbookSentencePatterns": [
+        "When environmental conditions exceed a critical threshold, delicate biological partnerships can collapse.",
+        "Rather than thriving alone, reef corals rely heavily on microscopic partners for survival."
+      ]
+    }
+  },
+  {
+    "id": "world-132",
+    "kind": "discover_world",
+    "domain": "human_body",
+    "title": "How Your Immune System Remembers Past Infections",
+    "questionHookEn": "Why can catching chickenpox once protect you from getting sick with it again decades later?",
+    "questionHookVi": "Vì sao việc mắc thủy đậu một lần lại có thể bảo vệ bạn khỏi bị bệnh lại hàng chục năm sau đó?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-132",
+    "sections": [
+      {
+        "id": "w132-s1",
+        "originalEn": "When a virus or bacterium enters your body for the first time, specialized white blood cells called B cells and T cells spend several days searching for a match to the invader's surface markers. During that delay, the germ multiplies and makes you feel unwell until the right immune cells expand into an army and clear the infection.",
+        "simpleEn": "The first time a germ enters your body, immune cells need several days to recognize it and build enough cells to fight back. You feel sick during that waiting period.",
+        "meaningChunks": [
+          {
+            "chunkEn": "searching for a match to the invader's surface markers",
+            "roleOrMeaningVi": "diễn tả quá trình tế bào miễn dịch dò tìm thụ thể khớp với dấu hiệu nhận diện trên bề mặt mầm bệnh",
+            "simpleNoteEn": "Explains how adaptive immune cells identify a specific germ."
+          },
+          {
+            "chunkEn": "expand into an army and clear the infection",
+            "roleOrMeaningVi": "chỉ sự nhân lên nhanh chóng của các tế bào miễn dịch đặc hiệu để tiêu diệt hoàn toàn ổ nhiễm trùng",
+            "simpleNoteEn": "Describes clonal expansion during an immune response."
+          }
+        ],
+        "viMeaning": "Khi một loại vi rút hoặc vi khuẩn xâm nhập cơ thể lần đầu tiên, các tế bào bạch cầu chuyên biệt gọi là tế bào B và tế bào T phải mất vài ngày để tìm kiếm tế bào khớp với dấu hiệu bề mặt của kẻ xâm nhập. Trong khoảng thời gian chậm trễ đó, mầm bệnh sinh sôi khiến bạn thấy mệt mỏi cho đến khi các tế bào miễn dịch phù hợp nhân lên thành đội quân đông đảo và dọn sạch ổ nhiễm trùng.",
+        "vocabNotes": [
+          {
+            "termEn": "surface marker",
+            "meaningInContextVi": "dấu hiệu nhận diện trên bề mặt tế bào hoặc mầm bệnh",
+            "simpleEn": "a molecule on the outside of a germ that immune cells can recognize",
+            "collocationEn": "recognize surface markers"
+          },
+          {
+            "termEn": "clear the infection",
+            "meaningInContextVi": "loại bỏ hoàn toàn tình trạng nhiễm trùng",
+            "simpleEn": "to remove germs from the body",
+            "collocationEn": "rapidly clear the infection"
+          }
+        ]
+      },
+      {
+        "id": "w132-s2",
+        "originalEn": "After the threat is gone, most fighter cells die off, but a small group survives as long-lived memory B and T cells that patrol your blood and lymph nodes. If the same pathogen returns years later, these veteran cells recognize it immediately and trigger antibody production in hours instead of days.",
+        "simpleEn": "Once you recover, a small group of memory cells stays behind in your body. If the same germ comes back later, they recognize it right away and stop it before you get very sick.",
+        "meaningChunks": [
+          {
+            "chunkEn": "survives as long-lived memory B and T cells",
+            "roleOrMeaningVi": "nêu việc một nhóm nhỏ tế bào tồn tại lâu dài như kho lưu trữ ký ức miễn dịch",
+            "simpleNoteEn": "Introduces the biological basis of immune memory."
+          },
+          {
+            "chunkEn": "trigger antibody production in hours instead of days",
+            "roleOrMeaningVi": "nhấn mạnh tốc độ phản ứng thứ cấp nhanh vượt trội giúp ngăn bệnh bùng phát",
+            "simpleNoteEn": "Contrasts secondary speed with primary response time."
+          }
+        ],
+        "viMeaning": "Sau khi mối đe dọa qua đi, phần lớn tế bào chiến đấu sẽ chết đi, nhưng một nhóm nhỏ vẫn sống sót dưới dạng tế bào B và tế bào T ghi nhớ có tuổi thọ cao để tuần tra trong máu và hạch bạch huyết. Nếu cùng một tác nhân gây bệnh quay lại nhiều năm sau, những tế bào kỳ cựu này nhận diện nó ngay lập tức và kích hoạt quá trình tạo kháng thể chỉ trong vài giờ thay vì vài ngày.",
+        "vocabNotes": [
+          {
+            "termEn": "antibody production",
+            "meaningInContextVi": "quá trình sản xuất kháng thể",
+            "simpleEn": "the making of special proteins that lock onto germs",
+            "collocationEn": "boost antibody production"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Immunology consensus shows that adaptive immunity leaves behind memory B and T lymphocytes that mount faster, higher-affinity secondary responses upon re-exposure or vaccination.",
+    "sources": [
+      {
+        "title": "Overview of the Immune System",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý miễn dịch học đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w132-q1",
+        "type": "cause_effect",
+        "promptEn": "How do memory cells change your body's reaction when a familiar virus returns?",
+        "promptVi": "Các tế bào ghi nhớ làm thay đổi phản ứng của cơ thể như thế nào khi một loại vi rút quen thuộc quay lại?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They recognize the virus right away and launch antibody production much faster."
+          },
+          {
+            "id": "b",
+            "textEn": "They block all oxygen from reaching the bloodstream until the virus leaves."
+          },
+          {
+            "id": "c",
+            "textEn": "They permanently turn skin cells into white blood cells."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Memory B and T cells already match the virus, so they skip the slow search phase and react within hours.",
+        "explanationVi": "Tế bào B và T ghi nhớ đã khớp sẵn với loại vi rút đó nên bỏ qua bước dò tìm chậm chạp và phản ứng chỉ trong vài giờ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do vaccines take advantage of the same memory cell system described here?",
+      "Why do some viruses, like seasonal flu, still infect people more than once?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Preventive healthcare such as vaccination programs often receives less public attention than emergency hospital care. Why is prevention valuable, and how can governments encourage wider participation?",
+      "speakingPart3Questions": [
+        "What makes public health campaigns effective when explaining scientific ideas to ordinary citizens?",
+        "Should preventive health checkups be free for everyone?"
+      ],
+      "playbookIdeaKeywords": [
+        "adaptive immunity",
+        "preventive medicine",
+        "rapid secondary response"
+      ],
+      "playbookSentencePatterns": [
+        "By training the body in advance, preventive measures reduce both recovery time and healthcare costs.",
+        "Once a biological threat has been recorded, subsequent responses become far faster and more targeted."
+      ]
+    }
+  },
+  {
+    "id": "world-133",
+    "kind": "discover_world",
+    "domain": "human_body",
+    "title": "Why Tendons Act Like Living Springs When You Run",
+    "questionHookEn": "How does your Achilles tendon save energy with every running stride instead of making your muscles do all the work?",
+    "questionHookVi": "Làm thế nào gân gót chân giúp bạn tiết kiệm năng lượng trong mỗi bước chạy thay vì để cơ bắp phải gánh toàn bộ công việc?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-133",
+    "sections": [
+      {
+        "id": "w133-s1",
+        "originalEn": "Tendons are tough, fibrous cords made mainly of tightly aligned collagen bundles that connect muscles to bones. Although people often picture them as rigid ropes, large tendons such as the Achilles tendon actually stretch slightly under heavy load and store elastic energy just like a coiled metal spring.",
+        "simpleEn": "Tendons are strong cords made of collagen that join muscles to bones. Rather than acting like stiff ropes, big tendons like the Achilles stretch a little and store spring energy.",
+        "meaningChunks": [
+          {
+            "chunkEn": "made mainly of tightly aligned collagen bundles",
+            "roleOrMeaningVi": "mô tả cấu trúc sợi collagen xếp song song chặt chẽ tạo nên độ bền kéo rất cao cho gân",
+            "simpleNoteEn": "Explains the structural material of a tendon."
+          },
+          {
+            "chunkEn": "store elastic energy just like a coiled metal spring",
+            "roleOrMeaningVi": "ví von khả năng tích trữ năng lượng đàn hồi khi bị kéo giãn rồi bật lại giống lò xo nén",
+            "simpleNoteEn": "Uses a spring analogy to clarify elastic storage."
+          }
+        ],
+        "viMeaning": "Gân là những dải sợi dai chắc được cấu tạo chủ yếu từ các bó collagen xếp thẳng hàng chặt chẽ nhằm nối cơ với xương. Dù mọi người thường hình dung gân giống như sợi dây thừng cứng, các gân lớn như gân gót chân thực chất có thể giãn nhẹ khi chịu tải nặng và tích trữ năng lượng đàn hồi hệt như một chiếc lò xo kim loại cuộn chặt.",
+        "vocabNotes": [
+          {
+            "termEn": "elastic energy",
+            "meaningInContextVi": "năng lượng đàn hồi được tích trữ khi vật bị kéo giãn hoặc nén",
+            "simpleEn": "stored energy inside a stretched or compressed object",
+            "collocationEn": "store and release elastic energy"
+          },
+          {
+            "termEn": "collagen bundle",
+            "meaningInContextVi": "bó sợi collagen bền chắc",
+            "simpleEn": "a packed group of strong structural protein fibers",
+            "collocationEn": "tightly aligned collagen bundles"
+          }
+        ]
+      },
+      {
+        "id": "w133-s2",
+        "originalEn": "When your foot strikes the ground during a run, your body weight stretches the Achilles tendon while your calf muscle contracts almost without changing length. As you push off, the stretched tendon snaps back rapidly, returning much of that stored energy to propel you forward and cutting the metabolic cost of running.",
+        "simpleEn": "When your foot hits the ground, your weight stretches the Achilles tendon. As you lift off, the tendon snaps back and pushes you forward so your muscles spend less energy.",
+        "meaningChunks": [
+          {
+            "chunkEn": "contracts almost without changing length",
+            "roleOrMeaningVi": "chỉ trạng thái cơ bắp co giữ lực ổn định gần như đẳng trường để gân thực hiện phần kéo giãn",
+            "simpleNoteEn": "Describes nearly isometric muscle action during landing."
+          },
+          {
+            "chunkEn": "cutting the metabolic cost of running",
+            "roleOrMeaningVi": "nêu lợi ích thực tế là giảm lượng năng lượng trao đổi chất mà cơ thể phải tiêu hao khi chạy",
+            "simpleNoteEn": "Explains why elastic recoil improves efficiency."
+          }
+        ],
+        "viMeaning": "Khi bàn chân tiếp đất trong lúc chạy, trọng lượng cơ thể kéo giãn gân gót chân trong khi cơ bắp chân co lại gần như không đổi chiều dài. Khi bạn đạp chân bật lên, phần gân bị kéo giãn bật trở lại rất nhanh, trả lại phần lớn năng lượng tích trữ để đẩy cơ thể tiến về phía trước và cắt giảm lượng năng lượng tiêu hao khi chạy.",
+        "vocabNotes": [
+          {
+            "termEn": "propel",
+            "meaningInContextVi": "đẩy mạnh về phía trước",
+            "simpleEn": "to push or drive something forward",
+            "collocationEn": "propel the body forward"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Biomechanics research demonstrates that the human Achilles tendon stores and returns roughly 35 percent of the mechanical energy required in each running stride through elastic recoil.",
+    "sources": [
+      {
+        "title": "Tendon Anatomy and Elastic Recoil",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý cơ sinh học đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w133-q1",
+        "type": "cause_effect",
+        "promptEn": "How does the Achilles tendon help runners save energy?",
+        "promptVi": "Gân gót chân giúp người chạy tiết kiệm năng lượng bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It stretches upon landing and recoils like a spring during push-off."
+          },
+          {
+            "id": "b",
+            "textEn": "It stops the calf muscles from receiving blood while running."
+          },
+          {
+            "id": "c",
+            "textEn": "It turns bone marrow directly into glucose during exercise."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The tendon absorbs energy by stretching when the foot lands and releases it when springing forward.",
+        "explanationVi": "Gân hấp thụ năng lượng bằng cách giãn ra khi chân tiếp đất và giải phóng năng lượng đó khi bật đẩy cơ thể về phía trước."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do sports engineers study kangaroo and human tendons when designing running shoes or prosthetics?",
+      "What happens if athletes overload tendons faster than collagen fibers can repair?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Regular physical exercise benefits both physical and mental health, yet many urban adults remain inactive. Why do people struggle to exercise consistently, and how can cities support active lifestyles?",
+      "speakingPart3Questions": [
+        "How has technology changed the way ordinary people track their fitness and running habits?",
+        "Why do some people injure themselves when starting a new sport too quickly?"
+      ],
+      "playbookIdeaKeywords": [
+        "elastic recoil",
+        "biomechanical efficiency",
+        "gradual adaptation"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than relying solely on brute muscle force, human movement takes advantage of built-in elastic recovery.",
+        "Gradual training allows structural tissues to strengthen without exceeding safe load limits."
+      ]
+    }
+  },
+  {
+    "id": "world-134",
+    "kind": "discover_world",
+    "domain": "animals",
+    "title": "How Bats See Sound in Complete Darkness",
+    "questionHookEn": "How can a bat hunt tiny flying insects in pitch-black caves without crashing into walls?",
+    "questionHookVi": "Làm thế nào một con dơi có thể săn côn trùng bay nhỏ xíu trong hang tối đen như mực mà không đâm vào vách đá?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-134",
+    "sections": [
+      {
+        "id": "w134-s1",
+        "originalEn": "Most insect-eating bats navigate using echolocation, a biological sonar system built around rapid, high-pitched calls. Because these ultrasonic pulses sit above human hearing range and have very short wavelengths, they bounce cleanly off objects as small as a mosquito.",
+        "simpleEn": "Many bats navigate by sending out fast, super high-pitched sounds that humans cannot hear. Because the sound waves are tiny, they bounce back off even small insects.",
+        "meaningChunks": [
+          {
+            "chunkEn": "built around rapid, high-pitched calls",
+            "roleOrMeaningVi": "cho biết hệ thống định vị sinh học dựa trên chuỗi âm thanh tần số rất cao được phát ra liên tục",
+            "simpleNoteEn": "Describes the core signal used in bat sonar."
+          },
+          {
+            "chunkEn": "have very short wavelengths, they bounce cleanly off objects as small as a mosquito",
+            "roleOrMeaningVi": "giải thích lý do vật lý: bước sóng ngắn giúp sóng âm phản xạ rõ nét từ cả mục tiêu nhỏ như con muỗi",
+            "simpleNoteEn": "Connects short wavelength to fine spatial detail."
+          }
+        ],
+        "viMeaning": "Phần lớn các loài dơi ăn côn trùng định hướng bằng định vị tiếng vang, một hệ thống sonar sinh học vận hành dựa trên những tiếng kêu tần số cao phát ra liên tiếp. Vì các xung siêu âm này nằm ngoài ngưỡng nghe của con người và có bước sóng rất ngắn, chúng phản xạ rõ ràng ngay cả từ những vật thể nhỏ như một con muỗi.",
+        "vocabNotes": [
+          {
+            "termEn": "echolocation",
+            "meaningInContextVi": "khả năng định vị vật thể bằng cách lắng nghe tiếng vang phản xạ",
+            "simpleEn": "locating objects by sending out sounds and listening to their echoes",
+            "collocationEn": "hunt using echolocation"
+          },
+          {
+            "termEn": "ultrasonic pulse",
+            "meaningInContextVi": "xung siêu âm có tần số cao vượt ngưỡng nghe của người",
+            "simpleEn": "a short burst of sound too high-pitched for humans to hear",
+            "collocationEn": "emit ultrasonic pulses"
+          }
+        ]
+      },
+      {
+        "id": "w134-s2",
+        "originalEn": "By measuring the tiny time gap between a call and its returning echo, the bat's auditory cortex calculates exact distance. Slight differences in loudness and timing between the left and right ears reveal direction, while shifts in pitch tell the bat whether a moth is flying toward or away from it.",
+        "simpleEn": "The bat measures how long the echo takes to come back to know how far away prey is. Comparing both ears shows direction, and changes in pitch show how fast the insect moves.",
+        "meaningChunks": [
+          {
+            "chunkEn": "measuring the tiny time gap between a call and its returning echo",
+            "roleOrMeaningVi": "chỉ cách não dơi tính khoảng cách dựa trên độ trễ cực nhỏ giữa lúc phát âm và lúc nhận tiếng vang",
+            "simpleNoteEn": "Explains distance estimation via echo delay."
+          },
+          {
+            "chunkEn": "shifts in pitch tell the bat whether a moth is flying toward or away",
+            "roleOrMeaningVi": "đề cập đến hiệu ứng thay đổi cao độ giúp dơi nhận biết hướng chuyển động của con mồi",
+            "simpleNoteEn": "Refers to Doppler shift detection in bat hearing."
+          }
+        ],
+        "viMeaning": "Bằng cách đo khoảng chênh lệch thời gian cực nhỏ giữa tiếng kêu phát ra và tiếng vang quay lại, vỏ não thính giác của dơi tính toán chính xác khoảng cách. Sự khác biệt nhẹ về độ lớn và thời điểm âm thanh đến hai tai cho biết hướng vị trí, còn sự biến đổi cao độ giúp dơi biết con bướm đêm đang bay lại gần hay rời xa mình.",
+        "vocabNotes": [
+          {
+            "termEn": "auditory cortex",
+            "meaningInContextVi": "vùng vỏ não xử lý thông tin thính giác",
+            "simpleEn": "the part of the brain that makes sense of sound",
+            "collocationEn": "process signals in the auditory cortex"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Sensory neurobiology confirms that laryngeal bats emit ultrasonic calls (often 20 to over 100 kHz) and compute target range from echo delay, azimuth from binaural cues, and relative velocity from Doppler frequency shifts.",
+    "sources": [
+      {
+        "title": "Bat Echolocation and Bioacoustics",
+        "publisher": "Royal Society",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý cảm giác học động vật đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w134-q1",
+        "type": "inference",
+        "promptEn": "Why do bats use high-frequency sounds instead of low-pitched sounds to hunt tiny insects?",
+        "promptVi": "Vì sao dơi dùng âm thanh tần số cao thay vì âm trầm để săn côn trùng nhỏ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "High-frequency waves have short wavelengths that reflect clearly off small targets."
+          },
+          {
+            "id": "b",
+            "textEn": "Low-pitched sounds cannot travel through night air."
+          },
+          {
+            "id": "c",
+            "textEn": "High-frequency calls instantly freeze insects in midair."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Long, low-pitched sound waves pass around tiny targets, whereas short high-frequency waves bounce off them cleanly.",
+        "explanationVi": "Sóng âm tần số thấp có bước sóng dài dễ đi vòng qua vật nhỏ, trong khi sóng tần số cao có bước sóng ngắn nên phản xạ rõ ràng từ côn trùng nhỏ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What human technologies, such as radar or medical ultrasound, work on principles similar to bat echolocation?",
+      "Can artificial light or city noise interfere with nocturnal animals like bats?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Urban expansion and artificial noise are shrinking natural habitats for nocturnal wildlife. What problems does this cause for ecosystems, and how can cities become more wildlife-friendly?",
+      "speakingPart3Questions": [
+        "In what ways do engineers draw inspiration from animal senses when building new sensors?",
+        "Why do many people hold negative myths about wild animals such as bats?"
+      ],
+      "playbookIdeaKeywords": [
+        "biomimicry",
+        "acoustic pollution",
+        "sensory adaptation"
+      ],
+      "playbookSentencePatterns": [
+        "By studying specialized animal senses, engineers have developed more precise navigation tools.",
+        "Human-made noise can disrupt the delicate acoustic signals that nocturnal species depend on."
+      ]
+    }
+  },
+  {
+    "id": "world-135",
+    "kind": "discover_world",
+    "domain": "biology",
+    "title": "How Underground Fungi Connect Forest Trees",
+    "questionHookEn": "Do forest trees grow completely on their own, or are their roots linked beneath the soil?",
+    "questionHookVi": "Cây cối trong rừng phát triển hoàn toàn đơn lẻ hay bộ rễ của chúng có sự kết nối bên dưới lớp đất?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-135",
+    "sections": [
+      {
+        "id": "w135-s1",
+        "originalEn": "Beneath a forest floor, hair-thin fungal threads called hyphae wrap around or penetrate the roots of nearly all trees, forming mycorrhizal networks. Because these fungal threads are far finer than tree roots, they reach tiny water pockets and mineral grains that trees alone cannot absorb efficiently.",
+        "simpleEn": "Underground, tiny fungal threads connect to tree roots. Because the threads are much thinner than roots, they can reach water and soil minerals that trees struggle to gather alone.",
+        "meaningChunks": [
+          {
+            "chunkEn": "wrap around or penetrate the roots of nearly all trees",
+            "roleOrMeaningVi": "mô tả hai kiểu gắn kết cộng sinh khi sợi nấm bao bọc bên ngoài hoặc xuyên nhẹ vào tế bào rễ cây",
+            "simpleNoteEn": "Covers ectomycorrhizal and arbuscular mycorrhizal associations."
+          },
+          {
+            "chunkEn": "reach tiny water pockets and mineral grains",
+            "roleOrMeaningVi": "nhấn mạnh lợi thế kích thước siêu mảnh giúp nấm khai thác nước và khoáng chất trong khe đất hẹp",
+            "simpleNoteEn": "Explains why fungi boost nutrient uptake."
+          }
+        ],
+        "viMeaning": "Bên dưới lớp thảm rừng, những sợi nấm mảnh như sợi tóc gọi là hệ sợi nấm bao bọc quanh hoặc xuyên vào rễ của hầu hết mọi loài cây, tạo nên mạng lưới nấm rễ cộng sinh. Vì các sợi nấm này nhỏ hơn rất nhiều so với rễ cây, chúng len lỏi tới các túi nước tí hon và hạt khoáng chất mà một mình cây khó có thể hấp thụ hiệu quả.",
+        "vocabNotes": [
+          {
+            "termEn": "mycorrhizal network",
+            "meaningInContextVi": "mạng lưới nấm rễ cộng sinh dưới lòng đất",
+            "simpleEn": "an underground web of fungi linked to plant roots",
+            "collocationEn": "form mycorrhizal networks"
+          },
+          {
+            "termEn": "mineral grain",
+            "meaningInContextVi": "hạt khoáng chất trong đất",
+            "simpleEn": "a tiny solid bit of natural soil nutrient",
+            "collocationEn": "extract nutrients from mineral grains"
+          }
+        ]
+      },
+      {
+        "id": "w135-s2",
+        "originalEn": "In exchange for phosphorus, nitrogen, and water, trees send carbon-rich sugars made by photosynthesis down to the fungi. Scientists have also tracked small amounts of carbon, water, and chemical defense signals moving from shaded or stressed neighbors to nearby trees through these shared fungal pathways, though ecologists still debate how strongly this helps seedlings survive.",
+        "simpleEn": "Trees pay the fungi with sugars from sunlight in return for soil nutrients and water. Researchers have seen small amounts of nutrients and stress signals pass between trees through the fungi, though scientists still study how much that changes forest growth.",
+        "meaningChunks": [
+          {
+            "chunkEn": "send carbon-rich sugars made by photosynthesis down to the fungi",
+            "roleOrMeaningVi": "diễn tả dòng dinh dưỡng từ tán lá xuống rễ để nuôi nấm đổi lấy khoáng chất",
+            "simpleNoteEn": "Shows the carbon trade at the heart of the symbiosis."
+          },
+          {
+            "chunkEn": "still debate how strongly this helps seedlings survive",
+            "roleOrMeaningVi": "giữ thái độ khoa học thận trọng khi nêu rõ giới hạn bằng chứng về mức độ trợ giúp cây con",
+            "simpleNoteEn": "Reflects current ecological consensus and nuance."
+          }
+        ],
+        "viMeaning": "Để đổi lấy phốt pho, nitơ và nước, cây xanh chuyển lượng đường giàu cacbon tạo ra từ quang hợp xuống nuôi nấm. Các nhà khoa học cũng ghi nhận một lượng nhỏ cacbon, nước và tín hiệu phòng vệ hóa học di chuyển giữa các cây lân cận qua đường dẫn nấm chung này, dù giới sinh thái học vẫn đang tranh luận mức độ tác động thực sự của cơ chế đó lên sự sống sót của cây non.",
+        "vocabNotes": [
+          {
+            "termEn": "defense signal",
+            "meaningInContextVi": "tín hiệu cảnh báo hoặc kích hoạt phòng vệ sinh hóa",
+            "simpleEn": "a chemical message that warns nearby tissues or plants of danger",
+            "collocationEn": "transmit chemical defense signals"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Mycorrhizal symbiosis involves over 80 to 90 percent of land plant species trading photosynthesized carbon for fungal phosphorus and nitrogen; inter-tree resource transfer occurs via common mycorrhizal networks, while its ecological magnitude remains actively studied.",
+    "sources": [
+      {
+        "title": "Mycorrhiza and Forest Soil Ecology",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh thái học đất đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w135-q1",
+        "type": "inference",
+        "promptEn": "What do forest trees primarily give to mycorrhizal fungi in return for soil minerals?",
+        "promptVi": "Cây rừng chủ yếu cung cấp thứ gì cho nấm rễ cộng sinh để đổi lấy khoáng chất trong đất?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Oxygen gas pumped downward from tree bark."
+          },
+          {
+            "id": "b",
+            "textEn": "Carbon-rich sugars produced through photosynthesis."
+          },
+          {
+            "id": "c",
+            "textEn": "Fallen leaves carried inside the roots."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Fungi cannot make food from sunlight, so they rely on sugars sent down from the tree's leaves.",
+        "explanationVi": "Nấm không thể tự quang hợp tạo đường từ ánh sáng mặt trời nên cần nguồn đường giàu cacbon do lá cây tổng hợp và truyền xuống."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why might protecting forest soil microbes matter just as much as planting new trees?",
+      "How does careful scientific debate improve popular nature metaphors like the wood wide web?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some reforestation projects plant only one fast-growing tree species on cleared land. Why can single-species plantations struggle compared with diverse natural forests, and how should restoration be planned?",
+      "speakingPart3Questions": [
+        "Why do people often overlook underground ecosystems when talking about forest conservation?",
+        "Should logging companies be required to preserve older soil structures when harvesting timber?"
+      ],
+      "playbookIdeaKeywords": [
+        "soil microbiome",
+        "nutrient cycling",
+        "ecological resilience"
+      ],
+      "playbookSentencePatterns": [
+        "Healthy ecosystems depend not only on visible wildlife above ground, but also on complex networks beneath the soil.",
+        "While preliminary findings are promising, researchers caution against overstating how much resources flow between mature trees."
+      ]
+    }
+  },
+  {
+    "id": "world-136",
+    "kind": "discover_world",
+    "domain": "neuroscience",
+    "title": "Why Your Body Cools Down Before You Fall Asleep",
+    "questionHookEn": "Why does a slightly cool bedroom help you fall asleep faster than a warm, stuffy room?",
+    "questionHookVi": "Vì sao một phòng ngủ hơi mát mẻ lại giúp bạn dễ chìm vào giấc ngủ hơn một căn phòng nóng bức, ngột ngạt?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-136",
+    "sections": [
+      {
+        "id": "w136-s1",
+        "originalEn": "Your core body temperature does not stay fixed at 37 degrees Celsius all day; instead, it follows a 24-hour rhythm controlled by a tiny brain clock called the suprachiasmatic nucleus. Each evening, this master clock signals blood vessels near the skin of your hands, feet, and face to widen so heat can escape into the air.",
+        "simpleEn": "Your inner body temperature rises and falls each day on a 24-hour clock inside the brain. In the evening, your brain widens blood vessels in your hands and feet to let heat leave your body.",
+        "meaningChunks": [
+          {
+            "chunkEn": "follows a 24-hour rhythm controlled by a tiny brain clock",
+            "roleOrMeaningVi": "chỉ sự dao động nhiệt độ theo chu kỳ ngày đêm do đồng hồ sinh học trung tâm trong não điều phối",
+            "simpleNoteEn": "Links body temperature to the circadian pacemaker."
+          },
+          {
+            "chunkEn": "widen so heat can escape into the air",
+            "roleOrMeaningVi": "diễn tả cơ chế giãn mạch ngoại vi ở tay chân nhằm tản nhiệt ra môi trường để làm mát lõi cơ thể",
+            "simpleNoteEn": "Explains distal vasodilation before sleep."
+          }
+        ],
+        "viMeaning": "Nhiệt độ lõi cơ thể bạn không đứng yên ở mức 37 độ C suốt cả ngày; thay vào đó, nó tuân theo nhịp sinh học 24 giờ do một chiếc đồng hồ nhỏ xíu trong não gọi là nhân trên chéo điều khiển. Mỗi buổi tối, đồng hồ chủ này phát tín hiệu làm giãn các mạch máu gần bề mặt da ở tay, chân và mặt để nhiệt lượng thoát ra ngoài không khí.",
+        "vocabNotes": [
+          {
+            "termEn": "core body temperature",
+            "meaningInContextVi": "nhiệt độ bên trong phần lõi cơ thể",
+            "simpleEn": "the internal temperature of your chest, head, and organs",
+            "collocationEn": "lower core body temperature"
+          },
+          {
+            "termEn": "suprachiasmatic nucleus",
+            "meaningInContextVi": "nhân trên chéo, vùng não đóng vai trò đồng hồ sinh học trung tâm",
+            "simpleEn": "a small group of brain cells that sets daily body rhythms",
+            "collocationEn": "regulated by the suprachiasmatic nucleus"
+          }
+        ]
+      },
+      {
+        "id": "w136-s2",
+        "originalEn": "As core temperature drops by roughly one degree Celsius, sleep-promoting circuits in the hypothalamus become more active while alertness signals fade. If a room is too hot, your body cannot shed that extra heat easily, which delays deep sleep and increases nighttime awakenings.",
+        "simpleEn": "When your inside temperature drops by about one degree, brain areas that trigger sleep switch on more easily. A hot room traps body heat and makes it harder to stay asleep.",
+        "meaningChunks": [
+          {
+            "chunkEn": "sleep-promoting circuits in the hypothalamus become more active",
+            "roleOrMeaningVi": "nêu mối liên hệ trực tiếp giữa việc hạ thân nhiệt lõi và sự kích hoạt vùng não thúc đẩy giấc ngủ",
+            "simpleNoteEn": "Connects cooling to hypothalamic sleep switches."
+          },
+          {
+            "chunkEn": "cannot shed that extra heat easily",
+            "roleOrMeaningVi": "chỉ trở ngại sinh lý khi phòng quá nóng khiến cơ thể không tỏa bớt nhiệt dư ra được",
+            "simpleNoteEn": "Explains why warm bedrooms fragment sleep."
+          }
+        ],
+        "viMeaning": "Khi nhiệt độ lõi giảm khoảng một độ C, các mạch thần kinh thúc đẩy giấc ngủ ở vùng dưới đồi trở nên tích cực hơn trong khi các tín hiệu tỉnh táo dịu xuống. Nếu căn phòng quá nóng, cơ thể không thể tản lượng nhiệt dư đó một cách dễ dàng, làm chậm quá trình vào giấc ngủ sâu và tăng số lần thức giấc nửa đêm.",
+        "vocabNotes": [
+          {
+            "termEn": "shed heat",
+            "meaningInContextVi": "tỏa nhiệt, giải phóng nhiệt ra môi trường",
+            "simpleEn": "to release extra warmth from the body",
+            "collocationEn": "shed excess heat"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Sleep physiology studies establish that core body temperature drops by approximately 1 degree Celsius across the evening and night, aided by peripheral vasodilation directed by the suprachiasmatic nucleus.",
+    "sources": [
+      {
+        "title": "Circadian Rhythms",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý thần kinh học giấc ngủ đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w136-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do hands and feet often feel warmer right before you fall asleep?",
+        "promptVi": "Vì sao bàn tay và bàn chân thường có cảm giác ấm hơn ngay trước khi bạn ngủ thiếp đi?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Muscles in the fingers pump extra oxygen into the bones."
+          },
+          {
+            "id": "b",
+            "textEn": "Blood vessels in the skin widen to release internal heat from the body's core."
+          },
+          {
+            "id": "c",
+            "textEn": "The brain raises core body temperature above 39 degrees Celsius."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Warm blood moves to the hands and feet so heat can escape into the air, cooling the body's core for sleep.",
+        "explanationVi": "Máu ấm được đưa ra tay và chân nhờ giãn mạch để nhiệt lượng thoát ra ngoài không khí, giúp phần lõi cơ thể hạ nhiệt để vào giấc ngủ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why might taking a warm shower an hour before bed actually help cool your core down afterward?",
+      "How does urban heat or lack of cooling affect sleep quality in crowded cities?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Rising nighttime temperatures in large cities are making quality sleep harder to achieve for many residents. What effects does poor sleep have on society, and how can urban housing adapt?",
+      "speakingPart3Questions": [
+        "How can bedroom design and daily habits improve sleep without relying on medication?",
+        "Why do people often underestimate the impact of temperature on concentration and rest?"
+      ],
+      "playbookIdeaKeywords": [
+        "circadian rhythm",
+        "thermoregulation",
+        "sleep hygiene"
+      ],
+      "playbookSentencePatterns": [
+        "Because internal cooling acts as a natural cue for rest, overly warm environments can disrupt sleep architecture.",
+        "Simple adjustments to room temperature and evening routines often yield measurable health benefits."
+      ]
+    }
+  },
+  {
+    "id": "world-137",
+    "kind": "discover_world",
+    "domain": "animals",
+    "title": "How Microscopic Water Bears Survive Extreme Dryness",
+    "questionHookEn": "How can a tiny eight-legged creature lose almost all the water in its body and wake up years later?",
+    "questionHookVi": "Làm thế nào một sinh vật tám chân tí hon có thể mất gần hết nước trong cơ thể mà vẫn sống lại nhiều năm sau đó?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-137",
+    "sections": [
+      {
+        "id": "w137-s1",
+        "originalEn": "Tardigrades, often nicknamed water bears, are microscopic animals under one millimeter long that live on damp moss and lichen. When their watery film dries up, they pull in their eight legs, curl into a dry barrel-shaped form called a tun, and pause almost every sign of metabolism.",
+        "simpleEn": "Tardigrades are tiny animals smaller than a grain of sand that live in wet moss. When their home dries out, they tuck in their legs into a dry ball and nearly stop their body activity.",
+        "meaningChunks": [
+          {
+            "chunkEn": "curl into a dry barrel-shaped form called a tun",
+            "roleOrMeaningVi": "mô tả hình dạng co tròn đặc trưng khi gấu nước chuyển sang trạng thái ngủ khô để chống mất nước",
+            "simpleNoteEn": "Defines the tardigrade tun state."
+          },
+          {
+            "chunkEn": "pause almost every sign of metabolism",
+            "roleOrMeaningVi": "nêu trạng thái gần như đình chỉ mọi hoạt động trao đổi chất để tiết kiệm năng lượng tối đa",
+            "simpleNoteEn": "Explains anhydrobiosis / cryptobiosis."
+          }
+        ],
+        "viMeaning": "Gấu nước, thường gọi là tardigrade, là loài động vật hiển vi dài chưa tới một milimét sống trên rêu và địa y ẩm ướt. Khi lớp nước mỏng xung quanh khô cạn, chúng thu tám chiếc chân lại, cuộn thành một khối khô hình thùng gọi là trạng thái tun và tạm dừng gần như toàn bộ dấu hiệu trao đổi chất.",
+        "vocabNotes": [
+          {
+            "termEn": "metabolism",
+            "meaningInContextVi": "quá trình trao đổi chất duy trì sự sống trong tế bào",
+            "simpleEn": "the chemical processes inside living cells that keep an organism alive",
+            "collocationEn": "slow down metabolism"
+          },
+          {
+            "termEn": "damp moss",
+            "meaningInContextVi": "lớp rêu ẩm ướt",
+            "simpleEn": "soft wet green plant growth on rocks or bark",
+            "collocationEn": "thrive in damp moss"
+          }
+        ]
+      },
+      {
+        "id": "w137-s2",
+        "originalEn": "Normally, drying destroys cell membranes and crushes delicate proteins, yet tardigrades flood their cells with special disordered proteins that solidify into a protective glass-like matrix. Once water returns, this biological glass dissolves rapidly, allowing the tardigrade to uncurl and crawl away within minutes or hours.",
+        "simpleEn": "Drying usually breaks normal cells apart, but tardigrades fill their cells with special proteins that act like clear glass to hold everything in place. When water comes back, the glass melts and the animal wakes up.",
+        "meaningChunks": [
+          {
+            "chunkEn": "solidify into a protective glass-like matrix",
+            "roleOrMeaningVi": "giải thích cơ chế các phân tử đặc biệt hóa cứng như thủy tinh sinh học để giữ nguyên cấu trúc tế bào",
+            "simpleNoteEn": "Describes vitrification inside drying cells."
+          },
+          {
+            "chunkEn": "uncurl and crawl away within minutes or hours",
+            "roleOrMeaningVi": "diễn tả khả năng hồi sinh nhanh chóng ngay khi môi trường có nước trở lại",
+            "simpleNoteEn": "Shows rapid rehydration recovery."
+          }
+        ],
+        "viMeaning": "Thông thường, sự mất nước sẽ phá hủy màng tế bào và làm sụp đổ các protein mỏng manh, nhưng gấu nước lại bơm đầy tế bào bằng những protein biến hình đặc biệt có khả năng đông đặc thành mạng lưới bảo vệ giống thủy tinh. Khi có nước trở lại, lớp thủy tinh sinh học này tan nhanh chóng, giúp gấu nước duỗi người và bò đi chỉ trong vài phút đến vài giờ.",
+        "vocabNotes": [
+          {
+            "termEn": "cell membrane",
+            "meaningInContextVi": "màng tế bào bảo vệ và kiểm soát vật chất ra vào",
+            "simpleEn": "the thin outer layer surrounding a living cell",
+            "collocationEn": "protect cell membranes"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Molecular biology research shows that tardigrade-specific intrinsically disordered proteins (TDPs) undergo vitrification during desiccation, stabilizing cellular structures until rehydration.",
+    "sources": [
+      {
+        "title": "Tardigrades: Water Bears and Cryptobiosis",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh học tế bào đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w137-q1",
+        "type": "cause_effect",
+        "promptEn": "What protects a tardigrade's cells from collapsing when it dries out?",
+        "promptVi": "Yếu tố nào bảo vệ tế bào của gấu nước không bị sụp đổ khi cơ thể khô kiệt?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "A thick shell of limestone grown around each leg."
+          },
+          {
+            "id": "b",
+            "textEn": "Special proteins that harden into a protective glass-like structure inside cells."
+          },
+          {
+            "id": "c",
+            "textEn": "Pockets of boiling water stored in its stomach."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Special proteins turn into a biological glass that holds cell parts safely in place until water returns.",
+        "explanationVi": "Các protein đặc biệt tạo thành mạng lưới giống thủy tinh sinh học giúp giữ cố định các thành phần tế bào cho đến khi có nước trở lại."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How could learning from tardigrade proteins help scientists preserve vaccines without freezers?",
+      "Why do some people confuse extreme survival with being completely indestructible?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Basic scientific research on tiny organisms with no obvious immediate profit often struggles to receive funding compared with commercial technology. Should governments invest heavily in curiosity-driven biology?",
+      "speakingPart3Questions": [
+        "Can studying extreme animals help doctors solve practical medical storage problems?",
+        "Why do unusual microscopic creatures capture public imagination more than common plants?"
+      ],
+      "playbookIdeaKeywords": [
+        "cellular preservation",
+        "basic research",
+        "biomedical application"
+      ],
+      "playbookSentencePatterns": [
+        "Discoveries made in microscopic organisms often unlock unexpected breakthroughs in medicine and food storage.",
+        "By copying natural preservation tricks, researchers may reduce reliance on costly cold-chain transport."
+      ]
+    }
+  },
+  {
+    "id": "world-138",
+    "kind": "discover_world",
+    "domain": "neuroscience",
+    "title": "How Learning New Skills Physically Reshapes Your Brain",
+    "questionHookEn": "Does practicing a musical instrument or a difficult map actually change the physical wiring of your adult brain?",
+    "questionHookVi": "Việc luyện chơi nhạc cụ hoặc ghi nhớ bản đồ phức tạp có thực sự làm thay đổi cấu trúc kết nối vật lý trong não người trưởng thành không?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-138",
+    "sections": [
+      {
+        "id": "w138-s1",
+        "originalEn": "For much of the twentieth century, many scientists assumed the adult brain was largely fixed after childhood. Modern brain imaging has overturned that view by revealing neuroplasticity, the lifelong ability of neurons to strengthen active connections, trim unused links, and reorganize how tasks are shared.",
+        "simpleEn": "Scientists once thought adult brains stopped changing, but scans show the brain keeps rewiring itself throughout life. Repeated practice makes active nerve pathways stronger while unused ones fade.",
+        "meaningChunks": [
+          {
+            "chunkEn": "strengthen active connections, trim unused links",
+            "roleOrMeaningVi": "diễn tả hai chiều tái cấu trúc song song là củng cố khớp thần kinh hay dùng và cắt tỉa liên kết ít dùng",
+            "simpleNoteEn": "Describes synaptic potentiation and pruning."
+          },
+          {
+            "chunkEn": "reorganize how tasks are shared",
+            "roleOrMeaningVi": "chỉ khả năng não phân bổ lại vùng đảm nhiệm chức năng khi học kỹ năng mới hoặc phục hồi",
+            "simpleNoteEn": "Shows functional cortical reorganization."
+          }
+        ],
+        "viMeaning": "Trong phần lớn thế kỷ hai mươi, nhiều nhà khoa học từng cho rằng não người trưởng thành gần như cố định sau tuổi thơ. Công nghệ chẩn đoán hình ảnh não hiện đại đã lật ngược quan điểm đó khi chứng minh tính dẻo thần kinh, tức khả năng suốt đời của các tế bào thần kinh trong việc củng cố kết nối hay hoạt động, cắt tỉa liên kết không dùng và tái phân bổ nhiệm vụ xử lý.",
+        "vocabNotes": [
+          {
+            "termEn": "neuroplasticity",
+            "meaningInContextVi": "tính dẻo thần kinh, khả năng tự tái cấu trúc của não bộ",
+            "simpleEn": "the brain's ability to change and reorganize its connections with experience",
+            "collocationEn": "experience-dependent neuroplasticity"
+          },
+          {
+            "termEn": "trim unused links",
+            "meaningInContextVi": "cắt tỉa các liên kết thần kinh ít sử dụng",
+            "simpleEn": "to remove weak connections between brain cells to keep networks efficient",
+            "collocationEn": "trim unused synaptic links"
+          }
+        ]
+      },
+      {
+        "id": "w138-s2",
+        "originalEn": "When you practice a challenging skill repeatedly, supporting cells wrap active nerve fibers in thicker layers of fatty insulation called myelin, allowing electrical signals to travel faster and with tighter timing. Classic studies on trainee London taxi drivers also showed growth in the posterior hippocampus as they memorized thousands of streets.",
+        "simpleEn": "When you practice hard, helper cells wrap active nerve pathways in thicker myelin, which speeds up signals. Brain scans of London taxi trainees also showed growth in their memory center as they learned city maps.",
+        "meaningChunks": [
+          {
+            "chunkEn": "wrap active nerve fibers in thicker layers of fatty insulation",
+            "roleOrMeaningVi": "nêu quá trình tăng cường bao myelin giúp tín hiệu điện truyền dọc sợi trục nhanh và chuẩn nhịp hơn",
+            "simpleNoteEn": "Explains activity-dependent myelination."
+          },
+          {
+            "chunkEn": "growth in the posterior hippocampus as they memorized thousands of streets",
+            "roleOrMeaningVi": "đưa bằng chứng kinh điển về sự thay đổi thể tích vùng hải mã sau quá trình rèn trí nhớ không gian cường độ cao",
+            "simpleNoteEn": "Cites landmark spatial memory research."
+          }
+        ],
+        "viMeaning": "Khi bạn lặp đi lặp lại việc rèn luyện một kỹ năng khó, các tế bào hỗ trợ sẽ bọc quanh sợi thần kinh đang hoạt động những lớp vỏ cách điện giàu chất béo dày hơn gọi là myelin, giúp tín hiệu điện truyền đi nhanh và chính xác hơn về thời gian. Các nghiên cứu kinh điển trên học viên lái taxi ở Luân Đôn cũng cho thấy vùng hải mã sau phát triển lớn hơn khi họ ghi nhớ hàng nghìn tuyến phố.",
+        "vocabNotes": [
+          {
+            "termEn": "fatty insulation",
+            "meaningInContextVi": "lớp vỏ cách điện giàu chất béo bao quanh sợi thần kinh",
+            "simpleEn": "a protective coating around nerve fibers that speeds up electrical messages",
+            "collocationEn": "layers of fatty insulation"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Neuroscience studies confirm experience-dependent synaptic remodeling, activity-dependent myelination, and structural enlargement of the posterior hippocampus in licensed London taxi drivers (Maguire et al.).",
+    "sources": [
+      {
+        "title": "Brain Plasticity and Learning",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý thần kinh học nhận thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w138-q1",
+        "type": "inference",
+        "promptEn": "How does thicker myelin affect nerve pathways used during repeated skill practice?",
+        "promptVi": "Lớp myelin dày hơn tác động thế nào đến các đường dẫn truyền thần kinh khi luyện tập lặp lại?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It stops electrical signals from reaching nearby muscles."
+          },
+          {
+            "id": "b",
+            "textEn": "It helps signals travel faster and with more accurate timing."
+          },
+          {
+            "id": "c",
+            "textEn": "It deletes earlier memories to make physical space."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Myelin acts like insulation on a wire, speeding up electrical signals along busy nerve pathways.",
+        "explanationVi": "Myelin hoạt động giống lớp vỏ bọc cách điện trên dây dẫn, giúp tín hiệu điện chạy dọc các đường dẫn thần kinh quen thuộc nhanh và chuẩn nhịp hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why does focused, challenging practice change the brain more than repeating easy tasks?",
+      "If GPS apps replace map memorization, what skills might modern brains strengthen instead?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many adults believe that learning difficult skills such as a new language or musical instrument is only realistic in childhood. To what extent do you agree or disagree?",
+      "speakingPart3Questions": [
+        "Why do older learners often hesitate to start complex hobbies?",
+        "How can workplaces encourage lifelong learning rather than relying only on early degrees?"
+      ],
+      "playbookIdeaKeywords": [
+        "lifelong neuroplasticity",
+        "deliberate practice",
+        "cognitive reserve"
+      ],
+      "playbookSentencePatterns": [
+        "Evidence of adult neuroplasticity challenges the myth that cognitive growth ends after formal schooling.",
+        "Consistent, effortful practice gradually turns unfamiliar actions into fast, reliable neural pathways."
+      ]
+    }
+  },
+  {
+    "id": "world-139",
+    "kind": "discover_world",
+    "domain": "human_body",
+    "title": "Why Your Stomach Feels Butterflies When You Are Nervous",
+    "questionHookEn": "Why does feeling anxious before a speech immediately show up as a flutter in your stomach?",
+    "questionHookVi": "Vì sao cảm giác hồi hộp trước khi phát biểu lại lập tức biểu hiện thành cảm giác cồn cào trong bụng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-139",
+    "sections": [
+      {
+        "id": "w139-s1",
+        "originalEn": "Your digestive tract is lined with hundreds of millions of neurons forming the enteric nervous system, often called the second brain because it coordinates muscle contractions and enzyme release. A major two-way nerve highway called the vagus nerve keeps your gut and brain in constant conversation every second.",
+        "simpleEn": "Your stomach and intestines hold millions of nerve cells that help run digestion. A main nerve called the vagus nerve sends fast messages back and forth between your brain and your gut.",
+        "meaningChunks": [
+          {
+            "chunkEn": "coordinates muscle contractions and enzyme release",
+            "roleOrMeaningVi": "nêu vai trò tự chủ của mạng thần kinh ruột trong việc điều phối nhu động co bóp và tiết men tiêu hóa",
+            "simpleNoteEn": "Explains what the enteric nervous system does locally."
+          },
+          {
+            "chunkEn": "keeps your gut and brain in constant conversation",
+            "roleOrMeaningVi": "diễn tả sự trao đổi tín hiệu hai chiều liên tục qua dây thần kinh phế vị",
+            "simpleNoteEn": "Highlights bidirectional gut-brain communication."
+          }
+        ],
+        "viMeaning": "Đường tiêu hóa của bạn được lót bởi hàng trăm triệu tế bào thần kinh tạo thành hệ thần kinh ruột, thường được gọi là bộ não thứ hai vì nó điều phối các cơn co bóp cơ trơn và việc tiết enzym. Một tuyến truyền dẫn hai chiều lớn gọi là dây thần kinh phế vị giữ cho ruột và não luôn trao đổi thông tin liên tục từng giây.",
+        "vocabNotes": [
+          {
+            "termEn": "enteric nervous system",
+            "meaningInContextVi": "hệ thần kinh ruột điều khiển hoạt động tiêu hóa",
+            "simpleEn": "the huge network of nerve cells embedded in the walls of the gut",
+            "collocationEn": "governed by the enteric nervous system"
+          },
+          {
+            "termEn": "two-way nerve highway",
+            "meaningInContextVi": "đường dẫn truyền tín hiệu thần kinh hai chiều",
+            "simpleEn": "a nerve pathway carrying messages in both directions",
+            "collocationEn": "act as a two-way nerve highway"
+          }
+        ]
+      },
+      {
+        "id": "w139-s2",
+        "originalEn": "When you face stress before an exam or stage talk, your brain switches on the fight-or-flight response, redirecting blood away from digestion toward your heart and leg muscles. Slowed stomach movement and heightened sensitivity in gut nerves create that unmistakable fluttering feeling.",
+        "simpleEn": "When you feel stressed, your brain sends more blood to your muscles and slows down digestion. That sudden shift makes the sensitive nerves in your stomach feel fluttery.",
+        "meaningChunks": [
+          {
+            "chunkEn": "redirecting blood away from digestion toward your heart and leg muscles",
+            "roleOrMeaningVi": "chỉ sự ưu tiên phân bổ lại dòng máu sang tim và cơ bắp khi cơ thể bước vào trạng thái đối phó căng thẳng",
+            "simpleNoteEn": "Describes sympathetic blood-flow redistribution."
+          },
+          {
+            "chunkEn": "Slowed stomach movement and heightened sensitivity",
+            "roleOrMeaningVi": "giải thích nguyên nhân trực tiếp tạo ra cảm giác bồn chồn hay thắt nhẹ ở dạ dày",
+            "simpleNoteEn": "Links physiological shifts to the butterfly sensation."
+          }
+        ],
+        "viMeaning": "Khi bạn đối mặt với căng thẳng trước kỳ thi hoặc buổi thuyết trình, não kích hoạt phản ứng chiến đấu hay bỏ chạy, chuyển hướng dòng máu rời khỏi hệ tiêu hóa để dồn tới tim và cơ chân. Hoạt động dạ dày chậm lại cùng mức độ nhạy cảm tăng cao ở các dây thần kinh ruột tạo nên cảm giác nôn nao rất đặc trưng đó.",
+        "vocabNotes": [
+          {
+            "termEn": "fight-or-flight response",
+            "meaningInContextVi": "phản ứng khẩn cấp của cơ thể trước áp lực hoặc nguy hiểm",
+            "simpleEn": "the body's automatic reaction preparing you to face danger or run",
+            "collocationEn": "trigger the fight-or-flight response"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Neurogastroenterology consensus confirms that the enteric nervous system contains over 100 million neurons, communicates bidirectionally via the vagus nerve, and responds to sympathetic stress hormones by altering motility and splanchnic blood flow.",
+    "sources": [
+      {
+        "title": "The Brain-Gut Connection",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý thần kinh tiêu hóa đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w139-q1",
+        "type": "cause_effect",
+        "promptEn": "What happens to blood flow in the digestive system during sudden nervousness?",
+        "promptVi": "Dòng máu ở hệ tiêu hóa thay đổi ra sao khi bạn đột ngột lo lắng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Blood is redirected away from digestion toward the heart and skeletal muscles."
+          },
+          {
+            "id": "b",
+            "textEn": "Extra blood rushes into the stomach to speed up food breakdown."
+          },
+          {
+            "id": "c",
+            "textEn": "Blood stops carrying signals along the vagus nerve."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "During stress, the body saves energy for action by shifting blood from the gut to the heart and muscles.",
+        "explanationVi": "Khi căng thẳng, cơ thể ưu tiên hành động bằng cách điều chuyển máu từ đường ruột sang tim và các nhóm cơ vận động."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do chronic stress and poor sleep often show up as digestive discomfort?",
+      "How does understanding the gut-brain connection help students manage exam nerves?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Workplace and academic stress often leads to physical health complaints rather than just temporary worry. Why does mental pressure affect physical well-being, and how can institutions reduce chronic stress?",
+      "speakingPart3Questions": [
+        "Why do people sometimes ignore physical signals of stress until they become severe?",
+        "Do calm breathing exercises really change how the body feels before a presentation?"
+      ],
+      "playbookIdeaKeywords": [
+        "gut-brain axis",
+        "psychosomatic response",
+        "stress management"
+      ],
+      "playbookSentencePatterns": [
+        "Because emotional states directly alter blood flow and nerve signaling, mental strain frequently manifests as physical discomfort.",
+        "Addressing workplace pressure is therefore a public health priority rather than a purely personal issue."
+      ]
+    }
+  },
+  {
+    "id": "world-140",
+    "kind": "discover_world",
+    "domain": "biology",
+    "title": "How Deep-Sea Creatures Make Cold Light Without Heat",
+    "questionHookEn": "How do deep-ocean jellyfish and anglerfish glow brightly without burning themselves?",
+    "questionHookVi": "Làm thế nào sứa biển sâu và cá cần câu có thể phát sáng rực rỡ mà không tự làm bỏng chính mình?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-140",
+    "sections": [
+      {
+        "id": "w140-s1",
+        "originalEn": "Unlike an old light bulb that wastes most of its electricity as heat, bioluminescent marine animals create light through an efficient chemical reaction inside specialized cells. A light-emitting molecule called luciferin reacts with oxygen under the control of an enzyme called luciferase, releasing almost pure photons with negligible warmth.",
+        "simpleEn": "Deep-sea animals make cold light using a chemical reaction rather than heat. A molecule named luciferin mixes with oxygen and an enzyme to give off bright light while staying cool.",
+        "meaningChunks": [
+          {
+            "chunkEn": "releasing almost pure photons with negligible warmth",
+            "roleOrMeaningVi": "nhấn mạnh hiệu suất chuyển hóa năng lượng cực cao tạo ra ánh sáng hầu như không sinh nhiệt",
+            "simpleNoteEn": "Explains why bioluminescence is called cold light."
+          },
+          {
+            "chunkEn": "under the control of an enzyme called luciferase",
+            "roleOrMeaningVi": "chỉ vai trò xúc tác của enzym giúp phản ứng phát sáng diễn ra nhanh và có kiểm soát",
+            "simpleNoteEn": "Identifies the enzyme catalyst."
+          }
+        ],
+        "viMeaning": "Khác với bóng đèn sợi đốt cũ làm hao phí phần lớn điện năng thành nhiệt, các loài động vật biển phát quang sinh học tạo ra ánh sáng nhờ một phản ứng hóa học hiệu suất cao bên trong các tế bào chuyên biệt. Một phân tử phát sáng gọi là luciferin phản ứng với ôxy dưới sự xúc tác của enzym luciferase, giải phóng gần như thuần túy các hạt ánh sáng với lượng nhiệt tỏa ra không đáng kể.",
+        "vocabNotes": [
+          {
+            "termEn": "bioluminescent",
+            "meaningInContextVi": "có khả năng tự phát sáng sinh học",
+            "simpleEn": "able to produce light through natural chemical reactions in a living body",
+            "collocationEn": "bioluminescent marine organisms"
+          },
+          {
+            "termEn": "negligible warmth",
+            "meaningInContextVi": "lượng nhiệt tỏa ra nhỏ đến mức không đáng kể",
+            "simpleEn": "so little heat that you barely notice it",
+            "collocationEn": "produce light with negligible warmth"
+          }
+        ]
+      },
+      {
+        "id": "w140-s2",
+        "originalEn": "In the twilight and midnight zones of the ocean, where sunlight disappears completely, glowing signals serve many survival roles. Some squid flash blue light to confuse predators, lanternfish match dim overhead light to hide their shadows, and deep-sea anglerfish host glowing bacteria inside a lure to attract prey.",
+        "simpleEn": "In the dark deep ocean, glowing light helps animals survive in different ways. Some flash to scare hunters, others hide their outlines, and anglerfish use glowing bacteria like fishing bait.",
+        "meaningChunks": [
+          {
+            "chunkEn": "match dim overhead light to hide their shadows",
+            "roleOrMeaningVi": "mô tả kỹ thuật ngụy trang phản chiếu ánh sáng mờ phía trên để xóa bóng thân mình trước kẻ săn mồi bên dưới",
+            "simpleNoteEn": "Explains counter-illumination camouflage."
+          },
+          {
+            "chunkEn": "host glowing bacteria inside a lure",
+            "roleOrMeaningVi": "nêu trường hợp cá cần câu nuôi vi khuẩn phát sáng cộng sinh ngay trên cần mồi",
+            "simpleNoteEn": "Shows symbiotic bioluminescence in anglerfish."
+          }
+        ],
+        "viMeaning": "Ở tầng chạng vạng và tầng tối thẳm của đại dương nơi ánh nắng biến mất hoàn toàn, tín hiệu phát sáng đảm nhiệm nhiều vai trò sinh tồn khác nhau. Một số loài mực nháy ánh sáng xanh để làm kẻ săn mồi rối loạn, cá đèn lồng tự phát sáng khớp với ánh sáng mờ phía trên để xóa bóng cơ thể, còn cá cần câu biển sâu lại nuôi vi khuẩn phát sáng trong chiếc cần mồi để dụ con mồi.",
+        "vocabNotes": [
+          {
+            "termEn": "lure",
+            "meaningInContextVi": "mồi nhử để thu hút con mồi lại gần",
+            "simpleEn": "something bright or tasty-looking used to attract prey",
+            "collocationEn": "dangle a glowing lure"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Marine biochemistry confirms that bioluminescence relies on luciferin oxidation catalyzed by luciferase (or photoproteins), emitting mostly blue-green wavelengths that travel farthest in seawater with minimal thermal loss.",
+    "sources": [
+      {
+        "title": "What Is Bioluminescence?",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh hóa biển đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w140-q1",
+        "type": "inference",
+        "promptEn": "Why does deep-sea bioluminescence not overheat an animal's delicate tissues?",
+        "promptVi": "Vì sao hiện tượng phát quang sinh học ở biển sâu không làm nóng quá mức các mô mỏng manh của động vật?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Its chemical reaction converts nearly all released energy directly into light rather than heat."
+          },
+          {
+            "id": "b",
+            "textEn": "Fish pump freezing ice crystals through their fins every second."
+          },
+          {
+            "id": "c",
+            "textEn": "The light only shines outside the ocean above the waves."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The luciferin-luciferase reaction releases energy as light photons with almost no wasted heat.",
+        "explanationVi": "Phản ứng giữa luciferin và luciferase giải phóng năng lượng dưới dạng photon ánh sáng nên hầu như không tạo ra nhiệt thừa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do most glowing deep-sea animals produce blue or green light instead of red light?",
+      "How have bioluminescent proteins from jellyfish transformed modern medical imaging?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Deep-sea exploration costs huge sums of public money while many problems remain on land. Do the scientific and medical benefits of exploring the deep ocean justify the expense?",
+      "speakingPart3Questions": [
+        "What practical uses can humans learn from natural chemical efficiency in deep-sea life?",
+        "Why is protecting the deep ocean important even though few humans ever visit it?"
+      ],
+      "playbookIdeaKeywords": [
+        "energy efficiency",
+        "biochemical adaptation",
+        "deep-ocean conservation"
+      ],
+      "playbookSentencePatterns": [
+        "Natural biochemical reactions achieve remarkably high efficiency with minimal energy waste.",
+        "Exploring remote ecosystems often provides biological tools that later transform medical diagnostics."
+      ]
+    }
+  },
+  {
+    "id": "world-141",
+    "kind": "discover_world",
+    "domain": "animals",
+    "title": "How Octopuses Change Color and Texture in Seconds",
+    "questionHookEn": "How can an octopus blend perfectly into rough coral or smooth sand in less than a second?",
+    "questionHookVi": "Làm thế nào một con bạch tuộc có thể hòa mình hoàn hảo vào rạn san hô sần sùi hoặc nền cát mịn chỉ trong chưa đầy một giây?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-141",
+    "sections": [
+      {
+        "id": "w141-s1",
+        "originalEn": "An octopus has no protective shell, so fast camouflage is its main shield against predators. Scattered across its skin are thousands of tiny elastic pigment sacs called chromatophores, each ringed by tiny muscle fibers that pull the sac wide open or let it shrink to a pinpoint within milliseconds.",
+        "simpleEn": "Without a hard shell, an octopus hides by changing its skin fast. Tiny color sacs in its skin are pulled open or closed by tiny muscles in a fraction of a second.",
+        "meaningChunks": [
+          {
+            "chunkEn": "ringed by tiny muscle fibers that pull the sac wide open",
+            "roleOrMeaningVi": "mô tả cơ chế cơ học trực tiếp khi vòng cơ nhỏ kéo giãn túi sắc tố ra rộng thay vì chờ hormone chậm chạp",
+            "simpleNoteEn": "Explains why cephalopod color shifts are near-instant."
+          },
+          {
+            "chunkEn": "shrink to a pinpoint within milliseconds",
+            "roleOrMeaningVi": "nêu tốc độ co nhỏ túi màu chỉ tính bằng phần nghìn giây để tắt nhanh một gam màu",
+            "simpleNoteEn": "Shows rapid pigment retraction."
+          }
+        ],
+        "viMeaning": "Bạch tuộc không có lớp vỏ cứng bảo vệ nên khả năng ngụy trang siêu nhanh chính là lá chắn chủ lực trước kẻ săn mồi. Rải rác khắp lớp da của nó là hàng nghìn túi sắc tố đàn hồi siêu nhỏ gọi là tế bào sắc tố, mỗi túi đều có vòng sợi cơ nhỏ bao quanh để kéo giãn rộng túi màu hoặc thu nhỏ lại thành một chấm li ti chỉ trong vài phần nghìn giây.",
+        "vocabNotes": [
+          {
+            "termEn": "pigment sac",
+            "meaningInContextVi": "túi chứa chất màu nằm trong da",
+            "simpleEn": "a tiny flexible pouch filled with color",
+            "collocationEn": "elastic pigment sacs"
+          },
+          {
+            "termEn": "pinpoint",
+            "meaningInContextVi": "điểm nhỏ li ti như đầu kim",
+            "simpleEn": "an extremely tiny dot or spot",
+            "collocationEn": "shrink to a pinpoint"
+          }
+        ]
+      },
+      {
+        "id": "w141-s2",
+        "originalEn": "Deeper skin layers hold reflective cells called iridophores and leucophores that bounce blue, green, or background white light back out. At the same time, muscular bumps called papillae push the smooth skin up into spikes or ridges, matching both the color and 3D shape of rocks or seaweed.",
+        "simpleEn": "Deeper layers of skin reflect surrounding colors and white light. Other tiny skin muscles can also raise bumps so the octopus feels and looks bumpy like rock or smooth like sand.",
+        "meaningChunks": [
+          {
+            "chunkEn": "bounce blue, green, or background white light back out",
+            "roleOrMeaningVi": "chỉ vai trò phản chiếu ánh sáng môi trường của lớp tế bào ánh kim và tế bào phản xạ trắng bên dưới",
+            "simpleNoteEn": "Explains structural color layers."
+          },
+          {
+            "chunkEn": "matching both the color and 3D shape of rocks or seaweed",
+            "roleOrMeaningVi": "nhấn mạnh sự kết hợp đồng thời giữa đổi màu bề mặt và biến đổi độ nhám ba chiều của da",
+            "simpleNoteEn": "Combines color and texture camouflage."
+          }
+        ],
+        "viMeaning": "Các lớp da sâu hơn chứa những tế bào phản quang gọi là tế bào ánh kim và tế bào phản xạ trắng giúp dội ngược ánh sáng xanh lam, xanh lục hoặc ánh sáng trắng nền xung quanh ra ngoài. Đồng thời, các nốt cơ nhỏ gọi là nhú da có thể đẩy bề mặt da trơn láng nhô lên thành gai hoặc gờ nổi, khớp cả màu sắc lẫn hình khối ba chiều của đá hay rong biển.",
+        "vocabNotes": [
+          {
+            "termEn": "papillae",
+            "meaningInContextVi": "các nốt nhú cơ trên da có thể dựng lên để tạo độ sần",
+            "simpleEn": "small skin structures that can rise into bumps or spikes for texture",
+            "collocationEn": "extend muscular papillae"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Cephalopod biology shows that neural control over radial muscles around chromatophores, combined with iridophores, leucophores, and dermal papillae, enables millisecond-scale dynamic camouflage.",
+    "sources": [
+      {
+        "title": "Cephalopod Camouflage and Chromatophores",
+        "publisher": "Royal Society",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh học động vật chân đầu đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w141-q1",
+        "type": "cause_effect",
+        "promptEn": "Why can an octopus change skin colors much faster than animals that rely on slow hormones?",
+        "promptVi": "Vì sao bạch tuộc có thể đổi màu da nhanh hơn nhiều so với các loài phụ thuộc vào hormone chậm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Tiny nerve-controlled muscles directly stretch or shrink each pigment sac."
+          },
+          {
+            "id": "b",
+            "textEn": "It sheds and regrows a brand-new outer layer of skin every minute."
+          },
+          {
+            "id": "c",
+            "textEn": "It swallows colorful sand to paint its skin from the inside."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Nerves fire directly to muscles around each pigment sac, pulling them open or letting them close in milliseconds.",
+        "explanationVi": "Các dây thần kinh điều khiển trực tiếp vòng cơ quanh từng túi sắc tố, giúp kéo giãn hoặc thu gọn màu sắc chỉ trong vài mili giây."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What materials or adaptive clothing could engineers design by copying octopus skin?",
+      "Why is texture camouflage just as important as color matching underwater?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some scientists argue that marine invertebrates like octopuses deserve strict welfare protections because of their complex brains and behaviors. To what extent should animal welfare laws cover sea creatures?",
+      "speakingPart3Questions": [
+        "How does observing intelligent sea animals change the way humans view ocean life?",
+        "What kinds of smart materials could take inspiration from flexible octopus skin?"
+      ],
+      "playbookIdeaKeywords": [
+        "dynamic camouflage",
+        "neural control",
+        "animal cognition"
+      ],
+      "playbookSentencePatterns": [
+        "Unlike passive camouflage, active skin control allows an organism to adapt immediately to changing backgrounds.",
+        "Growing evidence of complex perception in marine invertebrates has prompted calls for stronger ethical standards."
+      ]
+    }
+  },
+  {
+    "id": "world-142",
+    "kind": "discover_world",
+    "domain": "neuroscience",
+    "title": "Why Watching Someone Yawn or Trip Makes Your Brain React",
+    "questionHookEn": "Why do you instinctively flinch when you watch someone stub their toe or feel an urge to yawn when others do?",
+    "questionHookVi": "Vì sao bạn thường giật mình nhăn mặt khi thấy ai đó va ngón chân hoặc buồn ngáp lây khi nhìn người khác ngáp?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-142",
+    "sections": [
+      {
+        "id": "w142-s1",
+        "originalEn": "When you watch another person reach for a cup or kick a ball, clusters of neurons in your premotor and parietal cortex become active as if you were planning the motion yourself. Scientists call this action-observation network, which includes mirror neurons first identified in macaque monkeys, a built-in bridge between sight and movement.",
+        "simpleEn": "When you watch someone do an action, some of the same movement regions in your own brain light up lightly. This helps your brain understand what the other person is doing.",
+        "meaningChunks": [
+          {
+            "chunkEn": "become active as if you were planning the motion yourself",
+            "roleOrMeaningVi": "diễn tả hiện tượng mô phỏng ngầm khi vùng vận động của người quan sát kích hoạt tương tự lúc tự thực hiện",
+            "simpleNoteEn": "Explains motor resonance during observation."
+          },
+          {
+            "chunkEn": "a built-in bridge between sight and movement",
+            "roleOrMeaningVi": "ví mạng lưới quan sát hành động như cầu nối tự nhiên giữa nhận thức thị giác và hệ vận động",
+            "simpleNoteEn": "Summarizes visuomotor coupling."
+          }
+        ],
+        "viMeaning": "Khi bạn quan sát người khác với tay lấy cốc nước hay sút quả bóng, các cụm tế bào thần kinh ở vùng tiền vận động và thùy đỉnh của bạn cũng hoạt động như thể chính bạn đang chuẩn bị thực hiện động tác đó. Các nhà khoa học gọi mạng lưới quan sát hành động này, vốn bao gồm các tế bào thần kinh gương được phát hiện lần đầu ở khỉ macaque, là cầu nối bẩm sinh giữa thị giác và vận động.",
+        "vocabNotes": [
+          {
+            "termEn": "mirror neuron",
+            "meaningInContextVi": "tế bào thần kinh gương kích hoạt cả khi hành động lẫn khi quan sát người khác hành động",
+            "simpleEn": "a brain cell that fires both when you do an action and when you see someone else do it",
+            "collocationEn": "mirror neuron system"
+          },
+          {
+            "termEn": "premotor cortex",
+            "meaningInContextVi": "vùng vỏ não tiền vận động phụ trách lập kế hoạch cử động",
+            "simpleEn": "a brain area that helps plan physical movements",
+            "collocationEn": "activate the premotor cortex"
+          }
+        ]
+      },
+      {
+        "id": "w142-s2",
+        "originalEn": "Similar resonance happens with facial expressions and pain cues, helping humans quickly read intentions and learn physical skills by imitation. At the same time, inhibitory signals keep you from copying every gesture blindly, while deeper emotion networks explain why watching someone else's discomfort feels briefly personal.",
+        "simpleEn": "Your brain also echoes expressions and feelings of discomfort so you can learn by copying and understand others quickly. Meanwhile, control circuits stop you from copying every single movement out loud.",
+        "meaningChunks": [
+          {
+            "chunkEn": "learn physical skills by imitation",
+            "roleOrMeaningVi": "nêu lợi ích tiến hóa và học tập giúp con người tiếp thu kỹ năng vận động qua bắt chước",
+            "simpleNoteEn": "Links observation networks to observational learning."
+          },
+          {
+            "chunkEn": "inhibitory signals keep you from copying every gesture blindly",
+            "roleOrMeaningVi": "chỉ vai trò phanh ức chế ngăn cơ thể tự động làm theo mọi cử chỉ nhìn thấy một cách máy móc",
+            "simpleNoteEn": "Explains why we simulate without moving."
+          }
+        ],
+        "viMeaning": "Sự cộng hưởng tương tự cũng diễn ra với nét mặt và tín hiệu đau đớn, giúp con người nhanh chóng đọc hiểu ý định và học kỹ năng thể chất qua bắt chước. Đồng thời, các tín hiệu ức chế giữ bạn không sao chép mù quáng mọi cử chỉ, còn những mạng lưới cảm xúc sâu hơn lý giải vì sao khi chứng kiến người khác khó chịu, bạn cũng thoáng cảm nhận giống chuyện của chính mình.",
+        "vocabNotes": [
+          {
+            "termEn": "imitation",
+            "meaningInContextVi": "sự bắt chước, học theo mẫu hành động",
+            "simpleEn": "copying someone else's actions or behavior",
+            "collocationEn": "learn through imitation"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Human neuroimaging and primate electrophysiology confirm that an action-observation network links visual perception with premotor and parietal regions, supporting motor simulation, imitation, and social understanding alongside broader empathy circuits.",
+    "sources": [
+      {
+        "title": "Mirror Neurons and Action Understanding",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý thần kinh học xã hội đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w142-q1",
+        "type": "inference",
+        "promptEn": "Why do you not physically kick your own leg every time you watch a football match?",
+        "promptVi": "Vì sao bạn không tự động đá chân thật sự mỗi lần xem một trận bóng đá?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Watching sports turns off all visual signals in the eyes."
+          },
+          {
+            "id": "b",
+            "textEn": "Inhibitory brain signals prevent simulated movements from turning into full physical action."
+          },
+          {
+            "id": "c",
+            "textEn": "Mirror neurons only respond when your eyes are closed."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Even when movement areas simulate an action you see, braking signals stop your muscles from actually carrying it out.",
+        "explanationVi": "Dù vùng vận động có mô phỏng ngầm động tác bạn nhìn thấy, các tín hiệu ức chế vẫn đóng vai trò phanh giữ để cơ bắp không thực hiện hành động thật."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is watching an expert perform a skill useful before trying it yourself?",
+      "How does face-to-face communication trigger social connection differently from text messages?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "With remote work and online courses growing rapidly, many people spend fewer hours interacting face to face. What social or learning skills might be affected, and how can communities stay connected?",
+      "speakingPart3Questions": [
+        "Why is learning a practical skill like cooking or sports often easier from a live teacher than from written steps?",
+        "Do shared emotions in crowds make live concerts or sports events more memorable?"
+      ],
+      "playbookIdeaKeywords": [
+        "observational learning",
+        "social empathy",
+        "nonverbal cues"
+      ],
+      "playbookSentencePatterns": [
+        "Human beings absorb physical techniques and social cues effortlessly when observing others in real time.",
+        "Without regular in-person interaction, subtle emotional signals can be much harder to interpret."
+      ]
+    }
+  },
+  {
+    "id": "world-143",
+    "kind": "discover_world",
+    "domain": "human_body",
+    "title": "How Your Body Adjusts to Thin Mountain Air",
+    "questionHookEn": "Why do you feel breathless on your first day in the high mountains, yet feel much stronger after two weeks?",
+    "questionHookVi": "Vì sao bạn thấy hụt hơi ngay ngày đầu lên vùng núi cao, nhưng lại cảm thấy khỏe khoắn hơn hẳn sau hai tuần ở đó?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-143",
+    "sections": [
+      {
+        "id": "w143-s1",
+        "originalEn": "At high altitude, air still contains about 21 percent oxygen, yet lower atmospheric pressure means each breath packs fewer oxygen molecules into your lungs. Right away, sensors in your arteries detect the drop in blood oxygen and tell your brain to speed up both your breathing and your heart rate.",
+        "simpleEn": "High in the mountains, the air pressure is lower, so every breath holds less oxygen. Your body notices quickly and makes you breathe faster and pump blood faster.",
+        "meaningChunks": [
+          {
+            "chunkEn": "lower atmospheric pressure means each breath packs fewer oxygen molecules",
+            "roleOrMeaningVi": "làm rõ nguyên lý vật lý: tỷ lệ phần trăm ôxy vẫn giữ nguyên nhưng áp suất thấp khiến mật độ phân tử ôxy giảm",
+            "simpleNoteEn": "Corrects the misconception that oxygen percentage changes."
+          },
+          {
+            "chunkEn": "speed up both your breathing and your heart rate",
+            "roleOrMeaningVi": "nêu phản ứng bù trừ tức thì trong những giờ đầu tiếp xúc độ cao",
+            "simpleNoteEn": "Describes acute hypoxic ventilatory response."
+          }
+        ],
+        "viMeaning": "Ở độ cao lớn, không khí vẫn chứa khoảng 21 phần trăm ôxy, nhưng áp suất khí quyển thấp hơn khiến mỗi hơi thở đưa ít phân tử ôxy vào phổi hơn. Ngay lập tức, các cảm biến trong động mạch phát hiện lượng ôxy máu giảm và báo cho não tăng tốc cả nhịp thở lẫn nhịp tim.",
+        "vocabNotes": [
+          {
+            "termEn": "atmospheric pressure",
+            "meaningInContextVi": "áp suất khí quyển đè lên không khí xung quanh",
+            "simpleEn": "the weight of the air pressing down at a given height",
+            "collocationEn": "lower atmospheric pressure"
+          },
+          {
+            "termEn": "artery",
+            "meaningInContextVi": "động mạch dẫn máu từ tim đi nuôi cơ thể",
+            "simpleEn": "a blood vessel that carries blood away from the heart",
+            "collocationEn": "sensors in major arteries"
+          }
+        ]
+      },
+      {
+        "id": "w143-s2",
+        "originalEn": "Over the next several days to weeks, your kidneys release a hormone called erythropoietin, or EPO, which signals bone marrow to manufacture extra red blood cells. With more oxygen-carrying hemoglobin circulating in your bloodstream, daily climbs become noticeably easier without your heart racing as hard.",
+        "simpleEn": "Over several days, your kidneys send out a hormone that tells bone marrow to make more red blood cells. Having more red blood cells lets your blood carry extra oxygen with less effort.",
+        "meaningChunks": [
+          {
+            "chunkEn": "signals bone marrow to manufacture extra red blood cells",
+            "roleOrMeaningVi": "mô tả quá trình thích nghi dài hạn khi tủy xương tăng sản xuất hồng cầu nhờ hormone từ thận",
+            "simpleNoteEn": "Explains erythropoiesis during acclimatization."
+          },
+          {
+            "chunkEn": "more oxygen-carrying hemoglobin circulating in your bloodstream",
+            "roleOrMeaningVi": "giải thích lý do khả năng vận chuyển ôxy của máu được cải thiện rõ rệt sau vài tuần",
+            "simpleNoteEn": "Connects higher red cell count to easier breathing."
+          }
+        ],
+        "viMeaning": "Trong vài ngày đến vài tuần tiếp theo, thận tiết ra một loại hormone gọi là erythropoietin, viết tắt là EPO, để phát tín hiệu cho tủy xương sản xuất thêm hồng cầu. Khi có nhiều huyết sắc tố mang ôxy lưu thông trong máu hơn, việc leo dốc hằng ngày trở nên nhẹ nhàng hơn rõ rệt mà tim không còn phải đập dồn dập như trước.",
+        "vocabNotes": [
+          {
+            "termEn": "bone marrow",
+            "meaningInContextVi": "tủy xương nơi tạo ra các tế bào máu",
+            "simpleEn": "the soft tissue inside bones where new blood cells are made",
+            "collocationEn": "stimulate bone marrow"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "High-altitude physiology establishes that barometric pressure falls with elevation while oxygen fraction stays near 20.9 percent; acute compensation increases ventilation and heart rate, and renal EPO increases red blood cell mass over days to weeks.",
+    "sources": [
+      {
+        "title": "High-Altitude Acclimatization",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh lý học độ cao đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w143-q1",
+        "type": "cause_effect",
+        "promptEn": "Why is less oxygen available per breath on top of a tall mountain?",
+        "promptVi": "Vì sao mỗi hơi thở trên đỉnh núi cao lại cung cấp ít ôxy hơn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Lower air pressure means air molecules, including oxygen, are spaced farther apart."
+          },
+          {
+            "id": "b",
+            "textEn": "Mountain trees absorb all oxygen from the atmosphere above 2,000 meters."
+          },
+          {
+            "id": "c",
+            "textEn": "Cold air turns oxygen gas into solid nitrogen."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The share of oxygen stays around 21 percent, but lower air pressure leaves fewer oxygen molecules in each lungful of air.",
+        "explanationVi": "Tỷ lệ phần trăm ôxy vẫn khoảng 21 phần trăm, nhưng áp suất khí quyển thấp làm mật độ phân tử ôxy trong mỗi nhịp hít vào ít đi."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do endurance athletes sometimes train at high-altitude camps before competing at sea level?",
+      "Why is climbing too fast without rest days dangerous for mountaineers?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Adventure tourism to extreme mountain peaks has grown rapidly, bringing income to local guides alongside safety and environmental risks. Do the benefits of mountain tourism outweigh the drawbacks?",
+      "speakingPart3Questions": [
+        "How should local authorities balance tourism revenue with safety and waste control in high mountain regions?",
+        "What kinds of preparation do travelers need before visiting extreme environments?"
+      ],
+      "playbookIdeaKeywords": [
+        "physiological acclimatization",
+        "oxygen transport",
+        "responsible tourism"
+      ],
+      "playbookSentencePatterns": [
+        "Although the human body possesses remarkable capacity to adapt to harsh climates, rapid exposure without adjustment carries serious risks.",
+        "Gradual acclimatization allows internal systems to rebuild capacity safely."
+      ]
+    }
+  },
+  {
+    "id": "world-144",
+    "kind": "discover_world",
+    "domain": "biology",
+    "title": "How Tall Trees Lift Water Without a Mechanical Pump",
+    "questionHookEn": "How can a giant redwood tree pull tons of water up 100 meters from its roots to its highest leaves?",
+    "questionHookVi": "Làm thế nào một cây gỗ đỏ khổng lồ có thể kéo hàng tấn nước lên cao 100 mét từ rễ tới tận tán lá cao nhất?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-144",
+    "sections": [
+      {
+        "id": "w144-s1",
+        "originalEn": "Inside a tree trunk run thousands of microscopic wooden pipes called xylem vessels that connect roots directly to leaves. Instead of pushing water upward from below like a pump, trees rely mainly on evaporation from tiny leaf pores called stomata to pull water from above.",
+        "simpleEn": "Inside a tree are tiny water tubes called xylem running from roots to leaves. Rather than pushing water up from the ground, the tree pulls water upward as moisture evaporates from its leaves.",
+        "meaningChunks": [
+          {
+            "chunkEn": "microscopic wooden pipes called xylem vessels",
+            "roleOrMeaningVi": "chỉ hệ thống mạch gỗ siêu nhỏ đóng vai trò ống dẫn nước xuyên suốt từ rễ lên ngọn",
+            "simpleNoteEn": "Introduces plant vascular plumbing."
+          },
+          {
+            "chunkEn": "rely mainly on evaporation from tiny leaf pores called stomata to pull water from above",
+            "roleOrMeaningVi": "nhấn mạnh động lực kéo nước đi lên bắt nguồn từ quá trình thoát hơi nước ở khí khổng trên lá",
+            "simpleNoteEn": "Explains transpiration pull."
+          }
+        ],
+        "viMeaning": "Bên trong thân cây có hàng nghìn ống dẫn gỗ siêu nhỏ gọi là mạch gỗ nối thẳng từ rễ lên đến lá. Thay vì bơm đẩy nước từ dưới lên như máy bơm, cây xanh chủ yếu dựa vào sự bay hơi nước qua những lỗ nhỏ li ti trên lá gọi là khí khổng để kéo cột nước đi lên từ phía trên.",
+        "vocabNotes": [
+          {
+            "termEn": "xylem vessel",
+            "meaningInContextVi": "mạch gỗ dẫn nước và khoáng từ rễ lên thân lá",
+            "simpleEn": "a tiny hollow tube in plant wood that carries water upward",
+            "collocationEn": "travel through xylem vessels"
+          },
+          {
+            "termEn": "stomata",
+            "meaningInContextVi": "các lỗ khí khổng trên bề mặt lá giúp trao đổi khí và thoát hơi nước",
+            "simpleEn": "microscopic openings on leaves that let gases and water vapor pass",
+            "collocationEn": "open and close stomata"
+          }
+        ]
+      },
+      {
+        "id": "w144-s2",
+        "originalEn": "As each water molecule escapes into dry air as vapor, hydrogen bonds make water molecules cling tightly to one another and to the narrow pipe walls. Because of this cohesion and adhesion, pulling one molecule out at the leaf tugs the entire unbroken water column upward from the soil.",
+        "simpleEn": "Water molecules stick tightly to each other and to the sides of the tiny tubes. When one water molecule evaporates from a leaf, it pulls the whole connected chain of water up behind it.",
+        "meaningChunks": [
+          {
+            "chunkEn": "hydrogen bonds make water molecules cling tightly to one another",
+            "roleOrMeaningVi": "nêu lực liên kết hiđrô giúp các phân tử nước bám dính vào nhau thành cột liên tục không bị đứt đoạn",
+            "simpleNoteEn": "Explains water cohesion."
+          },
+          {
+            "chunkEn": "tugs the entire unbroken water column upward",
+            "roleOrMeaningVi": "mô tả sức căng kéo cả cột nước liên tục từ đất đi lên khi phân tử phía trên thoát ra",
+            "simpleNoteEn": "Summarizes the cohesion-tension mechanism."
+          }
+        ],
+        "viMeaning": "Khi từng phân tử nước thoát ra không khí khô dưới dạng hơi, các liên kết hiđrô khiến các phân tử nước bám chặt lấy nhau và bám vào thành ống dẫn hẹp. Nhờ lực liên kết và bám dính này, việc kéo một phân tử nước thoát ra ở lá sẽ lôi cả cột nước liền mạch từ trong đất đi lên theo.",
+        "vocabNotes": [
+          {
+            "termEn": "cohesion",
+            "meaningInContextVi": "lực liên kết giữa các phân tử cùng loại với nhau",
+            "simpleEn": "the sticking together of molecules of the same substance",
+            "collocationEn": "water cohesion and adhesion"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Plant physiology confirms the cohesion-tension theory: transpiration through leaf stomata generates negative hydrostatic pressure in xylem conduits, pulling continuous hydrogen-bonded water columns upward.",
+    "sources": [
+      {
+        "title": "Transpiration and Water Transport in Plants",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh lý thực vật đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w144-q1",
+        "type": "cause_effect",
+        "promptEn": "What drives water upward inside a tall tree's xylem tubes?",
+        "promptVi": "Điều gì tạo ra lực kéo nước đi lên bên trong ống mạch gỗ của một cái cây cao?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Evaporation at the leaves pulls on a tightly bonded chain of water molecules below."
+          },
+          {
+            "id": "b",
+            "textEn": "Tree bark squeezes inward every few seconds like a beating heart."
+          },
+          {
+            "id": "c",
+            "textEn": "Soil bacteria push water above the highest branches with air bubbles."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Water leaving the leaves pulls on the water below because water molecules stick strongly together in narrow tubes.",
+        "explanationVi": "Nước bay hơi ở lá tạo lực kéo cột nước bên dưới đi lên nhờ các phân tử nước bám dính chặt vào nhau trong các ống mạch hẹp."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do trees need to close their stomata during severe droughts even though that slows photosynthesis?",
+      "How do large city trees help cool streets through transpiration?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many cities are replacing concrete surfaces with green corridors and mature shade trees to fight summer heat. How do urban trees improve city life, and what challenges arise when maintaining them?",
+      "speakingPart3Questions": [
+        "Why are old, mature trees harder to replace than people think?",
+        "Should urban planners prioritize shade trees over extra parking spaces in hot climates?"
+      ],
+      "playbookIdeaKeywords": [
+        "evaporative cooling",
+        "urban canopy",
+        "drought resilience"
+      ],
+      "playbookSentencePatterns": [
+        "Beyond offering shade, transpiring trees release moisture that actively cools surrounding streets.",
+        "Maintaining healthy root zones is essential if urban trees are to survive extreme summer droughts."
+      ]
+    }
+  },
+  {
+    "id": "world-145",
+    "kind": "discover_world",
+    "domain": "animals",
+    "title": "How Honeybees Share Exact Directions Through Dance",
+    "questionHookEn": "How can a scout honeybee return to a dark hive and tell hundreds of sisters exactly where a flower patch lies?",
+    "questionHookVi": "Làm thế nào một con ong mật trinh sát có thể quay về tổ tối om và chỉ cho hàng trăm con ong khác biết chính xác vị trí một vạt hoa?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-145",
+    "sections": [
+      {
+        "id": "w145-s1",
+        "originalEn": "When a foraging honeybee discovers rich nectar far from the hive, she flies home and performs a figure-eight movement called the waggle dance on the vertical honeycomb. The middle straight run, where she vibrates her abdomen rapidly, carries exact spatial coordinates in a dark hive where other bees cannot see outside.",
+        "simpleEn": "When a bee finds good flowers far away, she flies back and dances in a figure-eight shape on the comb. The shaky middle line of her dance carries a map inside the dark hive.",
+        "meaningChunks": [
+          {
+            "chunkEn": "performs a figure-eight movement called the waggle dance",
+            "roleOrMeaningVi": "mô tả điệu múa hình số tám đặc trưng của ong mật khi truyền đạt tọa độ nguồn thức ăn",
+            "simpleNoteEn": "Introduces Karl von Frisch's waggle dance."
+          },
+          {
+            "chunkEn": "carries exact spatial coordinates in a dark hive",
+            "roleOrMeaningVi": "nhấn mạnh việc thông tin phương hướng và cự ly được mã hóa chính xác ngay trong bóng tối của tổ",
+            "simpleNoteEn": "Explains symbolic communication without visual landmarks."
+          }
+        ],
+        "viMeaning": "Khi một con ong mật đi kiếm ăn phát hiện nguồn mật hoa dồi dào ở xa tổ, nó bay về và thực hiện chuyển động hình số tám gọi là điệu múa lắc bụng trên bánh tổ thẳng đứng. Đoạn chạy thẳng ở giữa, nơi nó rung bụng liên hồi, mang theo tọa độ không gian chính xác ngay bên trong chiếc tổ tối nơi các con ong khác không thể nhìn ra ngoài.",
+        "vocabNotes": [
+          {
+            "termEn": "foraging",
+            "meaningInContextVi": "đi tìm kiếm thức ăn ngoài tự nhiên",
+            "simpleEn": "searching widely for food resources",
+            "collocationEn": "foraging honeybee"
+          },
+          {
+            "termEn": "spatial coordinates",
+            "meaningInContextVi": "tọa độ xác định vị trí và hướng trong không gian",
+            "simpleEn": "exact direction and distance details for finding a place",
+            "collocationEn": "communicate spatial coordinates"
+          }
+        ]
+      },
+      {
+        "id": "w145-s2",
+        "originalEn": "The angle of that waggle run compared with straight up on the comb tells fellow bees the flight angle relative to the sun's current position in the sky. Meanwhile, the duration of each waggle run encodes distance, with longer vibrating runs signaling flowers farther away, while flower scent on the dancer helps recruits confirm the target.",
+        "simpleEn": "The tilt of the straight run compared with straight up shows which angle to fly relative to the sun. How long the bee shakes shows how far to fly, and flower smell on her body helps others recognize the flowers.",
+        "meaningChunks": [
+          {
+            "chunkEn": "flight angle relative to the sun's current position",
+            "roleOrMeaningVi": "chỉ quy tắc chuyển đổi góc trọng lực trên bánh tổ thẳng đứng thành góc bay theo vị trí mặt trời",
+            "simpleNoteEn": "Explains gravity-to-sun angle translation."
+          },
+          {
+            "chunkEn": "duration of each waggle run encodes distance",
+            "roleOrMeaningVi": "nêu cách mã hóa khoảng cách bằng độ dài thời gian rung bụng trong mỗi lượt múa",
+            "simpleNoteEn": "Explains distance encoding."
+          }
+        ],
+        "viMeaning": "Góc nghiêng của đoạn múa lắc so với phương thẳng đứng trên bánh tổ cho các con ong bạn biết góc bay tương ứng với vị trí hiện tại của mặt trời trên bầu trời. Trong khi đó, thời lượng mỗi lượt lắc bụng mã hóa khoảng cách, với lượt rung kéo dài hơn báo hiệu hoa ở xa hơn, còn mùi hoa bám trên thân ong múa giúp đồng đội xác nhận đúng mục tiêu.",
+        "vocabNotes": [
+          {
+            "termEn": "encode",
+            "meaningInContextVi": "mã hóa thông tin thành tín hiệu có quy ước",
+            "simpleEn": "to turn information into a clear signal or code",
+            "collocationEn": "encode direction and distance"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Ethology research (pioneered by Karl von Frisch and verified with harmonic radar tracking) confirms that the honeybee waggle run angle relative to gravity maps flight azimuth relative to the sun, while run duration correlates linearly with distance.",
+    "sources": [
+      {
+        "title": "Honeybee Communication and Waggle Dance",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý tập tính học động vật đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w145-q1",
+        "type": "inference",
+        "promptEn": "In a honeybee's waggle dance, what does a longer waggle run tell the other bees?",
+        "promptVi": "Trong điệu múa lắc của ong mật, một lượt rung bụng kéo dài hơn báo hiệu điều gì cho các con ong khác?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The flower patch is farther away from the hive."
+          },
+          {
+            "id": "b",
+            "textEn": "A thunderstorm is about to reach the hive."
+          },
+          {
+            "id": "c",
+            "textEn": "The flowers have no nectar left."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Longer vibrating runs stand for longer flight distances, while the angle of the run shows direction.",
+        "explanationVi": "Thời lượng đoạn rung bụng càng dài thì khoảng cách bay tới nguồn hoa càng xa, còn góc nghiêng chỉ phương hướng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is protecting wildflower meadows important for keeping honeybee colonies well fed?",
+      "How is symbolic communication in bees different from human spoken language?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Pollinators such as honeybees and wild insects are declining in many farming regions due to pesticides and habitat loss. Why are pollinators vital for food security, and what farming changes can protect them?",
+      "speakingPart3Questions": [
+        "Why do people often underestimate the role of small insects in the economy and food supply?",
+        "Can robotic pollinators ever fully replace natural insect biodiversity?"
+      ],
+      "playbookIdeaKeywords": [
+        "pollination services",
+        "habitat fragmentation",
+        "sustainable agriculture"
+      ],
+      "playbookSentencePatterns": [
+        "Even tiny insects play an irreplaceable role in sustaining global crop yields.",
+        "Reducing chemical sprays while planting diverse wildflower strips offers a practical path toward pollinator recovery."
+      ]
+    }
+  },
+  {
+    "id": "world-146",
+    "kind": "discover_world",
+    "domain": "neuroscience",
+    "title": "How Your Brain Washes Out Waste While You Sleep",
+    "questionHookEn": "How does your brain clear out chemical leftovers from hours of busy thinking if it lacks standard lymph vessels inside brain tissue?",
+    "questionHookVi": "Làm thế nào bộ não dọn sạch các chất thải hóa học tích tụ sau nhiều giờ tư duy nếu bên trong mô não không có mạch bạch huyết thông thường?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-146",
+    "sections": [
+      {
+        "id": "w146-s1",
+        "originalEn": "Every active neuron burns energy and releases metabolic byproducts such as beta-amyloid and tau fragments into the narrow gaps around brain cells. Unlike muscles or skin, brain tissue itself does not contain typical lymphatic tubes, so researchers long wondered how it clears this daily clutter.",
+        "simpleEn": "Busy brain cells create chemical waste every day while you think. Because the inside of the brain lacks normal cleaning vessels found in the rest of the body, scientists searched for its hidden waste system.",
+        "meaningChunks": [
+          {
+            "chunkEn": "releases metabolic byproducts such as beta-amyloid and tau fragments",
+            "roleOrMeaningVi": "chỉ các sản phẩm phụ sinh hóa phát sinh trong quá trình tế bào thần kinh tiêu thụ năng lượng hoạt động",
+            "simpleNoteEn": "Names key soluble protein wastes cleared from brain interstitial space."
+          },
+          {
+            "chunkEn": "does not contain typical lymphatic tubes",
+            "roleOrMeaningVi": "nêu đặc điểm giải phẫu khác biệt của nhu mô não khiến nó cần cơ chế rửa trôi riêng",
+            "simpleNoteEn": "Explains why a specialized clearance route is needed."
+          }
+        ],
+        "viMeaning": "Mỗi tế bào thần kinh hoạt động đều tiêu thụ năng lượng và giải phóng các sản phẩm phụ trao đổi chất như mảnh beta-amyloid và tau vào các khe hẹp quanh tế bào não. Khác với cơ bắp hay da, bản thân mô não không chứa các ống bạch huyết thông thường, nên giới nghiên cứu từ lâu đã đặt câu hỏi làm cách nào não dọn sạch mớ tồn đọng hằng ngày này.",
+        "vocabNotes": [
+          {
+            "termEn": "metabolic byproduct",
+            "meaningInContextVi": "sản phẩm phụ sinh ra sau quá trình trao đổi chất",
+            "simpleEn": "leftover chemical waste created when cells use energy",
+            "collocationEn": "clear metabolic byproducts"
+          },
+          {
+            "termEn": "clutter",
+            "meaningInContextVi": "chất tồn đọng lộn xộn cần dọn sạch",
+            "simpleEn": "unwanted buildup taking up space",
+            "collocationEn": "clear daily cellular clutter"
+          }
+        ]
+      },
+      {
+        "id": "w146-s2",
+        "originalEn": "Animal and imaging studies point to the glymphatic pathway, in which supportive glial cells help guide clear cerebrospinal fluid along blood-vessel channels to flush fluid through brain spaces. During deep slow-wave sleep, the space between brain cells widens slightly, allowing this fluid rinse to sweep out waste far more effectively than during waking hours.",
+        "simpleEn": "Studies show that during deep sleep, the gaps between brain cells widen slightly so clear fluid can wash through along blood vessels and carry waste out much faster than when you are awake.",
+        "meaningChunks": [
+          {
+            "chunkEn": "guide clear cerebrospinal fluid along blood-vessel channels",
+            "roleOrMeaningVi": "mô tả luồng dịch não tủy đi dọc theo khoang quanh mạch máu dưới sự hỗ trợ của tế bào thần kinh đệm",
+            "simpleNoteEn": "Describes perivascular CSF flow in the glymphatic model."
+          },
+          {
+            "chunkEn": "space between brain cells widens slightly",
+            "roleOrMeaningVi": "giải thích lý do vật lý khiến dòng rửa trôi hoạt động mạnh nhất trong giai đoạn ngủ sâu sóng chậm",
+            "simpleNoteEn": "Notes sleep-dependent interstitial expansion."
+          }
+        ],
+        "viMeaning": "Các nghiên cứu trên động vật và hình ảnh học chỉ ra hệ thống glymphatic, trong đó các tế bào thần kinh đệm hỗ trợ dẫn dòng dịch não tủy trong suốt chạy dọc theo các kênh quanh mạch máu để xối rửa qua không gian mô não. Trong giai đoạn ngủ sâu sóng chậm, khoảng trống giữa các tế bào não giãn rộng nhẹ, giúp dòng dịch rửa này quét sạch chất thải hiệu quả hơn hẳn so với lúc thức.",
+        "vocabNotes": [
+          {
+            "termEn": "cerebrospinal fluid",
+            "meaningInContextVi": "dịch não tủy bao bọc và lưu thông quanh não, tủy sống",
+            "simpleEn": "the clear liquid that surrounds and cushions the brain and spinal cord",
+            "collocationEn": "circulate cerebrospinal fluid"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Neuroscience research describes glymphatic perivascular exchange mediated by astroglial aquaporin-4 channels, with interstitial volume expansion and markedly higher solute clearance observed during slow-wave sleep in animal models and supported by human CSF flow studies.",
+    "sources": [
+      {
+        "title": "Brain Basics: Understanding Sleep and Waste Clearance",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nghiên cứu thần kinh học giấc ngủ hiện đại."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w146-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does brain fluid clearance speed up during deep slow-wave sleep?",
+        "promptVi": "Vì sao quá trình rửa trôi chất thải trong não diễn ra nhanh hơn trong giấc ngủ sâu sóng chậm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The gaps between brain cells widen slightly, letting fluid flush waste out more easily."
+          },
+          {
+            "id": "b",
+            "textEn": "Neurons stop using oxygen completely for eight hours."
+          },
+          {
+            "id": "c",
+            "textEn": "The skull opens tiny holes to let rainwater enter."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Wider spaces between cells during deep sleep reduce resistance, so fluid can flow through and carry away metabolic leftovers.",
+        "explanationVi": "Khi ngủ sâu, khoảng kẽ giữa các tế bào não giãn rộng nhẹ làm giảm sức cản, giúp dịch não tủy lưu thông và cuốn trôi chất thải dễ dàng hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How might chronic sleep deprivation affect long-term brain health as people age?",
+      "Why is protecting quiet, uninterrupted sleep important for shift workers?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Long working hours and late-night entertainment have turned short sleep into a badge of productivity in many countries. Why is this attitude harmful, and how can societies promote healthier work-life balance?",
+      "speakingPart3Questions": [
+        "How can scientific facts about brain health persuade young adults to value sleep more?",
+        "Should employers avoid sending work messages late at night?"
+      ],
+      "playbookIdeaKeywords": [
+        "cognitive longevity",
+        "sleep deprivation",
+        "preventive health"
+      ],
+      "playbookSentencePatterns": [
+        "Far from being passive downtime, deep sleep performs essential biological housekeeping for the brain.",
+        "Treating chronic exhaustion as dedication undermines both long-term public health and workplace judgment."
+      ]
+    }
+  },
+  {
+    "id": "world-147",
+    "kind": "discover_world",
+    "domain": "human_body",
+    "title": "How Special Fat Cells Generate Heat Instead of Storing Energy",
+    "questionHookEn": "Why do babies and cold-adapted mammals carry a special brown fat that burns fuel purely to make warmth?",
+    "questionHookVi": "Vì sao trẻ sơ sinh và các loài thú chịu lạnh lại có một loại mỡ nâu đặc biệt đốt nhiên liệu chỉ để tạo nhiệt?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-147",
+    "sections": [
+      {
+        "id": "w147-s1",
+        "originalEn": "Most body fat is white fat, made of large droplets designed to lock away spare calories for future energy. By contrast, brown adipose tissue, or brown fat, gets its darker color from packed iron-rich mitochondria and dense blood vessels that sit around the neck, upper back, and shoulders.",
+        "simpleEn": "Regular white fat stores extra calories for later. Brown fat looks darker because it is packed with tiny cellular power plants called mitochondria and extra blood vessels.",
+        "meaningChunks": [
+          {
+            "chunkEn": "designed to lock away spare calories for future energy",
+            "roleOrMeaningVi": "làm rõ chức năng dự trữ năng lượng dài hạn của mô mỡ trắng thông thường",
+            "simpleNoteEn": "Contrasts white fat storage with brown fat function."
+          },
+          {
+            "chunkEn": "packed iron-rich mitochondria and dense blood vessels",
+            "roleOrMeaningVi": "giải thích nguồn gốc màu nâu đặc trưng do mật độ ty thể giàu sắt và mạng mao mạch dày đặc",
+            "simpleNoteEn": "Explains why brown fat looks brown."
+          }
+        ],
+        "viMeaning": "Phần lớn mỡ trong cơ thể là mỡ trắng, gồm các giọt mỡ lớn được thiết kế để cất giữ lượng calo dư thừa làm năng lượng dự phòng. Ngược lại, mô mỡ nâu có màu sẫm hơn nhờ chứa dày đặc các ty thể giàu sắt và mạng lưới mạch máu phong phú tập trung quanh vùng cổ, lưng trên và vai.",
+        "vocabNotes": [
+          {
+            "termEn": "mitochondria",
+            "meaningInContextVi": "ty thể, bào quan sản xuất năng lượng bên trong tế bào",
+            "simpleEn": "tiny structures inside cells that turn fuel into usable energy or heat",
+            "collocationEn": "iron-rich mitochondria"
+          },
+          {
+            "termEn": "adipose tissue",
+            "meaningInContextVi": "mô mỡ trong cơ thể",
+            "simpleEn": "body tissue specialized for storing or burning fat",
+            "collocationEn": "brown adipose tissue"
+          }
+        ]
+      },
+      {
+        "id": "w147-s2",
+        "originalEn": "When cold air triggers nerve signals, brown fat activates a protein called UCP1 inside its mitochondria. Instead of turning food energy into chemical fuel called ATP, UCP1 lets protons leak across the inner membrane, releasing that energy directly as gentle warmth to keep newborns and cold-exposed adults from shivering too hard.",
+        "simpleEn": "When you get cold, brown fat switches on a special protein that skips making normal cell fuel and turns fat straight into body heat. This helps babies and adults stay warm without shivering as much.",
+        "meaningChunks": [
+          {
+            "chunkEn": "Instead of turning food energy into chemical fuel called ATP",
+            "roleOrMeaningVi": "nêu sự chuyển hướng khác thường của ty thể khi không tạo ATP mà giải phóng năng lượng trực tiếp thành nhiệt",
+            "simpleNoteEn": "Explains mitochondrial uncoupling simply."
+          },
+          {
+            "chunkEn": "releasing that energy directly as gentle warmth",
+            "roleOrMeaningVi": "chỉ cơ chế sinh nhiệt không run giúp giữ ấm cho trẻ sơ sinh vốn chưa thể run cơ hiệu quả",
+            "simpleNoteEn": "Describes non-shivering thermogenesis."
+          }
+        ],
+        "viMeaning": "Khi không khí lạnh kích hoạt tín hiệu thần kinh, mỡ nâu bật một loại protein gọi là UCP1 bên trong ty thể. Thay vì chuyển hóa năng lượng thức ăn thành nhiên liệu hóa học gọi là ATP, UCP1 cho phép các proton rò rỉ qua màng trong, giải phóng trực tiếp nguồn năng lượng đó thành hơi ấm dịu nhẹ giúp trẻ sơ sinh và người lớn tiếp xúc lạnh đỡ phải run rẩy quá mức.",
+        "vocabNotes": [
+          {
+            "termEn": "thermogenesis",
+            "meaningInContextVi": "quá trình sinh nhiệt của cơ thể",
+            "simpleEn": "the production of heat inside a living body",
+            "collocationEn": "non-shivering thermogenesis"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Metabolic physiology confirms that brown adipose tissue expresses uncoupling protein 1 (UCP1), dissipating the mitochondrial proton gradient as heat during cold-induced non-shivering thermogenesis.",
+    "sources": [
+      {
+        "title": "Brown Fat and Cold Thermogenesis",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh lý chuyển hóa đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w147-q1",
+        "type": "inference",
+        "promptEn": "How does brown fat differ from ordinary white fat when the body is exposed to cold?",
+        "promptVi": "Mỡ nâu khác với mỡ trắng thông thường như thế nào khi cơ thể tiếp xúc với cái lạnh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Brown fat actively burns fuel inside mitochondria to release heat directly."
+          },
+          {
+            "id": "b",
+            "textEn": "Brown fat freezes solid to block wind from reaching bones."
+          },
+          {
+            "id": "c",
+            "textEn": "Brown fat stops blood from flowing near the neck and shoulders."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Brown fat uses packed mitochondria and UCP1 to convert stored fat straight into heat rather than storing calories.",
+        "explanationVi": "Mỡ nâu dùng mật độ ty thể cao và protein UCP1 để chuyển trực tiếp năng lượng thành nhiệt sưởi ấm thay vì chỉ tích trữ calo."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is non-shivering heat especially important for newborn babies?",
+      "Why are medical researchers studying brown fat in relation to metabolic health?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern heated buildings keep indoor temperatures constant all year, meaning people rarely experience mild cold or heat. Does living in climate-controlled environments weaken natural human resilience?",
+      "speakingPart3Questions": [
+        "How do indoor heating and air conditioning change our daily energy habits?",
+        "Should public health advice encourage spending more time outdoors across different seasons?"
+      ],
+      "playbookIdeaKeywords": [
+        "metabolic adaptation",
+        "climate control",
+        "thermoregulatory resilience"
+      ],
+      "playbookSentencePatterns": [
+        "Not all body tissues serve identical roles; even fat exists in forms specialized for energy storage versus active heat generation.",
+        "Constant indoor climate control may reduce mild environmental challenges that naturally stimulate metabolic systems."
+      ]
+    }
+  },
+  {
+    "id": "world-148",
+    "kind": "discover_world",
+    "domain": "biology",
+    "title": "How Bacteria Record Past Viral Attacks in Their Own DNA",
+    "questionHookEn": "How can a single-celled bacterium without a brain or white blood cells remember a virus that attacked it before?",
+    "questionHookVi": "Làm thế nào một con vi khuẩn đơn bào không có não hay bạch cầu lại có thể ghi nhớ một loại vi rút từng tấn công mình trước đó?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-148",
+    "sections": [
+      {
+        "id": "w148-s1",
+        "originalEn": "Bacteria are constantly hunted by tiny viruses called bacteriophages that inject viral DNA to hijack the cell. If a bacterium survives an attack, enzymes snip a short snippet of the invader's genetic code and file it inside a repeating DNA archive in its own genome known as a CRISPR array.",
+        "simpleEn": "Viruses constantly attack bacteria. If a bacterium survives, it cuts out a tiny piece of the virus's DNA and saves it inside a special genetic library called CRISPR.",
+        "meaningChunks": [
+          {
+            "chunkEn": "snip a short snippet of the invader's genetic code",
+            "roleOrMeaningVi": "mô tả bước cắt lấy một đoạn ngắn mã di truyền của vi rút xâm nhập làm mẫu nhận diện",
+            "simpleNoteEn": "Explains spacer acquisition in CRISPR immunity."
+          },
+          {
+            "chunkEn": "file it inside a repeating DNA archive",
+            "roleOrMeaningVi": "ví vùng trình tự lặp CRISPR như tập hồ sơ lưu trữ dấu vết kẻ thù theo trình tự thời gian",
+            "simpleNoteEn": "Describes how CRISPR arrays store viral memory."
+          }
+        ],
+        "viMeaning": "Vi khuẩn liên tục bị săn đuổi bởi các vi rút tí hon gọi là thực khuẩn thể, chúng tiêm ADN vi rút vào để chiếm quyền điều khiển tế bào. Nếu một vi khuẩn sống sót sau cuộc tấn công, các enzym sẽ cắt một mẩu ngắn mã di truyền của kẻ xâm nhập và lưu vào kho lưu trữ ADN lặp lại ngay trong bộ gen của chính nó, gọi là mảng CRISPR.",
+        "vocabNotes": [
+          {
+            "termEn": "bacteriophage",
+            "meaningInContextVi": "thực khuẩn thể, loại vi rút chuyên tấn công vi khuẩn",
+            "simpleEn": "a virus that infects and multiplies inside bacteria",
+            "collocationEn": "defend against bacteriophages"
+          },
+          {
+            "termEn": "genome",
+            "meaningInContextVi": "toàn bộ bộ gen di truyền của một sinh vật",
+            "simpleEn": "the complete set of DNA instructions inside an organism",
+            "collocationEn": "stored inside its own genome"
+          }
+        ]
+      },
+      {
+        "id": "w148-s2",
+        "originalEn": "Later, the bacterium copies those saved viral snippets into RNA guides that load onto scissor-like Cas proteins. If the same virus injects its DNA again, the RNA guide locks onto the matching sequence and directs the Cas enzyme to slice the viral DNA apart before the infection spreads, a natural defense later adapted by scientists into gene-editing tools.",
+        "simpleEn": "The bacterium turns those saved DNA pieces into guides for cutting proteins called Cas. If the same virus returns, the guide finds its match and the Cas protein cuts the virus DNA apart.",
+        "meaningChunks": [
+          {
+            "chunkEn": "load onto scissor-like Cas proteins",
+            "roleOrMeaningVi": "chỉ cơ chế gắn phân tử dẫn đường ARN vào protein Cas đóng vai trò chiếc kéo phân tử",
+            "simpleNoteEn": "Explains ribonucleoprotein targeting."
+          },
+          {
+            "chunkEn": "later adapted by scientists into gene-editing tools",
+            "roleOrMeaningVi": "kết nối nguồn gốc miễn dịch vi khuẩn với công nghệ chỉnh sửa gen nổi tiếng ngày nay",
+            "simpleNoteEn": "Links natural CRISPR to biotechnology."
+          }
+        ],
+        "viMeaning": "Về sau, vi khuẩn sao chép các mẩu vi rút đã lưu đó thành những đoạn ARN dẫn đường để lắp vào các protein Cas có hình dạng như chiếc kéo. Nếu cùng loại vi rút đó tiêm ADN vào lần nữa, đoạn ARN dẫn đường sẽ khóa chặt vào trình tự trùng khớp và chỉ huy enzym Cas cắt đứt ADN vi rút trước khi nhiễm trùng lan rộng, một cơ chế phòng vệ tự nhiên sau này được các nhà khoa học cải biên thành công cụ chỉnh sửa gen.",
+        "vocabNotes": [
+          {
+            "termEn": "gene-editing tool",
+            "meaningInContextVi": "công cụ chỉnh sửa gen có độ chính xác cao",
+            "simpleEn": "a laboratory method for making precise changes to DNA",
+            "collocationEn": "develop precise gene-editing tools"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Microbiology confirms that CRISPR-Cas systems act as an adaptive prokaryotic immune system, storing phage-derived spacer sequences in CRISPR loci and using crRNA-guided Cas nucleases to cleave matching invading nucleic acids.",
+    "sources": [
+      {
+        "title": "CRISPR Gene Editing and Bacterial Immunity",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý di truyền học vi sinh đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w148-q1",
+        "type": "cause_effect",
+        "promptEn": "What role does the saved viral snippet play when the same virus attacks a bacterium again?",
+        "promptVi": "Mẩu ADN vi rút được lưu lại đóng vai trò gì khi cùng loại vi rút đó tấn công vi khuẩn lần nữa?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It turns into an RNA guide that helps Cas enzymes find and cut the matching viral DNA."
+          },
+          {
+            "id": "b",
+            "textEn": "It feeds the virus extra energy so it leaves the cell peacefully."
+          },
+          {
+            "id": "c",
+            "textEn": "It builds a hard calcium wall outside the bacterium."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The bacterium uses the saved snippet as an RNA guide so Cas enzymes recognize and cut the returning virus DNA.",
+        "explanationVi": "Vi khuẩn dùng đoạn mã đã lưu tạo thành ARN dẫn đường giúp enzym Cas nhận diện chính xác và cắt đứt ADN của vi rút quay lại."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What ethical boundaries should societies place on gene-editing tools originally inspired by bacteria?",
+      "Why do harmless-looking studies of microbe defense sometimes lead to major medical breakthroughs?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Advances in gene-editing technology could eventually prevent severe inherited diseases, yet critics worry about unintended effects and unequal access. Do the potential benefits of gene editing outweigh the ethical risks?",
+      "speakingPart3Questions": [
+        "Who should decide which medical uses of gene editing are acceptable?",
+        "Why is it important for the public to understand basic genetics before voting on science policies?"
+      ],
+      "playbookIdeaKeywords": [
+        "genetic engineering",
+        "ethical oversight",
+        "scientific serendipity"
+      ],
+      "playbookSentencePatterns": [
+        "Tools originally evolved for microbial survival have given medicine unprecedented control over genetic code.",
+        "Strict international oversight is needed to separate life-saving therapies from risky non-medical enhancement."
+      ]
+    }
+  },
+  {
+    "id": "world-149",
+    "kind": "discover_world",
+    "domain": "animals",
+    "title": "How Sharks Detect Hidden Prey Beneath Ocean Sand",
+    "questionHookEn": "How can a shark pinpoint a flatfish buried completely under seafloor sand without seeing or touching it?",
+    "questionHookVi": "Làm thế nào một con cá mập có thể định vị chính xác con cá bơn vùi mình hoàn toàn dưới lớp cát đáy biển mà không cần nhìn hay chạm vào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-149",
+    "sections": [
+      {
+        "id": "w149-s1",
+        "originalEn": "Along the snout and head of sharks and rays sit dozens of tiny dark pores connected to gel-filled tubes called ampullae of Lorenzini. Because salty seawater conducts electricity well and every living fish generates faint electrical currents when its heart beats or gills flex, these pores act like ultra-sensitive voltage meters.",
+        "simpleEn": "Sharks have tiny gel-filled pores around their snouts called ampullae of Lorenzini. Because every hidden fish gives off tiny electric signals from its heart and gills, the shark can sense them through seawater.",
+        "meaningChunks": [
+          {
+            "chunkEn": "connected to gel-filled tubes called ampullae of Lorenzini",
+            "roleOrMeaningVi": "giới thiệu cấu trúc các lỗ cảm giác nối với ống chứa chất keo dẫn điện đặc trưng ở cá mập và cá đuối",
+            "simpleNoteEn": "Identifies the electroreceptive organ."
+          },
+          {
+            "chunkEn": "act like ultra-sensitive voltage meters",
+            "roleOrMeaningVi": "ví khả năng đo được điện trường sinh học cực yếu từ nhịp tim hay mang cá của con mồi",
+            "simpleNoteEn": "Uses a clear physics analogy for electroreception."
+          }
+        ],
+        "viMeaning": "Dọc theo mõm và đầu của cá mập cùng cá đuối có hàng chục lỗ nhỏ tối màu nối với các ống chứa chất keo gọi là ống Lorenzini. Vì nước biển mặn dẫn điện tốt và mọi loài cá sống đều tạo ra dòng điện yếu khi tim đập hoặc mang co bóp, những lỗ nhỏ này hoạt động giống như chiếc vôn kế siêu nhạy.",
+        "vocabNotes": [
+          {
+            "termEn": "conduct electricity",
+            "meaningInContextVi": "dẫn truyền dòng điện qua môi trường",
+            "simpleEn": "to allow electric current or charge to pass through",
+            "collocationEn": "seawater conducts electricity"
+          },
+          {
+            "termEn": "voltage meter",
+            "meaningInContextVi": "thiết bị đo hiệu điện thế hoặc tín hiệu điện",
+            "simpleEn": "an instrument that measures tiny electrical differences",
+            "collocationEn": "sensitive voltage meter"
+          }
+        ]
+      },
+      {
+        "id": "w149-s2",
+        "originalEn": "As a shark sweeps its head side to side over sandy seabed, sensory cells at the base of each gel tube register microvolt changes from a buried flounder or crab. Even at short range of under one meter, this sixth sense guides the final strike accurately in murky water or total darkness.",
+        "simpleEn": "By swinging its head side to side near the seabed, the shark detects tiny electrical fields from hidden prey under the sand and strikes accurately even in cloudy water.",
+        "meaningChunks": [
+          {
+            "chunkEn": "register microvolt changes from a buried flounder or crab",
+            "roleOrMeaningVi": "nêu độ nhạy cực cao đạt tới mức microvolt đủ để phát hiện con mồi ẩn dưới cát",
+            "simpleNoteEn": "Notes microvolt-level sensitivity."
+          },
+          {
+            "chunkEn": "guides the final strike accurately in murky water",
+            "roleOrMeaningVi": "xác định phạm vi hoạt động gần giúp cá mập tung cú đớp chuẩn xác khi tầm nhìn bằng không",
+            "simpleNoteEn": "Clarifies short-range hunting role."
+          }
+        ],
+        "viMeaning": "Khi cá mập quét đầu qua lại phía trên nền cát đáy biển, các tế bào cảm giác ở đáy mỗi ống keo ghi nhận những biến đổi điện áp ở mức microvolt phát ra từ con cá bơn hay con cua đang vùi mình. Ngay cả ở cự ly gần dưới một mét, giác quan thứ sáu này vẫn dẫn đường cho cú lao đớp cuối cùng thật chuẩn xác trong làn nước đục ngầu hay bóng tối hoàn toàn.",
+        "vocabNotes": [
+          {
+            "termEn": "murky water",
+            "meaningInContextVi": "làn nước đục tối khó quan sát bằng mắt",
+            "simpleEn": "dark, cloudy water that is hard to see through",
+            "collocationEn": "hunt in murky water"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Sensory physiology shows that elasmobranch ampullae of Lorenzini contain low-resistance glycoprotein gel and detect nanovolt-to-microvolt electric field gradients over short distances (typically under 1 meter).",
+    "sources": [
+      {
+        "title": "Shark Sensory Systems and Electroreception",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý sinh lý giác quan động vật biển đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w149-q1",
+        "type": "inference",
+        "promptEn": "What produces the weak electrical signals that sharks detect from hidden fish?",
+        "promptVi": "Nguồn nào tạo ra các tín hiệu điện yếu mà cá mập phát hiện được từ con cá đang ẩn nấp?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Normal biological activity such as heartbeats and gill movements."
+          },
+          {
+            "id": "b",
+            "textEn": "Sunlight bouncing off metal coins buried in the sand."
+          },
+          {
+            "id": "c",
+            "textEn": "Loud clicking noises made by sea sponges."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "All living animals give off tiny electric fields when their hearts beat and muscles or gills move, and saltwater carries those signals to the shark's pores.",
+        "explanationVi": "Mọi động vật sống đều phát ra điện trường cực nhỏ khi tim đập, cơ hoặc mang chuyển động, và nước biển mặn truyền tín hiệu đó tới các lỗ cảm giác của cá mập."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Could underwater power cables interfere with sharks and rays that rely on electroreception?",
+      "Why do different predators combine vision, smell, and close-range senses rather than relying on just one sense?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Marine construction such as undersea cables, shipping lanes, and offshore wind farms is expanding rapidly. What impacts can marine infrastructure have on sea life, and how can engineers reduce harm?",
+      "speakingPart3Questions": [
+        "How can coastal countries protect threatened shark species while supporting fishing communities?",
+        "Why do media portrayals often distort public understanding of sharks' real ecological role?"
+      ],
+      "playbookIdeaKeywords": [
+        "sensory ecology",
+        "marine conservation",
+        "apex predators"
+      ],
+      "playbookSentencePatterns": [
+        "Because marine predators rely on finely tuned electrical and acoustic cues, human seabed infrastructure must be carefully planned.",
+        "Replacing fear-based myths with ecological facts helps build stronger public support for ocean conservation."
+      ]
+    }
+  },
+  {
+    "id": "world-150",
+    "kind": "discover_world",
+    "domain": "neuroscience",
+    "title": "Why the Brain Can Still Feel a Missing Limb",
+    "questionHookEn": "How can someone feel itching, warmth, or pain in fingers that are no longer physically there?",
+    "questionHookVi": "Làm thế nào một người vẫn có thể cảm thấy ngứa, ấm hoặc đau ở những ngón tay thực tế không còn nữa?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-150",
+    "sections": [
+      {
+        "id": "w150-s1",
+        "originalEn": "Your brain holds a detailed touch and movement map of your entire body along the somatosensory and motor cortex. Even after a hand or leg is amputated, that neural map inside the brain remains intact, and cut nerves in the remaining limb can still fire spontaneous signals upward.",
+        "simpleEn": "Your brain keeps a full map of every part of your body. After a limb is lost, the brain's map of that limb stays in place, and leftover nerves can still send signals up to it.",
+        "meaningChunks": [
+          {
+            "chunkEn": "holds a detailed touch and movement map of your entire body",
+            "roleOrMeaningVi": "chỉ bản đồ đại diện các bộ phận cơ thể được lưu sẵn trên vỏ não cảm giác và vận động",
+            "simpleNoteEn": "Explains somatotopic cortical maps."
+          },
+          {
+            "chunkEn": "cut nerves in the remaining limb can still fire spontaneous signals",
+            "roleOrMeaningVi": "nêu nguyên nhân từ ngoại vi khi đầu dây thần kinh còn lại tự phát xung điện báo lên não",
+            "simpleNoteEn": "Combines central map persistence with peripheral nerve firing."
+          }
+        ],
+        "viMeaning": "Bộ não của bạn lưu giữ một bản đồ chi tiết về xúc giác và vận động của toàn bộ cơ thể dọc theo vỏ não cảm giác thân thể và vỏ não vận động. Ngay cả sau khi một bàn tay hay chân bị cắt bỏ, bản đồ thần kinh đó bên trong não vẫn tồn tại, và các dây thần kinh bị cắt ở phần chi còn lại vẫn có thể tự phát ra những tín hiệu truyền ngược lên trên.",
+        "vocabNotes": [
+          {
+            "termEn": "somatosensory cortex",
+            "meaningInContextVi": "vỏ não cảm giác thân thể xử lý xúc giác, nhiệt độ và vị trí cơ thể",
+            "simpleEn": "the brain region that maps touch, pressure, and pain across the body",
+            "collocationEn": "mapped onto the somatosensory cortex"
+          },
+          {
+            "termEn": "spontaneous signal",
+            "meaningInContextVi": "tín hiệu tự phát sinh mà không cần tác động bên ngoài",
+            "simpleEn": "a nerve message triggered on its own without outside touch",
+            "collocationEn": "fire spontaneous signals"
+          }
+        ]
+      },
+      {
+        "id": "w150-s2",
+        "originalEn": "Because the brain expects normal feedback from the missing limb and receives scrambled or mismatched cues instead, it often interprets them as tingling, cramping, or phantom pain. Therapies such as mirror boxes or virtual reality show a reflection of the intact hand moving, helping the brain update its sensory map and ease painful tension.",
+        "simpleEn": "When the brain gets mixed-up signals instead of normal touch feedback, it can feel like real pain in the missing part. Seeing a mirror reflection of the healthy hand moving helps retrain the brain map and calm the pain.",
+        "meaningChunks": [
+          {
+            "chunkEn": "receives scrambled or mismatched cues instead",
+            "roleOrMeaningVi": "chỉ sự lệch pha giữa lệnh vận động não gửi xuống và phản hồi cảm giác bị thiếu hụt hoặc nhiễu loạn",
+            "simpleNoteEn": "Explains sensorimotor mismatch."
+          },
+          {
+            "chunkEn": "helping the brain update its sensory map and ease painful tension",
+            "roleOrMeaningVi": "nêu cơ chế điều trị bằng gương hoặc thực tế ảo giúp não đồng bộ lại phản hồi thị giác và giảm đau",
+            "simpleNoteEn": "Describes mirror therapy rehabilitation."
+          }
+        ],
+        "viMeaning": "Do não chờ đợi phản hồi bình thường từ phần chi đã mất nhưng lại nhận về những tín hiệu rối loạn hoặc sai lệch, nó thường diễn giải chúng thành cảm giác châm chích, chuột rút hoặc đau chi ma. Các liệu pháp như hộp gương hay thực tế ảo tạo ra hình ảnh phản chiếu bàn tay lành lặn đang cử động, giúp não cập nhật lại bản đồ cảm giác và làm dịu cơn căng đau.",
+        "vocabNotes": [
+          {
+            "termEn": "phantom pain",
+            "meaningInContextVi": "cảm giác đau xuất hiện ở phần chi thể không còn tồn tại",
+            "simpleEn": "pain felt in a body part that is no longer there",
+            "collocationEn": "relieve phantom pain"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Clinical neurology attributes phantom limb sensations to persisting central somatotopic representations, peripheral neuroma/ectopic firing, and sensorimotor mismatch, with mirror therapy providing visual feedback to reduce pain in many patients.",
+    "sources": [
+      {
+        "title": "Phantom Limb Pain and Cortical Mapping",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích khoa học phổ thông dựa trên nguyên lý thần kinh học lâm sàng đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w150-q1",
+        "type": "inference",
+        "promptEn": "How does a simple mirror help some patients reduce phantom hand pain?",
+        "promptVi": "Một chiếc gương đơn giản giúp một số bệnh nhân giảm đau bàn tay ma bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It sends magnetic waves directly into damaged bones."
+          },
+          {
+            "id": "b",
+            "textEn": "It gives the brain matching visual feedback that helps update its body map."
+          },
+          {
+            "id": "c",
+            "textEn": "It permanently blocks all blood flow to the remaining arm."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Watching the healthy hand's reflection move gives the brain reassuring visual feedback, easing the mismatch that drives pain.",
+        "explanationVi": "Nhìn hình ảnh phản chiếu của bàn tay lành đang cử động cung cấp cho não phản hồi thị giác khớp nhau, làm dịu sự lệch pha gây ra cảm giác đau."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What does phantom limb sensation reveal about how much of human pain is interpreted by the brain?",
+      "How might virtual reality and smart prosthetics work together to improve rehabilitation?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern healthcare invests heavily in robotic prosthetics and virtual reality rehabilitation for injured patients. Should public health budgets prioritize advanced medical technology over basic community support?",
+      "speakingPart3Questions": [
+        "How can low-cost ideas like mirror therapy still compete with expensive medical machines?",
+        "Why is psychological and sensory rehabilitation just as important as physical surgery after an injury?"
+      ],
+      "playbookIdeaKeywords": [
+        "sensory feedback",
+        "rehabilitation technology",
+        "patient recovery"
+      ],
+      "playbookSentencePatterns": [
+        "Understanding how the brain constructs bodily perception has led to surprisingly gentle, non-invasive therapies.",
+        "Effective recovery often depends on combining simple clinical insights with accessible rehabilitation support."
+      ]
+    }
+  }
+]

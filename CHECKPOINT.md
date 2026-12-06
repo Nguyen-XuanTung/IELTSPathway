@@ -1,6 +1,6 @@
 # Checkpoint tiến độ triển khai (IELTS Pathway 7.5)
 
-Cập nhật lần cuối: 2026-12-06
+Cập nhật lần cuối: 2026-12-07
 
 ## Trạng thái các milestone
 
@@ -20,7 +20,7 @@ Cập nhật lần cuối: 2026-12-06
 - [x] **M34**: Đo hiệu năng thực tế trên bản production (`PERFORMANCE_REPORT.md`), sửa lỗi tương phản dark mode và mở rộng kiểm thử lên 18/18 Vitest (unit + integration) và 6/6 Playwright E2E + Axe Accessibility.
 - [x] **M35**: Chụp 14 screenshot thực tế, rà soát trực quan, sửa lỗi tràn khung chữ SVG ở `IdeaMapSvg` và `PronunciationVisualSvg`, cập nhật toàn bộ tài liệu dự án và vượt qua cổng kiểm định 6 lệnh cuối cùng với 0 lỗi.
 - [x] **M36 (My IELTS Playbook | Bộ khung của tôi)**: Bổ sung chuyên mục Playbook cá nhân (69 khung Writing 3 cấp độ, 51 khung Speaking 3 cấp độ, 224 bài mẫu Task 1 và 244 bài mẫu Task 2 kế thừa kèm 68 bài mẫu mới có chú thích từng câu, 840 luận điểm 42 chủ đề, Idea Finder và Outline Builder ngoại tuyến, 608 mẫu câu 19 nhóm tách Academic/Spoken, 32 Personal Stories tùy chỉnh vị trí điền và 310 Cue Card mappings, 5 mô hình đoạn văn, 1.500 bài luyện Memory Mode FSRS-4.5 10 dạng, Template Usage Checker, Emergency Kits, Quick Review A4/PDF và trợ lý gắn trực tiếp trong Writing/Speaking Studio có khóa khi thi thử), di trú additive D1 (`0003_personal_playbook.sql`) và PWA offline shell.
-- [x] **E01 đến E30 (English Discovery, Think in English và kiến trúc 4 trụ cột - v1.2.0)**: Tái cấu trúc điều hướng thành 4 trụ cột (`Hôm nay`, `Luyện thi`, `Khám phá`, `Của tôi`), giữ nguyên toàn bộ chuyên mục IELTS hiện có; triển khai Think in English 6 lớp có mở nghĩa Việt một chạm ngoài giờ thi và khóa khi thi thử; phát hành đợt đầu đã kiểm định `0 lỗi` (`132` video YouTube oEmbed từ 389 video kiểm tra, `110` truyện ngắn độc lập / `176` bản Graded Reader, `10` bộ truyện nhiều chương / `70` chương, `110` bài Discover the World, `54` bài What If?, `820` cụm từ gắn câu gốc FSRS, `255` bài Shadowing TTS + ghi âm IndexedDB, `255` đề Retell, `528` bài hiểu nghĩa 10 dạng, `24` Narrow Collections, `294` sơ đồ SVG), tìm kiếm tiếng Việt không dấu toàn cục, lưu đọc ngoại tuyến IndexedDB và di trú D1 cộng thêm (`0004_english_discovery.sql`). Xem đối chiếu kế hoạch dài hạn tại [DISCOVERY_CHECKPOINT.md](DISCOVERY_CHECKPOINT.md).
+- [x] **E01 đến E30 (English Discovery, Think in English và kiến trúc 4 trụ cột - v1.2.0 & v1.3.0)**: Tái cấu trúc điều hướng thành 4 trụ cột (`Hôm nay`, `Luyện thi`, `Khám phá`, `Của tôi`), giữ nguyên toàn bộ chuyên mục IELTS hiện có; triển khai Think in English 6 lớp có mở nghĩa Việt một chạm ngoài giờ thi và khóa khi thi thử; hoàn tất cả đợt nền tảng và đợt mở rộng Wave 2 đã kiểm định `0 lỗi` (`389` video YouTube oEmbed đã xác minh trực tiếp, `200` truyện ngắn độc lập / `373` bản Graded Reader, `20` bộ truyện nhiều chương / `140` chương có Story Bible, `210` bài Discover the World, `106` bài What If?, `1.640` cụm từ gắn câu gốc FSRS, `510` bài Shadowing TTS + ghi âm IndexedDB, `510` đề Retell, `1.056` bài hiểu nghĩa 10 dạng, `48` Narrow Collections, `530` sơ đồ SVG), tìm kiếm tiếng Việt không dấu toàn cục, lưu đọc ngoại tuyến IndexedDB, đồng bộ `README.md` / `USER_GUIDE_VI.md` và di trú D1 cộng thêm (`0004_english_discovery.sql`). Xem chi tiết tại [DISCOVERY_CHECKPOINT.md](DISCOVERY_CHECKPOINT.md).
 
 ## Tồn đọng hiện tại
 - Không có lỗi chặn phát hành.

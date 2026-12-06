@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "phr-1313",
+    "headwordOrChunkEn": "track down",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "It took two hours of reading server logs to track down the bug causing duplicate charges.",
+    "meaningInContextVi": "truy tìm ra nguồn gốc của lỗi sau quá trình kiểm tra",
+    "simpleEnDefinition": "to find the source of a problem or bug after searching carefully",
+    "pronunciationTipEn": "Stress both 'track' and 'down', with a slight pause or unreleased /k/ before /d/.",
+    "collocations": ["track down a bug", "track down the root cause", "track down an error"],
+    "secondExampleEn": "Once we track down which microservice drops the header, the fix should take ten minutes.",
+    "secondExampleVi": "Một khi chúng ta truy tìm ra microservice nào làm mất phần header, việc sửa lỗi sẽ chỉ mất mười phút.",
+    "commonMistakeVi": "Người học hay nhầm thành 'find out the bug'; khi muốn diễn tả việc lần theo dấu vết để tìm nguyên nhân lỗi, dùng 'track down' tự nhiên hơn nhiều.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng tự nhiên khi kể lại quá trình tìm và xử lý sự cố kỹ thuật."
+    }
+  },
+  {
+    "id": "phr-1314",
+    "headwordOrChunkEn": "spin up",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "Can you spin up a local Docker container so we can test the payment webhook safely?",
+    "meaningInContextVi": "khởi tạo và chạy nhanh một môi trường hoặc dịch vụ máy chủ",
+    "simpleEnDefinition": "to quickly start or create a virtual machine, server, or test environment",
+    "pronunciationTipEn": "Link 'spin' and 'up' smoothly as /spi-nʌp/, stressing 'up'.",
+    "collocations": ["spin up a container", "spin up a staging server", "spin up a new instance"],
+    "secondExampleEn": "Our CI pipeline spins up an isolated database for every pull request.",
+    "secondExampleVi": "Quy trình CI của chúng tôi khởi tạo một cơ sở dữ liệu tách biệt cho mỗi pull request.",
+    "commonMistakeVi": "Tránh dịch sát nghĩa thành 'open a server' hay 'turn on a container'; trong kỹ thuật phần mềm, 'spin up' là cụm chuẩn để chỉ việc dựng nhanh hạ tầng.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng tự nhiên khi trao đổi về thiết lập môi trường chạy thử hoặc triển khai."
+    }
+  },
+  {
+    "id": "phr-1315",
+    "headwordOrChunkEn": "roll back",
+    "category": "phrasal_verbs",
+    "topic": "version_control",
+    "level": "developing",
+    "originalSentenceEn": "We had to roll back the latest release because checkout latency spiked right after deployment.",
+    "meaningInContextVi": "khôi phục hệ thống hoặc mã nguồn về phiên bản ổn định trước đó",
+    "simpleEnDefinition": "to return software, code, or a database to an earlier working version",
+    "pronunciationTipEn": "Stress 'back' when used as a verb ('roll BACK'), and stress 'roll' for the noun 'rollback'.",
+    "collocations": ["roll back a deployment", "roll back a migration", "roll back to the previous version"],
+    "secondExampleEn": "If the database migration fails halfway, the script will automatically roll back all changes.",
+    "secondExampleVi": "Nếu quá trình di chuyển cơ sở dữ liệu bị lỗi giữa chừng, script sẽ tự động hoàn tác toàn bộ thay đổi.",
+    "commonMistakeVi": "Nhiều bạn dùng 'return back' vốn bị dư từ; hãy dùng 'roll back' cho bản phát hành hoặc 'revert' cho từng commit.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi mô tả phương án xử lý khẩn cấp lúc bản cập nhật gặp sự cố."
+    }
+  },
+  {
+    "id": "phr-1316",
+    "headwordOrChunkEn": "branch off",
+    "category": "phrasal_verbs",
+    "topic": "version_control",
+    "level": "developing",
+    "originalSentenceEn": "Make sure you branch off main rather than working directly on an outdated release branch.",
+    "meaningInContextVi": "tách tạo một nhánh mã nguồn mới từ một nhánh gốc",
+    "simpleEnDefinition": "to create a new code branch starting from an existing branch in version control",
+    "pronunciationTipEn": "Link 'branch off' with a clear /tʃ/ sound into /ɔːf/, stressing 'off'.",
+    "collocations": ["branch off main", "branch off develop", "branch off the latest commit"],
+    "secondExampleEn": "Before building the search filter, I branched off the authentication branch because I needed its helper utilities.",
+    "secondExampleVi": "Trước khi xây dựng bộ lọc tìm kiếm, tôi đã tách nhánh từ nhánh xác thực vì tôi cần các hàm tiện ích của nó.",
+    "commonMistakeVi": "Không dùng 'split out a branch from'; cụm động từ chuẩn trong Git là 'branch off' hoặc 'create a branch from'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi hướng dẫn quy trình làm việc với Git trong nhóm phát triển."
+    }
+  },
+  {
+    "id": "phr-1317",
+    "headwordOrChunkEn": "merge in",
+    "category": "phrasal_verbs",
+    "topic": "version_control",
+    "level": "developing",
+    "originalSentenceEn": "Please merge in the latest fixes from main before asking the QA team to retest your ticket.",
+    "meaningInContextVi": "gộp các thay đổi từ nhánh khác vào nhánh hiện tại",
+    "simpleEnDefinition": "to combine commits or changes from another branch into your current branch",
+    "pronunciationTipEn": "Stress 'merge' and link the final /dʒ/ smoothly into 'in' (/mɜːrdʒɪn/).",
+    "collocations": ["merge in upstream changes", "merge in a pull request", "merge in bug fixes"],
+    "secondExampleEn": "Once both reviewers approve, the release manager will merge in our feature branch tonight.",
+    "secondExampleVi": "Ngay khi cả hai người duyệt đồng ý, người phụ trách phát hành sẽ gộp nhánh tính năng của chúng tôi vào tối nay.",
+    "commonMistakeVi": "Tránh nói 'combine code into' khi nói về Git; hãy dùng 'merge in' hoặc 'merge X into Y' cho đúng ngữ cảnh quản lý phiên bản.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Hữu ích khi nhắc đồng đội cập nhật mã nguồn mới nhất trước khi kiểm thử."
+    }
+  },
+  {
+    "id": "phr-1318",
+    "headwordOrChunkEn": "push through",
+    "category": "phrasal_verbs",
+    "topic": "deadlines",
+    "level": "independent",
+    "originalSentenceEn": "We had to push through a hotfix before five o'clock so customers could still download invoices.",
+    "meaningInContextVi": "thúc đẩy thông qua và đưa bản sửa lỗi lên hệ thống kịp hạn gấp",
+    "simpleEnDefinition": "to get an urgent change approved, merged, or released quickly despite tight constraints",
+    "pronunciationTipEn": "Stress 'through' slightly more than 'push', keeping the /ʃ/ and /θ/ sounds distinct.",
+    "collocations": ["push through a hotfix", "push through a release", "push through an emergency patch"],
+    "secondExampleEn": "Engineering leads agreed to push through the security patch outside our normal release window.",
+    "secondExampleVi": "Các trưởng nhóm kỹ thuật đã đồng ý đẩy nhanh bản vá bảo mật ra ngoài khung giờ phát hành thông thường.",
+    "commonMistakeVi": "Đừng nhầm với 'push code' (chỉ hành động đẩy commit lên kho lưu trữ); 'push through' nhấn mạnh việc vượt qua quy trình gấp để kịp tiến độ.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng tự nhiên khi nói về các bản vá khẩn cấp sát hạn chót."
+    }
+  },
+  {
+    "id": "phr-1319",
+    "headwordOrChunkEn": "iron out",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "independent",
+    "originalSentenceEn": "The core feature works well, and we just need one more day to iron out a few layout glitches.",
+    "meaningInContextVi": "xử lý dứt điểm những lỗi nhỏ hoặc trục trặc còn sót lại",
+    "simpleEnDefinition": "to resolve small remaining bugs, edge cases, or disagreements",
+    "pronunciationTipEn": "Pronounce 'iron' as /ˈaɪ.ərn/ and link it smoothly into 'out' (/aɪərˈnaʊt/).",
+    "collocations": ["iron out bugs", "iron out edge cases", "iron out minor issues"],
+    "secondExampleEn": "Our QA engineer helped iron out several validation quirks before the public beta launch.",
+    "secondExampleVi": "Kỹ sư kiểm thử của chúng tôi đã giúp giải quyết dứt điểm nhiều lỗi kiểm tra dữ liệu trước khi ra mắt bản thử nghiệm công khai.",
+    "commonMistakeVi": "Tránh dùng 'iron out' cho các sự cố sập toàn bộ hệ thống; cụm này phù hợp nhất với các lỗi nhỏ hoặc chi tiết lặt vặt cần làm mượt.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Rất hay dùng trong buổi họp tiến độ khi tính năng chính đã xong và chỉ còn tinh chỉnh."
+    }
+  },
+  {
+    "id": "phr-1320",
+    "headwordOrChunkEn": "narrow down",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "Checking the network tab helped us narrow down the error to a single malformed JSON payload.",
+    "meaningInContextVi": "thu hẹp phạm vi tìm kiếm để khoanh vùng nguyên nhân lỗi",
+    "simpleEnDefinition": "to reduce the number of possible causes until only the likely ones remain",
+    "pronunciationTipEn": "Stress 'narrow' on the first syllable and give equal emphasis to 'down'.",
+    "collocations": ["narrow down the cause", "narrow down the scope", "narrow down the failing test"],
+    "secondExampleEn": "Using binary search on git history allowed me to narrow down the exact commit that broke the build.",
+    "secondExampleVi": "Việc dùng tìm kiếm nhị phân trên lịch sử Git giúp tôi khoanh vùng chính xác commit đã làm hỏng bản dựng.",
+    "commonMistakeVi": "Nhiều người viết thiếu giới từ thành 'narrow the problem'; cần giữ 'down' và thường đi kèm giới từ 'to' khi chỉ kết quả khoanh vùng.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng hiệu quả khi trình bày phương pháp loại trừ để tìm lỗi."
+    }
+  },
+  {
+    "id": "phr-1321",
+    "headwordOrChunkEn": "rule out",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "independent",
+    "originalSentenceEn": "We ran the query directly against the database to rule out any caching issues in the API layer.",
+    "meaningInContextVi": "loại trừ một khả năng gây lỗi sau khi đã kiểm chứng",
+    "simpleEnDefinition": "to prove or decide that something is not the cause of a problem",
+    "pronunciationTipEn": "Link 'rule' and 'out' as /ruːˈlaʊt/, placing main stress on 'out'.",
+    "collocations": ["rule out a network issue", "rule out a regression", "cannot rule out"],
+    "secondExampleEn": "Until we inspect the memory dump, we cannot rule out a thread leak in the worker pool.",
+    "secondExampleVi": "Cho đến khi kiểm tra bản kết xuất bộ nhớ, chúng ta chưa thể loại trừ khả năng rò rỉ luồng trong nhóm xử lý nền.",
+    "commonMistakeVi": "Không dùng 'delete the possibility' hay 'remove out'; cụm tự nhiên để loại bỏ giả thuyết khi điều tra lỗi là 'rule out'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Phù hợp để nêu lập luận loại trừ nguyên nhân trong báo cáo sự cố."
+    }
+  },
+  {
+    "id": "phr-1322",
+    "headwordOrChunkEn": "walk through",
+    "category": "phrasal_verbs",
+    "topic": "team_standups",
+    "level": "foundation",
+    "originalSentenceEn": "After stand-up, Maya offered to walk me through the authentication middleware step by step.",
+    "meaningInContextVi": "giải thích và dẫn dắt người khác đi qua từng bước của đoạn mã hoặc quy trình",
+    "simpleEnDefinition": "to explain code, a process, or a document carefully from start to finish",
+    "pronunciationTipEn": "Keep the 'l' in 'walk' silent (/wɔːk/), and stress 'through' when used at the end of a clause.",
+    "collocations": ["walk someone through the code", "walk through the architecture", "walk through a demo"],
+    "secondExampleEn": "Let me walk the team through our deployment checklist before we freeze the release branch.",
+    "secondExampleVi": "Hãy để tôi điểm qua từng bước trong danh sách kiểm tra triển khai cho cả nhóm trước khi đóng băng nhánh phát hành.",
+    "commonMistakeVi": "Tránh nói 'explain me through' hoặc bỏ mất tân ngữ chỉ người khi dùng cấu trúc 'walk [ai đó] through [cái gì]'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng hằng ngày khi đề nghị hướng dẫn đồng nghiệp mới hoặc trình bày bản demo."
+    }
+  },
+  {
+    "id": "phr-1323",
+    "headwordOrChunkEn": "wrap up",
+    "category": "phrasal_verbs",
+    "topic": "team_standups",
+    "level": "foundation",
+    "originalSentenceEn": "I should be able to wrap up the unit tests for the billing service before lunch.",
+    "meaningInContextVi": "hoàn tất nốt phần việc hoặc kết thúc một cuộc họp",
+    "simpleEnDefinition": "to finish a task, ticket, or meeting cleanly",
+    "pronunciationTipEn": "Keep 'w' silent in 'wrap' (/ræp/), and link smoothly into 'up' (/ræˈpʌp/).",
+    "collocations": ["wrap up a ticket", "wrap up stand-up", "wrap up the sprint"],
+    "secondExampleEn": "Let's wrap up the stand-up now and take the database discussion into a separate thread.",
+    "secondExampleVi": "Chúng ta kết thúc buổi stand-up tại đây nhé và chuyển phần thảo luận về cơ sở dữ liệu sang một luồng chat riêng.",
+    "commonMistakeVi": "Đừng nhầm với 'pack up' (thu dọn đồ đạc); khi nói về hoàn thành công việc hay kết thúc cuộc họp đúng giờ, dùng 'wrap up'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cực kỳ thông dụng khi báo cáo tiến độ sắp xong trong buổi họp đầu ngày."
+    }
+  },
+  {
+    "id": "phr-1324",
+    "headwordOrChunkEn": "follow up on",
+    "category": "phrasal_verbs",
+    "topic": "team_standups",
+    "level": "developing",
+    "originalSentenceEn": "I will follow up on the design feedback with the product manager right after this call.",
+    "meaningInContextVi": "theo dõi, hỏi lại hoặc xử lý tiếp một đầu việc đang chờ phản hồi",
+    "simpleEnDefinition": "to check the status of an earlier request, issue, or action item",
+    "pronunciationTipEn": "Link 'follow up' with a slight /w/ glide (/ˈfɒl.oʊ.wʌp/), and keep 'on' unstressed.",
+    "collocations": ["follow up on a ticket", "follow up on a bug report", "follow up on feedback"],
+    "secondExampleEn": "Did anyone follow up on the SSL certificate warning that popped up in staging yesterday?",
+    "secondExampleVi": "Đã có ai kiểm tra tiếp cảnh báo chứng chỉ SSL xuất hiện trên môi trường staging hôm qua chưa?",
+    "commonMistakeVi": "Người học hay quên giới từ 'on' khi có tân ngữ phía sau, hoặc viết nhầm thành 'follow up with' khi tân ngữ là một sự việc thay vì một người.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi nhận trách nhiệm theo sát một vấn đề chưa khép lại."
+    }
+  },
+  {
+    "id": "phr-1325",
+    "headwordOrChunkEn": "hand over",
+    "category": "phrasal_verbs",
+    "topic": "team_standups",
+    "level": "developing",
+    "originalSentenceEn": "Before going on leave, I need to hand over the on-call rotation and open tickets to David.",
+    "meaningInContextVi": "bàn giao quyền phụ trách công việc hoặc trực sự cố cho người khác",
+    "simpleEnDefinition": "to pass responsibility for a task, project, or duty to another teammate",
+    "pronunciationTipEn": "Link the /d/ of 'hand' into 'over' as /hænˈdoʊ.vər/, stressing 'o' in 'over'.",
+    "collocations": ["hand over a ticket", "hand over on-call duty", "hand over ownership"],
+    "secondExampleEn": "Once the backend endpoint is documented, we can hand it over to the mobile team for integration.",
+    "secondExampleVi": "Ngay khi endpoint phía backend được viết tài liệu xong, chúng ta có thể bàn giao cho nhóm di động để tích hợp.",
+    "commonMistakeVi": "Không dùng 'give over' cho việc bàn giao công việc chuyên môn; hãy dùng 'hand over [việc] to [ai]'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng tự nhiên khi nói về chuyển giao công việc trước kỳ nghỉ hoặc giữa các nhóm."
+    }
+  },
+  {
+    "id": "phr-1326",
+    "headwordOrChunkEn": "sync up",
+    "category": "phrasal_verbs",
+    "topic": "team_standups",
+    "level": "developing",
+    "originalSentenceEn": "Let's sync up for ten minutes after stand-up so our API schema matches what the frontend expects.",
+    "meaningInContextVi": "trao đổi nhanh để đồng bộ thông tin và thống nhất cách làm giữa các thành viên",
+    "simpleEnDefinition": "to meet briefly with teammates to align plans, progress, or technical details",
+    "pronunciationTipEn": "Pronounce 'sync' like 'sink' (/sɪŋk/) and link cleanly into 'up' (/sɪŋˈkʌp/).",
+    "collocations": ["sync up after stand-up", "sync up with frontend", "sync up on priorities"],
+    "secondExampleEn": "Because our teams work across two time zones, we sync up twice a week over video.",
+    "secondExampleVi": "Vì hai nhóm làm việc ở hai múi giờ khác nhau, chúng tôi trao đổi đồng bộ hai lần mỗi tuần qua video.",
+    "commonMistakeVi": "Tránh viết là 'synch up' dù thỉnh thoảng thấy trên mạng; chính tả chuẩn hiện đại trong công việc là 'sync up'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ phổ biến trong môi trường Agile để hẹn trao đổi ngắn ngoài buổi họp chung."
+    }
+  },
+  {
+    "id": "phr-1327",
+    "headwordOrChunkEn": "fall behind",
+    "category": "phrasal_verbs",
+    "topic": "deadlines",
+    "level": "developing",
+    "originalSentenceEn": "Our squad started to fall behind schedule after an unexpected security audit took three days.",
+    "meaningInContextVi": "bị chậm tiến độ so với kế hoạch đã đề ra",
+    "simpleEnDefinition": "to make less progress than planned and risk missing a target date",
+    "pronunciationTipEn": "Stress the second syllable of 'behind' (/bɪˈhaɪnd/), keeping 'fall' steady.",
+    "collocations": ["fall behind schedule", "fall behind on sprint goals", "fall behind on reviews"],
+    "secondExampleEn": "If we keep adding unestimated tasks mid-sprint, we will definitely fall behind.",
+    "secondExampleVi": "Nếu chúng ta cứ thêm các đầu việc chưa ước lượng vào giữa sprint, chắc chắn chúng ta sẽ bị trễ tiến độ.",
+    "commonMistakeVi": "Nhiều người nhầm thành 'late behind' hoặc 'go behind'; động từ chuẩn đi với 'schedule' để chỉ trễ nhịp là 'fall behind'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng để cảnh báo sớm rủi ro chậm tiến độ một cách chuyên nghiệp."
+    }
+  },
+  {
+    "id": "phr-1328",
+    "headwordOrChunkEn": "catch up on",
+    "category": "phrasal_verbs",
+    "topic": "deadlines",
+    "level": "developing",
+    "originalSentenceEn": "I blocked off Friday morning to catch up on overdue pull request reviews and release notes.",
+    "meaningInContextVi": "làm bù cho kịp phần việc hoặc thông tin đã bị tồn đọng",
+    "simpleEnDefinition": "to complete work that piled up while you were busy with something else",
+    "pronunciationTipEn": "Link 'catch up' as /kæˈtʃʌp/, stressing 'up' and keeping 'on' light.",
+    "collocations": ["catch up on reviews", "catch up on documentation", "catch up on tech debt"],
+    "secondExampleEn": "After returning from sick leave, she spent Monday afternoon catching up on Slack threads and Jira updates.",
+    "secondExampleVi": "Sau khi đi làm lại sau ngày nghỉ ốm, cô ấy dành cả chiều thứ Hai để xem bù các chuỗi tin nhắn Slack và cập nhật trên Jira.",
+    "commonMistakeVi": "Tránh nhầm 'catch up with' (đuổi kịp ai đó hoặc nắm bắt tin tức cùng ai) với 'catch up on' (làm bù công việc tồn đọng).",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Hữu ích khi báo cáo kế hoạch giải quyết các việc bị dồn lại."
+    }
+  },
+  {
+    "id": "phr-1329",
+    "headwordOrChunkEn": "hold off on",
+    "category": "phrasal_verbs",
+    "topic": "deployment",
+    "level": "independent",
+    "originalSentenceEn": "Let's hold off on merging the pricing refactor until the analytics events are verified.",
+    "meaningInContextVi": "tạm hoãn việc thực hiện một thao tác hoặc thay đổi để chờ điều kiện phù hợp",
+    "simpleEnDefinition": "to delay doing or releasing something for a short time until a condition is met",
+    "pronunciationTipEn": "Link 'hold off' as /hoʊlˈdɔːf/, stressing 'off'.",
+    "collocations": ["hold off on merging", "hold off on deploying", "hold off on refactoring"],
+    "secondExampleEn": "The tech lead asked us to hold off on upgrading React until after the holiday traffic peak.",
+    "secondExampleVi": "Trưởng nhóm kỹ thuật yêu cầu chúng tôi tạm hoãn việc nâng cấp React cho đến sau đợt cao điểm lưu lượng dịp lễ.",
+    "commonMistakeVi": "Khi theo sau là danh từ hoặc V-ing, cần giữ đủ cả 'off' và 'on' ('hold off on deploying'), không bỏ 'on'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cách diễn đạt lịch sự khi đề xuất tạm dừng gộp code hoặc phát hành."
+    }
+  },
+  {
+    "id": "phr-1330",
+    "headwordOrChunkEn": "sign off on",
+    "category": "phrasal_verbs",
+    "topic": "code_review",
+    "level": "independent",
+    "originalSentenceEn": "Two senior engineers need to sign off on any change that touches the billing permissions.",
+    "meaningInContextVi": "phê duyệt chính thức cho một thay đổi hoặc bản phát hành",
+    "simpleEnDefinition": "to give formal approval for code, a design, or a release to move forward",
+    "pronunciationTipEn": "Stress 'off' and link 'sign off' cleanly (/saɪˈnɔːf/).",
+    "collocations": ["sign off on a pull request", "sign off on a release", "sign off on the architecture"],
+    "secondExampleEn": "Once QA signs off on the release candidate, we will promote it to production.",
+    "secondExampleVi": "Ngay khi đội QA phê duyệt bản ứng viên phát hành, chúng tôi sẽ đưa nó lên môi trường production.",
+    "commonMistakeVi": "Không dịch thành 'sign on' (ký hợp đồng hoặc đăng nhập); muốn nói phê duyệt chính thức một đầu việc, hãy dùng 'sign off on'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng trong quy trình duyệt code, kiểm thử và chốt phát hành."
+    }
+  },
+  {
+    "id": "phr-1331",
+    "headwordOrChunkEn": "zero in on",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "advanced",
+    "originalSentenceEn": "By comparing healthy and failing traces, we managed to zero in on a timeout inside the auth service.",
+    "meaningInContextVi": "tập trung nhắm thẳng vào đúng điểm gây lỗi cụ thể",
+    "simpleEnDefinition": "to focus all attention directly on a specific cause, line, or component",
+    "pronunciationTipEn": "Stress 'zero' on the first syllable and link 'in on' smoothly (/ɪˈnɒn/).",
+    "collocations": ["zero in on the root cause", "zero in on a bottleneck", "zero in on the failing module"],
+    "secondExampleEn": "The profiler helped us zero in on the exact loop that was allocating gigabytes of memory.",
+    "secondExampleVi": "Công cụ đo hiệu năng đã giúp chúng tôi nhắm trúng vòng lặp đang cấp phát hàng gigabyte bộ nhớ.",
+    "commonMistakeVi": "Tránh nhầm với 'focus on' ở mức chung chung; 'zero in on' mang sắc thái sắc bén hơn khi đã thu hẹp và khóa đúng mục tiêu.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Giúp câu mô tả quá trình chẩn đoán lỗi trở nên chính xác và giàu hình ảnh hơn."
+    }
+  },
+  {
+    "id": "phr-1332",
+    "headwordOrChunkEn": "strip out",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "Our build script automatically strips out debug console statements before bundling for production.",
+    "meaningInContextVi": "loại bỏ sạch các đoạn mã, dữ liệu hoặc thành phần không cần thiết",
+    "simpleEnDefinition": "to completely remove unnecessary code, metadata, or dependencies from a system",
+    "pronunciationTipEn": "Stress 'out' and link the /p/ of 'strip' into 'out' (/strɪˈpaʊt/).",
+    "collocations": ["strip out debug logs", "strip out unused code", "strip out sensitive fields"],
+    "secondExampleEn": "Make sure the logger strips out personal tokens before writing request bodies to disk.",
+    "secondExampleVi": "Hãy bảo đảm bộ ghi log loại bỏ hết các token cá nhân trước khi ghi nội dung yêu cầu xuống ổ đĩa.",
+    "commonMistakeVi": "Khác với 'delete' thông thường, 'strip out' nhấn mạnh việc tách bỏ một lớp hoặc thành phần thừa khỏi cấu trúc lớn hơn.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi nói về tối ưu hóa gói build hoặc làm sạch dữ liệu nhạy cảm."
+    }
+  },
+  {
+    "id": "phr-1333",
+    "headwordOrChunkEn": "comment out",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "foundation",
+    "originalSentenceEn": "Do not leave old tests commented out in the repository just to make the CI pipeline pass.",
+    "meaningInContextVi": "biến đoạn mã thành chú thích để tạm thời vô hiệu hóa khi chạy chương trình",
+    "simpleEnDefinition": "to turn lines of code into comments so they do not run during testing or execution",
+    "pronunciationTipEn": "Stress 'COM-ment' on the first syllable and link the final /t/ lightly into 'out'.",
+    "collocations": ["comment out a block of code", "comment out a failing test", "temporarily comment out"],
+    "secondExampleEn": "I commented out the animation hook for a moment to confirm whether it caused the flicker.",
+    "secondExampleVi": "Tôi đã tạm ẩn đoạn hook hiệu ứng trong giây lát để kiểm tra xem nó có phải nguyên nhân gây nhấp nháy giao diện hay không.",
+    "commonMistakeVi": "Nhiều bạn viết nhầm thành 'command out' hoặc 'make it a comment'; trong lập trình, cụm chuẩn duy nhất là 'comment out'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ thiết yếu trong code review và thử nghiệm nhanh khi sửa lỗi."
+    }
+  },
+  {
+    "id": "phr-1334",
+    "headwordOrChunkEn": "step through",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "Put a breakpoint on line 42 and step through the loop to see where the index turns negative.",
+    "meaningInContextVi": "chạy kiểm tra từng dòng mã một bằng trình gỡ lỗi",
+    "simpleEnDefinition": "to execute a program one line at a time in a debugger to inspect variables",
+    "pronunciationTipEn": "Stress 'step' and pronounce 'through' with a clear /θ/ sound.",
+    "collocations": ["step through the debugger", "step through a function", "step through line by line"],
+    "secondExampleEn": "Stepping through the reducer revealed that two state updates were overwriting each other.",
+    "secondExampleVi": "Việc chạy từng bước qua hàm reducer đã cho thấy hai lần cập nhật trạng thái đang ghi đè lên nhau.",
+    "commonMistakeVi": "Đừng nhầm với 'walk through' (giải thích cho người khác); 'step through' thường dùng khi chạy từng dòng lệnh trong IDE hoặc debugger.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi hướng dẫn đồng nghiệp cách tái hiện và quan sát giá trị biến."
+    }
+  },
+  {
+    "id": "phr-1335",
+    "headwordOrChunkEn": "break down",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "foundation",
+    "originalSentenceEn": "During sprint planning, we should break down the export epic into smaller, shippable tickets.",
+    "meaningInContextVi": "chia nhỏ một yêu cầu hoặc tính năng lớn thành các đầu việc dễ quản lý",
+    "simpleEnDefinition": "to divide a large feature or problem into smaller, manageable tasks",
+    "pronunciationTipEn": "Stress 'down' when using the verb ('break DOWN'), and link /k/ into /d/ smoothly.",
+    "collocations": ["break down an epic", "break down tasks", "break down a complex bug"],
+    "secondExampleEn": "Breaking the migration down into three phases reduced the risk of downtime.",
+    "secondExampleVi": "Việc chia nhỏ quá trình chuyển đổi thành ba giai đoạn đã giúp giảm rủi ro gián đoạn hệ thống.",
+    "commonMistakeVi": "Trong ngữ cảnh Agile, 'break down' mang nghĩa phân rã công việc (khác với nghĩa 'bị hỏng/ngừng hoạt động' khi không có tân ngữ).",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng trong lập kế hoạch sprint hoặc khi phân tích bài toán kỹ thuật lớn."
+    }
+  },
+  {
+    "id": "phr-1336",
+    "headwordOrChunkEn": "set up",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "foundation",
+    "originalSentenceEn": "New hires usually spend their first afternoon setting up their SSH keys and local database.",
+    "meaningInContextVi": "cài đặt và cấu hình môi trường hoặc công cụ để sẵn sàng làm việc",
+    "simpleEnDefinition": "to configure software, tools, or environments so they are ready to use",
+    "pronunciationTipEn": "Link 'set' and 'up' as /seˈtʌp/, placing main stress on 'up' for the verb.",
+    "collocations": ["set up a local environment", "set up CI/CD", "set up test fixtures"],
+    "secondExampleEn": "We set up automated linting hooks so formatting errors never reach code review.",
+    "secondExampleVi": "Chúng tôi đã thiết lập các hook kiểm tra định dạng tự động để lỗi trình bày không bao giờ lọt vào bước duyệt code.",
+    "commonMistakeVi": "Phân biệt 'set up' (hai từ, là động từ) và 'setup' (viết liền một từ, là danh từ hoặc tính từ ghép).",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Từ vựng nền tảng khi mô tả cấu hình dự án và tự động hóa."
+    }
+  },
+  {
+    "id": "phr-1337",
+    "headwordOrChunkEn": "tear down",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "Every integration suite must tear down its mock servers after finishing so ports are freed.",
+    "meaningInContextVi": "dọn dẹp và hủy bỏ môi trường hoặc tài nguyên tạm sau khi kiểm thử xong",
+    "simpleEnDefinition": "to shut down and clean up temporary test environments, containers, or resources",
+    "pronunciationTipEn": "Pronounce 'tear' to rhyme with 'care' (/teər/), and stress 'down'.",
+    "collocations": ["tear down an environment", "tear down test data", "tear down containers"],
+    "secondExampleEn": "Our preview workflow spins up a review app on PR open and tears it down automatically on merge.",
+    "secondExampleVi": "Quy trình xem trước của chúng tôi dựng một ứng dụng kiểm tra khi mở PR và tự động gỡ bỏ nó khi đã gộp nhánh.",
+    "commonMistakeVi": "Cẩn thận phát âm 'tear' là /teər/ (xé/dỡ), không đọc thành /tɪər/ (giọt nước mắt).",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cặp đối lập tự nhiên của 'spin up' hoặc 'set up' trong kiểm thử tự động."
+    }
+  },
+  {
+    "id": "phr-1338",
+    "headwordOrChunkEn": "clean up",
+    "category": "phrasal_verbs",
+    "topic": "version_control",
+    "level": "foundation",
+    "originalSentenceEn": "Before opening the pull request, take five minutes to clean up your commit history and unused imports.",
+    "meaningInContextVi": "dọn dẹp cho gọn gàng lại lịch sử commit, nhánh hoặc mã nguồn",
+    "simpleEnDefinition": "to tidy messy code, branches, or commit messages before sharing your work",
+    "pronunciationTipEn": "Link the /n/ in 'clean' smoothly into 'up' (/kliːˈnʌp/), stressing 'up'.",
+    "collocations": ["clean up commit history", "clean up stale branches", "clean up legacy code"],
+    "secondExampleEn": "We scheduled a maintenance afternoon to clean up old feature flags left over from last quarter.",
+    "secondExampleVi": "Chúng tôi đã dành một buổi chiều bảo trì để dọn dẹp các feature flag cũ còn sót lại từ quý trước.",
+    "commonMistakeVi": "Phân biệt động từ 'clean up' (dọn dẹp) với danh từ 'cleanup' (đợt dọn dẹp, viết liền).",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng thường xuyên trong đánh giá mã nguồn và bảo trì dự án."
+    }
+  },
+  {
+    "id": "phr-1339",
+    "headwordOrChunkEn": "wire up",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "The UI components are already built, so I just need to wire up the API endpoints this afternoon.",
+    "meaningInContextVi": "kết nối các thành phần giao diện, đường dẫn hoặc dịch vụ lại để chạy thật",
+    "simpleEnDefinition": "to connect separate modules, endpoints, or UI elements so data flows between them",
+    "pronunciationTipEn": "Pronounce 'wire' as /ˈwaɪ.ər/ and link the final /r/ into 'up' (/waɪəˈrʌp/).",
+    "collocations": ["wire up an endpoint", "wire up event handlers", "wire up dependencies"],
+    "secondExampleEn": "Once we wire up the webhook listener to our queue, failed payments will trigger automatic retries.",
+    "secondExampleVi": "Một khi chúng ta nối bộ lắng nghe webhook vào hàng đợi, các giao dịch thanh toán lỗi sẽ tự động kích hoạt thử lại.",
+    "commonMistakeVi": "Tránh nói 'connect up' vốn nghe khá thô; kỹ sư bản ngữ chuộng 'wire up' khi nói về nối tầng giao diện với dữ liệu.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng rất tự nhiên trong báo cáo tiến độ phát triển tính năng."
+    }
+  },
+  {
+    "id": "phr-1340",
+    "headwordOrChunkEn": "swap out",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "Because we hid the storage logic behind an interface, we can swap out S3 for another provider easily.",
+    "meaningInContextVi": "thay thế một thư viện, dịch vụ hoặc thành phần này bằng một lựa chọn khác",
+    "simpleEnDefinition": "to replace one library, module, or service with another while keeping the rest intact",
+    "pronunciationTipEn": "Stress 'out' and link the /p/ in 'swap' lightly into 'out' (/swɒˈpaʊt/).",
+    "collocations": ["swap out a library", "swap out the backend", "swap out deprecated calls"],
+    "secondExampleEn": "We swapped out the heavy date library for native browser APIs to shrink the bundle size.",
+    "secondExampleVi": "Chúng tôi đã thay thư viện xử lý ngày tháng cồng kềnh bằng API có sẵn của trình duyệt để giảm dung lượng gói mã.",
+    "commonMistakeVi": "Thường dùng cấu trúc 'swap out X for Y' để chỉ rõ cái bị bỏ đi và cái được đưa vào thay thế.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Hữu ích khi thảo luận về thiết kế mô-đun hoặc nâng cấp công nghệ."
+    }
+  },
+  {
+    "id": "phr-1341",
+    "headwordOrChunkEn": "scale up",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "developing",
+    "originalSentenceEn": "Our cluster can automatically scale up worker nodes whenever the job queue exceeds five hundred items.",
+    "meaningInContextVi": "mở rộng thêm năng lực xử lý hoặc số lượng máy chủ khi tải tăng",
+    "simpleEnDefinition": "to increase system capacity, server count, or resources to handle heavier load",
+    "pronunciationTipEn": "Link the /l/ of 'scale' into 'up' (/skeɪˈlʌp/), with clear stress on 'up'.",
+    "collocations": ["scale up instances", "scale up capacity", "scale up workers"],
+    "secondExampleEn": "Before the flash sale begins, ops will scale up the read replicas to avoid database timeouts.",
+    "secondExampleVi": "Trước khi đợt giảm giá chớp nhoáng bắt đầu, đội vận hành sẽ tăng cường các bản sao đọc để tránh quá thời gian chờ cơ sở dữ liệu.",
+    "commonMistakeVi": "Tránh nhầm 'scale up' (tăng năng lực hệ thống) với 'enlarge' (phóng to kích thước vật lý).",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Từ vựng cốt lõi khi bàn về kiến trúc chịu tải và hiệu năng hệ thống."
+    }
+  },
+  {
+    "id": "phr-1342",
+    "headwordOrChunkEn": "stub out",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "advanced",
+    "originalSentenceEn": "While waiting for the external sandbox key, I stubbed out the payment gateway so UI work could continue.",
+    "meaningInContextVi": "tạo hàm hoặc dữ liệu giả tối giản làm chỗ giữ để phát triển và kiểm thử tiếp",
+    "simpleEnDefinition": "to write a minimal temporary stand-in value function or response so other code can compile or run tests",
+    "pronunciationTipEn": "Link the /b/ in 'stub' smoothly into 'out' (/stʌˈbaʊt/), stressing 'out'.",
+    "collocations": ["stub out an API", "stub out a method", "stub out network calls"],
+    "secondExampleEn": "In unit tests, we stub out system clock calls so expiration checks remain deterministic.",
+    "secondExampleVi": "Trong kiểm thử đơn vị, chúng tôi thay thế tạm các lệnh gọi đồng hồ hệ thống để việc kiểm tra hết hạn luôn cho kết quả ổn định.",
+    "commonMistakeVi": "Phân biệt nhẹ: 'stub out' thường tạo hàm giữ chỗ trả về giá trị cố định, còn 'mock out' nhấn mạnh giả lập hành vi để kiểm tra số lần gọi.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi giải thích cách không bị nghẽn tiến độ lúc chờ dịch vụ bên thứ ba."
+    }
+  },
+  {
+    "id": "phr-1343",
+    "headwordOrChunkEn": "mock out",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "independent",
+    "originalSentenceEn": "Remember to mock out the email client in your test suite so CI does not send real messages.",
+    "meaningInContextVi": "giả lập thành phần phụ thuộc bên ngoài trong bài kiểm thử tự động",
+    "simpleEnDefinition": "to replace real dependencies with simulated objects during automated testing",
+    "pronunciationTipEn": "Stress 'mock' and 'out' evenly, linking the /k/ softly into 'out' (/mɒˈkaʊt/).",
+    "collocations": ["mock out external services", "mock out database calls", "mock out dependencies"],
+    "secondExampleEn": "If you mock out every single helper, your test might pass even when the real integration is broken.",
+    "secondExampleVi": "Nếu bạn giả lập mọi hàm phụ trợ, bài kiểm thử có thể vẫn đạt ngay cả khi phần tích hợp thật đang bị lỗi.",
+    "commonMistakeVi": "Tránh nói 'fake out' trong tài liệu kỹ thuật; từ chuẩn ngành cho kiểm thử phần mềm là 'mock out' hoặc 'mock'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Rất hữu ích khi thảo luận chiến lược viết test và đánh đổi độ tin cậy."
+    }
+  },
+  {
+    "id": "phr-1344",
+    "headwordOrChunkEn": "flag up",
+    "category": "phrasal_verbs",
+    "topic": "team_standups",
+    "level": "independent",
+    "originalSentenceEn": "I want to flag up a potential delay on the analytics dashboard because the tracking schema changed.",
+    "meaningInContextVi": "báo sớm để cả nhóm lưu ý về một rủi ro hoặc điểm nghẽn sắp xảy ra",
+    "simpleEnDefinition": "to draw the team's attention to a risk, blocker, or issue early",
+    "pronunciationTipEn": "Link the /g/ of 'flag' into 'up' (/flæˈgʌp/), stressing 'flag' or 'up' depending on emphasis.",
+    "collocations": ["flag up a blocker", "flag up a risk", "flag up an inconsistency"],
+    "secondExampleEn": "Thanks for flagging up that edge case during stand-up before we locked the API contract.",
+    "secondExampleVi": "Cảm ơn bạn đã nêu sớm trường hợp ngoại lệ đó trong buổi stand-up trước khi chúng ta chốt cấu trúc API.",
+    "commonMistakeVi": "Trong tiếng Anh Anh và môi trường công sở, 'flag up' rất phổ biến để báo rủi ro sớm; đừng nhầm với 'give up' hay 'put up'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng trong buổi họp đầu ngày để báo vấn đề phát sinh một cách chủ động."
+    }
+  },
+  {
+    "id": "phr-1345",
+    "headwordOrChunkEn": "chase up",
+    "category": "phrasal_verbs",
+    "topic": "deadlines",
+    "level": "independent",
+    "originalSentenceEn": "Could you chase up the security team on our vendor review so we don't miss Thursday's launch?",
+    "meaningInContextVi": "nhắc nhở hoặc hối thúc nhẹ để nhận được phản hồi kịp tiến độ",
+    "simpleEnDefinition": "to politely remind someone to finish an overdue task or reply",
+    "pronunciationTipEn": "Link the /s/ of 'chase' into 'up' (/tʃeɪˈsʌp/), stressing 'up'.",
+    "collocations": ["chase up a review", "chase up a teammate", "chase up approval"],
+    "secondExampleEn": "I chased up the backend owner on Slack, and she promised to merge the fix before noon.",
+    "secondExampleVi": "Tôi đã nhắn nhắc người phụ trách backend trên Slack, và cô ấy hứa sẽ gộp bản sửa lỗi trước buổi trưa.",
+    "commonMistakeVi": "Tránh dùng 'push someone' quá gắt trong giao tiếp đồng nghiệp; 'chase up' diễn tả việc theo sát nhắc việc tự nhiên hơn.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Phù hợp khi cần theo dõi các phê duyệt bị chậm mà vẫn giữ thái độ hợp tác."
+    }
+  },
+  {
+    "id": "phr-1346",
+    "headwordOrChunkEn": "push back",
+    "category": "phrasal_verbs",
+    "topic": "deadlines",
+    "level": "independent",
+    "originalSentenceEn": "We need to push back the release date by two days if we want full regression coverage.",
+    "meaningInContextVi": "lùi lại hạn chót hoặc phản đối một yêu cầu thiếu thực tế",
+    "simpleEnDefinition": "to move a deadline later or resist an unrealistic request",
+    "pronunciationTipEn": "Stress 'back' for the verb ('push BACK'), and 'push' for the noun 'pushback'.",
+    "collocations": ["push back a deadline", "push back the launch", "push back on scope"],
+    "secondExampleEn": "The engineering manager pushed back on adding new animations three days before code freeze.",
+    "secondExampleVi": "Quản lý kỹ thuật đã phản đối việc thêm hiệu ứng mới khi chỉ còn ba ngày là đóng băng mã nguồn.",
+    "commonMistakeVi": "Phân biệt hai nghĩa: 'push back a date' (lùi lịch về sau) và 'push back on a request' (từ chối hoặc thương lượng lại yêu cầu).",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cực kỳ hữu ích khi thương lượng lại phạm vi công việc hoặc ngày bàn giao."
+    }
+  },
+  {
+    "id": "phr-1347",
+    "headwordOrChunkEn": "cut over",
+    "category": "phrasal_verbs",
+    "topic": "deployment",
+    "level": "advanced",
+    "originalSentenceEn": "We plan to cut over from the legacy billing engine to the new service at midnight on Sunday.",
+    "meaningInContextVi": "chuyển đổi lưu lượng vận hành thật từ hệ thống cũ sang hệ thống mới",
+    "simpleEnDefinition": "to switch live operations from an old system to a new one",
+    "pronunciationTipEn": "Link the /t/ of 'cut' as a soft flap into 'over' (/kʌˈtoʊ.vər/), stressing 'o'.",
+    "collocations": ["cut over to the new system", "cut over traffic", "zero-downtime cutover"],
+    "secondExampleEn": "Before we cut over all enterprise accounts, let's verify ten percent of traffic on the new cluster.",
+    "secondExampleVi": "Trước khi chuyển toàn bộ tài khoản doanh nghiệp sang, hãy kiểm chứng mười phần trăm lưu lượng trên cụm máy chủ mới.",
+    "commonMistakeVi": "Tránh nhầm với 'cut off' (cắt đứt nguồn cấp hoặc ngắt kết nối); 'cut over' chuyên dùng cho khoảnh khắc chuyển sang hệ thống mới.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng trong kế hoạch chuyển đổi hạ tầng hoặc nâng cấp hệ thống lớn."
+    }
+  },
+  {
+    "id": "phr-1348",
+    "headwordOrChunkEn": "back out",
+    "category": "phrasal_verbs",
+    "topic": "version_control",
+    "level": "independent",
+    "originalSentenceEn": "When the index migration slowed down writes, we backed out the commit within five minutes.",
+    "meaningInContextVi": "rút lại hoặc hoàn tác một thay đổi đã đưa vào khi phát hiện vấn đề",
+    "simpleEnDefinition": "to undo or withdraw a commit, change, or deployment that caused issues",
+    "pronunciationTipEn": "Link 'back' and 'out' as /bæˈkaʊt/, stressing 'out'.",
+    "collocations": ["back out a commit", "back out a change", "back out safely"],
+    "secondExampleEn": "Always design schema migrations so you can back them out without losing user data.",
+    "secondExampleVi": "Hãy luôn thiết kế các bước thay đổi cấu trúc bảng sao cho có thể rút lại an toàn mà không làm mất dữ liệu người dùng.",
+    "commonMistakeVi": "Trong giao tiếp thông thường 'back out' nghĩa là rút lui khỏi thỏa thuận, nhưng trong kỹ thuật thường đi với 'commit' hoặc 'change' để chỉ việc hoàn tác.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi nói về khả năng khôi phục an toàn của một bản cập nhật."
+    }
+  },
+  {
+    "id": "phr-1349",
+    "headwordOrChunkEn": "pull in",
+    "category": "phrasal_verbs",
+    "topic": "version_control",
+    "level": "developing",
+    "originalSentenceEn": "Remember to pull in the latest changes from upstream before resolving any merge conflicts.",
+    "meaningInContextVi": "kéo về các cập nhật mới nhất hoặc đưa thêm một thư viện phụ thuộc vào dự án",
+    "simpleEnDefinition": "to fetch and integrate remote updates or add a package dependency",
+    "pronunciationTipEn": "Link the /l/ of 'pull' smoothly into 'in' (/pʊˈlɪn/), stressing 'pull'.",
+    "collocations": ["pull in upstream changes", "pull in a dependency", "pull in the latest commits"],
+    "secondExampleEn": "We don't need to pull in a massive charting library just to render a simple progress bar.",
+    "secondExampleVi": "Chúng ta không cần kéo thêm cả một thư viện vẽ biểu đồ nặng nề chỉ để hiển thị một thanh tiến trình đơn giản.",
+    "commonMistakeVi": "Dùng 'pull in' vừa đúng cho thao tác Git kéo code mới về, vừa tự nhiên khi cân nhắc có nên thêm gói thư viện mới vào dự án hay không.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Hữu ích khi thảo luận về đồng bộ nhánh hoặc kiểm soát thư viện phụ thuộc."
+    }
+  },
+  {
+    "id": "phr-1350",
+    "headwordOrChunkEn": "check out",
+    "category": "phrasal_verbs",
+    "topic": "version_control",
+    "level": "foundation",
+    "originalSentenceEn": "Check out the hotfix branch locally and run the test suite before pushing your patch.",
+    "meaningInContextVi": "chuyển sang một nhánh hoặc commit cụ thể trong kho mã nguồn để kiểm tra hoặc làm việc",
+    "simpleEnDefinition": "to switch your local Git working directory to a specific branch or commit",
+    "pronunciationTipEn": "Link 'check' and 'out' as /tʃeˈkaʊt/, stressing 'out' slightly.",
+    "collocations": ["check out a branch", "check out a commit", "check out the repo"],
+    "secondExampleEn": "I checked out your PR branch on my laptop and verified that the responsive layout works on Safari.",
+    "secondExampleVi": "Tôi đã chuyển sang nhánh PR của bạn trên máy mình và xác nhận bố cục co giãn hoạt động tốt trên Safari.",
+    "commonMistakeVi": "Tránh nhầm với nghĩa thanh toán ở cửa hàng; trong Git, 'check out [branch]' là thao tác chuyển nhánh làm việc.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm động từ cơ bản hàng ngày khi làm việc với Git và review mã nguồn."
+    }
+  },
+  {
+    "id": "phr-1351",
+    "headwordOrChunkEn": "stash away",
+    "category": "phrasal_verbs",
+    "topic": "version_control",
+    "level": "independent",
+    "originalSentenceEn": "Let me stash away my unfinished refactor so I can switch branches and inspect your bug.",
+    "meaningInContextVi": "cất tạm các thay đổi chưa commit sang một bên để chuyển sang việc khác",
+    "simpleEnDefinition": "to save uncommitted work temporarily out of the way while switching tasks",
+    "pronunciationTipEn": "Link the /ʃ/ of 'stash' into 'away' (/stæʃ.əˈweɪ/), stressing 'way'.",
+    "collocations": ["stash away changes", "stash away uncommitted work", "stash away a draft"],
+    "secondExampleEn": "Whenever an urgent production alert hits, I stash away my feature edits and switch straight to main.",
+    "secondExampleVi": "Mỗi khi có cảnh báo khẩn cấp từ hệ thống thật, tôi lại cất tạm phần sửa tính năng đang dở để chuyển thẳng sang nhánh main.",
+    "commonMistakeVi": "Đừng nhầm 'stash' với 'trash' (vứt đi); 'stash away' giúp giữ lại công việc đang làm dở để lấy ra dùng sau.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Rất tiện khi giải thích cách xử lý ngữ cảnh chuyển việc đột xuất trong Git."
+    }
+  },
+  {
+    "id": "phr-1352",
+    "headwordOrChunkEn": "dig into",
+    "category": "phrasal_verbs",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "I'll dig into the trace logs after lunch to figure out why those background jobs are timing out.",
+    "meaningInContextVi": "đào sâu kiểm tra kỹ nhật ký hệ thống hoặc mã nguồn để tìm nguyên nhân",
+    "simpleEnDefinition": "to investigate logs, code, or data thoroughly to uncover what is happening",
+    "pronunciationTipEn": "Link 'dig' and 'into' as /dɪˈgɪn.tuː/, stressing 'dig' and the first syllable of 'into'.",
+    "collocations": ["dig into the logs", "dig into the source code", "dig into a bug"],
+    "secondExampleEn": "Once we dug into the metrics, we noticed memory usage climbed steadily after every image upload.",
+    "secondExampleVi": "Khi đào sâu xem chỉ số hệ thống, chúng tôi nhận thấy mức dùng bộ nhớ tăng đều đặn sau mỗi lần tải ảnh lên.",
+    "commonMistakeVi": "Tránh viết thành 'dig deeply inside'; 'dig into' tự nó đã mang nghĩa tìm hiểu sâu và kỹ rồi.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng tự nhiên khi nhận nhiệm vụ điều tra lỗi trong buổi họp nhóm."
+    }
+  },
+  {
+    "id": "phr-1353",
+    "headwordOrChunkEn": "fall back on",
+    "category": "phrasal_verbs",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "If the recommendation service times out, the homepage should fall back on cached trending items.",
+    "meaningInContextVi": "chuyển sang dùng phương án dự phòng khi hệ thống chính gặp sự cố",
+    "simpleEnDefinition": "to rely on a backup value, cache, or mechanism when the primary option fails",
+    "pronunciationTipEn": "Stress 'back' ('fall BACK on'), keeping 'on' unstressed.",
+    "collocations": ["fall back on cache", "fall back on default settings", "fall back on a secondary server"],
+    "secondExampleEn": "Having a static error page to fall back on prevents users from seeing raw stack traces during an outage.",
+    "secondExampleVi": "Có sẵn trang báo lỗi tĩnh để dự phòng giúp người dùng không phải nhìn thấy dấu vết lỗi thô khi hệ thống sập.",
+    "commonMistakeVi": "Phân biệt động từ 'fall back on' (ba từ) với danh từ hoặc tính từ 'fallback' (viết liền, ví dụ: 'a fallback option').",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Diễn đạt quan trọng khi thiết kế hệ thống chịu lỗi và trải nghiệm người dùng."
+    }
+  },
+  {
+    "id": "phr-1354",
+    "headwordOrChunkEn": "reproduce the bug",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "We tried three browsers, but nobody on the team could reproduce the bug on a local build.",
+    "meaningInContextVi": "tái hiện lại đúng lỗi đó để quan sát và kiểm chứng",
+    "simpleEnDefinition": "to make a reported software bug happen again under controlled conditions",
+    "pronunciationTipEn": "Stress 'DUCE' in 'reproduce' (/ˌriː.prəˈdjuːs/) and 'bug'.",
+    "collocations": ["reliably reproduce the bug", "steps to reproduce the bug", "unable to reproduce the bug"],
+    "secondExampleEn": "Please include exact steps to reproduce the bug whenever you open a new Jira ticket.",
+    "secondExampleVi": "Vui lòng ghi rõ từng bước để tái hiện lỗi mỗi khi bạn mở một ticket mới trên Jira.",
+    "commonMistakeVi": "Người học hay viết thành 're-create the error' hoặc 'make the bug again'; cụm chuẩn của lập trình viên là 'reproduce the bug'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng trong báo cáo lỗi và trao đổi giữa đội kiểm thử với lập trình viên."
+    }
+  },
+  {
+    "id": "phr-1355",
+    "headwordOrChunkEn": "root cause",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "Restarting the worker cleared the alert, yet we still need to identify the root cause.",
+    "meaningInContextVi": "nguyên nhân gốc rễ sâu xa nhất dẫn đến sự cố",
+    "simpleEnDefinition": "the fundamental underlying reason why a failure or bug occurred",
+    "pronunciationTipEn": "Give primary stress to 'root' (/ruːt kɔːz/), keeping 'cause' clear.",
+    "collocations": ["identify the root cause", "root cause analysis", "address the root cause"],
+    "secondExampleEn": "Our postmortem showed that the root cause was an unindexed column locking the orders table.",
+    "secondExampleVi": "Báo cáo phân tích sau sự cố cho thấy nguyên nhân gốc rễ là một cột chưa đánh chỉ mục đã khóa bảng đơn hàng.",
+    "commonMistakeVi": "Tránh nói 'original reason' hay 'bottom cause'; trong phân tích kỹ thuật luôn dùng 'root cause'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng cả trong kỹ thuật lẫn bài viết IELTS khi phân tích nguyên nhân cốt lõi."
+    }
+  },
+  {
+    "id": "phr-1356",
+    "headwordOrChunkEn": "stack trace",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "Paste the full stack trace into the thread rather than just sending a screenshot of the error banner.",
+    "meaningInContextVi": "chuỗi nhật ký truy vết các lời gọi hàm tại thời điểm chương trình gặp lỗi",
+    "simpleEnDefinition": "the report of active function calls showing where an error occurred in code",
+    "pronunciationTipEn": "Stress 'stack' slightly more than 'trace' (/ˈstæk treɪs/).",
+    "collocations": ["read a stack trace", "full stack trace", "log the stack trace"],
+    "secondExampleEn": "Reading the stack trace from bottom to top showed the exception started inside our date parser.",
+    "secondExampleVi": "Đọc chuỗi truy vết lỗi từ dưới lên trên cho thấy ngoại lệ bắt nguồn từ bộ phân tích ngày tháng của chúng tôi.",
+    "commonMistakeVi": "Không dịch từng chữ sang tiếng Anh là 'error line list'; thuật ngữ chính xác là 'stack trace'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ quen thuộc khi nhờ đồng nghiệp hỗ trợ kiểm tra lỗi chương trình."
+    }
+  },
+  {
+    "id": "phr-1357",
+    "headwordOrChunkEn": "edge case",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "The discount formula works for normal baskets, but it fails on the edge case of a zero-dollar gift card.",
+    "meaningInContextVi": "trường hợp biên hoặc tình huống hiếm gặp dễ làm mã nguồn xử lý sai",
+    "simpleEnDefinition": "an unusual or extreme input scenario that only happens under specific conditions",
+    "pronunciationTipEn": "Stress 'edge' (/ˈedʒ keɪs/), making sure the /dʒ/ sound is clear before /k/.",
+    "collocations": ["handle an edge case", "cover edge cases", "miss an edge case"],
+    "secondExampleEn": "Writing unit tests first forced me to think through boundary conditions and edge cases early.",
+    "secondExampleVi": "Việc viết kiểm thử đơn vị trước đã buộc tôi phải suy nghĩ kỹ về các điều kiện biên và trường hợp ngoại lệ từ sớm.",
+    "commonMistakeVi": "Tránh nhầm với 'special case' chung chung; 'edge case' chỉ tình huống nằm ở ngưỡng giới hạn hoặc đầu vào cực đoan.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng rất nhiều trong đánh giá mã nguồn và thiết kế test case."
+    }
+  },
+  {
+    "id": "phr-1358",
+    "headwordOrChunkEn": "memory leak",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "independent",
+    "originalSentenceEn": "Unclosed WebSocket listeners caused a slow memory leak that crashed browser tabs after an hour.",
+    "meaningInContextVi": "tình trạng rò rỉ bộ nhớ do tài nguyên không được giải phóng sau khi dùng xong",
+    "simpleEnDefinition": "a defect where a program keeps holding memory it no longer needs until it runs out",
+    "pronunciationTipEn": "Stress 'MEM-o-ry' on the first syllable (/ˈmem.ər.i liːk/).",
+    "collocations": ["fix a memory leak", "detect a memory leak", "cause a memory leak"],
+    "secondExampleEn": "Heap snapshots confirmed we fixed the memory leak in the image preview component.",
+    "secondExampleVi": "Ảnh chụp vùng nhớ heap đã xác nhận chúng tôi sửa được lỗi rò rỉ bộ nhớ ở thành phần xem trước hình ảnh.",
+    "commonMistakeVi": "Nhớ viết 'memory leak' (danh từ) thay vì 'leaking memory' khi gọi tên loại lỗi trong báo cáo kỹ thuật.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi mô tả các vấn đề suy giảm hiệu năng theo thời gian chạy."
+    }
+  },
+  {
+    "id": "phr-1359",
+    "headwordOrChunkEn": "race condition",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "advanced",
+    "originalSentenceEn": "Two parallel requests updating the same wallet balance triggered a race condition in production.",
+    "meaningInContextVi": "lỗi xung đột thứ tự xử lý khi nhiều tác vụ chạy song song cùng lúc",
+    "simpleEnDefinition": "a flaw where the outcome depends unpredictably on the timing of concurrent operations",
+    "pronunciationTipEn": "Stress 'race' and the second syllable of 'condition' (/ˈreɪs kənˌdɪʃ.ən/).",
+    "collocations": ["prevent a race condition", "trigger a race condition", "subtle race condition"],
+    "secondExampleEn": "Adding a database transaction lock eliminated the race condition during simultaneous seat bookings.",
+    "secondExampleVi": "Việc thêm khóa giao dịch ở cơ sở dữ liệu đã loại bỏ hoàn toàn lỗi xung đột thứ tự khi nhiều người đặt ghế cùng lúc.",
+    "commonMistakeVi": "Không dịch thô thành 'running conflict'; thuật ngữ chuẩn cho lỗi đồng thời bất định là 'race condition'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Hữu ích khi giải thích các lỗi chập chờn chỉ xảy ra dưới tải đồng thời."
+    }
+  },
+  {
+    "id": "phr-1360",
+    "headwordOrChunkEn": "breaking change",
+    "category": "lexical_chunks",
+    "topic": "version_control",
+    "level": "independent",
+    "originalSentenceEn": "Renaming that response field is a breaking change for mobile clients still on version two.",
+    "meaningInContextVi": "thay đổi làm hỏng khả năng tương thích với các phiên bản hoặc hệ thống đang dùng trước đó",
+    "simpleEnDefinition": "a modification in code or an API that causes existing consumers or integrations to fail",
+    "pronunciationTipEn": "Stress 'BREAK-ing' (/ˈbreɪ.kɪŋ tʃeɪndʒ/), keeping 'change' clear.",
+    "collocations": ["introduce a breaking change", "avoid breaking changes", "document breaking changes"],
+    "secondExampleEn": "Any breaking change in our public SDK requires a major version bump and a migration guide.",
+    "secondExampleVi": "Bất kỳ thay đổi gây mất tương thích nào trong SDK công khai đều đòi hỏi nâng số phiên bản chính và kèm hướng dẫn chuyển đổi.",
+    "commonMistakeVi": "Tránh nói 'broken change'; tính từ đúng để chỉ sự thay đổi gây đứt gãy tương thích là 'breaking change'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi cân nhắc tác động ngược của thay đổi API lên khách hàng hoặc nhóm khác."
+    }
+  },
+  {
+    "id": "phr-1361",
+    "headwordOrChunkEn": "merge conflict",
+    "category": "lexical_chunks",
+    "topic": "version_control",
+    "level": "foundation",
+    "originalSentenceEn": "Because two engineers edited the same config file, I hit a merge conflict when rebasing.",
+    "meaningInContextVi": "xung đột mã nguồn xảy ra khi gộp hai nhánh cùng sửa vào một vùng tệp",
+    "simpleEnDefinition": "a situation in Git where two branches modify the same lines and need manual resolution",
+    "pronunciationTipEn": "Stress 'merge' and the first syllable of 'CON-flict' (/ˈmɜːrdʒ ˌkɒn.flɪkt/).",
+    "collocations": ["resolve a merge conflict", "hit a merge conflict", "avoid merge conflicts"],
+    "secondExampleEn": "Keeping pull requests small and merging daily is the easiest way to minimize merge conflicts.",
+    "secondExampleVi": "Giữ pull request gọn nhỏ và gộp mã hằng ngày là cách dễ nhất để giảm thiểu xung đột khi gộp nhánh.",
+    "commonMistakeVi": "Động từ đi cùng tự nhiên nhất là 'resolve a merge conflict' hoặc 'fix a merge conflict', tránh dùng 'solve'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ thiết yếu khi phối hợp làm việc chung trên cùng một kho mã nguồn."
+    }
+  },
+  {
+    "id": "phr-1362",
+    "headwordOrChunkEn": "commit history",
+    "category": "lexical_chunks",
+    "topic": "version_control",
+    "level": "developing",
+    "originalSentenceEn": "Squashing minor typo fixes keeps our commit history clean and easy to audit later.",
+    "meaningInContextVi": "lịch sử các lần lưu thay đổi mã nguồn trong hệ thống quản lý phiên bản",
+    "simpleEnDefinition": "the chronological log of recorded code changes in a Git repository",
+    "pronunciationTipEn": "Stress the second syllable of 'com-MIT' (/kəˈmɪt ˈhɪs.tər.i/).",
+    "collocations": ["clean commit history", "rewrite commit history", "inspect the commit history"],
+    "secondExampleEn": "Checking the commit history showed why that workaround had been added two years ago.",
+    "secondExampleVi": "Việc xem lại lịch sử commit đã cho thấy lý do đoạn mã xử lý tạm đó từng được thêm vào cách đây hai năm.",
+    "commonMistakeVi": "Không viết 'history of commits' dài dòng; hãy dùng cụm danh từ ghép tự nhiên 'commit history'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi nói về quy chuẩn viết commit message và kiểm tra thay đổi cũ."
+    }
+  },
+  {
+    "id": "phr-1363",
+    "headwordOrChunkEn": "pull request",
+    "category": "lexical_chunks",
+    "topic": "version_control",
+    "level": "foundation",
+    "originalSentenceEn": "I opened a pull request for the search pagination fix and tagged two reviewers.",
+    "meaningInContextVi": "yêu cầu đề xuất gộp đoạn mã mới từ nhánh làm việc vào nhánh chung để đồng đội duyệt",
+    "simpleEnDefinition": "a formal proposal in Git hosting platforms to review and merge code changes",
+    "pronunciationTipEn": "Stress 'pull' and the second syllable of 're-QUEST' (/ˈpʊl rɪˌkwest/).",
+    "collocations": ["open a pull request", "review a pull request", "approve a pull request"],
+    "secondExampleEn": "Please add a short test plan inside the pull request description before requesting a review.",
+    "secondExampleVi": "Vui lòng thêm kế hoạch kiểm thử ngắn gọn vào phần mô tả pull request trước khi gửi yêu cầu duyệt.",
+    "commonMistakeVi": "Động từ chuẩn đi cùng là 'open', 'submit', 'review' hoặc 'merge a pull request'; tránh nói 'create a pull' bị thiếu chữ.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ trung tâm trong quy trình phát triển phần mềm cộng tác."
+    }
+  },
+  {
+    "id": "phr-1364",
+    "headwordOrChunkEn": "feature branch",
+    "category": "lexical_chunks",
+    "topic": "version_control",
+    "level": "developing",
+    "originalSentenceEn": "Keep experimental changes inside your feature branch until the API contract is finalized.",
+    "meaningInContextVi": "nhánh mã nguồn tách riêng để phát triển một tính năng mới độc lập",
+    "simpleEnDefinition": "a dedicated branch created to build and test a single new feature separately",
+    "pronunciationTipEn": "Stress 'FEA-ture' on the first syllable (/ˈfiː.tʃər bræntʃ/).",
+    "collocations": ["create a feature branch", "long-lived feature branch", "delete a merged feature branch"],
+    "secondExampleEn": "Long-lived feature branches often become painful to rebase when the rest of the team moves fast.",
+    "secondExampleVi": "Các nhánh tính năng tồn tại quá lâu thường rất vất vả khi rebase lúc phần còn lại của nhóm tiến triển nhanh.",
+    "commonMistakeVi": "Tránh nói 'function branch'; dù tính năng đôi khi gọi là function trong tiếng Việt, thuật ngữ Git luôn là 'feature branch'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi thảo luận chiến lược phân nhánh và tích hợp liên tục."
+    }
+  },
+  {
+    "id": "phr-1365",
+    "headwordOrChunkEn": "technical debt",
+    "category": "lexical_chunks",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "Taking shortcuts to hit the demo deadline left us with significant technical debt in the billing module.",
+    "meaningInContextVi": "nợ kỹ thuật phát sinh khi chọn giải pháp tạm nhanh nhưng gây tốn công sửa về sau",
+    "simpleEnDefinition": "the future maintenance cost caused by choosing quick, imperfect code shortcuts today",
+    "pronunciationTipEn": "Keep 'b' silent in 'debt' (/det/), and stress 'TECH-ni-cal' (/ˈtek.nɪ.kəl det/).",
+    "collocations": ["pay down technical debt", "accumulate technical debt", "tackle technical debt"],
+    "secondExampleEn": "Our team reserves twenty percent of each sprint to pay down technical debt and upgrade dependencies.",
+    "secondExampleVi": "Nhóm chúng tôi dành hai mươi phần trăm thời lượng mỗi sprint để xử lý nợ kỹ thuật và nâng cấp thư viện phụ thuộc.",
+    "commonMistakeVi": "Động từ hay đi cùng nhất là 'pay down' hoặc 'accumulate technical debt', và nhớ chữ 'b' trong 'debt' là âm câm.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ giá trị cao khi trao đổi với quản lý sản phẩm về cân bằng tốc độ và chất lượng."
+    }
+  },
+  {
+    "id": "phr-1366",
+    "headwordOrChunkEn": "code review",
+    "category": "lexical_chunks",
+    "topic": "code_review",
+    "level": "foundation",
+    "originalSentenceEn": "A thoughtful code review caught an off-by-one bug before the pagination change reached staging.",
+    "meaningInContextVi": "buổi hoặc quá trình kiểm tra chéo mã nguồn giữa các lập trình viên",
+    "simpleEnDefinition": "the process of having teammates inspect new code for bugs, clarity, and design quality",
+    "pronunciationTipEn": "Stress 'code' and the second syllable of 're-VIEW' (/ˈkoʊd rɪˌvjuː/).",
+    "collocations": ["thorough code review", "address code review comments", "speed up code reviews"],
+    "secondExampleEn": "I addressed all the code review comments and pushed an updated commit for a final look.",
+    "secondExampleVi": "Tôi đã xử lý toàn bộ góp ý từ phần duyệt code và đẩy lên một commit cập nhật để mọi người xem lại lần cuối.",
+    "commonMistakeVi": "Tránh viết 'reviewing code' lặp lại khi đã có danh từ ghép chuẩn là 'code review' (có thể dùng dạng số nhiều 'code reviews').",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng hằng ngày khi thông báo đã gửi code chờ duyệt hoặc đã sửa theo góp ý."
+    }
+  },
+  {
+    "id": "phr-1367",
+    "headwordOrChunkEn": "smoke test",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "independent",
+    "originalSentenceEn": "Run a quick smoke test on login and checkout right after the deployment finishes.",
+    "meaningInContextVi": "bài kiểm tra nhanh các luồng cốt lõi để xác nhận hệ thống vừa triển khai không sập ngay",
+    "simpleEnDefinition": "a fast, basic check of core features to verify a new build works before deeper testing",
+    "pronunciationTipEn": "Stress 'smoke' (/ˈsmoʊk test/), keeping 'test' crisp.",
+    "collocations": ["run a smoke test", "pass the smoke test", "automated smoke tests"],
+    "secondExampleEn": "Because the staging smoke test failed on database connection, we paused the rollout immediately.",
+    "secondExampleVi": "Vì bài kiểm tra nhanh trên staging bị lỗi kết nối cơ sở dữ liệu, chúng tôi đã tạm dừng đợt triển khai ngay lập tức.",
+    "commonMistakeVi": "Không hiểu nghĩa đen là 'thử khói'; trong phần mềm, đây là phép thử sơ bộ nhanh nhất sau khi dựng bản mới.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Hữu ích khi mô tả bước kiểm chứng tối thiểu ngay sau mỗi lần triển khai."
+    }
+  },
+  {
+    "id": "phr-1368",
+    "headwordOrChunkEn": "regression bug",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "independent",
+    "originalSentenceEn": "The new tax calculation accidentally introduced a regression bug in free-trial invoices.",
+    "meaningInContextVi": "lỗi hồi quy khi một tính năng từng chạy đúng bỗng hỏng lại sau thay đổi mới",
+    "simpleEnDefinition": "a defect where previously working functionality stops working after a recent code change",
+    "pronunciationTipEn": "Stress the second syllable of 're-GRES-sion' (/rɪˈɡreʃ.ən bʌɡ/).",
+    "collocations": ["introduce a regression bug", "catch a regression bug", "regression test suite"],
+    "secondExampleEn": "Every time we fix a checkout defect, we add a test case so that regression bug cannot return.",
+    "secondExampleVi": "Mỗi lần sửa một lỗi ở trang thanh toán, chúng tôi lại bổ sung một ca kiểm thử để lỗi hồi quy đó không thể quay lại.",
+    "commonMistakeVi": "Đừng gọi nhầm là 'old bug coming back'; thuật ngữ kỹ thuật súc tích là 'regression bug' hoặc ngắn gọn là 'regression'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng trong báo cáo chất lượng và giải thích lý do cần bộ kiểm thử tự động."
+    }
+  },
+  {
+    "id": "phr-1369",
+    "headwordOrChunkEn": "hard-coded value",
+    "category": "lexical_chunks",
+    "topic": "software_engineering",
+    "level": "developing",
+    "originalSentenceEn": "Replace that hard-coded value with an environment variable before merging to the shared branch.",
+    "meaningInContextVi": "giá trị được gán cứng trực tiếp trong mã nguồn thay vì lấy từ cấu hình động",
+    "simpleEnDefinition": "a fixed number, URL, or string written directly into source code instead of configuration",
+    "pronunciationTipEn": "Stress 'COD-ed' and 'VAL-ue' (/ˌhɑːrdˈkoʊ.dɪd ˈvæl.juː/).",
+    "collocations": ["remove hard-coded values", "replace a hard-coded value", "avoid hard-coded URLs"],
+    "secondExampleEn": "A hard-coded value for the API timeout worked locally but failed under slow production networks.",
+    "secondExampleVi": "Một giá trị gán cứng cho thời gian chờ API chạy ổn trên máy cá nhân nhưng lại gặp lỗi khi mạng production chậm.",
+    "commonMistakeVi": "Cẩn thận dạng tính từ đúng là 'hard-coded' (có đuôi -ed), không viết là 'hard-code value'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Góp ý rất phổ biến khi duyệt mã nguồn để tăng tính linh hoạt theo môi trường."
+    }
+  },
+  {
+    "id": "phr-1370",
+    "headwordOrChunkEn": "blocker on my end",
+    "category": "lexical_chunks",
+    "topic": "team_standups",
+    "level": "developing",
+    "originalSentenceEn": "There is no blocker on my end today, and I expect to finish the CSV exporter by four.",
+    "meaningInContextVi": "điểm nghẽn cản trở công việc ở phía phần việc tôi đang phụ trách",
+    "simpleEnDefinition": "an obstacle preventing you from making progress on your assigned tasks",
+    "pronunciationTipEn": "Stress 'BLOCK-er' and 'end', linking 'on my' smoothly (/ɒn maɪ end/).",
+    "collocations": ["no blocker on my end", "hit a blocker on my end", "raise a blocker"],
+    "secondExampleEn": "I do have one blocker on my end: I still lack read access to the staging analytics bucket.",
+    "secondExampleVi": "Phía tôi hiện có một điểm nghẽn: tôi vẫn chưa được cấp quyền đọc kho dữ liệu phân tích ở môi trường staging.",
+    "commonMistakeVi": "Tránh nói 'problem in my side'; cách nói tự nhiên của dân kỹ thuật trong stand-up là 'blocker on my end'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Mẫu câu chuẩn cho phần cập nhật trạng thái hàng ngày của mỗi thành viên."
+    }
+  },
+  {
+    "id": "phr-1371",
+    "headwordOrChunkEn": "on track to meet the deadline",
+    "category": "lexical_chunks",
+    "topic": "deadlines",
+    "level": "developing",
+    "originalSentenceEn": "Despite Monday's outage, the backend team is still on track to meet the deadline for Friday's demo.",
+    "meaningInContextVi": "đang đi đúng tiến độ để kịp hoàn thành vào hạn chót",
+    "simpleEnDefinition": "making steady progress so that work will finish by the scheduled due date",
+    "pronunciationTipEn": "Stress 'track', 'meet', and 'DEAD-line', keeping 'to' reduced as /tə/.",
+    "collocations": ["stay on track to meet the deadline", "remain on track", "back on track"],
+    "secondExampleEn": "Once the schema PR is merged today, we will be on track to meet the deadline for QA handoff.",
+    "secondExampleVi": "Một khi PR về cấu trúc dữ liệu được gộp hôm nay, chúng ta sẽ giữ đúng nhịp để kịp hạn bàn giao cho đội QA.",
+    "commonMistakeVi": "Đừng viết 'in track' hay 'catch the deadline'; hãy dùng 'on track to meet the deadline' hoặc 'hit the deadline'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng để trấn an quản lý dự án hoặc báo cáo tiến độ tích cực."
+    }
+  },
+  {
+    "id": "phr-1372",
+    "headwordOrChunkEn": "tight deadline",
+    "category": "lexical_chunks",
+    "topic": "deadlines",
+    "level": "foundation",
+    "originalSentenceEn": "Working under a tight deadline forced us to cut two nice-to-have charts from version one.",
+    "meaningInContextVi": "hạn chót gấp gáp, quỹ thời gian rất eo hẹp",
+    "simpleEnDefinition": "a due date with very little extra time available to complete the work",
+    "pronunciationTipEn": "Stress 'tight' and 'DEAD-line' (/taɪt ˈded.laɪn/), keeping the first /t/ soft before /d/.",
+    "collocations": ["work under a tight deadline", "face a tight deadline", "meet a tight deadline"],
+    "secondExampleEn": "Given the tight deadline, let's reuse our existing form components instead of building custom ones.",
+    "secondExampleVi": "Với hạn chót gấp như hiện tại, hãy tái sử dụng các thành phần biểu mẫu có sẵn thay vì tự làm mới từ đầu.",
+    "commonMistakeVi": "Tránh nói 'short deadline' hay 'hard deadline' (nghĩa khác: hạn cứng không đổi); khi muốn nói thời gian gấp, dùng 'tight deadline'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ quen thuộc trong cả công việc kỹ thuật lẫn bài thi Speaking và Writing."
+    }
+  },
+  {
+    "id": "phr-1373",
+    "headwordOrChunkEn": "scope creep",
+    "category": "lexical_chunks",
+    "topic": "deadlines",
+    "level": "independent",
+    "originalSentenceEn": "Unchecked scope creep turned a two-day login tweak into a three-week account redesign.",
+    "meaningInContextVi": "tình trạng phình to phạm vi công việc ngoài kế hoạch ban đầu giữa chừng",
+    "simpleEnDefinition": "the gradual addition of extra features or requirements after a project has started",
+    "pronunciationTipEn": "Stress 'scope' slightly more than 'creep' (/ˈskoʊp kriːp/).",
+    "collocations": ["prevent scope creep", "suffer from scope creep", "push back on scope creep"],
+    "secondExampleEn": "Writing clear acceptance criteria helps prevent scope creep during sprint execution.",
+    "secondExampleVi": "Viết tiêu chí nghiệm thu rõ ràng giúp ngăn tình trạng phát sinh thêm yêu cầu ngoài phạm vi trong lúc chạy sprint.",
+    "commonMistakeVi": "Không dịch từng từ thành 'expanding scope problem'; 'scope creep' là danh từ không đếm được rất chuẩn trong quản lý dự án.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Giúp bạn gọi tên chính xác nguyên nhân làm dự án đội thời gian."
+    }
+  },
+  {
+    "id": "phr-1374",
+    "headwordOrChunkEn": "at capacity",
+    "category": "lexical_chunks",
+    "topic": "team_standups",
+    "level": "independent",
+    "originalSentenceEn": "Our backend engineers are already at capacity this sprint, so we cannot pick up extra analytics tickets.",
+    "meaningInContextVi": "đã kín tải công việc, không còn dư nguồn lực nhận thêm việc",
+    "simpleEnDefinition": "completely busy with assigned work and unable to take on additional tasks",
+    "pronunciationTipEn": "Stress the second syllable of 'ca-PAC-i-ty' (/æt kəˈpæs.ə.ti/).",
+    "collocations": ["already at capacity", "reach capacity", "run at full capacity"],
+    "secondExampleEn": "Because QA is at capacity before Friday's release, non-critical tickets will wait until Monday.",
+    "secondExampleVi": "Vì đội kiểm thử đã kín tải trước đợt phát hành thứ Sáu, các ticket không khẩn cấp sẽ đợi sang thứ Hai.",
+    "commonMistakeVi": "Tránh nói 'full power' hay 'too full'; nói nhóm đang quá tải một cách chuyên nghiệp dùng 'at capacity'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cách từ chối nhận thêm đầu việc lịch sự dựa trên năng lực thực tế."
+    }
+  },
+  {
+    "id": "phr-1375",
+    "headwordOrChunkEn": "in the pipeline",
+    "category": "lexical_chunks",
+    "topic": "team_standups",
+    "level": "developing",
+    "originalSentenceEn": "We have dark mode support and faster PDF exports in the pipeline for next quarter.",
+    "meaningInContextVi": "đang trong lộ trình chuẩn bị hoặc sắp được triển khai tới đây",
+    "simpleEnDefinition": "already planned, under development, or moving through the delivery process",
+    "pronunciationTipEn": "Stress 'PIPE-line' on the first syllable (/ɪn ðə ˈpaɪp.laɪn/).",
+    "collocations": ["already in the pipeline", "have features in the pipeline", "coming down the pipeline"],
+    "secondExampleEn": "Several performance upgrades are in the pipeline, though we haven't locked their release dates yet.",
+    "secondExampleVi": "Một vài nâng cấp hiệu năng đang nằm trong lộ trình triển khai, dù chúng tôi chưa chốt ngày ra mắt cụ thể.",
+    "commonMistakeVi": "Đừng nhầm với 'CI pipeline' (luồng build tự động); cụm thành ngữ 'in the pipeline' chỉ các kế hoạch đang chờ ra mắt.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng tự nhiên khi chia sẻ về các tính năng sắp tới trong buổi họp sản phẩm."
+    }
+  },
+  {
+    "id": "phr-1376",
+    "headwordOrChunkEn": "out of sync",
+    "category": "lexical_chunks",
+    "topic": "version_control",
+    "level": "developing",
+    "originalSentenceEn": "My local branch fell out of sync with main after twenty commits were merged overnight.",
+    "meaningInContextVi": "bị lệch pha, không còn đồng bộ dữ liệu hoặc trạng thái với bản chuẩn",
+    "simpleEnDefinition": "no longer matching or updated to the same state as another branch, server, or team",
+    "pronunciationTipEn": "Link 'out of' smoothly (/aʊ.təv sɪŋk/), stressing 'out' and 'sync'.",
+    "collocations": ["fall out of sync", "get out of sync", "documentation out of sync with code"],
+    "secondExampleEn": "The staging database got out of sync with production schemas, which caused the migration test to fail.",
+    "secondExampleVi": "Cơ sở dữ liệu staging bị lệch cấu trúc so với production, khiến bài kiểm thử di chuyển dữ liệu bị lỗi.",
+    "commonMistakeVi": "Tránh nói 'not match together'; dùng 'out of sync with [cái gì]' vừa ngắn gọn vừa chuẩn kỹ thuật.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi nói về nhánh Git bị cũ, tài liệu lỗi thời hoặc dữ liệu lệch giữa hai dịch vụ."
+    }
+  },
+  {
+    "id": "phr-1377",
+    "headwordOrChunkEn": "under the hood",
+    "category": "lexical_chunks",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "The search bar looks simple, yet under the hood it queries three separate indexing clusters.",
+    "meaningInContextVi": "ở tầng xử lý bên trong, phía sau lớp giao diện đơn giản",
+    "simpleEnDefinition": "behind the scenes in the internal code or architecture of a system",
+    "pronunciationTipEn": "Stress 'UN-der' and 'hood' (/ˌʌn.dər ðə ˈhʊd/).",
+    "collocations": ["work under the hood", "changes under the hood", "what happens under the hood"],
+    "secondExampleEn": "We rewrote the cache engine under the hood without changing a single button in the user interface.",
+    "secondExampleVi": "Chúng tôi đã viết lại bộ nhớ đệm ở tầng bên trong mà không làm thay đổi dù chỉ một nút bấm trên giao diện người dùng.",
+    "commonMistakeVi": "Không dịch thành 'under the hat' hay 'inside the machine'; thành ngữ chuẩn để chỉ phần lõi bên trong phần mềm là 'under the hood'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Rất hay khi giải thích kiến trúc bên trong cho người nghe không chuyên sâu."
+    }
+  },
+  {
+    "id": "phr-1378",
+    "headwordOrChunkEn": "out of the box",
+    "category": "lexical_chunks",
+    "topic": "software_engineering",
+    "level": "developing",
+    "originalSentenceEn": "This framework supports server-side rendering out of the box without extra webpack configuration.",
+    "meaningInContextVi": "dùng được ngay lập tức với cấu hình mặc định mà không cần cài đặt thêm",
+    "simpleEnDefinition": "working immediately by default without needing custom setup or plugins",
+    "pronunciationTipEn": "Reduce 'of the' quickly (/aʊ.təv.ðə/) and stress 'out' and 'box'.",
+    "collocations": ["work out of the box", "supported out of the box", "available out of the box"],
+    "secondExampleEn": "Rate limiting is included out of the box, saving us several days of custom middleware work.",
+    "secondExampleVi": "Tính năng giới hạn tần suất truy cập đã có sẵn dùng ngay, giúp chúng tôi tiết kiệm vài ngày tự viết middleware.",
+    "commonMistakeVi": "Khi đứng trước danh từ, viết có gạch nối ('an out-of-the-box solution'); khi đứng cuối câu làm trạng ngữ, viết tách rời không gạch nối.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi đánh giá ưu điểm của một thư viện hoặc nền tảng mới."
+    }
+  },
+  {
+    "id": "phr-1379",
+    "headwordOrChunkEn": "from scratch",
+    "category": "lexical_chunks",
+    "topic": "software_engineering",
+    "level": "foundation",
+    "originalSentenceEn": "Instead of building an auth system from scratch, we adopted an audited open-source library.",
+    "meaningInContextVi": "làm lại từ đầu hoàn toàn, từ con số không",
+    "simpleEnDefinition": "from the very beginning without reusing existing templates, libraries, or code",
+    "pronunciationTipEn": "Stress 'scratch' (/frʌm ˈskrætʃ/), keeping 'from' light (/frəm/).",
+    "collocations": ["build from scratch", "start from scratch", "write tests from scratch"],
+    "secondExampleEn": "After the legacy parser proved unmaintainable, the team decided to rewrite it from scratch.",
+    "secondExampleVi": "Sau khi bộ phân tích cú pháp cũ tỏ ra không thể bảo trì nổi, cả nhóm quyết định viết lại nó từ đầu.",
+    "commonMistakeVi": "Không dùng 'from the beginning' trong mọi chỗ; khi nói tự viết hoàn toàn không dựa vào cái có sẵn, dùng 'from scratch' tự nhiên hơn nhiều.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ quen thuộc khi so sánh giữa tự phát triển và dùng giải pháp sẵn có."
+    }
+  },
+  {
+    "id": "phr-1380",
+    "headwordOrChunkEn": "work around a limitation",
+    "category": "lexical_chunks",
+    "topic": "software_engineering",
+    "level": "independent",
+    "originalSentenceEn": "We added client-side batching to work around a limitation in the vendor's rate-limited API.",
+    "meaningInContextVi": "tìm cách đi vòng xử lý khéo để vượt qua một giới hạn kỹ thuật",
+    "simpleEnDefinition": "to find a practical alternative method to bypass a technical constraint",
+    "pronunciationTipEn": "Link 'work around a' smoothly (/wɜːrk əˈraʊn.də/), stressing 'ROUND' and 'TA-tion'.",
+    "collocations": ["work around a limitation", "temporary workaround", "work around a browser quirk"],
+    "secondExampleEn": "Splitting large uploads into chunks allowed us to work around a limitation on proxy request size.",
+    "secondExampleVi": "Việc chia nhỏ các tệp tải lên thành từng mảnh giúp chúng tôi khắc phục được giới hạn dung lượng của máy chủ proxy.",
+    "commonMistakeVi": "Phân biệt động từ 'work around' (hai từ) với danh từ 'a workaround' (viết liền một từ, chỉ giải pháp tạm thời).",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi giải thích giải pháp kỹ thuật khéo léo trước ràng buộc hạ tầng."
+    }
+  },
+  {
+    "id": "phr-1381",
+    "headwordOrChunkEn": "pinpoint the failure",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "independent",
+    "originalSentenceEn": "Structured logging made it far easier to pinpoint the failure during yesterday's checkout spike.",
+    "meaningInContextVi": "xác định trúng phóc vị trí hoặc thời điểm hệ thống gặp lỗi",
+    "simpleEnDefinition": "to identify the exact location or moment where a system went wrong",
+    "pronunciationTipEn": "Stress 'PIN-point' on the first syllable and 'FAIL-ure' (/ˈpɪn.pɔɪnt ðə ˈfeɪl.jər/).",
+    "collocations": ["pinpoint the failure", "pinpoint the exact line", "pinpoint the bottleneck"],
+    "secondExampleEn": "Without correlation IDs across services, it is nearly impossible to pinpoint the failure in production.",
+    "secondExampleVi": "Nếu không có mã định danh liên kết giữa các dịch vụ, gần như không thể xác định chính xác điểm lỗi trên hệ thống thật.",
+    "commonMistakeVi": "Tránh lạm dụng 'find exactly where it failed'; động từ 'pinpoint' diễn đạt sự chính xác gọn và chuyên nghiệp hơn.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Tạo ấn tượng tốt khi trình bày về khả năng quan sát hệ thống và xử lý lỗi."
+    }
+  },
+  {
+    "id": "phr-1382",
+    "headwordOrChunkEn": "silent failure",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "advanced",
+    "originalSentenceEn": "Catching an exception without logging it created a silent failure that hid billing errors for a week.",
+    "meaningInContextVi": "lỗi ngầm xảy ra nhưng không báo ra màn hình hay nhật ký hệ thống",
+    "simpleEnDefinition": "a bug or error that happens without throwing visible alerts, logs, or error messages",
+    "pronunciationTipEn": "Stress 'SI-lent' and 'FAIL-ure' (/ˈsaɪ.lənt ˈfeɪl.jər/).",
+    "collocations": ["prevent silent failures", "cause a silent failure", "turn into a silent failure"],
+    "secondExampleEn": "Missing return statements in async callbacks often lead to silent failures during data sync.",
+    "secondExampleVi": "Việc thiếu lệnh return trong các hàm gọi lại bất đồng bộ thường dẫn đến lỗi ngầm trong quá trình đồng bộ dữ liệu.",
+    "commonMistakeVi": "Không dịch thành 'quiet error'; cụm thuật ngữ chuẩn để chỉ lỗi bị nuốt mất cảnh báo là 'silent failure'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Hữu ích khi phân tích vì sao không nên nuốt ngoại lệ trong khối try-catch."
+    }
+  },
+  {
+    "id": "phr-1383",
+    "headwordOrChunkEn": "dirty working tree",
+    "category": "lexical_chunks",
+    "topic": "version_control",
+    "level": "independent",
+    "originalSentenceEn": "Git refused to run the pull because I had a dirty working tree with unsaved config edits.",
+    "meaningInContextVi": "trạng thái thư mục làm việc Git đang có thay đổi chưa được commit",
+    "simpleEnDefinition": "a Git workspace containing modified or untracked files that have not been committed",
+    "pronunciationTipEn": "Stress 'DIR-ty' and 'tree' (/ˈdɜːr.ti ˈwɜːr.kɪŋ triː/).",
+    "collocations": ["have a dirty working tree", "clean a dirty working tree", "fail on a dirty working tree"],
+    "secondExampleEn": "Our release script exits early if it detects a dirty working tree so untracked files aren't packaged.",
+    "secondExampleVi": "Script phát hành của chúng tôi sẽ thoát sớm nếu phát hiện thư mục làm việc đang có thay đổi chưa lưu để tránh đóng gói nhầm tệp.",
+    "commonMistakeVi": "Đừng hiểu 'dirty' theo nghĩa bẩn thông thường; trong Git, 'dirty working tree' chỉ đơn giản là đang có file chưa commit.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi giải thích các thông báo lỗi quen thuộc của Git trên terminal."
+    }
+  },
+  {
+    "id": "phr-1384",
+    "headwordOrChunkEn": "dry run",
+    "category": "lexical_chunks",
+    "topic": "deployment",
+    "level": "independent",
+    "originalSentenceEn": "Always execute a dry run of the database cleanup script before touching real customer records.",
+    "meaningInContextVi": "lần chạy thử nghiệm giả lập để xem kết quả mà chưa ghi thay đổi thật",
+    "simpleEnDefinition": "a practice execution of a script or deployment without applying real side effects",
+    "pronunciationTipEn": "Stress both 'dry' and 'run' clearly (/ˌdraɪ ˈrʌn/).",
+    "collocations": ["execute a dry run", "dry-run flag", "perform a dry run"],
+    "secondExampleEn": "The dry run showed our script would update 400 rows instead of the expected 40, saving us from a mess.",
+    "secondExampleVi": "Lần chạy thử nghiệm cho thấy script sẽ sửa tới 400 dòng thay vì 40 dòng như dự kiến, giúp chúng tôi tránh được một rắc rối lớn.",
+    "commonMistakeVi": "Khi dùng làm danh từ viết tách 'a dry run'; khi đứng trước danh từ khác làm bổ ngữ, thêm dấu gạch nối thành 'a dry-run mode'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi đề xuất bước kiểm tra an toàn trước khi chạy các lệnh nhạy cảm."
+    }
+  },
+  {
+    "id": "phr-1385",
+    "headwordOrChunkEn": "hotfix release",
+    "category": "lexical_chunks",
+    "topic": "deployment",
+    "level": "developing",
+    "originalSentenceEn": "We shipped a hotfix release at 10 p.m. to patch the broken password reset link.",
+    "meaningInContextVi": "bản phát hành vá lỗi khẩn cấp đưa ra ngoài chu kỳ thông thường",
+    "simpleEnDefinition": "an urgent software update deployed outside the regular schedule to fix a critical bug",
+    "pronunciationTipEn": "Stress 'HOT-fix' on the first syllable (/ˈhɒt.fɪks rɪˌliːs/).",
+    "collocations": ["ship a hotfix release", "cut a hotfix release", "emergency hotfix release"],
+    "secondExampleEn": "Because only one file changed, the hotfix release passed automated checks in under ten minutes.",
+    "secondExampleVi": "Vì chỉ có một tệp thay đổi, bản vá khẩn cấp đã vượt qua toàn bộ kiểm tra tự động trong chưa đầy mười phút.",
+    "commonMistakeVi": "Không viết tách thành 'hot fix release' trong thuật ngữ phần mềm hiện đại; 'hotfix' thường viết liền một từ.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi phân biệt bản vá gấp với bản phát hành tính năng theo lịch sprint."
+    }
+  },
+  {
+    "id": "phr-1386",
+    "headwordOrChunkEn": "staging environment",
+    "category": "lexical_chunks",
+    "topic": "software_engineering",
+    "level": "developing",
+    "originalSentenceEn": "Please verify the invoice layout in the staging environment before we schedule Friday's deploy.",
+    "meaningInContextVi": "môi trường chạy thử giống hệ thống thật để kiểm nghiệm trước khi đưa cho người dùng",
+    "simpleEnDefinition": "a near-identical replica of production used for final testing before release",
+    "pronunciationTipEn": "Stress 'STAG-ing' and the second syllable of 'en-VI-ron-ment'.",
+    "collocations": ["deploy to the staging environment", "test in the staging environment", "mirror production"],
+    "secondExampleEn": "A bug that never appeared locally showed up immediately in the staging environment due to HTTPS headers.",
+    "secondExampleVi": "Một lỗi chưa từng xuất hiện trên máy cá nhân đã lộ ra ngay ở môi trường staging do phần tiêu đề HTTPS.",
+    "commonMistakeVi": "Tránh nói 'testing environment' cho mọi bước; 'staging environment' là bước kiểm thử cuối cùng mô phỏng sát nhất môi trường thật.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ chuẩn khi mô tả các tầng triển khai từ máy cá nhân đến production."
+    }
+  },
+  {
+    "id": "phr-1387",
+    "headwordOrChunkEn": "production outage",
+    "category": "lexical_chunks",
+    "topic": "incident_response",
+    "level": "independent",
+    "originalSentenceEn": "An expired TLS certificate caused a twenty-minute production outage across all European endpoints.",
+    "meaningInContextVi": "sự cố gián đoạn hoạt động trên hệ thống vận hành thật ảnh hưởng trực tiếp tới người dùng",
+    "simpleEnDefinition": "a period when live software is down or unavailable to real users",
+    "pronunciationTipEn": "Stress 'DUC' in 'pro-DUC-tion' and 'OUT-age' (/prəˈdʌk.ʃən ˈaʊ.tɪdʒ/).",
+    "collocations": ["cause a production outage", "recover from a production outage", "prevent production outages"],
+    "secondExampleEn": "Following last month's production outage, we added automated expiry alerts thirty days in advance.",
+    "secondExampleVi": "Sau sự cố sập hệ thống thật tháng trước, chúng tôi đã thêm cảnh báo hết hạn tự động trước ba mươi ngày.",
+    "commonMistakeVi": "Cẩn thận phát âm 'outage' là /ˈaʊ.tɪdʒ/ (kết thúc bằng /-ɪdʒ/), không đọc thành /aʊt-eɪdʒ/.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng trong báo cáo sự cố và đánh giá độ ổn định hệ thống."
+    }
+  },
+  {
+    "id": "phr-1388",
+    "headwordOrChunkEn": "sanity check",
+    "category": "lexical_chunks",
+    "topic": "debugging",
+    "level": "developing",
+    "originalSentenceEn": "Can you give my config file a quick sanity check before I restart the production worker?",
+    "meaningInContextVi": "bước kiểm tra nhanh mang tính rà soát hợp lý để tránh sai sót ngớ ngẩn",
+    "simpleEnDefinition": "a quick basic check to make sure assumptions or numbers make sense before proceeding",
+    "pronunciationTipEn": "Stress 'SAN-i-ty' on the first syllable (/ˈsæn.ə.ti tʃek/).",
+    "collocations": ["do a quick sanity check", "sanity-check a calculation", "peer sanity check"],
+    "secondExampleEn": "Doing a two-minute sanity check on the SQL WHERE clause saved us from updating every user row.",
+    "secondExampleVi": "Việc rà soát nhanh hai phút điều kiện WHERE trong câu lệnh SQL đã cứu chúng tôi khỏi cập nhật nhầm toàn bộ bảng người dùng.",
+    "commonMistakeVi": "Trong môi trường công nghệ, 'sanity check' không liên quan đến sức khỏe tâm thần mà chỉ đơn giản là rà lại xem có lỗi sơ đẳng nào không.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cách nhờ đồng nghiệp ngó qua nhanh rất tự nhiên và thân thiện."
+    }
+  },
+  {
+    "id": "phr-1389",
+    "headwordOrChunkEn": "buy us some time",
+    "category": "lexical_chunks",
+    "topic": "deadlines",
+    "level": "independent",
+    "originalSentenceEn": "Enabling read-only caching will buy us some time to optimize the slow reporting queries properly.",
+    "meaningInContextVi": "giúp chúng ta kéo giãn thêm thời gian quý giá để xử lý bài bản hơn",
+    "simpleEnDefinition": "to use a temporary measure to gain extra time before a deadline or failure hits",
+    "pronunciationTipEn": "Link 'us some' smoothly without dropping the /s/ (/baɪ əs sʌm taɪm/), stressing 'buy' and 'time'.",
+    "collocations": ["buy us some time", "buy the team time", "buy extra time"],
+    "secondExampleEn": "Hiding the unfinished tab behind a feature flag bought us some time without delaying the whole release.",
+    "secondExampleVi": "Việc ẩn thẻ chưa hoàn thiện sau một feature flag đã giúp chúng tôi có thêm thời gian mà không làm trễ cả đợt phát hành.",
+    "commonMistakeVi": "Tránh dịch thô thành 'earn us more time'; thành ngữ tự nhiên nhất để nói về việc câu thêm thời gian xử lý là 'buy us some time'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi đề xuất giải pháp giảm tải tạm thời trong lúc chờ bản sửa hoàn chỉnh."
+    }
+  },
+  {
+    "id": "phr-1390",
+    "headwordOrChunkEn": "miss the cutoff",
+    "category": "lexical_chunks",
+    "topic": "deadlines",
+    "level": "independent",
+    "originalSentenceEn": "Any pull request merged after four o'clock will miss the cutoff for tonight's mobile build.",
+    "meaningInContextVi": "bị lỡ mốc thời gian chốt cuối cùng để kịp đưa vào đợt phát hành",
+    "simpleEnDefinition": "to fail to finish or submit work before the strict final time limit",
+    "pronunciationTipEn": "Stress 'miss' and 'CUT-off' on the first syllable (/mɪs ðə ˈkʌt.ɒf/).",
+    "collocations": ["miss the cutoff", "make the release cutoff", "strict cutoff time"],
+    "secondExampleEn": "Because our localization files arrived late, the new onboarding screen missed the cutoff for version 3.4.",
+    "secondExampleVi": "Vì các tệp bản địa hóa đến muộn, màn hình hướng dẫn mới đã lỡ mốc chốt cho phiên bản 3.4.",
+    "commonMistakeVi": "Viết 'cutoff' liền một từ khi dùng làm danh từ ('the cutoff'), và 'cut off' tách hai từ khi dùng làm động từ.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Phù hợp khi thông báo hạn chốt gộp mã cho các đợt phát hành định kỳ."
+    }
+  },
+  {
+    "id": "phr-1391",
+    "headwordOrChunkEn": "carry over to the next sprint",
+    "category": "lexical_chunks",
+    "topic": "team_standups",
+    "level": "developing",
+    "originalSentenceEn": "Since we spent two days debugging the payment webhook, the CSV export ticket will carry over to the next sprint.",
+    "meaningInContextVi": "chuyển tiếp phần việc chưa hoàn thành sang chu kỳ sprint kế tiếp",
+    "simpleEnDefinition": "to move unfinished sprint tasks into the following iteration instead of closing them",
+    "pronunciationTipEn": "Stress 'CAR-ry', 'O-ver', and 'sprint', linking 'carry over' cleanly.",
+    "collocations": ["carry over to the next sprint", "carryover tickets", "avoid carrying work over"],
+    "secondExampleEn": "Our retrospective goal is to reduce how many half-finished tickets carry over to the next sprint.",
+    "secondExampleVi": "Mục tiêu trong buổi tổng kết sprint của chúng tôi là giảm số lượng ticket làm dở phải chuyển sang sprint tiếp theo.",
+    "commonMistakeVi": "Tránh nói 'bring to next sprint'; trong quy trình Agile/Scrum, cụm chuẩn để chuyển việc dở sang kỳ sau là 'carry over'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm từ quen thuộc trong buổi đóng sprint và đánh giá khối lượng công việc."
+    }
+  },
+  {
+    "id": "phr-1392",
+    "headwordOrChunkEn": "circle back after stand-up",
+    "category": "lexical_chunks",
+    "topic": "team_standups",
+    "level": "independent",
+    "originalSentenceEn": "That caching debate will take more than two minutes, so let's circle back after stand-up.",
+    "meaningInContextVi": "quay lại bàn sâu hơn về một chủ đề sau khi buổi họp nhanh đầu ngày kết thúc",
+    "simpleEnDefinition": "to return to a detailed topic later so the daily stand-up stays short and focused",
+    "pronunciationTipEn": "Stress 'CIR-cle' and 'back' (/ˈsɜːr.kəl bæk/), keeping 'after' light.",
+    "collocations": ["circle back after stand-up", "circle back later", "circle back on a decision"],
+    "secondExampleEn": "I need to check the production metrics first, then I'll circle back after stand-up with an exact ETA.",
+    "secondExampleVi": "Tôi cần xem lại chỉ số trên hệ thống thật trước, rồi tôi sẽ quay lại trao đổi sau buổi stand-up kèm thời gian dự kiến chính xác.",
+    "commonMistakeVi": "Tránh dùng 'turn back' (quay đầu xe); trong họp nhóm công sở, muốn hẹn quay lại bàn một việc sau đó thì dùng 'circle back'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Giúp giữ cho buổi stand-up ngắn gọn đúng mục tiêu 15 phút."
+    }
+  },
+  {
+    "id": "phr-1393",
+    "headwordOrChunkEn": "pair on the ticket",
+    "category": "lexical_chunks",
+    "topic": "team_standups",
+    "level": "developing",
+    "originalSentenceEn": "If you are stuck on the OAuth callback, we can pair on the ticket for an hour this afternoon.",
+    "meaningInContextVi": "cùng ngồi lập trình chung một đầu việc để gỡ vướng nhanh hơn",
+    "simpleEnDefinition": "to work together in real time with a teammate on the same coding task",
+    "pronunciationTipEn": "Stress 'pair' and 'TICK-et' (/peər ɒn ðə ˈtɪk.ɪt/).",
+    "collocations": ["pair on the ticket", "pair on a tricky bug", "pair for an hour"],
+    "secondExampleEn": "Pairing on the ticket helped our junior developer learn the testing helpers much faster than reading docs alone.",
+    "secondExampleVi": "Việc cùng làm chung một ticket đã giúp lập trình viên mới nắm các hàm hỗ trợ kiểm thử nhanh hơn nhiều so với chỉ tự đọc tài liệu.",
+    "commonMistakeVi": "Trong môi trường phần mềm, 'pair' hoạt động như một nội động từ ('pair with someone on something') viết gọn từ 'pair program'.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Dùng khi đề nghị hỗ trợ trực tiếp cho đồng đội đang gặp điểm nghẽn."
+    }
+  },
+  {
+    "id": "phr-1394",
+    "headwordOrChunkEn": "ship to production",
+    "category": "lexical_chunks",
+    "topic": "deployment",
+    "level": "developing",
+    "originalSentenceEn": "Once automated tests go green and QA approves, we are ready to ship to production.",
+    "meaningInContextVi": "đưa mã nguồn hoặc tính năng hoàn chỉnh lên môi trường phục vụ người dùng thật",
+    "simpleEnDefinition": "to release finished, tested code to the live system used by customers",
+    "pronunciationTipEn": "Stress 'ship' and 'DUC' in 'pro-DUC-tion' (/ʃɪp tə prəˈdʌk.ʃən/).",
+    "collocations": ["ship to production", "ship frequently", "ready to ship to production"],
+    "secondExampleEn": "Small, well-tested pull requests give teams the confidence to ship to production multiple times a day.",
+    "secondExampleVi": "Những pull request nhỏ gọn và được kiểm thử kỹ giúp các nhóm tự tin triển khai lên hệ thống thật nhiều lần mỗi ngày.",
+    "commonMistakeVi": "Tránh nhầm với 'send to production'; trong văn hóa kỹ thuật hiện đại, 'ship to production' hoặc 'deploy to production' là hai cụm tự nhiên nhất.",
+    "relatedContentIds": [],
+    "playbookLink": {
+      "section": "Writing & Speaking Sentence Bank",
+      "noteVi": "Cụm kết thúc chu trình phát triển phần mềm khi sản phẩm đến tay người dùng."
+    }
+  }
+]

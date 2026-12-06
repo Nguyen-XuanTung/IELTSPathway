@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "whatif-075",
+    "kind": "what_if",
+    "domain": "technology",
+    "title": "What If GPS Satellites Paused for 24 Hours?",
+    "questionHookEn": "If every navigation satellite stopped broadcasting for one full day, would only car maps get lost?",
+    "questionHookVi": "Nếu toàn bộ vệ tinh định vị ngừng phát tín hiệu trong một ngày, liệu chỉ có bản đồ xe hơi bị lạc đường hay không?",
+    "assumptionsEn": [
+      "All global navigation satellite constellations stop transmitting timing and position radio signals for exactly 24 hours.",
+      "Backup ground systems, inertial sensors, and local atomic clocks remain intact and operational."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-075",
+    "sections": [
+      {
+        "id": "wi075-s1",
+        "originalEn": "Navigation receivers do not bounce signals back to space; instead, they compare nanosecond timestamps from multiple satellites to calculate distance from the speed of light. When those broadcasts go silent, smartphones and ships lose precise satellite fixes within seconds, forcing aircraft and vessels to rely on inertial gyroscopes and ground radio beacons. Because inertial sensors drift slightly over every hour, shipping lanes and busy flight corridors would quickly widen safety spacing to prevent collisions.",
+        "simpleEn": "Phones and ships find their spot by measuring tiny time gaps in radio signals from space satellites. If those signals stop, planes and boats switch to spinning motion sensors and land radio towers. Those backup sensors slowly lose accuracy over time, so pilots and captains would need extra empty space around every trip.",
+        "meaningChunks": [
+          {
+            "chunkEn": "compare nanosecond timestamps from multiple satellites",
+            "roleOrMeaningVi": "mô tả cơ chế cốt lõi của định vị vệ tinh: đối chiếu dấu thời gian siêu nhỏ từ nhiều nguồn cùng lúc",
+            "simpleNoteEn": "Explains how GPS calculates position from timing."
+          },
+          {
+            "chunkEn": "rely on inertial gyroscopes and ground radio beacons",
+            "roleOrMeaningVi": "nêu hai hệ thống dự phòng truyền thống giúp tàu bay và tàu biển tự ước lượng hướng đi khi mất tín hiệu không gian",
+            "simpleNoteEn": "Names the physical backup navigation tools."
+          }
+        ],
+        "viMeaning": "Thiết bị định vị không gửi tín hiệu ngược lên vũ trụ, mà đối chiếu dấu thời gian tính bằng nano giây từ nhiều vệ tinh để suy ra khoảng cách theo tốc độ ánh sáng. Khi các vệ tinh im bặt, điện thoại và tàu thuyền mất tọa độ chính xác chỉ trong vài giây, buộc máy bay và tàu biển phải chuyển sang con quay hồi chuyển quán tính cùng trạm phát vô tuyến mặt đất. Vì cảm biến quán tính bị trôi sai số dần theo từng giờ, các tuyến hàng hải và hành lang bay đông đúc sẽ phải nới rộng khoảng cách an toàn ngay lập tức để tránh va chạm.",
+        "vocabNotes": [
+          {
+            "termEn": "nanosecond timestamps",
+            "meaningInContextVi": "dấu thời gian chính xác tới phần tỷ giây",
+            "simpleEn": "tiny time markers accurate to one billionth of a second",
+            "collocationEn": "compare nanosecond timestamps"
+          },
+          {
+            "termEn": "inertial gyroscopes",
+            "meaningInContextVi": "con quay hồi chuyển đo chuyển động quán tính",
+            "simpleEn": "sensors that track turns and speed without outside signals",
+            "collocationEn": "rely on inertial gyroscopes"
+          }
+        ]
+      },
+      {
+        "id": "wi075-s2",
+        "originalEn": "The bigger surprise happens far away from highways, inside stock exchanges, mobile phone towers, and electrical power grids. Each satellite carries atomic clocks that keep distant computer servers and substations synchronized to the exact same millionth of a second. Without satellite timing pulses, cell towers hand off calls poorly and power engineers switch to local quartz or rubidium holdover clocks to stop high-voltage lines from falling out of phase.",
+        "simpleEn": "The biggest shock would hit places that do not move at all, like banks, cell towers, and power plants. Satellites carry super-accurate clocks that keep faraway machines running on the exact same beat. Without them, phone networks drop calls more often, and power grids use local backup clocks to keep electricity flowing smoothly.",
+        "meaningChunks": [
+          {
+            "chunkEn": "synchronized to the exact same millionth of a second",
+            "roleOrMeaningVi": "nhấn mạnh mức độ đồng bộ thời gian cực kỳ khắt khe giữa các hạ tầng công nghệ cách xa nhau",
+            "simpleNoteEn": "Shows why modern infrastructure depends on GPS clocks."
+          },
+          {
+            "chunkEn": "stop high-voltage lines from falling out of phase",
+            "roleOrMeaningVi": "diễn tả nguy cơ lệch pha dòng điện trong lưới truyền tải nếu mất chuẩn thời gian chung",
+            "simpleNoteEn": "Explains the electrical engineering risk."
+          }
+        ],
+        "viMeaning": "Bất ngờ lớn hơn diễn ra ở những nơi rất xa đường cao tốc, bên trong các sàn chứng khoán, trạm phát sóng di động và lưới điện quốc gia. Mỗi vệ tinh mang theo đồng hồ nguyên tử giúp các máy chủ và trạm biến áp ở cách xa nhau đồng bộ chính xác tới từng phần triệu giây. Nếu thiếu xung nhịp thời gian từ vệ tinh, trạm thu phát sóng sẽ chuyển tiếp cuộc gọi kém ổn định, còn kỹ sư điện phải chuyển sang đồng hồ dự phòng thạch anh hoặc rubidi tại chỗ để ngăn đường dây cao thế bị lệch pha.",
+        "vocabNotes": [
+          {
+            "termEn": "atomic clocks",
+            "meaningInContextVi": "đồng hồ nguyên tử có độ chính xác cực cao",
+            "simpleEn": "ultra-precise clocks based on vibrating atoms",
+            "collocationEn": "carry onboard atomic clocks"
+          },
+          {
+            "termEn": "holdover clocks",
+            "meaningInContextVi": "đồng hồ giữ nhịp dự phòng tạm thời",
+            "simpleEn": "local backup clocks used when external timing fails",
+            "collocationEn": "switch to local holdover clocks"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Because radio waves travel at roughly 300,000 km/s (0.3 m per nanosecond), a timing drift of just one microsecond produces a 300-meter positioning error. Local rubidium oscillators drift only a few microseconds over 24 hours, making short outages manageable with disciplined holdover protocols.",
+    "sources": [
+      {
+        "title": "Satellite Timing, Trilateration, and Infrastructure Holdover",
+        "publisher": "Introductory Physics & Engineering Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi075-q1",
+        "type": "inference",
+        "promptEn": "Why would mobile phone networks and power grids feel a GPS outage even though they stay in one place?",
+        "promptVi": "Vì sao mạng di động và lưới điện vẫn chịu ảnh hưởng khi mất tín hiệu vệ tinh định vị dù chúng không hề di chuyển?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They rely on satellite atomic clocks for ultra-precise time synchronization."
+          },
+          {
+            "id": "b",
+            "textEn": "Power lines receive electrical energy directly from satellite solar panels."
+          },
+          {
+            "id": "c",
+            "textEn": "Cell towers physically rotate toward satellites every minute."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "GPS satellites carry atomic clocks that keep distant cell towers, financial servers, and power grids synchronized to the exact same microsecond.",
+        "explanationVi": "Các vệ tinh định vị mang đồng hồ nguyên tử giúp trạm phát sóng, máy chủ tài chính và lưới điện đồng bộ chính xác tới từng phần triệu giây."
+      },
+      {
+        "id": "wi075-q2",
+        "type": "cause_effect",
+        "promptEn": "Why do planes and ships need wider safety margins when switching to inertial gyroscopes?",
+        "promptVi": "Vì sao máy bay và tàu biển cần nới rộng khoảng cách an toàn khi chuyển sang con quay hồi chuyển quán tính?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Gyroscopes stop spinning completely whenever clouds block the sky."
+          },
+          {
+            "id": "b",
+            "textEn": "Small sensor errors build up hour by hour without outside correction."
+          },
+          {
+            "id": "c",
+            "textEn": "Ground radio beacons force vehicles to double their cruising speed."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Inertial sensors slowly drift over time, so their estimated position becomes slightly less certain each hour.",
+        "explanationVi": "Cảm biến quán tính tích lũy sai số nhỏ dần theo từng giờ nếu không có tín hiệu bên ngoài hiệu chỉnh lại."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Which hidden dependency on satellite timing surprised you most, and why?",
+      "Should governments maintain older ground radio navigation systems even when satellite networks work well?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why do modern societies sometimes become fragile when they depend heavily on a single technology?",
+        "How can cities prepare backup systems for critical digital infrastructure?"
+      ],
+      "playbookIdeaKeywords": [
+        "time synchronization",
+        "system redundancy",
+        "single point of failure"
+      ]
+    }
+  },
+  {
+    "id": "whatif-076",
+    "kind": "what_if",
+    "domain": "environment",
+    "title": "What If Every Building Roof Was Painted Reflective White?",
+    "questionHookEn": "If every roof on Earth turned bright reflective white overnight, would global warming immediately stop?",
+    "questionHookVi": "Nếu toàn bộ mái nhà trên Trái Đất biến thành màu trắng phản xạ ánh sáng chỉ sau một đêm, tình trạng nóng lên toàn cầu có dừng lại ngay không?",
+    "assumptionsEn": [
+      "Every residential, commercial, and industrial roof worldwide receives a durable coating with solar reflectance around 85 percent.",
+      "Surrounding road surfaces, oceans, and natural land cover stay unchanged."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-076",
+    "sections": [
+      {
+        "id": "wi076-s1",
+        "originalEn": "Dark asphalt roofs absorb up to 85 percent of incoming sunlight and convert that light into heat that radiates into attic spaces and city air. Replacing dark surfaces with high-albedo white paint bounces most solar radiation straight back through the atmosphere before it warms the building. Across dense cities, afternoon street and rooftop air temperatures could drop by one to two degrees Celsius, sharply cutting summer air-conditioning demand.",
+        "simpleEn": "Dark roofs soak up most sunlight and turn it into trapped heat inside buildings and city streets. Bright white paint bounces that sunlight away before the roof gets hot. In crowded cities, summer afternoons could feel one to two degrees cooler, so air conditioners would use much less power.",
+        "meaningChunks": [
+          {
+            "chunkEn": "high-albedo white paint bounces most solar radiation straight back",
+            "roleOrMeaningVi": "diễn tả cơ chế vật lý của sơn phản xạ cao: hất ngược phần lớn bức xạ mặt trời trước khi chuyển thành nhiệt",
+            "simpleNoteEn": "Explains how albedo controls surface heating."
+          },
+          {
+            "chunkEn": "sharply cutting summer air-conditioning demand",
+            "roleOrMeaningVi": "chỉ tác động tiết kiệm điện năng rõ rệt khi nhiệt độ mái nhà giảm vào mùa nóng",
+            "simpleNoteEn": "Connects cooler roofs to lower electricity use."
+          }
+        ],
+        "viMeaning": "Mái nhựa đường sẫm màu hấp thụ tới 85 phần trăm ánh nắng chiếu xuống và biến lượng ánh sáng đó thành nhiệt tỏa vào tầng áp mái cùng không khí đô thị. Khi thay bề mặt tối bằng sơn trắng có độ phản xạ cao, phần lớn bức xạ mặt trời bị bật ngược trở lại qua khí quyển trước khi kịp làm nóng công trình. Ở các thành phố đông đúc, nhiệt độ không khí ban trưa trên mái và đường phố có thể giảm từ một đến hai độ C, giúp giảm mạnh nhu cầu dùng điều hòa mùa hè.",
+        "vocabNotes": [
+          {
+            "termEn": "high-albedo",
+            "meaningInContextVi": "có hệ số phản xạ ánh sáng mặt trời cao",
+            "simpleEn": "reflecting a large share of incoming sunlight",
+            "collocationEn": "apply high-albedo coatings"
+          },
+          {
+            "termEn": "solar radiation",
+            "meaningInContextVi": "bức xạ năng lượng từ Mặt Trời",
+            "simpleEn": "light and heat energy coming from the sun",
+            "collocationEn": "reflect incoming solar radiation"
+          }
+        ]
+      },
+      {
+        "id": "wi076-s2",
+        "originalEn": "However, rooftops cover only about one percent of Earth's total land surface, which limits how much planetary cooling white paint alone can deliver. In cold northern cities, reflecting winter sunshine away from roofs also forces furnaces to burn slightly more fuel for indoor heating. In addition, dust, soot, and rain gradually dull bright coatings over several years, meaning reflective roofs help cities adapt to heatwaves rather than replacing clean-energy transitions.",
+        "simpleEn": "Still, rooftops make up only a tiny slice of the whole planet, so white paint cannot cool the entire Earth by itself. In snowy northern towns, reflecting winter sunlight away can actually make buildings need extra indoor heating. Dirt and rain also darken paint over time, so cool roofs are a helpful local shield rather than a full climate cure.",
+        "meaningChunks": [
+          {
+            "chunkEn": "cover only about one percent of Earth's total land surface",
+            "roleOrMeaningVi": "đưa ra giới hạn quy mô địa lý lý giải vì sao sơn mái trắng không đủ làm mát toàn cầu",
+            "simpleNoteEn": "Puts urban roof area in planetary perspective."
+          },
+          {
+            "chunkEn": "help cities adapt to heatwaves rather than replacing clean-energy transitions",
+            "roleOrMeaningVi": "đặt vai trò đúng mực cho giải pháp mái mát: hỗ trợ chống nóng đô thị nhưng không thay thế năng lượng sạch",
+            "simpleNoteEn": "Balances benefits against broader climate solutions."
+          }
+        ],
+        "viMeaning": "Tuy nhiên, tổng diện tích mái nhà chỉ chiếm khoảng một phần trăm bề mặt đất liền của Trái Đất, nên riêng lớp sơn trắng bị giới hạn về khả năng làm mát toàn hành tinh. Tại các thành phố lạnh ở vĩ độ cao, việc phản xạ ánh nắng mùa đông còn khiến lò sưởi phải đốt thêm một ít nhiên liệu để giữ ấm trong nhà. Ngoài ra, bụi bẩn, muội than và nước mưa sẽ làm xỉn màu lớp sơn sau vài năm, cho thấy mái nhà phản quang giúp đô thị thích nghi với nắng nóng cực đoan chứ không thể thay thế quá trình chuyển đổi sang năng lượng sạch.",
+        "vocabNotes": [
+          {
+            "termEn": "indoor heating",
+            "meaningInContextVi": "hệ thống sưởi ấm không gian bên trong nhà",
+            "simpleEn": "energy used to warm rooms inside a building",
+            "collocationEn": "increase winter indoor heating"
+          },
+          {
+            "termEn": "heatwaves",
+            "meaningInContextVi": "những đợt nắng nóng kéo dài bất thường",
+            "simpleEn": "periods of unusually hot weather",
+            "collocationEn": "adapt to summer heatwaves"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Under midday sunlight of roughly 1,000 W/m^2, raising roof albedo from 0.15 to 0.85 reflects an extra 700 W/m^2 of solar energy. Yet urban rooftops cover well under 1% of Earth's 510 million km^2 surface, keeping global temperature change modest while cutting local urban heat islands substantially.",
+    "sources": [
+      {
+        "title": "Surface Albedo, Urban Heat Islands, and Radiative Balance",
+        "publisher": "Introductory Physics & Climate Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi076-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does white roof paint fail to cool the entire planet dramatically on its own?",
+        "promptVi": "Vì sao riêng việc sơn trắng toàn bộ mái nhà không thể làm hạ nhiệt đáng kể cho cả hành tinh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "White surfaces absorb more ultraviolet heat than black asphalt."
+          },
+          {
+            "id": "b",
+            "textEn": "Building rooftops cover a very small fraction of Earth's total surface area."
+          },
+          {
+            "id": "c",
+            "textEn": "Reflecting sunlight upward causes clouds to disappear completely."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Even if every roof is painted white, rooftops take up less than one percent of Earth's surface, so their global effect is limited.",
+        "explanationVi": "Dù mọi mái nhà đều sơn trắng, tổng diện tích mái vẫn chiếm chưa tới một phần trăm bề mặt Trái Đất nên tác động toàn cầu bị giới hạn."
+      },
+      {
+        "id": "wi076-q2",
+        "type": "inference",
+        "promptEn": "What unintended downside could white roofs create in cold northern climates?",
+        "promptVi": "Tác dụng phụ ngoài ý muốn nào có thể xảy ra với mái nhà trắng ở vùng khí hậu lạnh phía bắc?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Buildings lose free winter solar warmth and need slightly more heating."
+          },
+          {
+            "id": "b",
+            "textEn": "Snow cannot settle on painted metal or concrete surfaces."
+          },
+          {
+            "id": "c",
+            "textEn": "Air conditioners must run faster during freezing nights."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "In cold winters, bouncing sunlight off the roof removes natural warmth that would otherwise help heat the building.",
+        "explanationVi": "Vào mùa đông lạnh, việc phản xạ ánh nắng làm công trình mất đi nguồn sưởi tự nhiên và phải tốn thêm năng lượng sưởi ấm."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Should warm tropical cities require reflective roofs in new building codes?",
+      "Why do small passive design changes like paint color often get overlooked compared with expensive machinery?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "What practical steps can crowded cities take to reduce extreme summer heat?",
+        "Why must environmental policies differ between warm regions and cold regions?"
+      ],
+      "playbookIdeaKeywords": [
+        "urban heat island",
+        "solar reflectance",
+        "passive cooling"
+      ]
+    }
+  },
+  {
+    "id": "whatif-077",
+    "kind": "what_if",
+    "domain": "engineering",
+    "title": "What If Cargo Ships Returned to Modern Wind Sails?",
+    "questionHookEn": "If giant ocean freighters hoisted modern wind sails again, could wind replace marine fuel completely?",
+    "questionHookVi": "Nếu những con tàu chở hàng khổng lồ giương cánh buồm hiện đại trở lại, gió có thể thay thế hoàn toàn nhiên liệu hàng hải không?",
+    "assumptionsEn": [
+      "Large container and bulk cargo vessels install automated rigid wing sails or spinning rotor sails.",
+      "Global trade schedules still expect steady arrival windows across major shipping lanes."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-077",
+    "sections": [
+      {
+        "id": "wi077-s1",
+        "originalEn": "Modern wind-assisted ships do not rely on ropes and stitched canvas; instead, they use tall rigid wing sails shaped like vertical airplane wings or spinning cylinders called rotor sails. As wind flows around a spinning rotor, pressure drops on one side and rises on the other through the Magnus effect, generating forward thrust across open water. Automated sensors constantly adjust sail angles or spin speeds to capture wind from oblique directions without slowing down port cranes.",
+        "simpleEn": "New ship sails do not look like old pirate cloth; they use stiff airplane-like wings or tall spinning tubes. When ocean wind blows past a spinning tube, uneven air pressure pushes the ship forward. Computers automatically twist the wings or spin speeds to catch changing winds without getting in the way of dock cranes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "tall rigid wing sails shaped like vertical airplane wings",
+            "roleOrMeaningVi": "hình ảnh so sánh giúp hình dung cánh buồm cứng hiện đại hoạt động theo khí động học như cánh máy bay dựng đứng",
+            "simpleNoteEn": "Contrasts modern engineering with cloth sails."
+          },
+          {
+            "chunkEn": "pressure drops on one side and rises on the other through the Magnus effect",
+            "roleOrMeaningVi": "giải thích nguyên lý vật lý tạo lực đẩy tiến về phía trước nhờ sự chênh lệch áp suất quanh ống quay",
+            "simpleNoteEn": "Describes how rotor sails generate thrust."
+          }
+        ],
+        "viMeaning": "Tàu hỗ trợ bằng sức gió hiện đại không còn dùng dây thừng và vải bạt khâu tay, mà sử dụng những cánh buồm cứng cao vút có hình dáng như cánh máy bay dựng đứng hoặc các trụ xoay gọi là buồm rotor. Khi gió thổi qua trụ đang quay, áp suất giảm ở một bên và tăng ở bên kia theo hiệu ứng Magnus, tạo ra lực đẩy đưa con tàu tiến lên trên mặt biển rộng. Các cảm biến tự động liên tục điều chỉnh góc cánh buồm hoặc tốc độ quay để đón gió xiên hướng mà không gây vướng víu cho cần cẩu tại cảng.",
+        "vocabNotes": [
+          {
+            "termEn": "Magnus effect",
+            "meaningInContextVi": "hiệu ứng chênh lệch áp suất tạo lực nâng ngang trên vật thể quay trong dòng khí",
+            "simpleEn": "the sideways push created when air flows past a spinning cylinder",
+            "collocationEn": "generate thrust through the Magnus effect"
+          },
+          {
+            "termEn": "forward thrust",
+            "meaningInContextVi": "lực đẩy đưa con tàu tiến về phía trước",
+            "simpleEn": "the pushing force that moves a vehicle ahead",
+            "collocationEn": "generate forward thrust"
+          }
+        ]
+      },
+      {
+        "id": "wi077-s2",
+        "originalEn": "Even with towering decks full of sails, wind alone cannot push a 200,000-ton container ship on a strict timetable through calm equatorial waters. Wind power naturally fluctuates with weather systems, whereas hybrid propulsion combines wind thrust with diesel or clean-ammonia engines to keep cruising speed steady. Across windy ocean routes, modern wind assist typically cuts fuel burn and carbon emissions by 10 to 30 percent, proving most valuable as a hybrid partner rather than a total replacement.",
+        "simpleEn": "Even huge sails cannot push a giant cargo ship on a tight schedule when the sea turns flat and calm. Because wind changes every day, ships still need engines running alongside the sails. On windy ocean crossings, modern sails can trim fuel use by roughly 10 to 30 percent, working best as a fuel-saving teammate.",
+        "meaningChunks": [
+          {
+            "chunkEn": "cannot push a 200,000-ton container ship on a strict timetable",
+            "roleOrMeaningVi": "nêu rào cản thực tế của vận tải biển hiện đại: khối lượng cực lớn và lịch trình giao hàng cố định",
+            "simpleNoteEn": "Explains why pure wind ships struggle in modern logistics."
+          },
+          {
+            "chunkEn": "proving most valuable as a hybrid partner rather than a total replacement",
+            "roleOrMeaningVi": "kết luận vai trò tối ưu của buồm hiện đại là phối hợp cùng động cơ để tiết kiệm nhiên liệu",
+            "simpleNoteEn": "Summarizes the realistic engineering role of sails."
+          }
+        ],
+        "viMeaning": "Ngay cả khi boong tàu chất đầy những cánh buồm cao ngất, riêng sức gió vẫn không thể đẩy một con tàu container nặng 200.000 tấn đi đúng lịch trình nghiêm ngặt qua những vùng biển lặng gió ở xích đạo. Sức gió luôn biến thiên tự nhiên theo thời tiết, trong khi hệ thống đẩy lai kết hợp lực đẩy gió với động cơ dầu diesel hoặc amoniac sạch giúp giữ vững tốc độ hành trình. Trên các tuyến đại dương nhiều gió, công nghệ hỗ trợ gió hiện đại thường giúp giảm từ 10 đến 30 phần trăm lượng nhiên liệu đốt cháy và khí thải carbon, phát huy giá trị cao nhất như một đối tác lai ghép chứ không phải giải pháp thay thế hoàn toàn.",
+        "vocabNotes": [
+          {
+            "termEn": "hybrid propulsion",
+            "meaningInContextVi": "hệ thống lực đẩy kết hợp nhiều nguồn năng lượng",
+            "simpleEn": "moving a ship using both wind sails and an engine",
+            "collocationEn": "rely on hybrid propulsion"
+          },
+          {
+            "termEn": "cruising speed",
+            "meaningInContextVi": "tốc độ di chuyển ổn định đường dài",
+            "simpleEn": "the steady travel speed a ship maintains at sea",
+            "collocationEn": "keep cruising speed steady"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "A large ocean freighter requires 30 to 50 megawatts of continuous shaft power at cruising speed. Each 35-meter rotor or rigid wing sail typically contributes 0.5 to 2 megawatts depending on wind speed, meaning four sails save roughly 10 to 25 percent of total propulsion fuel.",
+    "sources": [
+      {
+        "title": "Fluid Dynamics of Rotor Sails and Wind-Assisted Shipping",
+        "publisher": "Introductory Physics & Marine Engineering Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi077-q1",
+        "type": "inference",
+        "promptEn": "Why do modern cargo vessels keep engines even after installing rotor sails or wing sails?",
+        "promptVi": "Vì sao tàu hàng hiện đại vẫn giữ lại động cơ ngay cả khi đã lắp buồm rotor hoặc buồm cánh cứng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Wind speed varies across calm waters, while trade routes require reliable arrival times."
+          },
+          {
+            "id": "b",
+            "textEn": "Rotor sails only push ships backward when ocean waves get tall."
+          },
+          {
+            "id": "c",
+            "textEn": "Port cranes require ships to burn diesel fuel before docking."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Wind changes constantly and vanishes in calm seas, so engines are still needed to guarantee steady speeds and punctual delivery.",
+        "explanationVi": "Sức gió thay đổi liên tục và có thể lặng hẳn ở vùng biển êm, nên tàu vẫn cần động cơ để giữ tốc độ ổn định và đúng lịch trình."
+      },
+      {
+        "id": "wi077-q2",
+        "type": "cause_effect",
+        "promptEn": "How does a spinning rotor sail create forward push for a ship?",
+        "promptVi": "Buồm trụ xoay tạo ra lực đẩy tiến về phía trước cho con tàu bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It sucks seawater upward and sprays it behind the stern."
+          },
+          {
+            "id": "b",
+            "textEn": "Airflow around the spinning cylinder creates unequal pressure via the Magnus effect."
+          },
+          {
+            "id": "c",
+            "textEn": "It stores lightning electricity from storm clouds inside the hull."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Wind moving around a spinning tube lowers pressure on one side and raises it on the other, pushing the ship forward.",
+        "explanationVi": "Gió thổi quanh trụ đang quay tạo sự chênh lệch áp suất giữa hai phía theo hiệu ứng Magnus, sinh ra lực đẩy con tàu tiến lên."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Would customers accept slower online shipping if wind-powered ships cut carbon emissions by half?",
+      "Why do older technologies like sails sometimes return in high-tech modern forms?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How can international shipping become cleaner without slowing down global trade?",
+        "Why is combining old ideas with new engineering often effective for sustainability?"
+      ],
+      "playbookIdeaKeywords": [
+        "wind-assisted propulsion",
+        "fuel efficiency",
+        "maritime emissions"
+      ]
+    }
+  },
+  {
+    "id": "whatif-078",
+    "kind": "what_if",
+    "domain": "everyday_science",
+    "title": "What If Paper Vanished Tomorrow?",
+    "questionHookEn": "If every sheet of paper and cardboard disappeared overnight, would digital screens easily replace all of it?",
+    "questionHookVi": "Nếu mọi tờ giấy và thùng bìa cứng biến mất sau một đêm, liệu màn hình kỹ thuật số có dễ dàng thay thế hết không?",
+    "assumptionsEn": [
+      "All cellulose-based paper products, including books, banknotes, tissue, and corrugated cardboard, vanish simultaneously.",
+      "Electronic devices, plastic containers, metal cans, and textile fabrics remain untouched."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-078",
+    "sections": [
+      {
+        "id": "wi078-s1",
+        "originalEn": "Most people first think of printed books and office notebooks, yet over half of global paper production is actually sturdy packaging board. Without corrugated cardboard boxes, grocery warehouses and online retailers would stall within hours, because glass bottles and fresh produce need lightweight cushioning to survive stacking and shipping. Factories would scramble to replace disposable boxes with returnable plastic crates, driving up weight and cleaning costs across supply chains.",
+        "simpleEn": "People usually picture books and school notebooks first, yet most paper made worldwide is actually cardboard for shipping boxes. Without cardboard, food trucks and delivery warehouses would freeze almost right away because fragile goods need light boxes to stay safe. Stores would have to switch to heavy reusable plastic crates that cost more to ship and wash.",
+        "meaningChunks": [
+          {
+            "chunkEn": "over half of global paper production is actually sturdy packaging board",
+            "roleOrMeaningVi": "số liệu bất ngờ đảo ngược suy nghĩ thông thường: phần lớn giấy sản xuất trên thế giới dùng làm bao bì chứ không phải sách vở",
+            "simpleNoteEn": "Highlights the hidden industrial role of cardboard."
+          },
+          {
+            "chunkEn": "need lightweight cushioning to survive stacking and shipping",
+            "roleOrMeaningVi": "nêu đặc tính vật lý quan trọng của bìa gợn sóng là nhẹ nhưng vẫn chịu nén và chống va đập tốt",
+            "simpleNoteEn": "Explains why cardboard is hard to replace."
+          }
+        ],
+        "viMeaning": "Phần lớn mọi người thường nghĩ ngay tới sách in và vở viết văn phòng, nhưng thực ra hơn một nửa sản lượng giấy toàn cầu là bìa đóng gói chịu lực. Nếu thiếu thùng bìa gợn sóng, các kho thực phẩm và hãng bán lẻ trực tuyến sẽ đình trệ chỉ trong vài giờ vì chai thủy tinh và nông sản tươi cần lớp đệm nhẹ để chịu được việc xếp chồng khi vận chuyển. Các nhà máy sẽ phải cuống cuồng thay thùng dùng một lần bằng sọt nhựa tái sử dụng, khiến khối lượng hàng hóa và chi phí vệ sinh trên toàn chuỗi cung ứng tăng vọt.",
+        "vocabNotes": [
+          {
+            "termEn": "corrugated cardboard",
+            "meaningInContextVi": "bìa các-tông gợn sóng chịu lực",
+            "simpleEn": "layered paper board with a wavy middle sheet for strength",
+            "collocationEn": "pack goods in corrugated cardboard"
+          },
+          {
+            "termEn": "supply chains",
+            "meaningInContextVi": "chuỗi cung ứng hàng hóa từ nơi sản xuất đến tay người dùng",
+            "simpleEn": "networks that move raw materials and products to buyers",
+            "collocationEn": "disrupt global supply chains"
+          }
+        ]
+      },
+      {
+        "id": "wi078-s2",
+        "originalEn": "Beyond shipping, sudden paper loss would hit daily hygiene, food filtration, and historical records that were never digitized. Coffee filters, medical bandages, tea bags, and bathroom tissue all rely on porous plant fibers that absorb liquids cleanly and break down naturally in water. While laptops could keep modern offices running, towns would need washable cloth towels and upgraded plumbing before hygiene and packaging stabilized.",
+        "simpleEn": "Missing paper would also hit everyday cleaning, cooking, and old written files that nobody ever scanned into computers. Tissue paper, bandages, and coffee filters all use natural plant fibers that soak up water fast and dissolve safely. Computers could save office emails, yet households would quickly return to washable cloth and reusable containers.",
+        "meaningChunks": [
+          {
+            "chunkEn": "rely on porous plant fibers that absorb liquids cleanly",
+            "roleOrMeaningVi": "giải thích đặc tính cấu trúc vi mô của sợi xenlulo giúp giấy thấm hút chất lỏng nhanh và sạch",
+            "simpleNoteEn": "Explains the biology and physics of tissue paper."
+          },
+          {
+            "chunkEn": "break down naturally in water",
+            "roleOrMeaningVi": "nêu ưu điểm phân hủy sinh học giúp giấy vệ sinh không làm tắc hệ thống thoát nước như vải hay nhựa",
+            "simpleNoteEn": "Shows why cloth cannot simply be flushed."
+          }
+        ],
+        "viMeaning": "Ngoài khâu vận chuyển, việc mất giấy đột ngột còn giáng đòn mạnh vào vệ sinh hằng ngày, lọc thực phẩm và những hồ sơ lịch sử chưa từng được số hóa. Giấy lọc cà phê, băng gạc y tế, túi lọc trà và giấy vệ sinh đều dựa vào sợi thực vật xốp có khả năng thấm hút chất lỏng sạch sẽ và phân rã tự nhiên trong nước. Dù máy tính xách tay vẫn giúp văn phòng hiện đại vận hành, các đô thị sẽ phải quay lại dùng khăn vải giặt nhiều lần và nâng cấp đường ống thoát nước trước khi sinh hoạt ổn định trở lại.",
+        "vocabNotes": [
+          {
+            "termEn": "porous plant fibers",
+            "meaningInContextVi": "sợi thực vật có nhiều khe hở nhỏ thấm hút tốt",
+            "simpleEn": "tiny natural threads with small spaces that hold liquid",
+            "collocationEn": "made from porous plant fibers"
+          },
+          {
+            "termEn": "digitized",
+            "meaningInContextVi": "được quét và lưu trữ dưới dạng dữ liệu số",
+            "simpleEn": "converted into computer files",
+            "collocationEn": "records that were never digitized"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Global production of paper and paperboard exceeds 400 million metric tons per year, with packaging board accounting for more than half of total tonnage. Corrugated flute geometry achieves high crush resistance at very low density (~100 to 200 kg/m^3), which plastic or wood crates struggle to match without higher mass.",
+    "sources": [
+      {
+        "title": "Cellulose Fiber Structure and Global Packaging Materials",
+        "publisher": "Introductory Materials Science & Economics Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi078-q1",
+        "type": "inference",
+        "promptEn": "Why would warehouses stop working quickly even though office work is mostly digital?",
+        "promptVi": "Vì sao các kho hàng sẽ nhanh chóng đình trệ dù công việc văn phòng phần lớn đã số hóa?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Computers cannot operate unless users print out every email first."
+          },
+          {
+            "id": "b",
+            "textEn": "Over half of all paper is packaging cardboard needed to cushion and stack goods."
+          },
+          {
+            "id": "c",
+            "textEn": "Delivery trucks run on fuel refined directly from recycled newspapers."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "More than half of world paper production is cardboard used to pack, stack, and protect food and products during shipping.",
+        "explanationVi": "Hơn một nửa sản lượng giấy toàn cầu là bìa đóng gói dùng để bảo vệ, xếp chồng và vận chuyển thực phẩm cùng hàng hóa."
+      },
+      {
+        "id": "wi078-q2",
+        "type": "cause_effect",
+        "promptEn": "What property of cellulose paper makes it hard for cloth or plastic to replace tissue and filters right away?",
+        "promptVi": "Đặc tính nào của sợi giấy xenlulo khiến vải hay nhựa khó thay thế ngay giấy vệ sinh và giấy lọc?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Porous plant fibers soak up liquids quickly and break apart safely in water."
+          },
+          {
+            "id": "b",
+            "textEn": "Paper fibers conduct electricity much faster than copper wires."
+          },
+          {
+            "id": "c",
+            "textEn": "Paper is completely waterproof and melts only at extreme temperatures."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Plant fibers absorb liquid easily and break down in plumbing systems, whereas cloth or plastic would clog pipes.",
+        "explanationVi": "Sợi thực vật thấm hút chất lỏng tốt và dễ phân rã trong nước, trong khi vải hay nhựa dễ gây tắc nghẽn đường ống thoát nước."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Which non-book use of paper in your daily routine would you miss most?",
+      "Can reusable crates ever completely replace single-use cardboard shipping boxes?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why has paper packaging remained essential despite the rise of digital communication?",
+        "What are the trade-offs between single-use paper packaging and reusable plastic containers?"
+      ],
+      "playbookIdeaKeywords": [
+        "packaging material",
+        "cellulose fiber",
+        "reusable logistics"
+      ]
+    }
+  },
+  {
+    "id": "whatif-079",
+    "kind": "what_if",
+    "domain": "economics",
+    "title": "What If Cash Disappeared Instantly?",
+    "questionHookEn": "If every paper bill and metal coin vanished right now, would daily trade simply run smoother online?",
+    "questionHookVi": "Nếu mọi tờ tiền giấy và đồng xu kim loại biến mất ngay lúc này, liệu giao dịch hằng ngày có chỉ trở nên gọn nhẹ hơn trên mạng không?",
+    "assumptionsEn": [
+      "All physical banknotes and coins cease to exist while bank balances, payment cards, and mobile wallets remain intact.",
+      "Electricity networks, internet routers, and existing banking databases continue functioning under normal load."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-079",
+    "sections": [
+      {
+        "id": "wi079-s1",
+        "originalEn": "In wealthy cities where most residents already tap cards or scan phone codes, checkout lines would adapt quickly and banks would save billions spent printing, guarding, and transporting armored cash. Every digital payment also leaves an automatic ledger trail, shrinking cash-only tax evasion and street theft. However, billions of unbanked adults, rural market vendors, and children without digital accounts would suddenly lose the simplest way to buy food or trade small services.",
+        "simpleEn": "In rich cities with card readers everywhere, shops would keep going easily and banks would save huge costs from moving heavy money trucks. Digital records also make hidden crime and street robbery harder. Yet billions of people without bank accounts, small farmers, and children would suddenly have no way to pay for basic groceries.",
+        "meaningChunks": [
+          {
+            "chunkEn": "leaves an automatic ledger trail",
+            "roleOrMeaningVi": "nêu đặc điểm cốt lõi của tiền số: mọi giao dịch đều để lại dấu vết ghi chép tự động trên hệ thống",
+            "simpleNoteEn": "Explains why digital money reduces cash crime and tax evasion."
+          },
+          {
+            "chunkEn": "unbanked adults, rural market vendors, and children",
+            "roleOrMeaningVi": "liệt kê các nhóm dễ bị gạt ra ngoài nền kinh tế khi thanh toán vật lý biến mất",
+            "simpleNoteEn": "Identifies who depends most on physical cash."
+          }
+        ],
+        "viMeaning": "Tại các đô thị giàu có nơi phần lớn người dân đã quen chạm thẻ hoặc quét mã điện thoại, quầy thanh toán sẽ thích nghi rất nhanh và ngân hàng tiết kiệm được hàng tỷ đô la chi phí in ấn, bảo vệ và vận chuyển tiền mặt bằng xe bọc thép. Mỗi giao dịch số cũng để lại dấu vết sổ cái tự động, làm thu hẹp tình trạng trốn thuế bằng tiền mặt và trộm cắp đường phố. Tuy nhiên, hàng tỷ người trưởng thành chưa có tài khoản ngân hàng, tiểu thương vùng nông thôn và trẻ em sẽ đột ngột mất đi phương tiện đơn giản nhất để mua thức ăn hay trao đổi dịch vụ nhỏ.",
+        "vocabNotes": [
+          {
+            "termEn": "ledger trail",
+            "meaningInContextVi": "dấu vết ghi chép giao dịch trên sổ cái điện tử",
+            "simpleEn": "a digital record showing who paid whom and when",
+            "collocationEn": "leave a clear ledger trail"
+          },
+          {
+            "termEn": "unbanked",
+            "meaningInContextVi": "chưa tiếp cận hoặc chưa sở hữu tài khoản ngân hàng",
+            "simpleEn": "having no bank account or formal payment card",
+            "collocationEn": "reach unbanked communities"
+          }
+        ]
+      },
+      {
+        "id": "wi079-s2",
+        "originalEn": "A deeper vulnerability appears whenever storms knock out power grids or telecom cables, because physical cash works with zero electricity and zero servers. Without banknotes as an offline fallback, a regional blackout or software outage could freeze pharmacies, gas stations, and emergency aid for days. Societies would also face sharp privacy debates, since every purchase from medicine to political donations would pass through traceable corporate or state networks.",
+        "simpleEn": "Another big weakness shows up during storms or blackouts, because paper bills work even when phones and Wi-Fi die. Without cash as a backup, a broken power line or computer bug could stop stores and gas stations from selling supplies. People would also worry about privacy when banks or companies can track every single item anyone buys.",
+        "meaningChunks": [
+          {
+            "chunkEn": "works with zero electricity and zero servers",
+            "roleOrMeaningVi": "nhấn mạnh ưu thế vật lý độc nhất của tiền mặt: hoàn toàn không phụ thuộc hạ tầng điện hay mạng",
+            "simpleNoteEn": "Highlights cash as an infrastructure-free tool."
+          },
+          {
+            "chunkEn": "pass through traceable corporate or state networks",
+            "roleOrMeaningVi": "đặt vấn đề quyền riêng tư khi mọi hành vi chi tiêu cá nhân đều đi qua máy chủ trung gian",
+            "simpleNoteEn": "Raises the privacy trade-off of cashless societies."
+          }
+        ],
+        "viMeaning": "Một điểm yếu sâu xa hơn lộ rõ mỗi khi bão làm đứt lưới điện hoặc cáp viễn thông, bởi tiền mặt hoạt động mà không cần chút điện năng hay máy chủ nào. Nếu thiếu tiền giấy làm phương án dự phòng ngoại tuyến, một sự cố mất điện diện rộng hay lỗi phần mềm có thể làm tê liệt hiệu thuốc, trạm xăng và hoạt động cứu trợ khẩn cấp suốt nhiều ngày. Xã hội cũng sẽ đối mặt với tranh luận gay gắt về quyền riêng tư, khi mọi giao dịch từ mua thuốc men đến quyên góp chính trị đều đi qua mạng lưới có thể truy vết của tập đoàn hoặc nhà nước.",
+        "vocabNotes": [
+          {
+            "termEn": "offline fallback",
+            "meaningInContextVi": "phương án dự phòng hoạt động không cần kết nối mạng",
+            "simpleEn": "a backup tool that works without internet or servers",
+            "collocationEn": "serve as an offline fallback"
+          },
+          {
+            "termEn": "blackout",
+            "meaningInContextVi": "tình trạng mất điện trên diện rộng",
+            "simpleEn": "a widespread loss of electrical power",
+            "collocationEn": "survive a regional blackout"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "More than one billion adults globally remain unbanked, and even highly digitized nations still rely on physical cash for roughly 10 to 20 percent of point-of-sale purchases as a resilient zero-power settlement medium.",
+    "sources": [
+      {
+        "title": "Payment Infrastructure Resilience and Financial Inclusion",
+        "publisher": "Introductory Economics & Technology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi079-q1",
+        "type": "inference",
+        "promptEn": "What critical advantage does physical cash hold over cards during severe storms or blackouts?",
+        "promptVi": "Tiền mặt vật lý giữ lợi thế sống còn nào so với thẻ thanh toán khi xảy ra bão lớn hoặc mất điện diện rộng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It completes transactions without electricity, cell towers, or computer servers."
+          },
+          {
+            "id": "b",
+            "textEn": "Paper bills automatically double in value whenever power grids fail."
+          },
+          {
+            "id": "c",
+            "textEn": "Banks can teleport metal coins across flooded roads."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Physical cash settles a trade directly between two hands with no electricity or internet connection required.",
+        "explanationVi": "Tiền mặt giúp hai người hoàn tất giao dịch trực tiếp tận tay mà không cần điện hay kết nối mạng."
+      },
+      {
+        "id": "wi079-q2",
+        "type": "cause_effect",
+        "promptEn": "Why do privacy concerns grow in a society with zero physical cash?",
+        "promptVi": "Vì sao lo ngại về quyền riêng tư tăng lên trong một xã hội không còn tiền mặt?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Every purchase leaves a digital record inside banking or platform networks."
+          },
+          {
+            "id": "b",
+            "textEn": "Shoppers must announce their home address aloud at every counter."
+          },
+          {
+            "id": "c",
+            "textEn": "Phone screens automatically broadcast bank passwords to nearby strangers."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because every transaction passes through digital servers, institutions can trace when, where, and what people buy.",
+        "explanationVi": "Vì mọi khoản chi tiêu đều đi qua máy chủ số, các tổ chức có thể truy vết thời điểm, địa điểm và món hàng người dân mua."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How much cash do you think a healthy society should keep in circulation as an emergency backup?",
+      "Should governments guarantee free offline digital wallets before phasing out paper money?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "What are the benefits and risks of moving toward a completely cashless economy?",
+        "How can technology avoid leaving elderly or rural citizens behind when payment systems change?"
+      ],
+      "playbookIdeaKeywords": [
+        "cashless society",
+        "financial inclusion",
+        "digital privacy"
+      ]
+    }
+  },
+  {
+    "id": "whatif-080",
+    "kind": "what_if",
+    "domain": "engineering",
+    "title": "What If All Elevators Stopped for a Week?",
+    "questionHookEn": "If every elevator on Earth froze for seven days, could city dwellers simply take the stairs instead?",
+    "questionHookVi": "Nếu toàn bộ thang máy trên Trái Đất ngừng hoạt động trong bảy ngày, liệu cư dân đô thị có thể chỉ cần đi thang bộ thay thế không?",
+    "assumptionsEn": [
+      "All passenger, hospital, and freight elevators halt safely at the nearest floor for seven consecutive days.",
+      "Building stairwells, electricity, and municipal water pumps remain fully usable."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-080",
+    "sections": [
+      {
+        "id": "wi080-s1",
+        "originalEn": "Walking up three or four floors feels effortless, yet climbing a 50-story tower forces human muscles to lift full body weight roughly 150 meters straight up against gravity. Even for a healthy 70-kilogram adult, that single climb demands over 100 kilojoules of mechanical work and burns around 100 kilocalories while pushing heart rates near exercise limits. Meanwhile, wheelchair users, frail elders, and patients on hospital stretchers would become trapped on upper floors without heavy evacuation teams.",
+        "simpleEn": "Going up three floors is easy, yet climbing 50 floors means lifting your whole body weight 150 meters against gravity. Even for a fit adult, one climb takes as much effort as a hard workout and leaves knees and lungs exhausted. Worse still, people using wheelchairs, older residents, and hospital patients on beds could not leave tall floors safely.",
+        "meaningChunks": [
+          {
+            "chunkEn": "lift full body weight roughly 150 meters straight up against gravity",
+            "roleOrMeaningVi": "chỉ ra rào cản vật lý cốt lõi: cơ thể phải tự sinh công cơ học nâng toàn bộ trọng lượng lên độ cao lớn",
+            "simpleNoteEn": "Explains stair climbing as gravitational work."
+          },
+          {
+            "chunkEn": "trapped on upper floors without heavy evacuation teams",
+            "roleOrMeaningVi": "nêu tác động nhân văn và an toàn tức thì đối với người khuyết tật và bệnh nhân tại tòa nhà cao tầng",
+            "simpleNoteEn": "Highlights accessibility and medical bottlenecks."
+          }
+        ],
+        "viMeaning": "Đi bộ lên ba hay bốn tầng lầu khá nhẹ nhàng, nhưng leo một tòa tháp 50 tầng buộc cơ bắp con người phải tự nâng toàn bộ trọng lượng cơ thể lên cao khoảng 150 mét ngược chiều trọng lực. Ngay cả với một người trưởng thành khỏe mạnh nặng 70 kilôgam, một lượt leo như vậy đòi hỏi hơn 100 kilôjun công cơ học và đốt khoảng 100 kilôcalo, đẩy nhịp tim lên sát ngưỡng vận động cường độ cao. Trong khi đó, người dùng xe lăn, người cao tuổi sức yếu và bệnh nhân nằm cáng trong bệnh viện sẽ bị mắc kẹt ở các tầng trên nếu không có đội cứu hộ đông người khiêng vác.",
+        "vocabNotes": [
+          {
+            "termEn": "mechanical work",
+            "meaningInContextVi": "công cơ học sinh ra khi nâng vật nặng lên cao",
+            "simpleEn": "physical energy used to move weight across a distance",
+            "collocationEn": "require substantial mechanical work"
+          },
+          {
+            "termEn": "stairwells",
+            "meaningInContextVi": "buồng thang bộ xuyên suốt các tầng tòa nhà",
+            "simpleEn": "enclosed vertical shafts containing stairs",
+            "collocationEn": "crowd into narrow stairwells"
+          }
+        ]
+      },
+      {
+        "id": "wi080-s2",
+        "originalEn": "Vertical cities were engineered around elevators just as suburbs were engineered around roads, so freight and sanitation would break down almost immediately. Carrying tons of fresh groceries, medical oxygen tanks, and restaurant supplies up narrow emergency stairs takes dozens of workers hours instead of minutes. Within days, high-rise offices would empty into street-level cafés and remote work, proving that elevators quietly determine how tall human cities can grow.",
+        "simpleEn": "Tall cities only work because elevators carry heavy goods up and down fast, just like highways carry trucks. Moving crates of food, hospital tanks, and trash by hand down narrow stairs takes huge crews and hours of work. Tall office towers would quickly empty out, showing that elevators are the real invention that made skyscrapers possible.",
+        "meaningChunks": [
+          {
+            "chunkEn": "Vertical cities were engineered around elevators",
+            "roleOrMeaningVi": "khẳng định thang máy là xương sống cấu trúc của đô thị nén theo chiều thẳng đứng",
+            "simpleNoteEn": "Compares vertical transit to urban roads."
+          },
+          {
+            "chunkEn": "quietly determine how tall human cities can grow",
+            "roleOrMeaningVi": "kết luận vai trò thầm lặng của thang máy trong việc mở giới hạn chiều cao kiến trúc",
+            "simpleNoteEn": "Connects elevator tech to skyscraper history."
+          }
+        ],
+        "viMeaning": "Những thành phố phát triển theo chiều thẳng đứng được thiết kế xoay quanh thang máy giống như vùng ngoại ô dựa vào đường bộ, vì vậy khâu vận chuyển hàng hóa và vệ sinh sẽ trục trặc gần như ngay lập tức. Việc khiêng hàng tấn thực phẩm tươi, bình oxy y tế và nguyên liệu nhà hàng lên cầu thang thoát hiểm chật hẹp sẽ tiêu tốn hàng giờ của hàng chục nhân công thay vì vài phút. Chỉ sau vài ngày, các cao ốc văn phòng sẽ vắng bóng người khi mọi người dạt xuống quán cà phê tầng trệt hoặc làm việc từ xa, chứng minh thang máy chính là thứ âm thầm quyết định độ cao mà đô thị loài người có thể vươn tới.",
+        "vocabNotes": [
+          {
+            "termEn": "vertical cities",
+            "meaningInContextVi": "đô thị phát triển dày đặc theo chiều cao với nhiều tòa tháp",
+            "simpleEn": "dense urban areas built upward with skyscrapers",
+            "collocationEn": "power vertical cities"
+          },
+          {
+            "termEn": "freight",
+            "meaningInContextVi": "hàng hóa vận chuyển số lượng lớn",
+            "simpleEn": "heavy goods and supplies moved in bulk",
+            "collocationEn": "deliver building freight"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Gravitational potential energy E = m * g * h for a 70 kg person climbing 50 stories (~150 m) equals roughly 103,000 joules of mechanical output. Because human muscles convert food energy at roughly 20 to 25 percent efficiency, the body expends around 400 to 500 kilojoules (~100 to 120 kcal) in a single ascent.",
+    "sources": [
+      {
+        "title": "Gravitational Work, Muscle Efficiency, and Vertical Urban Transit",
+        "publisher": "Introductory Physics & Biology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi080-q1",
+        "type": "cause_effect",
+        "promptEn": "Why did modern skyscrapers become practical only after reliable elevators appeared?",
+        "promptVi": "Vì sao các tòa nhà chọc trời hiện đại chỉ trở nên khả thi sau khi thang máy an toàn ra đời?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Stairwells alone cannot move commuters, heavy supplies, and disabled people up dozens of floors."
+          },
+          {
+            "id": "b",
+            "textEn": "Elevator cables hold up the concrete roof of every skyscraper."
+          },
+          {
+            "id": "c",
+            "textEn": "Stairs can only be constructed inside buildings shorter than three floors."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Climbing dozens of floors exhausts people and makes hauling heavy supplies or moving wheelchairs nearly impossible.",
+        "explanationVi": "Leo bộ hàng chục tầng làm con người kiệt sức và khiến việc chuyển hàng nặng hay di chuyển xe lăn gần như bất khả thi."
+      },
+      {
+        "id": "wi080-q2",
+        "type": "inference",
+        "promptEn": "Which group of building occupants would face the most severe immediate crisis if elevators stopped?",
+        "promptVi": "Nhóm người nào trong các tòa nhà cao tầng sẽ gặp khủng hoảng nghiêm trọng và tức thời nhất nếu thang máy ngừng chạy?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Ground-floor shopkeepers who receive street deliveries."
+          },
+          {
+            "id": "b",
+            "textEn": "Wheelchair users, elderly residents, and upper-floor hospital patients."
+          },
+          {
+            "id": "c",
+            "textEn": "Athletes living on the second floor of an apartment block."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "People who rely on mobility aids or hospital beds cannot safely use narrow emergency stairwells on their own.",
+        "explanationVi": "Người cần thiết bị hỗ trợ di chuyển hoặc bệnh nhân nằm giường không thể tự mình sử dụng cầu thang thoát hiểm chật hẹp một cách an toàn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What floor height do you think marks the practical limit for buildings without elevators?",
+      "Why do people rarely notice vertical transport infrastructure even though it carries millions daily?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "What are the social advantages and hidden risks of high-rise apartment living?",
+        "How should architects design public buildings to remain accessible during power failures?"
+      ],
+      "playbookIdeaKeywords": [
+        "vertical transit",
+        "gravitational work",
+        "accessible design"
+      ]
+    }
+  },
+  {
+    "id": "whatif-081",
+    "kind": "what_if",
+    "domain": "history",
+    "title": "What If Glass Had Never Been Invented?",
+    "questionHookEn": "If humans had never figured out how to melt sand into clear glass, would science simply have skipped ahead using plastic?",
+    "questionHookVi": "Nếu loài người chưa từng tìm ra cách nung cát thành thủy tinh trong suốt, liệu khoa học có dễ dàng tiến thẳng bằng nhựa dẻo không?",
+    "assumptionsEn": [
+      "Silica-based glassmaking is never discovered, though metals, ceramics, wood, and natural crystals like quartz remain known.",
+      "Human curiosity, agriculture, and metalworking proceed without cheap transparent blown glass."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-081",
+    "sections": [
+      {
+        "id": "wi081-s1",
+        "originalEn": "Without glass, houses in cold regions would rely on oiled parchment, thin horn, or wooden shutters that block wind while dimming indoor daylight. Even bigger losses occur in human eyesight: without inexpensive ground glass lenses, nearsighted scholars and aging artisans over 45 lose sharp close-up vision, cutting short decades of reading, watchmaking, and fine surgery. Rare natural quartz crystals could replace a few lenses for kings, yet ordinary classrooms and workshops would lack spectacles.",
+        "simpleEn": "Without glass windows, homes in cold places would use oiled paper or wood shutters, leaving rooms dark all winter. Worse, almost nobody could afford eyeglasses, so skilled workers and readers over age 45 would lose sharp sight early. Natural clear stones are too rare to make cheap glasses for everyday people.",
+        "meaningChunks": [
+          {
+            "chunkEn": "aging artisans over 45 lose sharp close-up vision",
+            "roleOrMeaningVi": "chỉ ra tác động sinh học lớn của việc thiếu kính lão: lực lượng thợ thủ công và học giả mất khả năng nhìn rõ vật nhỏ sớm",
+            "simpleNoteEn": "Connects lensmaking to human productivity."
+          },
+          {
+            "chunkEn": "Rare natural quartz crystals could replace a few lenses",
+            "roleOrMeaningVi": "phản bác giả định thay thế bằng đá quý tự nhiên vì nguồn cung quá khan hiếm và đắt đỏ",
+            "simpleNoteEn": "Shows why glass manufacturing mattered."
+          }
+        ],
+        "viMeaning": "Nếu không có thủy tinh, nhà ở tại các vùng lạnh sẽ phải dùng giấy da tẩm dầu, sừng bào mỏng hoặc cửa chớp gỗ chắn gió nhưng làm tối ánh sáng ban ngày trong phòng. Mất mát lớn hơn nữa nằm ở thị lực con người: nếu thiếu thấu kính thủy tinh mài giá rẻ, các học giả cận thị và thợ thủ công ngoài 45 tuổi sẽ mất khả năng nhìn gần sắc nét, rút ngắn hàng chục năm đọc sách, chế tác đồng hồ và phẫu thuật tinh vi. Tinh thể thạch anh tự nhiên hiếm hoi chỉ đủ thay thế vài thấu kính cho giới quý tộc, còn trường học và xưởng thợ bình dân sẽ không có kính mắt.",
+        "vocabNotes": [
+          {
+            "termEn": "ground glass lenses",
+            "meaningInContextVi": "thấu kính thủy tinh được mài chính xác",
+            "simpleEn": "shaped pieces of clear glass that bend light to focus",
+            "collocationEn": "shape ground glass lenses"
+          },
+          {
+            "termEn": "oiled parchment",
+            "meaningInContextVi": "giấy da động vật bôi dầu cho ánh sáng xuyên qua mờ",
+            "simpleEn": "animal skin treated with oil to let faint light pass",
+            "collocationEn": "cover windows with oiled parchment"
+          }
+        ]
+      },
+      {
+        "id": "wi081-s2",
+        "originalEn": "The heaviest blow strikes chemistry, biology, and modern computing, because clear glass withstands acids and heat while letting scientists watch reactions happen inside sealed tubes. Without microscopes, humanity misses bacteria and living cells for centuries; without telescopes, moons around Jupiter and galaxies stay hidden. Even plastics and silicon chips depend on centuries of glass laboratory flasks, vacuum tubes, and precision optical lenses used to print microscopic circuits.",
+        "simpleEn": "Science itself would slow down dramatically without clear glass jars and tubes that resist strong acids and heat. Without microscopes, doctors would not see germs or cells, and without telescopes, astronomers could not study distant planets. Even modern plastics and computer chips were born inside glass lab bottles and depend on glass camera lenses to print tiny circuits.",
+        "meaningChunks": [
+          {
+            "chunkEn": "withstands acids and heat while letting scientists watch reactions",
+            "roleOrMeaningVi": "nêu cặp đặc tính hiếm có của thủy tinh: trơ hóa học, chịu nhiệt nhưng vẫn trong suốt để quan sát",
+            "simpleNoteEn": "Explains why glass enabled modern chemistry."
+          },
+          {
+            "chunkEn": "depend on centuries of glass laboratory flasks, vacuum tubes, and precision optical lenses",
+            "roleOrMeaningVi": "lập luận rằng kỷ nguyên nhựa và vi mạch không thể tự xuất hiện nếu bỏ qua nền tảng dụng cụ thủy tinh",
+            "simpleNoteEn": "Shows why plastic could not simply skip glass."
+          }
+        ],
+        "viMeaning": "Đòn giáng nặng nề nhất rơi vào hóa học, sinh học và điện toán hiện đại, bởi thủy tinh trong suốt vừa chịu được axit và nhiệt độ cao vừa cho phép nhà khoa học quan sát phản ứng bên trong ống kín. Không có kính hiển vi, nhân loại bỏ lỡ vi khuẩn và tế bào sống suốt nhiều thế kỷ; không có kính thiên văn, các mặt trăng quanh Sao Mộc và thiên hà xa xôi vẫn bị che khuất. Ngay cả nhựa dẻo và chip silicon cũng phụ thuộc vào nhiều thế kỷ bình thí nghiệm thủy tinh, ống chân không và thấu kính quang học chính xác dùng để khắc mạch siêu nhỏ.",
+        "vocabNotes": [
+          {
+            "termEn": "withstands acids",
+            "meaningInContextVi": "chịu được sự ăn mòn của hóa chất axit",
+            "simpleEn": "resists damage from strong reactive chemicals",
+            "collocationEn": "material that withstands acids"
+          },
+          {
+            "termEn": "optical lenses",
+            "meaningInContextVi": "thấu kính hội tụ và phân kỳ ánh sáng",
+            "simpleEn": "curved transparent pieces used to focus light rays",
+            "collocationEn": "rely on precision optical lenses"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Human eye lens stiffening (presbyopia) affects nearly all adults past age 45 to 50. Optical glass lenses reaching 200x to 1,000x magnification unlocked direct observation of bacteria (1 to 5 micrometers) and eukaryotic cells (10 to 50 micrometers), forming the empirical base of germ theory.",
+    "sources": [
+      {
+        "title": "Optical Lenses, Chemical Inertness, and Scientific Revolutions",
+        "publisher": "Introductory Physics, Biology & History Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi081-q1",
+        "type": "inference",
+        "promptEn": "Why could scientists not easily jump straight to plastic lab equipment without discovering glass first?",
+        "promptVi": "Vì sao các nhà khoa học không thể dễ dàng nhảy thẳng sang dụng cụ phòng thí nghiệm bằng nhựa nếu chưa phát minh ra thủy tinh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Early chemistry needed heat-resistant, acid-proof glass flasks to discover and synthesize plastics."
+          },
+          {
+            "id": "b",
+            "textEn": "Natural plastic grows only on deep ocean volcanic rocks."
+          },
+          {
+            "id": "c",
+            "textEn": "Plastics are always completely opaque and block all sunlight."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Modern synthetic plastics were created through chemical experiments inside glass containers that could safely hold acids and heat.",
+        "explanationVi": "Nhựa tổng hợp hiện đại được tạo ra từ các thí nghiệm hóa học bên trong bình thủy tinh có khả năng chịu nhiệt và axit an toàn."
+      },
+      {
+        "id": "wi081-q2",
+        "type": "cause_effect",
+        "promptEn": "How did affordable eyeglasses quietly transform skilled work before modern medicine?",
+        "promptVi": "Kính mắt giá hợp lý đã âm thầm thay đổi lao động tay nghề cao trước thời y học hiện đại như thế nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They allowed experienced craftspeople and scholars past age 45 to keep working clearly."
+          },
+          {
+            "id": "b",
+            "textEn": "They prevented workers from feeling tired during night shifts."
+          },
+          {
+            "id": "c",
+            "textEn": "They doubled the physical strength of human hands."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Reading glasses restored sharp close-up sight for older experts, extending decades of skilled craftsmanship and scholarship.",
+        "explanationVi": "Kính đọc sách giúp những nghệ nhân và học giả lớn tuổi giữ được thị lực nhìn gần sắc nét, kéo dài thêm hàng chục năm làm việc."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Which discovery enabled by glass changed human health more: eyeglasses or the microscope?",
+      "Why do humble materials like sand and clay often trigger bigger revolutions than rare metals?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How can one everyday material accelerate progress across many different sciences?",
+        "Why do historical breakthroughs often depend on tools that help humans see smaller or farther?"
+      ],
+      "playbookIdeaKeywords": [
+        "optical magnification",
+        "chemical inertness",
+        "scientific catalyst"
+      ]
+    }
+  },
+  {
+    "id": "whatif-082",
+    "kind": "what_if",
+    "domain": "physics",
+    "title": "What If Batteries Held Ten Times More Energy per Kilogram?",
+    "questionHookEn": "If rechargeable batteries stored ten times more energy for the same weight, could electric passenger jets replace fuel tanks?",
+    "questionHookVi": "Nếu pin sạc lưu trữ năng lượng gấp mười lần trên cùng một kilôgam khối lượng, máy bay chở khách chạy điện có thể thay thế bình xăng phản lực không?",
+    "assumptionsEn": [
+      "A safe commercial battery reaches roughly 2.5 kilowatt-hours per kilogram, ten times typical lithium-ion cells.",
+      "Electric motors remain around 90 percent efficient, compared with roughly 35 to 40 percent efficiency in jet turbines."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "advanced",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-082",
+    "sections": [
+      {
+        "id": "wi082-s1",
+        "originalEn": "Jet fuel packs about 12 kilowatt-hours per kilogram, which looks nearly five times denser than even a tenfold-improved battery at 2.5 kilowatt-hours per kilogram. However, jet turbines waste roughly 60 percent of fuel energy as exhaust heat, whereas electric motors turn around 90 percent of battery energy directly into propeller or fan motion. Because usable mechanical energy per kilogram suddenly draws close to jet fuel, regional electric airliners carrying dozens of passengers for over 1,000 kilometers would quickly become viable.",
+        "simpleEn": "Jet fuel still holds more total energy per kilogram than even a super battery ten times stronger than today's cells. Yet jet engines waste most of their fuel as hot exhaust, while electric motors turn almost all battery power into spinning fan force. Because of that huge efficiency gap, quiet electric passenger planes flying over 1,000 kilometers would suddenly make practical sense.",
+        "meaningChunks": [
+          {
+            "chunkEn": "jet turbines waste roughly 60 percent of fuel energy as exhaust heat",
+            "roleOrMeaningVi": "đưa ra con số thất thoát nhiệt của động cơ phản lực để lý giải vì sao pin không cần mật độ ngang bằng xăng vẫn cạnh tranh được",
+            "simpleNoteEn": "Explains why thermodynamic efficiency matters."
+          },
+          {
+            "chunkEn": "usable mechanical energy per kilogram suddenly draws close to jet fuel",
+            "roleOrMeaningVi": "so sánh phần cơ năng thực sự sinh ra trên mỗi kilôgam khối lượng mang theo",
+            "simpleNoteEn": "Compares net thrust energy, not raw stored energy."
+          }
+        ],
+        "viMeaning": "Nhiên liệu phản lực chứa khoảng 12 kilôoát giờ trên mỗi kilôgam, thoạt nhìn đậm đặc gần gấp năm lần ngay cả so với loại pin cải tiến gấp mười lần đạt mức 2,5 kilôoát giờ trên mỗi kilôgam. Tuy vậy, tua-bin phản lực lãng phí khoảng 60 phần trăm năng lượng nhiên liệu dưới dạng khí thải nóng, trong khi động cơ điện chuyển khoảng 90 phần trăm điện năng trực tiếp thành chuyển động cánh quạt. Nhờ công cơ học hữu ích trên mỗi kilôgam bất ngờ tiến sát nhiên liệu bay, những chiếc máy bay điện chặng ngắn chở hàng chục hành khách bay xa hơn 1.000 kilômét sẽ nhanh chóng trở nên khả thi.",
+        "vocabNotes": [
+          {
+            "termEn": "exhaust heat",
+            "meaningInContextVi": "nhiệt năng thất thoát theo luồng khí xả động cơ",
+            "simpleEn": "wasted warmth blown out the back of a fuel engine",
+            "collocationEn": "lose energy as exhaust heat"
+          },
+          {
+            "termEn": "mechanical energy",
+            "meaningInContextVi": "cơ năng trực tiếp tạo ra chuyển động đẩy",
+            "simpleEn": "power that physically spins propellers or wheels",
+            "collocationEn": "deliver usable mechanical energy"
+          }
+        ]
+      },
+      {
+        "id": "wi082-s2",
+        "originalEn": "On land, electric heavy trucks, mining equipment, and passenger cars carrying lighter packs would travel well over 1,500 kilometers on a single charge. Yet stuffing ten times more energy into a compact box raises serious thermal and grid engineering challenges: refilling a jumbo aircraft battery in thirty minutes would require megawatt-scale power cables thicker than fire hoses, and any internal short circuit would release chemical energy as violently as high explosives unless solid-state separators prevent runaway fires.",
+        "simpleEn": "On the ground, big trucks and cars with tiny light batteries could drive more than 1,500 kilometers before plugging in. Still, packing huge energy into a small space creates big safety and charging headaches. Filling a plane battery in half an hour needs giant power cables, and a damaged cell could overheat dangerously unless strict fireproof barriers keep it safe.",
+        "meaningChunks": [
+          {
+            "chunkEn": "require megawatt-scale power cables thicker than fire hoses",
+            "roleOrMeaningVi": "hình ảnh ví von cụ thể về nút thắt hạ tầng sạc siêu công suất khi dung lượng pin tăng gấp mười lần",
+            "simpleNoteEn": "Shows the physical limit of fast charging."
+          },
+          {
+            "chunkEn": "unless solid-state separators prevent runaway fires",
+            "roleOrMeaningVi": "nêu điều kiện an toàn vật liệu bắt buộc để mật độ năng lượng cao không biến thành nguy cơ cháy nổ",
+            "simpleNoteEn": "Highlights battery thermal safety."
+          }
+        ],
+        "viMeaning": "Trên mặt đất, xe tải hạng nặng chạy điện, máy móc khai thác mỏ và ô tô con mang bộ pin nhẹ hơn có thể chạy xa hơn 1.500 kilômét sau một lần sạc. Tuy nhiên, việc nén lượng năng lượng gấp mười lần vào một khối hộp nhỏ gọn kéo theo bài toán kỹ thuật nhiệt và lưới điện rất hóc búa: nạp đầy pin cho máy bay cỡ lớn trong ba mươi phút đòi hỏi cáp truyền tải công suất mê-ga-oát to hơn cả vòi cứu hỏa, và bất kỳ sự chập mạch bên trong nào cũng có thể giải phóng hóa năng dữ dội nếu thiếu lớp ngăn thể rắn chặn phản ứng cháy dây chuyền.",
+        "vocabNotes": [
+          {
+            "termEn": "megawatt-scale",
+            "meaningInContextVi": "có quy mô công suất lên tới hàng triệu oát",
+            "simpleEn": "measuring power in millions of watts",
+            "collocationEn": "build megawatt-scale chargers"
+          },
+          {
+            "termEn": "runaway fires",
+            "meaningInContextVi": "phản ứng tự sinh nhiệt gây cháy lan mất kiểm soát",
+            "simpleEn": "self-heating battery fires that grow harder to stop",
+            "collocationEn": "prevent thermal runaway fires"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Modern lithium-ion packs store ~0.25 kWh/kg. A 10x battery at 2.5 kWh/kg times 0.90 motor efficiency gives 2.25 kWh/kg of usable propulsive work, compared with jet fuel's 12 kWh/kg times 0.35 turbine efficiency (4.2 kWh/kg). One remaining physical catch is that burning fuel lightens an airplane mid-flight, whereas batteries keep constant mass until landing.",
+    "sources": [
+      {
+        "title": "Energy Density, Propulsion Efficiency, and Battery Safety Limits",
+        "publisher": "Introductory Physics & Energy Engineering Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi082-q1",
+        "type": "inference",
+        "promptEn": "How can a 2.5 kWh/kg battery compete with 12 kWh/kg jet fuel in regional flight?",
+        "promptVi": "Làm thế nào pin đạt 2,5 kWh/kg có thể cạnh tranh với nhiên liệu phản lực 12 kWh/kg trên đường bay chặng ngắn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Electric motors convert around 90 percent of stored energy into thrust, whereas turbines waste most energy as heat."
+          },
+          {
+            "id": "b",
+            "textEn": "Batteries automatically get lighter as electricity leaves the aircraft."
+          },
+          {
+            "id": "c",
+            "textEn": "Propellers work in outer space without needing any air around the wings."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because electric motors waste far less heat than fuel-burning turbines, their usable work per kilogram becomes close enough for regional flights.",
+        "explanationVi": "Vì động cơ điện thất thoát ít nhiệt hơn nhiều so với tua-bin đốt nhiên liệu, phần cơ năng hữu ích trên mỗi kilôgam đủ gần để bay chặng ngắn."
+      },
+      {
+        "id": "wi082-q2",
+        "type": "cause_effect",
+        "promptEn": "What major obstacle arises if engineers try to fast-charge an ultra-dense aircraft battery in 30 minutes?",
+        "promptVi": "Trở ngại lớn nào xuất hiện nếu kỹ sư cố gắng sạc nhanh viên pin máy bay siêu đậm đặc chỉ trong 30 phút?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Airports would need massive megawatt-level power lines and strict cooling systems."
+          },
+          {
+            "id": "b",
+            "textEn": "Batteries would freeze into solid ice while absorbing electrical current."
+          },
+          {
+            "id": "c",
+            "textEn": "Runways would become too magnetic for aluminum wings to lift off."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Pushing huge amounts of energy into a pack in half an hour requires giant electrical cables and active cooling to stay safe.",
+        "explanationVi": "Nạp lượng điện khổng lồ vào pin trong nửa giờ đòi hỏi dây dẫn công suất hàng mê-ga-oát và hệ thống làm mát nghiêm ngặt."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Should electric transport focus first on short-range ferries and commuter planes before long-haul jets?",
+      "Why does energy safety often become harder as storage density goes up?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How could breakthroughs in battery technology reshape air and road travel?",
+        "Why must power grids be upgraded alongside cleaner vehicles?"
+      ],
+      "playbookIdeaKeywords": [
+        "energy density",
+        "propulsion efficiency",
+        "charging infrastructure"
+      ]
+    }
+  },
+  {
+    "id": "whatif-083",
+    "kind": "what_if",
+    "domain": "environment",
+    "title": "What If Streetlights Only Lit When Footsteps Approached?",
+    "questionHookEn": "If neighborhood streetlamps stayed dim until sensors heard footsteps, how would night energy and wildlife change?",
+    "questionHookVi": "Nếu đèn đường khu dân cư giữ mức tối dịu cho đến khi cảm biến nghe thấy tiếng bước chân, điện năng ban đêm và động vật hoang dã sẽ thay đổi thế nào?",
+    "assumptionsEn": [
+      "Quiet residential streets use acoustic and motion sensors to brighten LED poles only ahead of pedestrians or cyclists.",
+      "High-speed highways and busy intersections retain continuous safety illumination."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-083",
+    "sections": [
+      {
+        "id": "wi083-s1",
+        "originalEn": "On quiet suburban lanes after midnight, full-brightness streetlights often illuminate empty asphalt for hours while burning municipal electricity. When acoustic or infrared sensors dim LEDs down to 10 percent until footsteps or bicycle tires approach, a rolling wave of light smoothly leads travelers forward while cutting nighttime electricity use by 60 to 80 percent. Because solid-state LEDs turn on instantaneously without warming up like older sodium bulbs, smart dimming preserves clear footing without hurting lamp lifespan.",
+        "simpleEn": "Late at night, bright streetlamps often shine down on empty roads for hours and waste city electricity. If sound or motion sensors keep lamps soft until someone walks or bikes nearby, a gentle bubble of light moves ahead of the traveler and cuts electricity waste by over half. Modern LED bulbs brighten right away without wearing out early.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a rolling wave of light smoothly leads travelers forward",
+            "roleOrMeaningVi": "miêu tả trực quan cách đèn cảm biến bật sáng nối tiếp nhau tạo vùng sáng di động theo bước chân",
+            "simpleNoteEn": "Helps readers picture adaptive lighting."
+          },
+          {
+            "chunkEn": "solid-state LEDs turn on instantaneously without warming up",
+            "roleOrMeaningVi": "nêu lý do kỹ thuật giải thích vì sao công nghệ LED phù hợp với việc tăng giảm độ sáng liên tục",
+            "simpleNoteEn": "Contrasts LEDs with older streetlamps."
+          }
+        ],
+        "viMeaning": "Trên các con phố ngoại ô yên tĩnh sau nửa đêm, đèn đường sáng rực thường chỉ chiếu xuống mặt nhựa trống không suốt nhiều giờ liền và gây lãng phí điện công cộng. Khi cảm biến âm thanh hoặc hồng ngoại giảm độ sáng đèn LED xuống mức 10 phần trăm cho tới lúc có tiếng bước chân hay bánh xe đạp tới gần, một dải ánh sáng nối tiếp nhau sẽ nhẹ nhàng dẫn đường phía trước người đi đồng thời cắt giảm 60 đến 80 phần trăm điện năng ban đêm. Nhờ đèn LED bán dẫn sáng tức thì mà không cần làm nóng như bóng hơi natri cũ, việc điều chỉnh độ sáng thông minh vẫn bảo đảm tầm nhìn an toàn mà không làm giảm tuổi thọ bóng đèn.",
+        "vocabNotes": [
+          {
+            "termEn": "infrared sensors",
+            "meaningInContextVi": "cảm biến phát hiện thân nhiệt và chuyển động bằng tia hồng ngoại",
+            "simpleEn": "detectors that notice warm moving bodies in the dark",
+            "collocationEn": "trigger infrared sensors"
+          },
+          {
+            "termEn": "smart dimming",
+            "meaningInContextVi": "cơ chế tự động giảm độ sáng thông minh theo nhu cầu",
+            "simpleEn": "lowering lamp brightness automatically when streets are empty",
+            "collocationEn": "adopt smart dimming"
+          }
+        ]
+      },
+      {
+        "id": "wi083-s2",
+        "originalEn": "Restoring natural darkness brings unexpected relief to urban ecosystems and human sleep cycles. Continuous blue-white glare confuses migrating songbirds, pulls nocturnal moths away from night-blooming flowers, and suppresses melatonin inside bedroom windows. However, sudden flashing lights can startle people walking alone, so gentle baseline glow plus gradual fade-in proves far safer than pitch-black streets snapping suddenly to full brightness.",
+        "simpleEn": "Bringing back real night darkness also helps wild animals and human sleep. Bright lamps all night confuse flying birds, trap night insects that pollinate plants, and disrupt human sleep hormones through curtains. Still, dark streets that flash abruptly can scare walkers, so keeping a soft low glow that brightens slowly works much better.",
+        "meaningChunks": [
+          {
+            "chunkEn": "pulls nocturnal moths away from night-blooming flowers",
+            "roleOrMeaningVi": "chỉ tác động sinh thái ít người để ý: đèn đường làm gián đoạn quá trình thụ phấn ban đêm của côn trùng",
+            "simpleNoteEn": "Explains ecological light pollution."
+          },
+          {
+            "chunkEn": "gentle baseline glow plus gradual fade-in",
+            "roleOrMeaningVi": "đề xuất giải pháp thiết kế dung hòa giữa tiết kiệm năng lượng, bảo vệ sinh thái và cảm giác an toàn tâm lý",
+            "simpleNoteEn": "Balances ecology with pedestrian comfort."
+          }
+        ],
+        "viMeaning": "Việc khôi phục bóng tối tự nhiên mang lại lợi ích bất ngờ cho hệ sinh thái đô thị và chu kỳ giấc ngủ của con người. Ánh sáng xanh trắng chiếu liên tục làm rối loạn định hướng của chim di cư, kéo các loài bướm đêm rời xa những bông hoa nở về đêm và ức chế hoóc-môn ngủ melatonin qua khung cửa sổ phòng ngủ. Tuy vậy, ánh đèn bật sáng đột ngột có thể khiến người đi bộ một mình giật mình, nên việc giữ ánh sáng nền dịu nhẹ kết hợp tăng sáng từ từ an toàn hơn nhiều so với cảnh đường phố tối om bỗng lóe sáng gắt.",
+        "vocabNotes": [
+          {
+            "termEn": "nocturnal moths",
+            "meaningInContextVi": "các loài bướm hoạt động vào ban đêm",
+            "simpleEn": "night-active insects closely related to butterflies",
+            "collocationEn": "affect nocturnal moths"
+          },
+          {
+            "termEn": "melatonin",
+            "meaningInContextVi": "hoóc-môn điều hòa nhịp sinh học và giấc ngủ",
+            "simpleEn": "the natural body hormone that helps humans feel sleepy at night",
+            "collocationEn": "suppress evening melatonin"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "A typical 70-watt LED streetlamp running 11 hours nightly uses ~0.77 kWh per night. Dimming to 15 percent brightness (~10.5 watts) during quiet off-peak hours saves roughly 60 to 75 percent of annual energy across low-traffic residential streets.",
+    "sources": [
+      {
+        "title": "Adaptive Urban Lighting and Nocturnal Ecology",
+        "publisher": "Introductory Physics, Biology & Urban Ecology Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi083-q1",
+        "type": "cause_effect",
+        "promptEn": "How does reducing all-night streetlamp glare benefit local plants?",
+        "promptVi": "Việc giảm ánh sáng đèn đường chiếu suốt đêm mang lại lợi ích gì cho thực vật địa phương?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Nocturnal insects like moths are not distracted from pollinating night-blooming flowers."
+          },
+          {
+            "id": "b",
+            "textEn": "Tree roots grow twice as deep when sidewalks turn cooler."
+          },
+          {
+            "id": "c",
+            "textEn": "Leaves can absorb moonlight to replace daytime photosynthesis."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Bright lamps lure night-flying insects away from flowers, so dimmer streets let moths return to normal night pollination.",
+        "explanationVi": "Đèn sáng kéo côn trùng bay đêm rời xa hoa, nên đường phố dịu tối giúp bướm đêm quay lại thụ phấn bình thường."
+      },
+      {
+        "id": "wi083-q2",
+        "type": "inference",
+        "promptEn": "Why do city engineers prefer a soft baseline glow over turning lamps completely off?",
+        "promptVi": "Vì sao kỹ sư đô thị ưu tiên giữ mức sáng nền dịu nhẹ hơn là tắt hẳn đèn đường?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Gradual brightening feels safer and avoids startling pedestrians in sudden flashes."
+          },
+          {
+            "id": "b",
+            "textEn": "LED bulbs explode if electricity drops all the way to zero."
+          },
+          {
+            "id": "c",
+            "textEn": "Motion sensors cannot detect footsteps unless road asphalt stays hot."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Keeping a gentle low light lets people see the road ahead and prevents jarring flashes when sensors trigger.",
+        "explanationVi": "Giữ ánh sáng nền nhẹ giúp người đi đường quan sát lối đi phía trước và tránh bị giật mình bởi ánh đèn lóe lên bất ngờ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Would you feel comfortable walking down a quiet street that dims when nobody is outside?",
+      "Why is light pollution rarely treated as seriously as air or noise pollution?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How can smart sensors help modern cities save energy without reducing public safety?",
+        "What effects does artificial night lighting have on urban wildlife and human sleep?"
+      ],
+      "playbookIdeaKeywords": [
+        "light pollution",
+        "adaptive sensors",
+        "nocturnal ecosystem"
+      ]
+    }
+  },
+  {
+    "id": "whatif-084",
+    "kind": "what_if",
+    "domain": "physics",
+    "title": "What If Trains Ran in Vacuum Tubes?",
+    "questionHookEn": "If intercity trains glided inside near-empty airless tubes, could ground transit match airplane speeds?",
+    "questionHookVi": "Nếu tàu liên tỉnh lướt bên trong những đường ống gần như hút cạn không khí, giao thông mặt đất có thể đạt tốc độ ngang máy bay không?",
+    "assumptionsEn": [
+      "Sealed steel or concrete tubes stretch between major cities at roughly 0.1 percent of sea-level air pressure.",
+      "Streamlined pods float above guide rails using magnetic levitation rather than rolling steel wheels."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài thực tế.",
+    "level": "advanced",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-084",
+    "sections": [
+      {
+        "id": "wi084-s1",
+        "originalEn": "At 300 kilometers per hour in open air, a high-speed train spends nearly 80 percent of its electricity simply shoving heavy air molecules out of the way. Aerodynamic drag increases with the square of speed, which is why doubling train velocity normally multiplies air resistance fourfold and creates deafening noise. By pumping a sealed tunnel down to one-thousandth of sea-level air pressure and lifting the pod with magnetic levitation, both air drag and wheel friction collapse, allowing smooth travel past 1,000 kilometers per hour.",
+        "simpleEn": "At high speed, normal trains waste most of their electricity pushing heavy air aside. Going twice as fast makes air push back four times harder, making faster ground trains noisy and wasteful. If a train floats on magnets inside an airless tube, both air pushback and wheel rubbing vanish, letting pods cruise at airplane speeds.",
+        "meaningChunks": [
+          {
+            "chunkEn": "Aerodynamic drag increases with the square of speed",
+            "roleOrMeaningVi": "nêu quy luật vật lý cốt lõi giải thích vì sao tàu cao tốc ngoài trời gặp bức tường lực cản khi tăng vận tốc",
+            "simpleNoteEn": "Explains the physics limit of open-air trains."
+          },
+          {
+            "chunkEn": "both air drag and wheel friction collapse",
+            "roleOrMeaningVi": "chỉ hai nguồn cản trở chuyển động bị triệt tiêu đồng thời nhờ ống chân không và đệm từ trường",
+            "simpleNoteEn": "Summarizes the dual engineering advantage."
+          }
+        ],
+        "viMeaning": "Ở vận tốc 300 kilômét mỗi giờ ngoài trời, tàu cao tốc tiêu tốn gần 80 phần trăm điện năng chỉ để đẩy các phân tử không khí nặng nề dạt sang hai bên. Lực cản khí động học tăng theo bình phương vận tốc, nên việc tăng gấp đôi tốc độ tàu thông thường sẽ làm sức cản không khí tăng gấp bốn lần và tạo ra tiếng ồn chói tai. Khi hút áp suất trong đường hầm kín xuống còn một phần nghìn áp suất mực nước biển và nâng khoang tàu bằng đệm từ trường, cả lực cản không khí lẫn ma sát bánh xe đều sụp giảm, cho phép tàu lướt êm qua ngưỡng 1.000 kilômét mỗi giờ.",
+        "vocabNotes": [
+          {
+            "termEn": "aerodynamic drag",
+            "meaningInContextVi": "lực cản của không khí tác động lên vật chuyển động",
+            "simpleEn": "the backward force of air pushing against a moving vehicle",
+            "collocationEn": "reduce aerodynamic drag"
+          },
+          {
+            "termEn": "magnetic levitation",
+            "meaningInContextVi": "công nghệ nâng tàu lơ lửng không tiếp xúc bằng từ trường",
+            "simpleEn": "floating a train above its track using magnetic force",
+            "collocationEn": "float via magnetic levitation"
+          }
+        ]
+      },
+      {
+        "id": "wi084-s2",
+        "originalEn": "Yet keeping hundreds of kilometers of steel tube airtight across sunny afternoons and freezing nights creates immense structural risk. Sunlit metal expands by dozens of meters over long distances, and any small crack or broken valve would send outside air rushing inward as a violent shockwave toward cruising pods. Combined with high station airlock delays and strict acceleration limits so passengers do not feel nauseous, vacuum tubes remain far harder to operate safely than open high-speed rail.",
+        "simpleEn": "Still, keeping hundreds of kilometers of giant pipe airtight through hot days and cold nights is extremely difficult. Metal pipes stretch in summer sun, and even one small leak would let outside air blast inward toward fast-moving pods. Add slow airlock doors at stations and gentle speed limits for passenger comfort, and vacuum trains remain much trickier to run safely than normal rail lines.",
+        "meaningChunks": [
+          {
+            "chunkEn": "keeping hundreds of kilometers of steel tube airtight",
+            "roleOrMeaningVi": "đặt bài toán kết cấu quy mô lớn cho thấy chân không phòng thí nghiệm dễ hơn rất nhiều so với đường ống liên tỉnh",
+            "simpleNoteEn": "Contrasts lab scale with continental infrastructure."
+          },
+          {
+            "chunkEn": "send outside air rushing inward as a violent shockwave",
+            "roleOrMeaningVi": "mô tả hậu quả khí động học nguy hiểm nếu ống chân không bị thủng hoặc hở van đột ngột",
+            "simpleNoteEn": "Explains the major safety hazard of pressure loss."
+          }
+        ],
+        "viMeaning": "Tuy nhiên, việc giữ cho hàng trăm kilômét ống thép luôn kín khí qua những buổi trưa nắng gắt và đêm đông giá rét lại tạo ra rủi ro kết cấu khổng lồ. Kim loại phơi nắng sẽ giãn nở hàng chục mét trên quãng đường dài, và chỉ một vết nứt nhỏ hay van hỏng cũng có thể khiến không khí bên ngoài tràn ập vào trong như một sóng xung kích dữ dội hướng thẳng tới các khoang tàu đang lao nhanh. Cộng thêm thời gian chờ đợi qua buồng khóa khí ở nhà ga và giới hạn gia tốc êm ái để hành khách không bị say nôn, tàu ống chân không vẫn khó vận hành an toàn hơn nhiều so với đường sắt cao tốc lộ thiên.",
+        "vocabNotes": [
+          {
+            "termEn": "airtight",
+            "meaningInContextVi": "kín hoàn toàn không cho không khí lọt qua",
+            "simpleEn": "sealed so tightly that no air can leak in or out",
+            "collocationEn": "keep long tubes airtight"
+          },
+          {
+            "termEn": "airlock",
+            "meaningInContextVi": "buồng cân bằng áp suất giữa trong ống và bên ngoài",
+            "simpleEn": "a sealed doorway chamber that lets passengers enter without losing vacuum",
+            "collocationEn": "pass through a station airlock"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Because aerodynamic drag force scales as F = 0.5 * rho * v^2 * Cd * A, lowering air density rho by 1,000x cuts drag by 1,000x at the same velocity, or allows 3.3x higher speed (~1,000 km/h) with less than 2 percent of open-air drag at 300 km/h.",
+    "sources": [
+      {
+        "title": "Aerodynamic Drag Scaling, Thermal Expansion, and Vacuum Transit",
+        "publisher": "Introductory Physics & Civil Engineering Principles",
+        "scopeNoteVi": "Ước lượng khoa học cơ bản cho thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "wi084-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does pumping air out of a train tube allow pods to cruise past 1,000 km/h efficiently?",
+        "promptVi": "Vì sao việc hút bớt không khí ra khỏi ống giúp khoang tàu lướt hiệu quả qua vận tốc 1.000 km/h?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Air drag drops dramatically when air density falls, eliminating the main energy loss at high speed."
+          },
+          {
+            "id": "b",
+            "textEn": "Gravity disappears inside sealed metal cylinders."
+          },
+          {
+            "id": "c",
+            "textEn": "Magnets pull harder when there is zero oxygen around them."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because air resistance depends directly on air density, removing most of the air slashes the energy needed to move fast.",
+        "explanationVi": "Vì lực cản khí động học tỷ lệ thuận với mật độ không khí, việc hút phần lớn không khí giúp giảm mạnh năng lượng cần để chạy nhanh."
+      },
+      {
+        "id": "wi084-q2",
+        "type": "inference",
+        "promptEn": "What makes a full-scale vacuum tube railway far riskier than an ordinary open-air rail line?",
+        "promptVi": "Điều gì khiến tuyến tàu ống chân không quy mô lớn tiềm ẩn rủi ro cao hơn nhiều so với đường sắt lộ thiên thông thường?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Thermal expansion and tiny leaks along hundreds of kilometers could trigger violent air-pressure surges."
+          },
+          {
+            "id": "b",
+            "textEn": "Passengers cannot breathe inside sealed passenger cabins under any condition."
+          },
+          {
+            "id": "c",
+            "textEn": "Steel tracks melt automatically whenever pods move faster than cars."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Maintaining a vacuum across long outdoor structures that stretch in heat and shrink in cold creates severe leak and shockwave hazards.",
+        "explanationVi": "Duy trì chân không dọc theo công trình ngoài trời dài hàng trăm kilômét vốn giãn nở theo nhiệt độ dễ dẫn tới rò rỉ và sóng xung kích áp suất."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Would you feel comfortable riding inside a windowless capsule at 1,000 km/h?",
+      "When is conventional high-speed rail a smarter investment than futuristic vacuum tubes?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why do some promising transportation inventions struggle to move from small prototypes to public networks?",
+        "How should governments balance speed, cost, and safety when planning intercity rail?"
+      ],
+      "playbookIdeaKeywords": [
+        "aerodynamic drag",
+        "magnetic levitation",
+        "infrastructure safety"
+      ]
+    }
+  }
+]

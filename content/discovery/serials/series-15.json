@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "serial-ser-15",
+    "seriesId": "ser-15",
+    "title": "Room 404 of the Engineering Annex",
+    "genre": "university_life",
+    "primaryLevel": "developing",
+    "premiseEn": "Four undergraduate teammates building an autonomous solar boat must solve a hull balance failure forty-eight hours before trials.",
+    "premiseVi": "Bốn sinh viên đại học cùng chế tạo một chiếc thuyền năng lượng mặt trời tự hành phải xử lý sự cố mất cân bằng thân thuyền chỉ bốn mươi tám giờ trước buổi chạy thử.",
+    "coverVisualId": "vis-story-172",
+    "storyBible": {
+      "characters": [
+        {
+          "name": "Maya Tran",
+          "roleEn": "Mechanical engineering junior and hull structure lead",
+          "traitsEn": "Detail-oriented, determined under tight deadlines, and careful about every gram of weight"
+        },
+        {
+          "name": "Liam Okafor",
+          "roleEn": "Electrical engineering junior managing the solar panel array and battery bank",
+          "traitsEn": "Calm, practical, and quick to improvise clean hardware fixes"
+        },
+        {
+          "name": "Nadia Chen",
+          "roleEn": "Computer science sophomore writing the autonomous rudder and steering software",
+          "traitsEn": "Analytical, alert to sensor data, and thorough with late-night testing"
+        },
+        {
+          "name": "Tomasz Kowalski",
+          "roleEn": "Naval architecture senior overseeing buoyancy modeling and dockside trials",
+          "traitsEn": "Patient, methodical, and skilled at turning workshop measurements into steady solutions"
+        }
+      ],
+      "relationshipsEn": [
+        "Maya and Tomasz built the carbon-fiber hull together in Room 404 of the Engineering Annex and share responsibility for its structural balance.",
+        "Liam wires the solar deck and lithium battery pack to power both the main thruster and Nadia's steering computer.",
+        "Nadia relies on accurate mechanical balance from Maya, Tomasz, and Liam so her autonomous navigation loop can hold a straight course."
+      ],
+      "settingEn": "Room 404 of the Engineering Annex, an indoor campus test tank, a lakeside boat basin, and the Saturday morning regional solar boat trials.",
+      "timelineSummaryEn": "Starting Thursday afternoon with forty-eight hours left before Saturday's trials, the four teammates discover an unexpected starboard tilt in the test tank, trace it to uneven sealant and cable placement, fabricate a custom copper trim bar on Friday, verify stability at dusk in the campus basin, tighten a loose rudder mount Friday night, and complete a clean trial run Saturday morning.",
+      "coreConflictEn": "Time pressure and fatigue tempt the students toward a rushed wiring change that could fail mid-race, forcing them to cooperate on a balanced mechanical and software fix before Saturday morning.",
+      "targetVocabulary": [
+        "starboard",
+        "calipers",
+        "ballast",
+        "sealant",
+        "harness",
+        "recalibrate",
+        "buoyancy",
+        "wake"
+      ],
+      "chapterLevels": [
+        "developing",
+        "developing",
+        "developing",
+        "developing",
+        "developing",
+        "developing",
+        "developing"
+      ]
+    },
+    "chapters": [
+      {
+        "id": "ser-15-ch1",
+        "chapterNumber": 1,
+        "title": "A Tilt in the Test Tank",
+        "level": "developing",
+        "wordCount": 163,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Opening chapter of the series.",
+        "previousRecapVi": "Chương mở đầu giới thiệu bối cảnh và bốn thành viên trong nhóm.",
+        "paragraphs": [
+          {
+            "id": "ser-15-ch1-p1",
+            "contextEn": "Maya and Tomasz test their solar boat in the indoor tank two days before competition.",
+            "contextVi": "Maya và Tomasz đặt chiếc thuyền năng lượng mặt trời vào bể thử trong nhà hai ngày trước cuộc thi.",
+            "originalEn": "On Thursday afternoon in Room 404 of the Engineering Annex, Maya and Tomasz lowered their four-foot carbon-fiber boat into the indoor test tank. Only forty-eight hours remained before Saturday morning's regional solar trials at the lake. Both students stepped back expectantly, waiting for the sleek black hull to settle flat on the still water.",
+            "simpleEn": "On Thursday afternoon, Maya and Tomasz placed their small solar boat into the indoor water tank two days before the trials and waited to see it float level.",
+            "meaningChunks": [
+              {
+                "chunkEn": "lowered their four-foot carbon-fiber boat",
+                "roleOrMeaningVi": "từ tốn hạ chiếc thuyền dài bốn foot bằng sợi carbon xuống mặt nước"
+              },
+              {
+                "chunkEn": "Only forty-eight hours remained",
+                "roleOrMeaningVi": "nhấn mạnh quỹ thời gian eo hẹp chỉ còn đúng hai ngày trước giờ thi"
+              },
+              {
+                "chunkEn": "settle flat on the still water",
+                "roleOrMeaningVi": "ổn định ở tư thế cân bằng trên mặt nước tĩnh lặng"
+              }
+            ],
+            "viMeaning": "Vào chiều thứ năm tại phòng 404 khu kỹ thuật, Maya và Tomasz hạ chiếc thuyền sợi carbon dài bốn foot xuống bể thử trong nhà. Chỉ còn bốn mươi tám giờ nữa là tới buổi chạy thử thuyền năng lượng mặt trời cấp khu vực vào sáng thứ bảy tại hồ. Cả hai sinh viên lùi lại đầy kỳ vọng, chờ phần thân thuyền đen bóng ổn định phẳng phiu trên mặt nước tĩnh.",
+            "vocabNotes": [
+              {
+                "termEn": "hull",
+                "meaningInContextVi": "phần thân chính nổi trên nước của một con thuyền",
+                "simpleEn": "the main outer body of a boat that sits in the water",
+                "collocationEn": "carbon-fiber hull",
+                "commonMistakeVi": "Không nhầm 'hull' (thân thuyền) với 'deck' (sàn boong phía trên)."
+              },
+              {
+                "termEn": "expectantly",
+                "meaningInContextVi": "với tâm trạng háo hức chờ đợi kết quả tốt",
+                "simpleEn": "in a hopeful way while waiting for something good to happen",
+                "collocationEn": "step back expectantly",
+                "commonMistakeVi": "Chú ý hậu tố '-ly' biến tính từ thành trạng từ bổ nghĩa cho hành động đứng chờ."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch1-p2",
+            "contextEn": "The hull leans sharply to one side as Liam checks the electrical panel.",
+            "contextVi": "Thân thuyền bị nghiêng hẳn sang một bên trong khi Liam kiểm tra bảng điện.",
+            "originalEn": "Instead of floating upright, the narrow craft tilted sharply to its starboard side within three seconds. The right edge of the solar deck dipped within an inch of the water surface while the left rail rose awkwardly. Across the bench, Liam watched the battery voltage indicators blink green, confused because the wiring seemed completely normal.",
+            "simpleEn": "Instead of staying level, the boat leaned heavily to the right side right away, puzzling Liam because the electrical panel showed normal readings.",
+            "meaningChunks": [
+              {
+                "chunkEn": "tilted sharply to its starboard side",
+                "roleOrMeaningVi": "nghiêng gắt về phía mạn phải của thuyền ngay khi chạm nước"
+              },
+              {
+                "chunkEn": "dipped within an inch of",
+                "roleOrMeaningVi": "chìm xuống sát mép nước chỉ còn cách khoảng một inch"
+              },
+              {
+                "chunkEn": "watched the battery voltage indicators blink",
+                "roleOrMeaningVi": "theo dõi đèn báo điện áp pin nhấp nháy để loại trừ lỗi nguồn"
+              }
+            ],
+            "viMeaning": "Thay vì nổi thẳng đứng, chiếc thuyền hẹp nhanh chóng nghiêng mạnh sang mạn phải chỉ trong vòng ba giây. Mép phải của boong pin mặt trời chúi xuống cách mặt nước chưa đầy một inch trong khi thanh chắn bên trái vểnh lên kỳ cục. Bên kia bàn kỹ thuật, Liam nhìn các đèn báo điện áp pin nhấp nháy màu xanh mà bối rối vì hệ thống dây điện trông hoàn toàn bình thường.",
+            "vocabNotes": [
+              {
+                "termEn": "starboard",
+                "meaningInContextVi": "mạn bên phải của tàu thuyền khi nhìn hướng về mũi thuyền",
+                "simpleEn": "the right side of a boat when you are facing forward",
+                "collocationEn": "tilt to the starboard side",
+                "commonMistakeVi": "Trong hàng hải, bên phải là 'starboard' và bên trái là 'port', không nên dùng chung chung 'right/left' nếu văn bản dùng thuật ngữ chuyên ngành."
+              },
+              {
+                "termEn": "awkwardly",
+                "meaningInContextVi": "một cách lệch lạc, thiếu cân đối",
+                "simpleEn": "in an uneven or unnatural position",
+                "collocationEn": "rise awkwardly",
+                "commonMistakeVi": "Ngoài nghĩa ngượng ngùng trong giao tiếp, từ này còn miêu tả tư thế vật lý chênh vênh."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch1-p3",
+            "contextEn": "Nadia inspects the sensor log and explains why software alone cannot solve a resting tilt.",
+            "contextVi": "Nadia xem nhật ký cảm biến và giải thích vì sao phần mềm không thể tự xử lý độ nghiêng khi thuyền đứng yên.",
+            "originalEn": "Nadia leaned over her laptop beside the tank and checked the tilt sensor readout glowing on screen. She pointed out that the craft leaned nearly eleven degrees even with the motor turned off. No autonomous rudder code, Nadia warned her teammates, could compensate for a static balance failure before the boat even moved forward.",
+            "simpleEn": "Nadia checked the laptop sensor numbers and warned that steering software could not fix a boat that already leaned eleven degrees while standing still.",
+            "meaningChunks": [
+              {
+                "chunkEn": "checked the tilt sensor readout",
+                "roleOrMeaningVi": "đọc số liệu đo độ nghiêng từ cảm biến hiển thị trực tiếp"
+              },
+              {
+                "chunkEn": "even with the motor turned off",
+                "roleOrMeaningVi": "ngay cả khi động cơ chưa hoạt động hay tạo lực đẩy"
+              },
+              {
+                "chunkEn": "compensate for a static balance failure",
+                "roleOrMeaningVi": "bù đắp cho lỗi mất cân bằng tĩnh vốn có của cấu trúc thuyền"
+              }
+            ],
+            "viMeaning": "Nadia cúi xuống chiếc laptop cạnh bể thử và kiểm tra thông số cảm biến độ nghiêng đang sáng trên màn hình. Cô chỉ ra rằng chiếc thuyền nghiêng gần mười một độ ngay cả khi động cơ đã tắt. Nadia cảnh báo các bạn cùng nhóm rằng không một đoạn mã điều khiển bánh lái tự động nào có thể bù đắp cho lỗi mất cân bằng tĩnh trước cả khi thuyền tiến về phía trước.",
+            "vocabNotes": [
+              {
+                "termEn": "compensate for",
+                "meaningInContextVi": "bù trừ hoặc khắc phục ảnh hưởng của một sai lệch",
+                "simpleEn": "balance out or reduce the bad effect of a problem",
+                "collocationEn": "compensate for an imbalance",
+                "commonMistakeVi": "Luôn đi kèm giới từ 'for' khi mang nghĩa bù đắp cho một khiếm khuyết hay thiếu hụt."
+              },
+              {
+                "termEn": "static",
+                "meaningInContextVi": "ở trạng thái đứng yên, không chuyển động",
+                "simpleEn": "staying still and not moving",
+                "collocationEn": "static balance",
+                "commonMistakeVi": "Trong kỹ thuật cơ khí, 'static' là tĩnh tại (đứng yên), phân biệt với nhiễu sóng hay tĩnh điện."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-15-ch1-q1",
+            "type": "cause_effect",
+            "promptEn": "Why did Nadia say the autonomous rudder software could not solve the boat's tilt?",
+            "promptVi": "Vì sao Nadia nói phần mềm điều khiển bánh lái tự động không thể giải quyết độ nghiêng của thuyền?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The battery voltage indicators failed to turn on when the boat touched the water."
+              },
+              {
+                "id": "b",
+                "textEn": "The hull leaned almost eleven degrees while completely still before the motor even started."
+              },
+              {
+                "id": "c",
+                "textEn": "The indoor tank water was too shallow for the carbon-fiber rudder to turn."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Nadia saw that the boat tilted eleven degrees even with the motor off, so steering code alone could not fix a physical weight imbalance.",
+            "explanationVi": "Nadia thấy thuyền nghiêng gần mười một độ ngay cả khi đã tắt động cơ, nên mã điều khiển bánh lái không thể sửa lỗi mất cân bằng vật lý."
+          }
+        ],
+        "retellingPromptEn": "Retell what happened when Maya and Tomasz placed the solar boat in the test tank, and explain what Liam and Nadia noticed."
+      },
+      {
+        "id": "ser-15-ch2",
+        "chapterNumber": 2,
+        "title": "Tracing Every Gram",
+        "level": "developing",
+        "wordCount": 155,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "The team tested their solar boat in the indoor tank and saw it lean sharply to the right even with the motor off.",
+        "previousRecapVi": "Cả nhóm thử thuyền trong bể nước và thấy thân thuyền nghiêng mạnh sang phải ngay cả khi động cơ chưa chạy.",
+        "paragraphs": [
+          {
+            "id": "ser-15-ch2-p1",
+            "contextEn": "Maya and Liam lift out the battery pack on the Room 404 workbench to inspect the inside.",
+            "contextVi": "Maya và Liam nhấc khối pin ra trên bàn làm việc ở phòng 404 để kiểm tra bên trong.",
+            "originalEn": "Back on the main workbench under bright ceiling lamps in Room 404, Maya unlatched the waterproof deck hatch. Together with Liam, she lifted out the heavy lithium battery pack and set it gently on a rubber mat. They wanted to verify whether the internal tray had shifted slightly during transport from the lab.",
+            "simpleEn": "Back at the table in Room 404, Maya opened the boat cover and helped Liam remove the heavy battery so they could check if its tray had moved.",
+            "meaningChunks": [
+              {
+                "chunkEn": "unlatched the waterproof deck hatch",
+                "roleOrMeaningVi": "mở chốt nắp khoang chống nước trên boong thuyền"
+              },
+              {
+                "chunkEn": "set it gently on a rubber mat",
+                "roleOrMeaningVi": "đặt khối pin nhẹ nhàng lên tấm thảm cao su cách điện"
+              },
+              {
+                "chunkEn": "shifted slightly during transport",
+                "roleOrMeaningVi": "bị xê dịch nhẹ trong quá trình di chuyển thuyền"
+              }
+            ],
+            "viMeaning": "Quay lại chiếc bàn chính dưới ánh đèn trần sáng rõ trong phòng 404, Maya mở chốt nắp khoang chống nước trên boong. Cùng với Liam, cô nhấc khối pin lithium nặng trịch ra và đặt nhẹ lên tấm thảm cao su. Họ muốn xác minh xem khay đỡ bên trong có bị xê dịch chút nào lúc vận chuyển từ phòng thí nghiệm hay không.",
+            "vocabNotes": [
+              {
+                "termEn": "unlatch",
+                "meaningInContextVi": "mở chốt gài hoặc khóa cài",
+                "simpleEn": "open a door, cover, or lid by releasing its catch",
+                "collocationEn": "unlatch a hatch",
+                "commonMistakeVi": "Tiền tố 'un-' mang nghĩa đảo ngược thao tác đóng chốt ('latch')."
+              },
+              {
+                "termEn": "verify",
+                "meaningInContextVi": "kiểm tra đối chiếu để chắc chắn đúng sự thật",
+                "simpleEn": "check carefully to make sure something is true or accurate",
+                "collocationEn": "verify whether something shifted",
+                "commonMistakeVi": "Không dùng 'verify' thay cho 'fix' (sửa chữa); từ này chỉ dừng ở bước kiểm chứng."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch2-p2",
+            "contextEn": "Tomasz uses calipers to measure the inside seams and finds extra sealant buildup.",
+            "contextVi": "Tomasz dùng thước cặp đo các đường ghép bên trong và phát hiện lớp keo chống thấm dày bất thường.",
+            "originalEn": "The battery tray sat dead center, so Tomasz picked up stainless steel calipers to inspect the hull walls. Along the starboard seam, waterproof epoxy sealant had pooled and hardened thicker than the left side. That hidden buildup added nearly ninety extra grams along one edge where every gram affected buoyancy.",
+            "simpleEn": "Since the battery tray was centered, Tomasz measured the hull seams and discovered thick dried sealant on the right wall adding unwanted weight.",
+            "meaningChunks": [
+              {
+                "chunkEn": "sat dead center",
+                "roleOrMeaningVi": "nằm đúng chính giữa trục tâm không hề bị lệch"
+              },
+              {
+                "chunkEn": "pooled and hardened thicker",
+                "roleOrMeaningVi": "dồn tụ lại và đông cứng thành lớp dày hơn dự kiến"
+              },
+              {
+                "chunkEn": "every gram affected buoyancy",
+                "roleOrMeaningVi": "mỗi gam trọng lượng thừa đều tác động trực tiếp tới sức nổi cân bằng"
+              }
+            ],
+            "viMeaning": "Khay pin vẫn nằm ngay chính giữa, vì vậy Tomasz cầm chiếc thước cặp thép không gỉ lên để kiểm tra thành thân thuyền. Dọc theo đường nối mạn phải, lớp keo epoxy chống thấm đã dồn tụ và đông cứng dày hơn hẳn bên trái. Phần keo tích tụ khuất tầm nhìn đó làm tăng thêm gần chín mươi gam ở một bên mép, nơi từng gam đều ảnh hưởng đến độ nổi.",
+            "vocabNotes": [
+              {
+                "termEn": "calipers",
+                "meaningInContextVi": "thước cặp dùng để đo độ dày hoặc khoảng cách chính xác",
+                "simpleEn": "a precision tool with two jaws used to measure thickness or width",
+                "collocationEn": "stainless steel calipers",
+                "commonMistakeVi": "Tên dụng cụ đo này thường dùng ở dạng số nhiều ('calipers')."
+              },
+              {
+                "termEn": "buoyancy",
+                "meaningInContextVi": "lực đẩy nổi hoặc khả năng nổi cân bằng trên mặt nước",
+                "simpleEn": "the upward force or ability that keeps an object floating in water",
+                "collocationEn": "affect buoyancy",
+                "commonMistakeVi": "Chú ý chính tả có chữ 'u' đứng trước 'o' ('buoy-'), rất dễ viết thiếu."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch2-p3",
+            "contextEn": "Liam notices that electrical parts on the right side double the imbalance.",
+            "contextVi": "Liam nhận ra các linh kiện điện nằm bên phải làm độ lệch trọng lượng tăng gấp đôi.",
+            "originalEn": "Hearing the number, Liam frowned and traced the thick red power cables running from the solar deck. Both the junction box and the heavy copper leads were mounted along the right interior rail for convenience. Combined with the thick sealant seam, those components pulled the right side down like an unseen anchor.",
+            "simpleEn": "Liam noticed that the solar junction box and thick cables were also mounted on the right rail, doubling the weight pulling that side down.",
+            "meaningChunks": [
+              {
+                "chunkEn": "traced the thick red power cables",
+                "roleOrMeaningVi": "lần theo đường đi của bó dây nguồn đỏ cỡ lớn"
+              },
+              {
+                "chunkEn": "mounted along the right interior rail",
+                "roleOrMeaningVi": "được gắn dọc theo thanh nẹp bên trong phía mạn phải"
+              },
+              {
+                "chunkEn": "like an unseen anchor",
+                "roleOrMeaningVi": "kéo nặng xuống như một chiếc mỏ neo vô hình"
+              }
+            ],
+            "viMeaning": "Nghe thấy con số đó, Liam nhíu mày rồi lần theo sợi dây nguồn màu đỏ dày chạy từ boong pin mặt trời. Cả hộp chia điện lẫn các đầu dây đồng nặng đều được lắp dọc theo thanh sườn bên phải cho tiện thao tác. Cộng thêm đường keo dày, những linh kiện này kéo mạn phải chúi xuống như một chiếc mỏ neo vô hình.",
+            "vocabNotes": [
+              {
+                "termEn": "sealant",
+                "meaningInContextVi": "chất keo bịt kín ngăn nước thấm qua khe hở",
+                "simpleEn": "a sticky material applied to seams to block out water or air",
+                "collocationEn": "waterproof epoxy sealant",
+                "commonMistakeVi": "Không nhầm 'sealant' (chất bịt kín) với 'seal' (con dấu hoặc hải cẩu)."
+              },
+              {
+                "termEn": "junction box",
+                "meaningInContextVi": "hộp nối chia mạch điện an toàn",
+                "simpleEn": "a protective box where electrical wires connect together",
+                "collocationEn": "mount a junction box",
+                "commonMistakeVi": "Trong mạch điện, 'junction' là điểm nối dây chứ không phải ngã tư đường bộ."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-15-ch2-q1",
+            "type": "inference",
+            "promptEn": "What did Tomasz and Liam discover was pulling the starboard side down?",
+            "promptVi": "Tomasz và Liam phát hiện điều gì đã kéo mạn phải của thuyền chúi xuống?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Water leaked through the hatch and filled the bottom of the battery tray."
+              },
+              {
+                "id": "b",
+                "textEn": "Extra dried sealant plus heavy electrical hardware were both concentrated on the right side."
+              },
+              {
+                "id": "c",
+                "textEn": "The lithium battery pack had slid all the way against the starboard wall."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "The battery tray was centered, so the tilt came from thick dried sealant and electrical parts both sitting on the right side.",
+            "explanationVi": "Khay pin vẫn nằm chính giữa, nên độ nghiêng bắt nguồn từ lớp keo bịt dày cùng hộp chia điện và dây đồng đều dồn bên phải."
+          }
+        ],
+        "retellingPromptEn": "Retell how the teammates inspected the inside of the hull and identified two hidden causes of the starboard tilt."
+      },
+      {
+        "id": "ser-15-ch3",
+        "chapterNumber": 3,
+        "title": "Midnight Calculations",
+        "level": "developing",
+        "wordCount": 162,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Tomasz and Liam found that thick epoxy sealant and electrical cables on the right side caused the boat to lean.",
+        "previousRecapVi": "Tomasz và Liam phát hiện lớp keo epoxy dày cùng cụm dây điện nằm bên phải đã làm thuyền bị nghiêng.",
+        "paragraphs": [
+          {
+            "id": "ser-15-ch3-p1",
+            "contextEn": "At midnight, Nadia builds a full weight chart on the whiteboard with her teammates.",
+            "contextVi": "Vào lúc nửa đêm, Nadia lập bảng tính phân bổ trọng lượng đầy đủ lên bảng trắng cùng cả nhóm.",
+            "originalEn": "By midnight, cold pizza boxes sat stacked beside warm soldering irons on the side counter in Room 404. Nadia drew a crisp hull diagram on the whiteboard while Maya weighed every removable part on a digital scale. Reading out numbers in grams, the four students mapped the exact pull on each side.",
+            "simpleEn": "At midnight in Room 404, Nadia drew a boat diagram on the board while Maya weighed parts so everyone could track the exact balance numbers.",
+            "meaningChunks": [
+              {
+                "chunkEn": "drew a crisp hull diagram",
+                "roleOrMeaningVi": "vẽ sơ đồ mặt cắt thân thuyền rõ nét để dễ tính toán"
+              },
+              {
+                "chunkEn": "weighed every removable part",
+                "roleOrMeaningVi": "cân đo lại từng bộ phận có thể tháo rời"
+              },
+              {
+                "chunkEn": "mapped the exact pull on each side",
+                "roleOrMeaningVi": "lập bản đồ lực kéo chính xác tác động lên mỗi mạn thuyền"
+              }
+            ],
+            "viMeaning": "Đến nửa đêm, những hộp pizza nguội xếp chồng bên cạnh mỏ hàn còn ấm trên kệ phụ trong phòng 404. Nadia vẽ một sơ đồ thân thuyền sắc nét lên bảng trắng trong khi Maya cân từng bộ phận có thể tháo rời trên chiếc cân điện tử. Đọc to từng con số theo đơn vị gam, bốn sinh viên lập ra bản đồ lực kéo chính xác ở mỗi bên.",
+            "vocabNotes": [
+              {
+                "termEn": "soldering iron",
+                "meaningInContextVi": "mỏ hàn điện dùng để nối các tiếp điểm mạch điện",
+                "simpleEn": "a heated hand tool used to melt metal solder onto electrical joints",
+                "collocationEn": "warm soldering iron",
+                "commonMistakeVi": "Trong tiếng Anh, chữ 'l' trong 'solder' thường đọc câm ở giọng Mỹ."
+              },
+              {
+                "termEn": "crisp",
+                "meaningInContextVi": "sắc nét, mạch lạc và dễ nhìn",
+                "simpleEn": "clear, sharp, and neat in shape or lines",
+                "collocationEn": "crisp diagram",
+                "commonMistakeVi": "Khi tả hình vẽ hay bản in, 'crisp' có nghĩa là rõ nét chứ không phải giòn."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch3-p2",
+            "contextEn": "Maya suggests shifting the battery tray, but Liam spots a wiring obstacle.",
+            "contextVi": "Maya đề xuất dời khay pin sang trái, nhưng Liam phát hiện trở ngại về độ dài dây dẫn.",
+            "originalEn": "Maya tapped the marker and suggested sliding the battery tray three centimeters toward the port wall to restore balance. However, Liam held up the main solar harness and showed that the braided wire bundle was cut too short. Stretching or cutting those sealed cables at two in the morning risked causing a mid-race electrical failure.",
+            "simpleEn": "Maya wanted to move the battery tray left, but Liam showed that the main wire bundle was too short and reworking it late at night was too risky.",
+            "meaningChunks": [
+              {
+                "chunkEn": "sliding the battery tray",
+                "roleOrMeaningVi": "dịch chuyển khay đỡ pin sang vị trí mới"
+              },
+              {
+                "chunkEn": "the braided wire bundle was cut too short",
+                "roleOrMeaningVi": "bó dây điện bện sẵn đã bị cắt quá ngắn không đủ vươn tới"
+              },
+              {
+                "chunkEn": "risked causing a mid-race electrical failure",
+                "roleOrMeaningVi": "có nguy cơ làm hỏng mạch điện ngay giữa chặng đua"
+              }
+            ],
+            "viMeaning": "Maya gõ nhẹ cây bút lông và đề xuất trượt khay pin ba xăng-ti-mét về phía thành trái để lấy lại thăng bằng. Tuy nhiên, Liam giơ bó dây nguồn mặt trời chính lên và chỉ ra rằng cụm dây bện đó đã bị cắt quá ngắn. Việc kéo căng hay cắt nối lại những sợi dây bọc kín lúc hai giờ sáng dễ gây ra sự cố chập điện giữa chừng khi đang thi.",
+            "vocabNotes": [
+              {
+                "termEn": "harness",
+                "meaningInContextVi": "bó dây cáp được gom gọn và bọc chung theo tuyến",
+                "simpleEn": "a neat group of electrical wires bound together in a system",
+                "collocationEn": "main solar harness",
+                "commonMistakeVi": "Trong kỹ thuật ô tô hay tàu thuyền, 'wiring harness' chỉ bó dây điện hoàn chỉnh, không phải dây đai an toàn."
+              },
+              {
+                "termEn": "port",
+                "meaningInContextVi": "mạn bên trái của tàu thuyền khi hướng về mũi",
+                "simpleEn": "the left side of a boat when facing forward",
+                "collocationEn": "toward the port wall",
+                "commonMistakeVi": "Trong ngữ cảnh thân tàu, 'port' là mạn trái chứ không phải cảng biển hay cổng cắm máy tính."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch3-p3",
+            "contextEn": "Tomasz proposes adding a removable copper ballast bar along the inner left keel.",
+            "contextVi": "Tomasz đề xuất gắn thêm thanh cân bằng bằng đồng có thể tháo lắp dọc sống thuyền bên trái.",
+            "originalEn": "Instead of rewiring the deck, Tomasz opened his notebook and sketched a low-profile copper bar tucked along the left keel. Acting as adjustable ballast, a one-hundred-sixty-gram strip placed low in the hull would offset the starboard electronics cleanly. Maya checked the total mass budget and nodded, relieved that they had found a safe mechanical fix.",
+            "simpleEn": "Tomasz suggested placing a flat copper bar along the lower left side of the hull as adjustable weight, and Maya confirmed the boat stayed within its weight limit.",
+            "meaningChunks": [
+              {
+                "chunkEn": "sketched a low-profile copper bar",
+                "roleOrMeaningVi": "phác thảo thanh đồng mỏng gọn ít chiếm không gian"
+              },
+              {
+                "chunkEn": "Acting as adjustable ballast",
+                "roleOrMeaningVi": "đóng vai trò vật dằn giữ thăng bằng có thể tinh chỉnh vị trí"
+              },
+              {
+                "chunkEn": "offset the starboard electronics cleanly",
+                "roleOrMeaningVi": "triệt tiêu gọn ghẽ độ lệch từ cụm điện bên mạn phải"
+              }
+            ],
+            "viMeaning": "Thay vì đi lại toàn bộ dây trên boong, Tomasz mở cuốn sổ tay và phác thảo một thanh đồng dẹt đặt gọn dọc theo sống thuyền bên trái. Đóng vai trò như vật dằn có thể điều chỉnh, một thanh nặng một trăm sáu mươi gam đặt ở tầng thấp trong thân thuyền sẽ bù trừ gọn gàng cho cụm thiết bị điện bên mạn phải. Maya kiểm tra tổng hạn mức khối lượng rồi gật đầu, nhẹ nhõm vì họ đã tìm được giải pháp cơ khí an toàn.",
+            "vocabNotes": [
+              {
+                "termEn": "ballast",
+                "meaningInContextVi": "vật nặng đặt dưới đáy tàu thuyền để giữ ổn định và chống nghiêng",
+                "simpleEn": "heavy material placed low inside a boat to keep it steady in water",
+                "collocationEn": "adjustable ballast",
+                "commonMistakeVi": "Không dịch là hàng hóa; 'ballast' là tải trọng dằn chuyên dụng để cân bằng."
+              },
+              {
+                "termEn": "offset",
+                "meaningInContextVi": "cân bằng lại hoặc làm triệt tiêu một tác động đối lập",
+                "simpleEn": "cancel out or balance an unwanted weight or effect",
+                "collocationEn": "offset the weight",
+                "commonMistakeVi": "Động từ 'offset' giữ nguyên dạng quá khứ là 'offset', không thêm '-ed'."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-15-ch3-q1",
+            "type": "paraphrase_match",
+            "promptEn": "Why did the team decide against shifting the battery tray toward the port wall?",
+            "promptVi": "Vì sao cả nhóm từ bỏ phương án dịch chuyển khay pin về phía thành trái?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The main solar wiring bundle lacked enough length, and altering it late at night could cause electrical trouble."
+              },
+              {
+                "id": "b",
+                "textEn": "Nadia refused to erase the weight map she had just drawn on the Room 404 whiteboard."
+              },
+              {
+                "id": "c",
+                "textEn": "The digital scale broke before Maya could weigh the lithium battery pack."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Liam showed that the sealed solar cable bundle was too short to move safely without risking a failure during the trials.",
+            "explanationVi": "Liam chỉ ra rằng bó dây bọc kín quá ngắn và việc cắt nối vội lúc nửa đêm có thể gây hỏng điện khi thi đấu."
+          }
+        ],
+        "retellingPromptEn": "Retell how the teammates calculated the boat's weight map at midnight and why they chose a copper ballast bar over moving the battery."
+      },
+      {
+        "id": "ser-15-ch4",
+        "chapterNumber": 4,
+        "title": "The Missing Brackets",
+        "level": "developing",
+        "wordCount": 159,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "The teammates decided to mount a removable copper ballast bar along the lower left keel instead of rewiring the boat.",
+        "previousRecapVi": "Cả nhóm quyết định gắn thanh dằn bằng đồng dọc sống thuyền bên trái thay vì cắt nối lại hệ thống dây điện.",
+        "paragraphs": [
+          {
+            "id": "ser-15-ch4-p1",
+            "contextEn": "On Friday morning, Maya searches the campus machine shop for mounting brackets.",
+            "contextVi": "Sáng thứ sáu, Maya tìm kiếm giá kẹp trong xưởng cơ khí của trường để cố định thanh đồng.",
+            "originalEn": "Friday morning brought steady rain tapping against the tall windows of the Engineering Annex. Maya hurried downstairs to the machine shop with a handful of screws and a list of mounting dimensions. She needed two small aluminum brackets to lock Tomasz's copper trim bar firmly against the curved bottom rib.",
+            "simpleEn": "On Friday morning, Maya went down to the machine shop in the rain to look for two small metal brackets to hold the copper bar in place.",
+            "meaningChunks": [
+              {
+                "chunkEn": "steady rain tapping against the tall windows",
+                "roleOrMeaningVi": "tiếng mưa rơi đều đặn gõ lên khung cửa kính cao"
+              },
+              {
+                "chunkEn": "a list of mounting dimensions",
+                "roleOrMeaningVi": "bảng kích thước lắp đặt cần khớp chính xác"
+              },
+              {
+                "chunkEn": "lock Tomasz's copper trim bar firmly",
+                "roleOrMeaningVi": "giữ chặt thanh đồng cân bằng của Tomasz không bị xê dịch"
+              }
+            ],
+            "viMeaning": "Sáng thứ sáu mang theo cơn mưa đều hạt gõ nhịp lên những ô cửa sổ cao của khu kỹ thuật. Maya vội vã xuống tầng dưới tới xưởng cơ khí cùng một nắm ốc vít và danh sách kích thước lắp đặt. Cô cần hai chiếc ke nhôm nhỏ để khóa chặt thanh đồng cân bằng của Tomasz vào thanh sườn cong dưới đáy thuyền.",
+            "vocabNotes": [
+              {
+                "termEn": "bracket",
+                "meaningInContextVi": "chi tiết giá đỡ hoặc ke góc dùng để gắn cố định hai bộ phận",
+                "simpleEn": "a small L-shaped or rigid piece used to hold parts together",
+                "collocationEn": "aluminum mounting bracket",
+                "commonMistakeVi": "Trong cơ khí, 'bracket' là giá đỡ kim loại, khác với dấu ngoặc vuông trong văn bản."
+              },
+              {
+                "termEn": "dimensions",
+                "meaningInContextVi": "các thông số kích thước dài, rộng, cao",
+                "simpleEn": "exact measurements of size such as length, width, and height",
+                "collocationEn": "mounting dimensions",
+                "commonMistakeVi": "Khi nói tới các số đo đầy đủ của một vật, danh từ này thường ở dạng số nhiều."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch4-p2",
+            "contextEn": "The supply cabinet is locked, so Liam mills custom clamps from scrap material.",
+            "contextVi": "Tủ vật tư bị khóa nên Liam tự gia công hai chiếc kẹp từ tấm vật liệu thừa.",
+            "originalEn": "Unfortunately, the hardware supply cabinet was padlocked until the noon technician shift, leaving only thirty hours before boat inspection. Rather than waste half the morning waiting, Liam pulled two thick scraps of composite plate from the recycle bin. Using a hand file and drill press, he shaped custom clamps that fit the rib angle cleanly.",
+            "simpleEn": "Because the supply cabinet was locked until noon, Liam used leftover composite pieces and workshop tools to make custom clamps himself.",
+            "meaningChunks": [
+              {
+                "chunkEn": "padlocked until the noon technician shift",
+                "roleOrMeaningVi": "bị khóa bằng ổ khóa cho đến ca trực trưa của kỹ thuật viên"
+              },
+              {
+                "chunkEn": "pulled two thick scraps of composite plate",
+                "roleOrMeaningVi": "lấy ra hai mảnh tấm vật liệu composite dày còn thừa"
+              },
+              {
+                "chunkEn": "fit the rib angle cleanly",
+                "roleOrMeaningVi": "ôm khít gọn gàng theo góc nghiêng của sườn thuyền"
+              }
+            ],
+            "viMeaning": "Không may là tủ vật tư cơ khí lại bị khóa chặt cho tới ca trực trưa của kỹ thuật viên, khi chỉ còn ba mươi giờ nữa là tới giờ kiểm định thuyền. Thay vì lãng phí nửa buổi sáng để chờ đợi, Liam lấy ra hai mảnh tấm vật liệu composite dày từ thùng tái chế. Dùng giũa tay và máy khoan bàn, cậu tạo hình hai chiếc kẹp riêng ôm khít góc sườn thuyền một cách gọn gàng.",
+            "vocabNotes": [
+              {
+                "termEn": "scrap",
+                "meaningInContextVi": "mảnh vật liệu thừa cắt bỏ còn sót lại",
+                "simpleEn": "a small leftover piece of material not used in an earlier project",
+                "collocationEn": "scraps of composite plate",
+                "commonMistakeVi": "Động từ 'scrap' có nghĩa là hủy bỏ kế hoạch, còn danh từ 'scrap' ở đây chỉ mẩu vật liệu dư."
+              },
+              {
+                "termEn": "clamp",
+                "meaningInContextVi": "dụng cụ hoặc chi tiết kẹp chặt hai phần với nhau",
+                "simpleEn": "a device or piece designed to press and hold objects tightly together",
+                "collocationEn": "custom clamp",
+                "commonMistakeVi": "Phân biệt 'clamp' (kẹp giữ cố định) với 'cramp' (chuột rút)."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch4-p3",
+            "contextEn": "Upstairs in Room 404, Nadia tunes her steering code for realistic outdoor ripples.",
+            "contextVi": "Ở trên lầu phòng 404, Nadia tinh chỉnh mã lái để thích ứng với sóng lăn tăn ngoài trời.",
+            "originalEn": "Upstairs in Room 404, Nadia connected her tablet to the steering unit and prepared to recalibrate the gyroscope threshold. Yesterday's steep tilt had forced her software to swing the rudder violently at every small bump. Once the mechanical ballast leveled the hull, smoother steering limits would keep the boat gliding efficiently on open water.",
+            "simpleEn": "Upstairs, Nadia adjusted the steering sensor settings so the rudder would turn smoothly once the new weight bar balanced the hull.",
+            "meaningChunks": [
+              {
+                "chunkEn": "recalibrate the gyroscope threshold",
+                "roleOrMeaningVi": "hiệu chỉnh lại ngưỡng kích hoạt của cảm biến con quay hồi chuyển"
+              },
+              {
+                "chunkEn": "swing the rudder violently",
+                "roleOrMeaningVi": "đánh bánh lái gắt và mạnh quá mức cần thiết"
+              },
+              {
+                "chunkEn": "keep the boat gliding efficiently",
+                "roleOrMeaningVi": "giữ cho thuyền lướt êm ái và tiết kiệm năng lượng"
+              }
+            ],
+            "viMeaning": "Trên lầu tại phòng 404, Nadia kết nối máy tính bảng với cụm điều khiển lái và chuẩn bị hiệu chỉnh lại ngưỡng của cảm biến con quay hồi chuyển. Độ nghiêng gắt hôm qua đã buộc phần mềm của cô phải bẻ bánh lái thật mạnh sau mỗi cú xóc nhỏ. Một khi thanh dằn cơ khí làm thân thuyền cân bằng trở lại, giới hạn lái êm hơn sẽ giúp thuyền lướt đi hiệu quả trên mặt nước rộng.",
+            "vocabNotes": [
+              {
+                "termEn": "recalibrate",
+                "meaningInContextVi": "thiết lập và cân chỉnh lại thông số đo cho chuẩn xác",
+                "simpleEn": "adjust an instrument or software setting again so it reads accurately",
+                "collocationEn": "recalibrate the threshold",
+                "commonMistakeVi": "Tiền tố 're-' chỉ việc hiệu chỉnh lại sau khi điều kiện phần cứng đã thay đổi."
+              },
+              {
+                "termEn": "threshold",
+                "meaningInContextVi": "mức giới hạn tối thiểu để hệ thống bắt đầu phản ứng",
+                "simpleEn": "the level or point at which a reaction or change begins",
+                "collocationEn": "gyroscope threshold",
+                "commonMistakeVi": "Trong lập trình cảm biến, 'threshold' là ngưỡng giá trị kích hoạt, không phải ngưỡng cửa nhà."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-15-ch4-q1",
+            "type": "event_order",
+            "promptEn": "What happened right after Maya discovered the machine shop supply cabinet was padlocked?",
+            "promptVi": "Điều gì xảy ra ngay sau khi Maya phát hiện tủ vật tư trong xưởng cơ khí bị khóa?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The team waited quietly outside the Annex door until the noon technician arrived."
+              },
+              {
+                "id": "b",
+                "textEn": "Liam made custom clamps from leftover composite plate using a file and drill press."
+              },
+              {
+                "id": "c",
+                "textEn": "Tomasz removed the copper trim bar and carried the boat straight to the lake."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Instead of waiting until noon for the locked cabinet, Liam immediately fabricated custom clamps from scrap composite plate.",
+            "explanationVi": "Thay vì chờ tới trưa để mở tủ khóa, Liam dùng ngay tấm composite thừa, giũa tay và máy khoan để tự chế tạo kẹp giữ."
+          }
+        ],
+        "retellingPromptEn": "Retell how the team overcame the locked supply cabinet on Friday morning and how Nadia prepared her steering software."
+      },
+      {
+        "id": "ser-15-ch5",
+        "chapterNumber": 5,
+        "title": "Second Launch at Dusk",
+        "level": "developing",
+        "wordCount": 151,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Liam built custom clamps from scrap composite plate, and Nadia adjusted the steering sensor limits in Room 404.",
+        "previousRecapVi": "Liam tự chế tạo kẹp giữ từ tấm vật liệu thừa, còn Nadia điều chỉnh lại giới hạn cảm biến lái ở phòng 404.",
+        "paragraphs": [
+          {
+            "id": "ser-15-ch5-p1",
+            "contextEn": "At dusk on Friday, the four teammates carry the repaired hull to the campus boat basin.",
+            "contextVi": "Chiều tối thứ sáu, bốn thành viên khiêng thân thuyền đã sửa xuống bến thử ngoài trời của trường.",
+            "originalEn": "By dusk on Friday, the rain had cleared, leaving cool air over the campus boat basin. Maya and Tomasz carried the repaired hull down the concrete ramp while Liam followed with the waterproof battery case. Nadia walked ahead carrying two bright orange marker buoys to test a short autonomous course.",
+            "simpleEn": "On Friday evening after the rain stopped, the four teammates carried the boat, battery, and orange marker buoys down to the outdoor campus basin.",
+            "meaningChunks": [
+              {
+                "chunkEn": "the rain had cleared",
+                "roleOrMeaningVi": "cơn mưa đã tạnh hẳn và bầu trời quang đãng hơn"
+              },
+              {
+                "chunkEn": "carried the repaired hull down the concrete ramp",
+                "roleOrMeaningVi": "khiêng thân thuyền vừa sửa xuống dốc bê tông dẫn ra mặt nước"
+              },
+              {
+                "chunkEn": "test a short autonomous course",
+                "roleOrMeaningVi": "chạy thử nghiệm một lộ trình tự hành ngắn"
+              }
+            ],
+            "viMeaning": "Đến chập tối thứ sáu, cơn mưa đã tạnh hẳn, để lại bầu không khí mát mẻ trên mặt hồ thử nghiệm của trường. Maya và Tomasz khiêng thân thuyền đã khắc phục xuống con dốc bê tông trong khi Liam bước theo sau cùng hộp pin chống nước. Nadia đi trước mang theo hai chiếc phao tiêu màu cam rực để thử một chặng chạy tự hành ngắn.",
+            "vocabNotes": [
+              {
+                "termEn": "basin",
+                "meaningInContextVi": "khu vực hồ nước nhân tạo hoặc bến nước kín dùng để thử thuyền",
+                "simpleEn": "a sheltered area of water built for boats or outdoor testing",
+                "collocationEn": "campus boat basin",
+                "commonMistakeVi": "Trong hàng hải, 'boat basin' là bến nước kín, không phải cái chậu rửa."
+              },
+              {
+                "termEn": "buoy",
+                "meaningInContextVi": "phao nổi đánh dấu đường chạy trên mặt nước",
+                "simpleEn": "a bright floating object anchored in water to mark a path",
+                "collocationEn": "orange marker buoy",
+                "commonMistakeVi": "Từ này phát âm gần giống 'boy' ở giọng Anh và 'boo-ee' ở giọng Mỹ."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch5-p2",
+            "contextEn": "Tomasz releases the boat, and the copper ballast keeps the deck level.",
+            "contextVi": "Tomasz thả dây mũi thuyền, và thanh dằn bằng đồng giữ mặt boong nổi thăng bằng.",
+            "originalEn": "When Tomasz released the bow line, the solar craft settled onto the dark basin water without dipping either edge. Both the starboard and port sides rode evenly above gentle evening ripples. Liam let out a quiet breath of relief, watching the solar panels reflect the fading orange sky.",
+            "simpleEn": "Once Tomasz let go of the front rope, the boat floated completely level above the small ripples, relieving Liam.",
+            "meaningChunks": [
+              {
+                "chunkEn": "released the bow line",
+                "roleOrMeaningVi": "thả sợi dây neo ở phần mũi thuyền ra"
+              },
+              {
+                "chunkEn": "rode evenly above gentle evening ripples",
+                "roleOrMeaningVi": "nổi cân đối trên những gợn sóng nhẹ buổi chiều tối"
+              },
+              {
+                "chunkEn": "let out a quiet breath of relief",
+                "roleOrMeaningVi": "thở phào nhẹ nhõm sau quãng thời gian căng thẳng"
+              }
+            ],
+            "viMeaning": "Khi Tomasz thả sợi dây mũi thuyền, chiếc thuyền năng lượng mặt trời nhẹ nhàng hạ xuống mặt nước tối sẫm mà không chúi mép nào. Cả mạn phải lẫn mạn trái đều nổi đều đặn phía trên những gợn sóng nhẹ buổi hoàng hôn. Liam khẽ thở phào nhẹ nhõm, nhìn các tấm pin mặt trời phản chiếu bầu trời cam nhạt dần.",
+            "vocabNotes": [
+              {
+                "termEn": "bow",
+                "meaningInContextVi": "phần mũi nhọn phía trước của con thuyền",
+                "simpleEn": "the pointed front end of a boat or ship",
+                "collocationEn": "bow line",
+                "commonMistakeVi": "Khi chỉ mũi thuyền, 'bow' đọc vần như 'cow', khác với 'bow' (cái nơ) đọc như 'go'."
+              },
+              {
+                "termEn": "ripple",
+                "meaningInContextVi": "làn sóng gợn lăn tăn nhẹ trên mặt nước",
+                "simpleEn": "a very small wave moving across the surface of water",
+                "collocationEn": "gentle ripples",
+                "commonMistakeVi": "Tránh nhầm 'ripple' (gợn sóng nhẹ) với 'wave' (con sóng lớn hơn)."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch5-p3",
+            "contextEn": "The boat runs between buoys smoothly until a slight stern wobble catches Maya's eye.",
+            "contextVi": "Thuyền chạy mượt giữa hai phao tiêu cho tới khi một độ rung nhẹ ở đuôi thuyền khiến Maya chú ý.",
+            "originalEn": "Nadia tapped start on her tablet, and the silent thruster pushed the boat cleanly between the two orange buoys. Halfway back, a crosswind gust from the boathouse made the rear stern wobble slightly for two seconds. Although the craft corrected its heading immediately, Maya squinted closely at the faint rattle near the rudder.",
+            "simpleEn": "Nadia started the test run, and the boat steered nicely between the buoys, though Maya noticed a small rattle near the back in a wind gust.",
+            "meaningChunks": [
+              {
+                "chunkEn": "pushed the boat cleanly between",
+                "roleOrMeaningVi": "đẩy chiếc thuyền tiến thẳng gọn gàng xuyên qua khoảng giữa"
+              },
+              {
+                "chunkEn": "made the rear stern wobble slightly",
+                "roleOrMeaningVi": "khiến phần đuôi thuyền hơi lắc nhẹ trong giây lát"
+              },
+              {
+                "chunkEn": "squinted closely at the faint rattle",
+                "roleOrMeaningVi": "nheo mắt dò xét kỹ tiếng lạch cạch rất nhỏ"
+              }
+            ],
+            "viMeaning": "Nadia chạm nút khởi động trên máy tính bảng, và chân vịt êm ru đẩy chiếc thuyền lướt gọn giữa hai chiếc phao cam. Lúc quay về nửa đường, một cơn gió ngang từ nhà thuyền thổi qua làm phần đuôi thuyền hơi lắc nhẹ trong hai giây. Dù con thuyền lập tức tự chỉnh lại hướng đi, Maya vẫn nheo mắt quan sát kỹ tiếng rung khẽ phát ra gần bánh lái.",
+            "vocabNotes": [
+              {
+                "termEn": "stern",
+                "meaningInContextVi": "phần đuôi phía sau của một con thuyền",
+                "simpleEn": "the back end of a boat or ship",
+                "collocationEn": "rear stern",
+                "commonMistakeVi": "Trong hàng hải, 'stern' là đuôi thuyền, đối lập với 'bow' (mũi thuyền), không phải tính từ nghiêm khắc."
+              },
+              {
+                "termEn": "heading",
+                "meaningInContextVi": "hướng di chuyển thực tế của tàu thuyền",
+                "simpleEn": "the compass direction in which a boat or vehicle is moving",
+                "collocationEn": "correct its heading",
+                "commonMistakeVi": "Không dịch là tiêu đề bài viết; trong điều hướng đây là hướng mũi di chuyển."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-15-ch5-q1",
+            "type": "inference",
+            "promptEn": "What did the Friday dusk test at the campus basin show about the boat?",
+            "promptVi": "Buổi chạy thử chiều tối thứ sáu tại hồ trường cho thấy điều gì về chiếc thuyền?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The static balance problem was fixed, though Maya spotted a minor stern rattle in a side wind."
+              },
+              {
+                "id": "b",
+                "textEn": "The copper ballast made the left side sink below the orange marker buoys."
+              },
+              {
+                "id": "c",
+                "textEn": "The steering tablet disconnected before the boat reached the first buoy."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "The boat floated level and steered smoothly between the buoys, but Maya noticed a small rattle near the rudder during a wind gust.",
+            "explanationVi": "Thuyền nổi thăng bằng và rẽ sóng êm qua hai phao tiêu, nhưng Maya phát hiện tiếng rung nhỏ gần bánh lái khi gặp gió ngang."
+          }
+        ],
+        "retellingPromptEn": "Retell the Friday evening launch at the campus basin, describing both the successful balance fix and the small detail Maya noticed."
+      },
+      {
+        "id": "ser-15-ch6",
+        "chapterNumber": 6,
+        "title": "Twelve Hours to Inspection",
+        "level": "developing",
+        "wordCount": 160,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "The boat floated level and steered between the buoys on Friday evening, but Maya heard a small rattle near the rudder.",
+        "previousRecapVi": "Chiếc thuyền đã nổi cân bằng và chạy qua hai phao tiêu vào tối thứ sáu, nhưng Maya nghe thấy tiếng rung nhỏ gần bánh lái.",
+        "paragraphs": [
+          {
+            "id": "ser-15-ch6-p1",
+            "contextEn": "Back in Room 404 after dinner, Maya finds a loose fastener inside the rudder housing.",
+            "contextVi": "Quay lại phòng 404 sau bữa tối, Maya tìm thấy một con ốc bị lỏng bên trong cụm giá bánh lái.",
+            "originalEn": "After grabbing quick bowls of noodles, the teammates carried the boat back to Room 404 for one last check. Maya refused to ignore that faint stern rattle, knowing tomorrow's lake waves would be twice as strong. Removing the rear access plate, she spotted a tiny hex screw backing out of the rudder mount housing.",
+            "simpleEn": "Back in Room 404 after dinner, Maya opened the back panel to check the rattle and found a small screw coming loose in the rudder mount.",
+            "meaningChunks": [
+              {
+                "chunkEn": "refused to ignore that faint stern rattle",
+                "roleOrMeaningVi": "kiên quyết không bỏ qua tiếng rung rất nhỏ ở phần đuôi"
+              },
+              {
+                "chunkEn": "Removing the rear access plate",
+                "roleOrMeaningVi": "tháo tấm nắp kiểm tra kỹ thuật ở phía sau đuôi thuyền"
+              },
+              {
+                "chunkEn": "backing out of the rudder mount housing",
+                "roleOrMeaningVi": "đang tự xoay lỏng dần ra khỏi vỏ đỡ trục bánh lái"
+              }
+            ],
+            "viMeaning": "Sau khi ăn vội vài bát mì, cả nhóm khiêng chiếc thuyền quay lại phòng 404 để kiểm tra lần cuối. Maya nhất quyết không chịu bỏ qua tiếng rung khẽ ở đuôi thuyền, vì cô biết sóng ngoài hồ ngày mai sẽ mạnh gấp đôi. Khi tháo tấm nắp kỹ thuật phía sau, cô phát hiện một con ốc lục giác nhỏ đang tự xoay lỏng khỏi hốc đỡ bánh lái.",
+            "vocabNotes": [
+              {
+                "termEn": "back out",
+                "meaningInContextVi": "từ từ tụt lỏng hoặc xoay ra khỏi lỗ ren do rung động",
+                "simpleEn": "gradually loosen and twist out of a threaded hole",
+                "collocationEn": "screw backing out",
+                "commonMistakeVi": "Trong cơ khí, 'screw backing out' chỉ ốc vít bị trôi ren ra ngoài, không phải nghĩa rút lui khỏi lời hứa."
+              },
+              {
+                "termEn": "housing",
+                "meaningInContextVi": "vỏ bọc hoặc khung hộp bảo vệ một bộ phận cơ khí",
+                "simpleEn": "a rigid protective case or frame holding a mechanical part",
+                "collocationEn": "rudder mount housing",
+                "commonMistakeVi": "Không dịch là nhà ở; trong kỹ thuật, 'housing' là phần vỏ khung chứa linh kiện."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch6-p2",
+            "contextEn": "Liam secures the screw and tests electrical joints while Tomasz checks buoyancy margins.",
+            "contextVi": "Liam siết chặt con ốc và đo lại tiếp điểm điện trong lúc Tomasz kiểm tra biên độ nổi an toàn.",
+            "originalEn": "Liam dabbed blue thread-locking compound onto the screw and tightened it securely against the aluminum collar. Next, he tested every solar panel connector with a digital multimeter to rule out hidden resistance. Beside him, Tomasz checked the final ballast clearance, confirming the copper bar sat locked above the bilge line.",
+            "simpleEn": "Liam sealed and tightened the loose screw, checked all solar wire connections, and Tomasz confirmed the copper weight bar stayed firmly locked.",
+            "meaningChunks": [
+              {
+                "chunkEn": "dabbed blue thread-locking compound",
+                "roleOrMeaningVi": "chấm một giọt keo khóa ren màu xanh chống tuột ốc"
+              },
+              {
+                "chunkEn": "rule out hidden resistance",
+                "roleOrMeaningVi": "loại trừ khả năng tăng điện trở ngầm làm hao hụt công suất"
+              },
+              {
+                "chunkEn": "sat locked above the bilge line",
+                "roleOrMeaningVi": "nằm cố định chắc chắn cao hơn vạch đáy tụ nước"
+              }
+            ],
+            "viMeaning": "Liam chấm keo khóa ren màu xanh lên con ốc rồi siết chặt vào vòng đệm nhôm. Tiếp theo, cậu đo từng giắc nối tấm pin mặt trời bằng đồng hồ vạn năng để loại trừ nguy cơ điện trở ngầm. Bên cạnh cậu, Tomasz kiểm tra khoảng hở cuối cùng của vật dằn, xác nhận thanh đồng đã khóa chặt phía trên mực đáy thuyền.",
+            "vocabNotes": [
+              {
+                "termEn": "rule out",
+                "meaningInContextVi": "kiểm tra để loại trừ một khả năng gây lỗi",
+                "simpleEn": "eliminate a possible cause or problem after checking",
+                "collocationEn": "rule out hidden resistance",
+                "commonMistakeVi": "Cụm động từ này mang nghĩa loại bỏ giả thuyết, không phải kẻ thước thẳng."
+              },
+              {
+                "termEn": "clearance",
+                "meaningInContextVi": "khoảng không gian hở an toàn giữa hai bộ phận",
+                "simpleEn": "the safe empty space left between two nearby parts",
+                "collocationEn": "ballast clearance",
+                "commonMistakeVi": "Trong lắp ráp máy móc, 'clearance' là khe hở kỹ thuật chứ không phải hàng giảm giá."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch6-p3",
+            "contextEn": "At three in the morning, Nadia finishes the final dry test and the team grabs three hours of sleep.",
+            "contextVi": "Lúc ba giờ sáng, Nadia hoàn tất bài chạy thử khô cuối cùng và cả nhóm tranh thủ ngủ ba tiếng.",
+            "originalEn": "At three in the morning, Nadia ran one final dry bench test of the steering code while the rudder clicked briskly left and right. Seeing clean sensor curves on her screen, she saved the flight log and powered down the deck. Exhausted yet confident, the four teammates locked Room 404 to grab three hours of sleep.",
+            "simpleEn": "At three in the morning, Nadia ran a final steering check on the bench, saved the data, and locked Room 404 with her teammates for a short sleep.",
+            "meaningChunks": [
+              {
+                "chunkEn": "ran one final dry bench test",
+                "roleOrMeaningVi": "chạy bài kiểm tra khô lần cuối ngay trên bàn kỹ thuật"
+              },
+              {
+                "chunkEn": "clicked briskly left and right",
+                "roleOrMeaningVi": "xoay lách tách dứt khoát sang hai bên trái phải"
+              },
+              {
+                "chunkEn": "powered down the deck",
+                "roleOrMeaningVi": "ngắt nguồn điện toàn bộ hệ thống trên boong"
+              }
+            ],
+            "viMeaning": "Vào lúc ba giờ sáng, Nadia chạy bài kiểm tra khô lần cuối cho mã điều khiển lái trong khi bánh lái gõ nhịp dứt khoát sang trái rồi sang phải. Thấy đường biểu đồ cảm biến sạch đẹp trên màn hình, cô lưu lại nhật ký hành trình và tắt nguồn boong thuyền. Tuy kiệt sức nhưng đầy tự tin, bốn sinh viên khóa cửa phòng 404 để tranh thủ chợp mắt ba tiếng.",
+            "vocabNotes": [
+              {
+                "termEn": "briskly",
+                "meaningInContextVi": "một cách nhanh nhẹn, dứt khoát và gọn gàng",
+                "simpleEn": "in a quick, energetic, and clean way",
+                "collocationEn": "click briskly",
+                "commonMistakeVi": "Chú ý trạng từ này thể hiện nhịp phản hồi nhạy và dứt khoát, không mang nghĩa thô bạo."
+              },
+              {
+                "termEn": "power down",
+                "meaningInContextVi": "tắt nguồn thiết bị điện theo trình tự",
+                "simpleEn": "switch off an electrical machine or system completely",
+                "collocationEn": "power down the deck",
+                "commonMistakeVi": "Trái nghĩa với 'power up' (bật nguồn khởi động)."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-15-ch6-q1",
+            "type": "cause_effect",
+            "promptEn": "Why did Maya insist on opening the rear access plate back in Room 404?",
+            "promptVi": "Vì sao Maya nhất quyết đòi tháo tấm nắp kỹ thuật phía sau khi quay lại phòng 404?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "She wanted to investigate the faint stern rattle because lake waves at trials would be much stronger."
+              },
+              {
+                "id": "b",
+                "textEn": "She needed to remove Tomasz's copper ballast bar before going to sleep."
+              },
+              {
+                "id": "c",
+                "textEn": "She forgot where Liam had placed the digital multimeter after dinner."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Maya refused to ignore the slight rattle she heard at the basin because stronger lake waves could worsen a loose part during trials.",
+            "explanationVi": "Maya không muốn bỏ qua tiếng rung khẽ nghe được ở hồ thử vì sóng hồ hôm thi sẽ mạnh hơn nhiều, dễ làm hỏng bộ phận lỏng."
+          }
+        ],
+        "retellingPromptEn": "Retell what Maya discovered inside the rudder housing Friday night and how the four teammates prepared the boat before getting sleep."
+      },
+      {
+        "id": "ser-15-ch7",
+        "chapterNumber": 7,
+        "title": "Clear Wake at the Trials",
+        "level": "developing",
+        "wordCount": 171,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "The team found and locked a loose rudder screw, checked every solar wire, and finished a clean bench test at three in the morning.",
+        "previousRecapVi": "Cả nhóm phát hiện và siết chặt con ốc bánh lái bị lỏng, đo lại toàn bộ dây điện mặt trời và hoàn tất bài thử lúc ba giờ sáng.",
+        "paragraphs": [
+          {
+            "id": "ser-15-ch7-p1",
+            "contextEn": "On Saturday morning, the four students pass inspection and line up at the lakeside dock.",
+            "contextVi": "Sáng thứ bảy, bốn sinh viên vượt qua khâu kiểm định và xếp hàng tại bến xuất phát bên hồ.",
+            "originalEn": "Under bright Saturday skies, Maya, Liam, Nadia, and Tomasz carried their black solar boat to the lakeside starting dock. Seven rival university teams already stood beside their vessels, adjusting antennas and wiping morning dew from solar cells. Once the judges weighed the hull and checked safety switches, the Room 404 craft cleared inspection without delay.",
+            "simpleEn": "On Saturday morning, the four teammates passed safety and weight inspection at the lake and lined up alongside seven other university teams.",
+            "meaningChunks": [
+              {
+                "chunkEn": "wiping morning dew from solar cells",
+                "roleOrMeaningVi": "lau sạch sương sớm đọng trên các tế bào quang điện"
+              },
+              {
+                "chunkEn": "checked safety switches",
+                "roleOrMeaningVi": "kiểm tra các công tắc ngắt an toàn theo quy định"
+              },
+              {
+                "chunkEn": "cleared inspection without delay",
+                "roleOrMeaningVi": "vượt qua khâu kiểm định kỹ thuật suôn sẻ không gặp trở ngại"
+              }
+            ],
+            "viMeaning": "Dưới bầu trời thứ bảy quang đãng, Maya, Liam, Nadia và Tomasz khiêng chiếc thuyền năng lượng mặt trời màu đen tới bến xuất phát bên hồ. Bảy đội trường đại học đối thủ đã đứng sẵn bên thuyền của họ, chỉnh ăng-ten và lau sương sớm khỏi các tấm pin. Khi ban giám khảo cân thân thuyền và kiểm tra công tắc an toàn xong, con thuyền từ phòng 404 vượt qua vòng kiểm định ngay lập tức.",
+            "vocabNotes": [
+              {
+                "termEn": "vessel",
+                "meaningInContextVi": "tàu thuyền hoặc phương tiện nổi trên mặt nước",
+                "simpleEn": "a formal word for a boat or ship",
+                "collocationEn": "rival vessels",
+                "commonMistakeVi": "Trong bối cảnh hàng hải, 'vessel' là tàu thuyền, khác với nghĩa mạch máu trong sinh học."
+              },
+              {
+                "termEn": "clear inspection",
+                "meaningInContextVi": "đạt tiêu chuẩn và được thông qua bước kiểm tra",
+                "simpleEn": "pass an official check without any problems",
+                "collocationEn": "clear inspection without delay",
+                "commonMistakeVi": "Động từ 'clear' ở đây mang nghĩa được duyệt thông qua, không phải dọn dẹp."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch7-p2",
+            "contextEn": "At the starting horn, the autonomous solar boat tracks a clean, level path past every buoy.",
+            "contextVi": "Khi còi xuất phát vang lên, chiếc thuyền tự hành lướt thẳng cân bằng qua từng phao tiêu.",
+            "originalEn": "When the starting horn sounded, Tomasz released the stern while Nadia tapped the launch command on her tablet. The solar boat glided forward smoothly, carving a straight white wake past the first turn marker without dipping its starboard edge. Even across choppy boat wakes near the far buoy, the balanced hull held steady and true.",
+            "simpleEn": "When the race started, the solar boat accelerated cleanly, stayed completely level past the turn markers, and handled rough water without tilting.",
+            "meaningChunks": [
+              {
+                "chunkEn": "carving a straight white wake",
+                "roleOrMeaningVi": "rẽ nước tạo thành vệt bọt trắng thẳng tắp phía sau"
+              },
+              {
+                "chunkEn": "without dipping its starboard edge",
+                "roleOrMeaningVi": "không còn bị chúi mép mạn phải xuống mặt nước nữa"
+              },
+              {
+                "chunkEn": "held steady and true",
+                "roleOrMeaningVi": "giữ vững thăng bằng và bám đúng lộ trình dự kiến"
+              }
+            ],
+            "viMeaning": "Khi tiếng còi xuất phát vang lên, Tomasz thả phần đuôi thuyền trong lúc Nadia chạm lệnh phóng trên máy tính bảng. Chiếc thuyền năng lượng mặt trời lướt đi êm ái, rẽ một vệt sóng trắng thẳng tắp qua phao rẽ đầu tiên mà không hề chúi mép mạn phải. Ngay cả khi đi ngang qua những đợt sóng vỗ lộn xộn gần phao xa, thân thuyền cân bằng vẫn giữ vững hướng đi chuẩn xác.",
+            "vocabNotes": [
+              {
+                "termEn": "wake",
+                "meaningInContextVi": "vệt sóng nước hình chữ V để lại phía sau con thuyền đang chạy",
+                "simpleEn": "the trail of waves left behind on the water by a moving boat",
+                "collocationEn": "carve a straight white wake",
+                "commonMistakeVi": "Danh từ 'wake' chỉ vệt sóng sau tàu, hoàn toàn khác động từ 'wake up' (thức dậy)."
+              },
+              {
+                "termEn": "choppy",
+                "meaningInContextVi": "mặt nước có nhiều sóng ngắn lộn xộn, gập ghềnh",
+                "simpleEn": "rough water covered with many small uneven waves",
+                "collocationEn": "choppy water",
+                "commonMistakeVi": "Chỉ dùng 'choppy' để tả mặt nước xao động hoặc diễn đạt đứt quãng, không tả mặt đường nhựa."
+              }
+            ]
+          },
+          {
+            "id": "ser-15-ch7-p3",
+            "contextEn": "The four teammates lift their boat onto the grass after finishing well within the qualifying mark.",
+            "contextVi": "Bốn sinh viên nhấc thuyền lên bãi cỏ sau khi về đích sớm hơn mốc thời gian đạt chuẩn.",
+            "originalEn": "Ninety seconds ahead of the qualifying cut-off, the craft crossed the finish line and coasted gently back to the dock. Maya and Liam hauled the dry, balanced hull onto the grass while judges stamped their team logbook with top stability marks. Exhausted from forty-eight sleepless hours, the four teammates grinned and promised to frame the copper ballast bar in Room 404.",
+            "simpleEn": "The boat finished ninety seconds ahead of the cut-off time with top stability scores, and the four exhausted teammates laughed and celebrated together.",
+            "meaningChunks": [
+              {
+                "chunkEn": "Ninety seconds ahead of the qualifying cut-off",
+                "roleOrMeaningVi": "sớm hơn chín mươi giây so với mốc thời gian tối đa để qua vòng"
+              },
+              {
+                "chunkEn": "coasted gently back to the dock",
+                "roleOrMeaningVi": "trôi theo quán tính nhẹ nhàng quay trở lại cầu cảng"
+              },
+              {
+                "chunkEn": "stamped their team logbook with top stability marks",
+                "roleOrMeaningVi": "đóng dấu xác nhận điểm ổn định tối đa vào sổ nhật ký của đội"
+              }
+            ],
+            "viMeaning": "Sớm hơn mốc thời gian đạt chuẩn chín mươi giây, chiếc thuyền vượt qua vạch đích rồi trôi nhẹ về lại cầu cảng. Maya và Liam nhấc phần thân thuyền khô ráo, cân bằng lên bãi cỏ trong khi ban giám khảo đóng dấu ghi điểm ổn định cao nhất vào sổ nhật ký của nhóm. Kiệt sức sau bốn mươi tám giờ thiếu ngủ, bốn thành viên cười tươi và hẹn nhau sẽ đóng khung thanh dằn đồng kia để treo tại phòng 404.",
+            "vocabNotes": [
+              {
+                "termEn": "coast",
+                "meaningInContextVi": "trôi hoặc lướt tiếp bằng quán tính mà không cần lực đẩy động cơ",
+                "simpleEn": "keep moving smoothly without using motor power",
+                "collocationEn": "coast gently back",
+                "commonMistakeVi": "Động từ 'coast' ở đây là di chuyển theo đà quán tính, không phải danh từ bờ biển."
+              },
+              {
+                "termEn": "cut-off",
+                "meaningInContextVi": "mốc giới hạn thời gian cuối cùng để được tính hợp lệ",
+                "simpleEn": "a fixed time limit after which entries or runs do not count",
+                "collocationEn": "qualifying cut-off",
+                "commonMistakeVi": "Trong thi đấu có tính giờ, 'cut-off' là mốc thời gian loại trực tiếp."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-15-ch7-q1",
+            "type": "paraphrase_match",
+            "promptEn": "What proved that the team's forty-eight-hour repair succeeded at the Saturday trials?",
+            "promptVi": "Điều gì chứng minh nỗ lực sửa chữa suốt bốn mươi tám giờ của nhóm đã thành công tại buổi chạy thử thứ bảy?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The boat stayed level even in choppy water, finished ahead of the cut-off, and earned top stability marks."
+              },
+              {
+                "id": "b",
+                "textEn": "The judges allowed the team to skip the weight check because they looked exhausted."
+              },
+              {
+                "id": "c",
+                "textEn": "Nadia removed the copper trim bar right before Tomasz released the stern at the dock."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "The boat tracked straight through choppy wakes without tilting, beat the qualifying time by ninety seconds, and received top stability scores.",
+            "explanationVi": "Chiếc thuyền lướt thẳng qua sóng lớn mà không bị nghiêng, về đích sớm chín mươi giây và đạt điểm ổn định cao nhất."
+          }
+        ],
+        "retellingPromptEn": "Retell how the Room 404 teammates performed during Saturday's trials and how their forty-eight hours of teamwork paid off."
+      }
+    ]
+  }
+]

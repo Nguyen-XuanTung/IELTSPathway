@@ -1,0 +1,2465 @@
+[
+  {
+    "id": "world-111",
+    "kind": "discover_world",
+    "domain": "astronomy",
+    "title": "Why do Earth's oceans rise and fall twice a day in tides?",
+    "questionHookEn": "If the Moon pulls ocean water toward itself, why does the opposite side of Earth also experience a high tide at the exact same moment?",
+    "questionHookVi": "Nếu Mặt Trăng hút nước biển về phía nó, vì sao phía đối diện của Trái Đất cũng có triều cường vào đúng thời điểm đó?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-111",
+    "sections": [
+      {
+        "id": "w111-s1",
+        "originalEn": "Ocean tides happen because the Moon's gravitational pull gets weaker with distance across Earth's diameter. Water on the side facing the Moon feels a stronger pull than Earth's solid center, so it bulges outward toward the Moon.",
+        "simpleEn": "The Moon pulls harder on things that are closer to it. Ocean water on the near side is closer than the middle of Earth, so it gets pulled into a bulge.",
+        "meaningChunks": [
+          {
+            "chunkEn": "gets weaker with distance across Earth's diameter",
+            "roleOrMeaningVi": "giảm dần theo khoảng cách dọc theo đường kính Trái Đất"
+          },
+          {
+            "chunkEn": "bulges outward toward the Moon",
+            "roleOrMeaningVi": "phình ra phía ngoài hướng về phía Mặt Trăng"
+          }
+        ],
+        "viMeaning": "Thủy triều đại dương xảy ra vì lực hấp dẫn của Mặt Trăng yếu dần theo khoảng cách xuyên qua đường kính Trái Đất. Nước ở phía hướng về Mặt Trăng chịu lực hút mạnh hơn phần tâm rắn của Trái Đất, nên phình ra ngoài hướng về phía Mặt Trăng.",
+        "vocabNotes": [
+          {
+            "termEn": "gravitational pull",
+            "meaningInContextVi": "lực hút hấp dẫn",
+            "simpleEn": "the invisible force that pulls objects with mass together",
+            "collocationEn": "exert a strong gravitational pull"
+          },
+          {
+            "termEn": "bulge outward",
+            "meaningInContextVi": "phình ra bên ngoài",
+            "simpleEn": "to swell or curve out from a surface",
+            "collocationEn": "cause the ocean to bulge outward"
+          }
+        ]
+      },
+      {
+        "id": "w111-s2",
+        "originalEn": "At the same time, Earth's center is closer to the Moon than the ocean on the far side, so the solid planet is pulled slightly away from that distant water. As Earth spins once every twenty-four hours beneath these two opposite bulges, most coastlines pass through two high tides and two low tides each day.",
+        "simpleEn": "The Moon also pulls the solid Earth slightly away from the water on the far side, creating a second bulge there. Because Earth rotates through both bulges daily, coasts usually see two high tides each day.",
+        "meaningChunks": [
+          {
+            "chunkEn": "pulled slightly away from that distant water",
+            "roleOrMeaningVi": "bị kéo nhích nhẹ ra xa khỏi khối nước ở phía xa"
+          },
+          {
+            "chunkEn": "beneath these two opposite bulges",
+            "roleOrMeaningVi": "bên dưới hai khối nước phình đối diện nhau này"
+          }
+        ],
+        "viMeaning": "Đồng thời, tâm Trái Đất nằm gần Mặt Trăng hơn đại dương ở phía bên kia, nên phần hành tinh rắn bị kéo lệch nhẹ ra xa khỏi khối nước xa đó. Khi Trái Đất tự quay một vòng mỗi hai mươi bốn giờ bên dưới hai khối phình đối diện này, hầu hết các bờ biển đi qua hai lần triều cường và hai lần triều kiệt mỗi ngày.",
+        "vocabNotes": [
+          {
+            "termEn": "coastline",
+            "meaningInContextVi": "đường bờ biển",
+            "simpleEn": "the area where land meets the sea",
+            "collocationEn": "along the coastline"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Newtonian tidal theory confirms that differential gravity across Earth's radius creates two opposite tidal bulges, producing roughly two high tides every 24 hours and 50 minutes as Earth rotates.",
+    "sources": [
+      {
+        "title": "Tides and water levels: gravity and inertia",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích khoa học phổ thông về cơ chế chênh lệch lực hấp dẫn tạo hai khối thủy triều đối diện."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w111-q1",
+        "type": "cause_effect",
+        "promptEn": "What causes the second tidal bulge on the side of Earth facing away from the Moon?",
+        "promptVi": "Nguyên nhân nào tạo ra khối thủy triều thứ hai ở phía Trái Đất quay lưng lại với Mặt Trăng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The Moon pulls Earth's center more strongly than the distant water on the far side."
+          },
+          {
+            "id": "b",
+            "textEn": "Ocean currents push cold polar water toward the equator at midnight."
+          },
+          {
+            "id": "c",
+            "textEn": "Sunlight heats the far-side ocean and makes the water expand."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because gravity weakens with distance, Earth's center is pulled harder than the far-side ocean, leaving that water bulging behind.",
+        "explanationVi": "Do lực hấp dẫn giảm theo khoảng cách, tâm Trái Đất bị hút mạnh hơn nước biển ở phía xa, khiến khối nước đó phình lại phía sau."
+      },
+      {
+        "id": "w111-q2",
+        "type": "cause_effect",
+        "promptEn": "Why do most coastal cities experience two high tides in roughly one day?",
+        "promptVi": "Vì sao phần lớn thành phố ven biển có hai lần triều cường trong khoảng một ngày?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Earth rotates once a day under two opposite ocean bulges."
+          },
+          {
+            "id": "b",
+            "textEn": "The Moon orbits Earth twice every twenty-four hours."
+          },
+          {
+            "id": "c",
+            "textEn": "Sea winds reverse direction every six hours."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "As Earth spins daily, each coast passes through both the near-side bulge and the far-side bulge.",
+        "explanationVi": "Khi Trái Đất tự quay hằng ngày, mỗi vùng bờ biển lần lượt đi qua cả khối phình phía gần lẫn khối phình phía xa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How might coastal cities and marine ecosystems adapt if Earth spun twice as fast or had no Moon at all?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Coastal cities face growing flood risks from rising seas and extreme tides. Should governments invest more in sea walls or relocate vulnerable communities inland?",
+      "speakingPart3Questions": [
+        "How do natural ocean cycles affect people who live near the coast?",
+        "Do you think tidal energy could become a major power source in the future?"
+      ],
+      "playbookIdeaKeywords": [
+        "gravitational differential",
+        "coastal infrastructure",
+        "renewable tidal power",
+        "flood mitigation"
+      ],
+      "playbookSentencePatterns": [
+        "Because X varies with distance, it produces Y on both sides of the system.",
+        "While coastal barriers offer immediate protection, long-term planning requires..."
+      ]
+    }
+  },
+  {
+    "id": "world-112",
+    "kind": "discover_world",
+    "domain": "astronomy",
+    "title": "How can a spacecraft stay parked at a Lagrange point?",
+    "questionHookEn": "In empty space with nothing to anchor onto, how do telescopes like James Webb hover steadily in step with Earth?",
+    "questionHookVi": "Giữa không gian trống rỗng không có điểm neo, làm sao các kính thiên văn như James Webb giữ nguyên vị trí đồng bộ với Trái Đất?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-112",
+    "sections": [
+      {
+        "id": "w112-s1",
+        "originalEn": "Normally, an object orbiting closer to the Sun moves faster than Earth, while one orbiting farther out moves slower. However, mathematician Joseph-Louis Lagrange found five special spots in a two-body system where gravity from both the Sun and Earth combines with orbital motion to match Earth's exact yearly pace.",
+        "simpleEn": "Planets farther from the Sun usually take longer to orbit. At five special Lagrange points, the combined gravity of the Sun and Earth speeds up or slows down a spacecraft so it keeps pace with Earth.",
+        "meaningChunks": [
+          {
+            "chunkEn": "combines with orbital motion to match Earth's exact yearly pace",
+            "roleOrMeaningVi": "kết hợp với chuyển động quỹ đạo để khớp đúng nhịp quay hằng năm của Trái Đất"
+          },
+          {
+            "chunkEn": "in a two-body system",
+            "roleOrMeaningVi": "trong một hệ gồm hai thiên thể tương tác"
+          }
+        ],
+        "viMeaning": "Thông thường, một vật quay gần Mặt Trời hơn sẽ đi nhanh hơn Trái Đất, còn vật quay xa hơn sẽ đi chậm hơn. Tuy nhiên, nhà toán học Joseph-Louis Lagrange đã tìm ra năm vị trí đặc biệt trong hệ hai thiên thể, nơi lực hấp dẫn của cả Mặt Trời và Trái Đất kết hợp với chuyển động quỹ đạo để khớp đúng tốc độ quay hằng năm của Trái Đất.",
+        "vocabNotes": [
+          {
+            "termEn": "orbital motion",
+            "meaningInContextVi": "chuyển động theo quỹ đạo",
+            "simpleEn": "the curved path an object follows around a star or planet",
+            "collocationEn": "maintain stable orbital motion"
+          },
+          {
+            "termEn": "keep pace with",
+            "meaningInContextVi": "theo kịp nhịp độ của",
+            "simpleEn": "to move at the same speed as something else",
+            "collocationEn": "keep pace with Earth's orbit"
+          }
+        ]
+      },
+      {
+        "id": "w112-s2",
+        "originalEn": "At the Sun-Earth L2 point, located about 1.5 million kilometers beyond Earth on the night side, Earth's extra inward pull adds to the Sun's gravity and prevents the telescope from lagging behind. Because L1, L2, and L3 are slightly unstable like a ball balanced on a saddle, spacecraft gently loop around them using tiny thruster burns.",
+        "simpleEn": "At the L2 point behind Earth, Earth's extra gravity helps pull the telescope along at Earth's speed. Because L2 is only semi-stable, spacecraft circle around it and make small fuel adjustments.",
+        "meaningChunks": [
+          {
+            "chunkEn": "prevents the telescope from lagging behind",
+            "roleOrMeaningVi": "giúp kính thiên văn không bị tụt lại phía sau"
+          },
+          {
+            "chunkEn": "like a ball balanced on a saddle",
+            "roleOrMeaningVi": "như một quả bóng giữ thăng bằng trên yên ngựa"
+          }
+        ],
+        "viMeaning": "Tại điểm L2 của hệ Mặt Trời - Trái Đất, nằm cách Trái Đất khoảng 1,5 triệu km về phía ban đêm, lực hút hướng vào bổ sung của Trái Đất cộng hưởng với lực hấp dẫn của Mặt Trời giúp kính thiên văn không bị tụt lại phía sau. Vì các điểm L1, L2 và L3 hơi kém ổn định như quả bóng đặt trên yên ngựa, tàu vũ trụ thường bay lượn nhẹ quanh điểm đó nhờ những lần đốt động cơ nhỏ.",
+        "vocabNotes": [
+          {
+            "termEn": "thruster burn",
+            "meaningInContextVi": "lần kích hoạt động cơ đẩy nhỏ",
+            "simpleEn": "a brief firing of small spacecraft engines to adjust path",
+            "collocationEn": "perform a corrective thruster burn"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "In the restricted three-body problem, five equilibrium points exist in the co-rotating frame; L1, L2, and L3 are saddle-unstable, while L4 and L5 are linearly stable for the Sun-Earth mass ratio.",
+    "sources": [
+      {
+        "title": "What is a Lagrange point?",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích khoa học phổ thông về năm điểm cân bằng hấp dẫn trong hệ Mặt Trời - Trái Đất."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w112-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does a telescope at L2 keep up with Earth even though it is farther from the Sun?",
+        "promptVi": "Vì sao kính thiên văn tại điểm L2 vẫn theo kịp Trái Đất dù nằm xa Mặt Trời hơn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Earth's gravity pulls in the same direction as the Sun's, increasing the inward force."
+          },
+          {
+            "id": "b",
+            "textEn": "Solar wind pushes the telescope forward faster than Earth."
+          },
+          {
+            "id": "c",
+            "textEn": "Earth's magnetic field locks the telescope rigidly in place."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "At L2, Earth sits between the Sun and the spacecraft, so both pull inward together and speed up its orbit to match Earth's year.",
+        "explanationVi": "Tại L2, Trái Đất nằm giữa Mặt Trời và tàu vũ trụ nên cả hai cùng hút vào trong, giúp tàu quay nhanh vừa khớp một năm của Trái Đất."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is placing a space telescope at L2 more practical than putting it in low Earth orbit or on the Moon?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Space agencies spend billions placing telescopes at distant orbital points rather than solving immediate earthly issues. To what extent do you think deep-space exploration justifies this cost?",
+      "speakingPart3Questions": [
+        "What benefits do space telescopes bring to everyday life on Earth?",
+        "Should international space missions be funded jointly by multiple countries?"
+      ],
+      "playbookIdeaKeywords": [
+        "orbital equilibrium",
+        "long-term scientific return",
+        "international collaboration",
+        "resource allocation"
+      ],
+      "playbookSentencePatterns": [
+        "By taking advantage of gravitational balance, engineers can minimize fuel consumption.",
+        "Although deep-space projects require substantial upfront funding, they often yield..."
+      ]
+    }
+  },
+  {
+    "id": "world-113",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "How do open-grid decks and dampers stop suspension bridges from twisting in wind?",
+    "questionHookEn": "Why did strong winds tear apart the Tacoma Narrows Bridge in 1940, and how do modern suspension bridges stay steady in storms?",
+    "questionHookVi": "Vì sao gió mạnh đã xé toạc cầu Tacoma Narrows năm 1940, và những cây cầu treo hiện đại giữ thăng bằng thế nào trong bão?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-113",
+    "sections": [
+      {
+        "id": "w113-s1",
+        "originalEn": "Early suspension bridges sometimes used solid, flat box-like girders under the road that blocked wind like a wall. When steady wind hit those solid sides, air swirled into alternating vortices above and below the deck, feeding energy into a violent twisting motion called aeroelastic flutter.",
+        "simpleEn": "Solid bridge sides blocked the wind and forced air to swirl around the road deck. Those swirling air pockets pushed the deck up and down in a growing twist until the structure broke.",
+        "meaningChunks": [
+          {
+            "chunkEn": "swirled into alternating vortices",
+            "roleOrMeaningVi": "cuộn xoáy thành các dòng khí lệch pha luân phiên"
+          },
+          {
+            "chunkEn": "feeding energy into a violent twisting motion",
+            "roleOrMeaningVi": "tiếp thêm năng lượng cho chuyển động xoắn vặn dữ dội"
+          }
+        ],
+        "viMeaning": "Các cầu treo thời kỳ đầu đôi khi dùng dầm hộp kín phẳng bên dưới mặt đường, chắn gió như một bức tường. Khi gió đều thổi vào thành kín đó, không khí cuộn thành các xoáy khí luân phiên phía trên và dưới mặt cầu, truyền năng lượng tạo nên chuyển động xoắn dữ dội gọi là rung lắc khí đàn hồi.",
+        "vocabNotes": [
+          {
+            "termEn": "aeroelastic flutter",
+            "meaningInContextVi": "hiện tượng rung xoắn khí đàn hồi tự khuếch đại",
+            "simpleEn": "self-feeding twisting vibration caused by wind flowing over a flexible structure",
+            "collocationEn": "prevent dangerous aeroelastic flutter"
+          },
+          {
+            "termEn": "girder",
+            "meaningInContextVi": "thanh dầm chịu lực chính",
+            "simpleEn": "a large steel or concrete beam supporting a bridge or building",
+            "collocationEn": "reinforce the main steel girder"
+          }
+        ]
+      },
+      {
+        "id": "w113-s2",
+        "originalEn": "Modern long-span suspension bridges avoid this trap by shaping the deck like a sleek airplane wing or adding open air slots and deep open trusses. Letting wind pass cleanly through the deck equalizes air pressure above and below, while stiff torsional bracing keeps the road from twisting.",
+        "simpleEn": "Today's engineers leave open gaps in the road deck or shape it smoothly so wind slips past easily. This keeps air pressure balanced and stops twisting before it can build up.",
+        "meaningChunks": [
+          {
+            "chunkEn": "equalizes air pressure above and below",
+            "roleOrMeaningVi": "cân bằng áp suất không khí ở cả mặt trên và mặt dưới"
+          },
+          {
+            "chunkEn": "stiff torsional bracing",
+            "roleOrMeaningVi": "hệ giằng chống xoắn có độ cứng cao"
+          }
+        ],
+        "viMeaning": "Cầu treo nhịp dài hiện đại tránh bẫy này bằng cách tạo hình mặt cầu thon gọn như cánh máy bay hoặc bổ sung các khe thoáng khí và hệ giàn hở sâu. Việc cho phép gió thổi xuyên qua mượt mà giúp cân bằng áp suất không khí bên trên và bên dưới, trong khi hệ giằng chống xoắn cứng cáp giữ cho mặt đường không bị vặn xoắn.",
+        "vocabNotes": [
+          {
+            "termEn": "torsional",
+            "meaningInContextVi": "liên quan đến lực xoắn vặn",
+            "simpleEn": "relating to twisting around an axis",
+            "collocationEn": "increase torsional stiffness"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "The 1940 Tacoma Narrows collapse resulted from wind-induced torsional aeroelastic flutter across a shallow solid plate-girder deck; modern spans use wind-tunnel-tested streamlined box girders, ventilation slots, and stiffening trusses.",
+    "sources": [
+      {
+        "title": "Tacoma Narrows Bridge and bridge aerodynamics",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý khí động học cầu treo và bài học từ sự cố Tacoma Narrows."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w113-q1",
+        "type": "cause_effect",
+        "promptEn": "How do open ventilation slots and streamlined decks protect modern suspension bridges?",
+        "promptVi": "Các khe thông gió hở và mặt cầu khí động học bảo vệ cầu treo hiện đại như thế nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They let wind flow smoothly past, balancing air pressure and stopping twisting flutter."
+          },
+          {
+            "id": "b",
+            "textEn": "They make the steel cables heavier so wind cannot reach them."
+          },
+          {
+            "id": "c",
+            "textEn": "They trap wind under the road to lift the bridge upward."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Air slots and wing-like shapes keep wind from building unequal pressure and swirling vortices around the deck.",
+        "explanationVi": "Khe thoáng khí và hình dáng thon gọn giúp gió không tạo áp suất chênh lệch hay dòng xoáy quanh mặt cầu."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What can engineers learn from studying dramatic structural failures from the past?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Major infrastructure projects increasingly rely on computer modeling and wind-tunnel testing before construction. Why is thorough safety testing essential even when it delays public projects?",
+      "speakingPart3Questions": [
+        "How has engineering design changed to handle extreme weather?",
+        "Should historic bridges be modernized or replaced when traffic increases?"
+      ],
+      "playbookIdeaKeywords": [
+        "aerodynamic stability",
+        "preventive engineering",
+        "structural resilience",
+        "wind-tunnel testing"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than resisting natural forces head-on, modern designs allow wind to...",
+        "Past engineering failures demonstrated that ignoring dynamic forces can lead to..."
+      ]
+    }
+  },
+  {
+    "id": "world-114",
+    "kind": "discover_world",
+    "domain": "physics",
+    "title": "How does total internal reflection trap light inside thin fiber-optic cables?",
+    "questionHookEn": "Light normally travels in straight lines, so how can internet lasers race through curved glass fibers under the ocean without leaking out?",
+    "questionHookVi": "Ánh sáng thường truyền theo đường thẳng, vậy tia laser internet làm thế nào đi dọc theo các sợi thủy tinh uốn cong dưới đáy biển mà không lọt ra ngoài?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-114",
+    "sections": [
+      {
+        "id": "w114-s1",
+        "originalEn": "An optical fiber has a hair-thin pure glass core wrapped tightly inside a second glass layer called the cladding. Light travels slightly slower inside the core because the core has a higher refractive index than the surrounding cladding.",
+        "simpleEn": "A fiber-optic cable has a clear inner glass core covered by an outer glass layer. Light moves a bit slower in the inner core than in the outer layer.",
+        "meaningChunks": [
+          {
+            "chunkEn": "wrapped tightly inside a second glass layer",
+            "roleOrMeaningVi": "được bọc khít bên trong một lớp thủy tinh thứ hai"
+          },
+          {
+            "chunkEn": "has a higher refractive index",
+            "roleOrMeaningVi": "có chiết suất cao hơn"
+          }
+        ],
+        "viMeaning": "Một sợi cáp quang có lõi thủy tinh tinh khiết mảnh như sợi tóc, được bọc chặt bên trong lớp thủy tinh thứ hai gọi là lớp vỏ phản xạ. Ánh sáng truyền chậm hơn một chút trong lõi vì lõi có chiết suất cao hơn lớp vỏ bao quanh.",
+        "vocabNotes": [
+          {
+            "termEn": "refractive index",
+            "meaningInContextVi": "chiết suất quang học của môi trường",
+            "simpleEn": "a number showing how much a material slows down and bends light",
+            "collocationEn": "possess a higher refractive index"
+          },
+          {
+            "termEn": "cladding",
+            "meaningInContextVi": "lớp vỏ bọc quang học bên ngoài lõi",
+            "simpleEn": "an outer covering layer around a core material",
+            "collocationEn": "inner core and outer cladding"
+          }
+        ]
+      },
+      {
+        "id": "w114-s2",
+        "originalEn": "When a laser pulse hits the boundary between core and cladding at a shallow enough angle, it cannot escape into the lower-index outer layer. Instead, 100 percent of the beam bounces back into the core through total internal reflection, zigzagging around gentle bends for kilometers.",
+        "simpleEn": "When light hits the edge of the core at a shallow angle, it acts like a stone skipping on water. It bounces completely back inside the core, carrying data around smooth curves.",
+        "meaningChunks": [
+          {
+            "chunkEn": "at a shallow enough angle",
+            "roleOrMeaningVi": "ở một góc tới đủ nông (góc nghiêng lớn)"
+          },
+          {
+            "chunkEn": "zigzagging around gentle bends",
+            "roleOrMeaningVi": "phản xạ dích dắc đi qua các đoạn uốn cong nhẹ"
+          }
+        ],
+        "viMeaning": "Khi xung laser chạm vào ranh giới giữa lõi và lớp vỏ ở một góc đủ nông, nó không thể thoát ra lớp ngoài có chiết suất thấp hơn. Thay vào đó, 100% chùm tia phản xạ ngược vào trong lõi nhờ hiện tượng phản xạ toàn phần, đi theo đường dích dắc qua các đoạn uốn cong nhẹ suốt hàng ki-lô-mét.",
+        "vocabNotes": [
+          {
+            "termEn": "total internal reflection",
+            "meaningInContextVi": "hiện tượng phản xạ toàn phần bên trong",
+            "simpleEn": "complete bouncing of light back inside a denser medium with no escape",
+            "collocationEn": "rely on total internal reflection"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "By Snell's law, when light travels from a medium of higher refractive index to a lower one at an angle of incidence exceeding the critical angle, total internal reflection occurs with virtually zero boundary loss.",
+    "sources": [
+      {
+        "title": "Fibre optics and total internal reflection",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý chiết suất và phản xạ toàn phần trong truyền dẫn cáp quang."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w114-q1",
+        "type": "cause_effect",
+        "promptEn": "What condition is required for total internal reflection inside a fiber-optic cable?",
+        "promptVi": "Điều kiện nào cần có để xảy ra phản xạ toàn phần bên trong cáp quang?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The core must have a higher refractive index than the cladding, and light must strike the boundary at a shallow angle."
+          },
+          {
+            "id": "b",
+            "textEn": "The cable must be coated in thick copper wire to magnetize the light."
+          },
+          {
+            "id": "c",
+            "textEn": "The laser beam must hit the glass wall straight on at ninety degrees."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Light stays trapped only when moving from higher-index glass toward lower-index glass past the critical angle.",
+        "explanationVi": "Ánh sáng chỉ bị giữ lại khi truyền từ lớp thủy tinh chiết suất cao sang lớp chiết suất thấp ở góc vượt quá góc giới hạn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How did replacing copper phone wires with glass optical fibers transform global communication?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "High-speed internet access relies heavily on undersea fiber-optic cables linking continents. Should reliable internet connectivity now be treated as a basic public utility like water or electricity?",
+      "speakingPart3Questions": [
+        "Why is fast data transmission so important for modern economies?",
+        "What challenges arise when building communication networks in rural or island areas?"
+      ],
+      "playbookIdeaKeywords": [
+        "high-capacity data transmission",
+        "digital infrastructure",
+        "signal attenuation",
+        "global connectivity"
+      ],
+      "playbookSentencePatterns": [
+        "Unlike traditional metal wires, optical fibers transmit information at near light speed with minimal loss.",
+        "Expanding high-speed infrastructure is vital because modern services depend on..."
+      ]
+    }
+  },
+  {
+    "id": "world-115",
+    "kind": "discover_world",
+    "domain": "physics",
+    "title": "Why are atomic clocks accurate to within a second over billions of years?",
+    "questionHookEn": "Everyday wristwatches drift by minutes each year, so how do atomic clocks keep GPS satellites accurate to billionths of a second?",
+    "questionHookVi": "Đồng hồ đeo tay thường bị lệch vài phút mỗi năm, vậy đồng hồ nguyên tử làm cách nào giúp vệ tinh GPS chính xác đến từng phần tỷ giây?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-115",
+    "sections": [
+      {
+        "id": "w115-s1",
+        "originalEn": "Mechanical and quartz watches rely on gears or vibrating crystals, which subtly change speed as temperature shifts or parts wear down. By contrast, an atomic clock measures time using natural quantum jumps inside identical atoms, such as cesium-133 or strontium.",
+        "simpleEn": "Regular clocks lose accuracy because heat and aging change how crystals vibrate. Atomic clocks instead count exact energy jumps inside atoms, which never wear out.",
+        "meaningChunks": [
+          {
+            "chunkEn": "subtly change speed as temperature shifts",
+            "roleOrMeaningVi": "thay đổi tốc độ một cách tinh vi khi nhiệt độ biến động"
+          },
+          {
+            "chunkEn": "natural quantum jumps inside identical atoms",
+            "roleOrMeaningVi": "các bước nhảy lượng tử tự nhiên bên trong những nguyên tử giống hệt nhau"
+          }
+        ],
+        "viMeaning": "Đồng hồ cơ và đồng hồ thạch anh dựa vào bánh răng hoặc tinh thể rung, vốn thay đổi tốc độ nhẹ khi nhiệt độ biến đổi hoặc linh kiện bị mòn. Ngược lại, đồng hồ nguyên tử đo thời gian bằng các bước nhảy lượng tử tự nhiên bên trong những nguyên tử giống hệt nhau như xesi-133 hoặc stronti.",
+        "vocabNotes": [
+          {
+            "termEn": "quantum jump",
+            "meaningInContextVi": "bước chuyển mức năng lượng lượng tử",
+            "simpleEn": "a tiny, exact leap of an electron between two energy levels",
+            "collocationEn": "trigger a precise quantum jump"
+          },
+          {
+            "termEn": "wear down",
+            "meaningInContextVi": "bị mài mòn theo thời gian",
+            "simpleEn": "to gradually lose quality or accuracy through use",
+            "collocationEn": "physical components wear down"
+          }
+        ]
+      },
+      {
+        "id": "w115-s2",
+        "originalEn": "Electrons inside an atom only absorb microwaves or laser light at one exact resonant frequency, like a tuning fork that answers a single pitch. A feedback loop locks an oscillator to that exact atomic rhythm, defining one second as precisely 9,192,631,770 microwave cycles in cesium-133.",
+        "simpleEn": "Atoms only respond to one exact wave frequency, just like a tuning fork responds to one musical note. The clock tunes its electronics to match that exact atomic beat.",
+        "meaningChunks": [
+          {
+            "chunkEn": "at one exact resonant frequency",
+            "roleOrMeaningVi": "tại duy nhất một tần số cộng hưởng chính xác"
+          },
+          {
+            "chunkEn": "locks an oscillator to that exact atomic rhythm",
+            "roleOrMeaningVi": "khóa bộ dao động khớp đúng nhịp điệu nguyên tử đó"
+          }
+        ],
+        "viMeaning": "Các electron bên trong nguyên tử chỉ hấp thụ sóng vi ba hoặc ánh sáng laser tại đúng một tần số cộng hưởng xác định, giống như âm thoa chỉ đáp lại một cao độ duy nhất. Một vòng hồi tiếp sẽ khóa bộ dao động theo đúng nhịp nguyên tử đó, định nghĩa một giây chuẩn xác bằng 9.192.631.770 chu kỳ sóng vi ba ở nguyên tử xesi-133.",
+        "vocabNotes": [
+          {
+            "termEn": "resonant frequency",
+            "meaningInContextVi": "tần số cộng hưởng đặc trưng",
+            "simpleEn": "the specific vibration rate at which an object or atom absorbs energy best",
+            "collocationEn": "match the resonant frequency"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "The SI second is officially defined by the hyperfine transition frequency of cesium-133 at 9,192,631,770 Hz; optical lattice clocks using strontium or ytterbium reach uncertainties below 10^-18.",
+    "sources": [
+      {
+        "title": "Atomic clock principles and the SI second",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích định nghĩa giây chuẩn quốc tế dựa trên chuyển mức nguyên tử xesi-133."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w115-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do atomic clocks stay far more consistent than quartz watches?",
+        "promptVi": "Vì sao đồng hồ nguyên tử ổn định hơn nhiều so với đồng hồ thạch anh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Atomic energy transitions have universal, unchanging frequencies that do not age or wear out."
+          },
+          {
+            "id": "b",
+            "textEn": "Atomic clocks run on nuclear fuel that speeds up mechanical gears."
+          },
+          {
+            "id": "c",
+            "textEn": "Cesium atoms vibrate faster whenever room temperature rises."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Every atom of cesium-133 has the exact same quantum transition frequency everywhere and never wears down.",
+        "explanationVi": "Mọi nguyên tử xesi-133 đều có tần số chuyển mức lượng tử giống hệt nhau và không bao giờ bị mài mòn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What everyday technologies would stop working properly if global timekeeping drifted by even one millisecond a day?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern navigation, banking, and power grids all depend on ultra-precise satellite timing. How can societies reduce the risks of relying so heavily on one technological backbone?",
+      "speakingPart3Questions": [
+        "Why does precision timing matter in financial markets and transportation?",
+        "Has modern technology made people overly concerned about measuring every minute?"
+      ],
+      "playbookIdeaKeywords": [
+        "satellite synchronization",
+        "system redundancy",
+        "quantum measurement",
+        "critical infrastructure"
+      ],
+      "playbookSentencePatterns": [
+        "Because physical parts inevitably degrade, scientists turned to unchanging atomic properties.",
+        "While precise synchronization boosts efficiency, building backup systems remains crucial."
+      ]
+    }
+  },
+  {
+    "id": "world-116",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "How can a heat pump warm a house using freezing winter air?",
+    "questionHookEn": "Winter air outside feels bitingly cold, so how can a heat pump pull usable warmth out of -5 degrees Celsius air to heat your living room?",
+    "questionHookVi": "Không khí mùa đông ngoài trời lạnh buốt, vậy máy bơm nhiệt lấy hơi ấm từ không khí âm 5 độ C để sưởi ấm phòng khách bằng cách nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-116",
+    "sections": [
+      {
+        "id": "w116-s1",
+        "originalEn": "Even air at -5 degrees Celsius still contains substantial thermal energy compared with absolute zero at -273.15 degrees Celsius. A heat pump does not create heat by burning fuel; instead, it uses a circulating refrigerant to move existing heat from outdoors to indoors, working like a refrigerator running in reverse.",
+        "simpleEn": "Cold winter air still holds heat energy because it is far above absolute zero. A heat pump gathers that outdoor heat and carries it inside instead of burning gas.",
+        "meaningChunks": [
+          {
+            "chunkEn": "still contains substantial thermal energy",
+            "roleOrMeaningVi": "vẫn chứa một lượng nhiệt năng đáng kể"
+          },
+          {
+            "chunkEn": "working like a refrigerator running in reverse",
+            "roleOrMeaningVi": "hoạt động giống như một chiếc tủ lạnh chạy theo chiều ngược lại"
+          }
+        ],
+        "viMeaning": "Ngay cả không khí ở mức âm 5 độ C vẫn chứa lượng nhiệt năng đáng kể khi so với độ không tuyệt đối ở âm 273,15 độ C. Máy bơm nhiệt không tạo ra nhiệt bằng cách đốt nhiên liệu; thay vào đó, nó dùng môi chất lạnh tuần hoàn để chuyển lượng nhiệt sẵn có từ ngoài trời vào trong nhà, hoạt động giống như một chiếc tủ lạnh chạy ngược chiều.",
+        "vocabNotes": [
+          {
+            "termEn": "thermal energy",
+            "meaningInContextVi": "nhiệt năng tồn tại trong vật chất",
+            "simpleEn": "heat energy stored in the motion of atoms and molecules",
+            "collocationEn": "transfer thermal energy efficiently"
+          },
+          {
+            "termEn": "refrigerant",
+            "meaningInContextVi": "môi chất lạnh tuần hoàn",
+            "simpleEn": "a special fluid that easily boils and condenses to carry heat",
+            "collocationEn": "compress the liquid refrigerant"
+          }
+        ]
+      },
+      {
+        "id": "w116-s2",
+        "originalEn": "Outside, liquid refrigerant expands until its temperature drops far below the freezing air, allowing it to boil and absorb outdoor heat. A compressor then squeezes that gas to high pressure, concentrating the captured heat to high temperatures before releasing it inside your home.",
+        "simpleEn": "The special fluid is made colder than the winter air outside so heat flows into it naturally. Then a compressor squeezes the gas until it gets hot enough to warm the house.",
+        "meaningChunks": [
+          {
+            "chunkEn": "drops far below the freezing air",
+            "roleOrMeaningVi": "hạ xuống thấp hơn hẳn nhiệt độ không khí đóng băng"
+          },
+          {
+            "chunkEn": "concentrating the captured heat",
+            "roleOrMeaningVi": "nén tụ phần nhiệt lượng vừa thu được lên mức cao"
+          }
+        ],
+        "viMeaning": "Ở dàn nóng ngoài trời, môi chất lỏng giãn nở cho đến khi nhiệt độ của nó hạ thấp hơn nhiều so với không khí băng giá, giúp nó sôi lên và hấp thụ nhiệt ngoài trời. Sau đó, máy nén ép dòng khí đó lên áp suất cao, cô đặc lượng nhiệt thu được lên nhiệt độ cao trước khi tỏa vào bên trong ngôi nhà.",
+        "vocabNotes": [
+          {
+            "termEn": "compressor",
+            "meaningInContextVi": "máy nén khí trong hệ thống nhiệt",
+            "simpleEn": "a mechanical pump that squeezes gas into a smaller space to raise pressure and temperature",
+            "collocationEn": "drive the electric compressor"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Cold-climate air-source heat pumps use low-boiling-point refrigerants (often boiling below -40 degrees Celsius) and compression work to achieve coefficients of performance above 2.0 even below freezing.",
+    "sources": [
+      {
+        "title": "Heat pump thermodynamics and refrigeration cycles",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích chu trình bay hơi, nén và ngưng tụ truyền nhiệt từ môi trường lạnh sang ấm."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w116-q1",
+        "type": "cause_effect",
+        "promptEn": "How can heat flow from freezing outdoor air into a heat pump's outdoor coil?",
+        "promptVi": "Nhiệt làm sao truyền được từ không khí ngoài trời đóng băng vào dàn ống ngoài trời của máy bơm nhiệt?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The refrigerant inside the coil is kept even colder than the outdoor air, so heat flows naturally into it."
+          },
+          {
+            "id": "b",
+            "textEn": "Electric heaters outside warm the air before the fan blows it indoors."
+          },
+          {
+            "id": "c",
+            "textEn": "The compressor sucks outdoor oxygen directly into the living room."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Heat always flows from warmer to colder objects, so making the refrigerant colder than winter air lets it absorb outdoor warmth.",
+        "explanationVi": "Nhiệt luôn truyền từ vật ấm hơn sang vật lạnh hơn, nên khi làm môi chất lạnh hơn cả không khí mùa đông, nó sẽ hút được nhiệt từ bên ngoài."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why are heat pumps considered three to four times more energy-efficient than standard electric resistance heaters?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many countries offer subsidies to replace fossil-fuel home boilers with electric heat pumps. Do the environmental benefits of such subsidies outweigh their cost to taxpayers?",
+      "speakingPart3Questions": [
+        "How can homeowners reduce heating and cooling energy waste?",
+        "Should governments require new buildings to use clean heating technologies?"
+      ],
+      "playbookIdeaKeywords": [
+        "heat transfer efficiency",
+        "building decarbonization",
+        "upfront installation cost",
+        "clean electrification"
+      ],
+      "playbookSentencePatterns": [
+        "Instead of generating energy from scratch, heat pumps relocate existing thermal energy.",
+        "Although installation costs can be high initially, long-term energy savings offset the expense."
+      ]
+    }
+  },
+  {
+    "id": "world-117",
+    "kind": "discover_world",
+    "domain": "physics",
+    "title": "Why can a single musical note shatter a crystal wine glass through acoustic resonance?",
+    "questionHookEn": "Sound waves seem gentle in everyday conversation, so how can one pure singing note make solid glass flex until it explodes?",
+    "questionHookVi": "Sóng âm trong giao tiếp hằng ngày nghe rất nhẹ nhàng, vậy làm sao một nốt hát thuần khiết lại khiến ly thủy tinh uốn cong rồi vỡ tan?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-117",
+    "sections": [
+      {
+        "id": "w117-s1",
+        "originalEn": "Every rigid object has natural frequencies at which it prefers to vibrate when tapped, much like a playground swing has one natural back-and-forth rhythm. If you flick a crystal wine glass gently, it rings clearly at its fundamental resonant pitch.",
+        "simpleEn": "Every solid object has a built-in vibration speed, just like a swing has one natural rhythm. When you tap a wine glass, the clear ring you hear is its natural frequency.",
+        "meaningChunks": [
+          {
+            "chunkEn": "natural frequencies at which it prefers to vibrate",
+            "roleOrMeaningVi": "những tần số tự nhiên mà vật dễ dao động nhất"
+          },
+          {
+            "chunkEn": "rings clearly at its fundamental resonant pitch",
+            "roleOrMeaningVi": "ngân vang rõ ràng ở cao độ cộng hưởng cơ bản của nó"
+          }
+        ],
+        "viMeaning": "Mọi vật rắn đều có những tần số tự nhiên mà nó dễ dao động nhất khi bị gõ nhẹ, giống như chiếc xích đu chỉ có một nhịp đung đưa tự nhiên. Nếu bạn búng nhẹ vào một chiếc ly pha lê, âm thanh ngân trong trẻo phát ra chính là cao độ cộng hưởng cơ bản của nó.",
+        "vocabNotes": [
+          {
+            "termEn": "natural frequency",
+            "meaningInContextVi": "tần số dao động riêng của vật",
+            "simpleEn": "the rate at which an object naturally vibrates after being disturbed",
+            "collocationEn": "vibrate at its natural frequency"
+          },
+          {
+            "termEn": "rigid",
+            "meaningInContextVi": "cứng cáp, ít biến dạng dẻo",
+            "simpleEn": "stiff and not easily bent",
+            "collocationEn": "every rigid structure"
+          }
+        ]
+      },
+      {
+        "id": "w117-s2",
+        "originalEn": "When sound waves strike the glass at that exact matching pitch, each pressure pulse pushes the rim in sync with its existing motion, steadily amplifying the vibration through acoustic resonance. Because crystal glass is brittle and absorbs very little internal friction, microscopic cracks widen rapidly until the rim shatters.",
+        "simpleEn": "Matching the glass's exact note pushes the rim in time with each swing, making the shake bigger and bigger. Because crystal cannot bend far without cracking, it suddenly breaks.",
+        "meaningChunks": [
+          {
+            "chunkEn": "pushes the rim in sync with its existing motion",
+            "roleOrMeaningVi": "đẩy thành ly đồng bộ theo đúng nhịp dao động sẵn có"
+          },
+          {
+            "chunkEn": "steadily amplifying the vibration",
+            "roleOrMeaningVi": "liên tục khuếch đại biên độ rung động"
+          }
+        ],
+        "viMeaning": "Khi sóng âm chạm vào chiếc ly ở đúng cao độ khớp nhau đó, mỗi xung áp suất đẩy thành ly đồng bộ với chuyển động đang có, liên tục khuếch đại dao động thông qua cộng hưởng âm học. Vì thủy tinh pha lê giòn và tiêu tán rất ít ma sát nội tại, các vết nứt vi mô mở rộng nhanh chóng cho đến khi thành ly vỡ vụn.",
+        "vocabNotes": [
+          {
+            "termEn": "brittle",
+            "meaningInContextVi": "giòn, dễ nứt vỡ khi chịu uốn",
+            "simpleEn": "hard but likely to snap or shatter instead of bending",
+            "collocationEn": "a brittle crystal material"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Acoustic resonance transfers energy efficiently when driving frequency matches the glass's fundamental mode; low internal damping in lead crystal allows strain amplitude to exceed tensile fracture limits.",
+    "sources": [
+      {
+        "title": "Acoustic resonance and forced vibration",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích hiện tượng cộng hưởng âm học và sự tích tụ biên độ dao động ở vật rắn."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w117-q1",
+        "type": "cause_effect",
+        "promptEn": "Why must a singer hold the glass's exact pitch rather than just singing loudly at any note?",
+        "promptVi": "Vì sao ca sĩ phải giữ đúng cao độ của chiếc ly thay vì chỉ hát thật to ở bất kỳ nốt nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Only the matching resonant frequency pushes the glass in sync with each swing to build up energy."
+          },
+          {
+            "id": "b",
+            "textEn": "Higher notes turn air into hot steam that melts the crystal."
+          },
+          {
+            "id": "c",
+            "textEn": "Wrong notes push the glass outward while right notes push it downward."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "If the pitch is off, sound waves sometimes push against the glass's motion instead of boosting it.",
+        "explanationVi": "Nếu lệch cao độ, sóng âm lúc đẩy thuận lúc đẩy ngược chiều dao động của ly nên không tích lũy được năng lượng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where else in music, medicine, or engineering do people use resonance usefully instead of destructively?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Noise pollution in dense cities affects sleep, focus, and cardiovascular health. What practical engineering or urban planning steps can reduce unwanted city noise?",
+      "speakingPart3Questions": [
+        "How does sound design shape how comfortable a public space feels?",
+        "Can quiet environments improve learning and workplace productivity?"
+      ],
+      "playbookIdeaKeywords": [
+        "acoustic damping",
+        "resonant vibration",
+        "sound insulation",
+        "urban noise mitigation"
+      ],
+      "playbookSentencePatterns": [
+        "When an external rhythm matches a system's natural frequency, small inputs accumulate into large effects.",
+        "Incorporating sound-absorbing materials into public buildings can dramatically lower stress levels."
+      ]
+    }
+  },
+  {
+    "id": "world-118",
+    "kind": "discover_world",
+    "domain": "astronomy",
+    "title": "Why do all planets orbit the Sun in nearly the same flat plane?",
+    "questionHookEn": "Space extends in every direction, so why did our Solar System's eight planets end up circling the Sun like marbles on one flat record?",
+    "questionHookVi": "Không gian trải rộng theo mọi hướng, vậy vì sao tám hành tinh trong Hệ Mặt Trời lại quay quanh Mặt Trời trên gần như cùng một mặt phẳng như những viên bi trên đĩa nhạc?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-118",
+    "sections": [
+      {
+        "id": "w118-s1",
+        "originalEn": "Around 4.6 billion years ago, our Solar System began as a giant, lumpy cloud of gas and dust drifting slowly in space. As gravity pulled that cloud inward, it had to spin faster to conserve angular momentum, just like a figure skater pulling her arms tight.",
+        "simpleEn": "Our Solar System started as a huge, slowly spinning cloud of gas and dust. As gravity shrank the cloud, it spun faster and faster, like an ice skater pulling in their arms.",
+        "meaningChunks": [
+          {
+            "chunkEn": "had to spin faster to conserve angular momentum",
+            "roleOrMeaningVi": "buộc phải quay nhanh hơn để bảo toàn mô-men động lượng"
+          },
+          {
+            "chunkEn": "a giant, lumpy cloud of gas and dust",
+            "roleOrMeaningVi": "một đám mây khí và bụi khổng lồ phân bố không đều"
+          }
+        ],
+        "viMeaning": "Cách đây khoảng 4,6 tỷ năm, Hệ Mặt Trời của chúng ta khởi đầu là một đám mây khí và bụi khổng lồ không đồng đều trôi chậm trong không gian. Khi lực hấp dẫn kéo đám mây co vào trong, nó buộc phải quay nhanh hơn để bảo toàn mô-men động lượng, giống như vận động viên trượt băng thu hai tay sát vào người.",
+        "vocabNotes": [
+          {
+            "termEn": "angular momentum",
+            "meaningInContextVi": "mô-men động lượng quay",
+            "simpleEn": "the rotational motion kept by a spinning object or cloud",
+            "collocationEn": "conserve total angular momentum"
+          },
+          {
+            "termEn": "pull inward",
+            "meaningInContextVi": "kéo co cụm vào phía tâm",
+            "simpleEn": "to draw material toward the center",
+            "collocationEn": "gravity pulls gas inward"
+          }
+        ]
+      },
+      {
+        "id": "w118-s2",
+        "originalEn": "Particles moving up and down above or below the spin axis repeatedly collided near the middle and canceled out their vertical motion. Meanwhile, particles moving sideways along the spin equator kept circling together, flattening the cloud into a thin protoplanetary disk where all planets formed.",
+        "simpleEn": "Gas and dust bouncing up and down crashed into each other near the middle until only sideways spinning motion remained. That flattened cloud formed a thin disk where every planet grew.",
+        "meaningChunks": [
+          {
+            "chunkEn": "canceled out their vertical motion",
+            "roleOrMeaningVi": "triệt tiêu chuyển động lên xuống theo phương thẳng đứng"
+          },
+          {
+            "chunkEn": "flattening the cloud into a thin protoplanetary disk",
+            "roleOrMeaningVi": "làm dẹt đám mây thành một đĩa tiền hành tinh mỏng"
+          }
+        ],
+        "viMeaning": "Các hạt chuyển động lên xuống phía trên hoặc dưới trục quay liên tục va chạm gần vùng giữa và triệt tiêu chuyển động thẳng đứng của nhau. Trong khi đó, các hạt chuyển động theo phương ngang dọc xích đạo quay vẫn tiếp tục xoay tròn cùng nhau, làm dẹt đám mây thành một đĩa tiền hành tinh mỏng nơi mọi hành tinh hình thành.",
+        "vocabNotes": [
+          {
+            "termEn": "protoplanetary disk",
+            "meaningInContextVi": "đĩa khí bụi tiền hành tinh",
+            "simpleEn": "a rotating pancake-like ring of gas and dust around a young star",
+            "collocationEn": "form inside a protoplanetary disk"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "By conservation of angular momentum and inelastic particle collisions, collapsing astrophysical clouds naturally settle into thin rotating accretion disks perpendicular to the net angular momentum vector.",
+    "sources": [
+      {
+        "title": "Why do planets orbit in the same plane?",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích quá trình co cụm bảo toàn mô-men động lượng tạo nên đĩa tiền hành tinh phẳng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w118-q1",
+        "type": "cause_effect",
+        "promptEn": "What eliminated the up-and-down motion of dust particles in the early solar cloud?",
+        "promptVi": "Điều gì đã làm mất chuyển động lên xuống của các hạt bụi trong đám mây Mặt Trời sơ khai?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Repeated collisions near the middle plane canceled vertical motion while preserving sideways rotation."
+          },
+          {
+            "id": "b",
+            "textEn": "The Sun's gravity pulled only along a flat horizontal line."
+          },
+          {
+            "id": "c",
+            "textEn": "Passing comets swept away every particle above and below Earth's orbit."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Particles colliding from above and below lost their vertical speeds, leaving a flat spinning disk.",
+        "explanationVi": "Các hạt va chạm từ trên xuống và dưới lên làm triệt tiêu vận tốc dọc, chỉ để lại đĩa vật chất quay phẳng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What does seeing similar flat dust disks around distant young stars tell us about how common planetary systems are?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Telescopes now let scientists observe distant stars and infant planetary disks directly. Should schools dedicate more time to astronomy to inspire interest in science?",
+      "speakingPart3Questions": [
+        "Why are people often fascinated by how our Solar System began?",
+        "How can visual models help students grasp huge cosmic timescales?"
+      ],
+      "playbookIdeaKeywords": [
+        "planetary formation",
+        "scientific curiosity",
+        "angular momentum",
+        "observational astronomy"
+      ],
+      "playbookSentencePatterns": [
+        "Through repeated collisions over millions of years, random motion gradually settled into an orderly disk.",
+        "Teaching cosmic origins encourages students to connect everyday physics with the wider universe."
+      ]
+    }
+  },
+  {
+    "id": "world-119",
+    "kind": "discover_world",
+    "domain": "astronomy",
+    "title": "Why does the Sun's outer corona burn hotter than its visible surface?",
+    "questionHookEn": "Moving away from a campfire feels cooler, so why is the Sun's outer atmosphere hundreds of times hotter than the solar surface right below it?",
+    "questionHookVi": "Bước ra xa đống lửa trại thường thấy mát hơn, vậy vì sao lớp khí quyển ngoài cùng của Mặt Trời lại nóng hơn gấp hàng trăm lần bề mặt ngay bên dưới nó?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-119",
+    "sections": [
+      {
+        "id": "w119-s1",
+        "originalEn": "The Sun's bright visible surface, called the photosphere, sits at roughly 5,500 degrees Celsius. Yet the tenuous outer halo surrounding it, known as the corona, reaches temperatures above one million degrees Celsius even though it sits farther from the nuclear core.",
+        "simpleEn": "The bright surface of the Sun is about 5,500 degrees Celsius, while the thin outer layer above it jumps past one million degrees. That seems backward because moving away from heat usually cools things down.",
+        "meaningChunks": [
+          {
+            "chunkEn": "the tenuous outer halo surrounding it",
+            "roleOrMeaningVi": "vầng hào quang loãng bao quanh bên ngoài"
+          },
+          {
+            "chunkEn": "farther from the nuclear core",
+            "roleOrMeaningVi": "nằm xa hơn khỏi lõi phản ứng nhiệt hạch"
+          }
+        ],
+        "viMeaning": "Bề mặt sáng chói nhìn thấy được của Mặt Trời, gọi là quang cầu, có nhiệt độ khoảng 5.500 độ C. Thế nhưng lớp hào quang loãng bao quanh bên ngoài, gọi là nhật hoa, lại đạt nhiệt độ trên một triệu độ C dù nằm xa lõi nhiệt hạch hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "tenuous",
+            "meaningInContextVi": "rất mỏng và loãng",
+            "simpleEn": "extremely thin with very low density",
+            "collocationEn": "a tenuous outer atmosphere"
+          },
+          {
+            "termEn": "corona",
+            "meaningInContextVi": "vành nhật hoa ngoài cùng của Mặt Trời",
+            "simpleEn": "the outermost, hottest plasma layer of the Sun visible during total eclipses",
+            "collocationEn": "heat the solar corona"
+          }
+        ]
+      },
+      {
+        "id": "w119-s2",
+        "originalEn": "Solar missions show that this extra heat does not flow upward by simple warmth; instead, it rides twisted magnetic field lines rising out of churning plasma below. When tangled magnetic loops snap and reconnect or shake like plucked guitar strings, they dump huge bursts of energy directly into the sparse corona.",
+        "simpleEn": "Magnetic loops rise from the boiling Sun like invisible rubber bands. When those tangled bands snap or vibrate, they release magnetic energy that superheats the thin outer gas.",
+        "meaningChunks": [
+          {
+            "chunkEn": "rides twisted magnetic field lines",
+            "roleOrMeaningVi": "truyền dọc theo các đường sức từ bị xoắn vặn"
+          },
+          {
+            "chunkEn": "dump huge bursts of energy directly into the sparse corona",
+            "roleOrMeaningVi": "trút những luồng năng lượng khổng lồ thẳng vào lớp nhật hoa thưa thớt"
+          }
+        ],
+        "viMeaning": "Các tàu thăm dò Mặt Trời cho thấy phần nhiệt bổ sung này không truyền lên theo cách tỏa ấm thông thường; thay vào đó, nó đi theo các đường sức từ xoắn vặn trồi lên từ khối plasma sôi sục bên dưới. Khi các vòng từ trường rối rắm đứt gãy rồi nối lại hoặc rung lên như dây đàn guitar được gảy, chúng trút những luồng năng lượng khổng lồ thẳng vào lớp nhật hoa thưa thớt.",
+        "vocabNotes": [
+          {
+            "termEn": "magnetic reconnection",
+            "meaningInContextVi": "hiện tượng tái kết nối từ trường",
+            "simpleEn": "a sudden snapping and rearranging of magnetic field lines that releases energy",
+            "collocationEn": "energy released by magnetic reconnection"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Photospheric temperatures average around 5,800 K while the solar corona exceeds 1 to 2 million K; Parker Solar Probe and Solar Orbiter measurements support nanoflare magnetic reconnection and Alfven wave damping as primary heating mechanisms.",
+    "sources": [
+      {
+        "title": "Why is the Sun's corona so hot?",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích cơ chế gia nhiệt nhật hoa bằng sóng từ trường và tái kết nối từ."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w119-q1",
+        "type": "cause_effect",
+        "promptEn": "What carries energy past the cooler surface to heat the Sun's corona to over one million degrees?",
+        "promptVi": "Yếu tố nào mang năng lượng vượt qua bề mặt mát hơn để nung nóng nhật hoa Mặt Trời lên hơn một triệu độ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Twisted magnetic fields that snap, reconnect, and vibrate through the thin outer plasma."
+          },
+          {
+            "id": "b",
+            "textEn": "Meteorites crashing nonstop into the outer halo of the Sun."
+          },
+          {
+            "id": "c",
+            "textEn": "Moonlight reflecting off solar clouds back onto the surface."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Magnetic waves and snapping magnetic loops carry energy from beneath the surface and release it into the thin corona.",
+        "explanationVi": "Sóng từ trường và các vòng từ đứt nối mang năng lượng từ bên dưới bề mặt rồi giải phóng vào lớp nhật hoa loãng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is understanding solar storms and the corona important for protecting satellites and power grids on Earth?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Space weather events such as solar flares can disrupt GPS, aviation radio, and electrical grids. How prepared should governments be for low-probability, high-impact natural hazards?",
+      "speakingPart3Questions": [
+        "Why do scientists send robotic probes dangerously close to the Sun?",
+        "How does modern society depend on satellite networks in daily life?"
+      ],
+      "playbookIdeaKeywords": [
+        "space weather resilience",
+        "magnetic energy release",
+        "robotic exploration",
+        "grid protection"
+      ],
+      "playbookSentencePatterns": [
+        "Counterintuitively, temperature rises sharply outward because energy travels through magnetic waves rather than direct contact.",
+        "Investing in early warning satellites helps protect vital infrastructure from severe solar storms."
+      ]
+    }
+  },
+  {
+    "id": "world-120",
+    "kind": "discover_world",
+    "domain": "astronomy",
+    "title": "How do astronomers measure distances to galaxies using Type Ia supernovae?",
+    "questionHookEn": "You cannot stretch a tape measure across millions of light-years, so how can astronomers tell how far away a distant galaxy really is?",
+    "questionHookVi": "Không thể căng thước dây qua hàng triệu năm ánh sáng, vậy các nhà thiên văn làm cách nào biết chính xác một thiên hà xa xôi cách chúng ta bao xa?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-120",
+    "sections": [
+      {
+        "id": "w120-s1",
+        "originalEn": "Judging distance in the night sky is tricky because a dim nearby star can look just like a bright star far away. To break that tie, astronomers search for standard candles: cosmic explosions whose true intrinsic brightness is known reliably in advance.",
+        "simpleEn": "In space, a faint close star looks the same as a brilliant faraway star. Scientists solve this by looking for special cosmic events that always shine with nearly the same true brightness.",
+        "meaningChunks": [
+          {
+            "chunkEn": "whose true intrinsic brightness is known reliably in advance",
+            "roleOrMeaningVi": "mà độ sáng thực tại nguồn đã được biết trước một cách đáng tin cậy"
+          },
+          {
+            "chunkEn": "to break that tie",
+            "roleOrMeaningVi": "để phân biệt rạch ròi sự nhập nhằng đó"
+          }
+        ],
+        "viMeaning": "Ước lượng khoảng cách trên bầu trời đêm rất khó vì một ngôi sao mờ ở gần có thể trông hệt như một ngôi sao sáng rực ở xa. Để phá vỡ sự nhầm lẫn đó, các nhà thiên văn tìm kiếm các ngọn nến chuẩn: những vụ nổ vũ trụ có độ sáng thực tế được biết trước một cách đáng tin cậy.",
+        "vocabNotes": [
+          {
+            "termEn": "standard candle",
+            "meaningInContextVi": "ngọn nến chuẩn dùng để đo khoảng cách vũ trụ",
+            "simpleEn": "an astronomical object with a known true brightness used to measure distance",
+            "collocationEn": "act as a cosmic standard candle"
+          },
+          {
+            "termEn": "intrinsic brightness",
+            "meaningInContextVi": "độ sáng thực tại bản thân thiên thể",
+            "simpleEn": "how much light a star truly emits regardless of distance",
+            "collocationEn": "calibrate intrinsic brightness"
+          }
+        ]
+      },
+      {
+        "id": "w120-s2",
+        "originalEn": "A Type Ia supernova happens when a compact white dwarf star steals gas from a companion until it crosses a precise mass threshold near 1.4 solar masses and explodes. Because every such star detonates at nearly the same mass, each blast peaks at a predictable luminosity, and the inverse-square law turns its apparent dimness into an exact distance.",
+        "simpleEn": "A Type Ia supernova explodes when a dense dead star reaches a specific weight limit, so almost every blast has the same peak power. Measuring how faint the blast looks from Earth reveals how far away its host galaxy sits.",
+        "meaningChunks": [
+          {
+            "chunkEn": "crosses a precise mass threshold",
+            "roleOrMeaningVi": "vượt qua một ngưỡng khối lượng xác định chặt chẽ"
+          },
+          {
+            "chunkEn": "turns its apparent dimness into an exact distance",
+            "roleOrMeaningVi": "quy đổi độ mờ biểu kiến của nó thành khoảng cách chính xác"
+          }
+        ],
+        "viMeaning": "Siêu tân tinh loại Ia xảy ra khi một sao lùn trắng đặc chắc hút khí từ ngôi sao đồng hành cho đến khi vượt ngưỡng khối lượng chính xác gần 1,4 khối lượng Mặt Trời rồi phát nổ. Vì mỗi ngôi sao như vậy đều kích nổ ở mức khối lượng gần như giống nhau, mỗi vụ nổ đạt độ chói đỉnh có thể dự đoán trước, và định luật nghịch đảo bình phương giúp chuyển độ mờ quan sát được thành khoảng cách chính xác.",
+        "vocabNotes": [
+          {
+            "termEn": "inverse-square law",
+            "meaningInContextVi": "định luật nghịch đảo bình phương khoảng cách",
+            "simpleEn": "the rule that light weakens by four times whenever distance doubles",
+            "collocationEn": "apply the inverse-square law"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Type Ia supernovae occur near the Chandrasekhar limit (~1.4 solar masses) and exhibit tight peak-luminosity calibration via light-curve width, enabling extragalactic distance measurements across billions of light-years.",
+    "sources": [
+      {
+        "title": "Type Ia supernovae and the cosmic distance ladder",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích cách dùng siêu tân tinh loại Ia làm ngọn nến chuẩn đo khoảng cách thiên hà."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w120-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do Type Ia supernovae serve as reliable distance markers across billions of light-years?",
+        "promptVi": "Vì sao siêu tân tinh loại Ia đóng vai trò là cột mốc đo khoảng cách đáng tin cậy qua hàng tỷ năm ánh sáng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They explode at a consistent mass limit, producing a predictable peak brightness that dims predictably with distance."
+          },
+          {
+            "id": "b",
+            "textEn": "They stay burning for millions of years without changing color."
+          },
+          {
+            "id": "c",
+            "textEn": "They only explode inside galaxies located within our own Milky Way."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Knowing the explosion's true peak brightness lets astronomers calculate distance from how dim it appears.",
+        "explanationVi": "Khi biết trước độ sáng cực đại thực tế của vụ nổ, các nhà thiên văn tính được khoảng cách từ mức độ mờ quan sát thấy."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How did measuring distant supernovae unexpectedly reveal that the expansion of the universe is accelerating?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Pure research in cosmology rarely produces immediate commercial products, yet it reshaped our view of dark energy and physics. Should governments protect basic research budgets from short-term economic pressure?",
+      "speakingPart3Questions": [
+        "How does curiosity-driven science eventually benefit practical technology?",
+        "Why do big scientific discoveries often rely on combining math with observation?"
+      ],
+      "playbookIdeaKeywords": [
+        "cosmic distance ladder",
+        "curiosity-driven research",
+        "long-term payoff",
+        "quantitative calibration"
+      ],
+      "playbookSentencePatterns": [
+        "Once a physical threshold remains constant across the universe, it becomes a reliable measuring tool.",
+        "History shows that abstract discoveries often lay the groundwork for future breakthroughs."
+      ]
+    }
+  },
+  {
+    "id": "world-121",
+    "kind": "discover_world",
+    "domain": "physics",
+    "title": "Why do superconductors expel magnetic fields and levitate magnets?",
+    "questionHookEn": "Ordinary copper wires let magnetic fields pass right through them, so why does a supercooled superconductor push a magnet straight into midair?",
+    "questionHookVi": "Dây đồng thông thường cho từ trường xuyên qua dễ dàng, vậy vì sao chất siêu dẫn làm lạnh sâu lại đẩy hẳn nam châm lơ lửng giữa không trung?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-121",
+    "sections": [
+      {
+        "id": "w121-s1",
+        "originalEn": "When certain materials are cooled below a critical temperature, their electrical resistance drops abruptly to exactly zero. Inside this superconducting state, electrons pair up and glide through the crystal lattice without colliding or losing energy as heat.",
+        "simpleEn": "Below a very cold temperature, some materials lose all electrical resistance. Electrons pair together and flow smoothly without bumping into atoms or wasting energy.",
+        "meaningChunks": [
+          {
+            "chunkEn": "drops abruptly to exactly zero",
+            "roleOrMeaningVi": "giảm đột ngột xuống đúng bằng không"
+          },
+          {
+            "chunkEn": "glide through the crystal lattice without colliding",
+            "roleOrMeaningVi": "lướt qua mạng tinh thể mà không hề va chạm"
+          }
+        ],
+        "viMeaning": "Khi một số vật liệu được làm lạnh xuống dưới nhiệt độ tới hạn, điện trở của chúng giảm đột ngột về đúng bằng không. Ở trạng thái siêu dẫn này, các electron ghép đôi và trượt xuyên qua mạng tinh thể mà không va chạm hay thất thoát năng lượng thành nhiệt.",
+        "vocabNotes": [
+          {
+            "termEn": "electrical resistance",
+            "meaningInContextVi": "điện trở cản trở dòng điện",
+            "simpleEn": "how strongly a material opposes electric current flow",
+            "collocationEn": "drop to zero electrical resistance"
+          },
+          {
+            "termEn": "crystal lattice",
+            "meaningInContextVi": "mạng tinh thể nguyên tử",
+            "simpleEn": "the regular repeating 3D grid of atoms inside a solid",
+            "collocationEn": "move through the crystal lattice"
+          }
+        ]
+      },
+      {
+        "id": "w121-s2",
+        "originalEn": "Even more remarkably, superconductors actively expel magnetic field lines from their interior through the Meissner effect. Surface screening currents automatically form to create an exact opposing magnetic field, pushing an outside magnet upward so it floats steadily above the superconductor.",
+        "simpleEn": "Superconductors also push magnetic fields completely out of their inside space. Loops of surface current act like a mirror magnet that lifts a real magnet into the air.",
+        "meaningChunks": [
+          {
+            "chunkEn": "actively expel magnetic field lines from their interior",
+            "roleOrMeaningVi": "chủ động đẩy toàn bộ đường sức từ ra khỏi phần lõi bên trong"
+          },
+          {
+            "chunkEn": "create an exact opposing magnetic field",
+            "roleOrMeaningVi": "tạo ra một từ trường đối kháng khớp chính xác"
+          }
+        ],
+        "viMeaning": "Đáng kinh ngạc hơn nữa, chất siêu dẫn chủ động đẩy toàn bộ đường sức từ ra khỏi phần lõi bên trong thông qua hiệu ứng Meissner. Các dòng điện chắn trên bề mặt tự động hình thành để tạo ra một từ trường đối kháng chuẩn xác, đẩy viên nam châm bên ngoài lên khiến nó lơ lửng ổn định phía trên chất siêu dẫn.",
+        "vocabNotes": [
+          {
+            "termEn": "expel",
+            "meaningInContextVi": "đẩy bật hoàn toàn ra ngoài",
+            "simpleEn": "to force something out from the inside",
+            "collocationEn": "expel internal magnetic flux"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Superconductivity exhibits both zero DC resistivity and the Meissner effect (complete flux expulsion in Type I superconductors, or quantized flux pinning in Type II superconductors that stabilizes levitation).",
+    "sources": [
+      {
+        "title": "Superconductivity and the Meissner effect",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích hiện tượng điện trở bằng không và hiệu ứng đẩy từ trường Meissner."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w121-q1",
+        "type": "cause_effect",
+        "promptEn": "What causes a magnet to float above a cooled superconductor?",
+        "promptVi": "Điều gì khiến viên nam châm lơ lửng phía trên chất siêu dẫn đã làm lạnh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Surface currents expel the magnetic field and generate an opposing magnetic force."
+          },
+          {
+            "id": "b",
+            "textEn": "Liquid nitrogen freezes the air underneath the magnet into solid ice."
+          },
+          {
+            "id": "c",
+            "textEn": "Zero resistance turns gravity off inside the laboratory."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Lossless surface currents create a mirrored opposing field that repels and supports the magnet.",
+        "explanationVi": "Các dòng điện bề mặt không tổn hao tạo ra từ trường đối xứng ngược chiều, đẩy và đỡ viên nam châm."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How would electrical power grids and high-speed trains change if engineers discovered a practical room-temperature superconductor?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Maglev trains and MRI scanners rely on costly superconducting magnets cooled with liquid helium or nitrogen. Should countries prioritize upgrading conventional rail or investing in futuristic maglev corridors?",
+      "speakingPart3Questions": [
+        "How could lossless power cables help reduce global electricity waste?",
+        "What challenges slow down bringing lab breakthroughs into everyday products?"
+      ],
+      "playbookIdeaKeywords": [
+        "magnetic levitation",
+        "zero-loss transmission",
+        "cooling infrastructure",
+        "cost-benefit trade-off"
+      ],
+      "playbookSentencePatterns": [
+        "While superconducting technology eliminates energy friction, extreme cooling requirements limit widespread deployment.",
+        "Breakthroughs in materials science often unlock cleaner transport and medical imaging."
+      ]
+    }
+  },
+  {
+    "id": "world-122",
+    "kind": "discover_world",
+    "domain": "physics",
+    "title": "How does the Doppler effect reveal invisible exoplanets and speeding galaxies?",
+    "questionHookEn": "Why does an ambulance siren sound higher as it rushes toward you, and how does that same wave trick expose hidden planets light-years away?",
+    "questionHookVi": "Vì sao còi xe cứu thương nghe cao hơn khi lao về phía bạn, và mẹo sóng tương tự đó lại giúp phát hiện những hành tinh ẩn giấu cách xa hàng năm ánh sáng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-122",
+    "sections": [
+      {
+        "id": "w122-s1",
+        "originalEn": "When a wave source moves toward a listener, it crowds each new wave crest closer to the previous one, shortening the wavelength and raising the perceived pitch. Once the source passes and races away, the crests stretch farther apart, dropping the pitch through the Doppler effect.",
+        "simpleEn": "A moving siren bunches sound waves together in front of it and stretches them out behind it. Bunching waves together makes a higher sound, while stretching them makes a lower sound.",
+        "meaningChunks": [
+          {
+            "chunkEn": "crowds each new wave crest closer to the previous one",
+            "roleOrMeaningVi": "nén từng đỉnh sóng mới sát gần hơn vào đỉnh sóng trước đó"
+          },
+          {
+            "chunkEn": "the crests stretch farther apart",
+            "roleOrMeaningVi": "các đỉnh sóng bị kéo giãn ra xa nhau hơn"
+          }
+        ],
+        "viMeaning": "Khi một nguồn phát sóng di chuyển về phía người nghe, nó nén từng đỉnh sóng mới sát lại gần đỉnh sóng trước đó, làm ngắn bước sóng và nâng cao độ cảm nhận được. Khi nguồn phát đi qua và lao ra xa, các đỉnh sóng giãn cách xa nhau hơn, làm hạ thấp cao độ theo hiệu ứng Doppler.",
+        "vocabNotes": [
+          {
+            "termEn": "wavelength",
+            "meaningInContextVi": "bước sóng giữa hai đỉnh liên tiếp",
+            "simpleEn": "the distance from one wave peak to the next",
+            "collocationEn": "measure a shift in wavelength"
+          },
+          {
+            "termEn": "perceived pitch",
+            "meaningInContextVi": "cao độ âm thanh cảm nhận được",
+            "simpleEn": "how high or low a sound seems to the ear",
+            "collocationEn": "alter the perceived pitch"
+          }
+        ]
+      },
+      {
+        "id": "w122-s2",
+        "originalEn": "Light obeys the very same wave rule: stars moving toward Earth appear slightly blueshifted, while receding stars look redshifted. By spotting a tiny, rhythmic back-and-forth Doppler wobble in a star's spectrum, astronomers deduce the gravitational tug of an unseen orbiting planet and even track galaxies flying apart across the universe.",
+        "simpleEn": "Light waves also squeeze blue when coming closer and stretch red when moving away. If a star wobbles slightly toward and away from Earth on a regular schedule, an invisible planet must be pulling it.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a tiny, rhythmic back-and-forth Doppler wobble",
+            "roleOrMeaningVi": "một dao động lắc lư qua lại nhịp nhàng rất nhỏ theo hiệu ứng Doppler"
+          },
+          {
+            "chunkEn": "deduce the gravitational tug of an unseen orbiting planet",
+            "roleOrMeaningVi": "suy ra lực kéo hấp dẫn của một hành tinh vô hình đang quay quanh"
+          }
+        ],
+        "viMeaning": "Ánh sáng cũng tuân theo đúng quy luật sóng đó: các ngôi sao tiến lại gần Trái Đất sẽ hơi dịch chuyển về phía xanh lam, còn các ngôi sao lùi ra xa sẽ dịch chuyển về phía đỏ. Nhờ phát hiện sự lắc lư Doppler qua lại nhịp nhàng cực nhỏ trong quang phổ của ngôi sao, các nhà thiên văn suy ra lực kéo hấp dẫn từ một hành tinh ẩn đang quay quanh, và thậm chí đo được các thiên hà đang bay xa nhau khắp vũ trụ.",
+        "vocabNotes": [
+          {
+            "termEn": "redshift",
+            "meaningInContextVi": "sự dịch chuyển bước sóng về phía đỏ",
+            "simpleEn": "stretching of light to longer redder wavelengths when a source moves away",
+            "collocationEn": "observe cosmological redshift"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Relativistic and classical Doppler shifts alter observed spectral line wavelengths in proportion to radial velocity; radial-velocity spectrographs detect stellar wobbles under 1 m/s to confirm exoplanets.",
+    "sources": [
+      {
+        "title": "Doppler effect and radial velocity exoplanets",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích ứng dụng hiệu ứng Doppler trong quang phổ học để tìm ngoại hành tinh và đo giãn nở vũ trụ."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w122-q1",
+        "type": "cause_effect",
+        "promptEn": "How does light from a star reveal a planet that is too dim to see directly?",
+        "promptVi": "Ánh sáng từ ngôi sao giúp phát hiện hành tinh quá mờ không thể nhìn thấy trực tiếp bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The planet's gravity makes the star wobble back and forth, shifting its light between blue and red."
+          },
+          {
+            "id": "b",
+            "textEn": "The planet absorbs all blue light from space and turns the star completely green."
+          },
+          {
+            "id": "c",
+            "textEn": "Sound waves from the planet travel through space to reach Earth telescopes."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "As the hidden planet pulls on its star, the star moves slightly toward and away from Earth, shifting its light wavelengths.",
+        "explanationVi": "Khi hành tinh ẩn kéo nhẹ ngôi sao của nó, ngôi sao nhích tới lui theo hướng Trái Đất làm bước sóng ánh sáng dịch chuyển qua lại."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What other inventions, such as police radar or medical ultrasound, rely on the same Doppler wave principle?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern science often measures invisible phenomena indirectly through subtle side effects rather than direct sight. Why are indirect measurement methods so powerful in science and medicine?",
+      "speakingPart3Questions": [
+        "How has technology expanded human senses beyond what eyes and ears can detect?",
+        "Do you think discovering Earth-like planets changes how humans view their place in the universe?"
+      ],
+      "playbookIdeaKeywords": [
+        "indirect observation",
+        "spectral analysis",
+        "wave frequency shift",
+        "scientific inference"
+      ],
+      "playbookSentencePatterns": [
+        "Even when an object cannot be observed directly, its gravitational or wave imprint betrays its presence.",
+        "Principles discovered in everyday sound waves frequently scale up to cosmic measurements."
+      ]
+    }
+  },
+  {
+    "id": "world-123",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "Why do skyscrapers use giant swinging tuned mass dampers at the top?",
+    "questionHookEn": "Adding hundreds of tons of steel near the roof of a tall tower sounds dangerous, so how does a giant hanging pendulum actually make a skyscraper safer in typhoons?",
+    "questionHookVi": "Treo hàng trăm tấn thép gần nóc một tòa tháp cao nghe có vẻ nguy hiểm, vậy quả lắc khổng lồ đó thực chất giúp tòa nhà chọc trời an toàn hơn trong bão lớn như thế nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-123",
+    "sections": [
+      {
+        "id": "w123-s1",
+        "originalEn": "Tall, slender skyscrapers bend like flexible reeds when fierce winds or earthquakes push against them. Without damping, that swaying motion can grow uncomfortable for office workers on upper floors or place dangerous fatigue stress on steel columns.",
+        "simpleEn": "Very tall buildings sway back and forth in strong winds. Too much swaying makes people feel dizzy inside and puts heavy strain on the building's frame.",
+        "meaningChunks": [
+          {
+            "chunkEn": "bend like flexible reeds",
+            "roleOrMeaningVi": "uốn cong mềm dẻo như những ngọn sậy"
+          },
+          {
+            "chunkEn": "place dangerous fatigue stress on steel columns",
+            "roleOrMeaningVi": "gây ứng suất mỏi nguy hiểm lên các cột thép chịu lực"
+          }
+        ],
+        "viMeaning": "Những tòa nhà chọc trời cao và mảnh mai uốn cong như những ngọn sậy dẻo khi gió dữ hoặc động đất tác động vào chúng. Nếu không có cơ chế giảm chấn, chuyển động đung đưa đó có thể gây khó chịu cho nhân viên làm việc ở các tầng trên hoặc tạo ứng suất mỏi nguy hiểm lên hệ cột thép.",
+        "vocabNotes": [
+          {
+            "termEn": "damping",
+            "meaningInContextVi": "sự giảm chấn, tiêu tán dao động",
+            "simpleEn": "reducing the size and duration of mechanical vibrations",
+            "collocationEn": "provide effective structural damping"
+          },
+          {
+            "termEn": "fatigue stress",
+            "meaningInContextVi": "ứng suất mỏi vật liệu do lặp đi lặp lại",
+            "simpleEn": "weakening of metal caused by repeated bending back and forth",
+            "collocationEn": "reduce long-term fatigue stress"
+          }
+        ]
+      },
+      {
+        "id": "w123-s2",
+        "originalEn": "To calm the sway, engineers suspend a massive steel sphere or concrete block near the top, tuned to swing at the building's exact sway frequency. As wind pushes the tower to the right, inertia keeps the heavy pendulum lagging behind to the left, while hydraulic pistons convert that opposing motion into harmless heat and cut sway by up to forty percent.",
+        "simpleEn": "Engineers hang a huge steel weight near the roof so it swings out of step with the building. When the tower leans one way, the weight pulls the opposite way and hydraulic shock absorbers soak up the energy.",
+        "meaningChunks": [
+          {
+            "chunkEn": "inertia keeps the heavy pendulum lagging behind",
+            "roleOrMeaningVi": "quán tính giữ cho quả lắc nặng trễ nhịp lại phía sau"
+          },
+          {
+            "chunkEn": "convert that opposing motion into harmless heat",
+            "roleOrMeaningVi": "chuyển hóa chuyển động ngược pha đó thành lượng nhiệt vô hại"
+          }
+        ],
+        "viMeaning": "Để làm dịu độ rung lắc, các kỹ sư treo một quả cầu thép hoặc khối bê tông khổng lồ gần đỉnh tháp, được tinh chỉnh để đung đưa đúng tần số lắc của tòa nhà. Khi gió đẩy tòa tháp nghiêng sang phải, quán tính giữ quả lắc nặng trễ lại về phía trái, trong khi các pít-tông thủy lực chuyển hóa chuyển động đối nghịch đó thành nhiệt vô hại và giảm biên độ lắc tới bốn mươi phần trăm.",
+        "vocabNotes": [
+          {
+            "termEn": "inertia",
+            "meaningInContextVi": "quán tính giữ nguyên trạng thái chuyển động",
+            "simpleEn": "the tendency of heavy objects to resist sudden changes in motion",
+            "collocationEn": "overcome the mass's inertia"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Tuned mass dampers (such as Taipei 101's 660-metric-ton steel pendulum) use out-of-phase inertial reaction and viscous hydraulic dampers to dissipate structural kinetic energy and reduce peak wind acceleration.",
+    "sources": [
+      {
+        "title": "Skyscraper structural engineering and tuned mass dampers",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý quán tính và giảm chấn thủy lực giúp giảm rung lắc nhà cao tầng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w123-q1",
+        "type": "cause_effect",
+        "promptEn": "How does a tuned mass damper reduce a skyscraper's sway during high winds?",
+        "promptVi": "Bộ giảm chấn khối lượng điều chỉnh làm giảm độ lắc của tòa nhà chọc trời trong gió mạnh bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It swings out of phase against the tower's lean while hydraulic dampers absorb the motion energy."
+          },
+          {
+            "id": "b",
+            "textEn": "It locks the roof tightly to neighboring buildings with steel chains."
+          },
+          {
+            "id": "c",
+            "textEn": "It spins like a fan to push incoming storm winds downward."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because the heavy weight lags behind the tower's lean, it pulls back against the sway while shock absorbers dissipate energy.",
+        "explanationVi": "Vì khối nặng lắc trễ nhịp so với độ nghiêng của tháp, nó kéo ngược lại hướng lắc trong khi bộ giảm chấn tiêu tán năng lượng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "As cities build taller residential towers to save land, what comfort and safety factors become most important?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Urban planners often debate between building ultra-tall skyscrapers and expanding mid-rise neighborhoods. Which housing model creates better living conditions in crowded cities?",
+      "speakingPart3Questions": [
+        "What engineering challenges make supertall buildings so expensive to construct?",
+        "How do people feel about living or working on very high floors?"
+      ],
+      "playbookIdeaKeywords": [
+        "high-density housing",
+        "seismic and wind resilience",
+        "structural damping",
+        "urban livability"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than fighting movement with rigid brute mass alone, engineers counterbalance sway dynamically.",
+        "High-density vertical growth saves land, provided buildings remain comfortable and safe during extreme weather."
+      ]
+    }
+  },
+  {
+    "id": "world-124",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "How do regenerative brakes turn a moving electric car's motion back into battery power?",
+    "questionHookEn": "Normal car brakes waste kinetic energy as hot brake dust, so how does an electric car recharge its own battery every time it slows down?",
+    "questionHookVi": "Phanh xe thông thường làm lãng phí động năng thành nhiệt và bụi má phanh, vậy xe điện làm thế nào tự sạc lại pin mỗi khi giảm tốc?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-124",
+    "sections": [
+      {
+        "id": "w124-s1",
+        "originalEn": "In a traditional gasoline vehicle, pressing the brake pedal squeezes rubberized pads tightly against metal discs. Friction stops the car, yet every bit of forward motion turns into wasted heat in the rotors and disappears into the air.",
+        "simpleEn": "Normal brakes stop a car by rubbing pads against spinning metal discs. That friction slows the wheels down, but all the car's movement energy is wasted as heat.",
+        "meaningChunks": [
+          {
+            "chunkEn": "squeezes rubberized pads tightly against metal discs",
+            "roleOrMeaningVi": "ép chặt các má phanh vào đĩa kim loại đang quay"
+          },
+          {
+            "chunkEn": "turns into wasted heat in the rotors",
+            "roleOrMeaningVi": "biến thành lượng nhiệt lãng phí trên đĩa phanh"
+          }
+        ],
+        "viMeaning": "Ở xe chạy xăng truyền thống, khi đạp bàn đạp phanh, má phanh sẽ ép chặt vào đĩa kim loại. Ma sát làm xe dừng lại, nhưng toàn bộ động năng tiến tới đều biến thành nhiệt lãng phí trên đĩa phanh rồi tan vào không khí.",
+        "vocabNotes": [
+          {
+            "termEn": "kinetic energy",
+            "meaningInContextVi": "động năng của vật đang chuyển động",
+            "simpleEn": "the energy an object has because it is moving",
+            "collocationEn": "recover lost kinetic energy"
+          },
+          {
+            "termEn": "friction",
+            "meaningInContextVi": "lực ma sát cản chuyển động",
+            "simpleEn": "the rubbing force between two surfaces sliding against each other",
+            "collocationEn": "lose energy through friction"
+          }
+        ]
+      },
+      {
+        "id": "w124-s2",
+        "originalEn": "Electric and hybrid vehicles flip their electric motor into reverse duty as an electric generator whenever the driver lifts off the accelerator. As the spinning wheels force the motor's magnets past copper coils, electromagnetic induction pushes electricity back into the battery while creating magnetic drag that smoothly slows the car.",
+        "simpleEn": "When an electric car slows down, its motor runs backward as a generator. Spinning the motor produces electricity to refill the battery, and making that electricity naturally puts resistance on the wheels to slow the vehicle.",
+        "meaningChunks": [
+          {
+            "chunkEn": "flip their electric motor into reverse duty as an electric generator",
+            "roleOrMeaningVi": "chuyển đổi động cơ điện sang chế độ làm máy phát điện ngược chiều"
+          },
+          {
+            "chunkEn": "creating magnetic drag that smoothly slows the car",
+            "roleOrMeaningVi": "tạo ra lực hãm từ trường giúp xe giảm tốc mượt mà"
+          }
+        ],
+        "viMeaning": "Xe điện và xe hybrid chuyển động cơ điện sang chế độ làm máy phát điện bất cứ khi nào người lái nhả chân ga. Khi bánh xe đang quay buộc các nam châm của động cơ lướt qua cuộn dây đồng, hiện tượng cảm ứng điện từ đẩy dòng điện ngược vào pin đồng thời tạo lực cản từ trường giúp xe giảm tốc êm ái.",
+        "vocabNotes": [
+          {
+            "termEn": "electromagnetic induction",
+            "meaningInContextVi": "hiện tượng cảm ứng điện từ",
+            "simpleEn": "generating electric current by moving magnets near wire coils",
+            "collocationEn": "rely on electromagnetic induction"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "By Faraday's law and Lenz's law, operating a traction motor in reverse as a generator induces back-current that charges the battery while exerting an opposing braking torque proportional to recovered electrical load.",
+    "sources": [
+      {
+        "title": "Electric vehicles and regenerative braking",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý cảm ứng điện từ biến động năng phanh thành điện năng sạc pin."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w124-q1",
+        "type": "cause_effect",
+        "promptEn": "What actually slows the wheels down during regenerative braking?",
+        "promptVi": "Điều gì thực sự làm bánh xe quay chậm lại trong quá trình phanh tái sinh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Magnetic resistance created as the spinning motor generates electricity for the battery."
+          },
+          {
+            "id": "b",
+            "textEn": "Thick oil pumped around the tires to freeze them in place."
+          },
+          {
+            "id": "c",
+            "textEn": "Air bags popping out underneath the front bumper."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Generating electric current creates an opposing magnetic drag inside the motor that resists wheel rotation.",
+        "explanationVi": "Quá trình phát dòng điện tạo ra lực cản từ trường ngược chiều bên trong động cơ, hãm chuyển động quay của bánh xe."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do regenerative brakes save far more energy in stop-and-go city traffic than on flat open highways?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Cities are encouraging electric buses and delivery vans to cut urban emissions. How important are energy-recovery technologies compared with expanding clean electricity generation?",
+      "speakingPart3Questions": [
+        "How does stop-and-go city driving affect vehicle fuel efficiency?",
+        "What practical barriers still stop some drivers from switching to electric cars?"
+      ],
+      "playbookIdeaKeywords": [
+        "energy recovery",
+        "urban stop-and-go traffic",
+        "electromagnetic braking",
+        "sustainable transport"
+      ],
+      "playbookSentencePatterns": [
+        "Instead of discarding kinetic energy as waste heat, regenerative systems recycle it back into usable power.",
+        "Combining efficient vehicle design with cleaner power grids maximizes emissions reductions."
+      ]
+    }
+  },
+  {
+    "id": "world-125",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "Why do modern jet engines use wide turbofans instead of narrow pure jets?",
+    "questionHookEn": "Early fighter-style jets had slim, roaring engines, so why do modern passenger airliners carry giant wide fans at the front of their wings?",
+    "questionHookVi": "Động cơ phản lực đời đầu có thiết kế thuôn nhỏ và gầm rú, vậy vì sao máy bay chở khách hiện đại lại gắn những chiếc quạt khổng lồ ở phía trước?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-125",
+    "sections": [
+      {
+        "id": "w125-s1",
+        "originalEn": "Jet thrust depends on momentum change: you can push a small stream of exhaust gas extremely fast, or you can push a huge river of air slightly faster. Pure turbojets burn fuel to blast a narrow, supersonic exhaust jet backward, which wastes enormous kinetic energy in turbulent noise.",
+        "simpleEn": "An engine can make thrust by shooting a small amount of gas very fast, or pushing a huge amount of air gently. Shooting a narrow, super-fast jet wastes a lot of fuel and creates deafening noise.",
+        "meaningChunks": [
+          {
+            "chunkEn": "push a huge river of air slightly faster",
+            "roleOrMeaningVi": "đẩy một dòng không khí khổng lồ đi nhanh hơn một chút"
+          },
+          {
+            "chunkEn": "wastes enormous kinetic energy in turbulent noise",
+            "roleOrMeaningVi": "lãng phí lượng động năng khổng lồ vào tiếng ồn xoáy loạn"
+          }
+        ],
+        "viMeaning": "Lực đẩy phản lực phụ thuộc vào độ biến thiên động lượng: bạn có thể đẩy một luồng khí thải nhỏ đi cực nhanh, hoặc đẩy một dòng không khí khổng lồ đi nhanh hơn một chút. Động cơ phản lực thuần túy đốt nhiên liệu để phụt một luồng khí hẹp siêu thanh ra sau, làm lãng phí rất nhiều động năng dưới dạng tiếng ồn xoáy loạn.",
+        "vocabNotes": [
+          {
+            "termEn": "thrust",
+            "meaningInContextVi": "lực đẩy tiến tới của động cơ",
+            "simpleEn": "the forward pushing force produced by a jet or propeller",
+            "collocationEn": "generate maximum thrust"
+          },
+          {
+            "termEn": "exhaust gas",
+            "meaningInContextVi": "luồng khí xả sau khi đốt nhiên liệu",
+            "simpleEn": "hot gases exiting the back of an engine",
+            "collocationEn": "high-velocity exhaust gas"
+          }
+        ]
+      },
+      {
+        "id": "w125-s2",
+        "originalEn": "A high-bypass turbofan puts a massive ducted fan in front of a compact jet core. Over eighty percent of the incoming air bypasses the hot combustion chamber altogether, flowing calmly around the core to produce most of the plane's thrust while slashing fuel burn and jet noise.",
+        "simpleEn": "A modern turbofan uses its inner jet engine mainly to spin a giant front fan. Most of the air goes around the burning core rather than through it, giving strong thrust with much less fuel and noise.",
+        "meaningChunks": [
+          {
+            "chunkEn": "bypasses the hot combustion chamber altogether",
+            "roleOrMeaningVi": "đi vòng tránh hoàn toàn buồng đốt nóng bên trong"
+          },
+          {
+            "chunkEn": "slashing fuel burn and jet noise",
+            "roleOrMeaningVi": "cắt giảm mạnh lượng tiêu thụ nhiên liệu và tiếng ồn động cơ"
+          }
+        ],
+        "viMeaning": "Động cơ tuốc-bin quạt tỷ số đường vòng cao đặt một chiếc quạt lớn có vỏ bọc phía trước lõi phản lực gọn nhẹ. Hơn tám mươi phần trăm lượng khí đi vào bỏ qua hoàn toàn buồng đốt nóng, chảy êm quanh lõi để tạo ra phần lớn lực đẩy của máy bay đồng thời giảm mạnh mức tiêu hao nhiên liệu và tiếng ồn.",
+        "vocabNotes": [
+          {
+            "termEn": "bypass ratio",
+            "meaningInContextVi": "tỷ số lưu lượng khí đi vòng ngoài so với khí qua lõi đốt",
+            "simpleEn": "the ratio of cool outer airflow to hot core airflow in a turbofan",
+            "collocationEn": "achieve a high bypass ratio"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Propulsive efficiency increases when exhaust velocity approaches flight velocity; since thrust scales with mass flow times velocity change while wasted jet kinetic energy scales with velocity squared, high-bypass turbofans are markedly more efficient at subsonic speeds.",
+    "sources": [
+      {
+        "title": "Turbofan engines and propulsive efficiency",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích hiệu suất đẩy của động cơ tuốc-bin quạt tỷ số đường vòng cao so với phản lực thuần túy."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w125-q1",
+        "type": "cause_effect",
+        "promptEn": "Why is pushing a large mass of air slightly faster more fuel-efficient than blasting a thin stream very fast?",
+        "promptVi": "Vì sao đẩy một lượng lớn không khí đi nhanh hơn một chút lại tiết kiệm nhiên liệu hơn phụt luồng khí hẹp cực nhanh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "High-speed exhaust wastes far more kinetic energy and noise, whereas moving more air gently delivers thrust efficiently."
+          },
+          {
+            "id": "b",
+            "textEn": "Wide fans freeze incoming air into ice crystals that burn like fuel."
+          },
+          {
+            "id": "c",
+            "textEn": "Bypass air travels forward to pull the plane from the nose."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Moving a larger mass of air at lower speed gives the same forward push while wasting far less energy in fast exhaust.",
+        "explanationVi": "Đẩy khối lượng không khí lớn hơn ở tốc độ thấp hơn vẫn tạo đủ lực đẩy tới mà ít thất thoát động năng ra luồng xả."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What engineering limits might explain why passenger jets cannot keep making front fans wider forever?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Air travel drives global trade and tourism, yet aviation remains hard to decarbonize. Should governments limit short-haul flights or focus on funding cleaner aircraft propulsion?",
+      "speakingPart3Questions": [
+        "How have quieter, more efficient planes affected neighborhoods near airports?",
+        "Do you think electric or hydrogen airplanes will become common in your lifetime?"
+      ],
+      "playbookIdeaKeywords": [
+        "propulsive efficiency",
+        "aviation emissions",
+        "noise abatement",
+        "sustainable aviation"
+      ],
+      "playbookSentencePatterns": [
+        "By shifting from narrow high-speed exhaust to wide bypass airflow, engineers achieved dramatic gains in efficiency.",
+        "Balancing global mobility with climate targets requires both regulatory policy and propulsion innovation."
+      ]
+    }
+  },
+  {
+    "id": "world-126",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why do honeybees build hexagonal cells instead of squares or triangles?",
+    "questionHookEn": "Circles pack neatly around a penny, yet bees shape every honeycomb cell with six straight sides. What mathematical advantage do hexagons beat every other shape on?",
+    "questionHookVi": "Hình tròn có thể xếp khít quanh một đồng xu, nhưng ong mật lại xây mọi ô tổ theo hình lục giác sáu cạnh. Hình lục giác vượt trội hơn mọi hình khác ở ưu thế toán học nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-126",
+    "sections": [
+      {
+        "id": "w126-s1",
+        "originalEn": "Bees need to store as much honey and pollen as possible while spending the least energy making beeswax. First, any shape they use must tile a flat sheet without leaving wasted gaps between cells, which narrows regular polygons down to just three choices: triangles, squares, and hexagons.",
+        "simpleEn": "Bees want to save wax while holding plenty of honey. Only three equal-sided shapes can cover a flat wall with zero empty gaps between them: triangles, squares, and hexagons.",
+        "meaningChunks": [
+          {
+            "chunkEn": "tile a flat sheet without leaving wasted gaps",
+            "roleOrMeaningVi": "lát kín một mặt phẳng mà không chừa kẽ hở lãng phí"
+          },
+          {
+            "chunkEn": "narrows regular polygons down to just three choices",
+            "roleOrMeaningVi": "thu hẹp các đa giác đều xuống chỉ còn đúng ba lựa chọn"
+          }
+        ],
+        "viMeaning": "Ong cần dự trữ nhiều mật và phấn hoa nhất có thể trong khi tốn ít năng lượng tạo sáp ong nhất. Trước hết, hình dạng chúng chọn phải lát kín mặt phẳng mà không để lại khe hở thừa giữa các ô, điều này thu hẹp các đa giác đều xuống chỉ còn ba lựa chọn: tam giác, hình vuông và hình lục giác.",
+        "vocabNotes": [
+          {
+            "termEn": "regular polygon",
+            "meaningInContextVi": "đa giác đều có các cạnh và góc bằng nhau",
+            "simpleEn": "a flat shape with all sides equal in length and all angles equal",
+            "collocationEn": "tessellate using a regular polygon"
+          },
+          {
+            "termEn": "beeswax",
+            "meaningInContextVi": "sáp ong dùng để xây tổ",
+            "simpleEn": "natural wax produced by honeybees to build their comb",
+            "collocationEn": "conserve energy and beeswax"
+          }
+        ]
+      },
+      {
+        "id": "w126-s2",
+        "originalEn": "Among those three gap-free tiles, the hexagon has the shortest total wall perimeter for a given enclosed area. Proven mathematically in the Honeycomb Conjecture, a hexagonal grid uses nearly eighteen percent less wax than triangles and roughly seven percent less wax than squares of equal storage room.",
+        "simpleEn": "Out of triangles, squares, and hexagons of the same size inside, the hexagon has the shortest border. That means six-sided cells give bees the same honey room for the least wax.",
+        "meaningChunks": [
+          {
+            "chunkEn": "has the shortest total wall perimeter for a given enclosed area",
+            "roleOrMeaningVi": "có tổng chu vi vách ngắn nhất ứng với cùng một diện tích chứa"
+          },
+          {
+            "chunkEn": "of equal storage room",
+            "roleOrMeaningVi": "có sức chứa bên trong bằng nhau"
+          }
+        ],
+        "viMeaning": "Trong ba hình lát kín không khe hở đó, hình lục giác có tổng chu vi vách ngắn nhất ứng với một diện tích bao bọc cho trước. Được chứng minh bằng toán học trong Giả thuyết Tổ ong, lưới lục giác dùng ít sáp hơn gần mười tám phần trăm so với tam giác và khoảng bảy phần trăm so với hình vuông có cùng sức chứa.",
+        "vocabNotes": [
+          {
+            "termEn": "perimeter",
+            "meaningInContextVi": "chu vi đường viền bao quanh",
+            "simpleEn": "the total distance around the outer edge of a flat shape",
+            "collocationEn": "minimize the total perimeter"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Thomas Hales proved the Honeycomb Conjecture in 1999: among all partitions of the plane into regions of equal area, a regular hexagonal tiling minimizes total perimeter.",
+    "sources": [
+      {
+        "title": "Hexagonal honeycombs and geometric optimization",
+        "publisher": "Royal Society",
+        "scopeNoteVi": "Giải thích chứng minh toán học về khả năng tối ưu chu vi và vật liệu của lưới lục giác."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w126-q1",
+        "type": "cause_effect",
+        "promptEn": "Why are hexagons better than circles or squares for building a honeycomb?",
+        "promptVi": "Vì sao hình lục giác tối ưu hơn hình tròn hay hình vuông khi xây tổ ong?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Hexagons leave zero gaps like squares, yet enclose the same area with shorter, wax-saving walls."
+          },
+          {
+            "id": "b",
+            "textEn": "Circles fit together without gaps, but bees prefer six sides for decoration."
+          },
+          {
+            "id": "c",
+            "textEn": "Squares cannot hold liquid honey without leaking through corners."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Circles leave empty spaces between them, and among gap-free tiles, hexagons need the shortest walls for the same space.",
+        "explanationVi": "Hình tròn để lại khoảng trống giữa các ô, còn trong các hình lát kín khít, lục giác tốn ít chiều dài vách nhất cho cùng diện tích."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where do human engineers copy honeycomb structures today, such as in airplanes or cardboard packaging?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Engineers increasingly study nature, from bee honeycombs to bird wings, to solve design problems, an approach called biomimicry. Why can studying biological structures improve modern manufacturing?",
+      "speakingPart3Questions": [
+        "What examples of nature-inspired design can we see in everyday products?",
+        "Why is reducing material waste important in packaging and construction?"
+      ],
+      "playbookIdeaKeywords": [
+        "geometric optimization",
+        "biomimicry",
+        "material efficiency",
+        "structural strength-to-weight ratio"
+      ],
+      "playbookSentencePatterns": [
+        "Mathematical optimization explains why natural systems frequently converge on minimum-material shapes.",
+        "By copying natural geometry, manufacturers can cut raw material use without sacrificing strength."
+      ]
+    }
+  },
+  {
+    "id": "world-127",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why do giant prime numbers protect online banking and encrypted messages?",
+    "questionHookEn": "Every day you send passwords over public Wi-Fi networks, so how can two strangers lock messages using public math without sharing a secret key first?",
+    "questionHookVi": "Mỗi ngày bạn gửi mật khẩu qua mạng Wi-Fi công cộng, vậy hai bên lạ mặt làm thế nào khóa tin nhắn bằng toán học công khai mà không cần trao trước chìa khóa bí mật?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-127",
+    "sections": [
+      {
+        "id": "w127-s1",
+        "originalEn": "Public-key encryption relies on a mathematical one-way street: a calculation that is effortless in one direction yet overwhelmingly slow to undo in reverse. Multiplying two huge, secret prime numbers together takes a smartphone a fraction of a millisecond.",
+        "simpleEn": "Online encryption uses math that is super easy one way and painfully hard backward. Multiplying two giant prime numbers takes a computer almost no time at all.",
+        "meaningChunks": [
+          {
+            "chunkEn": "overwhelmingly slow to undo in reverse",
+            "roleOrMeaningVi": "chậm đến mức gần như bất khả thi khi giải ngược lại"
+          },
+          {
+            "chunkEn": "a fraction of a millisecond",
+            "roleOrMeaningVi": "chỉ một phần nhỏ của một mili-giây"
+          }
+        ],
+        "viMeaning": "Mã hóa khóa công khai dựa vào một con đường toán học một chiều: một phép tính cực kỳ dễ theo chiều xuôi nhưng chậm đến mức áp đảo nếu muốn đảo ngược lại. Nhân hai số nguyên tố bí mật khổng lồ với nhau chỉ tốn của điện thoại một phần rất nhỏ của mili-giây.",
+        "vocabNotes": [
+          {
+            "termEn": "prime number",
+            "meaningInContextVi": "số nguyên tố chỉ chia hết cho 1 và chính nó",
+            "simpleEn": "a whole number greater than 1 divisible only by 1 and itself",
+            "collocationEn": "multiply two large prime numbers"
+          },
+          {
+            "termEn": "encryption",
+            "meaningInContextVi": "quá trình mã hóa bảo mật dữ liệu",
+            "simpleEn": "scrambling readable data into secret code so outsiders cannot read it",
+            "collocationEn": "rely on public-key encryption"
+          }
+        ]
+      },
+      {
+        "id": "w127-s2",
+        "originalEn": "However, if a hacker intercepts only the giant product and tries to factor it back into its two original primes, no known shortcut exists on regular computers. Because factoring a 600-digit product would take today's supercomputers longer than the age of the universe, anyone can lock a message with the public number while only the holder of the secret primes can unlock it.",
+        "simpleEn": "Working backward to find the two secret primes hidden inside a giant 600-digit number is astronomically slow. That gap lets websites share a public lock openly while keeping the private key safe.",
+        "meaningChunks": [
+          {
+            "chunkEn": "tries to factor it back into its two original primes",
+            "roleOrMeaningVi": "cố gắng phân tích ngược nó thành hai thừa số nguyên tố ban đầu"
+          },
+          {
+            "chunkEn": "longer than the age of the universe",
+            "roleOrMeaningVi": "lâu hơn cả tuổi đời của vũ trụ"
+          }
+        ],
+        "viMeaning": "Tuy nhiên, nếu tin tặc chỉ chặn được tích số khổng lồ đó và cố phân tích nó ngược lại thành hai số nguyên tố ban đầu, máy tính thông thường không có lối tắt nào. Vì việc phân tích một tích có 600 chữ số sẽ khiến siêu máy tính ngày nay mất thời gian lâu hơn cả tuổi của vũ trụ, bất kỳ ai cũng có thể khóa tin nhắn bằng số công khai trong khi chỉ người giữ hai số nguyên tố bí mật mới mở khóa được.",
+        "vocabNotes": [
+          {
+            "termEn": "factor",
+            "meaningInContextVi": "phân tích thành các thừa số nhân",
+            "simpleEn": "to break a number into smaller numbers that multiply together to make it",
+            "collocationEn": "factor a 600-digit integer"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "RSA public-key cryptography depends on the computational asymmetry between integer multiplication (polynomial time) and prime factorization of large semiprimes (sub-exponential but infeasible at 2048+ bits for classical computers).",
+    "sources": [
+      {
+        "title": "Public-key cryptography and prime factorization",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích sự bất đối xứng tính toán giữa phép nhân và phân tích thừa số nguyên tố trong bảo mật số."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w127-q1",
+        "type": "cause_effect",
+        "promptEn": "What mathematical property makes RSA prime-based encryption secure on today's computers?",
+        "promptVi": "Tính chất toán học nào giúp mã hóa dựa trên số nguyên tố bảo mật trên máy tính ngày nay?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Multiplying two giant primes is instant, whereas factoring their product back into primes is astronomically slow."
+          },
+          {
+            "id": "b",
+            "textEn": "Prime numbers cannot be typed or stored inside normal internet cables."
+          },
+          {
+            "id": "c",
+            "textEn": "Adding two prime numbers always produces zero when sent online."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The huge gap in difficulty between forward multiplication and reverse factoring keeps the secret primes hidden.",
+        "explanationVi": "Khoảng cách độ khó khổng lồ giữa phép nhân xuôi và phép phân tích thừa số ngược giúp giấu kín hai số nguyên tố bí mật."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why are mathematicians already designing post-quantum encryption before powerful quantum computers arrive?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Online banking and digital IDs make life convenient but expose citizens to cyberattacks. Who bears the greater responsibility for cybersecurity: tech companies, governments, or individual users?",
+      "speakingPart3Questions": [
+        "Why do many people still struggle to protect their personal data online?",
+        "How might future quantum computers force security systems to change?"
+      ],
+      "playbookIdeaKeywords": [
+        "computational asymmetry",
+        "digital privacy",
+        "cybersecurity resilience",
+        "data protection"
+      ],
+      "playbookSentencePatterns": [
+        "Modern digital security rests on tasks that take milliseconds forward yet millennia in reverse.",
+        "Protecting sensitive data requires shared accountability across software makers, regulators, and users."
+      ]
+    }
+  },
+  {
+    "id": "world-128",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why does a coastline get longer the smaller the ruler you use to measure it?",
+    "questionHookEn": "Two respected encyclopedias once listed Britain's border length with wildly different numbers. How can one fixed island have no single true coastline length?",
+    "questionHookVi": "Hai bộ bách khoa toàn thư uy tín từng ghi chiều dài đường bờ biển nước Anh bằng những con số khác hẳn nhau. Làm sao một hòn đảo cố định lại không có một chiều dài bờ biển duy nhất?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-128",
+    "sections": [
+      {
+        "id": "w128-s1",
+        "originalEn": "If you trace the coast of Great Britain on a map using a 100-kilometer ruler, your straight lines jump right across bays, harbors, and headlands. Switch to a 10-kilometer ruler, and you suddenly step inside dozens of smaller coves, causing the measured total length to jump sharply upward.",
+        "simpleEn": "A huge 100-kilometer measuring stick skips straight over bays and rocky points. Using a shorter 10-kilometer stick forces you to trace around smaller inlets, making the total measurement much longer.",
+        "meaningChunks": [
+          {
+            "chunkEn": "jump right across bays, harbors, and headlands",
+            "roleOrMeaningVi": "băng thẳng qua các vịnh, bến cảng và mũi đất"
+          },
+          {
+            "chunkEn": "causing the measured total length to jump sharply upward",
+            "roleOrMeaningVi": "khiến tổng chiều dài đo được tăng vọt lên cao"
+          }
+        ],
+        "viMeaning": "Nếu bạn đo đường bờ biển Đảo Anh trên bản đồ bằng chiếc thước dài 100 ki-lô-mét, các đoạn thẳng sẽ nhảy băng qua nhiều vịnh, bến cảng và mũi đất. Khi đổi sang thước 10 ki-lô-mét, bạn lập tức phải men vào hàng chục vũng biển nhỏ hơn, khiến tổng chiều dài đo được tăng vọt lên.",
+        "vocabNotes": [
+          {
+            "termEn": "headland",
+            "meaningInContextVi": "mũi đất nhô ra biển",
+            "simpleEn": "a narrow piece of high land jutting out into the sea",
+            "collocationEn": "around rocky headlands"
+          },
+          {
+            "termEn": "cove",
+            "meaningInContextVi": "vũng vịnh nhỏ khuất gió",
+            "simpleEn": "a small sheltered curve along a coastline",
+            "collocationEn": "trace every small cove"
+          }
+        ]
+      },
+      {
+        "id": "w128-s2",
+        "originalEn": "Mathematician Benoit Mandelbrot explained this coastline paradox using fractals: rough shapes that keep revealing fresh wiggles at finer and finer scales. Because every peninsula holds smaller inlets, which hold jagged rocks and pebbles, a coastline's measured length climbs without settling toward one fixed number, so mathematicians describe its roughness with a fractal dimension between 1 and 2.",
+        "simpleEn": "Rough natural borders hide tiny zigzags inside bigger zigzags at every zoom level. Because shrinking your ruler always uncovers new twists, length has no single limit, so math uses fractal dimension to measure how jagged the edge is.",
+        "meaningChunks": [
+          {
+            "chunkEn": "keep revealing fresh wiggles at finer and finer scales",
+            "roleOrMeaningVi": "liên tục để lộ những khúc uốn lượn mới ở các tỷ lệ càng lúc càng nhỏ"
+          },
+          {
+            "chunkEn": "climbs without settling toward one fixed number",
+            "roleOrMeaningVi": "tăng dần lên mà không hội tụ về một con số cố định nào"
+          }
+        ],
+        "viMeaning": "Nhà toán học Benoit Mandelbrot đã giải thích nghịch lý bờ biển này bằng hình học phân dạng: những hình thô ráp liên tục để lộ các khúc quanh mới ở các tỷ lệ càng lúc càng nhỏ. Vì mỗi bán đảo lại chứa các vũng nhỏ hơn, rồi các vũng đó lại có ghềnh đá và sỏi gồ ghề, chiều dài đo được cứ tăng mãi mà không hội tụ về một số cố định, nên các nhà toán học mô tả độ gồ ghề của nó bằng số chiều phân dạng nằm giữa 1 và 2.",
+        "vocabNotes": [
+          {
+            "termEn": "fractal dimension",
+            "meaningInContextVi": "số chiều phân dạng đo độ gồ ghề",
+            "simpleEn": "a fractional number measuring how intricately a jagged shape fills space",
+            "collocationEn": "compute the fractal dimension"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Lewis Fry Richardson observed empirically and Benoit Mandelbrot formalized that natural coastlines follow power-law scaling L(G) proportional to G^(1-D), giving Great Britain's west coast a fractal dimension near 1.25.",
+    "sources": [
+      {
+        "title": "Fractals and the coastline paradox",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nghịch lý đo đường bờ biển và khái niệm số chiều phân dạng của Mandelbrot."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w128-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does shrinking the measuring ruler make a natural coastline appear longer?",
+        "promptVi": "Vì sao việc thu nhỏ thước đo lại khiến đường bờ biển tự nhiên trở nên dài hơn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Smaller rulers follow finer bays and rocky indentations that larger rulers skipped straight across."
+          },
+          {
+            "id": "b",
+            "textEn": "Tides push new sand onto the beach every time a scientist zooms in."
+          },
+          {
+            "id": "c",
+            "textEn": "Small rulers stretch out when exposed to salty coastal air."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Zooming in reveals smaller curves and corners that straight long segments ignored.",
+        "explanationVi": "Phóng to ở tỷ lệ nhỏ hơn sẽ lộ ra nhiều khúc quanh và hốc đá mà đoạn thước dài đã bỏ qua."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What other jagged shapes in nature, such as river networks, lungs, or lightning bolts, follow fractal patterns?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Maps and satellite data often present simplified models of complex natural landscapes. To what extent can simplified models remain useful even when they leave out fine detail?",
+      "speakingPart3Questions": [
+        "Why do people sometimes misunderstand statistics when measurements depend on scale?",
+        "Where can recognizing fractal patterns help fields like medicine or ecology?"
+      ],
+      "playbookIdeaKeywords": [
+        "measurement scale",
+        "fractal geometry",
+        "map simplification",
+        "real-world complexity"
+      ],
+      "playbookSentencePatterns": [
+        "Depending on the scale of measurement, seemingly straightforward questions can yield very different numbers.",
+        "Simplified models are indispensable for clarity, as long as decision-makers understand what details were omitted."
+      ]
+    }
+  },
+  {
+    "id": "world-129",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "How does the pigeonhole principle guarantee surprising matches in everyday crowds?",
+    "questionHookEn": "Without knowing anyone in a busy subway station, can pure math prove for certain that two people in the city share the exact same number of hairs on their heads?",
+    "questionHookVi": "Không cần quen ai ở ga tàu điện ngầm đông đúc, liệu toán học thuần túy có chứng minh chắc chắn rằng có hai người trong thành phố có số sợi tóc trên đầu bằng hệt nhau không?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-129",
+    "sections": [
+      {
+        "id": "w129-s1",
+        "originalEn": "The pigeonhole principle sounds almost too obvious to be powerful: if you place more pigeons than boxes into a row of pigeonholes, at least one box must hold two or more birds. Even if you spread the birds out as evenly as possible, you eventually run out of empty boxes.",
+        "simpleEn": "If you have 11 pigeons and only 10 boxes, at least one box has to hold two birds. No matter how carefully you spread them out, there are simply not enough boxes for everyone to sit alone.",
+        "meaningChunks": [
+          {
+            "chunkEn": "if you place more pigeons than boxes",
+            "roleOrMeaningVi": "nếu bạn xếp số lượng chim bồ câu nhiều hơn số hộp"
+          },
+          {
+            "chunkEn": "spread the birds out as evenly as possible",
+            "roleOrMeaningVi": "phân bố số chim đồng đều hết mức có thể"
+          }
+        ],
+        "viMeaning": "Nguyên lý chuồng bồ câu nghe qua tưởng như quá hiển nhiên để trở nên lợi hại: nếu bạn xếp số chim bồ câu nhiều hơn số ô vào một dãy chuồng, ít nhất một ô phải chứa từ hai con trở lên. Ngay cả khi bạn dàn đều các con chim hết mức có thể, cuối cùng bạn vẫn hết ô trống.",
+        "vocabNotes": [
+          {
+            "termEn": "pigeonhole principle",
+            "meaningInContextVi": "nguyên lý chuồng bồ câu (nguyên lý Dirichlet)",
+            "simpleEn": "the rule that putting more items than containers forces at least one container to hold two items",
+            "collocationEn": "apply the pigeonhole principle"
+          },
+          {
+            "termEn": "at least",
+            "meaningInContextVi": "tối thiểu là, ít nhất là",
+            "simpleEn": "not less than a minimum number",
+            "collocationEn": "guarantee at least one match"
+          }
+        ]
+      },
+      {
+        "id": "w129-s2",
+        "originalEn": "That simple counting rule proves astonishing facts about huge groups. Human scalps average roughly 100,000 to 150,000 hairs and virtually never exceed 500,000; therefore, in any city of over one million residents, the possible hair counts act as boxes and the people act as pigeons, guaranteeing thousands of exact hair-count matches without counting a single head.",
+        "simpleEn": "A person almost never has more than 500,000 hairs on their head. So in a city of over a million people, there are more people than possible hair numbers, forcing thousands of exact matches automatically.",
+        "meaningChunks": [
+          {
+            "chunkEn": "guaranteeing thousands of exact hair-count matches",
+            "roleOrMeaningVi": "bảo đảm chắc chắn có hàng nghìn cặp trùng khớp chính xác số sợi tóc"
+          },
+          {
+            "chunkEn": "without counting a single head",
+            "roleOrMeaningVi": "mà không cần đếm bất kỳ cái đầu nào"
+          }
+        ],
+        "viMeaning": "Quy tắc đếm đơn giản đó chứng minh được những sự thật đáng kinh ngạc về các tập hợp lớn. Da đầu người có trung bình khoảng 100.000 đến 150.000 sợi tóc và hầu như không bao giờ vượt quá 500.000 sợi; do đó, ở bất kỳ thành phố nào có trên một triệu dân, các mức số sợi tóc đóng vai trò là chiếc hộp còn người dân là chim bồ câu, bảo đảm chắc chắn có hàng nghìn trường hợp trùng khớp chính xác số tóc mà chẳng cần đếm một đầu nào.",
+        "vocabNotes": [
+          {
+            "termEn": "virtually never",
+            "meaningInContextVi": "hầu như không bao giờ",
+            "simpleEn": "almost never in real life",
+            "collocationEn": "virtually never exceed the limit"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Formalized by Johann Peter Gustav Lejeune Dirichlet in 1834, the pigeonhole principle states that if n items are placed into m containers with n > m, at least one container holds at least ceil(n/m) items; lossless file compression similarly cannot shrink every input file.",
+    "sources": [
+      {
+        "title": "Dirichlet's pigeonhole principle in combinatorics",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý Dirichlet và ứng dụng chứng minh tồn tại trùng khớp trong tập hợp hữu hạn."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w129-q1",
+        "type": "cause_effect",
+        "promptEn": "In the city hair-count proof, what serve as the 'boxes' and what serve as the 'pigeons'?",
+        "promptVi": "Trong chứng minh đếm tóc ở thành phố, yếu tố nào đóng vai 'chiếc hộp' và yếu tố nào đóng vai 'chim bồ câu'?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Possible hair counts from 0 to 500,000 are the boxes, and the city's residents are the pigeons."
+          },
+          {
+            "id": "b",
+            "textEn": "Apartments in the city are the boxes, and individual strands of hair are the pigeons."
+          },
+          {
+            "id": "c",
+            "textEn": "Barbershops are the boxes, and birthdays are the pigeons."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because there are more residents than possible hair-count numbers, at least two residents must share the same hair count.",
+        "explanationVi": "Vì số lượng cư dân nhiều hơn số lượng giá trị số tóc có thể có, ít nhất hai cư dân buộc phải rơi vào cùng một giá trị."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why does the pigeonhole principle also prove that no computer program can compress every possible file into a smaller file?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Logical reasoning and problem-solving skills are often valued more by employers than memorized facts. Should school math courses focus more on logical puzzles than repetitive calculation?",
+      "speakingPart3Questions": [
+        "How can simple counting logic help people avoid fooled claims in news or social media?",
+        "Why do some people find mathematical proofs counterintuitive at first?"
+      ],
+      "playbookIdeaKeywords": [
+        "combinatorial logic",
+        "deductive reasoning",
+        "critical thinking",
+        "problem-solving curriculum"
+      ],
+      "playbookSentencePatterns": [
+        "Even without collecting individual data, boundary limits alone can prove a result with total certainty.",
+        "Training students in logical reasoning equips them to spot flawed arguments quickly."
+      ]
+    }
+  },
+  {
+    "id": "world-130",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why does doubling the sample size not cut survey error in half?",
+    "questionHookEn": "If surveying 1,000 voters gives a 3-percent margin of error, why doesn't asking 2,000 voters drop the error to 1.5 percent?",
+    "questionHookVi": "Nếu khảo sát 1.000 cử tri cho sai số biên 3 phần trăm, vì sao hỏi 2.000 cử tri lại không giảm sai số xuống còn 1,5 phần trăm?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-130",
+    "sections": [
+      {
+        "id": "w130-s1",
+        "originalEn": "Random sampling always carries small ups and downs because a random group rarely matches a whole nation down to the decimal. Remarkably, the accuracy of a well-run poll depends mostly on the absolute number of people asked rather than the total population of the country.",
+        "simpleEn": "Any random survey has a slight wobble because a small group is never a perfect mini-copy of a nation. Surprisingly, poll accuracy depends on how many people you ask, not how big the country is.",
+        "meaningChunks": [
+          {
+            "chunkEn": "rarely matches a whole nation down to the decimal",
+            "roleOrMeaningVi": "hiếm khi khớp với cả quốc gia đến từng chữ số thập phân"
+          },
+          {
+            "chunkEn": "depends mostly on the absolute number of people asked",
+            "roleOrMeaningVi": "phụ thuộc chủ yếu vào số lượng người được hỏi tuyệt đối"
+          }
+        ],
+        "viMeaning": "Việc lấy mẫu ngẫu nhiên luôn mang theo những dao động nhỏ vì một nhóm ngẫu nhiên hiếm khi khớp với cả quốc gia đến từng số thập phân. Điều đáng chú ý là độ chính xác của một cuộc thăm dò chuẩn phụ thuộc chủ yếu vào số người được hỏi tuyệt đối chứ không phải tổng dân số của đất nước.",
+        "vocabNotes": [
+          {
+            "termEn": "margin of error",
+            "meaningInContextVi": "biên độ sai số thống kê",
+            "simpleEn": "the plus-or-minus range showing how far survey results might differ from the true population",
+            "collocationEn": "reduce the margin of error"
+          },
+          {
+            "termEn": "sample size",
+            "meaningInContextVi": "kích thước mẫu khảo sát",
+            "simpleEn": "the number of individuals measured in a study or poll",
+            "collocationEn": "increase the survey sample size"
+          }
+        ]
+      },
+      {
+        "id": "w130-s2",
+        "originalEn": "Under the square-root law of statistics, random sampling error shrinks in proportion to one divided by the square root of the sample size. Because random mistakes partially cancel each other out rather than shrinking linearly, you must quadruple your sample from 1,000 to 4,000 people just to cut the margin of error in half.",
+        "simpleEn": "Survey error shrinks with the square root of the sample size, not straight down in proportion. That means to make your margin of error half as big, you must interview four times as many people.",
+        "meaningChunks": [
+          {
+            "chunkEn": "shrinks in proportion to one divided by the square root",
+            "roleOrMeaningVi": "giảm tỷ lệ nghịch theo căn bậc hai"
+          },
+          {
+            "chunkEn": "quadruple your sample from 1,000 to 4,000 people",
+            "roleOrMeaningVi": "tăng gấp bốn lần kích thước mẫu từ 1.000 lên 4.000 người"
+          }
+        ],
+        "viMeaning": "Theo quy luật căn bậc hai trong thống kê, sai số chọn mẫu ngẫu nhiên giảm theo tỷ lệ một chia cho căn bậc hai của kích thước mẫu. Vì các sai lệch ngẫu nhiên chỉ triệt tiêu lẫn nhau một phần chứ không giảm tuyến tính, bạn phải tăng gấp bốn lần mẫu khảo sát từ 1.000 lên 4.000 người mới cắt giảm được một nửa biên độ sai số.",
+        "vocabNotes": [
+          {
+            "termEn": "quadruple",
+            "meaningInContextVi": "tăng gấp bốn lần",
+            "simpleEn": "to multiply an amount by four",
+            "collocationEn": "quadruple the sample size"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "For simple random sampling of proportions, standard error scales as 1/sqrt(n); at 95% confidence, n=1,000 gives roughly +/- 3.1% margin of error, while halving it to +/- 1.55% requires n=4,000.",
+    "sources": [
+      {
+        "title": "Sampling error and sample size in statistics",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích quy luật căn bậc hai giữa kích thước mẫu và biên độ sai số khảo sát."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w130-q1",
+        "type": "cause_effect",
+        "promptEn": "If a survey with 1,000 people has a 3-percent margin of error, how many people are needed to cut the error to 1.5 percent?",
+        "promptVi": "Nếu cuộc khảo sát 1.000 người có sai số biên 3 phần trăm, cần bao nhiêu người để giảm sai số xuống còn 1,5 phần trăm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "About 4,000 people, because error shrinks with the square root of the sample size."
+          },
+          {
+            "id": "b",
+            "textEn": "About 2,000 people, because doubling the interviews halves the error."
+          },
+          {
+            "id": "c",
+            "textEn": "About 100,000 people, because the sample must match a fixed percentage of the whole country."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The square root of 4 is 2, so quadrupling the sample size divides the margin of error by 2.",
+        "explanationVi": "Căn bậc hai của 4 là 2, nên tăng mẫu lên gấp 4 lần sẽ chia đôi biên độ sai số."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why can an unrepresentative biased survey of 50,000 people be far less accurate than a truly random poll of 1,000?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Opinion polls and data charts strongly influence political campaigns and media headlines. Should statistical literacy be a mandatory part of secondary education?",
+      "speakingPart3Questions": [
+        "Why do people often trust a huge survey number even if the sample was biased?",
+        "How can media outlets present survey margins of error more honestly?"
+      ],
+      "playbookIdeaKeywords": [
+        "statistical literacy",
+        "diminishing returns",
+        "sampling bias",
+        "evidence-based media"
+      ],
+      "playbookSentencePatterns": [
+        "Because accuracy improves with the square root of sample size, chasing tiny error margins faces steep diminishing returns.",
+        "Teaching statistical literacy helps citizens question sample quality rather than being swayed by large numbers alone."
+      ]
+    }
+  }
+]

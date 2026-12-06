@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "world-151",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "Why Did Ancient Roman Sea Walls Survive 2,000 Years?",
+    "questionHookEn": "Why do ancient Roman concrete harbors grow stronger in seawater while modern concrete often crumbles in decades?",
+    "questionHookVi": "Vì sao những bến cảng bê tông của người La Mã cổ đại lại bền chắc hơn trong nước biển suốt hai nghìn năm, trong khi bê tông hiện đại thường xuống cấp chỉ sau vài thập kỷ?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-151",
+    "sections": [
+      {
+        "id": "w151-s1",
+        "originalEn": "Ancient Roman engineers mixed volcanic ash from areas near Mount Vesuvius with quicklime and seawater to cast massive harbor piers. Unlike modern concrete reinforced with steel bars that rust in salt water, Roman marine concrete relied on chemical reactions between ash, lime, and mineral-rich seawater.",
+        "simpleEn": "Roman builders mixed volcanic ash, lime, and seawater to make harbor walls. Because their concrete did not contain steel bars that rust, seawater did not break it apart.",
+        "meaningChunks": [
+          {
+            "chunkEn": "mixed volcanic ash ... with quicklime and seawater",
+            "roleOrMeaningVi": "mô tả công thức trộn tro núi lửa với vôi sống và nước biển để tạo hỗn hợp kết dính",
+            "simpleNoteEn": "Explains the core ingredients of Roman marine mortar."
+          },
+          {
+            "chunkEn": "relied on chemical reactions between ash, lime, and mineral-rich seawater",
+            "roleOrMeaningVi": "chỉ rõ độ bền của vật liệu đến từ phản ứng hóa học tự nhiên với nước biển giàu khoáng chất",
+            "simpleNoteEn": "Contrasts chemical binding with modern steel reinforcement."
+          }
+        ],
+        "viMeaning": "Các kỹ sư La Mã cổ đại trộn tro núi lửa từ vùng gần núi lửa Vesuvius với vôi sống và nước biển để đúc những trụ cảng khổng lồ. Khác với bê tông hiện đại có cốt thép dễ bị gỉ trong nước mặn, bê tông hàng hải La Mã dựa vào phản ứng hóa học giữa tro, vôi và nước biển giàu khoáng chất.",
+        "vocabNotes": [
+          {
+            "termEn": "reinforced with steel bars",
+            "meaningInContextVi": "được gia cường bằng thanh cốt thép",
+            "simpleEn": "strengthened internally with metal rods",
+            "collocationEn": "steel-reinforced concrete"
+          },
+          {
+            "termEn": "mineral-rich seawater",
+            "meaningInContextVi": "nước biển giàu khoáng chất hòa tan",
+            "simpleEn": "ocean water containing many dissolved salts and ions",
+            "collocationEn": "react with seawater"
+          }
+        ]
+      },
+      {
+        "id": "w151-s2",
+        "originalEn": "Microscopic scans show that seawater percolating through the concrete triggered the growth of interlocking crystals such as aluminum tobermorite and phillipsite. Hot mixing with quicklime also left tiny lime inclusions that dissolve and recrystallize when cracks appear, helping seal damage over centuries.",
+        "simpleEn": "As seawater entered tiny pores, it grew interlocking crystals inside the concrete. Small pockets of lime left during hot mixing could also dissolve and fill new cracks over time.",
+        "meaningChunks": [
+          {
+            "chunkEn": "triggered the growth of interlocking crystals",
+            "roleOrMeaningVi": "diễn tả quá trình nước biển kích hoạt sự hình thành mạng tinh thể đan xen chặt chẽ",
+            "simpleNoteEn": "Explains how the internal structure becomes tougher."
+          },
+          {
+            "chunkEn": "dissolve and recrystallize when cracks appear",
+            "roleOrMeaningVi": "nêu cơ chế tự hàn gắn vết nứt khi vôi tan ra rồi kết tinh lại",
+            "simpleNoteEn": "Describes a passive self-healing behavior."
+          }
+        ],
+        "viMeaning": "Ảnh chụp hiển vi cho thấy nước biển thấm qua bê tông đã kích thích sự phát triển của các tinh thể đan xen như tobermorite chứa nhôm và phillipsite. Quá trình trộn nóng với vôi sống cũng để lại những hạt vôi nhỏ có thể hòa tan và tái kết tinh khi xuất hiện vết nứt, giúp bịt kín hư hại qua nhiều thế kỷ.",
+        "vocabNotes": [
+          {
+            "termEn": "interlocking crystals",
+            "meaningInContextVi": "các tinh thể đan khớp vào nhau",
+            "simpleEn": "mineral crystals that lock together tightly like puzzle pieces",
+            "collocationEn": "form interlocking crystals"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "X-ray microdiffraction and materials studies confirm aluminum-substituted tobermorite and phillipsite crystallization in Roman harbor concrete, along with reactive lime clasts from hot mixing.",
+    "sources": [
+      {
+        "title": "Roman Concrete and Pozzolana",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích kiến thức vật liệu học cổ đại dựa trên kết quả phân tích đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w151-q1",
+        "type": "cause_effect",
+        "promptEn": "How did seawater actually strengthen ancient Roman harbor concrete?",
+        "promptVi": "Nước biển thực sự đã làm bê tông cảng cổ đại của người La Mã bền hơn bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It washed away loose volcanic ash from the outer surface."
+          },
+          {
+            "id": "b",
+            "textEn": "It reacted with lime and ash to grow interlocking mineral crystals inside pores."
+          },
+          {
+            "id": "c",
+            "textEn": "It cooled internal steel bars so they could not rust."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Seawater reacted with the volcanic ash and lime mixture to grow tight interlocking crystals inside the concrete.",
+        "explanationVi": "Nước biển phản ứng với tro núi lửa và vôi để tạo ra các tinh thể khoáng đan xen chặt chẽ bên trong lỗ rỗng của bê tông."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What can modern civil engineers learn from durable ancient materials like Roman concrete?",
+      "Why is longevity often sacrificed in favor of speed and low upfront cost in modern construction?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern buildings and infrastructure often last for a shorter time than ancient structures. Why does this happen, and should governments require longer-lasting construction standards?",
+      "speakingPart3Questions": [
+        "Why do some historical monuments survive better than modern buildings?",
+        "Should cities invest more in durable materials even if initial construction costs are higher?"
+      ],
+      "playbookIdeaKeywords": [
+        "material longevity",
+        "lifecycle cost",
+        "self-healing infrastructure"
+      ],
+      "playbookSentencePatterns": [
+        "Unlike modern X, which degrades when exposed to Y, ancient Z actively strengthened over time.",
+        "Prioritizing durability at the design stage can significantly reduce maintenance emissions."
+      ]
+    }
+  },
+  {
+    "id": "world-152",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "What Drives Seasonal Monsoon Winds Across Asia?",
+    "questionHookEn": "Why do entire wind systems reverse direction across South and Southeast Asia every six months?",
+    "questionHookVi": "Vì sao toàn bộ hệ thống gió trên khu vực nam và đông nam châu Á lại đảo chiều theo chu kỳ mỗi sáu tháng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-152",
+    "sections": [
+      {
+        "id": "w152-s1",
+        "originalEn": "A monsoon is a seasonal reversal of prevailing winds caused largely by the different rates at which land and ocean heat up and cool down. Because water has a much higher heat capacity than soil and rock, oceans warm slowly in spring and summer while continents heat up rapidly.",
+        "simpleEn": "A monsoon happens when main winds switch direction with the seasons. Land warms up and cools down much faster than ocean water, which creates shifting pressure zones.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a seasonal reversal of prevailing winds",
+            "roleOrMeaningVi": "nêu định nghĩa cốt lõi: sự đảo chiều theo mùa của hướng gió thịnh hành",
+            "simpleNoteEn": "Defines what a monsoon actually is."
+          },
+          {
+            "chunkEn": "water has a much higher heat capacity than soil and rock",
+            "roleOrMeaningVi": "giải thích nguyên nhân vật lý khiến đại dương nóng lên và nguội đi chậm hơn đất liền",
+            "simpleNoteEn": "Gives the physical reason for temperature differences."
+          }
+        ],
+        "viMeaning": "Gió mùa là hiện tượng đảo chiều theo mùa của các luồng gió thịnh hành, chủ yếu do đất liền và đại dương hấp thụ rồi tỏa nhiệt với tốc độ khác nhau. Vì nước có nhiệt dung cao hơn đất đá rất nhiều, đại dương ấm lên chậm vào mùa xuân và mùa hè trong khi lục địa nóng lên nhanh chóng.",
+        "vocabNotes": [
+          {
+            "termEn": "prevailing winds",
+            "meaningInContextVi": "các luồng gió thổi theo hướng chủ đạo trong khu vực",
+            "simpleEn": "the most common wind direction in a region",
+            "collocationEn": "reversal of prevailing winds"
+          },
+          {
+            "termEn": "heat capacity",
+            "meaningInContextVi": "khả năng tích giữ nhiệt của một chất",
+            "simpleEn": "the amount of heat needed to raise a material's temperature",
+            "collocationEn": "high heat capacity"
+          }
+        ]
+      },
+      {
+        "id": "w152-s2",
+        "originalEn": "In summer, rising warm air creates low atmospheric pressure over Asia, drawing moisture-laden winds inland from the Indian and Pacific Oceans. As this humid air rises over mountains such as the Himalayas and Western Ghats, it cools and drops heavy rain, whereas in winter the cold continent builds high pressure that pushes dry air back toward the sea.",
+        "simpleEn": "In summer, warm air rises over Asia and pulls wet ocean air onto the land, bringing heavy rain when it meets mountains. In winter, cool land creates high pressure that pushes dry air out to sea.",
+        "meaningChunks": [
+          {
+            "chunkEn": "drawing moisture-laden winds inland",
+            "roleOrMeaningVi": "diễn tả vùng áp thấp hút gió mang đầy hơi ẩm từ đại dương vào sâu trong đất liền",
+            "simpleNoteEn": "Shows how summer rain is transported."
+          },
+          {
+            "chunkEn": "pushes dry air back toward the sea",
+            "roleOrMeaningVi": "chỉ cơ chế đảo ngược vào mùa đông khi khối không khí lạnh nén xuống đẩy gió khô ra biển",
+            "simpleNoteEn": "Completes the winter half of the cycle."
+          }
+        ],
+        "viMeaning": "Vào mùa hè, không khí ấm bốc lên tạo thành vùng áp suất thấp trên lục địa châu Á, hút các luồng gió mang nhiều hơi ẩm từ Ấn Độ Dương và Thái Bình Dương vào đất liền. Khi luồng khí ẩm này dâng cao qua các dãy núi như Himalaya hay dãy Tây Ghats, hơi nước ngưng tụ gây mưa lớn; ngược lại vào mùa đông, lục địa lạnh tạo áp cao đẩy không khí khô trở lại biển.",
+        "vocabNotes": [
+          {
+            "termEn": "moisture-laden winds",
+            "meaningInContextVi": "những luồng gió mang đậm hơi ẩm",
+            "simpleEn": "winds carrying large amounts of water vapor",
+            "collocationEn": "draw moisture-laden air inland"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Meteorological records confirm Asian monsoon circulation is driven by differential land-sea heating, seasonal shifts of the Intertropical Convergence Zone, and topographic lifting.",
+    "sources": [
+      {
+        "title": "Monsoon Circulation Overview",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích cơ chế khí tượng phổ thông dựa trên nguyên lý nhiệt động lực học đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w152-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do summer monsoon winds blow from the ocean onto the Asian continent?",
+        "promptVi": "Vì sao gió mùa mùa hè thổi từ đại dương vào lục địa châu Á?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Rapidly warming land creates low pressure that pulls in cooler, moist ocean air."
+          },
+          {
+            "id": "b",
+            "textEn": "The ocean heats up faster than the land and forces air upward."
+          },
+          {
+            "id": "c",
+            "textEn": "Winter snow in the Himalayas melts and reverses Earth's rotation."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Land heats up faster than water in summer, creating a low-pressure area that draws in moist winds from the cooler ocean.",
+        "explanationVi": "Đất liền nóng nhanh hơn nước biển vào mùa hè, tạo ra vùng áp thấp hút luồng gió ẩm từ đại dương mát hơn vào bờ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do farming communities adapt when monsoon rains arrive late or fall unevenly?",
+      "Why is accurate seasonal monsoon forecasting crucial for food security across Asia?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Changing rainfall patterns and extreme monsoons threaten agriculture in many developing nations. What steps can governments take to help rural communities adapt?",
+      "speakingPart3Questions": [
+        "How strongly does seasonal weather shape local architecture and farming in your country?",
+        "Should countries invest more in water reservoirs or flood-resilient cities?"
+      ],
+      "playbookIdeaKeywords": [
+        "seasonal rainfall variability",
+        "agricultural resilience",
+        "early warning systems"
+      ],
+      "playbookSentencePatterns": [
+        "Because X heats more rapidly than Y, a pressure gradient develops that drives Z.",
+        "Investing in flood-resilient drainage helps societies cope with erratic seasonal downpours."
+      ]
+    }
+  },
+  {
+    "id": "world-153",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "How Do Mountain Rice Terraces Manage Water Without Pumps?",
+    "questionHookEn": "How have mountain communities irrigated stepped rice fields for centuries using only gravity and shared rules?",
+    "questionHookVi": "Các cộng đồng vùng núi đã dẫn nước tưới cho ruộng bậc thang suốt hàng trăm năm mà không cần máy bơm như thế nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-153",
+    "sections": [
+      {
+        "id": "w153-s1",
+        "originalEn": "Across steep slopes in places such as Bali in Indonesia and Ifugao in the Philippines, farmers carved contour terraces lined with compacted clay to hold shallow standing water. Mountain springs and forest streams feed the highest plots first, and small notches, wooden gates, and bamboo pipes let water spill gently from terrace to terrace by gravity.",
+        "simpleEn": "Mountain farmers carved flat steps into steep hills and packed the edges with clay to hold water. Streams enter the top fields and slowly flow downward from step to step through simple gates and bamboo tubes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "lined with compacted clay to hold shallow standing water",
+            "roleOrMeaningVi": "chỉ kỹ thuật đắp bờ đất sét nện chặt để giữ lớp nước nông cho cây lúa",
+            "simpleNoteEn": "Explains how terraces avoid leaking down the slope."
+          },
+          {
+            "chunkEn": "spill gently from terrace to terrace by gravity",
+            "roleOrMeaningVi": "diễn tả cách dòng nước chảy tràn êm nhẹ từ bậc cao xuống bậc thấp nhờ trọng lực tự nhiên",
+            "simpleNoteEn": "Shows zero-energy water transport."
+          }
+        ],
+        "viMeaning": "Trên những sườn dốc ở các vùng như Bali tại Indonesia hay Ifugao tại Philippines, nông dân đào các bậc ruộng theo đường đồng mức và đắp bờ đất sét nện chặt để giữ lớp nước nông. Suối núi và dòng chảy từ rừng cấp nước cho những thửa cao nhất trước, rồi các khe tràn nhỏ, cửa gỗ và ống tre dẫn nước chảy nhẹ từ bậc này sang bậc khác nhờ trọng lực.",
+        "vocabNotes": [
+          {
+            "termEn": "compacted clay",
+            "meaningInContextVi": "đất sét được đầm nén chặt",
+            "simpleEn": "clay soil pressed tightly so water cannot easily leak through",
+            "collocationEn": "line embankments with compacted clay"
+          },
+          {
+            "termEn": "contour terraces",
+            "meaningInContextVi": "ruộng bậc thang men theo đường đồng mức sườn núi",
+            "simpleEn": "stepped fields shaped to follow the natural curve of a hill",
+            "collocationEn": "carve contour terraces"
+          }
+        ]
+      },
+      {
+        "id": "w153-s2",
+        "originalEn": "Because upstream farmers could easily drain all the water before it reached lower slopes, terraced hydrology depends just as much on social organization as on engineering. In Bali's traditional Subak system, water temples coordinate synchronized planting and flooding schedules so every farm receives water and crop pests have no continuous food supply.",
+        "simpleEn": "Because upper fields could block water from lower ones, communities share strict rules. In Bali's Subak tradition, water temples help villages plant and flood fields together so everyone gets water and pests decline.",
+        "meaningChunks": [
+          {
+            "chunkEn": "depends just as much on social organization as on engineering",
+            "roleOrMeaningVi": "nhấn mạnh hệ thống thủy lợi bậc thang đòi hỏi sự phối hợp cộng đồng ngang bằng với kỹ thuật đắp ruộng",
+            "simpleNoteEn": "Links physical design with cultural governance."
+          },
+          {
+            "chunkEn": "coordinate synchronized planting and flooding schedules",
+            "roleOrMeaningVi": "nêu vai trò điều phối lịch gieo trồng và dẫn nước đồng bộ giữa các hộ dân",
+            "simpleNoteEn": "Explains how water sharing and pest control work together."
+          }
+        ],
+        "viMeaning": "Vì nông dân ở vùng cao hoàn toàn có thể giữ hết nước trước khi chảy xuống sườn thấp, thủy văn ruộng bậc thang phụ thuộc vào tổ chức xã hội không kém gì kỹ thuật xây dựng. Trong hệ thống truyền thống ở Bali, các đền nước điều phối lịch gieo trồng và xả nước đồng bộ để mọi thửa ruộng đều đủ nước và sâu bệnh không có nguồn thức ăn liên tục.",
+        "vocabNotes": [
+          {
+            "termEn": "synchronized planting",
+            "meaningInContextVi": "lịch gieo cấy đồng loạt theo cùng thời điểm",
+            "simpleEn": "planting crops across neighboring farms at the same time",
+            "collocationEn": "synchronized planting schedule"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Hydrological and anthropological studies of Balinese Subak and Ifugao terraces show gravity-fed contour irrigation reduces erosion while coordinated fallow flooding limits rice pests.",
+    "sources": [
+      {
+        "title": "Agricultural Terracing and Irrigation Systems",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích kỹ thuật và văn hóa canh tác ruộng bậc thang dựa trên tư liệu đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w153-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do villages in Bali's Subak system plant and flood their terraces on a shared schedule?",
+        "promptVi": "Vì sao các làng trong hệ thống thủy lợi truyền thống ở Bali cùng gieo trồng và dẫn nước theo lịch chung?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "To generate electricity for mountain water pumps."
+          },
+          {
+            "id": "b",
+            "textEn": "To harden the clay embankments before any rain falls."
+          },
+          {
+            "id": "c",
+            "textEn": "To share upstream water fairly and disrupt pest lifecycles across fields."
+          }
+        ],
+        "correctOptionId": "c",
+        "explanationSimpleEn": "Shared schedules make sure lower farms get enough water and stop pests from moving from field to field.",
+        "explanationVi": "Lịch chung đảm bảo ruộng ở phía dưới nhận đủ nước và cắt đứt chuỗi thức ăn khiến sâu bệnh khó di chuyển giữa các thửa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What modern resource-management problems resemble sharing water along a mountain slope?",
+      "Why is it important to protect both the physical landscape and the community traditions behind heritage farms?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Traditional farming methods are often replaced by industrial techniques. To what extent should governments preserve traditional agricultural practices as cultural heritage?",
+      "speakingPart3Questions": [
+        "What can modern environmental planners learn from traditional community water sharing?",
+        "Why do younger generations often leave mountain farming villages for cities?"
+      ],
+      "playbookIdeaKeywords": [
+        "collective resource governance",
+        "ecological heritage",
+        "gravity-fed irrigation"
+      ],
+      "playbookSentencePatterns": [
+        "Beyond preserving scenic landscapes, traditional systems offer tested models for equitable resource sharing.",
+        "Without community cooperation, even clever physical engineering fails to function fairly."
+      ]
+    }
+  },
+  {
+    "id": "world-154",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "How Do Glaciers Carve Deep Coastal Fjords?",
+    "questionHookEn": "Why do narrow ocean inlets in Norway, Chile, and New Zealand drop hundreds of meters deep between towering cliffs?",
+    "questionHookVi": "Vì sao những vịnh biển hẹp ở Na Uy, Chile hay New Zealand lại sâu tới hàng trăm mét giữa các vách đá dựng đứng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-154",
+    "sections": [
+      {
+        "id": "w154-s1",
+        "originalEn": "A fjord begins long before the ocean ever reaches it. During past ice ages, massive valley glaciers flowed slowly downhill toward the coast, scraping bedrock with trapped stones and boulders like giant sandpaper to turn V-shaped river valleys into deep, steep-sided U-shaped troughs.",
+        "simpleEn": "Fjords were carved by giant rivers of ice during ice ages. As thick glaciers moved toward the sea, rocks frozen inside the ice ground away the valley floor and walls into a deep U shape.",
+        "meaningChunks": [
+          {
+            "chunkEn": "scraping bedrock with trapped stones and boulders like giant sandpaper",
+            "roleOrMeaningVi": "ví von sinh động cách đá cuội mắc trong băng mài mòn nền đá cứng bên dưới",
+            "simpleNoteEn": "Explains glacial abrasion clearly."
+          },
+          {
+            "chunkEn": "turn V-shaped river valleys into deep, steep-sided U-shaped troughs",
+            "roleOrMeaningVi": "chỉ sự biến đổi hình dạng thung lũng từ chữ V do sông xói sang chữ U dốc đứng do băng bào",
+            "simpleNoteEn": "Highlights the classic landform signature of glaciers."
+          }
+        ],
+        "viMeaning": "Vịnh hẹp fjord bắt đầu hình thành từ rất lâu trước khi nước biển tràn vào. Trong các kỷ băng hà trước đây, những sông băng thung lũng khổng lồ trượt chậm xuống phía bờ biển, dùng đá cuội và tảng đá mắc bên trong để mài mòn nền đá gốc như tờ giấy nhám khổng lồ, biến thung lũng sông hình chữ V thành lòng máng hình chữ U sâu và dốc đứng.",
+        "vocabNotes": [
+          {
+            "termEn": "bedrock",
+            "meaningInContextVi": "tầng đá gốc cứng nằm dưới lớp đất bề mặt",
+            "simpleEn": "solid rock beneath soil and loose sediment",
+            "collocationEn": "scrape underlying bedrock"
+          },
+          {
+            "termEn": "U-shaped troughs",
+            "meaningInContextVi": "lòng thung lũng dạng máng chữ U",
+            "simpleEn": "deep valleys with flat bottoms and very steep walls",
+            "collocationEn": "carve U-shaped troughs"
+          }
+        ]
+      },
+      {
+        "id": "w154-s2",
+        "originalEn": "Because thick ice is slightly buoyant only when it floats, heavy glaciers continued grinding well below modern sea level until they reached open water. When the climate warmed and the ice melted, rising seas flooded the sunken valleys, leaving a shallower rocky ridge called a sill near the entrance where the glacier had thinned and dropped debris.",
+        "simpleEn": "Heavy glaciers carved troughs deeper than today's sea level. When the ice melted and seas rose, ocean water filled these deep valleys, while a shallower rock ridge stayed near the mouth.",
+        "meaningChunks": [
+          {
+            "chunkEn": "continued grinding well below modern sea level",
+            "roleOrMeaningVi": "giải thích vì sao đáy vịnh fjord sâu hơn mực nước biển hiện tại rất nhiều",
+            "simpleNoteEn": "Explains extreme fjord depth."
+          },
+          {
+            "chunkEn": "leaving a shallower rocky ridge called a sill near the entrance",
+            "roleOrMeaningVi": "chỉ đặc điểm ngưỡng đá nông ở cửa vịnh nơi băng từng mỏng đi và bồi lắng vụn đá",
+            "simpleNoteEn": "Defines a key feature of fjords."
+          }
+        ],
+        "viMeaning": "Do lớp băng dày chỉ nổi nhẹ khi gặp nước sâu, các sông băng nặng nề tiếp tục bào sâu xuống dưới mực nước biển hiện đại cho tới khi chạm vùng nước mở. Khi khí hậu ấm lên và băng tan, nước biển dâng tràn vào các thung lũng bị nhấn chìm, để lại một dải đá nông gọi là ngưỡng cửa vịnh nơi sông băng từng mỏng đi và trút lại trầm tích.",
+        "vocabNotes": [
+          {
+            "termEn": "shallower rocky ridge",
+            "meaningInContextVi": "dải gờ đá nông hơn so với lòng vịnh",
+            "simpleEn": "a raised underwater rock barrier across a fjord's mouth",
+            "collocationEn": "shallow entrance sill"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Glaciological mapping confirms fjords are overdeepened glacial valleys flooded by post-glacial sea-level rise, typically bounded at their mouths by bedrock or moraine sills.",
+    "sources": [
+      {
+        "title": "Fjord Formation and Glacial Erosion",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích quá trình địa chất hình thành vịnh băng hà dựa trên bằng chứng địa mạo đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w154-q1",
+        "type": "paraphrase_match",
+        "promptEn": "What created the steep U-shaped walls and deep floor of a fjord?",
+        "promptVi": "Yếu tố nào đã tạo nên vách dốc hình chữ U và lòng sâu của một vịnh fjord?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Massive ice-age glaciers grinding down valleys before the sea flooded them."
+          },
+          {
+            "id": "b",
+            "textEn": "Ocean waves carving horizontally into flat sandy beaches."
+          },
+          {
+            "id": "c",
+            "textEn": "Underwater volcanoes collapsing along a straight fault line."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Thick glaciers carved deep U-shaped valleys during ice ages, and ocean water filled them later when the ice melted.",
+        "explanationVi": "Các sông băng dày đã bào thành thung lũng chữ U sâu trong kỷ băng hà, sau đó nước biển tràn vào khi băng tan."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do dramatic coastal landscapes like fjords attract heavy cruise tourism, and how can they be protected?",
+      "What signs of past ice ages can still be seen in Earth's landscapes today?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Natural wonders such as fjords and glaciers attract millions of tourists every year, sometimes damaging fragile ecosystems. Should visitor numbers to fragile natural sites be strictly capped?",
+      "speakingPart3Questions": [
+        "How can coastal regions balance tourism income with marine conservation?",
+        "Why are people fascinated by dramatic landscapes shaped over thousands of years?"
+      ],
+      "playbookIdeaKeywords": [
+        "glacial landforms",
+        "overtourism pressure",
+        "carrying capacity"
+      ],
+      "playbookSentencePatterns": [
+        "Shaped over millennia by slow geological forces, fragile landscapes cannot recover rapidly from modern disruption.",
+        "Limiting vessel access helps protect deep-water habitats from pollution and noise."
+      ]
+    }
+  },
+  {
+    "id": "world-155",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "Why Did Ancient Egyptian Papyrus Scrolls Last for Millennia?",
+    "questionHookEn": "How can fragile plant-fiber sheets written 3,500 years ago still be read clearly today?",
+    "questionHookVi": "Vì sao những cuộn giấy làm từ sợi thực vật mỏng manh viết cách đây 3.500 năm vẫn có thể đọc rõ đến ngày nay?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-155",
+    "sections": [
+      {
+        "id": "w155-s1",
+        "originalEn": "Ancient Egyptians made papyrus sheets from the tall Cyperus papyrus sedge that grew abundantly along the Nile River. Artisans sliced the pith into thin strips, laid two layers at right angles, and pressed them together while wet so the plant's natural sap glued the fibers into a smooth writing surface.",
+        "simpleEn": "Egyptians made papyrus from reeds along the Nile. They placed wet strips in two crossing layers and pressed them flat so the plant's sticky juice bonded the sheet together.",
+        "meaningChunks": [
+          {
+            "chunkEn": "laid two layers at right angles",
+            "roleOrMeaningVi": "mô tả cách xếp hai lớp dải cây vuông góc với nhau để tờ giấy bền chắc theo cả hai chiều",
+            "simpleNoteEn": "Explains the criss-cross structure of papyrus."
+          },
+          {
+            "chunkEn": "so the plant's natural sap glued the fibers",
+            "roleOrMeaningVi": "chỉ chất nhựa tự nhiên của cây giúp các sợi liên kết khi được ép khô",
+            "simpleNoteEn": "Shows no synthetic glue was required."
+          }
+        ],
+        "viMeaning": "Người Ai Cập cổ đại làm giấy papyrus từ loài cói cao mọc dày dọc sông Nile. Thợ thủ công xẻ phần lõi thành từng dải mỏng, xếp hai lớp vuông góc với nhau rồi ép khi còn ẩm để nhựa tự nhiên của cây kết dính các sợi thành bề mặt viết láng mịn.",
+        "vocabNotes": [
+          {
+            "termEn": "at right angles",
+            "meaningInContextVi": "đặt vuông góc 90 độ với nhau",
+            "simpleEn": "forming a 90-degree cross pattern",
+            "collocationEn": "layer strips at right angles"
+          },
+          {
+            "termEn": "smooth writing surface",
+            "meaningInContextVi": "bề mặt phẳng mịn để viết mực",
+            "simpleEn": "an even page suitable for ink and pens",
+            "collocationEn": "create a smooth writing surface"
+          }
+        ]
+      },
+      {
+        "id": "w155-s2",
+        "originalEn": "Papyrus rapidly molds and decays in humid climates, which is why very few scrolls survived from wet regions like the Nile Delta or ancient Greece. However, Egypt's arid desert sands, sealed rock tombs, and dry rubbish mounds such as Oxyrhynchus blocked moisture and fungi, preserving tens of thousands of letters, contracts, and literary texts.",
+        "simpleEn": "Papyrus rots quickly in damp places, so few scrolls survived near wet coasts. In Egypt's dry desert tombs and buried sand mounds, lack of moisture kept fungi away and saved thousands of ancient texts.",
+        "meaningChunks": [
+          {
+            "chunkEn": "rapidly molds and decays in humid climates",
+            "roleOrMeaningVi": "giải thích lý do giấy papyrus rất dễ mốc hỏng ở những vùng ẩm ướt",
+            "simpleNoteEn": "Explains preservation bias in archaeology."
+          },
+          {
+            "chunkEn": "blocked moisture and fungi, preserving tens of thousands of letters",
+            "roleOrMeaningVi": "chỉ điều kiện sa mạc khô ráo đã ngăn ẩm và nấm mốc, giữ nguyên hàng chục nghìn văn bản cổ",
+            "simpleNoteEn": "Highlights why desert sites are rich archives."
+          }
+        ],
+        "viMeaning": "Giấy papyrus nhanh chóng bị mốc và phân hủy trong khí hậu ẩm, đó là lý do rất ít cuộn giấy còn sót lại từ các vùng ẩm ướt như đồng bằng châu thổ sông Nile hay Hy Lạp cổ đại. Tuy nhiên, cát sa mạc khô cằn, lăng mộ đá niêm phong và những gò phế liệu khô ráo như ở Oxyrhynchus đã ngăn hơi ẩm và nấm mốc, bảo tồn hàng chục nghìn bức thư, hợp đồng và tác phẩm văn học.",
+        "vocabNotes": [
+          {
+            "termEn": "arid desert sands",
+            "meaningInContextVi": "lớp cát sa mạc khô hạn kéo dài",
+            "simpleEn": "extremely dry desert ground with almost no rainfall",
+            "collocationEn": "preserved in arid conditions"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Archaeological finds confirm papyrus cellulose survives millennia mainly in hyper-arid contexts, explaining why most extant Greco-Roman and Egyptian papyri come from Upper and Middle Egypt.",
+    "sources": [
+      {
+        "title": "Papyrus Manufacture and Preservation",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích vật liệu học và khảo cổ học phổ thông dựa trên tư liệu đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w155-q1",
+        "type": "cause_effect",
+        "promptEn": "Why have far more ancient papyrus documents been found in dry Egyptian desert sites than in wet coastal cities?",
+        "promptVi": "Vì sao người ta tìm thấy nhiều tài liệu papyrus cổ ở vùng sa mạc khô ráo của Ai Cập hơn hẳn các thành phố ven biển ẩm ướt?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Dry sand prevented moisture and mold from breaking down the plant fibers."
+          },
+          {
+            "id": "b",
+            "textEn": "Coastal cities banned writing on papyrus."
+          },
+          {
+            "id": "c",
+            "textEn": "Desert builders coated every scroll in molten glass."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Moisture lets mold destroy plant fibers quickly, whereas dry desert sand keeps bacteria and fungi inactive.",
+        "explanationVi": "Độ ẩm tạo điều kiện cho nấm mốc phá hủy sợi thực vật nhanh chóng, còn cát sa mạc khô ráo khiến vi khuẩn và nấm không thể phát triển."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How might our picture of ancient history be skewed because dry regions preserve more texts than humid ones?",
+      "Could modern digital storage formats face similar risks of disappearing over future centuries?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Museums today digitize fragile ancient manuscripts so anyone can read them online. Do the benefits of digital access outweigh the risks of relying less on physical archives?",
+      "speakingPart3Questions": [
+        "Why is everyday writing like receipts and personal letters valuable to historians?",
+        "How do you think future historians will study the digital records of our century?"
+      ],
+      "playbookIdeaKeywords": [
+        "archival preservation",
+        "climatic bias",
+        "cultural memory"
+      ],
+      "playbookSentencePatterns": [
+        "What survives in the archaeological record often reflects local climate rather than historical importance.",
+        "Digitizing fragile manuscripts protects original artifacts from handling while widening scholarly access."
+      ]
+    }
+  },
+  {
+    "id": "world-156",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "Why Do Soggy Peatlands Store More Carbon Than Forests?",
+    "questionHookEn": "How can boggy mosses covering just 3 percent of Earth's land hold twice as much carbon as all the world's forests?",
+    "questionHookVi": "Làm sao những vùng đất than bùn ẩm ướt chỉ chiếm 3 phần trăm diện tích đất liền lại lưu giữ lượng carbon gấp đôi toàn bộ rừng trên thế giới?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-156",
+    "sections": [
+      {
+        "id": "w156-s1",
+        "originalEn": "In healthy forests, trees absorb carbon dioxide, yet fallen leaves and dead trunks quickly decay on the forest floor and return much of that carbon to the air. In peatlands, however, waterlogging fills nearly every soil pore, blocking oxygen from entering and dramatically slowing down the aerobic microbes that normally break down dead moss and sedges.",
+        "simpleEn": "In normal forests, dead leaves rot quickly and release carbon back into the sky. In soggy peatlands, water blocks oxygen so microbes cannot break down dead plants, allowing carbon to pile up underground.",
+        "meaningChunks": [
+          {
+            "chunkEn": "waterlogging fills nearly every soil pore, blocking oxygen",
+            "roleOrMeaningVi": "chỉ trạng thái ngập nước bít kín khe đất khiến khí oxy không thể thấm xuống",
+            "simpleNoteEn": "Explains the anaerobic soil condition."
+          },
+          {
+            "chunkEn": "dramatically slowing down the aerobic microbes",
+            "roleOrMeaningVi": "nêu hệ quả là các vi sinh vật ưa oxy phân hủy xác thực vật hoạt động chậm hẳn lại",
+            "simpleNoteEn": "Shows why decomposition stalls."
+          }
+        ],
+        "viMeaning": "Trong rừng khỏe mạnh, cây xanh hấp thụ khí CO2, nhưng lá rụng và thân cây chết nhanh chóng phân hủy trên mặt đất rồi trả lại phần lớn lượng carbon đó vào không khí. Ngược lại ở vùng đất than bùn, tình trạng úng nước lấp kín hầu hết khe hở trong đất, ngăn oxy xâm nhập và làm chậm đáng kể hoạt động của các vi sinh vật hiếu khí vốn phân hủy rêu và cỏ cói chết.",
+        "vocabNotes": [
+          {
+            "termEn": "waterlogging",
+            "meaningInContextVi": "tình trạng đất bị bão hòa và ngập úng nước",
+            "simpleEn": "saturation of soil with water so air spaces disappear",
+            "collocationEn": "prevent soil waterlogging"
+          },
+          {
+            "termEn": "aerobic microbes",
+            "meaningInContextVi": "vi sinh vật cần oxy để phân giải chất hữu cơ",
+            "simpleEn": "tiny organisms that require oxygen to decompose matter",
+            "collocationEn": "slow down aerobic microbes"
+          }
+        ]
+      },
+      {
+        "id": "w156-s2",
+        "originalEn": "Year after year, partially decayed Sphagnum moss and plant roots stack up as dense peat layers that can grow several meters thick over millennia. Because peatlands cover only about 3 percent of Earth's land yet store roughly twice as much carbon as all forest biomass combined, draining them for farms or fuel exposes the carbon to oxygen and triggers massive emissions.",
+        "simpleEn": "Dead moss piles up slowly into thick layers of peat over thousands of years. Although peatlands cover just 3 percent of land, draining them lets oxygen in and turns a huge carbon sink into a major pollution source.",
+        "meaningChunks": [
+          {
+            "chunkEn": "stack up as dense peat layers that can grow several meters thick",
+            "roleOrMeaningVi": "diễn tả quá trình tích tụ chậm qua hàng nghìn năm tạo thành tầng than bùn dày nhiều mét",
+            "simpleNoteEn": "Explains long-term carbon accumulation."
+          },
+          {
+            "chunkEn": "draining them for farms or fuel exposes the carbon to oxygen",
+            "roleOrMeaningVi": "cảnh báo việc rút cạn nước làm đất than bùn tiếp xúc với oxy và giải phóng lượng lớn khí nhà kính",
+            "simpleNoteEn": "Connects wetland drainage to climate emissions."
+          }
+        ],
+        "viMeaning": "Năm này qua năm khác, lớp rêu và rễ cây phân hủy dở dang chất chồng thành các tầng than bùn đặc quánh có thể dày tới vài mét qua hàng thiên niên kỷ. Vì đất than bùn chỉ chiếm khoảng 3 phần trăm diện tích đất liền nhưng chứa lượng carbon gấp đôi toàn bộ sinh khối rừng cộng lại, việc tháo nước làm nông nghiệp hay khai thác nhiên liệu sẽ khiến carbon tiếp xúc với oxy và gây phát thải khổng lồ.",
+        "vocabNotes": [
+          {
+            "termEn": "forest biomass",
+            "meaningInContextVi": "tổng khối lượng vật chất sinh học của cây rừng",
+            "simpleEn": "the total mass of living trees and plants in forests",
+            "collocationEn": "global forest biomass"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Global wetland inventories estimate peatlands occupy roughly 3 percent of land area while storing around 500 to 600 gigatonnes of carbon, roughly double global forest biomass.",
+    "sources": [
+      {
+        "title": "Peatlands and Global Carbon Storage",
+        "publisher": "Royal Society",
+        "scopeNoteVi": "Giải thích chu trình carbon đất ngập nước dựa trên số liệu sinh thái học đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w156-q1",
+        "type": "cause_effect",
+        "promptEn": "What happens when a peatland is drained for agriculture?",
+        "promptVi": "Điều gì xảy ra khi một vùng đất than bùn bị rút cạn nước để làm nông nghiệp?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Oxygen enters the peat, microbes speed up decay, and stored carbon escapes into the air."
+          },
+          {
+            "id": "b",
+            "textEn": "Moss grows twice as fast and locks away extra carbon."
+          },
+          {
+            "id": "c",
+            "textEn": "The soil turns into solid limestone within one season."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Removing water lets oxygen enter the soil, allowing microbes to decompose the old peat and release carbon dioxide.",
+        "explanationVi": "Việc rút nước khiến oxy tràn vào đất, giúp vi sinh vật phân hủy nhanh lớp than bùn tích tụ lâu năm và giải phóng khí CO2."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do public climate campaigns focus heavily on planting trees while wetlands like peatlands receive less attention?",
+      "Should governments pay farmers to keep peatlands flooded instead of draining them for crops?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many climate policies focus mainly on planting new trees rather than protecting existing ecosystems such as wetlands and peatlands. Why is preserving existing natural carbon sinks so important?",
+      "speakingPart3Questions": [
+        "Are people in your country aware of the environmental value of wetlands and marshes?",
+        "How can governments resolve conflicts between farmland expansion and wetland protection?"
+      ],
+      "playbookIdeaKeywords": [
+        "natural carbon sink",
+        "wetland restoration",
+        "irreversible emissions"
+      ],
+      "playbookSentencePatterns": [
+        "Protecting intact ecosystems is often far more effective than trying to rebuild lost carbon stores from scratch.",
+        "Once waterlogged soils are drained, centuries of stored carbon can be released in a matter of decades."
+      ]
+    }
+  },
+  {
+    "id": "world-157",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "How Did Polynesian Navigators Cross Open Oceans Without Instruments?",
+    "questionHookEn": "How could ancient Pacific voyagers sail thousands of kilometers between tiny islands with no compass or GPS?",
+    "questionHookVi": "Làm thế nào những người đi biển Polynesia cổ đại có thể vượt hàng nghìn kilômét giữa các hòn đảo nhỏ mà không có la bàn hay định vị?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-157",
+    "sections": [
+      {
+        "id": "w157-s1",
+        "originalEn": "Long before European ships ventured out of sight of land, Polynesian wayfinders explored an immense triangle of the Pacific Ocean aboard double-hulled canoes. At night, navigators steered by memorizing a star compass, tracking over 200 stars as they rose and set at predictable points along the horizon.",
+        "simpleEn": "Polynesian sailors crossed the huge Pacific Ocean in double-hulled canoes without instruments. At night, they used a memorized map of where stars rise and set along the horizon to keep straight courses.",
+        "meaningChunks": [
+          {
+            "chunkEn": "memorizing a star compass",
+            "roleOrMeaningVi": "chỉ kỹ năng ghi nhớ hệ thống định hướng theo vị trí mọc và lặn của các ngôi sao trên đường chân trời",
+            "simpleNoteEn": "Describes non-instrument celestial navigation."
+          },
+          {
+            "chunkEn": "rose and set at predictable points along the horizon",
+            "roleOrMeaningVi": "giải thích tính quy luật ổn định của chuyển động sao giúp giữ hướng thuyền chính xác",
+            "simpleNoteEn": "Explains why horizon stars work as directional markers."
+          }
+        ],
+        "viMeaning": "Rất lâu trước khi tàu châu Âu dám rời xa tầm nhìn đất liền, các nhà hoa tiêu Polynesia đã khám phá một vùng tam giác rộng lớn trên Thái Bình Dương bằng thuyền hai thân. Vào ban đêm, họ lái thuyền nhờ ghi nhớ la bàn sao, theo dõi hơn 200 ngôi sao mọc và lặn tại những điểm ổn định dọc đường chân trời.",
+        "vocabNotes": [
+          {
+            "termEn": "double-hulled canoes",
+            "meaningInContextVi": "thuyền buồm có hai thân song song giúp giữ thăng bằng vượt sóng lớn",
+            "simpleEn": "stable ocean canoes built from two hulls joined by a deck",
+            "collocationEn": "sail double-hulled canoes"
+          },
+          {
+            "termEn": "wayfinders",
+            "meaningInContextVi": "những người dẫn đường truyền thống trên biển",
+            "simpleEn": "skilled traditional navigators who guide voyages by natural cues",
+            "collocationEn": "master wayfinders"
+          }
+        ]
+      },
+      {
+        "id": "w157-s2",
+        "originalEn": "When overcast skies hid the stars or daytime sun, wayfinders read subtle ocean swells bouncing and bending around unseen islands miles away. Approaching land, they watched seabirds such as terns and boobies flying home to roost at dusk, and spotted faint greenish light reflected onto cloud bellies above shallow coral lagoons.",
+        "simpleEn": "On cloudy days, sailors felt how ocean waves bounced off distant islands. Near land, they followed sea birds flying home in the evening and looked for green light reflected onto clouds from shallow lagoons.",
+        "meaningChunks": [
+          {
+            "chunkEn": "read subtle ocean swells bouncing and bending around unseen islands",
+            "roleOrMeaningVi": "mô tả khả năng cảm nhận nhịp sóng đại dương dội lại và uốn quanh những hòn đảo khuất tầm nhìn",
+            "simpleNoteEn": "Explains wave-pattern navigation."
+          },
+          {
+            "chunkEn": "faint greenish light reflected onto cloud bellies",
+            "roleOrMeaningVi": "chỉ dấu hiệu ánh sáng xanh nhạt từ đầm phá nông hắt lên đáy mây báo hiệu đất liền",
+            "simpleNoteEn": "Describes lagoon-glare spotting."
+          }
+        ],
+        "viMeaning": "Khi mây dày che khuất sao đêm hay mặt trời ban ngày, người dẫn đường đọc những con sóng ngầm tinh tế dội lại và uốn cong quanh các hòn đảo chưa nhìn thấy ở cách xa nhiều dặm. Khi đến gần bờ, họ quan sát chim biển như nhạn biển và chim điên bay về tổ lúc hoàng hôn, đồng thời nhận ra ánh xanh nhạt hắt lên đáy mây từ các đầm phá san hô nông.",
+        "vocabNotes": [
+          {
+            "termEn": "ocean swells",
+            "meaningInContextVi": "những đợt sóng dài truyền đi từ các vùng gió xa",
+            "simpleEn": "long, steady rolling waves traveling across open ocean",
+            "collocationEn": "detect subtle ocean swells"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Ethnographic accounts and experimental voyages such as Hokule'a demonstrate non-instrument Polynesian navigation combining horizon star bearings, swell refraction, and seabird flight patterns.",
+    "sources": [
+      {
+        "title": "Polynesian Navigation and Wayfinding",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích tri thức hàng hải truyền thống dựa trên tư liệu lịch sử và thực nghiệm đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w157-q1",
+        "type": "inference",
+        "promptEn": "How could a Polynesian navigator detect a hidden island when clouds blocked the stars?",
+        "promptVi": "Hoa tiêu Polynesia có thể nhận biết một hòn đảo khuất tầm mắt khi trời nhiều mây bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "By dropping metal anchors to measure ocean depth."
+          },
+          {
+            "id": "b",
+            "textEn": "By sensing wave swells refracted around islands and watching dusk seabird flights."
+          },
+          {
+            "id": "c",
+            "textEn": "By following magnetic iron needles floated in coconut bowls."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Wayfinders felt how ocean waves bent around islands and tracked seabirds flying back to land in the evening.",
+        "explanationVi": "Họ cảm nhận sóng biển bị uốn lệch khi gặp đảo và quan sát hướng chim biển bay về bờ vào buổi chiều tối."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do modern people often underestimate the scientific precision of oral and traditional knowledge systems?",
+      "Have GPS apps changed how well we pay attention to our physical surroundings?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern navigation apps make finding directions effortless, yet many people lose basic spatial awareness. Does relying on digital navigation tools bring more benefits or drawbacks?",
+      "speakingPart3Questions": [
+        "Why is it valuable for modern societies to preserve traditional skills like non-instrument sailing?",
+        "Do young people today navigate differently from their grandparents?"
+      ],
+      "playbookIdeaKeywords": [
+        "indigenous environmental knowledge",
+        "spatial cognition",
+        "oral tradition"
+      ],
+      "playbookSentencePatterns": [
+        "Far from relying on guesswork, traditional navigation demanded disciplined observation of natural patterns.",
+        "While digital tools boost convenience, overreliance can weaken everyday spatial awareness."
+      ]
+    }
+  },
+  {
+    "id": "world-158",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "Why Is the Atacama Desert So Extraordinarily Dry?",
+    "questionHookEn": "How can a coastal strip right next to the Pacific Ocean go years without a single drop of rain?",
+    "questionHookVi": "Vì sao một dải đất ven biển nằm sát ngay Thái Bình Dương lại có thể trải qua nhiều năm không có lấy một giọt mưa?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-158",
+    "sections": [
+      {
+        "id": "w158-s1",
+        "originalEn": "Stretching along northern Chile, the Atacama Desert is the driest non-polar desert on Earth, with some weather stations recording only a few millimeters of rain per decade. It sits trapped between two powerful geographic barriers: the towering Andes Mountains to the east and the cold Humboldt Current flowing northward along the Pacific coast.",
+        "simpleEn": "The Atacama Desert in Chile is the driest place outside the polar regions. It lies squeezed between the tall Andes Mountains on the east and icy Pacific ocean currents on the west.",
+        "meaningChunks": [
+          {
+            "chunkEn": "trapped between two powerful geographic barriers",
+            "roleOrMeaningVi": "nêu thế bị kẹp giữa hai rào cản địa lý lớn khiến hơi ẩm không thể lọt vào",
+            "simpleNoteEn": "Sets up the two-sided cause of extreme dryness."
+          },
+          {
+            "chunkEn": "cold Humboldt Current flowing northward along the Pacific coast",
+            "roleOrMeaningVi": "chỉ dòng hải lưu lạnh chảy ven bờ làm suy yếu quá trình bốc hơi tạo mưa",
+            "simpleNoteEn": "Identifies the oceanic factor."
+          }
+        ],
+        "viMeaning": "Trải dài dọc miền bắc Chile, sa mạc Atacama là sa mạc khô hạn nhất ngoài vùng cực trên Trái Đất, với một số trạm khí tượng chỉ ghi nhận vài milimét mưa mỗi thập kỷ. Nơi đây nằm kẹt giữa hai rào cản địa lý mạnh mẽ: dãy núi Andes cao ngất ở phía đông và hải lưu lạnh Humboldt chảy về phía bắc dọc bờ Thái Bình Dương.",
+        "vocabNotes": [
+          {
+            "termEn": "non-polar desert",
+            "meaningInContextVi": "sa mạc nằm ngoài khu vực hai cực",
+            "simpleEn": "a desert outside the Arctic and Antarctic ice zones",
+            "collocationEn": "driest non-polar desert"
+          },
+          {
+            "termEn": "geographic barriers",
+            "meaningInContextVi": "các rào cản địa hình tự nhiên",
+            "simpleEn": "natural features like mountain ranges that block air or movement",
+            "collocationEn": "blocked by geographic barriers"
+          }
+        ]
+      },
+      {
+        "id": "w158-s2",
+        "originalEn": "Moisture-heavy winds blowing westward from the Amazon Basin strike the Andes, rise, cool, and dump their rain on the eastern slopes, leaving dry descending air over Chile in a classic rain shadow. Meanwhile, the cold Humboldt Current chills coastal air so it holds little water vapor and resists rising into storm clouds, reinforced by sinking air from a persistent subtropical high-pressure belt.",
+        "simpleEn": "Wet air from the Amazon drops its rain on the eastern side of the Andes before reaching Chile. On the coast, cold ocean water keeps air cool and heavy, so clouds rarely rise to make rain, only fog.",
+        "meaningChunks": [
+          {
+            "chunkEn": "dump their rain on the eastern slopes, leaving dry descending air",
+            "roleOrMeaningVi": "giải thích hiệu ứng phơn và bóng mưa khi dãy Andes chặn hết hơi ẩm từ rừng Amazon",
+            "simpleNoteEn": "Explains the rain-shadow effect."
+          },
+          {
+            "chunkEn": "chills coastal air so it holds little water vapor and resists rising",
+            "roleOrMeaningVi": "chỉ cách nước biển lạnh làm không khí ven bờ ổn định và không bốc lên tạo mây mưa",
+            "simpleNoteEn": "Explains coastal temperature inversion."
+          }
+        ],
+        "viMeaning": "Những luồng gió ẩm thổi về phía tây từ lưu vực Amazon gặp dãy Andes phải dâng lên, lạnh đi và trút toàn bộ mưa xuống sườn đông, chỉ để lại luồng khí khô giáng xuống phía Chile theo hiệu ứng bóng mưa kinh điển. Trong khi đó, hải lưu lạnh Humboldt làm mát không khí ven biển khiến nó giữ rất ít hơi nước và khó bốc lên tạo mây dông, lại được tăng cường bởi khối khí giáng xuống từ đới áp cao cận nhiệt đới bền vững.",
+        "vocabNotes": [
+          {
+            "termEn": "rain shadow",
+            "meaningInContextVi": "vùng khuất mưa ở sườn khuất gió của dãy núi",
+            "simpleEn": "a dry area on the sheltered side of a mountain range",
+            "collocationEn": "lie in a rain shadow"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Climatological data confirm hyper-aridity in the Atacama results from the Andean rain shadow, upwelling cold Humboldt Current waters, and the Southeast Pacific subtropical anticyclone.",
+    "sources": [
+      {
+        "title": "Why the Atacama Desert Is So Dry",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích khí hậu sa mạc ven biển dựa trên quan sát vệ tinh và khí tượng đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w158-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does the nearby Pacific Ocean fail to bring heavy rain to the Atacama coast?",
+        "promptVi": "Vì sao Thái Bình Dương nằm ngay sát bên nhưng lại không mang mưa lớn cho bờ biển Atacama?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Cold coastal water chills the air, suppressing evaporation and upward cloud formation."
+          },
+          {
+            "id": "b",
+            "textEn": "High sand dunes physically wall off the sea breeze."
+          },
+          {
+            "id": "c",
+            "textEn": "Salt in Pacific seawater stops sunlight from reaching the ocean."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The cold Humboldt Current cools the air near the water so it stays heavy and stable instead of rising to form rain clouds.",
+        "explanationVi": "Hải lưu lạnh Humboldt làm mát lớp không khí sát mặt biển, khiến nó ổn định và không bốc lên cao để tạo mây mưa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How have local plants, insects, and human towns adapted to harvest moisture from coastal fog in the Atacama?",
+      "Why do astronomers love building giant telescopes in hyper-arid high-altitude deserts?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Extreme desert regions are increasingly used for solar power farms and astronomical observatories. What are the advantages and environmental concerns of developing remote desert areas?",
+      "speakingPart3Questions": [
+        "How does living in an extreme climate shape local housing and daily habits?",
+        "Should countries invest in technologies like fog harvesting to supply water to dry coastal towns?"
+      ],
+      "playbookIdeaKeywords": [
+        "rain-shadow effect",
+        "cold ocean current",
+        "fog harvesting"
+      ],
+      "playbookSentencePatterns": [
+        "Proximity to an ocean does not guarantee rainfall when cold currents stabilize coastal air.",
+        "By understanding local microclimates, engineers can capture alternative moisture sources such as coastal fog."
+      ]
+    }
+  },
+  {
+    "id": "world-159",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "Why Did Fermentation Become a Cornerstone of World Cuisines?",
+    "questionHookEn": "Why do cultures from Korea and Japan to France and Ethiopia all rely on controlled microbes to transform daily food?",
+    "questionHookVi": "Vì sao các nền văn hóa từ Hàn Quốc, Nhật Bản đến Pháp và Ethiopia đều dựa vào vi sinh vật có lợi để biến đổi thực phẩm hằng ngày?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-159",
+    "sections": [
+      {
+        "id": "w159-s1",
+        "originalEn": "Long before electric refrigerators existed, human communities needed ways to keep fresh harvests from spoiling within days. By salting vegetables, sealing jars, or adding starter cultures to milk and grain, cooks created salty, oxygen-poor environments where helpful lactic acid bacteria and yeasts thrived while dangerous spoilage microbes died off.",
+        "simpleEn": "Before refrigerators, people had to preserve harvests quickly. Adding salt or starter cultures helped friendly bacteria and yeasts grow and produce acids that kept harmful germs out.",
+        "meaningChunks": [
+          {
+            "chunkEn": "created salty, oxygen-poor environments",
+            "roleOrMeaningVi": "chỉ điều kiện nhiều muối và ít oxy do người chế biến chủ động tạo ra",
+            "simpleNoteEn": "Describes how cooks steer microbial competition."
+          },
+          {
+            "chunkEn": "helpful lactic acid bacteria and yeasts thrived while dangerous spoilage microbes died off",
+            "roleOrMeaningVi": "giải thích cơ chế vi sinh vật có lợi lấn át vi khuẩn gây hư hỏng thực phẩm",
+            "simpleNoteEn": "Explains preservation via microbial competition."
+          }
+        ],
+        "viMeaning": "Rất lâu trước khi tủ lạnh điện ra đời, các cộng đồng con người cần cách giữ cho nông sản tươi không bị hỏng chỉ sau vài ngày. Nhờ ướp muối rau củ, đậy kín hũ hoặc thêm men cái vào sữa và ngũ cốc, người nấu tạo ra môi trường mặn và ít oxy, nơi vi khuẩn axit lactic và nấm men có lợi phát triển mạnh còn vi khuẩn gây thối hỏng bị ức chế.",
+        "vocabNotes": [
+          {
+            "termEn": "starter cultures",
+            "meaningInContextVi": "men cái chứa vi sinh vật có lợi được cấy vào mẻ mới",
+            "simpleEn": "a small batch of helpful microbes used to start fermentation",
+            "collocationEn": "add a starter culture"
+          },
+          {
+            "termEn": "spoilage microbes",
+            "meaningInContextVi": "các vi sinh vật làm thực phẩm bị ôi thiu",
+            "simpleEn": "bacteria or molds that make food rot or become unsafe",
+            "collocationEn": "inhibit spoilage microbes"
+          }
+        ]
+      },
+      {
+        "id": "w159-s2",
+        "originalEn": "Fermentation did more than stretch food supplies through lean winters; it also unlocked nutrition and deepened flavor. Microbes break down hard-to-digest compounds such as lactose in dairy or phytates in grains, synthesize certain B vitamins, and produce savory amino acids and aromatic compounds behind foods from kimchi and miso to yogurt, injera, and sourdough bread.",
+        "simpleEn": "Fermentation also made food easier to digest and tastier. Microbes break down lactose and tough plant compounds while creating savory flavors found in kimchi, miso, yogurt, and sourdough.",
+        "meaningChunks": [
+          {
+            "chunkEn": "unlocked nutrition and deepened flavor",
+            "roleOrMeaningVi": "nêu hai giá trị cộng thêm của lên men bên cạnh việc bảo quản: tăng dinh dưỡng và làm đậm hương vị",
+            "simpleNoteEn": "Summarizes nutritional and culinary benefits."
+          },
+          {
+            "chunkEn": "break down hard-to-digest compounds",
+            "roleOrMeaningVi": "chỉ quá trình vi sinh vật phân giải trước các chất khó tiêu giúp cơ thể hấp thu tốt hơn",
+            "simpleNoteEn": "Gives examples like lactose and phytates."
+          }
+        ],
+        "viMeaning": "Quá trình lên men không chỉ kéo dài nguồn lương thực qua những mùa đông khắc nghiệt mà còn mở khóa giá trị dinh dưỡng và làm sâu sắc hương vị. Vi sinh vật phân giải các hợp chất khó tiêu như đường lactose trong sữa hay phytate trong ngũ cốc, tổng hợp một số vitamin nhóm B và tạo ra các axit amin đậm đà cùng hợp chất thơm đặc trưng cho những món như kim chi, tương miso, sữa chua, bánh injera và bánh mì men tự nhiên.",
+        "vocabNotes": [
+          {
+            "termEn": "savory amino acids",
+            "meaningInContextVi": "các axit amin tạo vị ngọt đạm umami",
+            "simpleEn": "protein building blocks that give food a rich, savory taste",
+            "collocationEn": "release savory amino acids"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Food microbiology confirms lactic acid fermentation lowers pH to inhibit pathogens while enzymatic breakdown increases mineral bioavailability and reduces lactose and anti-nutrients.",
+    "sources": [
+      {
+        "title": "Fermented Foods and Microbial Preservation",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích sinh hóa và dinh dưỡng thực phẩm lên men dựa trên nghiên cứu vi sinh đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w159-q1",
+        "type": "paraphrase_match",
+        "promptEn": "Besides keeping food from rotting, what nutritional advantage does fermentation provide?",
+        "promptVi": "Bên cạnh tác dụng chống hư hỏng, quá trình lên men còn mang lại lợi ích dinh dưỡng nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It removes all salt and water from fresh vegetables."
+          },
+          {
+            "id": "b",
+            "textEn": "It pre-digests tough compounds like lactose and improves nutrient availability."
+          },
+          {
+            "id": "c",
+            "textEn": "It doubles the total weight of protein in raw grains."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Microbes break down compounds such as lactose and phytates, making nutrients easier for our bodies to absorb.",
+        "explanationVi": "Vi sinh vật phân giải các chất khó tiêu như lactose và phytate, giúp cơ thể hấp thụ dưỡng chất dễ dàng hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Which traditional fermented food is most popular in your family, and how is it made?",
+      "Why are handmade fermented foods regaining popularity in an era of supermarket convenience?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Traditional food preparation methods are disappearing as people buy more ultra-processed convenience meals. Why is this happening, and what effects might it have on public health and culture?",
+      "speakingPart3Questions": [
+        "How do local climate and crops influence the preserved foods a culture invents?",
+        "Should schools teach basic food science and traditional cooking skills?"
+      ],
+      "playbookIdeaKeywords": [
+        "microbial preservation",
+        "culinary heritage",
+        "nutrient bioavailability"
+      ],
+      "playbookSentencePatterns": [
+        "Born out of practical necessity before refrigeration, fermentation evolved into a defining element of regional identity.",
+        "Replacing diverse fermented staples with uniform processed foods narrows both diet quality and cultural heritage."
+      ]
+    }
+  },
+  {
+    "id": "world-160",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "How Do Mangrove Forests Shield Coastlines and Trap Carbon?",
+    "questionHookEn": "How do mangrove trees survive daily salt tides while protecting coastal towns from storms?",
+    "questionHookVi": "Cây rừng ngập mặn làm thế nào để sống sót qua thủy triều mặn hằng ngày mà vẫn che chắn cho các thị trấn ven biển trước bão lớn?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-160",
+    "sections": [
+      {
+        "id": "w160-s1",
+        "originalEn": "Most land plants die quickly in salty waterlogged mud, yet mangroves thrive where rivers meet tropical oceans. Different species either filter out most salt at their root membranes or excrete excess salt through special glands on their leaves, while sending stilt-like aerial roots into the air to breathe oxygen when tides flood the mud.",
+        "simpleEn": "Most plants cannot live in salty mud, but mangroves have special tricks. Some block salt at their roots or push salt out through leaves, and others grow raised roots to breathe above high water.",
+        "meaningChunks": [
+          {
+            "chunkEn": "filter out most salt at their root membranes or excrete excess salt",
+            "roleOrMeaningVi": "nêu hai cơ chế sinh học đối phó độ mặn: lọc muối ở rễ hoặc tiết muối thừa qua lá",
+            "simpleNoteEn": "Explains salt tolerance adaptations."
+          },
+          {
+            "chunkEn": "sending stilt-like aerial roots into the air to breathe oxygen",
+            "roleOrMeaningVi": "mô tả hệ rễ chống và rễ thở vươn lên khỏi bùn ngập nước để lấy khí oxy",
+            "simpleNoteEn": "Explains survival in airless tidal mud."
+          }
+        ],
+        "viMeaning": "Hầu hết thực vật trên cạn nhanh chóng chết đi trong lớp bùn ngập mặn, nhưng cây ngập mặn lại phát triển mạnh ở nơi sông đổ ra đại dương nhiệt đới. Tùy loài, chúng có thể lọc bỏ phần lớn muối ngay tại màng rễ hoặc bài tiết lượng muối dư qua tuyến đặc biệt trên lá, đồng thời đâm hệ rễ khí sinh dạng cà kheo lên không trung để hấp thụ oxy khi thủy triều ngập bùn.",
+        "vocabNotes": [
+          {
+            "termEn": "excrete excess salt",
+            "meaningInContextVi": "bài tiết lượng muối dư thừa ra ngoài",
+            "simpleEn": "to push extra salt out of plant tissues",
+            "collocationEn": "excrete salt through leaf glands"
+          },
+          {
+            "termEn": "aerial roots",
+            "meaningInContextVi": "rễ khí sinh mọc nổi trên mặt bùn hoặc mặt nước",
+            "simpleEn": "roots growing above ground or water to absorb air",
+            "collocationEn": "tangled aerial roots"
+          }
+        ]
+      },
+      {
+        "id": "w160-s2",
+        "originalEn": "That dense tangle of underwater roots slows incoming storm waves, reducing wave height and trapping river silt so coastlines build up rather than washing away. In addition, leaves and roots buried in oxygen-poor tidal mud decay very slowly, locking away blue carbon several times faster per hectare than typical upland tropical forests.",
+        "simpleEn": "Their thick underwater roots weaken storm waves and catch mud to keep beaches from washing away. Dead leaves buried in wet mud rot slowly, storing huge amounts of coastal carbon.",
+        "meaningChunks": [
+          {
+            "chunkEn": "slows incoming storm waves, reducing wave height",
+            "roleOrMeaningVi": "chỉ vai trò lá chắn tự nhiên của rừng ngập mặn giúp triệt tiêu năng lượng sóng bão",
+            "simpleNoteEn": "Shows coastal disaster protection."
+          },
+          {
+            "chunkEn": "locking away blue carbon several times faster per hectare",
+            "roleOrMeaningVi": "nhấn mạnh khả năng cô lập carbon ven biển vượt trội trên mỗi hecta đất ngập mặn",
+            "simpleNoteEn": "Defines blue carbon sequestration."
+          }
+        ],
+        "viMeaning": "Mạng lưới rễ chằng chịt dưới nước làm chậm các đợt sóng bão dâng vào bờ, giảm chiều cao sóng và giữ lại phù sa sông để đường bờ bồi đắp thay vì bị xói lở. Ngoài ra, lá và rễ cây chôn vùi trong lớp bùn triều thiếu oxy phân hủy rất chậm, khóa giữ lượng carbon xanh dương trên mỗi hecta nhanh gấp nhiều lần so với rừng nhiệt đới trên cạn thông thường.",
+        "vocabNotes": [
+          {
+            "termEn": "blue carbon",
+            "meaningInContextVi": "lượng carbon được lưu giữ trong các hệ sinh thái ven biển như rừng ngập mặn và cỏ biển",
+            "simpleEn": "carbon captured and stored by coastal and ocean ecosystems",
+            "collocationEn": "blue carbon ecosystems"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Coastal ecology surveys confirm mangrove root networks attenuate wave energy and accumulate deep anaerobic organic soils with exceptionally high carbon density per unit area.",
+    "sources": [
+      {
+        "title": "Mangrove Forests and Coastal Protection",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích sinh thái học ven biển dựa trên quan trắc và nghiên cứu hải dương học đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w160-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does mangrove soil store carbon so effectively?",
+        "promptVi": "Vì sao lớp đất bùn dưới rừng ngập mặn lưu giữ carbon hiệu quả đến vậy?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Mangrove leaves never fall into the water."
+          },
+          {
+            "id": "b",
+            "textEn": "Saltwater turns dead wood directly into coal within a few years."
+          },
+          {
+            "id": "c",
+            "textEn": "Tidal mud lacks oxygen, so buried plant remains decay very slowly."
+          }
+        ],
+        "correctOptionId": "c",
+        "explanationSimpleEn": "Low-oxygen mud prevents rapid decay, allowing buried organic matter and carbon to stay trapped for centuries.",
+        "explanationVi": "Lớp bùn ngập triều thiếu oxy khiến xác thực vật bị chôn vùi phân hủy rất chậm, giữ carbon lại trong đất suốt nhiều thế kỷ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is restoring coastal mangroves often cheaper and more effective than building concrete seawalls alone?",
+      "How can coastal aquaculture such as shrimp farming coexist with mangrove protection?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Coastal cities face rising sea levels and stronger storms. Should governments prioritize concrete sea walls or natural defenses such as mangrove forests?",
+      "speakingPart3Questions": [
+        "How do coastal wetlands benefit local fishing communities?",
+        "Why are natural coastal habitats often cleared for ports and resorts despite their protective value?"
+      ],
+      "playbookIdeaKeywords": [
+        "nature-based coastal defense",
+        "blue carbon sink",
+        "storm surge attenuation"
+      ],
+      "playbookSentencePatterns": [
+        "Unlike rigid concrete barriers, mangrove belts self-repair after storms and support marine biodiversity.",
+        "Clearing coastal forests for short-term profit exposes nearby towns to far costlier flood damage."
+      ]
+    }
+  },
+  {
+    "id": "world-161",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "What Could the Ancient Antikythera Mechanism Actually Calculate?",
+    "questionHookEn": "How did Greek craftspeople over 2,000 years ago build a hand-cranked bronze device that predicted eclipses?",
+    "questionHookVi": "Những người thợ Hy Lạp hơn 2.000 năm trước đã chế tạo thiết bị đồng quay tay dự báo nhật thực và nguyệt thực bằng cách nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-161",
+    "sections": [
+      {
+        "id": "w161-s1",
+        "originalEn": "Recovered by sponge divers in 1901 from a Roman-era shipwreck off the Greek island of Antikythera, a corroded lump of bronze turned out to be the oldest known geared astronomical calculator. Dated to around the second or first century BCE, the shoebox-sized device housed at least 30 finely cut triangular-toothed bronze gears inside a wooden frame.",
+        "simpleEn": "In 1901, divers found a damaged bronze machine on an ancient shipwreck near Greece. Made over 2,000 years ago, it used at least 30 tiny bronze gears to track the sky.",
+        "meaningChunks": [
+          {
+            "chunkEn": "the oldest known geared astronomical calculator",
+            "roleOrMeaningVi": "xác định tầm quan trọng lịch sử của cổ vật như máy tính cơ học thiên văn cổ xưa nhất từng biết",
+            "simpleNoteEn": "Defines the significance of the artifact."
+          },
+          {
+            "chunkEn": "housed at least 30 finely cut triangular-toothed bronze gears",
+            "roleOrMeaningVi": "mô tả cấu trúc tinh xảo gồm ít nhất 30 bánh răng đồng cắt răng tam giác",
+            "simpleNoteEn": "Highlights the mechanical complexity."
+          }
+        ],
+        "viMeaning": "Được thợ lặn bọt biển tìm thấy năm 1901 từ một xác tàu đắm thời La Mã ngoài khơi đảo Antikythera của Hy Lạp, khối đồng bị ăn mòn hóa ra lại là cỗ máy tính thiên văn dùng bánh răng cổ nhất từng được biết đến. Có niên đại khoảng thế kỷ thứ hai hoặc thứ nhất trước Công nguyên, thiết bị cỡ hộp giày này chứa ít nhất 30 bánh răng đồng răng tam giác chế tác tinh xảo bên trong khung gỗ.",
+        "vocabNotes": [
+          {
+            "termEn": "corroded lump of bronze",
+            "meaningInContextVi": "khối đồng đã bị gỉ sét và đóng cặn biển ăn mòn",
+            "simpleEn": "a piece of bronze damaged by rust and ocean minerals",
+            "collocationEn": "corroded bronze fragments"
+          },
+          {
+            "termEn": "triangular-toothed bronze gears",
+            "meaningInContextVi": "các bánh răng bằng đồng có răng hình tam giác",
+            "simpleEn": "cogwheels cut from bronze with pointed triangular teeth",
+            "collocationEn": "precision gear train"
+          }
+        ]
+      },
+      {
+        "id": "w161-s2",
+        "originalEn": "Modern 3D X-ray tomography revealed tiny Greek inscriptions and gear ratios encoding Babylonian and Greek astronomical cycles. By turning a side crank to set a date, a user could read the Moon's phase and uneven elliptical speed, predict lunar and solar eclipses via the 18-year Saros cycle, and even track the four-year schedule of ancient Greek athletic games.",
+        "simpleEn": "Modern X-ray scans showed hidden Greek labels and math inside the gears. Turning a handle let users check moon phases, predict eclipses, and see dates for Greek festivals like the Olympics.",
+        "meaningChunks": [
+          {
+            "chunkEn": "revealed tiny Greek inscriptions and gear ratios",
+            "roleOrMeaningVi": "nêu kết quả quét X-quang 3D giúp đọc được chữ khắc nhỏ và tỷ số truyền bánh răng",
+            "simpleNoteEn": "Explains how modern imaging unlocked the mechanism."
+          },
+          {
+            "chunkEn": "predict lunar and solar eclipses via the 18-year Saros cycle",
+            "roleOrMeaningVi": "chỉ chức năng dự báo nhật thực và nguyệt thực dựa theo chu kỳ thiên văn 18 năm",
+            "simpleNoteEn": "Shows the astronomical precision achieved."
+          }
+        ],
+        "viMeaning": "Kỹ thuật chụp cắt lớp X-quang 3D hiện đại đã hé lộ những dòng chữ Hy Lạp nhỏ li ti và tỷ số bánh răng mã hóa các chu kỳ thiên văn Babylon và Hy Lạp. Khi xoay tay quay bên hông để chọn ngày, người dùng có thể xem pha Trăng cùng tốc độ chuyển động elip không đều của nó, dự báo nguyệt thực và nhật thực theo chu kỳ Saros 18 năm, thậm chí theo dõi lịch bốn năm một lần của các đại hội thể thao Hy Lạp cổ đại.",
+        "vocabNotes": [
+          {
+            "termEn": "gear ratios",
+            "meaningInContextVi": "tỷ số số răng giữa các bánh răng ăn khớp nhằm quy đổi chu kỳ quay",
+            "simpleEn": "the proportion between tooth counts of connected gears",
+            "collocationEn": "encode cycles in gear ratios"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "High-resolution X-ray computed tomography confirms epicyclic gearing modeled the Moon's anomalistic orbit and eclipse cycles, though complete planetary display reconstruction remains partial due to missing fragments.",
+    "sources": [
+      {
+        "title": "Antikythera Mechanism",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích lịch sử khoa học và cơ khí cổ đại dựa trên kết quả quét chụp đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w161-q1",
+        "type": "inference",
+        "promptEn": "How did researchers uncover the hidden inscriptions and gear teeth inside the corroded Antikythera fragments?",
+        "promptVi": "Các nhà nghiên cứu đã phát hiện chữ khắc ẩn và răng bánh xe bên trong các mảnh vỡ gỉ sét của cỗ máy Antikythera bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "By melting the bronze down and recasting new wheels."
+          },
+          {
+            "id": "b",
+            "textEn": "By using 3D X-ray tomography to peer inside without breaking the artifact."
+          },
+          {
+            "id": "c",
+            "textEn": "By finding an intact instruction manual inside the shipwreck."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Non-destructive 3D X-ray imaging let scientists read internal gears and tiny inscriptions trapped inside the corroded bronze.",
+        "explanationVi": "Chụp X-quang 3D không phá hủy giúp các nhà khoa học nhìn xuyên qua lớp ăn mòn để đọc bánh răng và chữ khắc bên trong."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why might ancient precision technologies vanish from history when only a few examples are ever made?",
+      "What does the Antikythera mechanism tell us about collaboration between Babylonian observers and Greek engineers?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern imaging technologies allow scientists to study ancient artifacts without damaging them. How important is technological innovation in preserving and understanding human history?",
+      "speakingPart3Questions": [
+        "Why do archaeological discoveries sometimes force historians to revise what they thought about ancient societies?",
+        "Should priceless ancient artifacts be displayed in global museums or kept near where they were found?"
+      ],
+      "playbookIdeaKeywords": [
+        "ancient mechanical engineering",
+        "non-destructive imaging",
+        "lost technological knowledge"
+      ],
+      "playbookSentencePatterns": [
+        "Non-destructive scanning technologies enable researchers to extract hidden data without risking irreversible damage.",
+        "Discoveries like X challenge the assumption that advanced mechanical engineering began only in the modern era."
+      ]
+    }
+  },
+  {
+    "id": "world-162",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "How Do Winding Rivers Cut Off Their Own Oxbow Lakes?",
+    "questionHookEn": "Why do crescent-shaped lakes often appear right beside meandering rivers across flat valleys?",
+    "questionHookVi": "Vì sao những hồ nước hình trăng khuyết thường xuất hiện ngay cạnh các dòng sông uốn khúc trên đồng bằng phẳng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-162",
+    "sections": [
+      {
+        "id": "w162-s1",
+        "originalEn": "Across flat floodplains, a river rarely flows in a straight line for long. Whenever a slight bend forms, water speeds up along the outside curve and erodes the outer bank, while slower water along the inside curve drops sand and silt to build a sloping point bar.",
+        "simpleEn": "On flat land, rivers naturally start to curve. Faster water on the outside of each bend wears away the riverbank, while slower water on the inside drops sand and mud.",
+        "meaningChunks": [
+          {
+            "chunkEn": "water speeds up along the outside curve and erodes the outer bank",
+            "roleOrMeaningVi": "chỉ dòng nước chảy nhanh hơn ở bờ lõm bên ngoài làm xói lở đất bờ sông",
+            "simpleNoteEn": "Explains outer-bank erosion."
+          },
+          {
+            "chunkEn": "slower water along the inside curve drops sand and silt",
+            "roleOrMeaningVi": "nêu cơ chế bồi tụ cát và phù sa ở bờ lồi bên trong nơi dòng chảy chậm",
+            "simpleNoteEn": "Explains inner-bank deposition."
+          }
+        ],
+        "viMeaning": "Trên các vùng đồng bằng ngập lũ bằng phẳng, một con sông hiếm khi chảy thẳng được lâu. Mỗi khi xuất hiện một khúc uốn nhẹ, dòng nước chảy nhanh hơn dọc theo mép cong bên ngoài và xói lở bờ ngoài, trong khi dòng nước chậm hơn ở mép cong bên trong lắng đọng cát và phù sa tạo nên bãi bồi thoải.",
+        "vocabNotes": [
+          {
+            "termEn": "floodplains",
+            "meaningInContextVi": "vùng đất thấp bằng phẳng ven sông dễ ngập khi nước dâng",
+            "simpleEn": "flat low-lying land beside a river built from deposited sediment",
+            "collocationEn": "broad river floodplains"
+          },
+          {
+            "termEn": "erodes the outer bank",
+            "meaningInContextVi": "xói mòn và khoét sâu vào bờ phía ngoài khúc cua",
+            "simpleEn": "gradually wears away soil along the outside bend",
+            "collocationEn": "erode the riverbank"
+          }
+        ]
+      },
+      {
+        "id": "w162-s2",
+        "originalEn": "Over decades, continuous erosion and deposition exaggerate each meander until the loop curves back toward itself, leaving only a thin neck of land between two bends. During a heavy flood, powerful river water bursts straight across that narrow neck, taking the shorter, steeper route and sealing off the abandoned loop with sediment to leave a crescent-shaped oxbow lake.",
+        "simpleEn": "Over time, bends grow so curved that two sides nearly touch. When a big flood hits, the river cuts straight across the narrow gap and leaves the old loop behind as a curved oxbow lake.",
+        "meaningChunks": [
+          {
+            "chunkEn": "leaving only a thin neck of land between two bends",
+            "roleOrMeaningVi": "mô tả dải đất cổ thắt hẹp dần khi hai khúc uốn tiến sát lại gần nhau",
+            "simpleNoteEn": "Sets the stage for a meander cutoff."
+          },
+          {
+            "chunkEn": "sealing off the abandoned loop with sediment",
+            "roleOrMeaningVi": "chỉ quá trình phù sa bồi lấp hai đầu khúc sông cũ để tách thành hồ móng ngựa",
+            "simpleNoteEn": "Explains how the lake becomes isolated."
+          }
+        ],
+        "viMeaning": "Qua nhiều thập kỷ, quá trình xói lở và bồi tụ liên tục làm mỗi khúc uốn phình rộng ra cho tới khi vòng cung quay ngược gần khép kín, chỉ còn lại một cổ đất mỏng giữa hai đoạn cong. Trong một trận lũ lớn, dòng nước mạnh phá thẳng qua cổ đất hẹp đó để đi theo lộ trình ngắn và dốc hơn, rồi phù sa bịt kín hai đầu khúc uốn bị bỏ lại để tạo thành hồ móng ngựa hình lưỡi liềm.",
+        "vocabNotes": [
+          {
+            "termEn": "meander",
+            "meaningInContextVi": "khúc sông uốn lượn tự nhiên trên đồng bằng",
+            "simpleEn": "a broad winding curve or bend in a river",
+            "collocationEn": "river meander loop"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Fluvial geomorphology confirms helical secondary flow in river bends drives outer-bank erosion and inner-bank point-bar deposition, leading to neck cutoffs and oxbow lakes.",
+    "sources": [
+      {
+        "title": "Meandering Rivers and Oxbow Lakes",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích địa mạo học dòng chảy sông ngòi dựa trên nguyên lý thủy lực đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w162-q1",
+        "type": "cause_effect",
+        "promptEn": "What usually triggers a river to finally cut off a wide bend and form an oxbow lake?",
+        "promptVi": "Sự kiện nào thường khiến dòng sông cắt thẳng qua khúc uốn rộng để tạo thành hồ móng ngựa?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "A flood breaks across the narrow neck of land separating the loop."
+          },
+          {
+            "id": "b",
+            "textEn": "A glacier freezes the inner bank into solid rock."
+          },
+          {
+            "id": "c",
+            "textEn": "Ocean tides push river water uphill until it stops flowing."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "During a flood, fast-moving water takes a shortcut straight through the thin neck of land, leaving the old curve behind.",
+        "explanationVi": "Khi lũ lớn xảy ra, dòng nước mạnh phá thẳng qua phần cổ đất hẹp để đi đường tắt, bỏ lại khúc sông cong cũ thành hồ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why can straightening rivers with concrete channels sometimes worsen flooding downstream?",
+      "Why are abandoned oxbow wetlands important habitats for birds, amphibians, and fish?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Engineers often straighten rivers and build concrete embankments to protect cities from floods, though this can harm wildlife and increase flood speed downstream. Should cities give rivers more natural room to flood?",
+      "speakingPart3Questions": [
+        "Why do people still build houses on flat river floodplains despite flood risks?",
+        "How can urban planning respect natural river dynamics instead of fighting them?"
+      ],
+      "playbookIdeaKeywords": [
+        "fluvial dynamics",
+        "natural floodplain buffer",
+        "channelization tradeoff"
+      ],
+      "playbookSentencePatterns": [
+        "Attempting to force dynamic rivers into rigid straight channels often shifts flood risk downstream.",
+        "Preserving wetlands and natural bends allows floodwaters to spread and slow down safely."
+      ]
+    }
+  },
+  {
+    "id": "world-163",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "How Did the Silk Road Reshape Ideas Beyond Luxury Goods?",
+    "questionHookEn": "How did caravan trails across Eurasia transform everyday writing, astronomy, food, and medicine?",
+    "questionHookVi": "Những tuyến đường lữ hành xuyên lục địa Á - Âu đã làm thay đổi chữ viết, thiên văn học, ẩm thực và y học thường ngày như thế nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-163",
+    "sections": [
+      {
+        "id": "w163-s1",
+        "originalEn": "Rather than a single paved highway, the Silk Road was a shifting web of overland caravan trails, oasis towns, and maritime routes linking East Asia, Central Asia, India, Persia, and the Mediterranean. While Chinese silk, Roman glassware, and Southeast Asian spices drew merchants across deserts and mountain passes, goods rarely traveled the whole distance with one trader; instead, items and stories passed through chains of middlemen.",
+        "simpleEn": "The Silk Road was not one road, but a wide network of land and sea routes across Asia and the Mediterranean. Traders carried silk, spices, and glass in relays from one oasis town to the next.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a shifting web of overland caravan trails, oasis towns, and maritime routes",
+            "roleOrMeaningVi": "phá bỏ hiểu lầm về một con đường đơn lẻ, nhấn mạnh mạng lưới giao thương cả đường bộ lẫn đường biển",
+            "simpleNoteEn": "Clarifies the true structure of the Silk Road."
+          },
+          {
+            "chunkEn": "passed through chains of middlemen",
+            "roleOrMeaningVi": "chỉ cách hàng hóa và câu chuyện được trao tay qua nhiều chặng thương nhân trung gian",
+            "simpleNoteEn": "Explains relay-style long-distance trade."
+          }
+        ],
+        "viMeaning": "Thay vì là một con đường lát đá duy nhất, Con đường Tơ lụa thực chất là một mạng lưới biến đổi linh hoạt gồm các lối mòn thương đoàn trên bộ, thị trấn ốc đảo và hải trình nối liền Đông Á, Trung Á, Ấn Độ, Ba Tư và vùng Địa Trung Hải. Dù lụa Trung Hoa, đồ thủy tinh La Mã và gia vị Đông Nam Á thu hút thương nhân vượt sa mạc và đèo núi, hàng hóa hiếm khi đi suốt tuyến cùng một người mà được truyền qua nhiều chuỗi thương buôn trung gian.",
+        "vocabNotes": [
+          {
+            "termEn": "oasis towns",
+            "meaningInContextVi": "những thị trấn hình thành quanh nguồn nước giữa sa mạc",
+            "simpleEn": "desert settlements built around springs or wells",
+            "collocationEn": "desert oasis towns"
+          },
+          {
+            "termEn": "maritime routes",
+            "meaningInContextVi": "các tuyến đường giao thương trên biển",
+            "simpleEn": "sea paths used by trading ships",
+            "collocationEn": "land and maritime routes"
+          }
+        ]
+      },
+      {
+        "id": "w163-s2",
+        "originalEn": "Even more lasting than luxury cargo was the two-way exchange of technologies, crops, and knowledge. Chinese papermaking spread westward through Central Asia to the Islamic world and Europe, Central Asian walnuts, alfalfa, and grapes traveled east, and oasis hubs translated medical, mathematical, and Buddhist texts across dozens of languages.",
+        "simpleEn": "Ideas and useful skills mattered even more than luxury goods. Papermaking traveled west from China, crops like grapes moved east, and scholars in oasis cities shared medicine, math, and religions.",
+        "meaningChunks": [
+          {
+            "chunkEn": "the two-way exchange of technologies, crops, and knowledge",
+            "roleOrMeaningVi": "nhấn mạnh dòng chảy tri thức và cây trồng diễn ra theo cả hai chiều đông và tây",
+            "simpleNoteEn": "Avoids one-directional historical framing."
+          },
+          {
+            "chunkEn": "translated medical, mathematical, and Buddhist texts across dozens of languages",
+            "roleOrMeaningVi": "nêu vai trò dịch thuật đa ngôn ngữ tại các đô thị ốc đảo trong việc lan tỏa tri thức",
+            "simpleNoteEn": "Shows cultural synthesis in oasis centers."
+          }
+        ],
+        "viMeaning": "Bền vững hơn cả những chuyến hàng xa xỉ là sự trao đổi hai chiều về công nghệ, cây trồng và tri thức. Kỹ thuật làm giấy của Trung Hoa lan sang phía tây qua Trung Á tới thế giới Hồi giáo và châu Âu, còn óc chó, cỏ linh lăng và nho từ Trung Á du nhập về phía đông, trong khi các trung tâm ốc đảo dịch thuật sách y học, toán học và kinh Phật qua hàng chục ngôn ngữ.",
+        "vocabNotes": [
+          {
+            "termEn": "two-way exchange",
+            "meaningInContextVi": "sự giao lưu qua lại từ cả hai phía",
+            "simpleEn": "sharing ideas or goods in both directions",
+            "collocationEn": "promote two-way exchange"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Archaeological manuscripts from Dunhuang, Samarkand, and Turpan confirm multi-lingual translation, westward diffusion of papermaking, and bidirectional agricultural crop transfers along Eurasian trade corridors.",
+    "sources": [
+      {
+        "title": "Silk Road Trade and Cultural Exchange",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích lịch sử giao lưu văn hóa và công nghệ Á - Âu dựa trên tư liệu khảo cổ đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w163-q1",
+        "type": "paraphrase_match",
+        "promptEn": "What made the Silk Road historically transformative beyond luxury trade?",
+        "promptVi": "Điều gì khiến Con đường Tơ lụa có sức biến đổi lịch sử vượt xa việc buôn bán hàng xa xỉ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It allowed technologies like papermaking, crops, and scholarly texts to travel in both directions."
+          },
+          {
+            "id": "b",
+            "textEn": "It was a single paved highway built by one emperor across all of Eurasia."
+          },
+          {
+            "id": "c",
+            "textEn": "It banned religious travelers so only metal coins could cross borders."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Along with silk and spices, merchants and travelers carried inventions, foods, sciences, and faiths between regions.",
+        "explanationVi": "Cùng với lụa và gia vị, thương nhân và lữ khách đã truyền bá phát minh, cây trồng, khoa học và tôn giáo qua lại giữa các vùng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Which everyday foods or technologies in your country originally came from distant parts of the world?",
+      "How does modern internet connectivity resemble ancient trade networks, and how is it different?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Global trade has connected distant cultures for thousands of years, yet some worry globalization weakens local traditions. Does global cultural exchange enrich societies or threaten diversity?",
+      "speakingPart3Questions": [
+        "Why do port cities and trade hubs often become centers of scientific and artistic innovation?",
+        "Can you think of a foreign invention or food that became deeply rooted in your local culture?"
+      ],
+      "playbookIdeaKeywords": [
+        "cross-cultural diffusion",
+        "technological transmission",
+        "cosmopolitan hubs"
+      ],
+      "playbookSentencePatterns": [
+        "When diverse trading communities meet, practical inventions and scholarly ideas frequently cross-pollinate.",
+        "Rather than erasing local identity, historical exchange often blended foreign tools into indigenous traditions."
+      ]
+    }
+  },
+  {
+    "id": "world-164",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "Why Does Thawing Permafrost Matter Far Beyond the Arctic?",
+    "questionHookEn": "Why could melting frozen ground in northern Siberia, Alaska, and Canada accelerate climate change worldwide?",
+    "questionHookVi": "Vì sao lớp đất đóng băng vĩnh cửu đang tan ở miền bắc Siberia, Alaska và Canada lại có thể làm biến đổi khí hậu toàn cầu tăng tốc?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-164",
+    "sections": [
+      {
+        "id": "w164-s1",
+        "originalEn": "Permafrost is ground, whether soil, gravel, or rock, that stays at or below 0 degrees Celsius for at least two consecutive years across nearly a quarter of the Northern Hemisphere's land. Inside frozen northern soils sit vast reserves of ancient roots, leaves, and peat accumulated over tens of thousands of years, holding roughly twice as much carbon as currently floats in Earth's atmosphere.",
+        "simpleEn": "Permafrost is ground that stays frozen all year round for two years or more. Deep inside this frozen soil lie ancient plant remains that store around twice as much carbon as the whole atmosphere.",
+        "meaningChunks": [
+          {
+            "chunkEn": "stays at or below 0 degrees Celsius for at least two consecutive years",
+            "roleOrMeaningVi": "nêu định nghĩa khoa học chính xác về đất đóng băng vĩnh cửu",
+            "simpleNoteEn": "Defines the temperature and duration threshold."
+          },
+          {
+            "chunkEn": "holding roughly twice as much carbon as currently floats in Earth's atmosphere",
+            "roleOrMeaningVi": "so sánh quy mô kho carbon khổng lồ đang bị khóa trong lớp đất băng phương bắc",
+            "simpleNoteEn": "Highlights the global climate stakes."
+          }
+        ],
+        "viMeaning": "Đất đóng băng vĩnh cửu là tầng đất, sỏi hoặc đá duy trì nhiệt độ từ 0 độ C trở xuống trong ít nhất hai năm liên tiếp trên gần một phần tư diện tích đất liền Bắc bán cầu. Bên trong lớp đất băng giá phương bắc này ẩn chứa khối lượng khổng lồ rễ cây, lá và than bùn cổ đại tích tụ suốt hàng chục nghìn năm, lưu giữ lượng carbon gấp khoảng hai lần lượng đang tồn tại trong khí quyển Trái Đất.",
+        "vocabNotes": [
+          {
+            "termEn": "consecutive years",
+            "meaningInContextVi": "nhiều năm nối tiếp nhau không gián đoạn",
+            "simpleEn": "years following one after another without interruption",
+            "collocationEn": "two consecutive years"
+          },
+          {
+            "termEn": "vast reserves",
+            "meaningInContextVi": "trữ lượng khổng lồ được tích trữ",
+            "simpleEn": "enormous stored amounts of a substance",
+            "collocationEn": "vast carbon reserves"
+          }
+        ]
+      },
+      {
+        "id": "w164-s2",
+        "originalEn": "As Arctic temperatures climb roughly three to four times faster than the global average, underground ice wedges melt, causing roads, pipelines, and village homes to buckle and sink. Worse still, waking soil microbes digest the newly thawed organic matter, releasing carbon dioxide in dry soil and methane in flooded thaw lakes, creating a feedback loop that amplifies warming everywhere.",
+        "simpleEn": "As the Arctic warms quickly, underground ice melts and makes roads and buildings sink. Microbes also wake up, eat the thawed plant matter, and release greenhouse gases that warm the whole planet even further.",
+        "meaningChunks": [
+          {
+            "chunkEn": "causing roads, pipelines, and village homes to buckle and sink",
+            "roleOrMeaningVi": "chỉ hậu quả sụt lún hạ tầng trực tiếp khi các nêm băng ngầm tan chảy",
+            "simpleNoteEn": "Shows local engineering impacts."
+          },
+          {
+            "chunkEn": "creating a feedback loop that amplifies warming everywhere",
+            "roleOrMeaningVi": "giải thích vòng phản hồi dương khi khí thải từ băng tan lại làm Trái Đất nóng thêm",
+            "simpleNoteEn": "Explains the global climate feedback."
+          }
+        ],
+        "viMeaning": "Khi nhiệt độ Bắc Cực tăng nhanh gấp khoảng ba đến bốn lần mức trung bình toàn cầu, các nêm băng dưới lòng đất tan ra khiến đường sá, đường ống và nhà cửa bị oằn gãy và sụt lún. Nghiêm trọng hơn, vi sinh vật đất thức dậy và phân hủy chất hữu cơ vừa rã đông, giải phóng khí CO2 ở vùng đất khô và khí methane ở các hồ băng tan ngập nước, tạo nên vòng phản hồi khuếch đại sự nóng lên ở khắp mọi nơi.",
+        "vocabNotes": [
+          {
+            "termEn": "feedback loop",
+            "meaningInContextVi": "vòng phản hồi tự khuếch đại tác động ban đầu",
+            "simpleEn": "a cycle in which an effect makes its original cause stronger",
+            "collocationEn": "trigger a warming feedback loop"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Arctic monitoring confirms permafrost underlies roughly 22-24 percent of Northern Hemisphere exposed land, stores roughly 1,400 to 1,600 gigatonnes of organic carbon, and emits CO2 and CH4 upon thawing.",
+    "sources": [
+      {
+        "title": "Permafrost Carbon Feedback",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích biến đổi vùng cực và chu trình carbon dựa trên dữ liệu khí hậu đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w164-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does thawing permafrost create a self-reinforcing climate feedback loop?",
+        "promptVi": "Vì sao sự tan chảy của đất đóng băng vĩnh cửu tạo ra vòng phản hồi khí hậu tự khuếch đại?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Thawed soil lets microbes release stored CO2 and methane, which trap more heat and melt more ice."
+          },
+          {
+            "id": "b",
+            "textEn": "Melting ground ice reflects extra sunlight back into space and cools the Arctic."
+          },
+          {
+            "id": "c",
+            "textEn": "Frozen plant roots turn into fast-growing tropical trees within months."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Warming thaws frozen carbon, microbes release greenhouse gases, and those gases cause even more global warming.",
+        "explanationVi": "Nhiệt độ tăng làm băng đất tan, vi sinh vật phân hủy chất hữu cơ thải ra khí nhà kính khiến Trái Đất tiếp tục nóng thêm."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do Arctic environmental changes affect people living near the equator?",
+      "How should engineers redesign roads and buildings in regions where frozen ground is softening?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Climate change in distant polar regions affects weather and sea levels across the entire planet. Why is international cooperation essential for tackling global environmental threats?",
+      "speakingPart3Questions": [
+        "Why is it difficult for governments to act urgently on slow-moving environmental risks like permafrost thaw?",
+        "Should wealthy nations help fund infrastructure relocation for remote northern communities?"
+      ],
+      "playbookIdeaKeywords": [
+        "arctic amplification",
+        "methane feedback loop",
+        "infrastructure subsidence"
+      ],
+      "playbookSentencePatterns": [
+        "Because climate systems are interconnected, regional thawing in the Arctic accelerates warming across every continent.",
+        "Preventing positive feedback loops requires cutting fossil-fuel emissions before tipping points are crossed."
+      ]
+    }
+  },
+  {
+    "id": "world-165",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "How Did Ancient Qanats Bring Mountain Water Across Dry Deserts?",
+    "questionHookEn": "How did engineers nearly 3,000 years ago move cool mountain groundwater for kilometers beneath scorching deserts?",
+    "questionHookVi": "Các kỹ sư gần 3.000 năm trước đã dẫn nguồn nước ngầm mát lạnh đi hàng chục kilômét bên dưới sa mạc nắng gắt bằng cách nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-165",
+    "sections": [
+      {
+        "id": "w165-s1",
+        "originalEn": "Originating in ancient Persia nearly three millennia ago, a qanat is a gently sloping underground tunnel that taps groundwater stored in an aquifer at the foot of mountains. Using simple leveling tools, diggers carved a steady downward gradient of just a few meters per kilometer so water flowed naturally by gravity without ever needing pumps.",
+        "simpleEn": "Built in ancient Persia, a qanat is a slightly sloped underground tunnel that collects water from beneath foothills. Careful digging gave the tunnel just enough slant for water to glide smoothly to desert towns.",
+        "meaningChunks": [
+          {
+            "chunkEn": "taps groundwater stored in an aquifer at the foot of mountains",
+            "roleOrMeaningVi": "chỉ cách đường hầm khai thác trực tiếp tầng chứa nước ngầm ở chân núi",
+            "simpleNoteEn": "Explains the water source of a qanat."
+          },
+          {
+            "chunkEn": "carved a steady downward gradient ... so water flowed naturally by gravity",
+            "roleOrMeaningVi": "nhấn mạnh kỹ thuật tính độ dốc đều rất nhỏ giúp nước tự chảy mà không cần bơm",
+            "simpleNoteEn": "Shows the precision of ancient surveying."
+          }
+        ],
+        "viMeaning": "Ra đời ở Ba Tư cổ đại cách đây gần ba thiên niên kỷ, qanat là một đường hầm ngầm có độ dốc thoai thoải giúp khai thác nước ngầm tích trữ trong tầng chứa nước dưới chân núi. Nhờ các dụng cụ đo thăng bằng đơn giản, thợ đào tạo ra độ dốc xuôi ổn định chỉ vài mét trên mỗi kilômét để nước tự chảy êm đềm nhờ trọng lực mà không cần đến máy bơm.",
+        "vocabNotes": [
+          {
+            "termEn": "aquifer",
+            "meaningInContextVi": "tầng đất đá ngậm nước dưới lòng đất",
+            "simpleEn": "an underground layer of rock or gravel that holds water",
+            "collocationEn": "tap a mountain aquifer"
+          },
+          {
+            "termEn": "downward gradient",
+            "meaningInContextVi": "độ dốc thoai thoải hướng xuống",
+            "simpleEn": "a gentle, steady downward slope",
+            "collocationEn": "maintain a steady gradient"
+          }
+        ]
+      },
+      {
+        "id": "w165-s2",
+        "originalEn": "Along the tunnel's route, workers dug vertical shafts every few dozen meters to haul out excavated dirt, bring fresh air to tunnelers, and allow future maintenance. Because the channel ran underground instead of in an open ditch, it kept water cool, clean, and safe from rapid evaporation under desert heat, turning barren plains into lush oases.",
+        "simpleEn": "Vertical wells spaced along the line let builders lift out soil and let fresh air in. Keeping the water underground stopped the desert sun from drying it up, helping farms flourish in arid valleys.",
+        "meaningChunks": [
+          {
+            "chunkEn": "dug vertical shafts every few dozen meters to haul out excavated dirt",
+            "roleOrMeaningVi": "giải thích chức năng của chuỗi giếng đứng dọc tuyến hầm để kéo đất đá và thông gió",
+            "simpleNoteEn": "Explains how vertical shafts support tunnel building."
+          },
+          {
+            "chunkEn": "safe from rapid evaporation under desert heat",
+            "roleOrMeaningVi": "nêu ưu điểm vượt trội của kênh ngầm so với mương hở giữa khí hậu sa mạc khô nóng",
+            "simpleNoteEn": "Shows why underground delivery outperformed surface canals."
+          }
+        ],
+        "viMeaning": "Dọc theo tuyến đường hầm, công nhân đào các giếng đứng cách nhau vài chục mét để kéo đất đá đào lên, đưa không khí sạch xuống cho thợ đào và thuận tiện bảo trì về sau. Vì dòng dẫn chạy ngầm dưới đất thay vì mương lộ thiên, hệ thống giữ cho nước luôn mát, sạch và tránh bốc hơi nhanh dưới cái nóng sa mạc, biến những vùng đồng bằng khô cằn thành ốc đảo xanh tươi.",
+        "vocabNotes": [
+          {
+            "termEn": "vertical shafts",
+            "meaningInContextVi": "các trục giếng đào thẳng đứng từ mặt đất xuống hầm",
+            "simpleEn": "deep straight-down wells connecting the surface to a tunnel",
+            "collocationEn": "line of vertical shafts"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Hydrological and historical surveys document Persian qanats extending tens of kilometers with typical gradients around 1:1000 to 1:2000, sustainably harvesting only natural aquifer recharge.",
+    "sources": [
+      {
+        "title": "Qanat Underground Irrigation System",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích kỹ thuật thủy lợi cổ đại dựa trên tư liệu lịch sử và thủy văn đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w165-q1",
+        "type": "cause_effect",
+        "promptEn": "What major advantage did running a qanat underground give over open desert canals?",
+        "promptVi": "Việc dẫn nước đi ngầm trong hệ thống qanat mang lại lợi thế lớn nào so với kênh đào lộ thiên trên sa mạc?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It drastically reduced water loss from desert evaporation and kept water cleaner."
+          },
+          {
+            "id": "b",
+            "textEn": "It allowed river boats to sail directly between desert cities."
+          },
+          {
+            "id": "c",
+            "textEn": "It heated the groundwater so crops could grow in snow."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because the tunnel shields water from scorching sunlight and wind, far less water evaporates before reaching farms.",
+        "explanationVi": "Vì đường hầm che chắn dòng nước khỏi nắng gắt và gió khô, lượng nước thất thoát do bốc hơi giảm đi rất nhiều."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do modern deep electric tube wells sometimes drain aquifers faster than ancient gravity-fed qanats?",
+      "Should dry regions revive passive water engineering alongside modern desalination?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Groundwater depletion is a growing crisis in dry regions because electric pumps extract water faster than rain can refill aquifers. How can governments encourage more sustainable water use?",
+      "speakingPart3Questions": [
+        "Why do ancient irrigation systems often remain sustainable for centuries?",
+        "What happens to rural towns when underground water supplies begin to run dry?"
+      ],
+      "playbookIdeaKeywords": [
+        "aquifer recharge",
+        "evaporation loss",
+        "passive engineering"
+      ],
+      "playbookSentencePatterns": [
+        "By working within natural recharge limits, traditional systems avoided the rapid depletion seen with motorized pumping.",
+        "Shielding water infrastructure from extreme heat dramatically cuts evaporation losses in arid climates."
+      ]
+    }
+  },
+  {
+    "id": "world-166",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "Why Do Farmers Often Settle Near Active Volcanoes?",
+    "questionHookEn": "Despite deadly eruption risks, why do some of Earth's richest farmlands cluster on volcanic slopes?",
+    "questionHookVi": "Bất chấp nguy cơ phun trào chết người, vì sao một số vùng đất nông nghiệp màu mỡ nhất Trái Đất lại tập trung quanh sườn núi lửa?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-166",
+    "sections": [
+      {
+        "id": "w166-s1",
+        "originalEn": "Freshly erupted lava and ash look barren at first, yet volcanic materials originate deep inside Earth where essential plant minerals are abundant. Unlike hard quartz sand that resists weathering for ages, volcanic glass and fine ash particles break down relatively quickly in rain and warmth, releasing potassium, phosphorus, calcium, magnesium, and trace nutrients into young soils.",
+        "simpleEn": "Fresh lava looks lifeless, but volcanic ash contains rich minerals from deep underground. Rain and warm weather break soft ash down fast, feeding crops with potassium, phosphorus, and calcium.",
+        "meaningChunks": [
+          {
+            "chunkEn": "volcanic glass and fine ash particles break down relatively quickly",
+            "roleOrMeaningVi": "chỉ tốc độ phong hóa nhanh của tro và thủy tinh núi lửa giúp giải phóng khoáng chất cho cây trồng",
+            "simpleNoteEn": "Contrasts volcanic ash with slow-weathering quartz."
+          },
+          {
+            "chunkEn": "releasing potassium, phosphorus, calcium, magnesium, and trace nutrients",
+            "roleOrMeaningVi": "liệt kê các dưỡng chất thiết yếu được bổ sung tự nhiên vào đất canh tác",
+            "simpleNoteEn": "Names specific plant nutrients."
+          }
+        ],
+        "viMeaning": "Dung nham và tro bụi mới phun trào thoạt nhìn rất cằn cỗi, nhưng vật chất núi lửa bắt nguồn từ sâu trong lòng Trái Đất nơi tập trung dồi dào các khoáng chất thiết yếu cho thực vật. Khác với cát thạch anh cứng khó phong hóa suốt thời gian dài, thủy tinh núi lửa và hạt tro mịn phân rã khá nhanh dưới mưa và hơi ấm, giải phóng kali, phốt pho, canxi, magie cùng vi chất vào lớp đất non.",
+        "vocabNotes": [
+          {
+            "termEn": "resists weathering",
+            "meaningInContextVi": "chống chịu sự phong hóa bào mòn của nắng mưa",
+            "simpleEn": "breaks down very slowly under rain, wind, and temperature changes",
+            "collocationEn": "resist chemical weathering"
+          },
+          {
+            "termEn": "trace nutrients",
+            "meaningInContextVi": "các nguyên tố vi lượng cần thiết ở lượng nhỏ",
+            "simpleEn": "tiny amounts of essential minerals needed for healthy plant growth",
+            "collocationEn": "supply trace nutrients"
+          }
+        ]
+      },
+      {
+        "id": "w166-s2",
+        "originalEn": "Volcanic soils, known scientifically as Andisols, also have a porous, crumbly structure that holds moisture like a sponge while still letting roots breathe and drain excess rain. Combined with cool highland rainfall on volcanic mountains, this natural fertility supports dense farming populations in regions such as Java in Indonesia, southern Italy, and Central America.",
+        "simpleEn": "Volcanic soils stay loose and spongy, holding water well without drowning roots. Because volcanic mountains also catch plenty of rain, places like Java and southern Italy support thriving farms.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a porous, crumbly structure that holds moisture like a sponge",
+            "roleOrMeaningVi": "mô tả kết cấu đất tơi xốp giữ ẩm tốt nhưng vẫn thoáng khí cho rễ phát triển",
+            "simpleNoteEn": "Explains physical soil quality beyond nutrients."
+          },
+          {
+            "chunkEn": "supports dense farming populations",
+            "roleOrMeaningVi": "nêu kết quả thực tế về mật độ dân cư nông nghiệp đông đúc quanh các dãy núi lửa",
+            "simpleNoteEn": "Connects soil fertility to human geography."
+          }
+        ],
+        "viMeaning": "Đất núi lửa, được gọi trong khoa học là đất Andisol, còn có cấu trúc rỗng và tơi xốp giúp giữ ẩm như miếng bọt biển trong khi vẫn cho rễ cây hô hấp và thoát nước mưa dư thừa. Kết hợp với lượng mưa dồi dào trên các triền núi cao, độ phì tự nhiên này nuôi sống mật độ dân cư làm nông đông đúc ở những vùng như đảo Java ở Indonesia, miền nam Italy và Trung Mỹ.",
+        "vocabNotes": [
+          {
+            "termEn": "porous, crumbly structure",
+            "meaningInContextVi": "cấu trúc đất tơi xốp nhiều lỗ rỗng nhỏ",
+            "simpleEn": "a loose soil texture filled with tiny spaces for air and water",
+            "collocationEn": "porous volcanic soil"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Soil science classifies weathered volcanic-ash soils as Andisols, noted for high water-holding capacity, amorphous aluminum-silicate clays, and rapid mineral nutrient release.",
+    "sources": [
+      {
+        "title": "Volcanic Soils and Agriculture",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích thổ nhưỡng học và địa lý dân cư quanh vùng núi lửa dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w166-q1",
+        "type": "inference",
+        "promptEn": "What two qualities make weathered volcanic ash especially good for growing crops?",
+        "promptVi": "Hai đặc tính nào khiến lớp tro núi lửa sau phong hóa đặc biệt tốt cho cây trồng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It permanently kills all weeds and freezes underground pests."
+          },
+          {
+            "id": "b",
+            "textEn": "It releases abundant minerals rapidly and forms loose, moisture-holding soil."
+          },
+          {
+            "id": "c",
+            "textEn": "It keeps soil temperatures above boiling point all winter."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Volcanic ash breaks down fast to feed plants with minerals and creates spongy, well-drained soil.",
+        "explanationVi": "Tro núi lửa phong hóa nhanh để cung cấp khoáng chất đồng thời tạo kết cấu đất xốp giữ ẩm và thoát nước tốt."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What warning systems and evacuation plans do communities near active volcanoes rely on today?",
+      "Why do people often accept long-term natural hazards in exchange for everyday economic benefits?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Millions of people continue to live in areas prone to volcanic eruptions, earthquakes, or floods. Why do people stay in high-risk zones, and how should governments manage disaster preparedness?",
+      "speakingPart3Questions": [
+        "Should governments restrict new housing near active volcanoes, or focus on better early warnings?",
+        "How do natural landscapes create both opportunities and dangers for human settlements?"
+      ],
+      "playbookIdeaKeywords": [
+        "hazard-resource tradeoff",
+        "mineral-rich soil",
+        "early warning evacuation"
+      ],
+      "playbookSentencePatterns": [
+        "Communities frequently settle in hazard-prone regions because the everyday agricultural or economic rewards outweigh rare disasters.",
+        "Strict zoning paired with real-time monitoring can save lives without abandoning productive land."
+      ]
+    }
+  },
+  {
+    "id": "world-167",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "Why Do Giant Kelp Forests Support So Much Marine Life?",
+    "questionHookEn": "How do towering underwater seaweeds along cool coastlines create bustling habitats like marine rainforests?",
+    "questionHookVi": "Những loài tảo bẹ khổng lồ dọc các bờ biển nước lạnh đã tạo nên môi trường sống nhộn nhịp như rừng mưa dưới đại dương bằng cách nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-167",
+    "sections": [
+      {
+        "id": "w167-s1",
+        "originalEn": "Along rocky, nutrient-rich coasts with cold upwelling water, giant kelp can grow up to half a meter in a single day, reaching tens of meters toward the sunlit surface. Root-like holdfasts anchor each blade to seafloor rock, while small gas-filled bladders called pneumatocysts lift the leafy canopy upward to capture sunlight for photosynthesis.",
+        "simpleEn": "In cold, nutrient-rich coastal waters, giant kelp grows remarkably fast, rising like tall underwater trees. Holdfasts grip the sea floor while tiny air bladders float the blades toward sunlight.",
+        "meaningChunks": [
+          {
+            "chunkEn": "grow up to half a meter in a single day",
+            "roleOrMeaningVi": "nhấn mạnh tốc độ sinh trưởng cực nhanh của tảo bẹ khổng lồ ở vùng nước lạnh giàu dinh dưỡng",
+            "simpleNoteEn": "Shows why kelp can rebuild canopy rapidly."
+          },
+          {
+            "chunkEn": "gas-filled bladders called pneumatocysts lift the leafy canopy upward",
+            "roleOrMeaningVi": "chỉ cấu trúc phao khí tự nhiên giúp tảo vươn lên gần mặt nước đón ánh nắng quang hợp",
+            "simpleNoteEn": "Explains the floating mechanism."
+          }
+        ],
+        "viMeaning": "Dọc theo các bờ biển đá có dòng nước lạnh giàu dinh dưỡng trồi lên, tảo bẹ khổng lồ có thể mọc dài tới nửa mét chỉ trong một ngày, vươn cao hàng chục mét hướng về mặt nước ngập nắng. Bộ bám giống rễ neo giữ thân tảo vào đá đáy biển, trong khi những túi khí nhỏ gọi là phao khí nâng tán lá nổi lên đón ánh sáng để quang hợp.",
+        "vocabNotes": [
+          {
+            "termEn": "cold upwelling water",
+            "meaningInContextVi": "dòng nước lạnh từ tầng sâu trồi lên mang theo nhiều dưỡng chất",
+            "simpleEn": "deep, chilly nutrient-rich ocean water rising toward the surface",
+            "collocationEn": "nutrient-rich upwelling"
+          },
+          {
+            "termEn": "holdfasts",
+            "meaningInContextVi": "bộ phận bám đá của tảo biển thay cho rễ hút chất dinh dưỡng",
+            "simpleEn": "root-like structures that anchor seaweed tightly to rock",
+            "collocationEn": "anchor with holdfasts"
+          }
+        ]
+      },
+      {
+        "id": "w167-s2",
+        "originalEn": "By slowing coastal currents and shading the water column, dense kelp beds create shelter, nursery grounds, and food for hundreds of fish, crab, seal, and seabird species. However, kelp forests also depend on a delicate food-web balance: when predators such as sea otters disappear, exploding sea urchin populations can chew through holdfasts and turn vibrant forests into bare urchin barrens.",
+        "simpleEn": "Kelp forests calm strong waves and give hundreds of fish and sea animals safe places to feed and hide. Yet if predators like sea otters vanish, sea urchins multiply and eat the kelp down to bare rock.",
+        "meaningChunks": [
+          {
+            "chunkEn": "create shelter, nursery grounds, and food for hundreds of ... species",
+            "roleOrMeaningVi": "nêu vai trò nền tảng của rừng tảo bẹ như nơi trú ẩn, sinh sản và kiếm ăn của sinh vật biển",
+            "simpleNoteEn": "Highlights ecological foundation role."
+          },
+          {
+            "chunkEn": "exploding sea urchin populations can chew through holdfasts",
+            "roleOrMeaningVi": "minh họa hiệu ứng dây chuyền trong lưới thức ăn khi loài săn mồi như rái cá biển suy giảm",
+            "simpleNoteEn": "Explains trophic cascade into urchin barrens."
+          }
+        ],
+        "viMeaning": "Nhờ làm dịu dòng chảy ven bờ và tạo bóng mát trong cột nước, các thảm tảo bẹ dày đặc mang lại nơi trú ẩn, bãi ương nuôi con non và nguồn thức ăn cho hàng trăm loài cá, cua, hải cẩu và chim biển. Tuy vậy, rừng tảo bẹ phụ thuộc vào sự cân bằng mong manh của lưới thức ăn: khi các loài săn mồi như rái cá biển biến mất, quần thể nhím biển bùng nổ có thể gặm đứt gốc bám và biến khu rừng rực rỡ thành bãi đá trơ trụi.",
+        "vocabNotes": [
+          {
+            "termEn": "trophic balance",
+            "meaningInContextVi": "sự cân bằng giữa các bậc dinh dưỡng trong chuỗi thức ăn",
+            "simpleEn": "the balance between predators, grazers, and plants in an ecosystem",
+            "collocationEn": "food-web balance"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Marine ecology records confirm Macrocystis pyrifera can grow up to roughly 0.5 m/day under optimal conditions and illustrates classic trophic cascades involving sea otters and purple sea urchins.",
+    "sources": [
+      {
+        "title": "Kelp Forest Ecosystems",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích sinh thái học đại dương ven bờ dựa trên quan trắc hải dương đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w167-q1",
+        "type": "cause_effect",
+        "promptEn": "What can happen to a kelp forest when sea otters disappear from a coastal area?",
+        "promptVi": "Điều gì có thể xảy ra với rừng tảo bẹ khi rái cá biển biến mất khỏi vùng ven bờ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Kelp immediately stops using sunlight and sinks to the bottom."
+          },
+          {
+            "id": "b",
+            "textEn": "Sea urchins multiply unchecked and overgraze the kelp down to bare rock."
+          },
+          {
+            "id": "c",
+            "textEn": "Ocean currents freeze the coastal water into solid ice."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Without otters eating them, sea urchins increase rapidly and eat away the kelp holdfasts.",
+        "explanationVi": "Khi không còn rái cá biển kiểm soát số lượng, nhím biển tăng mạnh và gặm sạch gốc bám của tảo bẹ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why can protecting a single top predator help rescue an entire marine habitat?",
+      "How might ocean warming threaten cold-water ecosystems like kelp forests?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Protecting one keystone predator often saves dozens of other species in the same habitat. Why should conservation programs focus on whole ecosystems rather than isolated species?",
+      "speakingPart3Questions": [
+        "Why do coastal ecosystems often suffer before people notice underwater changes?",
+        "How can marine protected areas help fisheries recover over time?"
+      ],
+      "playbookIdeaKeywords": [
+        "trophic cascade",
+        "keystone predator",
+        "marine nursery habitat"
+      ],
+      "playbookSentencePatterns": [
+        "Removing a single keystone predator can trigger a chain reaction that collapses an entire habitat.",
+        "Healthy underwater canopies support both biodiversity and sustainable coastal fisheries."
+      ]
+    }
+  },
+  {
+    "id": "world-168",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "How Do Tiny Coral Polyps Build Massive Ocean Reefs?",
+    "questionHookEn": "How can soft-bodied animals smaller than a fingernail construct rock structures visible from space?",
+    "questionHookVi": "Làm sao những sinh vật thân mềm nhỏ hơn móng tay lại có thể xây dựng nên các rạn đá khổng lồ nhìn thấy được từ ngoài vũ trụ?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-168",
+    "sections": [
+      {
+        "id": "w168-s1",
+        "originalEn": "A coral reef is not a static rock formation, nor is coral a plant; it is built by vast colonies of tiny soft-bodied animals called polyps. Each polyp pulls dissolved calcium and carbonate ions from seawater to secrete a hard limestone cup beneath itself, slowly stacking generations of skeletons into towering underwater ridges over centuries.",
+        "simpleEn": "Coral reefs are built by millions of tiny animals called polyps. Each polyp takes minerals from seawater to build a hard stone skeleton underneath its soft body, adding layer after layer over centuries.",
+        "meaningChunks": [
+          {
+            "chunkEn": "built by vast colonies of tiny soft-bodied animals called polyps",
+            "roleOrMeaningVi": "làm rõ bản chất san hô là tập đoàn động vật nhỏ bé chứ không phải thực vật hay đá vô tri",
+            "simpleNoteEn": "Corrects a common misconception about coral."
+          },
+          {
+            "chunkEn": "secrete a hard limestone cup beneath itself",
+            "roleOrMeaningVi": "mô tả cách từng cá thể san hô tiết khung xương đá vôi cứng nâng đỡ cơ thể",
+            "simpleNoteEn": "Explains reef calcification."
+          }
+        ],
+        "viMeaning": "Rạn san hô không phải là khối đá tĩnh tại, và san hô cũng không phải thực vật; nó được kiến tạo bởi những tập đoàn đông đúc gồm các động vật thân mềm nhỏ bé gọi là polyp. Mỗi polyp lấy các ion canxi và cacbonat hòa tan từ nước biển để tiết ra một chiếc cốc đá vôi cứng bên dưới thân mình, chồng nối từng thế hệ khung xương qua hàng thế kỷ thành những dải núi ngầm đồ sộ.",
+        "vocabNotes": [
+          {
+            "termEn": "secrete a hard limestone cup",
+            "meaningInContextVi": "tiết ra lớp vỏ khung bằng đá vôi cứng",
+            "simpleEn": "to produce and deposit a solid calcium carbonate base",
+            "collocationEn": "secrete calcium carbonate skeletons"
+          },
+          {
+            "termEn": "dissolved calcium",
+            "meaningInContextVi": "canxi hòa tan sẵn trong nước biển",
+            "simpleEn": "calcium ions mixed invisibly into ocean water",
+            "collocationEn": "absorb dissolved calcium"
+          }
+        ]
+      },
+      {
+        "id": "w168-s2",
+        "originalEn": "To power all that skeleton building in clear, nutrient-poor tropical waters, reef corals partner with microscopic algae called zooxanthellae living inside their cells. The algae use sunlight to make sugars that supply most of the coral's energy and give reefs their rich colors; when prolonged marine heatwaves stress the polyps, they expel the algae, turning starkly white in a dangerous condition called coral bleaching.",
+        "simpleEn": "Tiny algae live inside coral cells, turning sunlight into food for the coral and giving reefs their bright colors. If ocean water stays too warm, corals push the algae out and turn pale white, which can starve the reef.",
+        "meaningChunks": [
+          {
+            "chunkEn": "partner with microscopic algae called zooxanthellae",
+            "roleOrMeaningVi": "nêu mối quan hệ cộng sinh sống còn giữa san hô và tảo vi mô bên trong tế bào",
+            "simpleNoteEn": "Introduces coral-algae symbiosis."
+          },
+          {
+            "chunkEn": "expel the algae, turning starkly white in a dangerous condition called coral bleaching",
+            "roleOrMeaningVi": "giải thích hiện tượng tẩy trắng san hô xảy ra khi sóng nhiệt đại dương kéo dài làm san hô đẩy tảo ra ngoài",
+            "simpleNoteEn": "Explains the cause and risk of bleaching."
+          }
+        ],
+        "viMeaning": "Để có đủ năng lượng xây khung xương giữa vùng nước nhiệt đới trong vắt nhưng nghèo dinh dưỡng, san hô rạn hợp tác với loài tảo vi mô gọi là zooxanthellae sống ngay trong tế bào của chúng. Tảo dùng ánh nắng tạo đường cung cấp phần lớn năng lượng cho san hô và mang lại sắc màu rực rỡ cho rạn; khi các đợt sóng nhiệt đại dương kéo dài gây căng thẳng cho polyp, chúng đẩy tảo ra ngoài và chuyển sang màu trắng bệch trong tình trạng nguy hiểm gọi là tẩy trắng san hô.",
+        "vocabNotes": [
+          {
+            "termEn": "coral bleaching",
+            "meaningInContextVi": "hiện tượng san hô mất tảo cộng sinh và bạc trắng",
+            "simpleEn": "loss of symbiotic algae that leaves coral white and starving",
+            "collocationEn": "mass coral bleaching"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Marine biology studies verify hermatypic corals build calcium carbonate reefs powered by endosymbiotic Symbiodiniaceae algae and bleach under sustained thermal anomalies.",
+    "sources": [
+      {
+        "title": "Coral Reefs and Bleaching",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích sinh học rạn san hô dựa trên nghiên cứu đại dương đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w168-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does coral bleaching threaten the survival of a coral reef?",
+        "promptVi": "Vì sao hiện tượng tẩy trắng san hô đe dọa sự sống còn của cả rạn san hô?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Because losing symbiotic algae cuts off the coral's main sunlit food supply."
+          },
+          {
+            "id": "b",
+            "textEn": "Because white corals attract extra sharks that bite through limestone."
+          },
+          {
+            "id": "c",
+            "textEn": "Because bleached corals turn instantly into drifting jellyfish."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Corals rely on the sugars made by their microscopic algae partners; without them, corals weaken and may starve.",
+        "explanationVi": "San hô phụ thuộc vào nguồn đường do tảo cộng sinh tạo ra; khi mất tảo, san hô suy yếu dần và có thể chết đói."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Besides protecting fish species, how do coral reefs help coastal human communities?",
+      "Can local steps like curbing overfishing and runoff help reefs recover better after heatwaves?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Warming oceans and coastal pollution are severely damaging coral reefs around the world. What are the main consequences of losing coral reefs, and what practical measures can protect them?",
+      "speakingPart3Questions": [
+        "Why are coral reefs often compared to tropical rainforests?",
+        "How should tourism industries manage reef diving and snorkeling without harming marine life?"
+      ],
+      "playbookIdeaKeywords": [
+        "symbiotic partnership",
+        "thermal stress",
+        "marine biodiversity hotspot"
+      ],
+      "playbookSentencePatterns": [
+        "Although reefs cover a tiny fraction of the ocean floor, they sustain an astonishing share of marine species.",
+        "Reducing local water pollution gives stressed reefs a far better chance of surviving global heatwaves."
+      ]
+    }
+  },
+  {
+    "id": "world-169",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "How Did the Baghdad House of Wisdom Preserve Global Knowledge?",
+    "questionHookEn": "How did medieval scholars in Baghdad gather, translate, and expand science from Greece, Persia, and India?",
+    "questionHookVi": "Các học giả thời trung đại ở Baghdad đã thu thập, dịch thuật và phát triển khoa học từ Hy Lạp, Ba Tư và Ấn Độ như thế nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-169",
+    "sections": [
+      {
+        "id": "w169-s1",
+        "originalEn": "During the eighth through tenth centuries, Baghdad flourished as the capital of the Abbasid Caliphate and a crossroads of global scholarship. Under royal patronage at institutions such as the House of Wisdom, multilingual translators gathered Greek philosophy, Persian astronomy, and Indian mathematics onto newly adopted paper books, translating them into Arabic.",
+        "simpleEn": "Between the eighth and tenth centuries, Baghdad became a major center of learning. Scholars collected old books from Greece, Persia, and India and translated them into Arabic using paper.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a crossroads of global scholarship",
+            "roleOrMeaningVi": "khẳng định vai trò trung tâm hội tụ tri thức đa nền văn minh của thành Baghdad",
+            "simpleNoteEn": "Frames Baghdad's geographic and intellectual role."
+          },
+          {
+            "chunkEn": "gathered Greek philosophy, Persian astronomy, and Indian mathematics",
+            "roleOrMeaningVi": "nêu sự tổng hợp có hệ thống từ nhiều truyền thống học thuật lớn trên thế giới",
+            "simpleNoteEn": "Shows the breadth of translated sources."
+          }
+        ],
+        "viMeaning": "Từ thế kỷ thứ tám đến thế kỷ thứ mười, Baghdad phát triển rực rỡ với tư cách thủ đô của triều đại Abbasid và là giao lộ học thuật toàn cầu. Nhờ sự bảo trợ của triều đình tại các cơ sở như Ngôi nhà Trí tuệ, các dịch giả thông thạo nhiều ngôn ngữ đã tập hợp triết học Hy Lạp, thiên văn học Ba Tư và toán học Ấn Độ lên những cuốn sách giấy mới du nhập rồi dịch sang tiếng Ả Rập.",
+        "vocabNotes": [
+          {
+            "termEn": "royal patronage",
+            "meaningInContextVi": "sự tài trợ và bảo trợ của hoàng gia cho giới học giả",
+            "simpleEn": "financial support and protection given to scholars by rulers",
+            "collocationEn": "flourish under royal patronage"
+          },
+          {
+            "termEn": "multilingual translators",
+            "meaningInContextVi": "những dịch giả thông thạo nhiều thứ tiếng",
+            "simpleEn": "scholars skilled in reading and translating several languages",
+            "collocationEn": "team of multilingual translators"
+          }
+        ]
+      },
+      {
+        "id": "w169-s2",
+        "originalEn": "These scholars did far more than copy old manuscripts; they tested ideas, corrected measurements, and built new fields. Mathematicians such as al-Khwarizmi popularized Hindu-Arabic numerals and wrote foundational works on algebra, while astronomers refined star tables and later Arabic treatises on medicine and optics were translated into Latin, helping spark Europe's Renaissance.",
+        "simpleEn": "Baghdad scholars did not just copy old books; they improved them. Mathematicians helped spread modern number systems and algebra, while their medical and science books later helped inspire learning in Europe.",
+        "meaningChunks": [
+          {
+            "chunkEn": "did far more than copy old manuscripts; they tested ideas, corrected measurements",
+            "roleOrMeaningVi": "nhấn mạnh tinh thần phản biện và thực nghiệm khoa học chứ không chỉ sao chép thụ động",
+            "simpleNoteEn": "Highlights original scientific contribution."
+          },
+          {
+            "chunkEn": "popularized Hindu-Arabic numerals and wrote foundational works on algebra",
+            "roleOrMeaningVi": "chỉ di sản toán học nền tảng vẫn được dùng phổ biến đến tận ngày nay",
+            "simpleNoteEn": "Connects historical work to modern math."
+          }
+        ],
+        "viMeaning": "Các học giả này làm nhiều hơn hẳn việc sao chép bản thảo cũ; họ kiểm chứng ý tưởng, hiệu chỉnh số đo và khai mở những lĩnh vực mới. Các nhà toán học như al-Khwarizmi phổ biến hệ chữ số Ấn Độ - Ả Rập và viết những công trình nền móng về đại số, trong khi các nhà thiên văn hoàn thiện bảng sao và nhiều chuyên luận tiếng Ả Rập về y học cùng quang học về sau được dịch sang tiếng Latinh, góp phần thổi bùng thời kỳ Phục hưng tại châu Âu.",
+        "vocabNotes": [
+          {
+            "termEn": "foundational works",
+            "meaningInContextVi": "những công trình đặt nền tảng cho cả một ngành khoa học",
+            "simpleEn": "early books that establish the basic rules of a subject",
+            "collocationEn": "write foundational works"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Historical scholarship confirms the Abbasid translation movement synthesized Greek, Syriac, Middle Persian, and Sanskrit sources into Arabic, advancing algebra, astronomy, optics, and medicine.",
+    "sources": [
+      {
+        "title": "House of Wisdom and Abbasid Scholarship",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích lịch sử khoa học trung đại dựa trên tư liệu sử học đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w169-q1",
+        "type": "paraphrase_match",
+        "promptEn": "Why is it inaccurate to describe Baghdad's translation movement as merely copying ancient texts?",
+        "promptVi": "Vì sao không chính xác nếu chỉ coi phong trào dịch thuật ở Baghdad là sao chép đơn thuần văn bản cổ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Scholars tested claims, improved observations, and developed new fields like algebra."
+          },
+          {
+            "id": "b",
+            "textEn": "Scholars destroyed all original Greek and Indian scrolls before reading them."
+          },
+          {
+            "id": "c",
+            "textEn": "Only poetry and fiction were ever translated into Arabic."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Baghdad researchers checked measurements, corrected errors, and created major new breakthroughs in math, astronomy, and medicine.",
+        "explanationVi": "Các học giả tại Baghdad đã kiểm chứng số liệu, sửa sai sót và tạo ra nhiều bước tiến mới trong toán học, thiên văn và y học."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How did the spread of affordable paper help libraries and translation centers grow?",
+      "Why do scientific breakthroughs often happen when scholars from different cultures and languages collaborate?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Throughout history, major centers of learning thrived when societies welcomed scholars and ideas from abroad. How important is international academic openness for scientific progress today?",
+      "speakingPart3Questions": [
+        "Why is translating scientific research across languages still valuable even when English is widely used?",
+        "What conditions help a city become a magnet for thinkers and inventors?"
+      ],
+      "playbookIdeaKeywords": [
+        "intellectual synthesis",
+        "translation movement",
+        "cross-border scholarship"
+      ],
+      "playbookSentencePatterns": [
+        "Scientific progress rarely belongs to one civilization alone; it advances through accumulated translation and testing.",
+        "Open exchange across linguistic borders turns isolated insights into shared human knowledge."
+      ]
+    }
+  },
+  {
+    "id": "world-170",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "Why Do Lunar and Solar Calendars Always Drift Apart?",
+    "questionHookEn": "Why does the Lunar New Year shift dates every year while solar holidays stay fixed on the calendar?",
+    "questionHookVi": "Vì sao Tết Âm lịch mỗi năm lại rơi vào một ngày khác nhau trên lịch dương trong khi các ngày lễ theo lịch mặt trời luôn cố định?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-170",
+    "sections": [
+      {
+        "id": "w170-s1",
+        "originalEn": "Early human societies naturally kept time using two obvious sky clocks: the Moon's monthly phases and the Sun's yearly cycle of seasons. Unfortunately, these two rhythms do not divide evenly into one another, because 12 lunar cycles of about 29.53 days equal roughly 354 days, which is about 11 days shorter than Earth's 365.24-day orbit around the Sun.",
+        "simpleEn": "People built calendars around the Moon and the Sun, but their cycles do not match cleanly. Twelve moon cycles add up to about 354 days, which is roughly 11 days shorter than one solar year.",
+        "meaningChunks": [
+          {
+            "chunkEn": "these two rhythms do not divide evenly into one another",
+            "roleOrMeaningVi": "chỉ nguyên nhân toán học cốt lõi là chu kỳ Mặt Trăng và chu kỳ Mặt Trời không chia hết cho nhau",
+            "simpleNoteEn": "Explains the astronomical mismatch."
+          },
+          {
+            "chunkEn": "about 11 days shorter than Earth's 365.24-day orbit",
+            "roleOrMeaningVi": "nêu con số chênh lệch cụ thể mỗi năm khiến lịch thuần âm nhanh chóng lệch khỏi mùa vụ",
+            "simpleNoteEn": "Quantifies the annual drift."
+          }
+        ],
+        "viMeaning": "Các xã hội loài người sơ khai tự nhiên đo thời gian bằng hai chiếc đồng hồ bầu trời dễ thấy nhất: các pha hằng tháng của Mặt Trăng và chu kỳ bốn mùa hằng năm của Mặt Trời. Tiếc rằng hai nhịp điệu này không chia chẵn cho nhau, bởi 12 chu kỳ Mặt Trăng dài khoảng 29,53 ngày cộng lại chỉ bằng xấp xỉ 354 ngày, ngắn hơn khoảng 11 ngày so với quỹ đạo 365,24 ngày của Trái Đất quanh Mặt Trời.",
+        "vocabNotes": [
+          {
+            "termEn": "lunar cycles",
+            "meaningInContextVi": "chu kỳ tròn khuyết của Mặt Trăng giữa hai lần trăng non",
+            "simpleEn": "full cycles of the Moon from one new moon to the next",
+            "collocationEn": "track lunar cycles"
+          },
+          {
+            "termEn": "divide evenly",
+            "meaningInContextVi": "chia chẵn không dư",
+            "simpleEn": "to split into exact whole numbers with nothing left over",
+            "collocationEn": "do not divide evenly"
+          }
+        ]
+      },
+      {
+        "id": "w170-s2",
+        "originalEn": "Cultures solved this 11-day gap in different ways. Purely lunar calendars such as the Islamic Hijri calendar keep 12 lunar months so holidays drift across all four seasons over roughly 33 years, whereas lunisolar calendars like the traditional Chinese, Vietnamese, and Hebrew systems add an extra leap month every two or three years to keep festivals anchored near their proper seasons.",
+        "simpleEn": "Different cultures handled this gap in clever ways. Pure lunar calendars let holidays slowly travel through every season, while lunisolar calendars insert an extra month every few years to stay lined up with spring and autumn.",
+        "meaningChunks": [
+          {
+            "chunkEn": "holidays drift across all four seasons over roughly 33 years",
+            "roleOrMeaningVi": "mô tả đặc trưng của lịch thuần âm khi các dịp lễ lần lượt đi qua cả bốn mùa",
+            "simpleNoteEn": "Explains how a purely lunar calendar behaves."
+          },
+          {
+            "chunkEn": "add an extra leap month every two or three years to keep festivals anchored",
+            "roleOrMeaningVi": "giải thích cách lịch âm dương chèn tháng nhuận định kỳ để giữ lễ hội đúng mùa nông nghiệp",
+            "simpleNoteEn": "Explains intercalation in lunisolar calendars."
+          }
+        ],
+        "viMeaning": "Các nền văn hóa giải quyết độ lệch 11 ngày này theo những cách khác nhau. Lịch thuần âm như lịch Hồi giáo giữ đúng 12 tháng trăng nên các ngày lễ dịch chuyển qua đủ bốn mùa trong khoảng 33 năm, trong khi các loại lịch âm dương như lịch truyền thống Trung Hoa, Việt Nam và Do Thái chèn thêm một tháng nhuận mỗi hai hoặc ba năm để giữ các lễ hội neo đúng vào mùa tương ứng.",
+        "vocabNotes": [
+          {
+            "termEn": "lunisolar calendars",
+            "meaningInContextVi": "hệ lịch kết hợp theo dõi cả pha Mặt Trăng lẫn năm Mặt Trời",
+            "simpleEn": "calendars using moon phases for months while adding leap months to match seasons",
+            "collocationEn": "traditional lunisolar calendar"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Astronomical ephemerides confirm a synodic month averages 29.5306 days (354.37 days per 12 months) versus a tropical year of 365.2422 days, requiring roughly 7 leap months every 19 years in Metonic lunisolar systems.",
+    "sources": [
+      {
+        "title": "Calendar Systems and Astronomical Cycles",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích thiên văn học về cách đo thời gian và lịch pháp dựa trên chu kỳ quỹ đạo đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "w170-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do lunisolar calendars insert an extra leap month every two or three years?",
+        "promptVi": "Vì sao các hệ thống lịch âm dương phải thêm một tháng nhuận sau mỗi hai hoặc ba năm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Because Earth's rotation suddenly reverses direction every winter."
+          },
+          {
+            "id": "b",
+            "textEn": "To make up for the roughly 11-day yearly gap between 12 lunar months and one solar year."
+          },
+          {
+            "id": "c",
+            "textEn": "Because the Moon stops orbiting Earth during summer."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Twelve lunar months are about 11 days shorter than a solar year, so adding an extra month occasionally keeps seasons and months aligned.",
+        "explanationVi": "Mười hai tháng trăng ngắn hơn năm Mặt Trời khoảng 11 ngày nên cần thỉnh thoảng thêm một tháng nhuận để đồng bộ với các mùa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do many people still celebrate cultural holidays using traditional lunisolar calendars alongside the international solar calendar?",
+      "How closely were traditional festivals in your culture originally tied to farming seasons?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Although most countries use the international solar calendar for business, traditional lunar or lunisolar calendars remain central to family festivals. Why is keeping traditional timekeeping systems meaningful in modern life?",
+      "speakingPart3Questions": [
+        "How do seasonal festivals help connect modern city residents with agricultural traditions?",
+        "Do young people today understand the astronomy behind traditional holidays as well as older generations?"
+      ],
+      "playbookIdeaKeywords": [
+        "astronomical timekeeping",
+        "seasonal alignment",
+        "cultural continuity"
+      ],
+      "playbookSentencePatterns": [
+        "While standardized solar calendars streamline global commerce, traditional calendars preserve a community's seasonal rhythm.",
+        "Adding periodic leap months reflects centuries of careful sky observation aimed at keeping rituals anchored to nature."
+      ]
+    }
+  }
+]

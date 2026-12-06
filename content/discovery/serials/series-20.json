@@ -1,0 +1,981 @@
+[
+  {
+    "id": "serial-ser-20",
+    "seriesId": "ser-20",
+    "title": "The Clockwork Tidal Mill",
+    "genre": "detective",
+    "primaryLevel": "independent",
+    "premiseEn": "An industrial historian investigating a stalled restoration project discovers someone has been operating the tidal waterwheel at midnight.",
+    "premiseVi": "Một nhà sử học công nghiệp đang điều tra dự án phục dựng bị đình trệ phát hiện có người đã âm thầm vận hành guồng nước thủy triều vào lúc nửa đêm.",
+    "coverVisualId": "vis-story-125",
+    "storyBible": {
+      "characters": [
+        {
+          "name": "Elena Brooks",
+          "roleEn": "Industrial historian hired to document the 19th-century tidal mill",
+          "traitsEn": "Methodical, perceptive, and attentive to subtle mechanical clues"
+        },
+        {
+          "name": "Arthur Hayes",
+          "roleEn": "Master millwright contracted for the stalled gear restoration",
+          "traitsEn": "Experienced, proud of traditional craftsmanship, protective of his workshop"
+        },
+        {
+          "name": "Marcus Chen",
+          "roleEn": "Harbor archivist and night supervisor at the estuary lock",
+          "traitsEn": "Diligent, cautious with records, initially hesitant to admit oversight"
+        },
+        {
+          "name": "Victor Grant",
+          "roleEn": "Junior heritage trust engineer overseeing the suspension order",
+          "traitsEn": "Ambitious, technically capable, secretive about off-hours site access"
+        }
+      ],
+      "relationshipsEn": [
+        "Elena Brooks reports her historical survey findings to Victor Grant at the regional heritage trust.",
+        "Arthur Hayes resents Victor Grant's sudden suspension order because it halted his restoration team without a clear timeline.",
+        "Marcus Chen maintains the estuary tide logs that Elena Brooks cross-checks against the mill's mechanical instruments."
+      ],
+      "settingEn": "Blackwater Creek Tidal Mill, a brick and timber 19th-century coastal mill beside an estuary lock, featuring a submerged waterwheel, gear room, and third-floor loft.",
+      "timelineSummaryEn": "Three months ago Victor Grant halted restoration citing missing parts; Day 1 morning Elena discovers midnight waterwheel use and brass filings; Day 1 afternoon she uncovers altered tide logs and muffled wedges in the tailrace; Day 1 evening she finds a belt-driven lathe in the loft; Midnight trap catches Victor Grant forging parts.",
+      "coreConflictEn": "Uncovering who is secretly harnessing the midnight tide inside the locked mill before antique machinery is stripped and sold off.",
+      "targetVocabulary": [
+        "sluice gate",
+        "lubricant",
+        "filings",
+        "spring tide",
+        "tailrace",
+        "torque",
+        "counterfeit",
+        "intercept"
+      ],
+      "chapterLevels": [
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent"
+      ]
+    },
+    "chapters": [
+      {
+        "id": "ser-20-ch1",
+        "chapterNumber": 1,
+        "title": "Foam at the Sluice",
+        "level": "independent",
+        "wordCount": 183,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Opening chapter of the series.",
+        "previousRecapVi": "Chương mở đầu giới thiệu bối cảnh và các nhân vật.",
+        "paragraphs": [
+          {
+            "id": "ser-20-ch1-p1",
+            "originalEn": "At six in the morning, industrial historian Elena Brooks unlocked the weathered timber door of Blackwater Creek Tidal Mill to begin her archival survey. Although the restoration project had been officially suspended for three months, pale sea foam clung to the lower oak beams around the sluice gate. When Elena climbed down to inspect the central drive shaft, she smelled fresh amber lubricant instead of cold river rust.",
+            "simpleEn": "At six in the morning, historian Elena Brooks opened the old tidal mill to take notes. Even though repair work had stopped three months ago, fresh sea foam covered the wooden water gate, and the main metal shaft smelled of new oil.",
+            "meaningChunks": [
+              {
+                "chunkEn": "had been officially suspended",
+                "roleOrMeaningVi": "đã bị tạm đình chỉ chính thức theo quyết định quản lý",
+                "simpleNoteEn": "Explains why the mill was supposed to be completely inactive."
+              },
+              {
+                "chunkEn": "clung to the lower oak beams",
+                "roleOrMeaningVi": "bám dính trên những thanh dầm gỗ sồi ở tầng thấp",
+                "simpleNoteEn": "Shows recent water splashes reached high up the timber frame."
+              }
+            ],
+            "viMeaning": "Lúc sáu giờ sáng, nhà sử học công nghiệp Elena Brooks mở khóa cánh cửa gỗ nhuốm màu thời gian của cối xay thủy triều Blackwater Creek để bắt đầu khảo sát tư liệu. Dù dự án phục dựng đã chính thức bị đình chỉ ba tháng nay, bọt biển nhạt vẫn bám trên những thanh dầm gỗ sồi phía dưới quanh cửa xả nước. Khi Elena trèo xuống kiểm tra trục truyền động trung tâm, cô ngửi thấy mùi dầu bôi trơn màu hổ phách còn mới thay vì mùi gỉ sắt lạnh lẽo của nước sông.",
+            "vocabNotes": [
+              {
+                "termEn": "sluice gate",
+                "meaningInContextVi": "cửa van điều tiết dòng nước chảy vào guồng quay",
+                "simpleEn": "a sliding wooden or metal gate that controls water flow into a mill",
+                "collocationEn": "lower the sluice gate"
+              },
+              {
+                "termEn": "lubricant",
+                "meaningInContextVi": "dầu hoặc mỡ bôi trơn cho trục máy móc",
+                "simpleEn": "oil or grease applied to moving metal parts to reduce friction",
+                "collocationEn": "fresh amber lubricant"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch1-p2",
+            "originalEn": "She brushed her gloved fingertip across the main bearing housing and found it faintly warm to the touch. Outside the arched brick window, the morning ebb tide had already dropped two meters below the paddle blades, leaving wet kelp tangled along the iron rim. Someone had clearly released the estuary water and spun the heavy wheel under cover of darkness.",
+            "simpleEn": "Elena touched the metal bearing and noticed it was still slightly warm. Outside, the morning tide was already far below the waterwheel, yet wet seaweed hung on the upper iron rim. Someone had definitely run the wheel during the night.",
+            "meaningChunks": [
+              {
+                "chunkEn": "faintly warm to the touch",
+                "roleOrMeaningVi": "còn hơi ấm khi chạm tay vào kiểm tra",
+                "simpleNoteEn": "Physical proof that the machinery moved only hours earlier."
+              },
+              {
+                "chunkEn": "under cover of darkness",
+                "roleOrMeaningVi": "lợi dụng bóng tối ban đêm để che giấu hành động",
+                "simpleNoteEn": "Indicates deliberate secrecy rather than an accidental leak."
+              }
+            ],
+            "viMeaning": "Cô đưa đầu ngón tay đeo găng lướt nhẹ qua ổ đỡ trục chính và thấy bề mặt vẫn còn hơi ấm. Bên ngoài khung cửa sổ gạch hình vòm, con nước triều rút buổi sáng đã hạ xuống thấp hơn cánh guồng hai mét, nhưng rong biển ướt vẫn vướng dọc theo vành sắt. Rõ ràng có kẻ đã xả nước cửa sông để quay chiếc guồng nặng nề ấy trong bóng đêm.",
+            "vocabNotes": [
+              {
+                "termEn": "ebb tide",
+                "meaningInContextVi": "thủy triều xuống hoặc nước rút ra biển",
+                "simpleEn": "the period when sea water flows back away from the shore",
+                "collocationEn": "morning ebb tide"
+              },
+              {
+                "termEn": "bearing housing",
+                "meaningInContextVi": "vỏ bọc bảo vệ vòng bi và trục quay",
+                "simpleEn": "the metal case that holds and supports a rotating shaft",
+                "collocationEn": "main bearing housing"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch1-p3",
+            "originalEn": "Carrying her notebook along the stone causeway, Elena knocked on the narrow booth where harbor archivist Marcus Chen monitored the estuary lock. Marcus adjusted his spectacles and insisted that no contractor badge had cleared the perimeter gate since September. Yet when Elena pointed out the wet wheel rim from the window, his steady posture stiffened.",
+            "simpleEn": "Elena walked to the harbor office and asked archivist Marcus Chen about night visitors. Marcus said no worker had entered the gate since September, but he looked tense when Elena showed him the wet waterwheel.",
+            "meaningChunks": [
+              {
+                "chunkEn": "cleared the perimeter gate",
+                "roleOrMeaningVi": "được ghi nhận đi qua cổng bảo vệ vòng ngoài",
+                "simpleNoteEn": "Shows official access logs recorded zero entries."
+              },
+              {
+                "chunkEn": "his steady posture stiffened",
+                "roleOrMeaningVi": "dáng vẻ điềm tĩnh của anh bỗng trở nên căng cứng",
+                "simpleNoteEn": "Signals surprise or hidden concern from Marcus."
+              }
+            ],
+            "viMeaning": "Mang theo cuốn sổ tay dọc con đường đắp bằng đá, Elena gõ cửa buồng trực hẹp nơi nhân viên lưu trữ cảng Marcus Chen theo dõi âu tàu cửa sông. Marcus chỉnh lại cặp kính và khẳng định không có thẻ nhà thầu nào đi qua cổng vành đai kể từ tháng Chín. Thế nhưng khi Elena chỉ ra vành guồng còn ướt nước nhìn từ cửa sổ, dáng vẻ điềm tĩnh của anh bỗng khựng lại.",
+            "vocabNotes": [
+              {
+                "termEn": "causeway",
+                "meaningInContextVi": "đường đắp cao bằng đá bắc qua vùng nước nông",
+                "simpleEn": "a raised road or path built across wet ground or shallow water",
+                "collocationEn": "stone causeway"
+              },
+              {
+                "termEn": "stiffen",
+                "meaningInContextVi": "căng thẳng hoặc cứng đờ người vì bất ngờ",
+                "simpleEn": "to become tense and rigid suddenly because of shock or worry"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-20-ch1-q1",
+            "type": "cause_effect",
+            "promptEn": "What convinced Elena that the tidal waterwheel had been operated during the night?",
+            "promptVi": "Chi tiết nào khiến Elena tin chắc guồng nước thủy triều đã được vận hành trong đêm?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Marcus told her he heard loud hammering from the lock booth at midnight."
+              },
+              {
+                "id": "b",
+                "textEn": "The bearing housing was still warm, fresh oil coated the shaft, and wet kelp clung to the iron rim."
+              },
+              {
+                "id": "c",
+                "textEn": "The restoration crew left their tools stacked neatly beside the front timber door."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Even though the morning tide was low and the mill was closed, the warm bearing, fresh oil, and wet kelp proved the wheel had turned recently.",
+            "explanationVi": "Dù thủy triều sáng đã rút và cối xay đóng cửa, ổ trục còn ấm, dầu mới và rong biển ướt trên vành guồng chứng tỏ bánh xe vừa quay gần đây."
+          }
+        ],
+        "retellingPromptEn": "Retell what physical clues Elena found inside the tidal mill at six in the morning and how Marcus reacted when she showed him the wet wheel."
+      },
+      {
+        "id": "ser-20-ch2",
+        "chapterNumber": 2,
+        "title": "Missing Teeth in the Gear",
+        "level": "independent",
+        "wordCount": 177,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Elena found fresh oil, warm bearings, and wet seaweed on the supposedly closed tidal mill, surprising harbor archivist Marcus Chen.",
+        "previousRecapVi": "Elena phát hiện dầu mới, ổ trục còn ấm và rong biển ướt ở cối xay vốn đã đóng cửa, khiến nhân viên lưu trữ cảng Marcus Chen bất ngờ.",
+        "paragraphs": [
+          {
+            "id": "ser-20-ch2-p1",
+            "originalEn": "By eight o'clock, master millwright Arthur Hayes arrived at the mill yard after Elena telephoned him about the unusual moisture inside the wheel pit. Arthur tapped the official suspension notice nailed beside the door, signed by junior heritage trust engineer Victor Grant. According to the notice, restoration stopped because two custom bronze bevel gears had never arrived from the foundry.",
+            "simpleEn": "At eight o'clock, chief mechanic Arthur Hayes came to the mill after Elena called him. He pointed to the stop-work notice signed by trust engineer Victor Grant, which claimed the project paused because two custom bronze gears were still missing.",
+            "meaningChunks": [
+              {
+                "chunkEn": "tapped the official suspension notice",
+                "roleOrMeaningVi": "gõ tay vào thông báo tạm dừng thi công chính thức",
+                "simpleNoteEn": "Shows Arthur's frustration with the administrative delay."
+              },
+              {
+                "chunkEn": "had never arrived from the foundry",
+                "roleOrMeaningVi": "vẫn chưa được giao về từ xưởng đúc kim loại",
+                "simpleNoteEn": "Explains the stated reason for stalling the restoration."
+              }
+            ],
+            "viMeaning": "Đến tám giờ, thợ cả sửa cối xay Arthur Hayes có mặt tại sân xưởng sau khi Elena gọi điện báo về dấu vết ẩm ướt bất thường dưới hầm guồng. Arthur gõ nhẹ vào tờ thông báo đình chỉ chính thức đóng cạnh cửa, có chữ ký của kỹ sư trẻ Victor Grant thuộc quỹ bảo tồn di sản. Theo thông báo đó, việc phục dựng phải ngừng lại vì hai bánh răng côn bằng đồng đặt đúc riêng vẫn chưa được xưởng đúc giao tới.",
+            "vocabNotes": [
+              {
+                "termEn": "millwright",
+                "meaningInContextVi": "thợ cơ khí chuyên lắp đặt và bảo trì máy móc cối xay",
+                "simpleEn": "a skilled engineer who builds and repairs heavy mill machinery",
+                "collocationEn": "master millwright"
+              },
+              {
+                "termEn": "foundry",
+                "meaningInContextVi": "xưởng đúc kim loại theo khuôn mẫu",
+                "simpleEn": "a workshop or factory where metal is melted and poured into molds"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch2-p2",
+            "originalEn": "Elena led Arthur and Marcus up the iron ladder into the cavernous gear room, where towering oak cogwheels met cast-iron pinions. While Arthur blamed high coastal humidity for the damp beams, Elena knelt beneath the brass clockwork governor that regulated the mill's speed. Resting on the stone sill directly below the mechanism were bright, freshly sheared brass filings.",
+            "simpleEn": "Elena took Arthur and Marcus up to the main gear room. Arthur tried to blame sea humidity for the damp wood, but Elena looked under the brass speed regulator and found shiny, newly cut metal shavings on the stone ledge.",
+            "meaningChunks": [
+              {
+                "chunkEn": "blamed high coastal humidity for",
+                "roleOrMeaningVi": "đổ lỗi cho độ ẩm cao vùng ven biển gây ra",
+                "simpleNoteEn": "Arthur offers an ordinary explanation before seeing the metal evidence."
+              },
+              {
+                "chunkEn": "freshly sheared brass filings",
+                "roleOrMeaningVi": "những mạt đồng thau sáng bóng vừa mới bị bào mòn",
+                "simpleNoteEn": "Proves heavy mechanical friction occurred very recently."
+              }
+            ],
+            "viMeaning": "Elena dẫn Arthur và Marcus leo thang sắt lên gian phòng bánh răng rộng lớn, nơi những bánh răng gỗ sồi khổng lồ ăn khớp với trục bánh răng gang. Trong khi Arthur cho rằng độ ẩm cao ven biển khiến dầm gỗ bị ướt, Elena quỳ xuống dưới bộ điều tốc đồng thau kiểu đồng hồ dùng để giữ ổn định tốc độ cối xay. Nằm ngay trên bệ đá bên dưới cơ cấu đó là những mạt đồng thau sáng bóng vừa mới bị tiện cắt.",
+            "vocabNotes": [
+              {
+                "termEn": "governor",
+                "meaningInContextVi": "bộ điều tốc cơ học tự động giữ ổn định vận tốc quay",
+                "simpleEn": "a mechanical device that automatically controls the speed of an engine or wheel",
+                "collocationEn": "clockwork governor"
+              },
+              {
+                "termEn": "filings",
+                "meaningInContextVi": "mạt kim loại nhỏ rơi ra khi cắt hoặc ma sát",
+                "simpleEn": "tiny shavings of metal produced by cutting, filing, or grinding",
+                "collocationEn": "brass filings"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch2-p3",
+            "originalEn": "Arthur frowned and shone his pocket torch onto the bevel housing, where the restoration contract claimed two crucial gear teeth were missing. Instead of fractured bronze, Elena spotted two gleaming replacement segments bolted neatly into the ring with modern hex screws. Someone had already repaired the drive train in secret, yet Victor Grant's paperwork kept the public site closed.",
+            "simpleEn": "Arthur pointed his flashlight at the gear box where parts were supposedly missing. Instead of broken bronze, Elena saw two shiny new pieces fastened with modern screws. The machine was already fixed in secret while Victor's report kept the mill locked.",
+            "meaningChunks": [
+              {
+                "chunkEn": "two gleaming replacement segments",
+                "roleOrMeaningVi": "hai mảnh răng thay thế sáng loáng vừa được lắp vào",
+                "simpleNoteEn": "Directly contradicts the official reason for halting work."
+              },
+              {
+                "chunkEn": "kept the public site closed",
+                "roleOrMeaningVi": "duy trì lệnh đóng cửa khu di tích đối với công chúng",
+                "simpleNoteEn": "Suggests someone benefits from keeping visitors and inspectors away."
+              }
+            ],
+            "viMeaning": "Arthur cau mày rồi rọi đèn pin bỏ túi vào hộp bánh răng côn, nơi hợp đồng phục dựng ghi nhận bị thiếu mất hai phần răng quan trọng. Thay vì khối đồng gãy nát, Elena nhìn thấy hai đoạn răng thay thế sáng bóng được bắt chặt gọn gàng vào vành bánh bằng ốc lục giác hiện đại. Có người đã bí mật sửa xong hệ truyền động, trong khi hồ sơ của Victor Grant vẫn giữ nguyên lệnh đóng cửa công trường.",
+            "vocabNotes": [
+              {
+                "termEn": "fractured",
+                "meaningInContextVi": "bị nứt gãy hoặc vỡ cấu trúc kim loại",
+                "simpleEn": "cracked or broken into pieces",
+                "collocationEn": "fractured bronze"
+              },
+              {
+                "termEn": "drive train",
+                "meaningInContextVi": "cụm cơ cấu truyền lực từ guồng quay lên hệ thống máy",
+                "simpleEn": "the group of gears and shafts that delivers power from a wheel to machinery"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-20-ch2-q1",
+            "type": "inference",
+            "promptEn": "Why did the gleaming replacement gear segments raise Elena's suspicion about the suspension order?",
+            "promptVi": "Vì sao hai đoạn răng thay thế sáng bóng lại khiến Elena nghi ngờ lệnh tạm đình chỉ dự án?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The official notice signed by Victor Grant claimed the mill could not run without parts from the foundry, yet the gears were already secretly repaired."
+              },
+              {
+                "id": "b",
+                "textEn": "Arthur admitted he had installed wooden screws instead of standard bronze bolts."
+              },
+              {
+                "id": "c",
+                "textEn": "The brass clockwork governor had been removed and replaced with a digital motor."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Victor's notice said work stopped because parts were missing, so finding newly installed gear pieces meant someone was hiding the truth.",
+            "explanationVi": "Thông báo của Victor nói công trình dừng vì thiếu linh kiện, nên việc thấy các mảnh răng mới lắp chứng tỏ có người đang che giấu sự thật."
+          }
+        ],
+        "retellingPromptEn": "Retell what Arthur explained about Victor Grant's suspension notice and what Elena discovered inside the gear room."
+      },
+      {
+        "id": "ser-20-ch3",
+        "chapterNumber": 3,
+        "title": "The Altered Tide Table",
+        "level": "independent",
+        "wordCount": 174,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Elena found fresh brass filings and secretly repaired gears inside the mill, contradicting Victor Grant's official claim that parts were missing.",
+        "previousRecapVi": "Elena tìm thấy mạt đồng mới và các bánh răng đã được sửa bí mật trong cối xay, trái ngược với thông báo thiếu linh kiện của Victor Grant.",
+        "paragraphs": [
+          {
+            "id": "ser-20-ch3-p1",
+            "originalEn": "Determined to establish exact operating hours, Elena accompanied Marcus back to his archive booth to examine the harbor tide ledger. Each page listed predicted high-water peaks alongside manual sluice inspections signed by Marcus at midnight. At first glance, the ink entries appeared tidy and routine, showing zero activity inside Blackwater Creek Mill throughout October.",
+            "simpleEn": "To find out exactly when the wheel ran, Elena went with Marcus to check his harbor logbook. Every midnight page showed normal tide heights and claimed nothing happened inside the mill during October.",
+            "meaningChunks": [
+              {
+                "chunkEn": "establish exact operating hours",
+                "roleOrMeaningVi": "xác định chính xác khung giờ máy móc đã chạy",
+                "simpleNoteEn": "Elena needs a firm timeline to narrow down suspects."
+              },
+              {
+                "chunkEn": "at first glance",
+                "roleOrMeaningVi": "khi nhìn lướt qua bề ngoài ban đầu",
+                "simpleNoteEn": "Hints that closer inspection will uncover an error."
+              }
+            ],
+            "viMeaning": "Quyết tâm xác định chính xác khung giờ vận hành, Elena cùng Marcus quay lại buồng lưu trữ để kiểm tra sổ theo dõi thủy triều cảng. Mỗi trang sổ đều ghi mức đỉnh triều dự báo kèm các lượt kiểm tra cửa xả thủ công do Marcus ký nhận lúc nửa đêm. Thoạt nhìn, các dòng mực trông ngay ngắn và đúng lệ, cho thấy hoàn toàn không có hoạt động nào bên trong cối xay Blackwater Creek suốt tháng Mười.",
+            "vocabNotes": [
+              {
+                "termEn": "ledger",
+                "meaningInContextVi": "sổ ghi chép chính thức theo trình tự ngày giờ",
+                "simpleEn": "a formal book used for keeping regular written records",
+                "collocationEn": "harbor tide ledger"
+              },
+              {
+                "termEn": "routine",
+                "meaningInContextVi": "đều đặn theo thói quen thường nhật, không có gì lạ",
+                "simpleEn": "ordinary and following the usual daily pattern"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch3-p2",
+            "originalEn": "However, Elena remembered an antique mechanical water-level recorder mounted inside the mill's damp basement vault. Unlike the paper ledger, that brass instrument traced continuous water pressure onto a rotating clockwork paper drum every fifteen minutes. When she unlatched the glass case and unrolled the chart, three sharp pressure drops appeared during consecutive midnight spring tides.",
+            "simpleEn": "Elena remembered an old mechanical water recorder inside the mill basement. That device drew water pressure automatically on a moving paper roll. When she opened the case, she saw three sudden water drops during recent midnight high tides.",
+            "meaningChunks": [
+              {
+                "chunkEn": "traced continuous water pressure",
+                "roleOrMeaningVi": "tự động vẽ lại đường biến thiên áp lực nước liên tục",
+                "simpleNoteEn": "Mechanical evidence cannot be falsified as easily as a written book."
+              },
+              {
+                "chunkEn": "consecutive midnight spring tides",
+                "roleOrMeaningVi": "ba đêm triều cường liên tiếp xảy ra đúng nửa đêm",
+                "simpleNoteEn": "Shows the operator waited for maximum tidal power."
+              }
+            ],
+            "viMeaning": "Tuy vậy, Elena nhớ ra một máy ghi mực nước cơ học cổ gắn trong hầm ẩm thấp của cối xay. Khác với sổ giấy, thiết bị bằng đồng ấy tự động vạch đường áp lực nước liên tục lên cuộn giấy đồng hồ xoay mười lăm phút một lần. Khi cô mở chốt tủ kính và trải cuộn biểu đồ ra, ba lần sụt áp lực mạnh hiện rõ vào ba đêm triều cường liên tiếp lúc nửa đêm.",
+            "vocabNotes": [
+              {
+                "termEn": "spring tide",
+                "meaningInContextVi": "kỳ triều cường có biên độ nước dâng cao nhất trong tháng",
+                "simpleEn": "a very high tide that happens near a full or new moon",
+                "collocationEn": "midnight spring tides"
+              },
+              {
+                "termEn": "unlatch",
+                "meaningInContextVi": "mở chốt cài của cửa hoặc hộp bảo vệ",
+                "simpleEn": "to open a door or box by lifting its catch or latch"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch3-p3",
+            "originalEn": "Confronted with the chart, Marcus sighed heavily and admitted a flaw in his nightly inspection habit. Because fog often soaked the outer causeway, he sometimes signed the midnight log early from his warm booth and left his spare sluice key hanging inside the jetty tool locker. Anyone familiar with the estuary schedule could have borrowed that key for two hours and returned it before dawn.",
+            "simpleEn": "After seeing the paper chart, Marcus admitted he sometimes signed his midnight check early from his warm office and left a spare gate key in a dock locker. Someone who knew the tide times could easily borrow the key at night.",
+            "meaningChunks": [
+              {
+                "chunkEn": "admitted a flaw in",
+                "roleOrMeaningVi": "thừa nhận một thiếu sót trong quy trình làm việc",
+                "simpleNoteEn": "Marcus clears up why the written log failed to match reality."
+              },
+              {
+                "chunkEn": "familiar with the estuary schedule",
+                "roleOrMeaningVi": "am hiểu lịch thủy triều lên xuống tại cửa sông",
+                "simpleNoteEn": "Narrows the suspect pool to insiders with technical knowledge."
+              }
+            ],
+            "viMeaning": "Đối diện với cuộn biểu đồ, Marcus thở dài nặng nề và thừa nhận một lỗ hổng trong thói quen tuần tra đêm của mình. Vì sương mù thường làm ướt sũng con đường đá ngoài bến, đôi khi anh ký sẵn sổ kiểm tra nửa đêm từ trong buồng trực ấm áp và để chiếc chìa khóa cửa xả dự phòng treo trong tủ dụng cụ ngoài cầu cảng. Bất kỳ ai rành lịch thủy triều cửa sông đều có thể mượn chiếc chìa đó hai tiếng rồi trả lại trước bình minh.",
+            "vocabNotes": [
+              {
+                "termEn": "flaw",
+                "meaningInContextVi": "lỗ hổng hoặc sai sót trong kế hoạch hay thói quen",
+                "simpleEn": "a mistake or weakness that makes something unreliable",
+                "collocationEn": "admit a flaw"
+              },
+              {
+                "termEn": "jetty",
+                "meaningInContextVi": "cầu cảng nhỏ bằng gỗ hoặc đá nhô ra mặt nước",
+                "simpleEn": "a narrow structure built out into water where boats tie up"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-20-ch3-q1",
+            "type": "paraphrase_match",
+            "promptEn": "What did the mechanical paper drum inside the basement vault reveal that the harbor ledger hid?",
+            "promptVi": "Cuộn giấy của máy ghi cơ học dưới hầm đã phơi bày điều gì mà sổ cảng không ghi nhận?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The tidal mill's sluice had been opened for three consecutive midnight spring tides."
+              },
+              {
+                "id": "b",
+                "textEn": "The estuary water level had dropped too low for the paddle wheel to turn at all."
+              },
+              {
+                "id": "c",
+                "textEn": "Arthur visited the archive booth every afternoon to copy tide tables."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "The clockwork chart recorded three sharp pressure drops at midnight during spring tides, proving the sluice opened despite Marcus's clean ledger.",
+            "explanationVi": "Biểu đồ đồng hồ ghi lại ba lần sụt áp vào nửa đêm các kỳ triều cường, chứng tỏ cửa xả đã mở dù sổ của Marcus ghi bình thường."
+          }
+        ],
+        "retellingPromptEn": "Retell how Elena uncovered the difference between Marcus's written ledger and the basement pressure recorder, and what Marcus confessed."
+      },
+      {
+        "id": "ser-20-ch4",
+        "chapterNumber": 4,
+        "title": "Traces in the Silt",
+        "level": "independent",
+        "wordCount": 175,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "A basement pressure chart proved the mill ran during three midnight spring tides, and Marcus admitted leaving a spare gate key in a dock locker.",
+        "previousRecapVi": "Biểu đồ áp suất dưới hầm chứng minh cối xay đã chạy suốt ba đêm triều cường, và Marcus thú nhận đã để chìa khóa dự phòng trong tủ ngoài cầu cảng.",
+        "paragraphs": [
+          {
+            "id": "ser-20-ch4-p1",
+            "originalEn": "When the afternoon tide receded completely, Elena and Arthur pulled on rubber waders and descended into the arched stone tailrace beneath the mill floor. Thick gray silt coated the mossy cobblestones, preserving footprints alongside dragged scrape marks. Beside a damp brick support pillar, Elena spotted a submerged nylon cord tied to an iron ring.",
+            "simpleEn": "At low tide in the afternoon, Elena and Arthur wore tall boots and climbed into the stone water tunnel under the mill. In the mud, they saw footprints and drag marks, and Elena noticed a rope tied to an iron ring.",
+            "meaningChunks": [
+              {
+                "chunkEn": "descended into the arched stone tailrace",
+                "roleOrMeaningVi": "leo xuống đường hầm thoát nước vòm đá dưới sàn cối xay",
+                "simpleNoteEn": "Moves the search into the hidden underwater channel."
+              },
+              {
+                "chunkEn": "preserving footprints alongside dragged scrape marks",
+                "roleOrMeaningVi": "lưu giữ nguyên dấu chân cùng vết kéo lê trên lớp bùn",
+                "simpleNoteEn": "Mud acts as an accidental record of heavy objects moved there."
+              }
+            ],
+            "viMeaning": "Khi thủy triều buổi chiều rút cạn hoàn toàn, Elena và Arthur xỏ ủng cao su lội nước rồi bước xuống đường hầm thoát nước vòm đá nằm dưới sàn cối xay. Lớp bùn xám dày phủ kín mặt đá cuội phủ rêu, giữ nguyên những dấu chân lẫn vết cào kéo lê. Cạnh một trụ đỡ bằng gạch ẩm ướt, Elena phát hiện một sợi dây dù chìm dưới nước buộc vào chiếc vòng sắt.",
+            "vocabNotes": [
+              {
+                "termEn": "tailrace",
+                "meaningInContextVi": "kênh dẫn dòng nước đã qua guồng quay thoát ra lại sông",
+                "simpleEn": "the channel that carries water away after it turns a mill wheel",
+                "collocationEn": "stone tailrace"
+              },
+              {
+                "termEn": "silt",
+                "meaningInContextVi": "bùn mịn lắng đọng dưới đáy kênh và cửa sông",
+                "simpleEn": "fine mud or sand carried and deposited by moving water"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch4-p2",
+            "originalEn": "Pulling together, they hauled a heavy waterproof canvas sack out of the muddy pool. Inside lay six authentic 19th-century bronze gear plates wrapped in oiled cloth, alongside rough wooden wedges notched to fit the wheel rim. Arthur realized those wedges were packed between the paddles to muffle the loud slapping splash that usually echoed across the estuary.",
+            "simpleEn": "They pulled a heavy waterproof bag out of the muddy water. Inside were six real antique bronze gear plates and carved wooden blocks. Arthur explained the wooden blocks were used to quiet the noisy splash of the waterwheel.",
+            "meaningChunks": [
+              {
+                "chunkEn": "authentic 19th-century bronze gear plates",
+                "roleOrMeaningVi": "những tấm bánh răng đồng cổ nguyên bản từ thế kỷ 19",
+                "simpleNoteEn": "Reveals valuable historical components were being hidden."
+              },
+              {
+                "chunkEn": "muffle the loud slapping splash",
+                "roleOrMeaningVi": "làm dịu bớt tiếng nước vỗ ầm ĩ khi guồng quay",
+                "simpleNoteEn": "Explains why nobody across the creek heard the mill running."
+              }
+            ],
+            "viMeaning": "Hợp sức kéo lên, hai người lôi được một bao tải vải bạt chống nước nặng trịch khỏi vũng bùn. Bên trong đựng sáu tấm đĩa bánh răng đồng nguyên bản thế kỷ mười chín bọc vải tẩm dầu, cùng những chiếc nêm gỗ thô được khứa rãnh để lắp vừa vành guồng. Arthur nhận ra mấy chiếc nêm đó được chèn giữa các cánh guồng nhằm giảm bớt tiếng nước đập ầm ĩ vốn thường vang vọng khắp cửa sông.",
+            "vocabNotes": [
+              {
+                "termEn": "muffle",
+                "meaningInContextVi": "bịt kín hoặc giảm âm thanh để không vang xa",
+                "simpleEn": "to make a sound quieter and harder to hear",
+                "collocationEn": "muffle the splash"
+              },
+              {
+                "termEn": "wedge",
+                "meaningInContextVi": "miếng nêm gỗ vát nhọn dùng để chèn chặt chi tiết",
+                "simpleEn": "a shaped piece of wood or metal forced into a narrow space to hold or cushion parts"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch4-p3",
+            "originalEn": "Turning one wooden wedge toward the tunnel lantern, Elena noticed a faint yellow stencil mark stamped across the dry end grain. Arthur gasped when he read the alphanumeric batch code from his own millwright workshop across town. Swearing he had never placed those wedges inside the wheel, Arthur recalled lending an identical crate of seasoned oak blocks to a trust inspector two weeks ago.",
+            "simpleEn": "Elena shone her lantern on one wooden block and saw a yellow workshop code. Arthur recognized the code from his own shop, but promised he did not put them there because he had lent a box of those blocks to a trust worker two weeks earlier.",
+            "meaningChunks": [
+              {
+                "chunkEn": "a faint yellow stencil mark",
+                "roleOrMeaningVi": "ký hiệu sơn khuôn màu vàng mờ in trên thớ gỗ",
+                "simpleNoteEn": "Links the wedges directly to a known supply source."
+              },
+              {
+                "chunkEn": "lending an identical crate",
+                "roleOrMeaningVi": "từng cho mượn một thùng gỗ y hệt như vậy",
+                "simpleNoteEn": "Shifts suspicion toward someone who borrowed from Arthur."
+              }
+            ],
+            "viMeaning": "Xoay một chiếc nêm gỗ về phía ánh đèn lồng trong hầm, Elena nhận thấy dấu chữ sơn khuôn màu vàng mờ đóng ngang mặt cắt thớ gỗ khô. Arthur hít một hơi kinh ngạc khi đọc ra mã lô ký hiệu của chính xưởng cơ khí bên kia thị trấn của ông. Thề rằng mình chưa từng đặt số nêm này vào guồng nước, Arthur nhớ lại ông đã cho một thanh tra của quỹ bảo tồn mượn một thùng gỗ sồi tẩm sấy y hệt hai tuần trước.",
+            "vocabNotes": [
+              {
+                "termEn": "stencil",
+                "meaningInContextVi": "dấu chữ hoặc ký hiệu được sơn in qua khuôn mẫu",
+                "simpleEn": "letters or numbers painted onto a surface through a cut pattern",
+                "collocationEn": "yellow stencil mark"
+              },
+              {
+                "termEn": "seasoned",
+                "meaningInContextVi": "gỗ đã được phơi sấy kỹ cho khô và bền chắc",
+                "simpleEn": "wood that has been dried slowly so it will not bend or crack",
+                "collocationEn": "seasoned oak"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-20-ch4-q1",
+            "type": "cause_effect",
+            "promptEn": "Why did nobody near the estuary hear the heavy waterwheel splashing at midnight?",
+            "promptVi": "Vì sao không ai quanh cửa sông nghe thấy tiếng guồng nước khổng lồ đập nước vào lúc nửa đêm?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The operator packed notched oak wedges between the paddle blades to muffle the splash."
+              },
+              {
+                "id": "b",
+                "textEn": "The waterwheel was disconnected from the estuary and driven by a quiet battery."
+              },
+              {
+                "id": "c",
+                "textEn": "Marcus closed the soundproof steel shutters on the harbor lock booth."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Arthur saw notched oak wedges in the sack and realized they were wedged between the paddles to reduce the noisy splashing sound.",
+            "explanationVi": "Arthur nhìn thấy các nêm gỗ khứa rãnh trong bao tải và nhận ra chúng được chèn vào cánh guồng để triệt tiêu tiếng nước vỗ ồn ào."
+          }
+        ],
+        "retellingPromptEn": "Retell what Elena and Arthur pulled out of the tailrace silt and why the yellow stencil code shocked Arthur."
+      },
+      {
+        "id": "ser-20-ch5",
+        "chapterNumber": 5,
+        "title": "The Hidden Grindstone",
+        "level": "independent",
+        "wordCount": 185,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "In the tunnel below the mill, Elena and Arthur recovered antique bronze gears and sound-muffling wooden wedges stamped with Arthur's workshop code.",
+        "previousRecapVi": "Dưới đường hầm cối xay, Elena và Arthur vớt được bánh răng đồng cổ cùng nêm gỗ giảm âm có đóng mã xưởng của ông Arthur.",
+        "paragraphs": [
+          {
+            "id": "ser-20-ch5-p1",
+            "originalEn": "Climbing back into the main gear room, Elena no longer looked at the missing bronze plates; instead, she followed the thick leather drive belt upward. Normally, that flat strap transferred tidal torque to heavy millstones used for grinding coastal grain on the second floor. Yet the belt bypassed the grain chute altogether, disappearing through a freshly cut slot into the sealed third-floor loft.",
+            "simpleEn": "Back inside the gear room, Elena traced the wide leather power belt upward. Normally it turned grain stones on the second floor, but she saw it now passed through a newly cut hole into the locked third-floor attic.",
+            "meaningChunks": [
+              {
+                "chunkEn": "transferred tidal torque",
+                "roleOrMeaningVi": "truyền lực xoắn cơ học sinh ra từ dòng thủy triều",
+                "simpleNoteEn": "Explains how the waterwheel physically powers upper-floor tools."
+              },
+              {
+                "chunkEn": "bypassed the grain chute altogether",
+                "roleOrMeaningVi": "bỏ qua hoàn toàn máng xay ngũ cốc như thiết kế cũ",
+                "simpleNoteEn": "Shows the mill is not being used for its historic purpose."
+              }
+            ],
+            "viMeaning": "Leo trở lại phòng bánh răng chính, Elena không còn nhìn vào chỗ đĩa đồng bị thiếu nữa mà lần theo sợi dây đai truyền động bằng da dày hướng lên trên. Thông thường, dải đai dẹt ấy truyền lực xoắn thủy triều tới các cối đá nặng dùng để nghiền ngũ cốc ven biển ở tầng hai. Thế nhưng dây đai lại đi vòng qua hoàn toàn máng ngũ cốc, biến mất qua một khe xẻ mới tinh dẫn lên gác xép tầng ba vốn đang niêm phong.",
+            "vocabNotes": [
+              {
+                "termEn": "torque",
+                "meaningInContextVi": "mô men xoắn hoặc lực quay truyền qua trục máy",
+                "simpleEn": "a twisting force that causes machinery to rotate",
+                "collocationEn": "tidal torque"
+              },
+              {
+                "termEn": "bypass",
+                "meaningInContextVi": "đi vòng tránh hoặc bỏ qua một bộ phận trung gian",
+                "simpleEn": "to go around a section instead of passing through it"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch5-p2",
+            "originalEn": "Arthur pried aside the loose warning plank nailed across the loft stairwell, noting that the timber nails slid out with suspicious ease. Inside the dusty attic, blackout curtains covered every dormer window to block lantern glow from harbor patrols. Under a low oak beam stood a modern precision metal lathe bolted onto an iron pulley linked straight to the waterwheel belt.",
+            "simpleEn": "Arthur pulled away the fake warning board blocking the attic stairs. Inside the dark loft, thick curtains hid the windows, and a modern metal-cutting machine was wired straight to the waterwheel belt.",
+            "meaningChunks": [
+              {
+                "chunkEn": "slid out with suspicious ease",
+                "roleOrMeaningVi": "tuột ra dễ dàng một cách đáng ngờ",
+                "simpleNoteEn": "Proves the board was removed and replaced repeatedly."
+              },
+              {
+                "chunkEn": "block lantern glow from harbor patrols",
+                "roleOrMeaningVi": "che kín ánh đèn bên trong khỏi tầm mắt đội tuần tra cảng",
+                "simpleNoteEn": "Confirms deliberate planning for night work."
+              }
+            ],
+            "viMeaning": "Arthur nạy nhẹ tấm ván cảnh báo lỏng lẻo đóng ngang cầu thang gác xép, nhận thấy những chiếc đinh gỗ tuột ra dễ dàng một cách đáng ngờ. Bên trong căn gác đầy bụi, rèm cản sáng che kín mọi ô cửa sổ mái để ngăn ánh đèn hắt ra ngoài tầm mắt đội tuần tra cảng. Dưới thanh xà gỗ sồi thấp là một chiếc máy tiện kim loại chính xác đời mới bắt bu lông vào ròng rọc sắt nối thẳng với dây đai guồng nước.",
+            "vocabNotes": [
+              {
+                "termEn": "lathe",
+                "meaningInContextVi": "máy tiện dùng để gọt giũa và tạo hình chi tiết kim loại tròn",
+                "simpleEn": "a machine that spins a piece of metal or wood while a blade shapes it",
+                "collocationEn": "precision metal lathe"
+              },
+              {
+                "termEn": "blackout curtains",
+                "meaningInContextVi": "rèm vải dày ngăn không cho ánh sáng lọt ra ngoài",
+                "simpleEn": "heavy dark curtains designed to stop any light from escaping a room"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch5-p3",
+            "originalEn": "Examining the workbench beside the lathe, Elena picked up plaster casting molds alongside a gleaming counterfeit bronze gear plate. Someone was using free, untraceable midnight tidal power to machine rough modern replicas while hiding the genuine antique plates underwater for private sale. Worse still, an open maintenance clipboard on the bench bore Victor Grant's neat initials beside the crate delivery list.",
+            "simpleEn": "On the table beside the lathe, Elena found plaster molds and a fake bronze gear plate. The thief was making cheap copies using free tidal power and hiding real antiques to sell. A clipboard on the table carried Victor Grant's initials.",
+            "meaningChunks": [
+              {
+                "chunkEn": "free, untraceable midnight tidal power",
+                "roleOrMeaningVi": "nguồn năng lượng thủy triều nửa đêm miễn phí và không để lại hóa đơn",
+                "simpleNoteEn": "Explains why the culprit risked using an old mill instead of a factory."
+              },
+              {
+                "chunkEn": "bore Victor Grant's neat initials",
+                "roleOrMeaningVi": "có ghi chữ ký tắt gọn gàng của Victor Grant",
+                "simpleNoteEn": "Provides written proof linking Victor to the hidden workshop."
+              }
+            ],
+            "viMeaning": "Kiểm tra bàn thợ cạnh máy tiện, Elena nhặt lên những khuôn đúc thạch cao cùng một đĩa bánh răng đồng giả tinh xảo sáng loáng. Có kẻ đang tận dụng nguồn thủy triều nửa đêm miễn phí không dấu vết điện năng để gia công bản sao thô hiện đại, đồng thời giấu đĩa đồng cổ nguyên bản dưới nước để bán cho dân sưu tầm. Tệ hơn nữa, một tấm kẹp hồ sơ bảo trì mở sẵn trên bàn có nét chữ ký tắt gọn gàng của Victor Grant bên cạnh danh sách giao thùng gỗ.",
+            "vocabNotes": [
+              {
+                "termEn": "counterfeit",
+                "meaningInContextVi": "đồ giả mạo được chế tạo để đánh tráo đồ thật",
+                "simpleEn": "made in exact imitation of something valuable in order to deceive",
+                "collocationEn": "counterfeit gear plate"
+              },
+              {
+                "termEn": "untraceable",
+                "meaningInContextVi": "không thể lần theo dấu vết hóa đơn hay nguồn gốc",
+                "simpleEn": "impossible to track or discover through records"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-20-ch5-q1",
+            "type": "inference",
+            "promptEn": "Why did the culprit attach a modern metal lathe to the 19th-century tidal waterwheel?",
+            "promptVi": "Vì sao thủ phạm lại nối chiếc máy tiện kim loại hiện đại vào guồng nước thủy triều từ thế kỷ 19?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "To generate quiet, free mechanical power at night without leaving electrical meter records while forging replica gears."
+              },
+              {
+                "id": "b",
+                "textEn": "To grind coastal wheat faster before the public museum opened in spring."
+              },
+              {
+                "id": "c",
+                "textEn": "To help Arthur finish his official restoration contract ahead of schedule."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Running a lathe off the muffled waterwheel gave the thief free power with no electricity trail while making fake parts to swap for real antiques.",
+            "explanationVi": "Chạy máy tiện bằng guồng nước giảm âm mang lại nguồn lực miễn phí không để lại dấu vết công tơ điện để tiện đồ giả đánh tráo cổ vật."
+          }
+        ],
+        "retellingPromptEn": "Retell what Elena discovered in the sealed third-floor loft and how the clipboard pointed toward Victor Grant."
+      },
+      {
+        "id": "ser-20-ch6",
+        "chapterNumber": 6,
+        "title": "A Trap at High Water",
+        "level": "independent",
+        "wordCount": 187,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Elena found a hidden metal lathe in the attic making fake bronze gears using tidal power, along with a clipboard bearing Victor Grant's initials.",
+        "previousRecapVi": "Elena phát hiện chiếc máy tiện giấu trên gác xép đang tiện bánh răng giả bằng sức thủy triều cùng tập hồ sơ có chữ ký tắt của Victor Grant.",
+        "paragraphs": [
+          {
+            "id": "ser-20-ch6-p1",
+            "originalEn": "Rather than calling the trust office prematurely and tipping off Victor Grant, Elena consulted Arthur and Marcus down in the courtyard. Checking the tide tables, she saw that the final high spring tide of the month would crest at eleven fifty that very night. If the thief intended to finish machining the final counterfeit gear plate before dawn, tonight offered the last chance.",
+            "simpleEn": "Elena decided not to warn the office too early. Together with Arthur and Marcus, she checked the tide chart and realized the last big midnight tide of the month was at 11:50 PM that night, giving the thief one final chance.",
+            "meaningChunks": [
+              {
+                "chunkEn": "tipping off Victor Grant",
+                "roleOrMeaningVi": "vô tình đánh động khiến Victor Grant cảnh giác và tẩu thoát",
+                "simpleNoteEn": "Explains why Elena keeps her discovery secret until nightfall."
+              },
+              {
+                "chunkEn": "would crest at eleven fifty",
+                "roleOrMeaningVi": "sẽ dâng lên mức đỉnh điểm vào lúc mười một giờ năm mươi",
+                "simpleNoteEn": "Sets the exact timing for their midnight stakeout."
+              }
+            ],
+            "viMeaning": "Thay vì gọi điện báo văn phòng quỹ quá sớm khiến Victor Grant đánh hơi thấy nguy hiểm, Elena bàn bạc cùng Arthur và Marcus ngay ngoài sân. Tra lại bảng thủy triều, cô thấy con nước triều cường lớn cuối cùng trong tháng sẽ đạt đỉnh vào đúng mười một giờ năm mươi đêm nay. Nếu kẻ trộm định tiện nốt đĩa bánh răng giả cuối cùng trước bình minh, đêm nay chính là cơ hội cuối.",
+            "vocabNotes": [
+              {
+                "termEn": "tip off",
+                "meaningInContextVi": "vô tình hoặc cố ý báo tin trước khiến ai đó đề phòng",
+                "simpleEn": "to give someone a secret warning before action is taken"
+              },
+              {
+                "termEn": "crest",
+                "meaningInContextVi": "đạt tới đỉnh cao nhất của mực nước thủy triều",
+                "simpleEn": "to reach the highest level or peak, especially of water or a tide"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch6-p2",
+            "originalEn": "Before dusk, Marcus returned the spare sluice key to the jetty locker exactly as usual so nothing looked disturbed. Meanwhile, Arthur quietly slid a small steel locking pin out of the main pulley clutch, ensuring the lathe would spin harmlessly without cutting metal. By eleven thirty, all three crouched behind stacked grain sacks in the pitch-dark loft, listening to waves slap the brick foundation.",
+            "simpleEn": "Before evening, Marcus put the spare key back in the dock locker so everything looked normal. Arthur secretly loosened a steel pin on the attic machine so it could not cut metal. By 11:30 PM, all three waited quietly in the dark loft.",
+            "meaningChunks": [
+              {
+                "chunkEn": "so nothing looked disturbed",
+                "roleOrMeaningVi": "để mọi thứ bên ngoài trông hoàn toàn bình thường như cũ",
+                "simpleNoteEn": "Ensures the suspect feels safe returning to the mill."
+              },
+              {
+                "chunkEn": "spin harmlessly without cutting metal",
+                "roleOrMeaningVi": "quay trơn vô hại mà không thể gọt hỏng chi tiết kim loại",
+                "simpleNoteEn": "Smart precaution by Arthur to protect equipment and prevent injury."
+              }
+            ],
+            "viMeaning": "Trước lúc chạng vạng, Marcus đặt chiếc chìa khóa cửa xả dự phòng trở lại tủ ngoài cầu cảng y như thường lệ để mọi thứ trông không hề bị xáo trộn. Trong khi đó, Arthur lặng lẽ rút một chốt khóa thép nhỏ khỏi khớp ly hợp ròng rọc chính, bảo đảm máy tiện chỉ quay không tải chứ không cắt được kim loại. Đến mười một giờ rưỡi, cả ba nấp gọn sau những bao ngũ cốc chất cao trên căn gác tối om, lắng nghe sóng vỗ vào nền gạch.",
+            "vocabNotes": [
+              {
+                "termEn": "clutch",
+                "meaningInContextVi": "khớp ly hợp đóng ngắt truyền động giữa trục và máy",
+                "simpleEn": "a mechanical link that connects or disconnects moving power in a machine"
+              },
+              {
+                "termEn": "pitch-dark",
+                "meaningInContextVi": "tối đen như mực, không có chút ánh sáng",
+                "simpleEn": "completely dark with no visible light"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch6-p3",
+            "originalEn": "At eleven fifty-five, the iron sluice chain rattled softly below, followed by the muted, rhythmic thrum of the wooden waterwheel turning through deep water. Footsteps climbed the narrow stairs two minutes later, pausing while the loose warning board shifted aside. A gloved hand clicked on a shaded brass work lamp, illuminating a dark hooded jacket leaning straight over the lathe.",
+            "simpleEn": "At 11:55 PM, the water gate chain rattled and the muffled wheel began to spin. Two minutes later, someone climbed the stairs, moved the loose board, and turned on a small lamp over the lathe while wearing a dark hooded coat.",
+            "meaningChunks": [
+              {
+                "chunkEn": "the muted, rhythmic thrum",
+                "roleOrMeaningVi": "tiếng rung trầm đều đặn đã bị giảm âm",
+                "simpleNoteEn": "Describes the muffled sound of the wedged waterwheel starting."
+              },
+              {
+                "chunkEn": "clicked on a shaded brass work lamp",
+                "roleOrMeaningVi": "bật chiếc đèn bàn làm việc có chao che sáng",
+                "simpleNoteEn": "Signals the culprit is ready to begin machining."
+              }
+            ],
+            "viMeaning": "Lúc mười một giờ năm mươi lăm, sợi xích cửa xả bằng sắt khẽ lách cách bên dưới, tiếp theo là tiếng rung trầm đều đặn đã được giảm âm của guồng gỗ quay trong làn nước sâu. Hai phút sau, tiếng bước chân leo lên cầu thang hẹp, dừng lại khi tấm ván cảnh báo lỏng lẻo được gạt sang một bên. Một bàn tay đeo găng bật công tắc chiếc đèn đồng có chao che, soi sáng bóng dáng mặc áo khoác trùm đầu tối màu đang cúi thẳng xuống máy tiện.",
+            "vocabNotes": [
+              {
+                "termEn": "thrum",
+                "meaningInContextVi": "âm thanh rung đều, trầm và liên tục của máy móc",
+                "simpleEn": "a low, continuous vibrating sound from machinery"
+              },
+              {
+                "termEn": "shaded",
+                "meaningInContextVi": "có chụp che để hướng ánh sáng xuống một điểm hẹp",
+                "simpleEn": "covered with a shield so light shines in only one direction"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-20-ch6-q1",
+            "type": "event_order",
+            "promptEn": "What sequence of preparations did Elena, Marcus, and Arthur carry out before waiting in the dark loft?",
+            "promptVi": "Elena, Marcus và Arthur đã thực hiện chuỗi chuẩn bị nào trước khi mai phục trên gác tối?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "They checked the spring tide schedule, returned the spare key to the locker, and disabled the lathe clutch pin."
+              },
+              {
+                "id": "b",
+                "textEn": "They called the heritage trust office first, locked the jetty gate, and removed the leather belt."
+              },
+              {
+                "id": "c",
+                "textEn": "They drained the tailrace tunnel, turned on all dormer lights, and waited by the front door."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "First they checked the 11:50 PM tide peak, then Marcus put the key back, and Arthur removed the clutch pin before all three hid in the loft.",
+            "explanationVi": "Đầu tiên họ xem giờ đỉnh triều 11 giờ 50, sau đó Marcus trả chìa khóa vào tủ và Arthur tháo chốt ly hợp trước khi cả ba ẩn nấp."
+          }
+        ],
+        "retellingPromptEn": "Retell how the team planned their midnight stakeout and what happened between 11:55 PM and the moment the work lamp clicked on."
+      },
+      {
+        "id": "ser-20-ch7",
+        "chapterNumber": 7,
+        "title": "Clockwork Restored",
+        "level": "independent",
+        "wordCount": 202,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "At midnight high tide, Elena, Arthur, and Marcus hid in the dark attic and watched a hooded figure turn on a lamp over the disabled lathe.",
+        "previousRecapVi": "Vào lúc triều cường nửa đêm, Elena, Arthur và Marcus nấp trên gác tối và nhìn thấy một bóng người trùm mũ bật đèn bên chiếc máy tiện.",
+        "paragraphs": [
+          {
+            "id": "ser-20-ch7-p1",
+            "originalEn": "As the figure pulled the clutch lever and stared in confusion at the idle lathe spindle, Marcus stepped cleanly across the narrow doorway to block any escape. Elena raised her bright inspection lantern, revealing Victor Grant squinting beneath his hood with calipers still clutched in his hand. Cornered beside his own casting molds, Victor dropped his arms and realized the silent waterwheel had betrayed him.",
+            "simpleEn": "When the figure pulled the lever and saw the machine did not turn the blade, Marcus blocked the stairs. Elena shone her bright lantern and revealed Victor Grant holding measuring tools, trapped beside his molds.",
+            "meaningChunks": [
+              {
+                "chunkEn": "stared in confusion at the idle lathe spindle",
+                "roleOrMeaningVi": "nhìn sững sờ vì trục máy tiện quay trơn không ăn khớp",
+                "simpleNoteEn": "Arthur's trick worked, stopping Victor right as he tried to work."
+              },
+              {
+                "chunkEn": "blocked any escape",
+                "roleOrMeaningVi": "chặn đứng mọi lối thoát thân ra cầu thang",
+                "simpleNoteEn": "Marcus ensures Victor cannot flee down into the dark mill."
+              }
+            ],
+            "viMeaning": "Khi bóng người gạt cần ly hợp và trân trối nhìn trục máy tiện quay không tải, Marcus bước dứt khoát ngang khung cửa hẹp để chặn đứng mọi đường thoát. Elena giơ cao chiếc đèn kiểm tra sáng rực, để lộ gương mặt Victor Grant đang nheo mắt dưới mũ trùm với chiếc thước kẹp vẫn nắm chặt trên tay. Bị dồn vào thế bí ngay cạnh những khuôn đúc của chính mình, Victor buông thõng tay và hiểu rằng guồng nước im lặng đã phản bội gã.",
+            "vocabNotes": [
+              {
+                "termEn": "spindle",
+                "meaningInContextVi": "trục quay chính giữ chi tiết gia công trên máy tiện",
+                "simpleEn": "a rotating rod or pin in a machine that holds and turns a workpiece"
+              },
+              {
+                "termEn": "calipers",
+                "meaningInContextVi": "thước kẹp cơ khí dùng để đo độ dày và đường kính chính xác",
+                "simpleEn": "a precision measuring tool with two hinged legs used by engineers"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch7-p2",
+            "originalEn": "When harbor police arrived twenty minutes later, Elena handed over the submerged canvas sack, the basement pressure chart, and the clipboard from the workbench. Victor confessed he had drafted the false suspension order so he could secretly swap genuine antique bronze gears for cheap lathe replicas and sell the originals overseas. With Victor's forged paperwork exposed, the trust director immediately lifted the freeze on Arthur's restoration contract.",
+            "simpleEn": "Police arrived twenty minutes later, and Elena gave them the hidden sack, tide chart, and clipboard. Victor admitted he faked the project delay to steal real antique gears and leave fake ones behind. The trust director quickly let Arthur resume repairs.",
+            "meaningChunks": [
+              {
+                "chunkEn": "lifted the freeze on",
+                "roleOrMeaningVi": "dỡ bỏ lệnh đóng băng và cho phép tiếp tục triển khai",
+                "simpleNoteEn": "Means official work can start again immediately."
+              },
+              {
+                "chunkEn": "swap genuine antique bronze gears for",
+                "roleOrMeaningVi": "đánh tráo bánh răng đồng cổ nguyên bản để lấy",
+                "simpleNoteEn": "Summarizes Victor's complete criminal scheme."
+              }
+            ],
+            "viMeaning": "Khi cảnh sát cảng có mặt hai mươi phút sau đó, Elena bàn giao bao tải vớt dưới nước, cuộn biểu đồ áp suất dưới hầm cùng tấm kẹp hồ sơ trên bàn thợ. Victor thú nhận gã đã soạn lệnh đình chỉ giả mạo để bí mật đánh tráo những bánh răng đồng cổ nguyên bản lấy bản sao tiện sơ sài rồi bán đồ thật ra nước ngoài. Khi hồ sơ giả mạo của Victor bị phanh phui, giám đốc quỹ bảo tồn lập tức dỡ bỏ lệnh đóng băng hợp đồng phục dựng của Arthur.",
+            "vocabNotes": [
+              {
+                "termEn": "forged",
+                "meaningInContextVi": "được làm giả hoặc ký khống để đánh lừa cấp trên",
+                "simpleEn": "created dishonestly as a fake copy of an official document",
+                "collocationEn": "forged paperwork"
+              },
+              {
+                "termEn": "lift the freeze",
+                "meaningInContextVi": "chấm dứt lệnh tạm ngưng hoạt động hoặc phong tỏa",
+                "simpleEn": "to cancel an official pause so a project can move forward again"
+              }
+            ]
+          },
+          {
+            "id": "ser-20-ch7-p3",
+            "originalEn": "One week later, bright sunlight poured through the uncurtained loft windows as Arthur fitted the original 19th-century bronze gears back onto the drive shaft. Marcus stood beside the open sluice gate with a new brass lock clipped securely to his belt, keeping honest watch in daylight. Watching the clockwork governor spin smoothly above the rushing creek, Elena closed her notebook knowing Blackwater Creek Mill was finally turning for history again.",
+            "simpleEn": "A week later, in bright daylight, Arthur put the real antique bronze gears back onto the main shaft. Marcus watched the water gate with a secure new lock, and Elena smiled as the tidal mill worked honestly for history once more.",
+            "meaningChunks": [
+              {
+                "chunkEn": "keeping honest watch in daylight",
+                "roleOrMeaningVi": "giữ phiên gác trung thực dưới ánh sáng ban ngày",
+                "simpleNoteEn": "Contrasts Marcus's renewed diligence with his earlier mistake."
+              },
+              {
+                "chunkEn": "turning for history again",
+                "roleOrMeaningVi": "lại tiếp tục vận hành phục vụ giá trị lịch sử như thuở ban đầu",
+                "simpleNoteEn": "Provides a satisfying closure to the restoration mystery."
+              }
+            ],
+            "viMeaning": "Một tuần sau, ánh nắng rực rỡ tràn qua những khung cửa sổ gác xép đã tháo rèm khi Arthur lắp trả lại các bánh răng đồng thế kỷ mười chín nguyên bản vào trục truyền động. Marcus đứng bên cửa xả nước mở rộng với chiếc khóa đồng mới kẹp chắc bên thắt lưng, giữ phiên gác trung thực dưới ánh sáng ban ngày. Ngắm nhìn bộ điều tốc đồng hồ xoay êm ái trên dòng nước chảy xiết, Elena khép sổ tay lại vì biết cối xay Blackwater Creek cuối cùng đã quay trở lại đúng nghĩa vì lịch sử.",
+            "vocabNotes": [
+              {
+                "termEn": "uncurtained",
+                "meaningInContextVi": "đã được tháo bỏ rèm che để đón ánh sáng tự nhiên",
+                "simpleEn": "having no curtains covering the windows"
+              },
+              {
+                "termEn": "securely",
+                "meaningInContextVi": "một cách chắc chắn và an toàn",
+                "simpleEn": "in a firm, safe way that cannot easily come loose"
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-20-ch7-q1",
+            "type": "cause_effect",
+            "promptEn": "What motive drove Victor Grant to sign a false suspension notice for Blackwater Creek Mill?",
+            "promptVi": "Động cơ nào đã thúc đẩy Victor Grant ký thông báo đình chỉ giả mạo đối với cối xay Blackwater Creek?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "He wanted to keep the site closed so he could secretly forge replica parts and sell the genuine antique gears."
+              },
+              {
+                "id": "b",
+                "textEn": "He hoped to protect the wooden waterwheel from damage caused by strong spring tides."
+              },
+              {
+                "id": "c",
+                "textEn": "He needed to train Marcus on how to repair the mechanical pressure recorder."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Victor fabricated the delay so no workers would enter while he made fake replacements and stole the valuable 19th-century bronze gears.",
+            "explanationVi": "Victor dựng chuyện chậm linh kiện để không ai vào công trường trong lúc gã tự tiện đồ giả và đánh cắp bánh răng đồng cổ bán đi."
+          }
+        ],
+        "retellingPromptEn": "Retell how Victor Grant was caught at midnight, what motive he confessed to, and how the restoration of the tidal mill resumed."
+      }
+    ]
+  }
+]
