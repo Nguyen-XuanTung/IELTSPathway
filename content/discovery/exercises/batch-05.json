@@ -1,0 +1,1595 @@
+[
+  {
+    "id": "mex-0353",
+    "type": "picture_matching",
+    "level": "foundation",
+    "topic": "movement",
+    "visualId": "vis-cat-jump-onto",
+    "contextEn": "A cat leaps upward from the kitchen floor and lands cleanly on top of the wooden table.",
+    "promptEn": "Which sentence matches the upward movement shown in the diagram?",
+    "promptVi": "Câu nào khớp với hướng chuyển động đi lên trong hình minh họa?",
+    "options": [
+      { "id": "a", "textEn": "The cat jumped onto the table from the floor." },
+      { "id": "b", "textEn": "The cat crawled under the table to hide." },
+      { "id": "c", "textEn": "The cat jumped off the table toward the rug." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "The arrow curves upward and ends on top of the table, which shows jumping onto a surface.",
+    "explanationVi": "Mũi tên cong hướng lên và dừng ở mặt bàn, diễn tả hành động nhảy lên trên một bề mặt.",
+    "targetChunkEn": "jump onto"
+  },
+  {
+    "id": "mex-0354",
+    "type": "picture_matching",
+    "level": "foundation",
+    "topic": "movement",
+    "visualId": "vis-cat-jump-off",
+    "contextEn": "After napping near the window, the cat springs downward from the tabletop back to the floor.",
+    "promptEn": "Which description fits the downward path in the visual?",
+    "promptVi": "Mô tả nào phù hợp với đường mũi tên đi xuống trong hình?",
+    "options": [
+      { "id": "a", "textEn": "The cat climbed onto the shelf above the sink." },
+      { "id": "b", "textEn": "The cat jumped off the table onto the floor." },
+      { "id": "c", "textEn": "The cat walked around the legs of the chair." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "The arrow leaves the upper table surface and moves downward, which matches jumping off.",
+    "explanationVi": "Mũi tên rời khỏi mặt bàn và đi xuống sàn, đúng với nghĩa nhảy rời khỏi bề mặt.",
+    "targetChunkEn": "jump off"
+  },
+  {
+    "id": "mex-0355",
+    "type": "picture_matching",
+    "level": "developing",
+    "topic": "daily_commute",
+    "visualId": "vis-bus-stop-timeline",
+    "contextEn": "The timeline places the bus departure at 8:05 and the commuter's arrival at the stop at 8:08.",
+    "promptEn": "Which sentence accurately describes the order on the timeline?",
+    "promptVi": "Câu nào diễn tả đúng thứ tự hai sự kiện trên trục thời gian?",
+    "options": [
+      { "id": "a", "textEn": "The bus waited at the stop until the passenger arrived." },
+      { "id": "b", "textEn": "Both the bus and the passenger reached the stop together." },
+      { "id": "c", "textEn": "By the time she reached the stop, the bus had already left." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "The earlier event (the bus leaving) is shown before her arrival, which calls for 'by the time' with past perfect.",
+    "explanationVi": "Sự kiện xe buýt rời đi xảy ra trước lúc cô ấy tới trạm, nên dùng cụm chỉ mốc thời gian kèm thì quá khứ hoàn thành.",
+    "targetChunkEn": "by the time"
+  },
+  {
+    "id": "mex-0356",
+    "type": "picture_matching",
+    "level": "foundation",
+    "topic": "everyday_life",
+    "visualId": "vis-empty-milk-carton",
+    "contextEn": "You open the fridge for breakfast and tilt the milk carton, but not a single drop comes out.",
+    "promptEn": "Which everyday expression matches what the picture shows?",
+    "promptVi": "Cụm từ quen thuộc nào diễn tả đúng tình huống trong bức tranh?",
+    "options": [
+      { "id": "a", "textEn": "We have run out of milk." },
+      { "id": "b", "textEn": "We have stocked up on milk." },
+      { "id": "c", "textEn": "We have spilled milk on the counter." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "An empty carton with zero drops left means the supply is finished, so we say we ran out of it.",
+    "explanationVi": "Hộp sữa trống rỗng không còn giọt nào nghĩa là đã dùng hết, tương ứng với cụm run out of.",
+    "targetChunkEn": "run out of"
+  },
+  {
+    "id": "mex-0357",
+    "type": "picture_matching",
+    "level": "developing",
+    "topic": "human_body",
+    "visualId": "vis-world-dream-cycles",
+    "contextEn": "The sleep chart tracks how the brain repeats light sleep, deep recovery, and dreaming stages through the night.",
+    "promptEn": "Which summary matches the sleep architecture diagram?",
+    "promptVi": "Câu tóm tắt nào đúng với sơ đồ chu kỳ giấc ngủ?",
+    "options": [
+      { "id": "a", "textEn": "The brain stays in deep sleep without changing stages." },
+      { "id": "b", "textEn": "Sleep cycles move repeatedly through light, deep, and REM stages." },
+      { "id": "c", "textEn": "Dreaming only happens before a person falls asleep." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "The diagram shows repeating loops across light sleep, deep recovery, and REM dreaming.",
+    "explanationVi": "Sơ đồ cho thấy não bộ luân phiên đi qua các giai đoạn ngủ nông, ngủ sâu phục hồi và giấc ngủ mơ.",
+    "targetChunkEn": "sleep architecture"
+  },
+  {
+    "id": "mex-0358",
+    "type": "picture_matching",
+    "level": "independent",
+    "topic": "nature",
+    "visualId": "vis-world-bird-migration",
+    "contextEn": "Seasonal birds cross oceans and continents by combining sunlight angles, magnetic cues, and familiar terrain.",
+    "promptEn": "Which statement reflects the navigation cues in the diagram?",
+    "promptVi": "Nhận định nào phản ánh đúng các tín hiệu định hướng trong sơ đồ?",
+    "options": [
+      { "id": "a", "textEn": "Migratory birds rely purely on random wind gusts to steer." },
+      { "id": "b", "textEn": "Birds lose all sense of direction once clouds hide the coast." },
+      { "id": "c", "textEn": "Birds integrate sun position, Earth's magnetic field, and landmarks." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "The diagram pairs sun compass cues, magnetic sensors, and landmark memory as a combined guidance system.",
+    "explanationVi": "Sơ đồ kết hợp la bàn mặt trời, cảm biến từ trường và trí nhớ địa hình như một hệ thống dẫn đường tổng hợp.",
+    "targetChunkEn": "navigation cues"
+  },
+  {
+    "id": "mex-0359",
+    "type": "picture_matching",
+    "level": "independent",
+    "topic": "everyday_science",
+    "visualId": "vis-world-sunset-scattering",
+    "contextEn": "At dusk, sunlight travels a longer path through the atmosphere, scattering short blue waves away from your eyes.",
+    "promptEn": "Which explanation fits the sunset scattering diagram?",
+    "promptVi": "Lời giải thích nào khớp với sơ đồ tán xạ ánh sáng lúc hoàng hôn?",
+    "options": [
+      { "id": "a", "textEn": "Blue light scatters out along the long air path, leaving red and orange." },
+      { "id": "b", "textEn": "The sun cools down at night and emits only orange rays." },
+      { "id": "c", "textEn": "Ocean water reflects red light upward onto the clouds." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "Rayleigh scattering removes shorter blue wavelengths over a long atmospheric path, so warmer red and orange reach the viewer.",
+    "explanationVi": "Trên quãng đường xuyên khí quyển dài lúc chiều muộn, ánh sáng xanh bước sóng ngắn bị tán xạ hết, chỉ còn sắc đỏ cam tới mắt.",
+    "targetChunkEn": "scatter away"
+  },
+  {
+    "id": "mex-0360",
+    "type": "picture_matching",
+    "level": "developing",
+    "topic": "technology",
+    "visualId": "vis-world-internet-packets",
+    "contextEn": "When you load a webpage, the file does not travel as one giant block; it breaks into small numbered pieces.",
+    "promptEn": "Which sentence matches the packet-switching diagram?",
+    "promptVi": "Câu nào mô tả đúng quy trình chuyển gói tin trong sơ đồ?",
+    "options": [
+      { "id": "a", "textEn": "A single cable connects your browser directly to one server." },
+      { "id": "b", "textEn": "Data splits into packets, routes across nodes, and reassembles at arrival." },
+      { "id": "c", "textEn": "Webpages are stored permanently inside local network routers." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "The diagram traces splitting data into packets, routing across nodes, and reassembling them at the browser.",
+    "explanationVi": "Sơ đồ mô tả dữ liệu được chia thành từng gói nhỏ, đi qua nhiều nút mạng rồi ghép lại ở trình duyệt.",
+    "targetChunkEn": "packet switching"
+  },
+  {
+    "id": "mex-0361",
+    "type": "picture_matching",
+    "level": "advanced",
+    "topic": "astronomy",
+    "visualId": "vis-whatif-moon-gone",
+    "contextEn": "The thought-experiment diagram compares Earth with the Moon against a hypothetical Earth after the Moon vanishes.",
+    "promptEn": "Which pair of outcomes does the diagram highlight?",
+    "promptVi": "Sơ đồ nhấn mạnh cặp hệ quả nào khi mặt trăng đột ngột biến mất?",
+    "options": [
+      { "id": "a", "textEn": "Earth stops rotating and oceans freeze within hours." },
+      { "id": "b", "textEn": "Solar eclipses become daily events across the equator." },
+      { "id": "c", "textEn": "Ocean tides shrink sharply and Earth's axial tilt becomes less stable." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "The before-and-after visual explicitly points to steep drops in tides and shifting axial wobble.",
+    "explanationVi": "Hình đối chiếu chỉ rõ thủy triều sẽ giảm mạnh và độ nghiêng trục quay của trái đất kém ổn định hơn.",
+    "targetChunkEn": "axial wobble"
+  },
+  {
+    "id": "mex-0362",
+    "type": "situation_matching",
+    "level": "foundation",
+    "topic": "social_etiquette",
+    "contextEn": "You accidentally bump someone's coffee cup on a crowded train, spilling a few drops on their sleeve.",
+    "promptEn": "What is the most natural thing to say first?",
+    "promptVi": "Câu nói tự nhiên nhất nên thốt ra đầu tiên trong tình huống này là gì?",
+    "options": [
+      { "id": "a", "textEn": "I am so sorry about that. Let me grab some tissues for you." },
+      { "id": "b", "textEn": "You really should not carry hot drinks during rush hour." },
+      { "id": "c", "textEn": "Thank you for holding the seat while I stood here." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "An immediate apology followed by a helpful offer fits an accidental spill.",
+    "explanationVi": "Một lời xin lỗi ngay lập tức kèm đề nghị giúp lau vết đổ là cách ứng xử lịch sự và tự nhiên nhất.",
+    "targetChunkEn": "grab some tissues"
+  },
+  {
+    "id": "mex-0363",
+    "type": "situation_matching",
+    "level": "foundation",
+    "topic": "shopping",
+    "contextEn": "You are in a clothing store and want to know if a jacket looks right on you before paying.",
+    "promptEn": "Which question would you ask the shop assistant?",
+    "promptVi": "Bạn sẽ hỏi nhân viên cửa hàng câu nào trong tình huống này?",
+    "options": [
+      { "id": "a", "textEn": "Where can I return a train ticket near here?" },
+      { "id": "b", "textEn": "Excuse me, could I try this jacket on?" },
+      { "id": "c", "textEn": "How long has this bakery been open today?" }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Try something on' means putting on clothes in a shop to check the size and fit.",
+    "explanationVi": "Cụm try something on dùng khi bạn muốn mặc thử quần áo ở cửa hàng để xem có vừa không.",
+    "targetChunkEn": "try this on"
+  },
+  {
+    "id": "mex-0364",
+    "type": "situation_matching",
+    "level": "developing",
+    "topic": "workplace",
+    "contextEn": "During a video call, your colleague's screen freezes and her voice breaks up mid-sentence.",
+    "promptEn": "Which polite response fits the moment?",
+    "promptVi": "Cách phản hồi lịch sự nào phù hợp nhất với sự cố lúc này?",
+    "options": [
+      { "id": "a", "textEn": "Your microphone is completely broken, so let us end the project." },
+      { "id": "b", "textEn": "I liked your final slide even though nobody spoke." },
+      { "id": "c", "textEn": "Sorry, you cut out for a second there. Could you repeat the last point?" }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Cut out' is the standard phrase when an audio or video connection drops briefly.",
+    "explanationVi": "Cụm cut out được dùng rất phổ biến khi đường truyền âm thanh hoặc cuộc gọi bị ngắt quãng vài giây.",
+    "targetChunkEn": "cut out"
+  },
+  {
+    "id": "mex-0365",
+    "type": "situation_matching",
+    "level": "developing",
+    "topic": "university_life",
+    "contextEn": "You are about to miss a lab report deadline because you caught a high fever two days ago.",
+    "promptEn": "Which sentence best opens an email to your instructor?",
+    "promptVi": "Câu nào mở đầu email gửi giảng viên hợp lý và lịch sự nhất?",
+    "options": [
+      { "id": "a", "textEn": "I am writing to ask for a brief extension due to illness." },
+      { "id": "b", "textEn": "I decided not to finish the lab report this week." },
+      { "id": "c", "textEn": "Please grade my empty folder before Friday afternoon." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "Asking politely for a brief extension states the request clearly and gives a valid reason.",
+    "explanationVi": "Cách nói xin gia hạn ngắn vì lý do sức khỏe vừa rõ ràng, vừa giữ được sự tôn trọng trong môi trường học thuật.",
+    "targetChunkEn": "ask for an extension"
+  },
+  {
+    "id": "mex-0366",
+    "type": "situation_matching",
+    "level": "developing",
+    "topic": "travel",
+    "contextEn": "You arrive at the airport gate and notice your flight has been moved to a different boarding gate.",
+    "promptEn": "Which response shows you understood the screen announcement?",
+    "promptVi": "Câu nói nào cho thấy bạn đã nắm đúng thông tin trên bảng điện tử?",
+    "options": [
+      { "id": "a", "textEn": "Our baggage arrived early, so we can skip security." },
+      { "id": "b", "textEn": "There has been a gate change, so we need to head over to B14." },
+      { "id": "c", "textEn": "The plane already landed at our destination an hour ago." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Gate change' is the exact airport term for moving a departure to another gate.",
+    "explanationVi": "Thuật ngữ gate change chỉ việc đổi cửa ra máy bay sang một cổng khác.",
+    "targetChunkEn": "gate change"
+  },
+  {
+    "id": "mex-0367",
+    "type": "situation_matching",
+    "level": "independent",
+    "topic": "collaboration",
+    "contextEn": "Two teammates disagree on whether to launch a simple version now or wait a month to add extra features.",
+    "promptEn": "Which comment helps move the meeting toward a balanced decision?",
+    "promptVi": "Câu nói nào giúp cuộc họp tiến tới một quyết định cân bằng?",
+    "options": [
+      { "id": "a", "textEn": "Both ideas are pointless unless we hire twenty designers." },
+      { "id": "b", "textEn": "Let us delay the meeting until next year without taking notes." },
+      { "id": "c", "textEn": "Why don't we weigh the trade-offs of launching early versus waiting?" }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Weigh the trade-offs' means carefully comparing the pros and cons of two competing options.",
+    "explanationVi": "Cụm weigh the trade-offs có nghĩa là cân nhắc điểm được và mất giữa hai phương án đối lập.",
+    "targetChunkEn": "weigh the trade-offs"
+  },
+  {
+    "id": "mex-0368",
+    "type": "situation_matching",
+    "level": "independent",
+    "topic": "dining",
+    "contextEn": "You are ordering at a cafe with a friend who has a severe peanut allergy.",
+    "promptEn": "Which question should you ask the server before ordering?",
+    "promptVi": "Bạn nên hỏi nhân viên phục vụ câu nào trước khi gọi món?",
+    "options": [
+      { "id": "a", "textEn": "Could you check whether this sauce contains any trace of peanuts?" },
+      { "id": "b", "textEn": "Could you bring two extra menus for the table next to us?" },
+      { "id": "c", "textEn": "Would you mind turning the air conditioning slightly colder?" }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "Checking for 'any trace of' an allergen is essential when someone has a severe food allergy.",
+    "explanationVi": "Hỏi xem món ăn có chứa dù chỉ một lượng nhỏ chất gây dị ứng hay không là điều cần thiết khi đi ăn cùng người dị ứng thực phẩm.",
+    "targetChunkEn": "any trace of"
+  },
+  {
+    "id": "mex-0369",
+    "type": "situation_matching",
+    "level": "advanced",
+    "topic": "public_speaking",
+    "contextEn": "After your presentation, an audience member asks a detailed budget question that belongs to another department.",
+    "promptEn": "How do you respond professionally without guessing numbers?",
+    "promptVi": "Bạn phản hồi thế nào cho chuyên nghiệp mà không đoán mò số liệu?",
+    "options": [
+      { "id": "a", "textEn": "That is a boring question, so please ask someone else." },
+      { "id": "b", "textEn": "That falls outside my remit, but I can follow up with finance and get back to you." },
+      { "id": "c", "textEn": "I will invent a rough figure right now so we can finish early." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "Saying something 'falls outside my remit' politely clarifies responsibility while offering to follow up.",
+    "explanationVi": "Cụm falls outside my remit giúp từ chối khéo phần việc ngoài phạm vi phụ trách và hứa sẽ hỏi lại bộ phận liên quan.",
+    "targetChunkEn": "fall outside my remit"
+  },
+  {
+    "id": "mex-0370",
+    "type": "situation_matching",
+    "level": "advanced",
+    "topic": "negotiation",
+    "contextEn": "A supplier offers a lower price only if your company signs a strict three-year contract today.",
+    "promptEn": "Which statement shows cautious professional judgment?",
+    "promptVi": "Câu nói nào thể hiện sự thận trọng chuyên nghiệp trong đàm phán?",
+    "options": [
+      { "id": "a", "textEn": "We are reluctant to lock ourselves into a multi-year commitment without a trial period." },
+      { "id": "b", "textEn": "We always sign long contracts before reading the terms." },
+      { "id": "c", "textEn": "Any discount automatically means the product quality is poor." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Lock ourselves into' expresses concern about being trapped in an inflexible long-term agreement.",
+    "explanationVi": "Cụm lock ourselves into diễn đạt sự e ngại bị ràng buộc cứng nhắc vào một cam kết dài hạn.",
+    "targetChunkEn": "lock ourselves into"
+  },
+  {
+    "id": "mex-0371",
+    "type": "paraphrase_matching",
+    "level": "foundation",
+    "topic": "daily_routines",
+    "contextEn": "Linh usually sets off for work at 7:15 so she can avoid the heaviest traffic.",
+    "promptEn": "Which sentence has the closest meaning to 'sets off for work'?",
+    "promptVi": "Câu nào có nghĩa gần nhất với cụm sets off for work?",
+    "options": [
+      { "id": "a", "textEn": "She leaves home to go to work." },
+      { "id": "b", "textEn": "She finishes her shift at the office." },
+      { "id": "c", "textEn": "She repairs her bicycle before work." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "To 'set off' means to start a journey or leave a place to head somewhere.",
+    "explanationVi": "Động từ set off có nghĩa là khởi hành, bắt đầu rời nhà để đi tới nơi làm việc.",
+    "targetChunkEn": "set off"
+  },
+  {
+    "id": "mex-0372",
+    "type": "paraphrase_matching",
+    "level": "foundation",
+    "topic": "health",
+    "contextEn": "Drinking enough water throughout the afternoon helps keep fatigue at bay.",
+    "promptEn": "Which option best paraphrases 'keep fatigue at bay'?",
+    "promptVi": "Lựa chọn nào diễn đạt lại đúng nghĩa cụm keep fatigue at bay?",
+    "options": [
+      { "id": "a", "textEn": "Feel sleepy immediately after lunch." },
+      { "id": "b", "textEn": "Prevent tiredness from taking over." },
+      { "id": "c", "textEn": "Skip meals during busy afternoons." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Keep something at bay' means stopping an unwanted problem from coming close or affecting you.",
+    "explanationVi": "Cụm keep something at bay mang nghĩa ngăn chặn một điều bất lợi như cơn mệt mỏi ập tới.",
+    "targetChunkEn": "keep at bay"
+  },
+  {
+    "id": "mex-0373",
+    "type": "paraphrase_matching",
+    "level": "developing",
+    "topic": "education",
+    "contextEn": "The tutor broke the complex formula down into three manageable steps.",
+    "promptEn": "Which sentence expresses the same idea?",
+    "promptVi": "Câu nào diễn đạt lại đúng cùng một ý nghĩa như câu gốc?",
+    "options": [
+      { "id": "a", "textEn": "The tutor erased the formula from the whiteboard." },
+      { "id": "b", "textEn": "The tutor memorized the formula in three seconds." },
+      { "id": "c", "textEn": "The tutor divided the hard formula into three easier parts." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Break down' means dividing something complicated into smaller, simpler pieces.",
+    "explanationVi": "Cụm break down có nghĩa là chia nhỏ một nội dung phức tạp thành từng phần dễ hiểu hơn.",
+    "targetChunkEn": "break down"
+  },
+  {
+    "id": "mex-0374",
+    "type": "paraphrase_matching",
+    "level": "developing",
+    "topic": "urban_life",
+    "contextEn": "Even though the new tram line was expensive, it paid off by cutting commute times in half.",
+    "promptEn": "What does 'paid off' mean in this sentence?",
+    "promptVi": "Cụm paid off trong câu này có nghĩa tương đương với phương án nào?",
+    "options": [
+      { "id": "a", "textEn": "The investment brought clear positive results." },
+      { "id": "b", "textEn": "The city closed the tram stations permanently." },
+      { "id": "c", "textEn": "Passengers stopped paying for tickets." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "When an effort or cost 'pays off', it succeeds and brings worthwhile benefits later.",
+    "explanationVi": "Khi nói một khoản đầu tư hoặc nỗ lực paid off, nghĩa là nó mang lại kết quả xứng đáng.",
+    "targetChunkEn": "pay off"
+  },
+  {
+    "id": "mex-0375",
+    "type": "paraphrase_matching",
+    "level": "independent",
+    "topic": "environment",
+    "contextEn": "Coastal wetlands act as a natural buffer against storm surges during severe typhoons.",
+    "promptEn": "Which sentence matches the meaning of 'act as a natural buffer'?",
+    "promptVi": "Câu nào sát nghĩa nhất với cụm act as a natural buffer?",
+    "options": [
+      { "id": "a", "textEn": "Wetlands increase the speed of ocean waves near towns." },
+      { "id": "b", "textEn": "Wetlands soften and reduce the impact of strong storm waves." },
+      { "id": "c", "textEn": "Wetlands turn saltwater into drinking water overnight." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "A 'buffer' absorbs shock and softens impact, protecting inland areas from damage.",
+    "explanationVi": "Một vùng đệm tự nhiên giúp hấp thụ bớt lực và giảm nhẹ tác động của nước dâng do bão.",
+    "targetChunkEn": "natural buffer"
+  },
+  {
+    "id": "mex-0376",
+    "type": "paraphrase_matching",
+    "level": "independent",
+    "topic": "psychology",
+    "contextEn": "People often overlook small daily expenses because each purchase seems trivial on its own.",
+    "promptEn": "Which statement paraphrases the sentence accurately?",
+    "promptVi": "Câu nào diễn giải chính xác ý nghĩa của câu trên?",
+    "options": [
+      { "id": "a", "textEn": "Shoppers carefully record every tiny receipt in spreadsheets." },
+      { "id": "b", "textEn": "Small purchases cost more than rent in most cities." },
+      { "id": "c", "textEn": "Minor routine spending tends to go unnoticed since single items feel insignificant." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Overlook' matches 'go unnoticed', and 'trivial on its own' matches 'insignificant as a single item'.",
+    "explanationVi": "Động từ overlook tương ứng với việc không để ý tới, còn trivial on its own nghĩa là từng khoản riêng lẻ trông không đáng kể.",
+    "targetChunkEn": "on its own"
+  },
+  {
+    "id": "mex-0377",
+    "type": "paraphrase_matching",
+    "level": "independent",
+    "topic": "technology",
+    "contextEn": "Automated reminders are helpful, yet they are no substitute for genuine human judgment.",
+    "promptEn": "Which option captures the same meaning?",
+    "promptVi": "Lựa chọn nào giữ nguyên đúng ý của câu gốc?",
+    "options": [
+      { "id": "a", "textEn": "Useful as alerts are, they cannot replace real human decision-making." },
+      { "id": "b", "textEn": "Automated alerts always make wiser choices than experienced people." },
+      { "id": "c", "textEn": "People no longer need reminders once they learn a routine." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'No substitute for X' means a tool cannot replace X or perform X's essential role.",
+    "explanationVi": "Cụm no substitute for diễn đạt rằng công cụ tự động không thể thay thế được khả năng phán đoán của con người.",
+    "targetChunkEn": "no substitute for"
+  },
+  {
+    "id": "mex-0378",
+    "type": "paraphrase_matching",
+    "level": "advanced",
+    "topic": "economics",
+    "contextEn": "Rapidly rising housing costs have priced many young teachers out of the city center.",
+    "promptEn": "What does 'priced ... out of the city center' mean?",
+    "promptVi": "Cụm priced out of the city center trong ngữ cảnh này có nghĩa là gì?",
+    "options": [
+      { "id": "a", "textEn": "Young teachers voluntarily chose longer commutes for exercise." },
+      { "id": "b", "textEn": "Central homes became too expensive for young teachers to afford." },
+      { "id": "c", "textEn": "Local schools raised salaries for teachers living downtown." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "Being 'priced out of' an area means prices rose so high that you can no longer afford to live there.",
+    "explanationVi": "Cụm priced out of một khu vực nghĩa là giá cả tăng quá cao khiến nhóm người đó không còn khả năng chi trả để sinh sống ở đó.",
+    "targetChunkEn": "price someone out of"
+  },
+  {
+    "id": "mex-0379",
+    "type": "paraphrase_matching",
+    "level": "advanced",
+    "topic": "science",
+    "contextEn": "The researchers' conclusions rest on a narrow sample, so wider claims would be premature.",
+    "promptEn": "Which sentence best restates this caution?",
+    "promptVi": "Câu nào diễn đạt lại đúng sự thận trọng này?",
+    "options": [
+      { "id": "a", "textEn": "The dataset covers millions of households across twenty countries." },
+      { "id": "b", "textEn": "The authors proved their theory beyond any possible doubt." },
+      { "id": "c", "textEn": "Because the study used a small group, generalizing broadly right now is too early." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Rest on a narrow sample' indicates limited data, making broad claims 'premature' (too early).",
+    "explanationVi": "Kết luận dựa trên mẫu nhỏ khiến việc suy rộng ra toàn bộ cộng đồng lúc này là quá vội vàng.",
+    "targetChunkEn": "rest on"
+  },
+  {
+    "id": "mex-0380",
+    "type": "event_ordering",
+    "level": "foundation",
+    "topic": "cooking",
+    "contextEn": "Before pouring the batter into the pan, Nam heated a spoonful of oil and cracked two eggs into a bowl.",
+    "promptEn": "Which action happened last?",
+    "promptVi": "Hành động nào diễn ra sau cùng?",
+    "options": [
+      { "id": "a", "textEn": "Pouring the batter into the pan." },
+      { "id": "b", "textEn": "Heating a spoonful of oil." },
+      { "id": "c", "textEn": "Cracking two eggs into a bowl." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Before pouring' signals that heating the oil and cracking the eggs happened earlier, and pouring happened last.",
+    "explanationVi": "Từ before cho biết việc làm nóng dầu và đập trứng diễn ra trước, còn đổ bột vào chảo xảy ra sau cùng.",
+    "targetChunkEn": "before pouring"
+  },
+  {
+    "id": "mex-0381",
+    "type": "event_ordering",
+    "level": "foundation",
+    "topic": "travel",
+    "contextEn": "Once the rain finally eased up, the hikers packed their wet tent and walked down the trail.",
+    "promptEn": "What happened first in this sequence?",
+    "promptVi": "Sự việc nào xảy ra đầu tiên trong chuỗi hành động này?",
+    "options": [
+      { "id": "a", "textEn": "The hikers walked down the trail." },
+      { "id": "b", "textEn": "The heavy rain eased up." },
+      { "id": "c", "textEn": "The hikers packed their wet tent." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Once the rain eased up' tells us the rain slowed down first, allowing them to pack and leave.",
+    "explanationVi": "Mệnh đề với once cho thấy cơn mưa dịu lại trước tiên, rồi nhóm leo núi mới thu lều và đi xuống.",
+    "targetChunkEn": "ease up"
+  },
+  {
+    "id": "mex-0382",
+    "type": "event_ordering",
+    "level": "developing",
+    "topic": "everyday_misunderstandings",
+    "contextEn": "Having locked his keys inside the apartment, Huy called his roommate only to learn she had already boarded a train.",
+    "promptEn": "Which event occurred earliest?",
+    "promptVi": "Sự kiện nào xảy ra sớm nhất?",
+    "options": [
+      { "id": "a", "textEn": "Huy called his roommate for help." },
+      { "id": "b", "textEn": "Huy realized his keys were locked inside." },
+      { "id": "c", "textEn": "His roommate boarded the train." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Had already boarded' shows the roommate got on the train before Huy even made the call, while locking the keys happened after she left or prompted the call.",
+    "explanationVi": "Thì quá khứ hoàn thành had already boarded cho thấy bạn cùng phòng đã lên tàu từ trước khi Huy gọi điện.",
+    "targetChunkEn": "having locked"
+  },
+  {
+    "id": "mex-0383",
+    "type": "event_ordering",
+    "level": "developing",
+    "topic": "workplace",
+    "contextEn": "Right after the designer uploaded the revised poster, the printer spotted a typo and paused production.",
+    "promptEn": "Put the events in the correct order from first to last.",
+    "promptVi": "Sắp xếp các sự kiện theo đúng trình tự từ đầu đến cuối.",
+    "options": [
+      { "id": "a", "textEn": "Poster uploaded, typo spotted, production paused." },
+      { "id": "b", "textEn": "Production paused, poster uploaded, typo spotted." },
+      { "id": "c", "textEn": "Typo spotted, production paused, poster uploaded." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "First the file was uploaded, then the printer noticed the error, and finally printing was paused.",
+    "explanationVi": "Đầu tiên nhà thiết kế tải tệp lên, sau đó nhà in phát hiện lỗi chính tả rồi mới tạm dừng in.",
+    "targetChunkEn": "spot a typo"
+  },
+  {
+    "id": "mex-0384",
+    "type": "event_ordering",
+    "level": "developing",
+    "topic": "history",
+    "contextEn": "Long before steel bridges spanned the river, wooden ferries carried carts across every morning at dawn.",
+    "promptEn": "Which happened earlier in history?",
+    "promptVi": "Sự việc nào diễn ra sớm hơn trong lịch sử?",
+    "options": [
+      { "id": "a", "textEn": "Engineers built steel bridges over the river." },
+      { "id": "b", "textEn": "Wooden ferries transported carts at dawn." },
+      { "id": "c", "textEn": "Both ferries and steel bridges opened the same week." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Long before' marks wooden ferries as the much earlier method of crossing the river.",
+    "explanationVi": "Cụm long before cho biết phà gỗ hoạt động từ rất lâu trước khi có cầu thép bắc qua sông.",
+    "targetChunkEn": "long before"
+  },
+  {
+    "id": "mex-0385",
+    "type": "event_ordering",
+    "level": "independent",
+    "topic": "technology",
+    "contextEn": "Prior to releasing the software update publicly, the team ran a closed beta test and patched two memory leaks.",
+    "promptEn": "Which sequence accurately reflects the timeline?",
+    "promptVi": "Trình tự nào phản ánh đúng dòng thời gian phát hành phần mềm?",
+    "options": [
+      { "id": "a", "textEn": "Public release, beta test, memory leak patches." },
+      { "id": "b", "textEn": "Memory leak patches, public release, beta test." },
+      { "id": "c", "textEn": "Closed beta test, memory leak patches, public release." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Prior to releasing' places both the closed beta and the patches before the public launch.",
+    "explanationVi": "Cụm prior to cho thấy cả giai đoạn thử nghiệm kín lẫn việc vá lỗi đều diễn ra trước khi phát hành rộng rãi.",
+    "targetChunkEn": "prior to"
+  },
+  {
+    "id": "mex-0386",
+    "type": "event_ordering",
+    "level": "independent",
+    "topic": "biology",
+    "contextEn": "Upon sensing daylight through the window, the plant gradually shifts hormone levels so its stem bends toward the sun.",
+    "promptEn": "What triggers the chain of events?",
+    "promptVi": "Yếu tố nào khởi phát chuỗi thay đổi này ở cây?",
+    "options": [
+      { "id": "a", "textEn": "Detecting sunlight through the glass." },
+      { "id": "b", "textEn": "Bending the stem away from the window." },
+      { "id": "c", "textEn": "Dropping leaves at the end of autumn." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Upon sensing' introduces the initial trigger, which then leads to hormone shifts and bending.",
+    "explanationVi": "Cụm upon sensing chỉ tín hiệu mở đầu là cảm nhận ánh sáng, sau đó mới tới thay đổi hoóc-môn và uốn thân.",
+    "targetChunkEn": "upon sensing"
+  },
+  {
+    "id": "mex-0387",
+    "type": "event_ordering",
+    "level": "advanced",
+    "topic": "city_planning",
+    "contextEn": "Not until residents petitioned the council did planners widen the crosswalk and install traffic-calming speed humps.",
+    "promptEn": "Which event came first?",
+    "promptVi": "Sự kiện nào diễn ra trước tiên?",
+    "options": [
+      { "id": "a", "textEn": "Planners widened the street crosswalk." },
+      { "id": "b", "textEn": "Residents submitted a petition to the council." },
+      { "id": "c", "textEn": "Workers installed speed humps along the block." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Not until X did Y happen' means X (the residents' petition) happened first and made Y possible.",
+    "explanationVi": "Cấu trúc đảo ngữ not until nhấn mạnh rằng kiến nghị của người dân xảy ra trước, rồi nhà quy hoạch mới sửa vạch sang đường.",
+    "targetChunkEn": "not until"
+  },
+  {
+    "id": "mex-0388",
+    "type": "event_ordering",
+    "level": "advanced",
+    "topic": "research",
+    "contextEn": "Scarcely had the lab published its preliminary data when independent groups replicated the experiment and confirmed the trend.",
+    "promptEn": "Which happened immediately before independent replication?",
+    "promptVi": "Sự kiện nào xảy ra ngay trước khi các nhóm độc lập lặp lại thí nghiệm?",
+    "options": [
+      { "id": "a", "textEn": "The trend was discarded by all reviewers." },
+      { "id": "b", "textEn": "Independent teams redesigned the equipment." },
+      { "id": "c", "textEn": "The original lab released its preliminary data." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Scarcely had A happened when B' shows that A (publishing preliminary data) occurred right before B (replication).",
+    "explanationVi": "Cấu trúc scarcely had ... when diễn tả việc công bố dữ liệu sơ bộ xảy ra ngay trước khi các nhóm khác kiểm chứng.",
+    "targetChunkEn": "scarcely had ... when"
+  },
+  {
+    "id": "mex-0389",
+    "type": "cause_and_effect",
+    "level": "foundation",
+    "topic": "weather",
+    "contextEn": "Because overnight frost covered the mountain road, morning buses operated at half speed.",
+    "promptEn": "Why did the buses drive slowly?",
+    "promptVi": "Vì sao các xe buýt buổi sáng phải chạy chậm lại?",
+    "options": [
+      { "id": "a", "textEn": "Frost made the mountain road slippery." },
+      { "id": "b", "textEn": "All passengers asked for a scenic tour." },
+      { "id": "c", "textEn": "The bus station ran out of paper tickets." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Because overnight frost covered the road' clearly gives the weather condition that forced slower speeds.",
+    "explanationVi": "Sương giá phủ mặt đường qua đêm là nguyên nhân trực tiếp khiến xe buýt phải giảm tốc độ để đảm bảo an toàn.",
+    "targetChunkEn": "at half speed"
+  },
+  {
+    "id": "mex-0390",
+    "type": "cause_and_effect",
+    "level": "foundation",
+    "topic": "study_habits",
+    "contextEn": "Mai put her phone in another room while studying, so she finished her essay an hour earlier than usual.",
+    "promptEn": "What caused Mai to finish early?",
+    "promptVi": "Điều gì đã giúp Mai hoàn thành bài luận sớm hơn thường lệ?",
+    "options": [
+      { "id": "a", "textEn": "Her teacher shortened the essay to two lines." },
+      { "id": "b", "textEn": "Removing phone distractions helped her focus." },
+      { "id": "c", "textEn": "Her laptop battery died after ten minutes." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'So she finished early' links the result back to keeping her phone in another room.",
+    "explanationVi": "Việc để điện thoại ở phòng khác giúp Mai tránh xao nhãng và hoàn thành bài sớm hơn một tiếng.",
+    "targetChunkEn": "in another room"
+  },
+  {
+    "id": "mex-0391",
+    "type": "cause_and_effect",
+    "level": "developing",
+    "topic": "agriculture",
+    "contextEn": "Prolonged drought dried out the topsoil, leading to a sharp drop in the autumn rice harvest.",
+    "promptEn": "Which cause-and-effect link is stated?",
+    "promptVi": "Mối quan hệ nguyên nhân và kết quả nào được nêu trong câu?",
+    "options": [
+      { "id": "a", "textEn": "Heavy harvest machines caused the drought." },
+      { "id": "b", "textEn": "High rice yields softened the dry topsoil." },
+      { "id": "c", "textEn": "Long dry weather reduced the rice harvest." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Leading to' connects the cause (prolonged drought drying topsoil) to the effect (lower rice harvest).",
+    "explanationVi": "Cụm leading to nối nguyên nhân hạn hán kéo dài làm khô đất mặt với hệ quả sản lượng lúa giảm mạnh.",
+    "targetChunkEn": "lead to"
+  },
+  {
+    "id": "mex-0392",
+    "type": "cause_and_effect",
+    "level": "developing",
+    "topic": "psychology",
+    "contextEn": "Owing to clearer street lighting near the park, evening walkers reported feeling much safer.",
+    "promptEn": "What brought about the higher sense of safety?",
+    "promptVi": "Yếu tố nào mang lại cảm giác an toàn hơn cho người đi bộ buổi tối?",
+    "options": [
+      { "id": "a", "textEn": "Improved lighting along the park paths." },
+      { "id": "b", "textEn": "Closing the park gates at noon." },
+      { "id": "c", "textEn": "Removing all benches along the sidewalk." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Owing to' introduces the cause: brighter, clearer street lighting.",
+    "explanationVi": "Cụm owing to chỉ rõ nguyên nhân là hệ thống đèn đường gần công viên sáng sủa hơn.",
+    "targetChunkEn": "owing to"
+  },
+  {
+    "id": "mex-0393",
+    "type": "cause_and_effect",
+    "level": "independent",
+    "topic": "energy",
+    "contextEn": "A sudden heatwave pushed air-conditioning demand to a record peak, thereby straining the local power grid.",
+    "promptEn": "What was the direct effect of the surge in air-conditioning use?",
+    "promptVi": "Hệ quả trực tiếp của nhu cầu điều hòa tăng vọt là gì?",
+    "options": [
+      { "id": "a", "textEn": "Electricity prices dropped to zero for residents." },
+      { "id": "b", "textEn": "The local electricity network came under heavy pressure." },
+      { "id": "c", "textEn": "Outdoor temperatures cooled instantly across the city." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Thereby straining' shows that surging power demand placed heavy stress on the grid.",
+    "explanationVi": "Từ thereby cho thấy lượng điện điều hòa tăng đột biến đã gây áp lực lớn lên lưới điện địa phương.",
+    "targetChunkEn": "strain the grid"
+  },
+  {
+    "id": "mex-0394",
+    "type": "cause_and_effect",
+    "level": "independent",
+    "topic": "transportation",
+    "contextEn": "By offering free transfers between buses and metro trains, the city encouraged thousands of drivers to leave their cars at home.",
+    "promptEn": "Why did more commuters stop driving?",
+    "promptVi": "Vì sao nhiều người đi làm quyết định không lái xe riêng nữa?",
+    "options": [
+      { "id": "a", "textEn": "All parking garages were demolished overnight." },
+      { "id": "b", "textEn": "Metro trains started charging double fares." },
+      { "id": "c", "textEn": "Switching between buses and trains cost nothing extra." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'By offering free transfers' explains the policy mechanism that motivated drivers to switch to transit.",
+    "explanationVi": "Chính sách miễn phí chuyển tuyến giữa xe buýt và tàu điện đã khuyến khích người dân chuyển sang phương tiện công cộng.",
+    "targetChunkEn": "free transfers"
+  },
+  {
+    "id": "mex-0395",
+    "type": "cause_and_effect",
+    "level": "independent",
+    "topic": "ecology",
+    "contextEn": "Restoring native wildflowers along farm borders gave pollinators steady food, which in turn boosted nearby orchard yields.",
+    "promptEn": "How did wildflowers help fruit orchards?",
+    "promptVi": "Hoa dại bản địa đã giúp tăng năng suất vườn cây ăn quả bằng cách nào?",
+    "options": [
+      { "id": "a", "textEn": "They supported pollinators that fertilized the orchard trees." },
+      { "id": "b", "textEn": "They blocked all rainfall from reaching the soil." },
+      { "id": "c", "textEn": "They replaced fruit trees with grass fields." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Which in turn' tracks a two-step causal chain: flowers fed pollinators, and pollinators improved fruit yields.",
+    "explanationVi": "Cụm which in turn nối chuỗi tác động: hoa nuôi dưỡng côn trùng thụ phấn, từ đó giúp vườn cây đậu quả nhiều hơn.",
+    "targetChunkEn": "in turn"
+  },
+  {
+    "id": "mex-0396",
+    "type": "cause_and_effect",
+    "level": "advanced",
+    "topic": "media",
+    "contextEn": "Algorithms often reward shocking headlines with extra clicks, inadvertently fueling the spread of exaggerated claims.",
+    "promptEn": "What unintended consequence is described?",
+    "promptVi": "Hệ quả ngoài ý muốn nào được mô tả trong câu?",
+    "options": [
+      { "id": "a", "textEn": "Readers completely stopped clicking on news websites." },
+      { "id": "b", "textEn": "Sensational claims spread wider because shocking titles gain visibility." },
+      { "id": "c", "textEn": "Journalists agreed to write only quiet academic summaries." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Inadvertently fueling' means accidentally encouraging exaggerated claims as a side effect of rewarding clicks.",
+    "explanationVi": "Từ inadvertently cho thấy việc thuật toán ưu tiên lượt nhấp đã vô tình tiếp tay cho các thông tin phóng đại lan rộng.",
+    "targetChunkEn": "inadvertently fuel"
+  },
+  {
+    "id": "mex-0397",
+    "type": "cause_and_effect",
+    "level": "advanced",
+    "topic": "urban_climate",
+    "contextEn": "Dark asphalt absorbs solar heat all afternoon and releases it slowly at night, accounting for why downtown blocks stay warmer than nearby forests.",
+    "promptEn": "What accounts for the nighttime temperature gap?",
+    "promptVi": "Điều gì lý giải sự chênh lệch nhiệt độ ban đêm giữa khu trung tâm và vùng rừng?",
+    "options": [
+      { "id": "a", "textEn": "Forests generate heat by moving water through roots." },
+      { "id": "b", "textEn": "Downtown residents leave windows open until midnight." },
+      { "id": "c", "textEn": "Paved streets trap daytime heat and emit it gradually after sunset." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Accounting for why' links retained heat in dark asphalt to higher nighttime urban temperatures.",
+    "explanationVi": "Cụm accounting for why giải thích rằng mặt đường nhựa tối màu tích nhiệt ban ngày và tỏa nhiệt chậm vào ban đêm.",
+    "targetChunkEn": "account for"
+  },
+  {
+    "id": "mex-0398",
+    "type": "prediction",
+    "level": "foundation",
+    "topic": "everyday_life",
+    "contextEn": "Dark clouds are piling up fast, thunder is rumbling in the distance, and nobody brought an umbrella to the picnic.",
+    "promptEn": "What is most likely to happen next?",
+    "promptVi": "Điều gì nhiều khả năng sẽ xảy ra tiếp theo?",
+    "options": [
+      { "id": "a", "textEn": "Everyone will hurry to pack up and find shelter before the rain hits." },
+      { "id": "b", "textEn": "The group will stay on the open grass for a three-hour nap." },
+      { "id": "c", "textEn": "Snow will bury the park benches within five minutes." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "Dark clouds and thunder signal approaching rain, so picnickers without umbrellas will pack up and seek cover.",
+    "explanationVi": "Mây đen và tiếng sấm báo hiệu sắp mưa to, nên mọi người không có ô sẽ vội thu đồ để tìm chỗ trú.",
+    "targetChunkEn": "find shelter"
+  },
+  {
+    "id": "mex-0399",
+    "type": "prediction",
+    "level": "foundation",
+    "topic": "cooking",
+    "contextEn": "An forgot to set a timer after putting garlic bread under a hot oven broiler and went outside to water the plants.",
+    "promptEn": "What will probably happen if An stays outside too long?",
+    "promptVi": "Chuyện gì có thể xảy ra nếu An ở ngoài vườn quá lâu?",
+    "options": [
+      { "id": "a", "textEn": "The garlic bread will freeze solid in the oven." },
+      { "id": "b", "textEn": "The bread will burn under the hot broiler." },
+      { "id": "c", "textEn": "The oven will turn the bread into soup." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "Food under a hot broiler cooks very quickly, so leaving without a timer will likely burn it.",
+    "explanationVi": "Bánh mì để dưới thanh nhiệt nóng rất nhanh cháy nếu không đặt hẹn giờ và bỏ ra ngoài.",
+    "targetChunkEn": "set a timer"
+  },
+  {
+    "id": "mex-0400",
+    "type": "prediction",
+    "level": "developing",
+    "topic": "sports",
+    "contextEn": "Our goalkeeper twisted her ankle in the warm-up and can barely put weight on her left foot.",
+    "promptEn": "What is the coach most likely to do before kickoff?",
+    "promptVi": "Huấn luyện viên nhiều khả năng sẽ làm gì trước giờ bóng lăn?",
+    "options": [
+      { "id": "a", "textEn": "Ask her to run ten extra laps around the pitch." },
+      { "id": "b", "textEn": "Cancel the league season for all teams." },
+      { "id": "c", "textEn": "Bring in the substitute goalkeeper to start the match." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "If a player can barely stand on an injured ankle, the coach will start the substitute instead.",
+    "explanationVi": "Nếu thủ môn bị trật cổ chân và không đứng vững, huấn luyện viên sẽ đưa thủ môn dự bị vào bắt chính.",
+    "targetChunkEn": "put weight on"
+  },
+  {
+    "id": "mex-0401",
+    "type": "prediction",
+    "level": "developing",
+    "topic": "business",
+    "contextEn": "Every weekend, customers wait thirty minutes in line at the bakery because only one cashier handles both coffee and bread orders.",
+    "promptEn": "What would happen if the owner added a second register on weekends?",
+    "promptVi": "Điều gì có khả năng xảy ra nếu chủ tiệm mở thêm một quầy tính tiền vào cuối tuần?",
+    "options": [
+      { "id": "a", "textEn": "Waiting times would drop and fewer customers would walk away." },
+      { "id": "b", "textEn": "The bakery would stop baking bread on Saturdays." },
+      { "id": "c", "textEn": "Coffee cups would immediately double in size." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "Adding a second cashier addresses the bottleneck, reducing lines and lost sales.",
+    "explanationVi": "Thêm một quầy thanh toán sẽ giải tỏa điểm nghẽn, rút ngắn thời gian chờ và giữ chân khách hàng.",
+    "targetChunkEn": "wait in line"
+  },
+  {
+    "id": "mex-0402",
+    "type": "prediction",
+    "level": "developing",
+    "topic": "university_life",
+    "contextEn": "Minh saved his presentation slides only on a worn USB stick and never backed them up to cloud storage.",
+    "promptEn": "What risk does Minh face tomorrow morning?",
+    "promptVi": "Rủi ro nào Minh có thể gặp phải vào sáng mai?",
+    "options": [
+      { "id": "a", "textEn": "His slides will automatically translate into Latin." },
+      { "id": "b", "textEn": "If the USB stick fails or gets lost, he will have no copy of his slides." },
+      { "id": "c", "textEn": "The projector will refuse to show slides from any laptop." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "Relying on a single worn drive without a backup leaves no recovery option if it breaks or goes missing.",
+    "explanationVi": "Chỉ lưu bài trên một chiếc USB cũ mà không sao lưu trực tuyến dễ dẫn tới mất trắng dữ liệu nếu ổ hỏng hoặc thất lạc.",
+    "targetChunkEn": "back up"
+  },
+  {
+    "id": "mex-0403",
+    "type": "prediction",
+    "level": "independent",
+    "topic": "workplace",
+    "contextEn": "The company announced a four-day trial of quiet focus mornings where internal chat notifications are paused until noon.",
+    "promptEn": "Which outcome is most plausible during that trial?",
+    "promptVi": "Kết quả nào hợp lý nhất trong giai đoạn thử nghiệm này?",
+    "options": [
+      { "id": "a", "textEn": "Employees will forget how to type emails." },
+      { "id": "b", "textEn": "Office electricity bills will rise threefold." },
+      { "id": "c", "textEn": "Staff will complete deep tasks with fewer interruptions before midday." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "Pausing chat alerts protects uninterrupted focus blocks, helping staff finish complex tasks faster.",
+    "explanationVi": "Tạm tắt thông báo trò chuyện buổi sáng giúp nhân viên tập trung sâu và ít bị ngắt quãng hơn.",
+    "targetChunkEn": "fewer interruptions"
+  },
+  {
+    "id": "mex-0404",
+    "type": "prediction",
+    "level": "independent",
+    "topic": "environment",
+    "contextEn": "A coastal town replaced concrete seawalls with restored mangrove belts along the outer bay.",
+    "promptEn": "What long-term change is the town expecting?",
+    "promptVi": "Thay đổi dài hạn nào thị trấn kỳ vọng sẽ đạt được?",
+    "options": [
+      { "id": "a", "textEn": "Wave energy will weaken before reaching homes, and marine habitats will recover." },
+      { "id": "b", "textEn": "The ocean tide will stop rising and falling completely." },
+      { "id": "c", "textEn": "Sand beaches will turn into mountain cliffs within two months." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "Mangrove roots dampen wave force while sheltering young fish and crabs.",
+    "explanationVi": "Rừng ngập mặn vừa làm giảm sức sóng trước khi vào bờ, vừa khôi phục môi trường sống cho sinh vật biển.",
+    "targetChunkEn": "wave energy"
+  },
+  {
+    "id": "mex-0405",
+    "type": "prediction",
+    "level": "advanced",
+    "topic": "urban_policy",
+    "contextEn": "If a city widens highways without investing in reliable trains or buses, induced demand usually fills the new lanes within a few years.",
+    "promptEn": "What does the principle of 'induced demand' predict?",
+    "promptVi": "Nguyên lý nhu cầu phát sinh dự báo điều gì sau vài năm mở rộng đường cao tốc?",
+    "options": [
+      { "id": "a", "textEn": "Highways will remain completely empty during rush hour forever." },
+      { "id": "b", "textEn": "Extra road space attracts more drivers, bringing congestion back." },
+      { "id": "c", "textEn": "Drivers will sell their cars as soon as new lanes open." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "Induced demand means wider roads temporarily feel faster, encouraging more people to drive until traffic clogs again.",
+    "explanationVi": "Mở rộng làn xe khiến việc lái xe tạm thời thuận tiện hơn, từ đó kéo thêm người dùng ô tô và tái diễn ùn tắc.",
+    "targetChunkEn": "induced demand"
+  },
+  {
+    "id": "mex-0406",
+    "type": "prediction",
+    "level": "advanced",
+    "topic": "science_communication",
+    "contextEn": "When medical breakthroughs are reported without mentioning sample sizes or side effects, readers often treat early trials as guaranteed cures.",
+    "promptEn": "What is likely to follow from such selective reporting?",
+    "promptVi": "Hệ quả nào dễ xảy ra từ cách đưa tin thiếu thông tin bối cảnh như vậy?",
+    "options": [
+      { "id": "a", "textEn": "Laboratory researchers will stop testing new medicines." },
+      { "id": "b", "textEn": "Every reader will enroll in clinical statistics courses." },
+      { "id": "c", "textEn": "The public may form unrealistic expectations and lose trust if later trials fail." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "Omitting limitations inflates public expectations, which often leads to disappointment and distrust later.",
+    "explanationVi": "Bỏ qua cỡ mẫu và tác dụng phụ dễ khiến công chúng kỳ vọng quá mức rồi mất niềm tin nếu thử nghiệm sau không đạt kết quả.",
+    "targetChunkEn": "unrealistic expectations"
+  },
+  {
+    "id": "mex-0407",
+    "type": "inference",
+    "level": "foundation",
+    "topic": "everyday_life",
+    "contextEn": "When Tuan stepped inside, his boots left muddy tracks on the tiles and his umbrella dripped onto the mat.",
+    "promptEn": "What can we infer about the weather outside?",
+    "promptVi": "Ta có thể suy ra điều gì về thời tiết bên ngoài?",
+    "options": [
+      { "id": "a", "textEn": "It has been raining outside." },
+      { "id": "b", "textEn": "The streets are dry and sunny." },
+      { "id": "c", "textEn": "A desert wind is blowing warm sand." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "Muddy boots and a dripping umbrella strongly point to rainy weather outside.",
+    "explanationVi": "Đôi ủng dính bùn và chiếc ô nhỏ nước là dấu hiệu rõ ràng cho thấy bên ngoài trời đang mưa hoặc vừa mưa.",
+    "targetChunkEn": "muddy tracks"
+  },
+  {
+    "id": "mex-0408",
+    "type": "inference",
+    "level": "foundation",
+    "topic": "friendship",
+    "contextEn": "Even before Khanh said a word, his sister handed him a mug of warm ginger tea and turned down the radio.",
+    "promptEn": "What does the sister's behavior suggest?",
+    "promptVi": "Hành động của người chị gợi ý điều gì về trạng thái của Khánh?",
+    "options": [
+      { "id": "a", "textEn": "Khanh just won a loud singing contest." },
+      { "id": "b", "textEn": "Khanh looks tired or unwell, and she wants to help him rest." },
+      { "id": "c", "textEn": "They are getting ready to host a noisy party." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "Warm ginger tea and lowering the radio noise are gentle cues that someone needs quiet comfort.",
+    "explanationVi": "Pha trà gừng ấm và vặn nhỏ đài là dấu hiệu cô chị nhận ra Khánh đang mệt hoặc không khỏe và muốn em nghỉ ngơi.",
+    "targetChunkEn": "turn down"
+  },
+  {
+    "id": "mex-0409",
+    "type": "inference",
+    "level": "developing",
+    "topic": "workplace",
+    "contextEn": "During the client review, Elena nodded politely, scribbled three question marks in her margin, and stayed silent until everyone else left.",
+    "promptEn": "What can we infer about Elena's reaction?",
+    "promptVi": "Ta có thể suy ra điều gì về phản ứng thực sự của Elena?",
+    "options": [
+      { "id": "a", "textEn": "She fully agreed with every single number on the slides." },
+      { "id": "b", "textEn": "She forgot to bring a pen to the meeting room." },
+      { "id": "c", "textEn": "She had serious doubts she preferred to raise privately later." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "Writing question marks and waiting until others left suggests unspoken concerns she wanted to discuss privately.",
+    "explanationVi": "Việc ghi dấu hỏi chấm và đợi mọi người ra về cho thấy cô ấy có băn khoăn nhưng muốn trao đổi riêng.",
+    "targetChunkEn": "raise privately"
+  },
+  {
+    "id": "mex-0410",
+    "type": "inference",
+    "level": "developing",
+    "topic": "mystery",
+    "contextEn": "The museum guard noticed dust on every display case except the small jade bowl in the corner, whose glass looked freshly wiped.",
+    "promptEn": "What does this detail imply?",
+    "promptVi": "Chi tiết này ngụ ý điều gì?",
+    "options": [
+      { "id": "a", "textEn": "Someone recently touched or opened the case with the jade bowl." },
+      { "id": "b", "textEn": "Dust never settles on glass near corners." },
+      { "id": "c", "textEn": "The museum replaced every case with plastic screens." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "One clean case among dusty ones implies recent contact or tampering around that specific item.",
+    "explanationVi": "Mọi tủ kính đều bám bụi trừ một chiếc tủ được lau sạch chứng tỏ gần đây có người đã chạm vào hoặc mở tủ đó.",
+    "targetChunkEn": "freshly wiped"
+  },
+  {
+    "id": "mex-0411",
+    "type": "inference",
+    "level": "developing",
+    "topic": "family",
+    "contextEn": "Grandfather's wooden toolbox sits by the front door every Sunday morning, even though all the hinges in his own house work fine.",
+    "promptEn": "What is the most reasonable inference?",
+    "promptVi": "Suy luận hợp lý nhất từ chi tiết này là gì?",
+    "options": [
+      { "id": "a", "textEn": "He throws away his tools at the start of every week." },
+      { "id": "b", "textEn": "He goes out on Sundays to help neighbors or relatives fix things." },
+      { "id": "c", "textEn": "He uses the heavy toolbox as a pillow by the door." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "If his own house needs no repairs, placing the toolbox by the door on Sundays points to helping others elsewhere.",
+    "explanationVi": "Nhà ông không hỏng hóc gì nhưng hộp đồ nghề luôn đặt sẵn ở cửa sáng chủ nhật chứng tỏ ông sang giúp hàng xóm hoặc người thân sửa đồ.",
+    "targetChunkEn": "fix things"
+  },
+  {
+    "id": "mex-0412",
+    "type": "inference",
+    "level": "independent",
+    "topic": "consumer_behavior",
+    "contextEn": "Although the hotel advertised a remarkably low nightly rate, guests discovered separate charges for Wi-Fi, towels, and early check-in at checkout.",
+    "promptEn": "What can a reader infer about the hotel's pricing strategy?",
+    "promptVi": "Người đọc có thể suy ra điều gì về chiến lược giá của khách sạn này?",
+    "options": [
+      { "id": "a", "textEn": "The hotel includes breakfast and airport rides in its base price." },
+      { "id": "b", "textEn": "Most guests stay at the hotel for free during winter." },
+      { "id": "c", "textEn": "The headline rate looks cheap because basic amenities are billed as extras." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "Charging separately for standard items makes the advertised rate look lower than the true total cost.",
+    "explanationVi": "Khách sạn tách riêng các dịch vụ cơ bản thành phụ phí để mức giá quảng cáo ban đầu trông rẻ hơn thực tế.",
+    "targetChunkEn": "billed as extras"
+  },
+  {
+    "id": "mex-0413",
+    "type": "inference",
+    "level": "independent",
+    "topic": "culture",
+    "contextEn": "In many older neighborhoods, ground-floor workshops open directly onto narrow lanes where neighbors chat across balconies while hanging laundry.",
+    "promptEn": "What does this architectural layout suggest about daily social life?",
+    "promptVi": "Bố cục không gian này gợi ý điều gì về đời sống giao tiếp hằng ngày?",
+    "options": [
+      { "id": "a", "textEn": "Street life and casual interaction are woven naturally into everyday routines." },
+      { "id": "b", "textEn": "Residents rarely see or speak to anyone living on the same block." },
+      { "id": "c", "textEn": "Every household owns a private underground tunnel." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "Open workshops and close balconies foster spontaneous daily contact among neighbors.",
+    "explanationVi": "Xưởng mở sát ngõ và ban công gần nhau tạo điều kiện cho sự giao lưu tự nhiên trong sinh hoạt hằng ngày.",
+    "targetChunkEn": "woven into"
+  },
+  {
+    "id": "mex-0414",
+    "type": "inference",
+    "level": "advanced",
+    "topic": "historical_analysis",
+    "contextEn": "Archaeologists found hundreds of everyday cooking pots stamped with the same distant quarry mark in a modest seaside village.",
+    "promptEn": "What does this finding imply about the ancient village?",
+    "promptVi": "Phát hiện khảo cổ này ngụ ý điều gì về ngôi làng cổ?",
+    "options": [
+      { "id": "a", "textEn": "Villagers never cooked warm meals at home." },
+      { "id": "b", "textEn": "Even ordinary households participated in long-distance trade networks." },
+      { "id": "c", "textEn": "The quarry moved physically across the sea into the village." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "Everyday items originating from a distant source indicate that trade reached common households, not just elites.",
+    "explanationVi": "Nồi nấu ăn thông thường mang dấu nguồn gốc từ vùng đá xa xôi cho thấy mạng lưới giao thương đã tiếp cận cả đời sống bình dân.",
+    "targetChunkEn": "trade networks"
+  },
+  {
+    "id": "mex-0415",
+    "type": "inference",
+    "level": "advanced",
+    "topic": "policy",
+    "contextEn": "Whenever a new bicycle lane stops abruptly before a major intersection, ridership surveys show families returning to buses or cars.",
+    "promptEn": "What does the survey pattern imply?",
+    "promptVi": "Kết quả khảo sát này ngụ ý điều gì về hạ tầng xe đạp?",
+    "options": [
+      { "id": "a", "textEn": "Families prefer riding bicycles only on steep highways." },
+      { "id": "b", "textEn": "Painted bike signs work better than connected paths." },
+      { "id": "c", "textEn": "Disconnected lanes undermine safety confidence at the hardest crossings." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "Ending a bike lane right before a busy junction leaves riders unprotected, discouraging casual cyclists.",
+    "explanationVi": "Việc làn xe đạp bị ngắt quãng ngay trước ngã tư lớn khiến người đi xe cảm thấy thiếu an toàn và bỏ cuộc.",
+    "targetChunkEn": "undermine confidence"
+  },
+  {
+    "id": "mex-0416",
+    "type": "retelling",
+    "level": "foundation",
+    "topic": "slice_of_life",
+    "contextEn": "Bao missed his usual bus, took a ferry across the river instead, and discovered a quiet riverside path that saved him ten minutes.",
+    "promptEn": "Which short retelling captures the whole story accurately?",
+    "promptVi": "Đoạn kể lại ngắn nào tóm tắt đầy đủ và chính xác câu chuyện?",
+    "options": [
+      { "id": "a", "textEn": "After missing his bus, Bao took a ferry and found a faster route." },
+      { "id": "b", "textEn": "Bao waited all day at the bus stop and went home late." },
+      { "id": "c", "textEn": "Bao swam across the river because the ferry was closed." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "This option keeps all three core beats: missed bus, took ferry, and found a quicker path.",
+    "explanationVi": "Phương án này giữ đủ ba ý chính: lỡ xe buýt, chuyển sang đi phà và phát hiện đường đi nhanh hơn.",
+    "targetChunkEn": "take a ferry"
+  },
+  {
+    "id": "mex-0417",
+    "type": "retelling",
+    "level": "foundation",
+    "topic": "animals",
+    "contextEn": "A stray dog followed a baker home every evening until the baker built a dry wooden shelter beside the warm oven wall.",
+    "promptEn": "Which sentence best retells what happened?",
+    "promptVi": "Câu nào kể lại đúng nhất diễn biến câu chuyện?",
+    "options": [
+      { "id": "a", "textEn": "The baker chased the stray dog out of town." },
+      { "id": "b", "textEn": "A baker made a cozy shelter for a stray dog that kept following him." },
+      { "id": "c", "textEn": "The dog learned how to bake bread inside the wooden house." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "It summarizes the dog's repeated visits and the baker's kind response without adding false details.",
+    "explanationVi": "Câu này tóm gọn việc chú chó đi theo mỗi tối và hành động tốt bụng của người thợ làm bánh.",
+    "targetChunkEn": "build a shelter"
+  },
+  {
+    "id": "mex-0418",
+    "type": "retelling",
+    "level": "developing",
+    "topic": "university_life",
+    "contextEn": "Three roommates argued over messy dishes for weeks before agreeing to a simple rule: whoever cooks never washes the pots.",
+    "promptEn": "Which summary retells the story best?",
+    "promptVi": "Câu tóm tắt nào truyền tải đúng trọng tâm câu chuyện?",
+    "options": [
+      { "id": "a", "textEn": "The roommates stopped eating dinner at home forever." },
+      { "id": "b", "textEn": "One roommate agreed to cook and wash every dish alone." },
+      { "id": "c", "textEn": "Roommates ended weeks of dish arguments by splitting cooking and cleanup." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "The conflict (arguing over dishes) was solved by dividing cooking and washing responsibilities.",
+    "explanationVi": "Mâu thuẫn rửa bát kéo dài được giải quyết nhờ quy tắc chia rõ người nấu và người dọn rửa.",
+    "targetChunkEn": "split the chores"
+  },
+  {
+    "id": "mex-0419",
+    "type": "retelling",
+    "level": "developing",
+    "topic": "travel",
+    "contextEn": "When our mountain train stalled for two hours due to fallen branches, passengers shared snacks and taught each other card games.",
+    "promptEn": "Which one-sentence retelling fits the passage?",
+    "promptVi": "Câu kể lại ngắn nào phản ánh đúng tinh thần đoạn văn?",
+    "options": [
+      { "id": "a", "textEn": "Stuck on a delayed train, strangers passed the time by sharing food and games." },
+      { "id": "b", "textEn": "Passengers got angry and walked off the train into the forest." },
+      { "id": "c", "textEn": "The train arrived early because the track was completely clear." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "It captures both the unexpected delay and how passengers turned it into a friendly moment.",
+    "explanationVi": "Câu tóm tắt nêu rõ chuyến tàu bị kẹt và cách hành khách chia sẻ đồ ăn, trò chơi để giết thời gian.",
+    "targetChunkEn": "pass the time"
+  },
+  {
+    "id": "mex-0420",
+    "type": "retelling",
+    "level": "developing",
+    "topic": "technology",
+    "contextEn": "After losing an entire chapter to a sudden power outage, Tariq switched to an editor that saves every paragraph automatically.",
+    "promptEn": "Which option accurately retells Tariq's change in habit?",
+    "promptVi": "Lựa chọn nào kể lại chính xác sự thay đổi thói quen của Tariq?",
+    "options": [
+      { "id": "a", "textEn": "Tariq bought a typewriter so he could avoid electricity." },
+      { "id": "b", "textEn": "A power cut cost Tariq a chapter, so he adopted an auto-saving writing tool." },
+      { "id": "c", "textEn": "Tariq recovered his lost chapter from an old newspaper." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "It connects the painful loss from the outage directly to choosing an auto-saving tool.",
+    "explanationVi": "Câu này nối đúng sự cố mất điện làm mất bản thảo với quyết định chuyển sang phần mềm tự động lưu.",
+    "targetChunkEn": "power outage"
+  },
+  {
+    "id": "mex-0421",
+    "type": "retelling",
+    "level": "independent",
+    "topic": "community",
+    "contextEn": "An abandoned railway viaduct in the city looked headed for demolition until volunteers turned it into an elevated garden trail.",
+    "promptEn": "Which summary retells the main transformation?",
+    "promptVi": "Câu tóm tắt nào diễn đạt đúng bước ngoặt của công trình?",
+    "options": [
+      { "id": "a", "textEn": "Workers demolished an old bridge to expand a parking lot." },
+      { "id": "b", "textEn": "Volunteers repaired train tracks to restart freight traffic." },
+      { "id": "c", "textEn": "Community volunteers rescued an unused rail bridge by converting it into a green walkway." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "It captures the threat of demolition and the community-led conversion into an elevated park.",
+    "explanationVi": "Phương án này giữ đúng hai vế: cầu đường sắt cũ suýt bị phá bỏ đã được tình nguyện viên biến thành lối đi bộ xanh.",
+    "targetChunkEn": "convert into"
+  },
+  {
+    "id": "mex-0422",
+    "type": "retelling",
+    "level": "independent",
+    "topic": "science_history",
+    "contextEn": "Early shipbuilders copied thin riverboats for ocean voyages until repeated storms proved deeper hulls were needed to stay upright.",
+    "promptEn": "Which concise retelling matches the historical lesson?",
+    "promptVi": "Câu kể lại ngắn gọn nào truyền tải đúng bài học lịch sử này?",
+    "options": [
+      { "id": "a", "textEn": "Storm failures taught early shipbuilders to replace shallow river designs with deeper ocean hulls." },
+      { "id": "b", "textEn": "Riverboats crossed rough oceans safely without changing their shape." },
+      { "id": "c", "textEn": "Shipbuilders stopped using wood after a single calm voyage." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "It preserves the initial mistake, the storm feedback, and the resulting design change.",
+    "explanationVi": "Câu tóm tắt giữ đủ ba ý: ban đầu sao chép thuyền sông, gặp bão thất bại và chuyển sang thân tàu sâu hơn.",
+    "targetChunkEn": "stay upright"
+  },
+  {
+    "id": "mex-0423",
+    "type": "retelling",
+    "level": "advanced",
+    "topic": "economics",
+    "contextEn": "A small island town subsidized ferry tickets for seasonal workers, only to realize landlords raised rents by almost the same amount.",
+    "promptEn": "Which retelling captures the unintended twist?",
+    "promptVi": "Câu tóm tắt nào nêu bật đúng diễn biến ngoài dự tính của câu chuyện?",
+    "options": [
+      { "id": "a", "textEn": "Ferry subsidies lowered local rents for every worker on the island." },
+      { "id": "b", "textEn": "Rent hikes absorbed most of the savings from the town's ferry subsidy." },
+      { "id": "c", "textEn": "Workers stopped using ferries and bought helicopters instead." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "It highlights how higher rents soaked up the financial benefit intended for workers.",
+    "explanationVi": "Phương án này tóm tắt chính xác nút thắt: phần tiền trợ giá vé phà cuối cùng lại bị tiền thuê nhà tăng ăn mòn.",
+    "targetChunkEn": "absorb the savings"
+  },
+  {
+    "id": "mex-0424",
+    "type": "retelling",
+    "level": "advanced",
+    "topic": "psychology",
+    "contextEn": "Participants in a study insisted they chose a jam solely for its taste, even when researchers secretly swapped the jars right before tasting.",
+    "promptEn": "Which retelling reflects the study's central finding?",
+    "promptVi": "Câu tóm tắt nào phản ánh đúng phát hiện trọng tâm của nghiên cứu?",
+    "options": [
+      { "id": "a", "textEn": "Tasters spotted the secret jar swap immediately every time." },
+      { "id": "b", "textEn": "People preferred empty jars over fruit jam in blind tests." },
+      { "id": "c", "textEn": "People defended choices they had not actually made, unaware of the secret switch." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "It conveys the core surprise: people rationalized a preference even after the options were swapped.",
+    "explanationVi": "Câu này diễn đạt đúng điều bất ngờ: người tham gia tự tin giải thích lựa chọn của mình mà không nhận ra lọ mứt đã bị tráo.",
+    "targetChunkEn": "unaware of"
+  },
+  {
+    "id": "mex-0425",
+    "type": "meaning_recall",
+    "level": "foundation",
+    "topic": "everyday_life",
+    "contextEn": "Do not worry about the broken mug. I will pick up a new one on my way home.",
+    "promptEn": "What does 'pick up' mean in this everyday context?",
+    "promptVi": "Cụm từ pick up trong câu này mang nghĩa gì?",
+    "options": [
+      { "id": "a", "textEn": "Buy or collect something while going somewhere." },
+      { "id": "b", "textEn": "Throw a heavy box out the window." },
+      { "id": "c", "textEn": "Glue broken glass back together at midnight." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "In shopping or errands, 'pick up' means stopping to buy or collect an item.",
+    "explanationVi": "Trong ngữ cảnh đi đường hoặc mua sắm, pick up có nghĩa là ghé mua hoặc lấy một món đồ.",
+    "targetChunkEn": "pick up"
+  },
+  {
+    "id": "mex-0426",
+    "type": "meaning_recall",
+    "level": "foundation",
+    "topic": "friendship",
+    "contextEn": "Even after living in different cities for five years, the two cousins still get along well.",
+    "promptEn": "What does 'get along' mean here?",
+    "promptVi": "Cụm get along trong câu này diễn đạt ý gì?",
+    "options": [
+      { "id": "a", "textEn": "Argue loudly every holiday." },
+      { "id": "b", "textEn": "Have a friendly, easy relationship." },
+      { "id": "c", "textEn": "Share the exact same apartment." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "To 'get along' with someone means to like each other and interact smoothly.",
+    "explanationVi": "Cụm get along có nghĩa là hòa thuận, có mối quan hệ thân thiện và dễ chịu với nhau.",
+    "targetChunkEn": "get along"
+  },
+  {
+    "id": "mex-0427",
+    "type": "meaning_recall",
+    "level": "developing",
+    "topic": "workplace",
+    "contextEn": "We had to call off the outdoor workshop when strong gusts blew over the display tents.",
+    "promptEn": "What does 'call off' mean in this sentence?",
+    "promptVi": "Cụm động từ call off trong câu trên có nghĩa là gì?",
+    "options": [
+      { "id": "a", "textEn": "Invite twice as many guests." },
+      { "id": "b", "textEn": "Move the tents to a taller hill." },
+      { "id": "c", "textEn": "Cancel a planned event." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Call off' means canceling an event or plan that was supposed to happen.",
+    "explanationVi": "Cụm call off nghĩa là hủy bỏ một sự kiện hoặc kế hoạch đã định trước.",
+    "targetChunkEn": "call off"
+  },
+  {
+    "id": "mex-0428",
+    "type": "meaning_recall",
+    "level": "developing",
+    "topic": "learning",
+    "contextEn": "Whenever you encounter a new idiom in a story, try to figure out its sense from the whole scene before checking a dictionary.",
+    "promptEn": "What does 'figure out' mean?",
+    "promptVi": "Cụm figure out trong lời khuyên này mang nghĩa gì?",
+    "options": [
+      { "id": "a", "textEn": "Understand or solve something by thinking carefully." },
+      { "id": "b", "textEn": "Delete unfamiliar sentences from a book." },
+      { "id": "c", "textEn": "Copy every page word for word into a notebook." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Figure out' means working out the meaning or solution through thought and context.",
+    "explanationVi": "Động từ figure out nghĩa là suy luận, tìm ra ý nghĩa hoặc cách giải quyết một vấn đề.",
+    "targetChunkEn": "figure out"
+  },
+  {
+    "id": "mex-0429",
+    "type": "meaning_recall",
+    "level": "independent",
+    "topic": "finance",
+    "contextEn": "Setting aside even a small portion of each paycheck helps build a cushion for unexpected repairs.",
+    "promptEn": "What does 'build a cushion' mean figuratively here?",
+    "promptVi": "Cụm build a cushion theo nghĩa bóng trong câu này có nghĩa là gì?",
+    "options": [
+      { "id": "a", "textEn": "Sew soft pillows for the living room sofa." },
+      { "id": "b", "textEn": "Save reserve money to protect against sudden costs." },
+      { "id": "c", "textEn": "Spend your entire salary on home furniture." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "A financial 'cushion' is extra savings that softens the shock of unexpected expenses.",
+    "explanationVi": "Lớp đệm tài chính chỉ khoản tiền dự phòng giúp bạn đỡ chật vật khi phát sinh chi phí bất ngờ.",
+    "targetChunkEn": "build a cushion"
+  },
+  {
+    "id": "mex-0430",
+    "type": "meaning_recall",
+    "level": "independent",
+    "topic": "communication",
+    "contextEn": "Rather than beating around the bush, the coach told the team directly which drills needed more effort.",
+    "promptEn": "What does 'beat around the bush' mean?",
+    "promptVi": "Thành ngữ beat around the bush mang nghĩa gì?",
+    "options": [
+      { "id": "a", "textEn": "Trim garden hedges around the stadium." },
+      { "id": "b", "textEn": "Speak in short, blunt commands." },
+      { "id": "c", "textEn": "Avoid getting to the main point directly." }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "To 'beat around the bush' is to talk indirectly and delay saying what you actually mean.",
+    "explanationVi": "Thành ngữ beat around the bush nghĩa là nói vòng vo, né tránh không đi thẳng vào vấn đề chính.",
+    "targetChunkEn": "beat around the bush"
+  },
+  {
+    "id": "mex-0431",
+    "type": "meaning_recall",
+    "level": "advanced",
+    "topic": "innovation",
+    "contextEn": "Early electric scooters faced skepticism, yet affordable battery swaps eventually tipped the scales in favor of urban riders.",
+    "promptEn": "What does 'tip the scales' mean in this sentence?",
+    "promptVi": "Cụm tip the scales trong câu này diễn đạt ý nghĩa gì?",
+    "options": [
+      { "id": "a", "textEn": "Become the decisive factor that changes the balance or outcome." },
+      { "id": "b", "textEn": "Break a kitchen scale while weighing heavy batteries." },
+      { "id": "c", "textEn": "Increase ticket prices on commuter trains." }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Tip the scales' means providing the deciding push that shifts a situation one way.",
+    "explanationVi": "Thành ngữ tip the scales nghĩa là trở thành yếu tố quyết định làm xoay chuyển cán cân sang một phía.",
+    "targetChunkEn": "tip the scales"
+  },
+  {
+    "id": "mex-0432",
+    "type": "meaning_recall",
+    "level": "advanced",
+    "topic": "critical_thinking",
+    "contextEn": "When evaluating a bold headline, check whether the article distinguishes correlation from causation or blurs the two.",
+    "promptEn": "What does 'blur the two' mean here?",
+    "promptVi": "Cụm blur the two trong ngữ cảnh này có nghĩa là gì?",
+    "options": [
+      { "id": "a", "textEn": "Print photographs slightly out of focus." },
+      { "id": "b", "textEn": "Mix up two distinct ideas so they seem identical." },
+      { "id": "c", "textEn": "Compare two clear definitions side by side." }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "To 'blur' two concepts means failing to keep them separate, confusing readers about the difference.",
+    "explanationVi": "Cụm blur the two nghĩa là làm nhòe ranh giới giữa hai khái niệm khác nhau khiến người đọc dễ đánh đồng chúng.",
+    "targetChunkEn": "blur the two"
+  },
+  {
+    "id": "mex-0433",
+    "type": "contextual_completion",
+    "level": "foundation",
+    "topic": "daily_life",
+    "contextEn": "It is starting to drizzle, and we still have a twenty-minute walk from the station.",
+    "promptEn": "Choose the most natural phrase to complete the advice: 'Take a raincoat just ___ it gets heavier.'",
+    "promptVi": "Chọn cụm từ tự nhiên nhất để điền vào chỗ trống trong lời khuyên trên.",
+    "options": [
+      { "id": "a", "textEn": "in case" },
+      { "id": "b", "textEn": "in spite" },
+      { "id": "c", "textEn": "on behalf" }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Just in case' prepares for something that might happen soon, such as heavier rain.",
+    "explanationVi": "Cụm just in case dùng để phòng trường hợp một tình huống xấu như mưa nặng hạt có thể xảy ra.",
+    "targetChunkEn": "just in case"
+  },
+  {
+    "id": "mex-0434",
+    "type": "contextual_completion",
+    "level": "foundation",
+    "topic": "travel",
+    "contextEn": "We missed the express ferry by two minutes, so we sat on the pier watching the gulls.",
+    "promptEn": "Complete the sentence naturally: 'We have forty minutes to kill, so let us ___ a coffee near the dock.'",
+    "promptVi": "Chọn từ phù hợp nhất để hoàn thành câu nói trong lúc chờ phà.",
+    "options": [
+      { "id": "a", "textEn": "lend" },
+      { "id": "b", "textEn": "grab" },
+      { "id": "c", "textEn": "mend" }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Grab a coffee' is a natural everyday collocation meaning to get a quick cup of coffee.",
+    "explanationVi": "Cụm grab a coffee là cách nói tự nhiên khi rủ ai đó đi mua nhanh một ly cà phê.",
+    "targetChunkEn": "grab a coffee"
+  },
+  {
+    "id": "mex-0435",
+    "type": "contextual_completion",
+    "level": "developing",
+    "topic": "study_habits",
+    "contextEn": "Listening to an English podcast during short walks helped Vy remember natural phrases.",
+    "promptEn": "Choose the phrase that fits the blank: 'Over time, those ten-minute walks really ___.'",
+    "promptVi": "Chọn cụm động từ phù hợp để hoàn tất ý về lợi ích tích lũy theo thời gian.",
+    "options": [
+      { "id": "a", "textEn": "fell apart" },
+      { "id": "b", "textEn": "backed down" },
+      { "id": "c", "textEn": "added up" }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'Add up' means small efforts accumulate over time into a noticeable total result.",
+    "explanationVi": "Cụm add up diễn đạt việc những nỗ lực nhỏ tích lũy dần theo thời gian để tạo ra kết quả rõ rệt.",
+    "targetChunkEn": "add up"
+  },
+  {
+    "id": "mex-0436",
+    "type": "contextual_completion",
+    "level": "developing",
+    "topic": "workplace",
+    "contextEn": "Our team wanted to use the sunny courtyard for lunch, yet a sudden wind made eating outside uncomfortable.",
+    "promptEn": "Complete the sentence cleanly: 'The patio looked inviting; ___, the strong wind drove everyone indoors.'",
+    "promptVi": "Chọn từ nối thích hợp nhất để thể hiện sự tương phản giữa hai vế câu.",
+    "options": [
+      { "id": "a", "textEn": "however" },
+      { "id": "b", "textEn": "therefore" },
+      { "id": "c", "textEn": "moreover" }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'However' signals contrast between the inviting courtyard and the uncomfortable wind.",
+    "explanationVi": "Từ nối however biểu thị sự đối lập giữa vẻ dễ chịu bên ngoài và cơn gió mạnh khiến mọi người phải vào nhà.",
+    "targetChunkEn": "however"
+  },
+  {
+    "id": "mex-0437",
+    "type": "contextual_completion",
+    "level": "independent",
+    "topic": "health",
+    "contextEn": "Regular evening walks lower stress, improve sleep quality, and support heart health.",
+    "promptEn": "Pick the best chunk for the blank: 'Walking is a low-cost habit with ___ benefits for both mood and stamina.'",
+    "promptVi": "Chọn cụm từ chính xác nhất để hoàn thành câu về lợi ích đa dạng của việc đi bộ.",
+    "options": [
+      { "id": "a", "textEn": "hard-pressed" },
+      { "id": "b", "textEn": "far-reaching" },
+      { "id": "c", "textEn": "short-tempered" }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'Far-reaching benefits' describes positive effects that extend broadly across several areas of life.",
+    "explanationVi": "Cụm far-reaching benefits chỉ những lợi ích sâu rộng, tác động tích cực tới nhiều mặt của sức khỏe.",
+    "targetChunkEn": "far-reaching benefits"
+  },
+  {
+    "id": "mex-0438",
+    "type": "contextual_completion",
+    "level": "independent",
+    "topic": "environment",
+    "contextEn": "Replacing single-use bottles with refill stations at campus gyms cut plastic waste by nearly half.",
+    "promptEn": "Complete the summary: 'Refill stations offer a practical ___ disposable plastic bottles.'",
+    "promptVi": "Chọn cụm từ chuẩn xác để hoàn thiện câu tóm tắt giải pháp giảm rác nhựa.",
+    "options": [
+      { "id": "a", "textEn": "exception to" },
+      { "id": "b", "textEn": "complaint about" },
+      { "id": "c", "textEn": "alternative to" }
+    ],
+    "correctOptionId": "c",
+    "explanationSimpleEn": "'An alternative to' introduces a practical replacement for another product or habit.",
+    "explanationVi": "Cụm an alternative to diễn tả một lựa chọn thay thế thiết thực cho chai nhựa dùng một lần.",
+    "targetChunkEn": "alternative to"
+  },
+  {
+    "id": "mex-0439",
+    "type": "contextual_completion",
+    "level": "advanced",
+    "topic": "education",
+    "contextEn": "Students retain ideas far better when they explain a concept aloud to a peer than when they passively reread highlights.",
+    "promptEn": "Choose the strongest completion: 'Active explanation ___ passive rereading when it comes to long-term recall.'",
+    "promptVi": "Chọn cụm động từ học thuật phù hợp nhất để điền vào nhận xét về ghi nhớ lâu dài.",
+    "options": [
+      { "id": "a", "textEn": "outperforms" },
+      { "id": "b", "textEn": "overlooks" },
+      { "id": "c", "textEn": "underestimates" }
+    ],
+    "correctOptionId": "a",
+    "explanationSimpleEn": "'Outperforms' means achieving noticeably better results than another method.",
+    "explanationVi": "Động từ outperforms mang nghĩa đạt hiệu quả vượt trội hơn hẳn so với phương pháp còn lại.",
+    "targetChunkEn": "outperform"
+  },
+  {
+    "id": "mex-0440",
+    "type": "contextual_completion",
+    "level": "advanced",
+    "topic": "urban_design",
+    "contextEn": "Shaded arcades, street trees, and drinking fountains work together to make hot summer sidewalks walkable.",
+    "promptEn": "Select the phrase that completes the idea: 'No single feature cools a street alone; ___, small design elements combine to make walking comfortable.'",
+    "promptVi": "Chọn cụm nối phù hợp nhất để diễn tả cách nhiều chi tiết nhỏ phối hợp tạo hiệu quả chung.",
+    "options": [
+      { "id": "a", "textEn": "by contrast" },
+      { "id": "b", "textEn": "in tandem" },
+      { "id": "c", "textEn": "at random" }
+    ],
+    "correctOptionId": "b",
+    "explanationSimpleEn": "'In tandem' means working together side by side to achieve a shared effect.",
+    "explanationVi": "Cụm in tandem có nghĩa là phối hợp nhịp nhàng cùng nhau để tạo ra tác dụng tổng hợp.",
+    "targetChunkEn": "in tandem"
+  }
+]

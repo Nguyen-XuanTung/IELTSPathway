@@ -296,14 +296,22 @@ export function ErrorNotebookPage() {
             Lấy lỗi thật từ Writing, Reading, Speaking và Grammar để tạo bài chuyển hóa sang ngữ cảnh mới qua FSRS.
           </p>
         </div>
-        <Tabs
-          tabs={[
-            { id: "smart", label: `Ôn tập thông minh (${smartItems.length} đến hạn)` },
-            { id: "notebook", label: `Sổ lỗi sai chi tiết (${items.length})` },
-          ]}
-          active={tab}
-          onChange={(t) => setTab(t as "smart" | "notebook")}
-        />
+        <div className="flex flex-wrap items-center gap-2">
+          <Link
+            to="/playbook/practice"
+            className="min-h-[36px] inline-flex items-center px-3 py-1.5 rounded border border-[var(--accent-primary)] text-[var(--accent-primary)] text-xs font-semibold hover:bg-[var(--bg-subtle)]"
+          >
+            Kiểm tra dùng khung Playbook
+          </Link>
+          <Tabs
+            tabs={[
+              { id: "smart", label: `Ôn tập thông minh (${smartItems.length} đến hạn)` },
+              { id: "notebook", label: `Sổ lỗi sai chi tiết (${items.length})` },
+            ]}
+            active={tab}
+            onChange={(t) => setTab(t as "smart" | "notebook")}
+          />
+        </div>
       </div>
 
       {tab === "smart" && (

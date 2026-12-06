@@ -10,7 +10,7 @@
     "directory": "./dist/client",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*", "/_translations/*"]
+    "run_worker_first": ["/api/*", "/_translations/*", "/_playbook/*", "/_discovery/*"]
   },
   "d1_databases": [
     {

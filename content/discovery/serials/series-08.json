@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "serial-ser-08",
+    "seriesId": "ser-08",
+    "title": "A Programmer's Strange Weekend",
+    "genre": "technology",
+    "primaryLevel": "developing",
+    "premiseEn": "A computer science student debugging an old campus kiosk script over a rainy weekend discovers polite notes left behind by an unknown 1998 maintainer.",
+    "premiseVi": "Một sinh viên ngành khoa học máy tính sửa lỗi cho đoạn mã của cây thông tin cũ trong khuôn viên trường vào cuối tuần mưa gió và phát hiện những dòng ghi chú lịch sự do một người bảo trì năm 1998 để lại.",
+    "coverVisualId": "vis-story-049",
+    "storyBible": {
+      "characters": [
+        {
+          "name": "Linh Pham",
+          "roleEn": "Second-year computer science student working the weekend IT help desk at North Hall",
+          "traitsEn": "Patient, observant, respectful of older code, and fond of hot jasmine tea during late shifts"
+        },
+        {
+          "name": "Owen Carter",
+          "roleEn": "Senior facilities technician who maintains North Hall's wiring, locks, and lobby hardware",
+          "traitsEn": "Practical, calm under pressure, and knowledgeable about the building's decades-old equipment"
+        },
+        {
+          "name": "Arthur Chen",
+          "roleEn": "Former 1998 graduate student who wrote the campus directory kiosk script and left maintenance notes inside it",
+          "traitsEn": "Thoughtful, witty, and unusually polite in his technical documentation"
+        }
+      ],
+      "relationshipsEn": [
+        "Linh and Owen team up over the weekend to fix the lobby kiosk before Monday's campus open house.",
+        "Linh feels a quiet mentorship across time as she reads Arthur's 1998 code comments and fixes his script.",
+        "Owen remembers earlier technicians who cared for North Hall and helps Linh track down Arthur's alumni contact."
+      ],
+      "settingEn": "North Hall computer lab and lobby directory kiosk at Greenfield University during a rainy October weekend",
+      "timelineSummaryEn": "Friday 5:30 p.m. to Sunday 3:00 p.m. across one autumn weekend before Monday's campus open house",
+      "coreConflictEn": "The lobby directory kiosk freezes on a black screen right before a major campus event, and its 1998 script contains unusual timing rules and hidden hardware dependencies left by Arthur.",
+      "targetVocabulary": [
+        "debug",
+        "source file",
+        "comment out",
+        "power outage",
+        "wiring diagram",
+        "countdown",
+        "loose wire",
+        "guestbook",
+        "keep alive"
+      ],
+      "chapterLevels": [
+        "developing",
+        "developing",
+        "developing",
+        "developing",
+        "developing",
+        "developing",
+        "developing"
+      ]
+    },
+    "chapters": [
+      {
+        "id": "ser-08-ch1",
+        "chapterNumber": 1,
+        "title": "A Polite Warning in the Code",
+        "level": "developing",
+        "wordCount": 161,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Opening chapter of the series.",
+        "previousRecapVi": "Chương mở đầu giới thiệu bối cảnh và nhân vật.",
+        "paragraphs": [
+          {
+            "id": "ser-08-ch1-p1",
+            "contextEn": "Linh begins her Friday evening IT shift when Owen reports a broken lobby screen.",
+            "contextVi": "Linh bắt đầu ca trực công nghệ thông tin tối thứ Sáu thì Owen báo tin màn hình ở sảnh bị hỏng.",
+            "originalEn": "Rain taps steadily against the North Hall window as Linh sets her mug of jasmine tea beside the help desk keyboard. Just before five-thirty, Owen walks in holding a brass key ring and points toward the lobby directory kiosk. The old screen froze after an afternoon power dip, and Monday's campus open house starts at eight.",
+            "simpleEn": "On a rainy Friday evening, Owen asks Linh to fix the lobby directory screen because it froze before Monday's big campus event.",
+            "meaningChunks": [
+              {
+                "chunkEn": "sets her mug of jasmine tea beside",
+                "roleOrMeaningVi": "mô tả hành động đặt cốc trà nhài ngay cạnh bàn phím để chuẩn bị làm việc"
+              },
+              {
+                "chunkEn": "after an afternoon power dip",
+                "roleOrMeaningVi": "chỉ sự cố sụt điện nhẹ vào buổi chiều làm thiết bị bị đứng hình"
+              },
+              {
+                "chunkEn": "campus open house",
+                "roleOrMeaningVi": "ngày hội tham quan trường dành cho khách và tân sinh viên"
+              }
+            ],
+            "viMeaning": "Tiếng mưa gõ đều đặn lên khung cửa sổ tòa North Hall khi Linh đặt cốc trà hoa nhài cạnh bàn phím bàn trực hỗ trợ. Ngay trước năm giờ rưỡi, Owen bước vào tay cầm chùm chìa khóa đồng và chỉ về phía cây tra cứu thông tin ở sảnh. Chiếc màn hình cũ đã bị treo sau một lần sụt điện buổi chiều, trong khi ngày hội tham quan trường vào thứ Hai sẽ bắt đầu lúc tám giờ.",
+            "vocabNotes": [
+              {
+                "termEn": "power dip",
+                "meaningInContextVi": "sự cố sụt điện áp thoáng qua",
+                "simpleEn": "a brief drop in electrical power",
+                "collocationEn": "survive a power dip",
+                "commonMistakeVi": "Khác với 'power outage' là mất điện hoàn toàn; 'power dip' chỉ là điện bị yếu đi trong chốc lát."
+              },
+              {
+                "termEn": "freeze",
+                "meaningInContextVi": "đứng máy, treo màn hình",
+                "simpleEn": "stop responding on a computer screen",
+                "collocationEn": "the screen froze",
+                "commonMistakeVi": "Trong tin học, động từ quá khứ là 'froze', không dùng 'freezed'."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch1-p2",
+            "contextEn": "Linh connects her laptop to inspect the kiosk's software.",
+            "contextVi": "Linh kết nối máy tính xách tay để kiểm tra phần mềm của cây thông tin.",
+            "originalEn": "Linh plugs a gray cable into the kiosk's side port and opens the main directory script on her laptop. Instead of messy lines, she sees neat green text dated October 1998. A polite note at the top greets the reader and asks nobody to delete the two-second pause loop written by Arthur.",
+            "simpleEn": "When Linh opens the 1998 program file, she finds clean code and a friendly note signed by someone named Arthur.",
+            "meaningChunks": [
+              {
+                "chunkEn": "opens the main directory script",
+                "roleOrMeaningVi": "hành động mở tệp mã điều khiển chính của cây chỉ dẫn"
+              },
+              {
+                "chunkEn": "Instead of messy lines",
+                "roleOrMeaningVi": "tạo sự tương phản giữa mã nguồn cẩu thả thường gặp với sự gọn gàng bất ngờ"
+              },
+              {
+                "chunkEn": "asks nobody to delete",
+                "roleOrMeaningVi": "lời nhắn nhủ lịch sự mong người sau giữ nguyên đoạn mã cũ"
+              }
+            ],
+            "viMeaning": "Linh cắm sợi cáp xám vào cổng bên hông cây thông tin rồi mở tệp mã chỉ dẫn chính trên máy tính xách tay của mình. Thay vì những dòng lệnh lộn xộn, cô nhìn thấy hàng chữ xanh gọn gàng đề tháng Mười năm 1998. Một ghi chú lịch sự ở đầu tệp chào người đọc và nhờ đừng ai xóa vòng lặp nghỉ hai giây do Arthur viết.",
+            "vocabNotes": [
+              {
+                "termEn": "directory script",
+                "meaningInContextVi": "tệp mã chạy bảng chỉ dẫn",
+                "simpleEn": "a small program that runs a building guide screen",
+                "collocationEn": "edit a directory script",
+                "commonMistakeVi": "Từ 'script' trong lập trình là đoạn mã tự động, không dịch là 'kịch bản phim'."
+              },
+              {
+                "termEn": "pause loop",
+                "meaningInContextVi": "vòng lặp tạm dừng",
+                "simpleEn": "a repeated step in code that waits briefly",
+                "collocationEn": "add a short pause loop",
+                "commonMistakeVi": "Đọc kỹ ngữ cảnh để phân biệt 'pause' (tạm ngưng có chủ đích) với 'crash' (sập lỗi)."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch1-p3",
+            "contextEn": "Owen explains that nobody knows much about the 1998 programmer.",
+            "contextVi": "Owen giải thích rằng không ai biết nhiều về người lập trình năm 1998 đó.",
+            "originalEn": "\"Who was Arthur?\" Linh asks while scrolling past a tiny ASCII drawing of a teacup. Owen shrugs and says the kiosk was already standing in the hall long before he took the campus job. Determined to solve the bug before Sunday night, Linh saves a backup copy and prepares to read every line.",
+            "simpleEn": "Owen does not know Arthur, so Linh makes a safe copy of the old file and decides to inspect the whole program.",
+            "meaningChunks": [
+              {
+                "chunkEn": "scrolling past a tiny ASCII drawing",
+                "roleOrMeaningVi": "mô tả việc cuộn màn hình ngang qua hình vẽ tạo bằng ký tự chữ"
+              },
+              {
+                "chunkEn": "long before he took the campus job",
+                "roleOrMeaningVi": "nhấn mạnh khoảng thời gian rất lâu trước khi Owen vào làm tại trường"
+              },
+              {
+                "chunkEn": "saves a backup copy",
+                "roleOrMeaningVi": "biện pháp an toàn lưu lại bản sao gốc trước khi chỉnh sửa mã"
+              }
+            ],
+            "viMeaning": "\"Arthur là ai vậy chú?\" Linh hỏi trong lúc cuộn chuột qua một hình vẽ tách trà nhỏ bằng ký tự bàn phím. Owen nhún vai bảo rằng cây thông tin đã đứng ở sảnh từ rất lâu trước khi ông nhận việc ở trường. Quyết tâm tìm ra lỗi trước tối Chủ Nhật, Linh lưu một bản sao dự phòng rồi chuẩn bị đọc từng dòng mã.",
+            "vocabNotes": [
+              {
+                "termEn": "backup copy",
+                "meaningInContextVi": "bản sao lưu dự phòng",
+                "simpleEn": "an extra copy kept in case something breaks",
+                "collocationEn": "save a backup copy",
+                "commonMistakeVi": "Danh từ ghép là 'backup' (viết liền); khi làm động từ mới tách thành 'back up'."
+              },
+              {
+                "termEn": "determined to",
+                "meaningInContextVi": "quyết tâm làm gì",
+                "simpleEn": "having made a firm decision to do something",
+                "collocationEn": "determined to solve the bug",
+                "commonMistakeVi": "Theo sau 'determined' là 'to + động từ nguyên mẫu', không dùng dạng V-ing."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-08-ch1-q1",
+            "type": "cause_effect",
+            "promptEn": "Why does Owen ask Linh to fix the lobby kiosk on Friday evening?",
+            "promptVi": "Vì sao Owen nhờ Linh sửa cây thông tin ở sảnh vào tối thứ Sáu?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The screen froze after a power dip and must work for Monday's open house."
+              },
+              {
+                "id": "b",
+                "textEn": "Arthur asked Owen to upgrade the laptop hardware before midnight."
+              },
+              {
+                "id": "c",
+                "textEn": "Students complained that the jasmine tea machine stopped working."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "The kiosk stopped working after an afternoon power dip, and visitors need it for Monday morning.",
+            "explanationVi": "Màn hình cây thông tin bị treo sau sự cố sụt điện buổi chiều và cần hoạt động lại kịp ngày hội tham quan thứ Hai."
+          }
+        ],
+        "retellingPromptEn": "Retell how Linh got asked to debug the kiosk and what she found at the top of the 1998 script."
+      },
+      {
+        "id": "ser-08-ch2",
+        "chapterNumber": 2,
+        "title": "The Hidden Clock Check",
+        "level": "developing",
+        "wordCount": 142,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "On Friday evening, Owen asked Linh to fix North Hall's frozen lobby kiosk, and Linh found a 1998 script signed by Arthur.",
+        "previousRecapVi": "Tối thứ Sáu, Owen nhờ Linh sửa cây thông tin bị treo ở sảnh tòa North Hall, và Linh thấy một đoạn mã năm 1998 có chữ ký của Arthur.",
+        "paragraphs": [
+          {
+            "id": "ser-08-ch2-p1",
+            "contextEn": "Later that night, Owen checks the hallway outlet while Linh reads deeper into the script.",
+            "contextVi": "Tối muộn hôm đó, Owen kiểm tra ổ cắm ngoài hành lang trong khi Linh đọc sâu hơn vào đoạn mã.",
+            "originalEn": "By eight-fifteen, North Hall grows quiet except for the hum of hallway lamps. Owen kneels beside the kiosk to test the wall outlet with a yellow meter, while Linh reads further down the file. Every thirty lines, Arthur has left clear explanations, as if chatting warmly with a future teammate.",
+            "simpleEn": "At 8:15 p.m., Owen tests the electrical outlet while Linh discovers more helpful notes from Arthur inside the program.",
+            "meaningChunks": [
+              {
+                "chunkEn": "except for the hum of hallway lamps",
+                "roleOrMeaningVi": "gợi không gian yên tĩnh về đêm chỉ còn tiếng rè nhẹ của đèn hành lang"
+              },
+              {
+                "chunkEn": "test the wall outlet with a yellow meter",
+                "roleOrMeaningVi": "kiểm tra nguồn điện ở ổ cắm tường bằng đồng hồ đo điện"
+              },
+              {
+                "chunkEn": "as if chatting warmly with a future teammate",
+                "roleOrMeaningVi": "miêu tả giọng văn thân thiện trong chú thích mã nguồn của Arthur"
+              }
+            ],
+            "viMeaning": "Đến tám giờ mười lăm, tòa North Hall trở nên yên ắng, chỉ còn tiếng vo ve khẽ của dãy đèn hành lang. Owen quỳ bên cây thông tin để kiểm tra ổ cắm tường bằng chiếc đồng hồ đo màu vàng, trong khi Linh đọc tiếp xuống phần dưới của tệp mã. Cứ mỗi ba mươi dòng, Arthur lại để lại lời giải thích rành mạch, như thể đang trò chuyện thân tình với một người đồng đội tương lai.",
+            "vocabNotes": [
+              {
+                "termEn": "wall outlet",
+                "meaningInContextVi": "ổ cắm điện trên tường",
+                "simpleEn": "a socket in a wall that supplies electricity",
+                "collocationEn": "test the wall outlet",
+                "commonMistakeVi": "Trong tiếng Anh Mỹ hay dùng 'outlet', còn tiếng Anh Anh thường dùng 'wall socket'."
+              },
+              {
+                "termEn": "except for",
+                "meaningInContextVi": "ngoại trừ",
+                "simpleEn": "not including one particular thing",
+                "collocationEn": "quiet except for the rain",
+                "commonMistakeVi": "Trước danh từ ở đầu hoặc giữa câu trang trọng vừa phải, hãy dùng 'except for' thay vì chỉ 'except'."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch2-p2",
+            "contextEn": "Linh spots a comment mentioning the library bell tower and a date bug.",
+            "contextVi": "Linh bắt gặp một dòng chú thích nhắc tới tháp chuông thư viện và lỗi ngày tháng.",
+            "originalEn": "Near line two hundred, Arthur warns that the kiosk's internal battery sometimes forgets the calendar after a restart. Because the script expects a four-digit year, a blank date causes the startup menu to freeze immediately. Linh realizes the afternoon power dip wiped the clock chip back to zero.",
+            "simpleEn": "Linh finds out that when the kiosk loses power, its clock forgets the year, and that blank date crashes the startup screen.",
+            "meaningChunks": [
+              {
+                "chunkEn": "forgets the calendar after a restart",
+                "roleOrMeaningVi": "mô tả hiện tượng mất dữ liệu ngày giờ khi máy khởi động lại"
+              },
+              {
+                "chunkEn": "expects a four-digit year",
+                "roleOrMeaningVi": "chỉ yêu cầu của chương trình phải nhận đủ bốn chữ số của năm"
+              },
+              {
+                "chunkEn": "wiped the clock chip back to zero",
+                "roleOrMeaningVi": "diễn tả sự cố sụt điện đã xóa sạch bộ nhớ đồng hồ về trạng thái ban đầu"
+              }
+            ],
+            "viMeaning": "Gần dòng thứ hai trăm, Arthur cảnh báo rằng viên pin bên trong cây thông tin đôi khi quên mất lịch sau khi khởi động lại. Vì đoạn mã đòi hỏi một năm gồm bốn chữ số, dữ liệu ngày bị trống sẽ làm thực đơn khởi động treo ngay lập tức. Linh nhận ra cú sụt điện buổi chiều đã xóa con chip đồng hồ về số không.",
+            "vocabNotes": [
+              {
+                "termEn": "internal battery",
+                "meaningInContextVi": "pin nuôi bộ nhớ bên trong máy",
+                "simpleEn": "a small battery inside a machine that keeps its clock running",
+                "collocationEn": "replace an internal battery",
+                "commonMistakeVi": "Không nhầm với 'external charger' (cục sạc ngoài); 'internal' nghĩa là nằm bên trong thiết bị."
+              },
+              {
+                "termEn": "wipe",
+                "meaningInContextVi": "xóa sạch dữ liệu",
+                "simpleEn": "erase information completely from memory",
+                "collocationEn": "wipe the memory clean",
+                "commonMistakeVi": "Trong ngữ cảnh máy tính, 'wipe' mang nghĩa xóa dữ liệu chứ không chỉ là lau chùi bề mặt."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch2-p3",
+            "contextEn": "Owen confirms the battery issue and suggests continuing in the morning.",
+            "contextVi": "Owen xác nhận vấn đề về pin và đề nghị sáng mai làm tiếp.",
+            "originalEn": "\"That explains it,\" Owen says, confirming the outlet itself is completely fine. He suggests locking up for the night and checking the basement archive on Saturday morning for Arthur's paper manuals. Linh nods, already curious about another comment that mentions a secret October celebration.",
+            "simpleEn": "Owen verifies the power outlet works, and they agree to search the basement archive tomorrow, though Linh wonders about Arthur's note on an October event.",
+            "meaningChunks": [
+              {
+                "chunkEn": "confirming the outlet itself is completely fine",
+                "roleOrMeaningVi": "loại trừ nguyên nhân từ nguồn điện tường để tập trung vào phần mềm và pin máy"
+              },
+              {
+                "chunkEn": "locking up for the night",
+                "roleOrMeaningVi": "đóng khóa cửa khu nhà để kết thúc ca làm việc buổi tối"
+              },
+              {
+                "chunkEn": "already curious about another comment",
+                "roleOrMeaningVi": "gợi sự tò mò mở đường cho chi tiết mới ở chương sau"
+              }
+            ],
+            "viMeaning": "\"Thế thì đúng rồi,\" Owen nói khi xác nhận bản thân ổ cắm tường hoàn toàn bình thường. Ông đề nghị khóa cửa nghỉ đêm rồi sáng thứ Bảy xuống kho lưu trữ tầng hầm tìm tài liệu giấy của Arthur. Linh gật đầu, lòng đã thấy tò mò về một dòng chú thích khác nhắc tới lễ kỷ niệm bí mật trong tháng Mười.",
+            "vocabNotes": [
+              {
+                "termEn": "lock up",
+                "meaningInContextVi": "khóa cửa ra về",
+                "simpleEn": "lock all doors of a building before leaving",
+                "collocationEn": "lock up the building",
+                "commonMistakeVi": "'Lock' dùng cho một ổ khóa cụ thể, còn 'lock up' chỉ hành động khóa hết cửa một tòa nhà."
+              },
+              {
+                "termEn": "archive",
+                "meaningInContextVi": "kho lưu trữ hồ sơ cũ",
+                "simpleEn": "a place where old documents and records are stored",
+                "collocationEn": "search the basement archive",
+                "commonMistakeVi": "Chú ý phát âm là /ˈɑːr.kaɪv/, âm cuối là /v/ chứ không phải /tʃ/."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-08-ch2-q1",
+            "type": "inference",
+            "promptEn": "What actually caused the kiosk's startup menu to freeze?",
+            "promptVi": "Nguyên nhân thực sự khiến thực đơn khởi động của cây thông tin bị treo là gì?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The wall outlet had no electricity left."
+              },
+              {
+                "id": "b",
+                "textEn": "The kiosk lost its clock date and sent a blank year to the script."
+              },
+              {
+                "id": "c",
+                "textEn": "Someone deleted Arthur's two-second pause loop."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "The power dip reset the kiosk's clock chip, and the script froze because it expected a four-digit year.",
+            "explanationVi": "Cú sụt điện đã đặt lại chip đồng hồ của máy, khiến đoạn mã bị treo vì không nhận được năm có đủ bốn chữ số."
+          }
+        ],
+        "retellingPromptEn": "Explain what Owen tested on Friday night and how Linh discovered why the startup menu froze."
+      },
+      {
+        "id": "ser-08-ch3",
+        "chapterNumber": 3,
+        "title": "The Blue Binder from 1998",
+        "level": "developing",
+        "wordCount": 151,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Linh learned that the kiosk froze because a blank clock date broke the 1998 startup script, and Owen offered to look for Arthur's manuals in the basement.",
+        "previousRecapVi": "Linh phát hiện cây thông tin bị treo vì chip đồng hồ mất dữ liệu ngày tháng làm hỏng đoạn mã năm 1998, và Owen hẹn sáng hôm sau xuống tầng hầm tìm sổ tay của Arthur.",
+        "paragraphs": [
+          {
+            "id": "ser-08-ch3-p1",
+            "contextEn": "On Saturday morning, Linh writes a small patch while Owen retrieves an old binder.",
+            "contextVi": "Sáng thứ Bảy, Linh viết một bản vá nhỏ trong lúc Owen mang lên một cuốn sổ bìa còng cũ.",
+            "originalEn": "At nine-forty on Saturday morning, Linh returns with a fresh cup of tea and writes a small safety check for the date error. Minutes later, Owen arrives carrying a dusty blue binder stamped with North Hall's old logo. Inside, Arthur drew neat wiring diagrams in blue ink and signed every single page.",
+            "simpleEn": "On Saturday morning, Linh writes a date fix while Owen brings up a dusty blue binder filled with Arthur's neat 1998 drawings.",
+            "meaningChunks": [
+              {
+                "chunkEn": "writes a small safety check",
+                "roleOrMeaningVi": "viết thêm đoạn mã kiểm tra phòng ngừa lỗi xảy ra lần nữa"
+              },
+              {
+                "chunkEn": "stamped with North Hall's old logo",
+                "roleOrMeaningVi": "được đóng dấu biểu tượng cũ của tòa nhà"
+              },
+              {
+                "chunkEn": "drew neat wiring diagrams",
+                "roleOrMeaningVi": "vẽ sơ đồ đi dây mạch điện cẩn thận, ngay ngắn"
+              }
+            ],
+            "viMeaning": "Lúc chín giờ bốn mươi sáng thứ Bảy, Linh quay lại với một cốc trà mới và viết thêm đoạn kiểm tra an toàn cho lỗi ngày tháng. Vài phút sau, Owen bước tới mang theo cuốn sổ bìa còng màu xanh bám bụi có đóng dấu biểu tượng cũ của tòa North Hall. Bên trong, Arthur đã vẽ những sơ đồ nối dây gọn ghẽ bằng mực xanh và ký tên trên từng trang.",
+            "vocabNotes": [
+              {
+                "termEn": "binder",
+                "meaningInContextVi": "sổ bìa còng kẹp tài liệu",
+                "simpleEn": "a hard cover with metal rings for holding loose papers",
+                "collocationEn": "a dusty blue binder",
+                "commonMistakeVi": "Không nhầm 'binder' (bìa kẹp rời các tờ giấy) với 'notebook' (sổ đóng gáy cố định)."
+              },
+              {
+                "termEn": "wiring diagram",
+                "meaningInContextVi": "sơ đồ đấu nối dây điện",
+                "simpleEn": "a drawing that shows how electrical wires connect",
+                "collocationEn": "follow a wiring diagram",
+                "commonMistakeVi": "Danh từ 'wiring' ở đây là không đếm được, không thêm 's'."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch3-p2",
+            "contextEn": "The binder reveals Arthur's thoughtful attitude toward future students.",
+            "contextVi": "Cuốn sổ hé lộ thái độ chu đáo của Arthur dành cho các sinh viên thế hệ sau.",
+            "originalEn": "On the first sheet, Linh reads a handwritten note thanking whoever keeps the hallway map running for lost freshmen. Arthur even taped a spare coin battery inside a plastic sleeve in case the hardware store was closed on weekends. Owen laughs softly and says nobody writes manuals like that anymore.",
+            "simpleEn": "Arthur left a kind thank-you note and even taped a spare battery inside the binder for weekend helpers.",
+            "meaningChunks": [
+              {
+                "chunkEn": "keeps the hallway map running for lost freshmen",
+                "roleOrMeaningVi": "duy trì bản đồ hành lang hoạt động để giúp tân sinh viên đỡ bị lạc"
+              },
+              {
+                "chunkEn": "taped a spare coin battery",
+                "roleOrMeaningVi": "dán sẵn một viên pin cúc áo dự phòng bằng băng keo"
+              },
+              {
+                "chunkEn": "in case the hardware store was closed",
+                "roleOrMeaningVi": "phòng trường hợp cửa hàng linh kiện đóng cửa vào cuối tuần"
+              }
+            ],
+            "viMeaning": "Ở tờ đầu tiên, Linh đọc thấy lời nhắn viết tay cảm ơn bất kỳ ai giúp bản đồ hành lang luôn chạy ổn định cho sinh viên năm nhất đỡ bị lạc. Arthur thậm chí còn dán một viên pin cúc áo dự phòng vào túi nhựa đề phòng cửa hàng thiết bị đóng cửa ngày cuối tuần. Owen cười khẽ rồi bảo bây giờ chẳng còn ai viết sổ hướng dẫn như vậy nữa.",
+            "vocabNotes": [
+              {
+                "termEn": "freshmen",
+                "meaningInContextVi": "sinh viên năm nhất",
+                "simpleEn": "first-year students at a university or high school",
+                "collocationEn": "lost freshmen",
+                "commonMistakeVi": "Số ít là 'freshman', số nhiều là 'freshmen'; chú ý thay 'a' thành 'e' khi đổi sang số nhiều."
+              },
+              {
+                "termEn": "in case",
+                "meaningInContextVi": "phòng khi, đề phòng trường hợp",
+                "simpleEn": "because something might happen",
+                "collocationEn": "bring a spare in case",
+                "commonMistakeVi": "Tránh nhầm 'in case' (phòng hờ) với 'if' (điều kiện); 'in case' chỉ việc chuẩn bị trước."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch3-p3",
+            "contextEn": "They also discover a list of campus building dates inside the folder.",
+            "contextVi": "Họ cũng phát hiện danh sách năm khánh thành các tòa nhà trong khuôn viên trường.",
+            "originalEn": "Tucked at the back of the binder is a printed table listing the opening dates of every campus building. Next to North Hall's date, October 1976, Arthur circled the year twice in red pencil. Linh copies the corrected date into her test script and prepares to boot the kiosk.",
+            "simpleEn": "At the back of the binder, Arthur circled North Hall's 1976 opening date in red, and Linh prepares to test her updated code.",
+            "meaningChunks": [
+              {
+                "chunkEn": "Tucked at the back of the binder",
+                "roleOrMeaningVi": "được cài gọn ở phía cuối cuốn sổ"
+              },
+              {
+                "chunkEn": "circled the year twice in red pencil",
+                "roleOrMeaningVi": "khoanh tròn hai vòng bằng bút chì đỏ để nhấn mạnh mốc năm"
+              },
+              {
+                "chunkEn": "prepares to boot the kiosk",
+                "roleOrMeaningVi": "chuẩn bị khởi động lại cây thông tin để chạy thử bản sửa"
+              }
+            ],
+            "viMeaning": "Gài ở cuối cuốn sổ là một bảng in ghi ngày khánh thành của từng tòa nhà trong trường. Bên cạnh ngày của tòa North Hall là tháng Mười năm 1976, Arthur đã khoanh tròn con số năm hai lần bằng bút chì đỏ. Linh chép lại ngày đã chỉnh vào tệp chạy thử rồi chuẩn bị khởi động cây thông tin.",
+            "vocabNotes": [
+              {
+                "termEn": "tuck",
+                "meaningInContextVi": "nhét gọn, gài vào",
+                "simpleEn": "put something neatly inside or behind something else",
+                "collocationEn": "tucked at the back",
+                "commonMistakeVi": "Động từ 'tuck' thường đi với giới từ 'in', 'into', hoặc 'at the back of'."
+              },
+              {
+                "termEn": "boot",
+                "meaningInContextVi": "khởi động máy tính",
+                "simpleEn": "start up a computer system",
+                "collocationEn": "boot the kiosk",
+                "commonMistakeVi": "Trong tin học, 'boot' hoặc 'boot up' là khởi động hệ thống, không mang nghĩa 'đôi ủng'."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-08-ch3-q1",
+            "type": "paraphrase_match",
+            "promptEn": "Why did Arthur tape a coin battery inside the plastic sleeve?",
+            "promptVi": "Tại sao Arthur dán một viên pin cúc áo vào túi nhựa trong cuốn sổ?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "So future helpers could replace the clock battery even when shops were closed."
+              },
+              {
+                "id": "b",
+                "textEn": "Because Owen asked him to repair the wall outlet on weekends."
+              },
+              {
+                "id": "c",
+                "textEn": "To power Linh's laptop during Friday's rainstorm."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Arthur left a spare battery in case someone needed to fix the kiosk on a weekend when stores were closed.",
+            "explanationVi": "Arthur để lại pin dự phòng phòng trường hợp người trực cuối tuần cần thay khi cửa hàng đã đóng cửa."
+          }
+        ],
+        "retellingPromptEn": "Describe what Owen brought from the basement and what thoughtful items Linh found inside Arthur's binder."
+      },
+      {
+        "id": "ser-08-ch4",
+        "chapterNumber": 4,
+        "title": "Fifty Years of North Hall",
+        "level": "developing",
+        "wordCount": 143,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Owen found Arthur's 1998 blue binder with a spare battery and North Hall's 1976 opening date circled in red.",
+        "previousRecapVi": "Owen tìm thấy cuốn sổ xanh năm 1998 của Arthur kèm viên pin dự phòng và mốc năm 1976 của tòa North Hall được khoanh đỏ.",
+        "paragraphs": [
+          {
+            "id": "ser-08-ch4-p1",
+            "contextEn": "Linh runs the updated script and watches the kiosk screen come back to life.",
+            "contextVi": "Linh chạy đoạn mã đã cập nhật và quan sát màn hình cây thông tin sáng trở lại.",
+            "originalEn": "At two-ten on Saturday afternoon, Linh uploads her date patch and presses the restart switch. Instead of staying black, the monitor glows bright blue and plays three cheerful chimes. Yet instead of the regular floor map, the screen displays big golden letters wishing North Hall a happy fiftieth birthday.",
+            "simpleEn": "Linh restarts the kiosk with her fix, and the screen lights up with a big golden fiftieth-anniversary message for North Hall.",
+            "meaningChunks": [
+              {
+                "chunkEn": "uploads her date patch",
+                "roleOrMeaningVi": "nạp bản sửa lỗi ngày tháng vừa viết vào thiết bị"
+              },
+              {
+                "chunkEn": "plays three cheerful chimes",
+                "roleOrMeaningVi": "phát ra ba tiếng chuông điện tử vui tai báo hiệu khởi động xong"
+              },
+              {
+                "chunkEn": "displays big golden letters",
+                "roleOrMeaningVi": "hiển thị dòng chữ lớn màu vàng nổi bật trên màn hình"
+              }
+            ],
+            "viMeaning": "Vào hai giờ mười chiều thứ Bảy, Linh nạp bản vá ngày tháng rồi nhấn công tắc khởi động lại. Thay vì tối đen, màn hình bừng sáng màu xanh dương và phát ra ba tiếng chuông vui tai. Tuy nhiên, thay cho bản đồ tầng như thường lệ, màn hình lại hiện dòng chữ vàng cỡ lớn chúc mừng sinh nhật lần thứ năm mươi của tòa North Hall.",
+            "vocabNotes": [
+              {
+                "termEn": "patch",
+                "meaningInContextVi": "bản vá lỗi phần mềm",
+                "simpleEn": "a small update that fixes a software problem",
+                "collocationEn": "upload a date patch",
+                "commonMistakeVi": "Trong phần mềm, 'patch' là bản sửa nhanh; không dịch máy là 'miếng vá vải'."
+              },
+              {
+                "termEn": "chime",
+                "meaningInContextVi": "tiếng chuông báo ngắn",
+                "simpleEn": "a short, pleasant ringing sound",
+                "collocationEn": "cheerful chimes",
+                "commonMistakeVi": "Phân biệt 'chime' (âm thanh ngân nhẹ, dễ chịu) với 'alarm' (tiếng còi báo động gắt)."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch4-p2",
+            "contextEn": "Owen realizes why Arthur circled 1976 in the binder.",
+            "contextVi": "Owen nhận ra lý do Arthur đã khoanh tròn năm 1976 trong cuốn sổ.",
+            "originalEn": "Owen steps closer, adjusts his glasses, and counts the years on his fingers. \"North Hall opened in October 1976,\" he says with a wide grin, \"so Arthur wrote this anniversary greeting twenty-eight years ahead of time.\" Linh smiles at the hidden countdown clock ticking calmly at the bottom corner.",
+            "simpleEn": "Owen realizes Arthur programmed the fiftieth-anniversary greeting back in 1998 so it would appear in 2026.",
+            "meaningChunks": [
+              {
+                "chunkEn": "adjusts his glasses",
+                "roleOrMeaningVi": "chỉnh lại gọng kính để nhìn rõ hơn"
+              },
+              {
+                "chunkEn": "twenty-eight years ahead of time",
+                "roleOrMeaningVi": "lập trình trước tới hai mươi tám năm so với ngày sự kiện diễn ra"
+              },
+              {
+                "chunkEn": "ticking calmly at the bottom corner",
+                "roleOrMeaningVi": "đồng hồ đếm ngược chạy đều đặn ở góc dưới màn hình"
+              }
+            ],
+            "viMeaning": "Owen bước lại gần, đẩy nhẹ cặp kính rồi đếm năm trên đầu ngón tay. \"North Hall khánh thành vào tháng Mười năm 1976,\" ông nói với nụ cười rạng rỡ, \"vậy là Arthur đã viết lời chúc kỷ niệm này trước tận hai mươi tám năm.\" Linh mỉm cười nhìn chiếc đồng hồ đếm ngược ẩn đang nhảy số bình thản ở góc dưới.",
+            "vocabNotes": [
+              {
+                "termEn": "ahead of time",
+                "meaningInContextVi": "trước thời hạn, từ rất sớm",
+                "simpleEn": "earlier than when an event happens",
+                "collocationEn": "plan years ahead of time",
+                "commonMistakeVi": "Luôn dùng nguyên cụm 'ahead of time' hoặc 'in advance', không bỏ chữ 'of'."
+              },
+              {
+                "termEn": "countdown",
+                "meaningInContextVi": "bộ đếm ngược thời gian",
+                "simpleEn": "counting numbers backward until a special moment",
+                "collocationEn": "anniversary countdown",
+                "commonMistakeVi": "Khi làm danh từ chỉ đồng hồ đếm ngược thì viết liền 'countdown', còn động từ mới tách 'count down'."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch4-p3",
+            "contextEn": "Their celebration pauses when they discover the touchscreen buttons do not respond.",
+            "contextVi": "Niềm vui tạm chững lại khi họ phát hiện các nút cảm ứng trên màn hình không phản hồi.",
+            "originalEn": "Excited to view the campus map again, Linh taps the bright button labeled \"Continue\" on the glass screen. Nothing happens, no matter how firmly she presses each corner. Even with Arthur's clever birthday surprise running smoothly, the menu itself remains completely frozen to human touch.",
+            "simpleEn": "Linh taps the \"Continue\" button on the screen, but the touchscreen ignores her finger completely.",
+            "meaningChunks": [
+              {
+                "chunkEn": "no matter how firmly she presses",
+                "roleOrMeaningVi": "nhấn mạnh việc ấn mạnh cỡ nào màn hình cũng không nhúc nhích"
+              },
+              {
+                "chunkEn": "running smoothly",
+                "roleOrMeaningVi": "hoạt động trơn tru, không bị giật hay đứng hình"
+              },
+              {
+                "chunkEn": "remains completely frozen to human touch",
+                "roleOrMeaningVi": "vẫn hoàn toàn trơ lì trước thao tác chạm tay của người dùng"
+              }
+            ],
+            "viMeaning": "Háo hức muốn xem lại bản đồ trường, Linh chạm vào nút sáng mang chữ \"Tiếp tục\" trên mặt kính. Chẳng có gì xảy ra, dù cô có ấn mạnh vào từng góc đến đâu. Dù bất ngờ sinh nhật đầy khéo léo của Arthur đang chạy mượt mà, bản thân bảng chọn vẫn hoàn toàn trơ ra trước cái chạm tay.",
+            "vocabNotes": [
+              {
+                "termEn": "no matter how",
+                "meaningInContextVi": "dù cho thế nào đi nữa",
+                "simpleEn": "even if you try very hard or differently",
+                "collocationEn": "no matter how hard she tries",
+                "commonMistakeVi": "Sau 'no matter how' là tính từ hoặc trạng từ rồi mới đến chủ ngữ và động từ."
+              },
+              {
+                "termEn": "respond",
+                "meaningInContextVi": "phản hồi, tiếp nhận thao tác",
+                "simpleEn": "react when someone clicks or touches something",
+                "collocationEn": "fail to respond",
+                "commonMistakeVi": "Dùng 'respond to something' khi có tân ngữ theo sau, không dùng 'respond something'."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-08-ch4-q1",
+            "type": "event_order",
+            "promptEn": "What happens right after Linh restarts the kiosk with her date patch?",
+            "promptVi": "Điều gì xảy ra ngay sau khi Linh khởi động lại cây thông tin bằng bản vá ngày tháng?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "The screen displays a fiftieth-anniversary message, but the touch buttons do not respond."
+              },
+              {
+                "id": "b",
+                "textEn": "The kiosk immediately opens the normal floor map and prints a ticket."
+              },
+              {
+                "id": "c",
+                "textEn": "Owen replaces the monitor with Linh's laptop."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "The kiosk boots up and shows North Hall's fiftieth birthday screen, yet tapping the \"Continue\" button does nothing.",
+            "explanationVi": "Cây thông tin khởi động lại và hiện thông điệp sinh nhật lần thứ 50 của North Hall, nhưng bấm vào nút \"Continue\" thì không có phản hồi."
+          }
+        ],
+        "retellingPromptEn": "Tell what appeared on the kiosk after Linh fixed the date bug and what new problem stopped them from opening the map."
+      },
+      {
+        "id": "ser-08-ch5",
+        "chapterNumber": 5,
+        "title": "A Loose Wire Behind the Panel",
+        "level": "developing",
+        "wordCount": 144,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "The kiosk showed Arthur's 50th-anniversary greeting for North Hall, but the touchscreen buttons did not respond when Linh tapped them.",
+        "previousRecapVi": "Cây thông tin đã hiện lời chúc kỷ niệm 50 năm của North Hall do Arthur lập trình, nhưng các nút cảm ứng lại không phản hồi khi Linh chạm vào.",
+        "paragraphs": [
+          {
+            "id": "ser-08-ch5-p1",
+            "contextEn": "Linh inspects the input driver in the code to find why touch input is blocked.",
+            "contextVi": "Linh kiểm tra trình điều khiển đầu vào trong mã nguồn để tìm nguyên nhân thao tác chạm bị chặn.",
+            "originalEn": "By six-thirty, Linh traces the touch freeze to an old serial port rule inside Arthur's program. Before accepting button taps, the script waits for a tiny ready signal from the kiosk's internal speaker board. If that signal never arrives, the program politely assumes the hardware is still waking up.",
+            "simpleEn": "Linh finds that the script waits for a ready signal from the speaker board before letting anyone touch the screen.",
+            "meaningChunks": [
+              {
+                "chunkEn": "traces the touch freeze to",
+                "roleOrMeaningVi": "lần theo dấu vết lỗi để tìm ra gốc rễ gây đứng cảm ứng"
+              },
+              {
+                "chunkEn": "waits for a tiny ready signal",
+                "roleOrMeaningVi": "chờ tín hiệu báo sẵn sàng từ mạch phần cứng trước khi nhận lệnh"
+              },
+              {
+                "chunkEn": "assumes the hardware is still waking up",
+                "roleOrMeaningVi": "mặc định hiểu rằng phần cứng vẫn đang trong quá trình khởi động"
+              }
+            ],
+            "viMeaning": "Đến sáu giờ rưỡi, Linh lần ra lỗi đứng cảm ứng bắt nguồn từ một quy tắc cổng nối tiếp cũ trong chương trình của Arthur. Trước khi nhận thao tác bấm nút, đoạn mã chờ một tín hiệu sẵn sàng nhỏ từ bảng mạch loa bên trong máy. Nếu tín hiệu đó không bao giờ tới, chương trình sẽ lịch sự hiểu rằng phần cứng vẫn đang khởi động.",
+            "vocabNotes": [
+              {
+                "termEn": "trace",
+                "meaningInContextVi": "lần theo, truy tìm nguyên nhân",
+                "simpleEn": "find the cause of a problem step by step",
+                "collocationEn": "trace the bug to a driver",
+                "commonMistakeVi": "Cụm hay dùng là 'trace A to B' (truy ra A bắt nguồn từ B)."
+              },
+              {
+                "termEn": "assume",
+                "meaningInContextVi": "mặc định cho rằng",
+                "simpleEn": "accept something as true without direct proof",
+                "collocationEn": "safely assume",
+                "commonMistakeVi": "Đừng nhầm 'assume' (cho rằng, phỏng đoán) với 'consume' (tiêu thụ)."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch5-p2",
+            "contextEn": "Owen opens the metal back panel of the kiosk and inspects the wires.",
+            "contextVi": "Owen mở tấm nắp kim loại phía sau cây thông tin và kiểm tra dây dẫn.",
+            "originalEn": "Hearing that, Owen grabs a screwdriver and unlocks the steel panel behind the kiosk. With a small flashlight, he spots a thin copper wire hanging loose beside the speaker clip. Years of heavy footsteps vibrating through the lobby floor must have shaken the old connector free.",
+            "simpleEn": "Owen opens the back of the kiosk and sees a loose copper wire near the speaker, shaken free by years of footsteps.",
+            "meaningChunks": [
+              {
+                "chunkEn": "unlocks the steel panel",
+                "roleOrMeaningVi": "mở khóa tấm nắp thép che phần linh kiện phía sau"
+              },
+              {
+                "chunkEn": "hanging loose beside the speaker clip",
+                "roleOrMeaningVi": "bị tuột lơ lửng ngay cạnh kẹp nối loa"
+              },
+              {
+                "chunkEn": "shaken the old connector free",
+                "roleOrMeaningVi": "làm đầu nối cũ rung lắc lâu ngày đến mức bung ra"
+              }
+            ],
+            "viMeaning": "Nghe vậy, Owen cầm chiếc tua vít và mở khóa tấm nắp thép sau lưng cây thông tin. Với chiếc đèn pin nhỏ, ông phát hiện một sợi dây đồng mảnh đang buông lỏng cạnh kẹp loa. Bao năm bước chân qua lại làm rung sàn sảnh hẳn đã khiến đầu nối cũ bị tuột ra.",
+            "vocabNotes": [
+              {
+                "termEn": "loose",
+                "meaningInContextVi": "lỏng lẻo, bị tuột ra",
+                "simpleEn": "not tightly fixed in place",
+                "collocationEn": "a loose wire",
+                "commonMistakeVi": "Phân biệt 'loose' (tính từ: lỏng lẻo, phát âm /luːs/) với 'lose' (động từ: làm mất, phát âm /luːz/)."
+              },
+              {
+                "termEn": "vibrate",
+                "meaningInContextVi": "rung nhẹ liên tục",
+                "simpleEn": "shake slightly and quickly many times",
+                "collocationEn": "vibrate through the floor",
+                "commonMistakeVi": "Tránh nhầm với 'shake' (rung lắc mạnh); 'vibrate' thường chỉ độ rung nhỏ, liên tiếp."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch5-p3",
+            "contextEn": "Together they fix both the hardware wire and the software timeout.",
+            "contextVi": "Hai người cùng khắc phục cả dây phần cứng lẫn giới hạn thời gian chờ trong phần mềm.",
+            "originalEn": "Owen carefully snaps the wire back into place while Linh adds a short timeout rule to Arthur's waiting loop. Now, even if the speaker ever stays quiet, the menu will still open after three seconds. When Linh taps \"Continue\" once more, the floor map glides smoothly onto the glass.",
+            "simpleEn": "Owen reconnects the wire, Linh improves the waiting rule, and the campus floor map finally works when she taps the screen.",
+            "meaningChunks": [
+              {
+                "chunkEn": "snaps the wire back into place",
+                "roleOrMeaningVi": "gắn đầu dây khớp chặt trở lại đúng vị trí ban đầu"
+              },
+              {
+                "chunkEn": "adds a short timeout rule",
+                "roleOrMeaningVi": "thêm quy tắc giới hạn thời gian chờ để tránh treo máy về sau"
+              },
+              {
+                "chunkEn": "glides smoothly onto the glass",
+                "roleOrMeaningVi": "bản đồ hiện lên mượt mà trên mặt kính màn hình"
+              }
+            ],
+            "viMeaning": "Owen cẩn thận bấm sợi dây khớp trở lại đúng vị trí trong khi Linh thêm một quy tắc giới hạn thời gian chờ ngắn vào vòng lặp của Arthur. Giờ đây, kể cả khi chiếc loa có im lặng, bảng chọn vẫn sẽ mở sau ba giây. Khi Linh chạm vào nút \"Tiếp tục\" thêm lần nữa, bản đồ các tầng liền lướt ra mượt mà trên mặt kính.",
+            "vocabNotes": [
+              {
+                "termEn": "snap into place",
+                "meaningInContextVi": "khớp chặt vào đúng vị trí",
+                "simpleEn": "click firmly into the correct position",
+                "collocationEn": "snap a clip into place",
+                "commonMistakeVi": "Ở đây 'snap' mang nghĩa đóng khớp nghe tiếng tách, không phải nghĩa 'gãy đôi'."
+              },
+              {
+                "termEn": "timeout",
+                "meaningInContextVi": "thời gian chờ tối đa",
+                "simpleEn": "a time limit after which a program stops waiting",
+                "collocationEn": "add a short timeout",
+                "commonMistakeVi": "Trong lập trình, 'timeout' viết liền một từ khi làm danh từ."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-08-ch5-q1",
+            "type": "cause_effect",
+            "promptEn": "How did Linh prevent the touchscreen from freezing again if the speaker wire ever disconnects in the future?",
+            "promptVi": "Linh đã làm cách nào để màn hình cảm ứng không bị treo lại nếu sau này dây loa lỡ bị tuột nữa?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "She removed the floor map and kept only the birthday screen."
+              },
+              {
+                "id": "b",
+                "textEn": "She added a three-second timeout so the menu opens even without the speaker signal."
+              },
+              {
+                "id": "c",
+                "textEn": "She disconnected the wall outlet permanently."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Linh added a short timeout rule to the waiting loop so the menu still opens after three seconds.",
+            "explanationVi": "Linh thêm quy tắc giới hạn thời gian chờ ngắn để bảng chọn vẫn mở sau ba giây ngay cả khi không có tín hiệu loa."
+          }
+        ],
+        "retellingPromptEn": "Explain how Linh and Owen fixed both the hardware and software causes of the frozen touchscreen."
+      },
+      {
+        "id": "ser-08-ch6",
+        "chapterNumber": 6,
+        "title": "Voices in the Digital Guestbook",
+        "level": "developing",
+        "wordCount": 150,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Owen reconnected a loose speaker wire inside the kiosk and Linh added a timeout rule, finally making the touchscreen map work.",
+        "previousRecapVi": "Owen gắn lại sợi dây loa bị lỏng bên trong cây thông tin và Linh thêm giới hạn thời gian chờ, giúp bản đồ cảm ứng hoạt động trở lại.",
+        "paragraphs": [
+          {
+            "id": "ser-08-ch6-p1",
+            "contextEn": "On Sunday morning, Linh tests all the map buttons and spots a tiny hidden icon.",
+            "contextVi": "Sáng Chủ Nhật, Linh kiểm tra toàn bộ các nút bản đồ và thấy một biểu tượng nhỏ ẩn ở góc.",
+            "originalEn": "On Sunday morning, sunlight breaks through the clouds as Linh tests every room search button on the lobby kiosk. In the bottom corner of the map, she notices a tiny teacup icon labeled with Arthur's initials, \"A.C.\" Curious, Linh taps the small picture while Owen leans over her shoulder to watch.",
+            "simpleEn": "On a sunny Sunday morning, Linh tests the kiosk map and discovers a small teacup button marked with Arthur's initials.",
+            "meaningChunks": [
+              {
+                "chunkEn": "sunlight breaks through the clouds",
+                "roleOrMeaningVi": "ánh nắng ló ra qua màn mây báo hiệu thời tiết sáng sủa hơn"
+              },
+              {
+                "chunkEn": "labeled with Arthur's initials",
+                "roleOrMeaningVi": "được gắn nhãn bằng hai chữ cái đầu trong tên của Arthur"
+              },
+              {
+                "chunkEn": "leans over her shoulder to watch",
+                "roleOrMeaningVi": "ghé nhìn qua vai để cùng theo dõi điều sắp hiện ra"
+              }
+            ],
+            "viMeaning": "Sáng Chủ Nhật, ánh nắng xuyên qua những đám mây khi Linh thử từng nút tìm phòng trên cây thông tin ở sảnh. Ở góc dưới của bản đồ, cô nhận ra một biểu tượng tách trà tí hon có ghi hai chữ cái đầu tên của Arthur là \"A.C.\" Tò mò, Linh chạm vào hình nhỏ ấy trong khi Owen cúi qua vai cô để xem.",
+            "vocabNotes": [
+              {
+                "termEn": "initials",
+                "meaningInContextVi": "các chữ cái đầu của họ tên",
+                "simpleEn": "the first letters of a person's first and last name",
+                "collocationEn": "labeled with initials",
+                "commonMistakeVi": "Khi nói chữ cái viết tắt của tên người, thường dùng số nhiều 'initials'."
+              },
+              {
+                "termEn": "lean over",
+                "meaningInContextVi": "nghiêng người qua để nhìn",
+                "simpleEn": "bend your body forward or sideways to look closely",
+                "collocationEn": "lean over someone's shoulder",
+                "commonMistakeVi": "Tránh dùng 'lean on' (tựa vào) khi ý muốn nói là rướn người qua để xem."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch6-p2",
+            "contextEn": "The teacup icon opens a secret digital guestbook signed by past student helpers.",
+            "contextVi": "Biểu tượng tách trà mở ra một cuốn sổ lưu bút điện tử bí mật của những sinh viên trực trước đây.",
+            "originalEn": "A quiet window opens, showing a digital guestbook started by Arthur in October 1998. Below his welcome line sit three short notes from earlier student helpers dated 2004, 2011, and 2018. Each programmer left a joke about rainy weekend shifts and thanked Arthur for keeping his code so clear.",
+            "simpleEn": "The hidden icon opens a guestbook where past student programmers in 2004, 2011, and 2018 thanked Arthur for his clear code.",
+            "meaningChunks": [
+              {
+                "chunkEn": "showing a digital guestbook",
+                "roleOrMeaningVi": "hiển thị trang lưu bút điện tử lưu lại lời nhắn của người bảo trì qua các năm"
+              },
+              {
+                "chunkEn": "sit three short notes",
+                "roleOrMeaningVi": "nằm ngay ngắn ba dòng nhắn ngắn gọn ở bên dưới"
+              },
+              {
+                "chunkEn": "keeping his code so clear",
+                "roleOrMeaningVi": "viết mã nguồn sáng sủa giúp người đến sau dễ đọc và sửa"
+              }
+            ],
+            "viMeaning": "Một cửa sổ nhỏ mở ra, hiển thị cuốn sổ lưu bút điện tử do Arthur lập từ tháng Mười năm 1998. Bên dưới lời chào của ông là ba ghi chú ngắn từ những sinh viên hỗ trợ đời trước vào các năm 2004, 2011 và 2018. Mỗi lập trình viên đều để lại một câu đùa về ca trực cuối tuần mưa gió và cảm ơn Arthur vì đã giữ mã nguồn thật dễ hiểu.",
+            "vocabNotes": [
+              {
+                "termEn": "guestbook",
+                "meaningInContextVi": "sổ lưu bút",
+                "simpleEn": "a book or page where visitors leave short messages",
+                "collocationEn": "sign a digital guestbook",
+                "commonMistakeVi": "Trong ngữ cảnh số hóa, ghép 'digital guestbook' để chỉ mục ghi lại bình luận lưu niệm."
+              },
+              {
+                "termEn": "helper",
+                "meaningInContextVi": "người phụ trách hỗ trợ",
+                "simpleEn": "someone who assists with work or repairs",
+                "collocationEn": "student helpers",
+                "commonMistakeVi": "Trong môi trường đại học, 'student helper' là sinh viên làm bán thời gian hỗ trợ kỹ thuật hoặc văn phòng."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch6-p3",
+            "contextEn": "Linh wonders if Arthur still lives nearby and can see the kiosk working again.",
+            "contextVi": "Linh tự hỏi liệu Arthur có còn sống gần đây để thấy cây thông tin hoạt động lại hay không.",
+            "originalEn": "\"He built a little time capsule inside a campus kiosk,\" Linh says softly, reading the 2018 entry twice. Owen nods and remembers seeing an old alumni newsletter in the facilities office desk. Together, they decide to look up Arthur's contact details and tell him his project is still helping students.",
+            "simpleEn": "Linh calls the guestbook a time capsule, and Owen offers to check an old alumni newsletter so they can contact Arthur.",
+            "meaningChunks": [
+              {
+                "chunkEn": "built a little time capsule",
+                "roleOrMeaningVi": "ví cuốn lưu bút như chiếc hộp lưu giữ ký ức qua nhiều thế hệ"
+              },
+              {
+                "chunkEn": "look up Arthur's contact details",
+                "roleOrMeaningVi": "tìm kiếm thông tin liên hệ của Arthur để báo tin"
+              },
+              {
+                "chunkEn": "still helping students",
+                "roleOrMeaningVi": "khẳng định giá trị lâu dài của công trình sinh viên từ năm 1998"
+              }
+            ],
+            "viMeaning": "\"Chú ấy đã tạo ra một chiếc hộp thời gian nho nhỏ ngay bên trong cây thông tin của trường,\" Linh khẽ nói, đọc lại dòng năm 2018 đến hai lần. Owen gật đầu rồi nhớ ra có thấy một tờ bản tin cựu sinh viên cũ trong ngăn bàn phòng kỹ thuật. Hai người quyết định tìm thông tin liên lạc của Arthur để báo cho ông biết dự án năm xưa vẫn đang giúp ích cho sinh viên.",
+            "vocabNotes": [
+              {
+                "termEn": "time capsule",
+                "meaningInContextVi": "hộp thời gian lưu giữ kỷ vật",
+                "simpleEn": "a container holding messages or objects for people in the future",
+                "collocationEn": "a little time capsule",
+                "commonMistakeVi": "Đây là cụm ẩn dụ quen thuộc chỉ thứ gì đó lưu lại dấu ấn của quá khứ cho tương lai."
+              },
+              {
+                "termEn": "alumni newsletter",
+                "meaningInContextVi": "bản tin cựu sinh viên",
+                "simpleEn": "a regular report with news about former students",
+                "collocationEn": "read the alumni newsletter",
+                "commonMistakeVi": "'Alumni' là dạng số nhiều chỉ các cựu sinh viên nói chung; số ít nam là 'alumnus', nữ là 'alumna'."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-08-ch6-q1",
+            "type": "inference",
+            "promptEn": "What did the hidden teacup icon reveal when Linh tapped it?",
+            "promptVi": "Biểu tượng tách trà ẩn đã hé lộ điều gì khi Linh chạm vào?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "A digital guestbook with messages from Arthur and earlier student helpers."
+              },
+              {
+                "id": "b",
+                "textEn": "A second hidden bug that broke the campus map."
+              },
+              {
+                "id": "c",
+                "textEn": "A list of jasmine tea shops near North Hall."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Tapping the \"A.C.\" teacup opened a 1998 guestbook where past student programmers thanked Arthur.",
+            "explanationVi": "Chạm vào biểu tượng tách trà có chữ \"A.C.\" mở ra sổ lưu bút từ năm 1998 với lời cảm ơn của các sinh viên trực trước đây."
+          }
+        ],
+        "retellingPromptEn": "Describe the secret feature Linh found in the corner of the map and what she and Owen decided to do next."
+      },
+      {
+        "id": "ser-08-ch7",
+        "chapterNumber": 7,
+        "title": "A Message Across Twenty-Eight Years",
+        "level": "developing",
+        "wordCount": 158,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Linh found a hidden digital guestbook inside the kiosk signed by past programmers, and Owen offered to look up Arthur's contact in an alumni newsletter.",
+        "previousRecapVi": "Linh phát hiện sổ lưu bút ẩn bên trong cây thông tin với chữ ký của các lập trình viên đời trước, và Owen đề nghị tra thông tin của Arthur trong bản tin cựu sinh viên.",
+        "paragraphs": [
+          {
+            "id": "ser-08-ch7-p1",
+            "contextEn": "Linh sends a polite email to Arthur after Owen finds his alumni listing.",
+            "contextVi": "Linh gửi một bức thư điện tử lịch sự cho Arthur sau khi Owen tìm được địa chỉ của ông.",
+            "originalEn": "After Owen finds a valid email address in the alumni directory, Linh writes a polite message to Arthur at noon. She attaches a photo of the glowing fiftieth-anniversary banner and explains how they fixed the clock bug and loose wire. By two-thirty, a reply arrives in her inbox with a joyful subject line.",
+            "simpleEn": "Owen finds Arthur's email address, Linh sends him a photo of the working kiosk, and Arthur replies quickly that afternoon.",
+            "meaningChunks": [
+              {
+                "chunkEn": "attaches a photo of the glowing fiftieth-anniversary banner",
+                "roleOrMeaningVi": "đính kèm bức ảnh chụp màn hình lời chúc 50 năm sáng rực để báo tin vui"
+              },
+              {
+                "chunkEn": "explains how they fixed the clock bug",
+                "roleOrMeaningVi": "kể lại ngắn gọn quá trình hai người xử lý lỗi đồng hồ và dây loa"
+              },
+              {
+                "chunkEn": "with a joyful subject line",
+                "roleOrMeaningVi": "tiêu đề thư thể hiện rõ sự phấn khởi khi nhận được tin"
+              }
+            ],
+            "viMeaning": "Sau khi Owen tìm thấy một địa chỉ thư điện tử còn dùng được trong danh bạ cựu sinh viên, Linh viết một lá thư lịch sự gửi Arthur vào buổi trưa. Cô đính kèm bức ảnh chụp bảng chúc mừng kỷ niệm năm mươi năm đang tỏa sáng và kể cách hai người sửa lỗi đồng hồ cùng sợi dây lỏng. Đến hai giờ rưỡi, một thư hồi âm gửi tới hộp thư của cô với dòng tiêu đề đầy phấn khởi.",
+            "vocabNotes": [
+              {
+                "termEn": "valid",
+                "meaningInContextVi": "còn hiệu lực, vẫn sử dụng được",
+                "simpleEn": "currently working and officially usable",
+                "collocationEn": "a valid email address",
+                "commonMistakeVi": "Không nhầm 'valid' (hợp lệ, còn dùng được) với 'valuable' (có giá trị đắt tiền)."
+              },
+              {
+                "termEn": "subject line",
+                "meaningInContextVi": "dòng tiêu đề thư điện tử",
+                "simpleEn": "the short title shown at the top of an email",
+                "collocationEn": "a clear subject line",
+                "commonMistakeVi": "Trong email, dùng 'subject line' chứ không gọi là 'headline' (dùng cho báo chí)."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch7-p2",
+            "contextEn": "Arthur writes back warmly, amazed that his student project still greets visitors.",
+            "contextVi": "Arthur viết thư hồi âm ấm áp, ngạc nhiên khi dự án thời sinh viên của mình vẫn đón tiếp khách tham quan.",
+            "originalEn": "Arthur writes that he never expected his graduate project to survive nearly three decades in North Hall. He thanks Linh and Owen for keeping the kiosk alive for Monday's open house and jokes that October bugs always need good tea. He even promises to visit campus next month to see the screen himself.",
+            "simpleEn": "Arthur thanks Linh and Owen for saving his old project, makes a joke about October bugs and tea, and plans to visit soon.",
+            "meaningChunks": [
+              {
+                "chunkEn": "survive nearly three decades",
+                "roleOrMeaningVi": "tồn tại bền bỉ suốt gần ba mươi năm qua"
+              },
+              {
+                "chunkEn": "for keeping the kiosk alive",
+                "roleOrMeaningVi": "cảm ơn hai người đã duy trì sức sống cho thiết bị cũ trước ngày hội trường"
+              },
+              {
+                "chunkEn": "to see the screen himself",
+                "roleOrMeaningVi": "đến tận nơi trực tiếp ngắm lại màn hình năm xưa"
+              }
+            ],
+            "viMeaning": "Arthur viết rằng ông chưa từng ngờ dự án cao học của mình lại tồn tại được gần ba thập kỷ ở tòa North Hall. Ông cảm ơn Linh và Owen đã giữ cho cây thông tin tiếp tục hoạt động cho ngày hội thứ Hai và đùa rằng lỗi phần mềm tháng Mười lúc nào cũng cần trà ngon. Ông thậm chí còn hẹn tháng sau sẽ ghé thăm trường để tận mắt ngắm lại màn hình.",
+            "vocabNotes": [
+              {
+                "termEn": "decade",
+                "meaningInContextVi": "thập kỷ (mười năm)",
+                "simpleEn": "a period of ten years",
+                "collocationEn": "nearly three decades",
+                "commonMistakeVi": "Chú ý trọng âm rơi vào âm tiết đầu: /ˈdek.eɪd/."
+              },
+              {
+                "termEn": "keep alive",
+                "meaningInContextVi": "duy trì tồn tại, giữ cho tiếp tục hoạt động",
+                "simpleEn": "help something continue working instead of ending",
+                "collocationEn": "keep a project alive",
+                "commonMistakeVi": "Động từ 'keep' ở đây đi với tính từ 'alive' đứng sau tân ngữ."
+              }
+            ]
+          },
+          {
+            "id": "ser-08-ch7-p3",
+            "contextEn": "Before heading home on Sunday afternoon, Linh adds her own note to the guestbook.",
+            "contextVi": "Trước khi về nhà vào chiều Chủ Nhật, Linh viết thêm lời nhắn của riêng mình vào sổ lưu bút.",
+            "originalEn": "At three o'clock, before locking North Hall with Owen, Linh opens the teacup guestbook one last time. Right under the 2018 entry, she types a cheerful 2026 note thanking Arthur for making a strange weekend feel unforgettable. When she steps outside, the polished kiosk glows steadily in the quiet lobby behind her.",
+            "simpleEn": "Before going home, Linh leaves her own 2026 thank-you note in the guestbook while the fixed kiosk glows in the lobby.",
+            "meaningChunks": [
+              {
+                "chunkEn": "Right under the 2018 entry",
+                "roleOrMeaningVi": "ngay phía dưới dòng lưu bút trước đó để nối tiếp truyền thống"
+              },
+              {
+                "chunkEn": "making a strange weekend feel unforgettable",
+                "roleOrMeaningVi": "biến một cuối tuần kỳ lạ thành kỷ niệm khó quên"
+              },
+              {
+                "chunkEn": "glows steadily in the quiet lobby",
+                "roleOrMeaningVi": "tỏa sáng ổn định trong sảnh vắng, khép lại câu chuyện trọn vẹn"
+              }
+            ],
+            "viMeaning": "Lúc ba giờ chiều, trước khi cùng Owen khóa cửa tòa North Hall, Linh mở sổ lưu bút tách trà thêm một lần cuối. Ngay bên dưới dòng ghi năm 2018, cô gõ một lời nhắn vui vẻ cho năm 2026, cảm ơn Arthur đã khiến một cuối tuần kỳ lạ trở nên khó quên. Khi cô bước ra ngoài, cây thông tin được lau bóng đang tỏa sáng ổn định trong khoảng sảnh yên tĩnh phía sau lưng.",
+            "vocabNotes": [
+              {
+                "termEn": "entry",
+                "meaningInContextVi": "mục ghi chép, dòng lưu bút",
+                "simpleEn": "a single item or message written in a list or book",
+                "collocationEn": "a guestbook entry",
+                "commonMistakeVi": "Trong sổ sách hoặc nhật ký, 'entry' không chỉ là 'lối vào' mà còn là 'mục nội dung được ghi'."
+              },
+              {
+                "termEn": "unforgettable",
+                "meaningInContextVi": "khó quên, đáng nhớ mãi",
+                "simpleEn": "impossible to forget because it was special",
+                "collocationEn": "feel unforgettable",
+                "commonMistakeVi": "Chú ý gấp đôi chữ 't' trước hậu tố '-able': un-for-get-t-able."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser-08-ch7-q1",
+            "type": "paraphrase_match",
+            "promptEn": "How did Arthur respond when Linh emailed him about the kiosk?",
+            "promptVi": "Arthur đã phản hồi thế nào khi Linh gửi thư điện tử cho ông về cây thông tin?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "He asked Linh to delete the guestbook before Monday."
+              },
+              {
+                "id": "b",
+                "textEn": "He thanked Linh and Owen warmly and promised to visit campus next month."
+              },
+              {
+                "id": "c",
+                "textEn": "He said he did not remember writing any code at Greenfield University."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Arthur was happy his old student project still worked, thanked Linh and Owen, and planned to visit the campus.",
+            "explanationVi": "Arthur rất vui khi dự án thời sinh viên vẫn hoạt động, gửi lời cảm ơn Linh và Owen rồi hẹn tháng sau sẽ ghé thăm trường."
+          }
+        ],
+        "retellingPromptEn": "Summarize how Linh and Owen reached Arthur and how Linh closed out her strange weekend at North Hall."
+      }
+    ]
+  }
+]

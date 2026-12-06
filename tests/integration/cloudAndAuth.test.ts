@@ -393,6 +393,31 @@ describe("Cloudflare D1 Adapter, Content Repository & Single-User Auth", () => {
 
     expect(
       (
+        await app.request("/api/playbook/index")
+      ).status,
+    ).toBe(401);
+
+    expect(
+      (
+        await app.request("/api/discovery/index")
+      ).status,
+    ).toBe(401);
+
+    expect(
+      (
+        await app.request("/api/discovery/annotations", {
+          method: "POST",
+          headers: { Cookie: cookie, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            itemKey: "story:st-001",
+            quoteText: "No CSRF",
+          }),
+        })
+      ).status,
+    ).toBe(403);
+
+    expect(
+      (
         await app.request("https://ielts.example.workers.dev/api/user/notes", {
           method: "POST",
           headers: {

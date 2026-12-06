@@ -54,6 +54,7 @@ export function buildManualGeminiUltraWritingPrompt(input: {
   promptEn: string;
   essayText: string;
   visualDataJson?: string;
+  templateContext?: string;
 }): string {
   const criterion1 = input.taskType === "writing_task_1" ? "Task Achievement" : "Task Response";
   return [
@@ -62,6 +63,9 @@ export function buildManualGeminiUltraWritingPrompt(input: {
     "- Giải thích bằng tiếng Việt rõ ràng, thẳng thắn, không dùng emoji, không khen sáo rỗng.",
     "- Giữ nguyên quan điểm của học viên, không đổi lập trường trong bản sửa.",
     "- Ghi rõ mọi điểm số là điểm ước lượng.",
+    input.templateContext
+      ? `- Kiểm tra thêm xem học viên có chọn nhầm khung hoặc dùng cụm khung cứng nhắc không khớp đề hay không (khung đã chọn: ${input.templateContext}).`
+      : "",
     input.visualDataJson
       ? `- Đối chiếu mọi con số với dữ liệu biểu đồ gốc sau đây, không tự suy diễn:\n${input.visualDataJson}`
       : "",

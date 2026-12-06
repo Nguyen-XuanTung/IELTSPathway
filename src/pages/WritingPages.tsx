@@ -82,14 +82,22 @@ export function WritingTask1Page() {
             {items.length} đề luyện tập có biểu đồ số liệu SVG chính xác, dàn ý, chiến thuật từng dạng và phân tích lỗi người Việt.
           </p>
         </div>
-        <Tabs
-          tabs={[
-            { id: "bank", label: "Ngân hàng đề Task 1" },
-            { id: "guide", label: "Giáo trình & lỗi người Việt" },
-          ]}
-          active={tab}
-          onChange={(t) => setTab(t as "guide" | "bank")}
-        />
+        <div className="flex flex-wrap items-center gap-2">
+          <Link
+            to="/playbook/writing"
+            className="min-h-[36px] inline-flex items-center px-3 py-1.5 rounded border border-[var(--accent-primary)] text-[var(--accent-primary)] text-xs font-semibold hover:bg-[var(--bg-subtle)]"
+          >
+            Bộ khung Task 1 cá nhân
+          </Link>
+          <Tabs
+            tabs={[
+              { id: "bank", label: "Ngân hàng đề Task 1" },
+              { id: "guide", label: "Giáo trình & lỗi người Việt" },
+            ]}
+            active={tab}
+            onChange={(t) => setTab(t as "guide" | "bank")}
+          />
+        </div>
       </div>
 
       {tab === "guide" ? (
@@ -201,14 +209,22 @@ export function WritingTask2Page() {
           </p>
         </div>
 
-        <Tabs
-          tabs={[
-            { id: "bank", label: "Ngân hàng đề Task 2" },
-            { id: "idea_bank", label: "Idea Bank & cách lập luận" },
-          ]}
-          active={tab}
-          onChange={(t) => setTab(t as "bank" | "idea_bank")}
-        />
+        <div className="flex flex-wrap items-center gap-2">
+          <Link
+            to="/playbook/writing"
+            className="min-h-[36px] inline-flex items-center px-3 py-1.5 rounded border border-[var(--accent-primary)] text-[var(--accent-primary)] text-xs font-semibold hover:bg-[var(--bg-subtle)]"
+          >
+            Bộ khung Task 2 & Idea Bank
+          </Link>
+          <Tabs
+            tabs={[
+              { id: "bank", label: "Ngân hàng đề Task 2" },
+              { id: "idea_bank", label: "Idea Bank & cách lập luận" },
+            ]}
+            active={tab}
+            onChange={(t) => setTab(t as "bank" | "idea_bank")}
+          />
+        </div>
       </div>
 
       {tab === "idea_bank" ? (

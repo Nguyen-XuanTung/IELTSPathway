@@ -1,0 +1,1411 @@
+[
+  {
+    "id": "ps-25",
+    "group": "experiences",
+    "groupLabelVi": "Trải nghiệm và kỷ niệm",
+    "titleVi": "Bữa ăn ấm cúng tự chuẩn bị cho bạn bè hoặc gia đình",
+    "titleEn": "Organising a simple home-cooked meal for friends or family",
+    "isNarrativeChronological": true,
+    "summaryVi": "Kỷ niệm tự lên thực đơn tiết kiệm, cùng nhau đi chợ chọn nguyên liệu, nấu một bữa ăn giản dị tại nhà và quây quần trò chuyện thoải mái bên bàn ăn.",
+    "memoryKeywords": [
+      { "en": "budget-friendly menu", "vi": "thực đơn vừa túi tiền" },
+      { "en": "fresh local ingredients", "vi": "nguyên liệu tươi mua gần nhà" },
+      { "en": "cook side by side", "vi": "cùng nhau đứng bếp" },
+      { "en": "warm, unhurried atmosphere", "vi": "không khí ấm cúng, không vội vã" },
+      { "en": "gather around the table", "vi": "quây quần quanh bàn ăn" },
+      { "en": "simple hospitality", "vi": "sự hiếu khách giản dị" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Mở bài: vào {occasion_or_weekend}, tổ chức một bữa cơm nhỏ tại nhà cho {guest_group}.",
+      "Lên kế hoạch: chọn thực đơn gọn nhẹ, vừa túi tiền trong {budget_or_prep_time} gồm món chính {main_dish} và món phụ {side_dish}.",
+      "Đi chợ và chuẩn bị: cùng nhau ghé {market_or_shop} chọn đồ tươi rồi phân công rửa rau, sơ chế.",
+      "Không khí bữa ăn: mọi người vừa ăn vừa nói chuyện thoải mái, không bị ồn ào như ngoài hàng.",
+      "Kết thúc: dọn dẹp nhanh gọn cùng nhau và nhận ra niềm vui đến từ sự chia sẻ giản dị."
+    ],
+    "editableSlots": [
+      {
+        "key": "occasion_or_weekend",
+        "labelVi": "Dịp hoặc thời điểm tổ chức",
+        "placeholderVi": "Ví dụ: một ngày cuối tuần tháng trước / dịp sinh nhật nhỏ",
+        "illustrativeDefaultEn": "a quiet Sunday evening last month",
+        "illustrativeDefaultVi": "một tối Chủ nhật yên bình tháng trước",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "guest_group",
+        "labelVi": "Nhóm bạn bè hoặc người thân tham gia",
+        "placeholderVi": "Ví dụ: bốn người bạn thân / đại gia đình nhỏ",
+        "illustrativeDefaultEn": "four close friends from university",
+        "illustrativeDefaultVi": "bốn người bạn thân thời đại học",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "main_dish",
+        "labelVi": "Món chính tự nấu",
+        "placeholderVi": "Ví dụ: thịt kho trứng / lẩu gà nấm / cá sốt cà",
+        "illustrativeDefaultEn": "pan-seared chicken with garlic and steamed rice",
+        "illustrativeDefaultVi": "gà áp chảo tỏi ăn kèm cơm nóng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "side_dish",
+        "labelVi": "Món canh hoặc món ăn kèm",
+        "placeholderVi": "Ví dụ: canh rau cải / dưa góp thanh mát",
+        "illustrativeDefaultEn": "a light vegetable soup and fresh sliced fruit",
+        "illustrativeDefaultVi": "một tô canh rau thanh mát và đĩa trái cây tươi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "market_or_shop",
+        "labelVi": "Nơi mua nguyên liệu",
+        "placeholderVi": "Ví dụ: khu chợ sáng gần nhà / cửa hàng thực phẩm",
+        "illustrativeDefaultEn": "a neighborhood morning market",
+        "illustrativeDefaultVi": "khu chợ buổi sáng gần khu nhà tôi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "budget_or_prep_time",
+        "labelVi": "Ngân sách hoặc thời gian chuẩn bị",
+        "placeholderVi": "Ví dụ: chưa tới một tiếng và rất tiết kiệm",
+        "illustrativeDefaultEn": "an affordable budget and about an hour of prep",
+        "illustrativeDefaultVi": "mức chi phí vừa túi tiền và khoảng một tiếng chuẩn bị",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A warm memory I really enjoyed was organising a simple home-cooked meal on {occasion_or_weekend} for {guest_group}. Instead of eating at a noisy restaurant, we planned a small menu that fit {budget_or_prep_time}. Together, we walked to {market_or_shop} to buy fresh produce for {main_dish} and {side_dish}. Back in the kitchen, everyone helped with one easy job, like washing greens or setting the table. After cooking, we sat around the table for two hours and talked comfortably. That simple meal felt much warmer than going out.",
+    "accessibleSentences": [
+      {
+        "en": "A warm memory I really enjoyed was organising a simple home-cooked meal on {occasion_or_weekend} for {guest_group}.",
+        "vi": "Một kỷ niệm ấm áp mà tôi rất thích là tự chuẩn bị bữa cơm đơn giản tại nhà vào {occasion_or_weekend} cho {guest_group}.",
+        "notesVi": "Mở bài tự nhiên, nêu rõ dịp và khách mời."
+      },
+      {
+        "en": "Instead of eating at a noisy restaurant, we planned a small menu that fit {budget_or_prep_time}.",
+        "vi": "Thay vì ăn ở một nhà hàng ồn ào, chúng tôi lên một thực đơn nhỏ phù hợp với {budget_or_prep_time}.",
+        "notesVi": "Tạo sự so sánh hợp lý với việc ăn ngoài."
+      },
+      {
+        "en": "Together, we walked to {market_or_shop} to buy fresh produce for {main_dish} and {side_dish}.",
+        "vi": "Cùng nhau, chúng tôi đi bộ ra {market_or_shop} mua nguyên liệu tươi để làm {main_dish} và {side_dish}.",
+        "notesVi": "Chi tiết đi chợ chung tạo không khí gắn kết."
+      },
+      {
+        "en": "Back in the kitchen, everyone helped with one easy job, like washing greens or setting the table.",
+        "vi": "Về tới bếp, mỗi người phụ một việc nhẹ nhàng như nhặt rau hoặc dọn bàn.",
+        "notesVi": "Cho thấy tinh thần hợp tác tự nhiên."
+      },
+      {
+        "en": "After cooking, we sat around the table for two hours and talked comfortably.",
+        "vi": "Nấu xong, chúng tôi ngồi quanh bàn ăn suốt hai tiếng và trò chuyện rất thoải mái.",
+        "notesVi": "Nhấn mạnh kết quả gắn kết."
+      },
+      {
+        "en": "That simple meal felt much warmer than going out.",
+        "vi": "Bữa ăn giản dị đó mang lại cảm giác ấm cúng hơn hẳn việc ra ngoài ăn.",
+        "notesVi": "Câu chốt gọn gàng, đúng trọng tâm."
+      }
+    ],
+    "fullSpeakingVersionEn": "One of the nicest gatherings I helped organise happened on {occasion_or_weekend}, when I invited {guest_group} over for a simple dinner at home. Usually, meeting up meant spending too much money in crowded restaurants where you can barely hear each other speak. So this time, I suggested keeping things relaxed with {budget_or_prep_time}. We picked a practical menu with {main_dish} and {side_dish}, making sure every ingredient was easy to find. Earlier that afternoon, two of us went to {market_or_shop} to pick out fresh vegetables and meat, laughing over how carefully we were comparing prices. Once we got back, the kitchen turned into the best part of the evening: one person chopped garlic, someone else watched the stove, and nobody worried about looking fancy. When the food finally hit the table, it was not restaurant-level plating, yet everything tasted fresh and comforting. Best of all, nobody checked their watch or felt rushed to leave the table. We lingered over fruit and tea, catching up on daily life, and splitting the clean-up afterwards took barely fifteen minutes.",
+    "fullSentences": [
+      {
+        "en": "One of the nicest gatherings I helped organise happened on {occasion_or_weekend}, when I invited {guest_group} over for a simple dinner at home.",
+        "vi": "Một trong những buổi tụ họp dễ chịu nhất mà tôi từng tổ chức diễn ra vào {occasion_or_weekend}, khi tôi mời {guest_group} tới nhà ăn bữa tối giản dị.",
+        "notesVi": "Mở bài phù hợp cho cả đề về bữa ăn, kỷ niệm hoặc bạn bè."
+      },
+      {
+        "en": "Usually, meeting up meant spending too much money in crowded restaurants where you can barely hear each other speak.",
+        "vi": "Thông thường, gặp mặt đồng nghĩa với việc tốn khá nhiều tiền ở các quán đông đúc đến mức khó nghe rõ nhau nói.",
+        "notesVi": "Nêu lý do muốn đổi sang tự nấu ở nhà."
+      },
+      {
+        "en": "So this time, I suggested keeping things relaxed with {budget_or_prep_time}.",
+        "vi": "Nên lần này, tôi đề xuất giữ mọi thứ nhẹ nhàng với {budget_or_prep_time}.",
+        "notesVi": "Thể hiện sự chủ động lên kế hoạch."
+      },
+      {
+        "en": "We picked a practical menu with {main_dish} and {side_dish}, making sure every ingredient was easy to find.",
+        "vi": "Chúng tôi chọn một thực đơn thực tế gồm {main_dish} và {side_dish}, đảm bảo nguyên liệu nào cũng dễ tìm mua.",
+        "notesVi": "Tính thực tế giúp câu chuyện đáng tin."
+      },
+      {
+        "en": "Earlier that afternoon, two of us went to {market_or_shop} to pick out fresh vegetables and meat, laughing over how carefully we were comparing prices.",
+        "vi": "Chiều hôm đó, hai người chúng tôi ghé {market_or_shop} chọn rau và thịt tươi, vừa đi vừa bật cười vì cả hai so giá kỹ từng chút một.",
+        "notesVi": "Chi tiết nhỏ làm câu chuyện sống động."
+      },
+      {
+        "en": "Once we got back, the kitchen turned into the best part of the evening: one person chopped garlic, someone else watched the stove, and nobody worried about looking fancy.",
+        "vi": "Khi về tới nhà, căn bếp trở thành phần vui nhất buổi tối: một người băm tỏi, người khác trông bếp, chẳng ai bận tâm chuyện phải cầu kỳ.",
+        "notesVi": "Miêu tả cảnh sinh hoạt ấm áp."
+      },
+      {
+        "en": "When the food finally hit the table, it was not restaurant-level plating, yet everything tasted fresh and comforting.",
+        "vi": "Khi đồ ăn được dọn lên bàn, cách bày biện không đẹp như ngoài hàng, nhưng món nào cũng tươi và rất vừa miệng.",
+        "notesVi": "'Comforting' dùng cho món ăn nhà làm rất tự nhiên."
+      },
+      {
+        "en": "Best of all, nobody checked their watch or felt rushed to leave the table.",
+        "vi": "Tuyệt nhất là chẳng ai nhìn đồng hồ hay thấy bị giục phải đứng dậy sớm.",
+        "notesVi": "Tạo cảm giác thư thái đặc trưng của bữa cơm nhà."
+      },
+      {
+        "en": "We lingered over fruit and tea, catching up on daily life, and splitting the clean-up afterwards took barely fifteen minutes.",
+        "vi": "Chúng tôi ngồi nán lại bên đĩa trái cây và ấm trà để kể chuyện hằng ngày, còn việc chia nhau dọn dẹp sau đó chỉ mất chừng mười lăm phút.",
+        "notesVi": "'Lingered over' là động từ hay cho cảnh ngồi trò chuyện sau bữa ăn."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "barely hear each other speak", "vi": "hầu như không nghe rõ nhau nói" },
+      { "en": "restaurant-level plating", "vi": "cách bày trí đẹp như nhà hàng" },
+      { "en": "fresh and comforting", "vi": "tươi ngon và ấm bụng" },
+      { "en": "nobody checked their watch", "vi": "không ai phải nhìn đồng hồ vội vã" },
+      { "en": "lingered over fruit and tea", "vi": "nán lại trò chuyện bên trái cây và trà" },
+      { "en": "splitting the clean-up", "vi": "chia nhau dọn dẹp" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do many people still enjoy eating home-cooked meals with friends?",
+        "questionVi": "Vì sao nhiều người vẫn thích ăn cơm tự nấu tại nhà cùng bạn bè?",
+        "sampleAnswerEn": "Home meals cost far less and offer a quiet space where friends can talk for hours without background noise or staff waiting for the table.",
+        "sampleAnswerVi": "Bữa ăn ở nhà tiết kiệm hơn nhiều và mang lại không gian yên tĩnh để bạn bè trò chuyện hàng giờ mà không bị tiếng ồn hay áp lực nhường bàn."
+      },
+      {
+        "questionEn": "Is cooking together a good way to bond?",
+        "questionVi": "Cùng nhau nấu ăn có phải là cách tốt để gắn kết mọi người không?",
+        "sampleAnswerEn": "Yes, sharing small tasks in the kitchen breaks the ice naturally and turns preparation into part of the fun.",
+        "sampleAnswerVi": "Có, việc chia nhau những phần việc nhỏ trong bếp giúp mọi người tự nhiên mở lòng và biến khâu chuẩn bị thành một phần niềm vui."
+      },
+      {
+        "questionEn": "How has busy city life changed the way families share meals?",
+        "questionVi": "Nhịp sống bận rộn ở thành phố đã thay đổi thói quen ăn cùng nhau của gia đình thế nào?",
+        "sampleAnswerEn": "Different work and study schedules make weekday dinners harder to match, so many families save proper shared meals for weekends.",
+        "sampleAnswerVi": "Lịch học và lịch làm lệch nhau khiến bữa tối ngày thường khó trùng giờ, nên nhiều gia đình dành những bữa cơm đầy đủ cho cuối tuần."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bạn đã mời {guest_group} vào dịp nào và thực đơn gồm những món gì?",
+      "Chuyến đi mua đồ ở {market_or_shop} có chi tiết nào vui?",
+      "Không khí trong bếp khi mọi người cùng phụ làm ra sao?",
+      "Điều gì khiến bữa ăn tại nhà thoải mái hơn ngoài hàng?"
+    ]
+  },
+  {
+    "id": "ps-26",
+    "group": "hobbies_tech",
+    "groupLabelVi": "Sở thích và công nghệ",
+    "titleVi": "Xây dựng các dự án phần mềm và công cụ tự học nhỏ",
+    "titleEn": "Building small personal coding and study tools",
+    "isNarrativeChronological": false,
+    "summaryVi": "Sở thích thiết kế và lập trình các công cụ nhỏ gọn phục vụ nhu cầu học tập, ghi chú hoặc lập kế hoạch thực tế hằng ngày của bản thân.",
+    "memoryKeywords": [
+      { "en": "practical mini-projects", "vi": "các dự án nhỏ có tính ứng dụng" },
+      { "en": "solve everyday bottlenecks", "vi": "giải quyết điểm nghẽn hằng ngày" },
+      { "en": "keep the scope simple", "vi": "giữ phạm vi dự án đơn giản" },
+      { "en": "test it on my own workflow", "vi": "thử nghiệm trên chính thói quen của mình" },
+      { "en": "learn by building", "vi": "học thông qua việc tự làm" },
+      { "en": "tweak and improve", "vi": "tinh chỉnh và cải thiện dần" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Giới thiệu sở thích: dành {weekly_time_spent} tự viết các công cụ nhỏ như {tool_type} bằng {tech_stack}.",
+      "Động lực thực tế: không làm ứng dụng lớn lao mà chỉ giải quyết vấn đề thật như {everyday_problem}.",
+      "Cách thiết kế: bắt đầu từ phiên bản tối giản với tính năng chính là {example_feature}, chạy được rồi mới chỉnh dần.",
+      "Giá trị mang lại: vừa luyện tư duy kỹ thuật rõ ràng, vừa tạo ra món đồ mình thực sự dùng mỗi ngày.",
+      "Cảm nhận: thấy vui khi một dòng lệnh ngắn giúp tiết kiệm thời gian và bớt lộn xộn."
+    ],
+    "editableSlots": [
+      {
+        "key": "tool_type",
+        "labelVi": "Loại công cụ nhỏ bạn hay làm",
+        "placeholderVi": "Ví dụ: bảng ôn từ vựng / bộ đếm giờ học / trình sắp xếp ghi chú",
+        "illustrativeDefaultEn": "a lightweight vocabulary review helper",
+        "illustrativeDefaultVi": "một công cụ ôn tập từ vựng gọn nhẹ",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "tech_stack",
+        "labelVi": "Ngôn ngữ hoặc nền tảng sử dụng",
+        "placeholderVi": "Ví dụ: Python / TypeScript / HTML và JavaScript",
+        "illustrativeDefaultEn": "plain TypeScript and simple local web pages",
+        "illustrativeDefaultVi": "TypeScript cơ bản và các trang web chạy nội bộ đơn giản",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "everyday_problem",
+        "labelVi": "Vấn đề thực tế cần giải quyết",
+        "placeholderVi": "Ví dụ: quên lịch ôn tập hoặc khó tìm lại ghi chú cũ",
+        "illustrativeDefaultEn": "losing track of which study notes needed reviewing each week",
+        "illustrativeDefaultVi": "bị quên mất những ghi chú học tập nào cần ôn lại mỗi tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "weekly_time_spent",
+        "labelVi": "Thời gian dành mỗi tuần",
+        "placeholderVi": "Ví dụ: vài tiếng vào cuối tuần",
+        "illustrativeDefaultEn": "a few quiet hours on weekends",
+        "illustrativeDefaultVi": "vài giờ yên tĩnh vào cuối tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "example_feature",
+        "labelVi": "Một tính năng cụ thể của công cụ",
+        "placeholderVi": "Ví dụ: lọc nhanh các mục hay sai hoặc tạo danh sách việc cần làm",
+        "illustrativeDefaultEn": "sorting tricky items to the top and hiding mastered ones",
+        "illustrativeDefaultVi": "đưa các mục hay nhầm lên đầu và ẩn những mục đã thuộc",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "One hobby I really enjoy in my free time is building small personal software tools, such as {tool_type}. I spend {weekly_time_spent} writing simple code with {tech_stack}. Instead of copying huge apps, I focus on solving real problems in my own routine, like {everyday_problem}. For example, I built a clean page with {example_feature} so I could review faster without distractions. Using something I created myself every day keeps me motivated and teaches me practical problem-solving skills.",
+    "accessibleSentences": [
+      {
+        "en": "One hobby I really enjoy in my free time is building small personal software tools, such as {tool_type}.",
+        "vi": "Một sở thích tôi rất thích trong thời gian rảnh là tự làm các công cụ phần mềm nhỏ cho cá nhân, chẳng hạn như {tool_type}.",
+        "notesVi": "Mở bài trực tiếp cho chủ đề sở thích hoặc công nghệ."
+      },
+      {
+        "en": "I spend {weekly_time_spent} writing simple code with {tech_stack}.",
+        "vi": "Tôi dành {weekly_time_spent} để viết mã đơn giản bằng {tech_stack}.",
+        "notesVi": "Nêu rõ tần suất và công cụ."
+      },
+      {
+        "en": "Instead of copying huge apps, I focus on solving real problems in my own routine, like {everyday_problem}.",
+        "vi": "Thay vì bắt chước các ứng dụng khổng lồ, tôi tập trung giải quyết vấn đề thật trong sinh hoạt của mình, như {everyday_problem}.",
+        "notesVi": "Tạo sự khác biệt tự nhiên và thực tế."
+      },
+      {
+        "en": "For example, I built a clean page with {example_feature} so I could review faster without distractions.",
+        "vi": "Ví dụ, tôi làm một trang gọn gàng có tính năng {example_feature} để ôn tập nhanh hơn mà không bị phân tâm.",
+        "notesVi": "Ví dụ cụ thể giúp ý tưởng rõ ràng."
+      },
+      {
+        "en": "Using something I created myself every day keeps me motivated and teaches me practical problem-solving skills.",
+        "vi": "Việc dùng chính sản phẩm mình tự tạo hằng ngày giúp tôi có động lực và rèn kỹ năng giải quyết vấn đề thực tế.",
+        "notesVi": "Kết bài gắn kết giữa sở thích và lợi ích."
+      }
+    ],
+    "fullSpeakingVersionEn": "In my spare time, one hobby that keeps both my curiosity and my study habits sharp is building tiny personal coding tools. Whenever I have {weekly_time_spent}, I open my editor and work on practical mini-projects like {tool_type} using {tech_stack}. Most commercial apps are packed with buttons, badges, and pop-ups that I never actually need, whereas a small custom tool does one job cleanly. My ideas almost always start from a small frustration in daily life, such as {everyday_problem}. Rather than planning a complicated system for months, I sketch the layout on paper in ten minutes and aim for a working version the same evening. For instance, one tiny tool I use constantly focuses on {example_feature}, which saves me from digging through messy folders. Whenever something feels awkward while I use it, I tweak the code the following weekend. That feedback loop makes programming feel less like dry theory and more like crafting a useful everyday notebook.",
+    "fullSentences": [
+      {
+        "en": "In my spare time, one hobby that keeps both my curiosity and my study habits sharp is building tiny personal coding tools.",
+        "vi": "Trong thời gian rảnh, một sở thích giúp cả sự tò mò lẫn thói quen học của tôi luôn sắc bén là tự tạo các công cụ lập trình nhỏ cho cá nhân.",
+        "notesVi": "Mở bài tự nhiên, kết nối giữa kỹ thuật và việc học."
+      },
+      {
+        "en": "Whenever I have {weekly_time_spent}, I open my editor and work on practical mini-projects like {tool_type} using {tech_stack}.",
+        "vi": "Mỗi khi có {weekly_time_spent}, tôi mở trình soạn thảo mã và làm các dự án nhỏ thực tế như {tool_type} bằng {tech_stack}.",
+        "notesVi": "Cho thấy thói quen đều đặn."
+      },
+      {
+        "en": "Most commercial apps are packed with buttons, badges, and pop-ups that I never actually need, whereas a small custom tool does one job cleanly.",
+        "vi": "Phần lớn ứng dụng thương mại nhồi đầy nút bấm, huy hiệu và thông báo mà tôi chẳng bao giờ cần, trong khi một công cụ tự làm nhỏ gọn làm tốt đúng một việc.",
+        "notesVi": "Lập luận sắc sảo vì sao thích tự làm công cụ nhỏ."
+      },
+      {
+        "en": "My ideas almost always start from a small frustration in daily life, such as {everyday_problem}.",
+        "vi": "Ý tưởng của tôi gần như luôn bắt đầu từ một sự bất tiện nhỏ trong đời sống hằng ngày, chẳng hạn như {everyday_problem}.",
+        "notesVi": "Điểm khởi đầu gần gũi, dễ phát triển ý."
+      },
+      {
+        "en": "Rather than planning a complicated system for months, I sketch the layout on paper in ten minutes and aim for a working version the same evening.",
+        "vi": "Thay vì lên kế hoạch cho một hệ thống phức tạp suốt nhiều tháng, tôi phác thảo bố cục ra giấy trong mười phút và nhắm tới bản chạy được ngay tối hôm đó.",
+        "notesVi": "Quy trình làm nhanh, thực dụng."
+      },
+      {
+        "en": "For instance, one tiny tool I use constantly focuses on {example_feature}, which saves me from digging through messy folders.",
+        "vi": "Ví dụ, một công cụ nhỏ tôi dùng thường xuyên tập trung vào {example_feature}, giúp tôi đỡ phải lục tìm trong các thư mục lộn xộn.",
+        "notesVi": "'Digging through messy folders' là hình ảnh đời thường hay."
+      },
+      {
+        "en": "Whenever something feels awkward while I use it, I tweak the code the following weekend.",
+        "vi": "Bất cứ khi nào thấy điểm nào hơi cấn lúc dùng, tôi chỉnh lại mã vào cuối tuần kế tiếp.",
+        "notesVi": "Thể hiện sự cải tiến liên tục."
+      },
+      {
+        "en": "That feedback loop makes programming feel less like dry theory and more like crafting a useful everyday notebook.",
+        "vi": "Vòng phản hồi đó khiến việc lập trình bớt giống lý thuyết khô khan và giống như tự đóng một cuốn sổ tay hữu ích dùng hằng ngày hơn.",
+        "notesVi": "Hình ảnh so sánh nhẹ nhàng ở câu kết."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "keeps my study habits sharp", "vi": "giữ cho thói quen học luôn sắc bén" },
+      { "en": "packed with buttons and pop-ups", "vi": "đầy rẫy nút bấm và cửa sổ bật lên" },
+      { "en": "does one job cleanly", "vi": "làm gọn gàng đúng một nhiệm vụ" },
+      { "en": "start from a small frustration", "vi": "bắt đầu từ một sự bất tiện nhỏ" },
+      { "en": "digging through messy folders", "vi": "lục tìm trong các thư mục lộn xộn" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do simple custom tools sometimes work better than popular apps?",
+        "questionVi": "Tại sao các công cụ nhỏ tự làm đôi khi hiệu quả hơn ứng dụng phổ biến?",
+        "sampleAnswerEn": "They remove extra features you never touch and fit your exact daily routine without asking for subscriptions or constant attention.",
+        "sampleAnswerVi": "Chúng loại bỏ các tính năng thừa bạn chẳng bao giờ đụng tới và khớp đúng thói quen hằng ngày của bạn mà không đòi thu phí hay làm phiền."
+      },
+      {
+        "questionEn": "Is learning basic coding useful even for non-engineers?",
+        "questionVi": "Học lập trình cơ bản có ích với cả những người không làm kỹ sư không?",
+        "sampleAnswerEn": "Yes, even simple scripts or spreadsheet formulas help people automate repetitive tasks and think more logically.",
+        "sampleAnswerVi": "Có, ngay cả các đoạn mã ngắn hay công thức bảng tính đơn giản cũng giúp mọi người tự động hóa việc lặp lại và tư duy logic hơn."
+      },
+      {
+        "questionEn": "How do you decide when a side project is finished?",
+        "questionVi": "Bạn quyết định lúc nào một dự án cá nhân coi như hoàn thành bằng cách nào?",
+        "sampleAnswerEn": "As soon as it solves my real need reliably without annoying bugs, I stop adding extras and just use it.",
+        "sampleAnswerVi": "Ngay khi nó giải quyết ổn định nhu cầu thật của tôi mà không còn lỗi khó chịu, tôi dừng thêm tính năng phụ và bắt đầu dùng luôn."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bạn thường tự làm loại công cụ gì và bằng {tech_stack} nào?",
+      "Tại sao bạn thích tự làm công cụ nhỏ hơn các ứng dụng thương mại?",
+      "Tính năng {example_feature} giải quyết vấn đề gì trong việc học của bạn?",
+      "Quy trình từ lúc phác thảo ra giấy đến lúc tinh chỉnh diễn ra thế nào?"
+    ]
+  },
+  {
+    "id": "ps-27",
+    "group": "hobbies_tech",
+    "groupLabelVi": "Sở thích và công nghệ",
+    "titleVi": "Thói quen đi bộ hoặc chạy nhẹ buổi tối để thư giãn",
+    "titleEn": "Evening walks or light jogging to clear the mind",
+    "isNarrativeChronological": false,
+    "summaryVi": "Thói quen rời khỏi màn hình khoảng 30 phút vào buổi tối để đi bộ nhanh hoặc chạy nhẹ quanh khu vực sống, giúp hồi phục năng lượng và lấy lại sự tập trung.",
+    "memoryKeywords": [
+      { "en": "step away from screens", "vi": "rời xa màn hình một lúc" },
+      { "en": "clear my head", "vi": "giúp đầu óc thông thoáng" },
+      { "en": "light, steady pace", "vi": "nhịp độ nhẹ nhàng, đều đặn" },
+      { "en": "shake off mental fatigue", "vi": "xua tan mệt mỏi trí óc" },
+      { "en": "restore physical energy", "vi": "khôi phục năng lượng thể chất" },
+      { "en": "low-barrier habit", "vi": "thói quen dễ duy trì, ít rào cản" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Thói quen: vào khoảng {usual_time} hằng ngày, rời bàn làm việc đi bộ hoặc chạy nhẹ ở {park_or_route} trong {duration_minutes}.",
+      "Lý do duy trì: sau cả ngày nhìn màn hình, đầu óc thường nặng nề và dễ mất kiên nhẫn.",
+      "Trải nghiệm trên đường: không cần chạy quá nhanh, chỉ để ý {evening_detail} và hít thở không khí thoáng.",
+      "Tác dụng tức thì: hết cảm giác uể oải ở lưng và mắt, các vấn đề khó bỗng trở nên nhẹ nhàng hơn.",
+      "Hiệu quả sau đó: khi quay về làm {post_walk_task}, đầu óc tỉnh táo và tập trung rõ rệt."
+    ],
+    "editableSlots": [
+      {
+        "key": "park_or_route",
+        "labelVi": "Công viên hoặc tuyến đường quen",
+        "placeholderVi": "Ví dụ: công viên gần nhà / con đường ven kênh",
+        "illustrativeDefaultEn": "a tree-lined loop in a nearby park",
+        "illustrativeDefaultVi": "một vòng đường rợp cây trong công viên gần nhà",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "usual_time",
+        "labelVi": "Khung giờ đi bộ hoặc chạy",
+        "placeholderVi": "Ví dụ: khoảng 6 giờ tối / sau giờ làm việc",
+        "illustrativeDefaultEn": "around six in the evening",
+        "illustrativeDefaultVi": "khoảng sáu giờ tối",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "duration_minutes",
+        "labelVi": "Thời lượng mỗi buổi",
+        "placeholderVi": "Ví dụ: khoảng 30 phút",
+        "illustrativeDefaultEn": "thirty minutes",
+        "illustrativeDefaultVi": "ba mươi phút",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "evening_detail",
+        "labelVi": "Chi tiết dễ chịu buổi tối",
+        "placeholderVi": "Ví dụ: gió mát, người dân dắt chó đi dạo, đèn đường lên ánh",
+        "illustrativeDefaultEn": "cooler air, street lamps turning on, and neighbors chatting outside",
+        "illustrativeDefaultVi": "làn gió mát, đèn đường bật sáng và hàng xóm trò chuyện ngoài sân",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "post_walk_task",
+        "labelVi": "Việc bạn làm sau khi đi bộ về",
+        "placeholderVi": "Ví dụ: tắm nước ấm và đọc sách / hoàn thành bài ôn buổi tối",
+        "illustrativeDefaultEn": "reviewing study notes or reading calmly before bed",
+        "illustrativeDefaultVi": "ôn lại ghi chú học tập hoặc đọc sách nhẹ nhàng trước khi ngủ",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A simple daily habit that helps me relax is going for an evening walk or light jog around {usual_time}. I usually head out to {park_or_route} for about {duration_minutes}. After staring at a computer screen all day, my eyes and shoulders often feel stiff, so moving outside makes a big difference. Along the way, I enjoy noticing {evening_detail} instead of checking notifications on my phone. Even half an hour of steady movement gives me fresh energy. When I get home, I feel much calmer and ready for {post_walk_task}.",
+    "accessibleSentences": [
+      {
+        "en": "A simple daily habit that helps me relax is going for an evening walk or light jog around {usual_time}.",
+        "vi": "Một thói quen hằng ngày đơn giản giúp tôi thư giãn là đi bộ hoặc chạy nhẹ buổi tối vào khoảng {usual_time}.",
+        "notesVi": "Mở bài tự nhiên cho chủ đề thể dục hoặc thư giãn."
+      },
+      {
+        "en": "I usually head out to {park_or_route} for about {duration_minutes}.",
+        "vi": "Tôi thường ra {park_or_route} khoảng {duration_minutes}.",
+        "notesVi": "Cung cấp địa điểm và thời lượng rõ ràng."
+      },
+      {
+        "en": "After staring at a computer screen all day, my eyes and shoulders often feel stiff, so moving outside makes a big difference.",
+        "vi": "Sau cả ngày nhìn màn hình máy tính, mắt và vai tôi hay bị mỏi cứng, nên việc ra ngoài vận động tạo khác biệt rất lớn.",
+        "notesVi": "Nêu lý do sức khỏe thực tế."
+      },
+      {
+        "en": "Along the way, I enjoy noticing {evening_detail} instead of checking notifications on my phone.",
+        "vi": "Trên đường đi, tôi thích quan sát {evening_detail} thay vì cứ mở điện thoại xem thông báo.",
+        "notesVi": "Tạo không gian nghỉ ngơi thật sự cho mắt và tâm trí."
+      },
+      {
+        "en": "Even half an hour of steady movement gives me fresh energy.",
+        "vi": "Chỉ nửa tiếng vận động đều đặn cũng mang lại cho tôi nguồn năng lượng mới.",
+        "notesVi": "Nhấn mạnh hiệu quả dù thời gian ngắn."
+      },
+      {
+        "en": "When I get home, I feel much calmer and ready for {post_walk_task}.",
+        "vi": "Khi về tới nhà, tôi thấy bình tĩnh hơn nhiều và sẵn sàng cho {post_walk_task}.",
+        "notesVi": "Kết nối thói quen đi bộ với phần còn lại của buổi tối."
+      }
+    ],
+    "fullSpeakingVersionEn": "One everyday routine I rarely skip is taking an evening walk or doing a light jog around {usual_time}. Because I spend hours sitting in front of a laptop during the day, I need a clear physical boundary between work and evening rest. Around dusk, I put on my trainers, leave my earbuds in my pocket most days, and follow {park_or_route} for roughly {duration_minutes}. I do not treat it like intense athletic training or worry about tracking speed records. Instead, I keep an easy pace that lets me breathe steadily and shake off the mental clutter from the afternoon. Watching {evening_detail} always pulls my attention back into the real world. Sometimes, a tough problem I was stuck on at my desk suddenly feels simpler after twenty minutes of walking. By the time I return home, my legs feel pleasantly tired, my focus feels reset, and I have plenty of calm energy left for {post_walk_task}.",
+    "fullSentences": [
+      {
+        "en": "One everyday routine I rarely skip is taking an evening walk or doing a light jog around {usual_time}.",
+        "vi": "Một thói quen hằng ngày mà tôi hiếm khi bỏ là đi bộ hoặc chạy nhẹ buổi tối vào khoảng {usual_time}.",
+        "notesVi": "Mở bài ngắn gọn, tạo ấn tượng kỷ luật nhẹ nhàng."
+      },
+      {
+        "en": "Because I spend hours sitting in front of a laptop during the day, I need a clear physical boundary between work and evening rest.",
+        "vi": "Vì ban ngày tôi ngồi nhiều giờ trước laptop, tôi cần một ranh giới vận động rõ ràng giữa lúc làm việc và lúc nghỉ ngơi buổi tối.",
+        "notesVi": "'Clear physical boundary' là cách diễn đạt hay và chính xác."
+      },
+      {
+        "en": "Around dusk, I put on my trainers, leave my earbuds in my pocket most days, and follow {park_or_route} for roughly {duration_minutes}.",
+        "vi": "Lúc chạng vạng, tôi xỏ giày thể thao, phần lớn các ngày sẽ cất tai nghe trong túi rồi đi theo {park_or_route} khoảng {duration_minutes}.",
+        "notesVi": "Chi tiết không đeo tai nghe làm nổi bật mục đích thư giãn."
+      },
+      {
+        "en": "I do not treat it like intense athletic training or worry about tracking speed records.",
+        "vi": "Tôi không coi đó là buổi tập nặng kiểu vận động viên hay bận tâm chuyện phá kỷ lục tốc độ.",
+        "notesVi": "Làm rõ tính chất thư giãn của hoạt động."
+      },
+      {
+        "en": "Instead, I keep an easy pace that lets me breathe steadily and shake off the mental clutter from the afternoon.",
+        "vi": "Thay vào đó, tôi giữ nhịp độ vừa sức để thở đều và rũ bỏ sự ngổn ngang trong đầu từ buổi chiều.",
+        "notesVi": "'Mental clutter' diễn tả trạng thái đầu óc quá tải rất hay."
+      },
+      {
+        "en": "Watching {evening_detail} always pulls my attention back into the real world.",
+        "vi": "Ngắm nhìn {evening_detail} luôn kéo sự chú ý của tôi trở lại với thế giới thật xung quanh.",
+        "notesVi": "Chuyển hướng từ màn hình sang đời thực."
+      },
+      {
+        "en": "Sometimes, a tough problem I was stuck on at my desk suddenly feels simpler after twenty minutes of walking.",
+        "vi": "Đôi khi, một vấn đề khó khiến tôi kẹt cứng ở bàn làm việc bỗng trở nên đơn giản hơn hẳn sau hai mươi phút đi bộ.",
+        "notesVi": "Lợi ích phụ về mặt tư duy."
+      },
+      {
+        "en": "By the time I return home, my legs feel pleasantly tired, my focus feels reset, and I have plenty of calm energy left for {post_walk_task}.",
+        "vi": "Khi về tới nhà, đôi chân mỏi nhẹ dễ chịu, sự tập trung được làm mới, và tôi vẫn còn đủ năng lượng điềm tĩnh cho {post_walk_task}.",
+        "notesVi": "'Pleasantly tired' miêu tả cảm giác sau vận động vừa sức."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "a clear physical boundary", "vi": "một ranh giới vận động rõ ràng" },
+      { "en": "shake off the mental clutter", "vi": "rũ bỏ sự rối rắm trong đầu" },
+      { "en": "keep an easy pace", "vi": "giữ nhịp độ nhẹ nhàng vừa sức" },
+      { "en": "pulls my attention back into the real world", "vi": "kéo sự chú ý trở lại với đời thực" },
+      { "en": "pleasantly tired", "vi": "mỏi nhẹ một cách dễ chịu" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why is walking still popular even when gyms offer modern equipment?",
+        "questionVi": "Vì sao đi bộ vẫn được ưa chuộng dù phòng tập có nhiều thiết bị hiện đại?",
+        "sampleAnswerEn": "Walking is free, gentle on the joints, and requires zero preparation, so people can easily keep it up for years.",
+        "sampleAnswerVi": "Đi bộ miễn phí, nhẹ nhàng với khớp và không cần chuẩn bị cầu kỳ, nên mọi người dễ duy trì suốt nhiều năm."
+      },
+      {
+        "questionEn": "Do you think parks are essential in crowded cities?",
+        "questionVi": "Bạn có nghĩ công viên là không gian thiết yếu ở các thành phố đông đúc không?",
+        "sampleAnswerEn": "Yes, without safe green spaces to walk and breathe fresh air, city residents have very few affordable ways to unwind after work.",
+        "sampleAnswerVi": "Có, nếu thiếu không gian xanh an toàn để đi bộ và hít thở không khí thoáng, người dân thành phố có rất ít lựa chọn thư giãn ít tốn kém sau giờ làm."
+      },
+      {
+        "questionEn": "What helps someone stick to an evening exercise habit?",
+        "questionVi": "Điều gì giúp một người duy trì được thói quen vận động buổi tối?",
+        "sampleAnswerEn": "Keeping the session short enough not to feel intimidating and leaving comfortable shoes right by the door.",
+        "sampleAnswerVi": "Giữ thời lượng đủ ngắn để không thấy ngại bắt đầu và để sẵn đôi giày thoải mái ngay cạnh cửa."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bạn thường đi bộ hoặc chạy nhẹ ở {park_or_route} vào lúc nào và trong bao lâu?",
+      "Vì sao bạn không đặt mục tiêu tốc độ hay đeo tai nghe?",
+      "Chi tiết {evening_detail} tạo cảm giác gì khi bước ra khỏi màn hình?",
+      "Sau khi về nhà, bạn thấy khác gì khi bắt tay vào {post_walk_task}?"
+    ]
+  },
+  {
+    "id": "ps-28",
+    "group": "hobbies_tech",
+    "groupLabelVi": "Sở thích và công nghệ",
+    "titleVi": "Nấu những bữa ăn đơn giản, lành mạnh tại nhà",
+    "titleEn": "Cooking simple balanced meals at home",
+    "isNarrativeChronological": false,
+    "summaryVi": "Thói quen tự nấu các bữa ăn đơn giản nhưng cân bằng dinh dưỡng tại nhà để kiểm soát nguyên liệu, tiết kiệm chi phí so với đặt đồ ăn và thư giãn đầu óc bằng việc tay chân.",
+    "memoryKeywords": [
+      { "en": "balanced home cooking", "vi": "nấu ăn cân bằng tại nhà" },
+      { "en": "control oil and seasoning", "vi": "kiểm soát lượng dầu mỡ và gia vị" },
+      { "en": "cut down on food delivery", "vi": "giảm đặt đồ ăn giao tận nơi" },
+      { "en": "hands-on relaxation", "vi": "thư giãn qua việc làm bằng tay" },
+      { "en": "prep ahead cleanly", "vi": "sơ chế trước gọn gàng" },
+      { "en": "practical daily skill", "vi": "kỹ năng thiết thực hằng ngày" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Thói quen: tự nấu ăn vào {cooking_days}, mỗi bữa chỉ mất khoảng {prep_minutes} với công thức gọn nhẹ.",
+      "Món quen thuộc: hay làm {signature_dish} kết hợp với {favorite_ingredients} để đủ chất xơ và đạm.",
+      "Lý do thực tế: kiểm soát được lượng dầu muối tốt hơn hàng quán và mang lại lợi ích {saved_cost_note}.",
+      "Giá trị tinh thần: việc thái rau, nghe tiếng chảo sôi giúp đầu óc tách khỏi công việc bàn giấy.",
+      "Cảm nhận: không cần cầu kỳ như đầu bếp, chỉ cần bữa cơm sạch sẽ, ấm bụng và đều đặn."
+    ],
+    "editableSlots": [
+      {
+        "key": "signature_dish",
+        "labelVi": "Món ăn đơn giản hay nấu",
+        "placeholderVi": "Ví dụ: ức gà áp chảo với rau củ / cơm gạo lứt trứng cuộn",
+        "illustrativeDefaultEn": "a quick stir-fry bowl with eggs and greens",
+        "illustrativeDefaultVi": "một phần cơm xào nhanh cùng trứng và rau xanh",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "favorite_ingredients",
+        "labelVi": "Nhóm nguyên liệu ưa thích",
+        "placeholderVi": "Ví dụ: rau xanh theo mùa, đậu phụ, cà chua và ức gà",
+        "illustrativeDefaultEn": "seasonal leafy vegetables, tofu, and lean protein",
+        "illustrativeDefaultVi": "rau xanh theo mùa, đậu phụ và thịt nạc",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "cooking_days",
+        "labelVi": "Tần suất nấu tại nhà",
+        "placeholderVi": "Ví dụ: hầu hết các buổi tối trong tuần",
+        "illustrativeDefaultEn": "most weekday evenings",
+        "illustrativeDefaultVi": "hầu hết các buổi tối trong tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "prep_minutes",
+        "labelVi": "Thời gian nấu một bữa",
+        "placeholderVi": "Ví dụ: khoảng 25 phút",
+        "illustrativeDefaultEn": "about twenty-five minutes",
+        "illustrativeDefaultVi": "khoảng hai mươi lăm phút",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "saved_cost_note",
+        "labelVi": "Lợi ích tiết kiệm so với đặt món",
+        "placeholderVi": "Ví dụ: giảm gần một nửa tiền ăn ngoài mỗi tuần",
+        "illustrativeDefaultEn": "cutting my weekly food spending nearly in half",
+        "illustrativeDefaultVi": "giảm gần một nửa chi phí ăn uống hằng tuần",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "Cooking simple, healthy meals at home has become one of my favorite daily routines. On {cooking_days}, I spend {prep_minutes} making straightforward dishes instead of ordering food online. I often prepare {signature_dish} using {favorite_ingredients}, because it is quick and well balanced. By cooking myself, I can use less oil and salt, and I also benefit from {saved_cost_note}. Besides saving money, chopping vegetables and cooking with my hands helps me unwind after hours of mental work.",
+    "accessibleSentences": [
+      {
+        "en": "Cooking simple, healthy meals at home has become one of my favorite daily routines.",
+        "vi": "Nấu những bữa ăn đơn giản, lành mạnh tại nhà đã trở thành một trong những thói quen hằng ngày tôi yêu thích nhất.",
+        "notesVi": "Mở bài rõ ràng, dùng được cho cả chủ đề ăn uống và sở thích."
+      },
+      {
+        "en": "On {cooking_days}, I spend {prep_minutes} making straightforward dishes instead of ordering food online.",
+        "vi": "Vào {cooking_days}, tôi dành {prep_minutes} làm các món đơn giản thay vì đặt đồ ăn trên mạng.",
+        "notesVi": "Tương phản rõ ràng giữa tự nấu và đặt đồ giao."
+      },
+      {
+        "en": "I often prepare {signature_dish} using {favorite_ingredients}, because it is quick and well balanced.",
+        "vi": "Tôi thường nấu {signature_dish} với {favorite_ingredients}, vì món này nhanh và cân bằng dinh dưỡng.",
+        "notesVi": "Nêu ví dụ món ăn thực tế."
+      },
+      {
+        "en": "By cooking myself, I can use less oil and salt, and I also benefit from {saved_cost_note}.",
+        "vi": "Nhờ tự nấu, tôi có thể dùng ít dầu và muối hơn, đồng thời còn có lợi thế là {saved_cost_note}.",
+        "notesVi": "Gồm cả lợi ích sức khỏe và tài chính."
+      },
+      {
+        "en": "Besides saving money, chopping vegetables and cooking with my hands helps me unwind after hours of mental work.",
+        "vi": "Ngoài việc tiết kiệm tiền, việc thái rau và tự tay nấu nướng giúp tôi thả lỏng sau nhiều giờ làm việc trí óc.",
+        "notesVi": "Kết bài nhấn mạnh góc độ thư giãn."
+      }
+    ],
+    "fullSpeakingVersionEn": "One practical hobby that supports both my health and my wallet is cooking simple, balanced meals at home. On {cooking_days}, rather than scrolling through delivery apps and waiting forty minutes for a greasy takeout box, I step into the kitchen for {prep_minutes}. I keep my recipes intentionally uncomplicated, focusing on staples like {signature_dish} built around {favorite_ingredients}. What I appreciate most is having full control over what goes into my food: I know the vegetables are washed properly, and I can keep oil, sugar, and salt light. Financially, the difference adds up surprisingly fast, resulting in {saved_cost_note} without feeling like I am depriving myself. Even better, cooking acts as a pleasant break from screens. Measuring spices, washing greens, and watching ingredients come together gives my brain a quiet, tactile rest. At the end of {prep_minutes}, sitting down to a warm plate I made myself feels far more satisfying than tearing open plastic packaging.",
+    "fullSentences": [
+      {
+        "en": "One practical hobby that supports both my health and my wallet is cooking simple, balanced meals at home.",
+        "vi": "Một sở thích thiết thực vừa tốt cho sức khỏe vừa nhẹ cho ví tiền là nấu những bữa ăn đơn giản, cân bằng tại nhà.",
+        "notesVi": "'Supports both my health and my wallet' tự nhiên, gọn gàng."
+      },
+      {
+        "en": "On {cooking_days}, rather than scrolling through delivery apps and waiting forty minutes for a greasy takeout box, I step into the kitchen for {prep_minutes}.",
+        "vi": "Vào {cooking_days}, thay vì lướt ứng dụng giao đồ ăn rồi chờ bốn mươi phút cho một hộp đồ ăn nhiều dầu mỡ, tôi bước vào bếp trong {prep_minutes}.",
+        "notesVi": "Hình ảnh đối lập trực quan."
+      },
+      {
+        "en": "I keep my recipes intentionally uncomplicated, focusing on staples like {signature_dish} built around {favorite_ingredients}.",
+        "vi": "Tôi chủ ý giữ công thức thật gọn nhẹ, tập trung vào các món quen như {signature_dish} xoay quanh {favorite_ingredients}.",
+        "notesVi": "'Intentionally uncomplicated' là cụm mô tả phong cách rất hay."
+      },
+      {
+        "en": "What I appreciate most is having full control over what goes into my food: I know the vegetables are washed properly, and I can keep oil, sugar, and salt light.",
+        "vi": "Điều tôi thích nhất là kiểm soát trọn vẹn thứ gì đi vào bữa ăn: tôi biết rau đã được rửa kỹ, và có thể giữ dầu, đường, muối ở mức nhẹ.",
+        "notesVi": "Chi tiết về vệ sinh và gia vị rất thực tế."
+      },
+      {
+        "en": "Financially, the difference adds up surprisingly fast, resulting in {saved_cost_note} without feeling like I am depriving myself.",
+        "vi": "Về mặt tài chính, khoản chênh lệch tích lại nhanh đến bất ngờ, giúp {saved_cost_note} mà tôi không hề thấy mình phải kham khổ.",
+        "notesVi": "'Depriving myself' diễn đạt cảm giác bị thiếu thốn khi tiết kiệm."
+      },
+      {
+        "en": "Even better, cooking acts as a pleasant break from screens.",
+        "vi": "Hơn thế nữa, nấu ăn đóng vai trò như một khoảng nghỉ dễ chịu khỏi màn hình.",
+        "notesVi": "Chuyển sang lợi ích tinh thần."
+      },
+      {
+        "en": "Measuring spices, washing greens, and watching ingredients come together gives my brain a quiet, tactile rest.",
+        "vi": "Đong gia vị, rửa rau và nhìn các nguyên liệu hòa quyện với nhau mang lại cho não bộ một khoảng nghỉ yên tĩnh qua thao tác tay chân.",
+        "notesVi": "'Tactile rest' rất đắt giá khi nói về công việc tay chân."
+      },
+      {
+        "en": "At the end of {prep_minutes}, sitting down to a warm plate I made myself feels far more satisfying than tearing open plastic packaging.",
+        "vi": "Sau {prep_minutes}, ngồi xuống trước đĩa cơm nóng tự tay làm thấy hài lòng hơn hẳn việc xé mở hộp nhựa giao hàng.",
+        "notesVi": "Câu kết giàu hình ảnh và cảm xúc."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "a greasy takeout box", "vi": "một hộp đồ ăn mang về nhiều dầu mỡ" },
+      { "en": "intentionally uncomplicated", "vi": "chủ động giữ cho đơn giản" },
+      { "en": "adds up surprisingly fast", "vi": "tích lũy nhanh đến bất ngờ" },
+      { "en": "a quiet, tactile rest", "vi": "khoảng nghỉ yên tĩnh qua việc tay chân" },
+      { "en": "tearing open plastic packaging", "vi": "xé mở bao bì nhựa" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do many young adults rely heavily on food delivery today?",
+        "questionVi": "Vì sao ngày nay nhiều người trẻ phụ thuộc nhiều vào dịch vụ giao đồ ăn?",
+        "sampleAnswerEn": "Long working hours and small kitchens make delivery feel much faster, even though it gets expensive over a whole month.",
+        "sampleAnswerVi": "Giờ làm việc kéo dài và gian bếp nhỏ khiến việc đặt món trông nhanh gọn hơn nhiều, dù tính cả tháng thì khá tốn kém."
+      },
+      {
+        "questionEn": "Does cooking at home have to take a lot of time?",
+        "questionVi": "Nấu ăn tại nhà có nhất thiết phải tốn nhiều thời gian không?",
+        "sampleAnswerEn": "Not at all, especially if you wash and chop basic ingredients ahead on weekends and stick to one-pan recipes.",
+        "sampleAnswerVi": "Không hẳn, nhất là nếu bạn rửa và sơ chế sẵn các nguyên liệu cơ bản vào cuối tuần rồi ưu tiên các món nấu gọn trong một chảo."
+      },
+      {
+        "questionEn": "Should schools teach basic cooking and nutrition skills?",
+        "questionVi": "Trường học có nên dạy kỹ năng nấu ăn và dinh dưỡng cơ bản không?",
+        "sampleAnswerEn": "Yes, knowing how to prepare three or four balanced meals is a practical life skill that helps students stay healthy when living independently.",
+        "sampleAnswerVi": "Có, biết cách nấu ba bốn món cân bằng là kỹ năng sống thiết thực giúp học sinh giữ sức khỏe khi ra ở riêng."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bạn thường nấu ăn vào {cooking_days} trong khoảng {prep_minutes} với món nào?",
+      "Lợi thế về nguyên liệu và {saved_cost_note} so với đặt đồ giao là gì?",
+      "Vì sao nấu ăn mang lại khoảng nghỉ cho đầu óc sau công việc màn hình?",
+      "Câu so sánh cuối bài giữa đĩa cơm tự nấu và hộp nhựa là gì?"
+    ]
+  },
+  {
+    "id": "ps-29",
+    "group": "hobbies_tech",
+    "groupLabelVi": "Sở thích và công nghệ",
+    "titleVi": "Tự học tiếng Anh qua việc phân tích lỗi sai của bản thân",
+    "titleEn": "Self-studying English through structured error review",
+    "isNarrativeChronological": false,
+    "summaryVi": "Phương pháp tự học tiếng Anh bằng cách ghi chép gọn gàng các lỗi hay lặp lại vào sổ lỗi cá nhân và biến điểm yếu thành bài luyện ngắn mỗi ngày.",
+    "memoryKeywords": [
+      { "en": "structured error review", "vi": "ôn tập lỗi sai có hệ thống" },
+      { "en": "recurring mistakes", "vi": "những lỗi lặp đi lặp lại" },
+      { "en": "rewrite the sentence cleanly", "vi": "viết lại câu cho đúng và tự nhiên" },
+      { "en": "short daily drills", "vi": "bài luyện ngắn mỗi ngày" },
+      { "en": "spot patterns in my errors", "vi": "nhận ra quy luật trong lỗi của mình" },
+      { "en": "steady accuracy gains", "vi": "cải thiện độ chính xác đều đặn" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Phương pháp: tự học tiếng Anh vào {study_time_of_day} bằng cách tập trung sửa lỗi thật thay vì chỉ làm đề liên tục.",
+      "Công cụ ghi chép: dùng {notebook_or_app} lưu lại các câu sai từ {practice_source} cùng bản sửa gọn.",
+      "Điểm yếu cụ thể: nhận ra mình hay vướng nhóm lỗi {mistake_category} khi nói hoặc viết nhanh.",
+      "Cách biến thành bài tập: mỗi ngày dành {daily_drill_minutes} tự sửa lại ba câu cũ mà không nhìn đáp án.",
+      "Hiệu quả: giảm hẳn lỗi lặp lại và diễn đạt tự tin hơn khi gặp chủ đề mới."
+    ],
+    "editableSlots": [
+      {
+        "key": "notebook_or_app",
+        "labelVi": "Sổ tay hoặc ứng dụng ghi lỗi",
+        "placeholderVi": "Ví dụ: một cuốn sổ tay nhỏ / bảng tính ghi chú",
+        "illustrativeDefaultEn": "a neat digital spreadsheet",
+        "illustrativeDefaultVi": "một bảng tính ghi chú gọn gàng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "mistake_category",
+        "labelVi": "Nhóm lỗi bạn hay gặp nhất",
+        "placeholderVi": "Ví dụ: chia thì quá khứ, giới từ, hoặc mạo từ",
+        "illustrativeDefaultEn": "verb tenses and awkward prepositions",
+        "illustrativeDefaultVi": "thì động từ và giới từ dùng chưa tự nhiên",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "daily_drill_minutes",
+        "labelVi": "Thời lượng ôn lỗi mỗi ngày",
+        "placeholderVi": "Ví dụ: khoảng 15 phút",
+        "illustrativeDefaultEn": "fifteen minutes",
+        "illustrativeDefaultVi": "mười lăm phút",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "study_time_of_day",
+        "labelVi": "Khung giờ tự học quen thuộc",
+        "placeholderVi": "Ví dụ: mỗi sáng sớm trước giờ làm / buổi tối",
+        "illustrativeDefaultEn": "early each morning before classes",
+        "illustrativeDefaultVi": "sáng sớm mỗi ngày trước giờ học",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "practice_source",
+        "labelVi": "Nguồn bài tập lấy lỗi sai",
+        "placeholderVi": "Ví dụ: đoạn viết ngắn và bản ghi âm tự nói",
+        "illustrativeDefaultEn": "my short practice paragraphs and voice recordings",
+        "illustrativeDefaultVi": "các đoạn viết luyện tập ngắn và bản tự ghi âm",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A study routine that improved my English noticeably is reviewing my own mistakes systematically. Almost every day {study_time_of_day}, I spend {daily_drill_minutes} checking entries in {notebook_or_app}. Whenever I finish {practice_source}, I collect the sentences where I made errors, especially around {mistake_category}. Instead of just reading the correction once and forgetting it, I hide the answer and rewrite the sentence cleanly myself. Turning weak spots into short daily drills helps me stop repeating the same mistakes.",
+    "accessibleSentences": [
+      {
+        "en": "A study routine that improved my English noticeably is reviewing my own mistakes systematically.",
+        "vi": "Một thói quen học tập giúp tiếng Anh của tôi cải thiện rõ rệt là rà soát lỗi sai của bản thân một cách có hệ thống.",
+        "notesVi": "Mở bài trực tiếp cho chủ đề học tập hoặc kỹ năng."
+      },
+      {
+        "en": "Almost every day {study_time_of_day}, I spend {daily_drill_minutes} checking entries in {notebook_or_app}.",
+        "vi": "Gần như mỗi ngày {study_time_of_day}, tôi dành {daily_drill_minutes} xem lại các mục trong {notebook_or_app}.",
+        "notesVi": "Nêu thời lượng ngắn và đều đặn."
+      },
+      {
+        "en": "Whenever I finish {practice_source}, I collect the sentences where I made errors, especially around {mistake_category}.",
+        "vi": "Mỗi khi làm xong {practice_source}, tôi gom lại những câu mình bị sai, đặc biệt là nhóm lỗi {mistake_category}.",
+        "notesVi": "Nguồn dữ liệu thật từ chính người học."
+      },
+      {
+        "en": "Instead of just reading the correction once and forgetting it, I hide the answer and rewrite the sentence cleanly myself.",
+        "vi": "Thay vì chỉ đọc qua chỗ sửa một lần rồi quên mất, tôi che đáp án đi và tự viết lại câu cho chuẩn.",
+        "notesVi": "Kỹ thuật chủ động giúp nhớ lâu."
+      },
+      {
+        "en": "Turning weak spots into short daily drills helps me stop repeating the same mistakes.",
+        "vi": "Biến điểm yếu thành bài luyện ngắn hằng ngày giúp tôi ngừng lặp lại cùng một lỗi cũ.",
+        "notesVi": "Kết bài rõ ràng, thực tế."
+      }
+    ],
+    "fullSpeakingVersionEn": "If someone asks how I study English independently without feeling overwhelmed, my honest answer is structured error review. For a long time, I did test after test without seeing real progress because I kept making the exact same slips. Now, I follow a much simpler routine {study_time_of_day}. After finishing {practice_source}, I log any clumsy or incorrect lines inside {notebook_or_app}, grouping them by pattern rather than date. Doing that quickly showed me that most of my trouble came from {mistake_category}, not from lacking rare vocabulary. For {daily_drill_minutes} each day, I open five old lines, cover the fixed column, and try saying or writing the correct version aloud from memory. Once I get a sentence right three days in a row, I archive it and bring in a new one. It is not glamorous, yet it directly attacks my personal blind spots. Over a few months, speaking and writing started feeling much cleaner because I no longer tripped over basic grammar.",
+    "fullSentences": [
+      {
+        "en": "If someone asks how I study English independently without feeling overwhelmed, my honest answer is structured error review.",
+        "vi": "Nếu ai hỏi tôi tự học tiếng Anh thế nào để không bị ngợp, câu trả lời thật lòng của tôi là rà soát lỗi sai có hệ thống.",
+        "notesVi": "Mở bài theo lối đối thoại tự nhiên."
+      },
+      {
+        "en": "For a long time, I did test after test without seeing real progress because I kept making the exact same slips.",
+        "vi": "Trong thời gian dài, tôi làm hết đề này tới đề khác mà không thấy tiến bộ thật sự vì tôi cứ mắc đi mắc lại đúng những lỗi cũ.",
+        "notesVi": "Chỉ ra sai lầm phổ biến của người tự học."
+      },
+      {
+        "en": "Now, I follow a much simpler routine {study_time_of_day}.",
+        "vi": "Bây giờ, tôi theo một nhịp học đơn giản hơn nhiều vào {study_time_of_day}.",
+        "notesVi": "Giới thiệu thói quen mới."
+      },
+      {
+        "en": "After finishing {practice_source}, I log any clumsy or incorrect lines inside {notebook_or_app}, grouping them by pattern rather than date.",
+        "vi": "Sau khi hoàn thành {practice_source}, tôi ghi lại các câu còn gượng hoặc sai vào {notebook_or_app}, phân nhóm theo dạng lỗi chứ không theo ngày.",
+        "notesVi": "'Grouping them by pattern' cho thấy tư duy hệ thống."
+      },
+      {
+        "en": "Doing that quickly showed me that most of my trouble came from {mistake_category}, not from lacking rare vocabulary.",
+        "vi": "Làm vậy nhanh chóng cho tôi thấy phần lớn trục trặc đến từ {mistake_category}, chứ không phải vì thiếu từ vựng hiếm gặp.",
+        "notesVi": "Nhận thức rất đúng trong việc học ngoại ngữ."
+      },
+      {
+        "en": "For {daily_drill_minutes} each day, I open five old lines, cover the fixed column, and try saying or writing the correct version aloud from memory.",
+        "vi": "Trong {daily_drill_minutes} mỗi ngày, tôi mở năm câu cũ, che cột đã sửa đi và thử nói hoặc viết lại bản đúng từ trí nhớ.",
+        "notesVi": "Quy trình thực hành cụ thể, áp dụng được ngay."
+      },
+      {
+        "en": "Once I get a sentence right three days in a row, I archive it and bring in a new one.",
+        "vi": "Khi làm đúng một câu ba ngày liên tiếp, tôi cất nó vào mục đã xong và thay câu mới vào.",
+        "notesVi": "Cơ chế lọc giúp danh sách luôn gọn."
+      },
+      {
+        "en": "It is not glamorous, yet it directly attacks my personal blind spots.",
+        "vi": "Cách này không có gì hào nhoáng, nhưng nó đánh thẳng vào những điểm mù của riêng tôi.",
+        "notesVi": "'Personal blind spots' dùng rất hay cho lỗi hay quên."
+      },
+      {
+        "en": "Over a few months, speaking and writing started feeling much cleaner because I no longer tripped over basic grammar.",
+        "vi": "Sau vài tháng, việc nói và viết bắt đầu trơn tru hơn hẳn vì tôi không còn vấp vào ngữ pháp cơ bản nữa.",
+        "notesVi": "'Tripped over' tạo hình ảnh tự nhiên khi nói về lỗi vấp."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "making the exact same slips", "vi": "mắc đi mắc lại đúng những lỗi nhỏ đó" },
+      { "en": "grouping them by pattern", "vi": "phân nhóm chúng theo dạng lỗi" },
+      { "en": "three days in a row", "vi": "ba ngày liên tiếp" },
+      { "en": "personal blind spots", "vi": "những điểm mù cá nhân" },
+      { "en": "tripped over basic grammar", "vi": "vấp phải lỗi ngữ pháp cơ bản" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do learners often repeat the same grammar mistakes?",
+        "questionVi": "Vì sao người học thường lặp đi lặp lại cùng một lỗi ngữ pháp?",
+        "sampleAnswerEn": "Because they glance at corrections passively and immediately move on to new material without testing themselves on the old errors.",
+        "sampleAnswerVi": "Vì họ chỉ liếc qua phần sửa một cách thụ động rồi chuyển ngay sang bài mới mà không tự kiểm tra lại lỗi cũ."
+      },
+      {
+        "questionEn": "Is self-study effective without a full-time teacher?",
+        "questionVi": "Tự học có hiệu quả không khi không có giáo viên theo sát toàn thời gian?",
+        "sampleAnswerEn": "Yes, if you keep a clear record of your mistakes and review them regularly instead of guessing what to study next every morning.",
+        "sampleAnswerVi": "Có, nếu bạn ghi chép rõ các lỗi của mình và ôn lại đều đặn thay vì sáng nào cũng đoán mò xem hôm nay học gì."
+      },
+      {
+        "questionEn": "Should people focus more on accuracy or speed when practicing?",
+        "questionVi": "Khi luyện tập mọi người nên ưu tiên độ chính xác hay tốc độ hơn?",
+        "sampleAnswerEn": "Accuracy deserves focus first in short drills, because once correct patterns become automatic, natural speed follows.",
+        "sampleAnswerVi": "Độ chính xác nên được ưu tiên trước trong các bài luyện ngắn, vì khi mẫu câu đúng đã thành phản xạ thì tốc độ tự nhiên sẽ theo sau."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Trước khi đổi cách học, vì sao việc làm đề liên tục không giúp bạn tiến bộ?",
+      "Bạn lưu lỗi sai từ {practice_source} vào {notebook_or_app} theo cách nào?",
+      "Nhóm lỗi {mistake_category} được ôn lại trong {daily_drill_minutes} ra sao?",
+      "Điều kiện nào để một câu được chuyển sang mục đã hoàn thành?"
+    ]
+  },
+  {
+    "id": "ps-30",
+    "group": "hobbies_tech",
+    "groupLabelVi": "Sở thích và công nghệ",
+    "titleVi": "Nghe podcast và bài nói chuyện công nghệ khi di chuyển",
+    "titleEn": "Listening to podcasts and tech talks during commutes",
+    "isNarrativeChronological": false,
+    "summaryVi": "Thói quen tận dụng thời gian di chuyển hoặc chờ đợi để nghe podcast và các cuộc trò chuyện công nghệ bằng tiếng Anh một cách thoải mái, không áp lực ghi nhớ hết.",
+    "memoryKeywords": [
+      { "en": "dead commuting time", "vi": "khoảng thời gian trống khi di chuyển" },
+      { "en": "low-pressure listening", "vi": "luyện nghe không áp lực" },
+      { "en": "conversational pace", "vi": "nhịp độ trò chuyện tự nhiên" },
+      { "en": "pick up practical ideas", "vi": "nhặt nhạnh các ý tưởng thực tế" },
+      { "en": "stay curious", "vi": "duy trì sự tò mò học hỏi" },
+      { "en": "no exam stress", "vi": "không căng thẳng kiểu thi cử" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Thói quen: mỗi khi đi lại bằng {commute_mode} mất khoảng {commute_duration}, thường mở podcast hoặc tech talk để nghe.",
+      "Chương trình yêu thích: hay chọn {podcast_or_channel} bàn về {favorite_topic} với giọng điệu trò chuyện tự nhiên.",
+      "Tâm thế nghe: không ép bản thân phải hiểu từng từ một hay làm bài kiểm tra, chỉ nghe để làm quen nhịp nói.",
+      "Cách ghi nhớ nhẹ: nếu nghe được cụm từ hay hoặc ý tưởng thú vị thì áp dụng {note_method} khi dừng xe.",
+      "Lợi ích: biến thời gian chờ nhàm chán thành khoảng tiếp xúc ý tưởng và nghe tiếng Anh đều đặn."
+    ],
+    "editableSlots": [
+      {
+        "key": "podcast_or_channel",
+        "labelVi": "Kênh podcast hoặc chương trình nói chuyện",
+        "placeholderVi": "Ví dụ: một kênh phỏng vấn lập trình viên / podcast khoa học thường thức",
+        "illustrativeDefaultEn": "a weekly software and design interview podcast",
+        "illustrativeDefaultVi": "một podcast phỏng vấn hằng tuần về phần mềm và thiết kế",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "commute_mode",
+        "labelVi": "Phương tiện hoặc hoàn cảnh di chuyển",
+        "placeholderVi": "Ví dụ: đi xe buýt / đi bộ ra bến xe",
+        "illustrativeDefaultEn": "taking the public bus",
+        "illustrativeDefaultVi": "đi xe buýt công cộng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "commute_duration",
+        "labelVi": "Thời lượng di chuyển mỗi lượt",
+        "placeholderVi": "Ví dụ: khoảng 25 phút mỗi chiều",
+        "illustrativeDefaultEn": "about twenty-five minutes each way",
+        "illustrativeDefaultVi": "khoảng hai mươi lăm phút mỗi lượt",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "favorite_topic",
+        "labelVi": "Chủ đề podcast ưa thích",
+        "placeholderVi": "Ví dụ: cách xây dựng sản phẩm số và thói quen làm việc",
+        "illustrativeDefaultEn": "how everyday apps are built and how teams solve user problems",
+        "illustrativeDefaultVi": "cách các ứng dụng hằng ngày được xây dựng và cách nhóm giải quyết vấn đề người dùng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "note_method",
+        "labelVi": "Cách lưu lại ý hay khi nghe",
+        "placeholderVi": "Ví dụ: đánh dấu mốc thời gian hoặc ghi một dòng vào điện thoại sau khi tới nơi",
+        "illustrativeDefaultEn": "save a quick timestamp and jot down one sentence once I arrive",
+        "illustrativeDefaultVi": "lưu nhanh mốc thời gian rồi ghi một câu ngắn khi tới nơi",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A habit that makes my daily travel much more enjoyable is listening to podcasts and tech talks during commutes. When I am {commute_mode} for {commute_duration}, I usually listen to {podcast_or_channel}. I especially like episodes about {favorite_topic} because the hosts speak in a natural, conversational tone. I do not worry if I miss a few words, because the goal is relaxed listening rather than taking a test. Whenever an interesting phrase or idea stands out, I {note_method}. It turns waiting time into an easy way to learn new ideas.",
+    "accessibleSentences": [
+      {
+        "en": "A habit that makes my daily travel much more enjoyable is listening to podcasts and tech talks during commutes.",
+        "vi": "Một thói quen giúp việc đi lại hằng ngày của tôi dễ chịu hơn nhiều là nghe podcast và các buổi nói chuyện công nghệ khi di chuyển.",
+        "notesVi": "Mở bài trực tiếp, rõ ràng."
+      },
+      {
+        "en": "When I am {commute_mode} for {commute_duration}, I usually listen to {podcast_or_channel}.",
+        "vi": "Khi đang {commute_mode} trong {commute_duration}, tôi thường nghe {podcast_or_channel}.",
+        "notesVi": "Gắn thói quen vào khung thời gian di chuyển cố định."
+      },
+      {
+        "en": "I especially like episodes about {favorite_topic} because the hosts speak in a natural, conversational tone.",
+        "vi": "Tôi đặc biệt thích các tập nói về {favorite_topic} vì người dẫn trò chuyện với giọng điệu tự nhiên.",
+        "notesVi": "Giải thích lý do chọn thể loại nội dung này."
+      },
+      {
+        "en": "I do not worry if I miss a few words, because the goal is relaxed listening rather than taking a test.",
+        "vi": "Tôi không lo nếu lỡ nghe sót vài từ, vì mục tiêu là nghe thư giãn chứ không phải làm bài thi.",
+        "notesVi": "Nhấn mạnh yếu tố ít áp lực."
+      },
+      {
+        "en": "Whenever an interesting phrase or idea stands out, I {note_method}.",
+        "vi": "Mỗi khi có cụm từ hay hoặc ý tưởng nổi bật, tôi {note_method}.",
+        "notesVi": "Cách lưu giữ thông tin thực tế."
+      },
+      {
+        "en": "It turns waiting time into an easy way to learn new ideas.",
+        "vi": "Thói quen này biến thời gian chờ đợi thành cách nhẹ nhàng để tiếp thu ý tưởng mới.",
+        "notesVi": "Kết bài súc tích."
+      }
+    ],
+    "fullSpeakingVersionEn": "One habit that quietly adds value to my week is listening to podcasts and short tech talks while commuting. Whenever I am {commute_mode}, which takes {commute_duration}, staring out the window or scrolling feeds usually leaves me feeling bored. A couple of years ago, I downloaded a few episodes of {podcast_or_channel} and quickly got hooked on discussions about {favorite_topic}. What makes audio so different from reading textbooks is the relaxed, unscripted rhythm: speakers pause, correct themselves, and tell real stories about mistakes they made at work. At first, I only caught the main gist, so I had to remind myself not to pause every ten seconds to look up single words. Treating it as low-pressure exposure kept the habit enjoyable rather than turning my commute into another classroom. Still, if an example sounds super useful for my own projects or essays, I {note_method}. Over time, those short twenty-minute rides built up both my listening comfort and a surprisingly wide pool of practical ideas.",
+    "fullSentences": [
+      {
+        "en": "One habit that quietly adds value to my week is listening to podcasts and short tech talks while commuting.",
+        "vi": "Một thói quen âm thầm mang lại nhiều giá trị cho tuần của tôi là nghe podcast và các bài nói chuyện công nghệ ngắn khi đi lại.",
+        "notesVi": "'Quietly adds value' diễn tả thói quen tích lũy tốt."
+      },
+      {
+        "en": "Whenever I am {commute_mode}, which takes {commute_duration}, staring out the window or scrolling feeds usually leaves me feeling bored.",
+        "vi": "Mỗi khi {commute_mode} mất khoảng {commute_duration}, việc nhìn ra cửa sổ hoặc lướt bảng tin thường khiến tôi thấy chán.",
+        "notesVi": "Nêu bối cảnh thời gian trống."
+      },
+      {
+        "en": "A couple of years ago, I downloaded a few episodes of {podcast_or_channel} and quickly got hooked on discussions about {favorite_topic}.",
+        "vi": "Vài năm trước, tôi tải thử vài tập của {podcast_or_channel} và nhanh chóng bị cuốn vào các cuộc thảo luận về {favorite_topic}.",
+        "notesVi": "'Got hooked on' nghĩa là bắt đầu rất thích một thứ gì đó."
+      },
+      {
+        "en": "What makes audio so different from reading textbooks is the relaxed, unscripted rhythm: speakers pause, correct themselves, and tell real stories about mistakes they made at work.",
+        "vi": "Điều làm định dạng âm thanh khác hẳn sách giáo khoa là nhịp điệu tự nhiên, không theo kịch bản: người nói ngập ngừng, tự sửa câu và kể chuyện thật về sai lầm trong công việc.",
+        "notesVi": "Phân tích sắc nét giá trị của lời nói tự nhiên."
+      },
+      {
+        "en": "At first, I only caught the main gist, so I had to remind myself not to pause every ten seconds to look up single words.",
+        "vi": "Ban đầu, tôi chỉ nắm được ý chính, nên phải tự nhắc mình đừng bấm dừng mỗi mười giây để tra từng từ lẻ.",
+        "notesVi": "'Caught the main gist' là cụm tự nhiên cho kỹ năng nghe."
+      },
+      {
+        "en": "Treating it as low-pressure exposure kept the habit enjoyable rather than turning my commute into another classroom.",
+        "vi": "Coi đó là sự tiếp xúc nhẹ nhàng giúp thói quen luôn vui vẻ thay vì biến quãng đường đi lại thành một lớp học nữa.",
+        "notesVi": "Câu giữ tâm thế đúng mực."
+      },
+      {
+        "en": "Still, if an example sounds super useful for my own projects or essays, I {note_method}.",
+        "vi": "Dù vậy, nếu có ví dụ nào rất hữu ích cho dự án hay bài viết của mình, tôi sẽ {note_method}.",
+        "notesVi": "Kết hợp nghe thụ động nhẹ với chọn lọc chủ động."
+      },
+      {
+        "en": "Over time, those short twenty-minute rides built up both my listening comfort and a surprisingly wide pool of practical ideas.",
+        "vi": "Theo thời gian, những chuyến đi ngắn chừng hai mươi phút đó đã xây dựng cho tôi cả sự thoải mái khi nghe lẫn kho ý tưởng thực tế phong phú đến bất ngờ.",
+        "notesVi": "'A wide pool of practical ideas' hữu ích cho cả IELTS Writing và Speaking."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "quietly adds value to my week", "vi": "âm thầm mang lại giá trị cho tuần của tôi" },
+      { "en": "relaxed, unscripted rhythm", "vi": "nhịp điệu thoải mái, không gò theo kịch bản" },
+      { "en": "caught the main gist", "vi": "nắm được ý chính" },
+      { "en": "low-pressure exposure", "vi": "sự tiếp xúc nhẹ nhàng không áp lực" },
+      { "en": "a wide pool of practical ideas", "vi": "một kho ý tưởng thực tế phong phú" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why have podcasts become more popular than traditional radio?",
+        "questionVi": "Vì sao podcast ngày càng phổ biến hơn đài phát thanh truyền thống?",
+        "sampleAnswerEn": "Listeners can choose niche topics on demand, pause anytime, and hear honest long-form conversations instead of rushed ads.",
+        "sampleAnswerVi": "Người nghe có thể chọn đúng chủ đề chuyên sâu theo ý muốn, bấm dừng bất cứ lúc nào và nghe các cuộc trò chuyện dài chân thật thay vì quảng cáo dồn dập."
+      },
+      {
+        "questionEn": "Is it safe to listen to audio while walking or commuting?",
+        "questionVi": "Nghe nội dung âm thanh khi đi bộ hoặc di chuyển có an toàn không?",
+        "sampleAnswerEn": "It is fine on buses or quiet paths, provided people keep the volume moderate and stay alert around traffic crossings.",
+        "sampleAnswerVi": "Trên xe buýt hoặc lối đi yên tĩnh thì ổn, miễn là mọi người giữ âm lượng vừa phải và luôn chú ý quan sát ở các đoạn giao cắt."
+      },
+      {
+        "questionEn": "Do you learn better by listening or by reading?",
+        "questionVi": "Bạn thấy mình tiếp thu tốt hơn qua việc nghe hay qua việc đọc?",
+        "sampleAnswerEn": "Reading is better for detailed technical steps, whereas listening works wonderfully for getting big-picture opinions and natural phrasing.",
+        "sampleAnswerVi": "Đọc phù hợp hơn cho các bước kỹ thuật chi tiết, còn nghe lại rất hiệu quả để nắm góc nhìn tổng quan và cách diễn đạt tự nhiên."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bạn thường nghe {podcast_or_channel} khi đang {commute_mode} trong bao lâu?",
+      "Nhịp điệu của podcast khác sách giáo khoa ở điểm nào?",
+      "Vì sao bạn tự nhắc mình không bấm dừng mỗi mười giây để tra từ?",
+      "Cách lưu ý hay {note_method} giúp tích lũy được gì theo thời gian?"
+    ]
+  },
+  {
+    "id": "ps-31",
+    "group": "hobbies_tech",
+    "groupLabelVi": "Sở thích và công nghệ",
+    "titleVi": "Chụp ảnh đời thường và phong cảnh bằng điện thoại",
+    "titleEn": "Taking everyday street and nature photos on a phone",
+    "isNarrativeChronological": false,
+    "summaryVi": "Sở thích chụp ảnh đời thường và thiên nhiên chỉ bằng chiếc điện thoại sẵn có, tập trung quan sát ánh sáng, đường nét kiến trúc và sự đổi mùa trong những buổi dạo bộ bình thường.",
+    "memoryKeywords": [
+      { "en": "notice small details", "vi": "để ý những chi tiết nhỏ" },
+      { "en": "natural light and shadows", "vi": "ánh sáng tự nhiên và bóng đổ" },
+      { "en": "ordinary walks", "vi": "những buổi đi bộ bình thường" },
+      { "en": "seasonal changes", "vi": "sự thay đổi theo mùa" },
+      { "en": "frame a simple shot", "vi": "căn khung một bức ảnh gọn gàng" },
+      { "en": "no bulky gear", "vi": "không cần thiết bị cồng kềnh" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Sở thích: chụp ảnh phố xá và cây cối bằng {phone_model_or_type} trong những lần đi dạo thường ngày.",
+      "Địa điểm và ánh sáng: hay chụp quanh {favorite_neighborhood_or_park} vào {best_light_time} khi nắng xiên dịu.",
+      "Đối tượng yêu thích: không chụp cầu kỳ, thích ghi lại {favorite_subject} và màu trời thay đổi theo mùa.",
+      "Cách thực hành: tắt bớt bộ lọc màu gắt, giữ bố cục sạch và lưu những tấm ưng ý vào {storage_or_album}.",
+      "Giá trị tinh thần: giúp mình đi chậm lại, quan sát kỹ môi trường sống quen thuộc bằng con mắt mới."
+    ],
+    "editableSlots": [
+      {
+        "key": "phone_model_or_type",
+        "labelVi": "Thiết bị điện thoại dùng chụp",
+        "placeholderVi": "Ví dụ: chiếc điện thoại tầm trung hằng ngày của tôi",
+        "illustrativeDefaultEn": "my everyday smartphone",
+        "illustrativeDefaultVi": "chiếc điện thoại thông minh dùng hằng ngày của tôi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "favorite_neighborhood_or_park",
+        "labelVi": "Khu phố hoặc công viên hay chụp",
+        "placeholderVi": "Ví dụ: con hẻm nhỏ gần nhà hoặc công viên ven hồ",
+        "illustrativeDefaultEn": "quiet side streets and a lakeside park near my home",
+        "illustrativeDefaultVi": "những con phố nhỏ yên tĩnh và công viên ven hồ gần nhà",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "best_light_time",
+        "labelVi": "Thời điểm ánh sáng đẹp nhất",
+        "placeholderVi": "Ví dụ: sáng sớm hoặc tầm 5 giờ chiều trước hoàng hôn",
+        "illustrativeDefaultEn": "late afternoon right before sunset",
+        "illustrativeDefaultVi": "cuối buổi chiều ngay trước hoàng hôn",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "favorite_subject",
+        "labelVi": "Chủ thể hay chụp nhất",
+        "placeholderVi": "Ví dụ: bóng nắng trên tường cũ, hàng cây thay lá",
+        "illustrativeDefaultEn": "warm sunlight on old building walls and trees after rain",
+        "illustrativeDefaultVi": "nắng ấm trên tường nhà cũ và hàng cây sau cơn mưa",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "storage_or_album",
+        "labelVi": "Nơi lưu giữ ảnh yêu thích",
+        "placeholderVi": "Ví dụ: một thư mục theo từng tháng trên máy",
+        "illustrativeDefaultEn": "a neat monthly folder in my gallery",
+        "illustrativeDefaultVi": "một thư mục chia theo tháng gọn gàng trong bộ sưu tập",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A creative hobby I really enjoy is taking street and nature photos with {phone_model_or_type}. I do not own an expensive camera, so I simply snap quick photos during ordinary walks around {favorite_neighborhood_or_park}. My favorite time to shoot is {best_light_time}, because shadows look soft and colors feel natural. I usually look for quiet details like {favorite_subject} rather than staged poses. Later, I delete duplicates and save my favorite shots in {storage_or_album}. This hobby trains me to slow down and notice beauty in familiar places.",
+    "accessibleSentences": [
+      {
+        "en": "A creative hobby I really enjoy is taking street and nature photos with {phone_model_or_type}.",
+        "vi": "Một sở thích sáng tạo tôi rất thích là chụp ảnh đường phố và thiên nhiên bằng {phone_model_or_type}.",
+        "notesVi": "Mở bài rõ ràng cho chủ đề nhiếp ảnh hoặc nghệ thuật."
+      },
+      {
+        "en": "I do not own an expensive camera, so I simply snap quick photos during ordinary walks around {favorite_neighborhood_or_park}.",
+        "vi": "Tôi không có máy ảnh đắt tiền, nên tôi chỉ chụp nhanh vài tấm trong những buổi đi bộ bình thường quanh {favorite_neighborhood_or_park}.",
+        "notesVi": "Gần gũi, không phô trương thiết bị."
+      },
+      {
+        "en": "My favorite time to shoot is {best_light_time}, because shadows look soft and colors feel natural.",
+        "vi": "Khung giờ tôi thích chụp nhất là {best_light_time}, vì bóng đổ mềm và màu sắc rất tự nhiên.",
+        "notesVi": "Chi tiết về ánh sáng cho thấy sự quan sát tinh tế."
+      },
+      {
+        "en": "I usually look for quiet details like {favorite_subject} rather than staged poses.",
+        "vi": "Tôi thường tìm những chi tiết tĩnh lặng như {favorite_subject} thay vì tạo dáng sắp đặt.",
+        "notesVi": "Nêu gu chụp ảnh tự nhiên."
+      },
+      {
+        "en": "Later, I delete duplicates and save my favorite shots in {storage_or_album}.",
+        "vi": "Sau đó, tôi xóa các tấm trùng lặp và lưu những bức ưng ý nhất vào {storage_or_album}.",
+        "notesVi": "Thói quen chọn lọc ảnh gọn gàng."
+      },
+      {
+        "en": "This hobby trains me to slow down and notice beauty in familiar places.",
+        "vi": "Sở thích này rèn cho tôi thói quen chậm lại và nhận ra nét đẹp ở những nơi quen thuộc.",
+        "notesVi": "Kết bài nhẹ nhàng, ý nghĩa."
+      }
+    ],
+    "fullSpeakingVersionEn": "If I talk about a quiet creative hobby, it would be taking everyday street and nature photos using just {phone_model_or_type}. People sometimes assume photography requires heavy lenses and weekend trips to famous spots, yet most of my favorite pictures were taken on ordinary weekday walks through {favorite_neighborhood_or_park}. What really draws me in is how differently a familiar corner looks depending on the weather and time of day. I love going out around {best_light_time}, when low sunlight stretches shadows across the pavement and softens harsh colors. I rarely ask anyone to pose; instead, I wait a few seconds for clean framing and capture {favorite_subject}. Because a phone is always in my pocket, I can catch brief seasonal moments, like fresh green leaves or wet reflections on the road, before they disappear. Back at home, I pick only one or two keepers per walk, adjust the brightness slightly, and file them into {storage_or_album}. Looking back at those albums months later feels like reading a visual diary of ordinary days.",
+    "fullSentences": [
+      {
+        "en": "If I talk about a quiet creative hobby, it would be taking everyday street and nature photos using just {phone_model_or_type}.",
+        "vi": "Nếu nói về một sở thích sáng tạo nhẹ nhàng, đó là chụp ảnh đời thường và thiên nhiên chỉ với {phone_model_or_type}.",
+        "notesVi": "Mở bài phù hợp cho nhiều đề về sở thích, nghệ thuật hoặc công nghệ."
+      },
+      {
+        "en": "People sometimes assume photography requires heavy lenses and weekend trips to famous spots, yet most of my favorite pictures were taken on ordinary weekday walks through {favorite_neighborhood_or_park}.",
+        "vi": "Mọi người đôi khi cho rằng chụp ảnh phải cần ống kính nặng và những chuyến đi cuối tuần tới điểm nổi tiếng, nhưng phần lớn bức ảnh tôi thích nhất lại được chụp trong các buổi đi bộ ngày thường qua {favorite_neighborhood_or_park}.",
+        "notesVi": "Phá bỏ định kiến phổ biến để tạo điểm nhấn."
+      },
+      {
+        "en": "What really draws me in is how differently a familiar corner looks depending on the weather and time of day.",
+        "vi": "Điều thực sự cuốn hút tôi là một góc phố quen thuộc lại trông khác hẳn tùy theo thời tiết và thời điểm trong ngày.",
+        "notesVi": "'Draws me in' là cụm tự nhiên diễn tả sự thu hút."
+      },
+      {
+        "en": "I love going out around {best_light_time}, when low sunlight stretches shadows across the pavement and softens harsh colors.",
+        "vi": "Tôi thích ra ngoài vào khoảng {best_light_time}, khi nắng xiên kéo dài bóng đổ trên vỉa hè và làm dịu những gam màu gắt.",
+        "notesVi": "Miêu tả ánh sáng giàu tính thị giác."
+      },
+      {
+        "en": "I rarely ask anyone to pose; instead, I wait a few seconds for clean framing and capture {favorite_subject}.",
+        "vi": "Tôi hiếm khi nhờ ai tạo dáng; thay vào đó, tôi chờ vài giây để có khung hình gọn rồi chụp {favorite_subject}.",
+        "notesVi": "Thể hiện sự kiên nhẫn trong nhiếp ảnh đời thường."
+      },
+      {
+        "en": "Because a phone is always in my pocket, I can catch brief seasonal moments, like fresh green leaves or wet reflections on the road, before they disappear.",
+        "vi": "Vì điện thoại luôn nằm trong túi, tôi có thể bắt kịp những khoảnh khắc ngắn theo mùa như lá non xanh mướt hay bóng nước phản chiếu trên mặt đường trước khi chúng biến mất.",
+        "notesVi": "Ưu điểm thực tế của việc chụp bằng điện thoại."
+      },
+      {
+        "en": "Back at home, I pick only one or two keepers per walk, adjust the brightness slightly, and file them into {storage_or_album}.",
+        "vi": "Về nhà, tôi chỉ giữ lại một hai tấm đẹp nhất mỗi buổi đi bộ, chỉnh nhẹ độ sáng rồi xếp vào {storage_or_album}.",
+        "notesVi": "'Keepers' là từ tự nhiên chỉ những bức ảnh đáng giữ lại."
+      },
+      {
+        "en": "Looking back at those albums months later feels like reading a visual diary of ordinary days.",
+        "vi": "Xem lại những tập ảnh đó vài tháng sau có cảm giác như đang đọc một cuốn nhật ký bằng hình ảnh của những ngày bình dị.",
+        "notesVi": "'Visual diary' là hình ảnh kết bài rất đẹp."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "what really draws me in", "vi": "điều thực sự thu hút tôi" },
+      { "en": "softens harsh colors", "vi": "làm dịu những gam màu gắt" },
+      { "en": "clean framing", "vi": "bố cục khung hình gọn gàng" },
+      { "en": "catch brief seasonal moments", "vi": "bắt kịp những khoảnh khắc ngắn theo mùa" },
+      { "en": "a visual diary of ordinary days", "vi": "nhật ký bằng hình ảnh của những ngày bình thường" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Has smartphone photography replaced traditional cameras for everyday people?",
+        "questionVi": "Chụp ảnh bằng điện thoại đã thay thế máy ảnh truyền thống với người dùng phổ thông chưa?",
+        "sampleAnswerEn": "For casual daily moments, yes, because phones are always within reach and handle lighting well, though professional cameras still lead in sports and studio work.",
+        "sampleAnswerVi": "Với những khoảnh khắc hằng ngày thì rồi, vì điện thoại luôn sẵn trong tay và xử lý ánh sáng tốt, dù máy ảnh chuyên dụng vẫn vượt trội ở chụp thể thao hay phòng thu."
+      },
+      {
+        "questionEn": "Why do people like sharing photos of ordinary places?",
+        "questionVi": "Vì sao mọi người thích chia sẻ ảnh về những nơi chốn bình thường?",
+        "sampleAnswerEn": "Everyday scenes feel relatable and remind viewers of quiet beauty in their own neighborhoods.",
+        "sampleAnswerVi": "Những khung cảnh đời thường tạo cảm giác gần gũi và nhắc người xem nhớ tới vẻ đẹp yên bình ngay quanh khu sống của họ."
+      },
+      {
+        "questionEn": "Do people take too many photos today without actually enjoying the moment?",
+        "questionVi": "Ngày nay mọi người có đang chụp quá nhiều ảnh mà quên tận hưởng khoảnh khắc thật không?",
+        "sampleAnswerEn": "Sometimes yes, especially at concerts or tourist spots, so I try to take just one or two quick shots and then put my phone away.",
+        "sampleAnswerVi": "Đôi khi đúng là vậy, nhất là ở buổi hòa nhạc hay điểm du lịch, nên tôi cố gắng chỉ chụp một hai tấm nhanh rồi cất điện thoại đi."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bạn thường chụp ảnh ở {favorite_neighborhood_or_park} vào khung giờ {best_light_time} vì sao?",
+      "Chủ thể {favorite_subject} và các khoảnh khắc theo mùa nào hay lọt vào ống kính?",
+      "Cách bạn lọc ảnh và lưu vào {storage_or_album} sau mỗi lần đi dạo là gì?",
+      "Cụm so sánh ở câu cuối cùng nói về ý nghĩa của bộ ảnh là gì?"
+    ]
+  },
+  {
+    "id": "ps-32",
+    "group": "hobbies_tech",
+    "groupLabelVi": "Sở thích và công nghệ",
+    "titleVi": "Quản lý lịch học và ghi chú cá nhân bằng công cụ số",
+    "titleEn": "Managing personal study schedule and notes digitally",
+    "isNarrativeChronological": false,
+    "summaryVi": "Thói quen tổ chức lịch học và ghi chú cá nhân bằng ứng dụng số, chia các mục tiêu lớn theo tuần thành từng phiên tập trung 25 phút để không bị quá tải.",
+    "memoryKeywords": [
+      { "en": "digital study planner", "vi": "bộ kế hoạch học tập trên công cụ số" },
+      { "en": "break big targets down", "vi": "chia nhỏ mục tiêu lớn" },
+      { "en": "25-minute focus blocks", "vi": "các phiên tập trung 25 phút" },
+      { "en": "searchable notes", "vi": "ghi chú dễ tìm kiếm lại" },
+      { "en": "avoid feeling overwhelmed", "vi": "tránh cảm giác quá tải" },
+      { "en": "weekly review habit", "vi": "thói quen rà soát mỗi tuần" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Công cụ chính: dùng {notes_or_calendar_app} để gom toàn bộ lịch học và ghi chú cho {main_study_goal} vào một chỗ.",
+      "Cách sắp xếp: phân loại theo {tag_or_folder_system} để cần là tìm thấy ngay trong vài giây.",
+      "Thói quen hằng tuần: dành 15 phút vào {weekly_review_day} chia mục tiêu lớn của tuần thành từng việc nhỏ.",
+      "Cách thực thi hằng ngày: làm theo từng phiên {focus_block_length} vừa sức, xong một phần thì đánh dấu gọn.",
+      "Kết quả: đầu óc nhẹ nhàng hơn vì không phải nhớ nhồi nhét và không thấy ngợp trước danh sách dài."
+    ],
+    "editableSlots": [
+      {
+        "key": "notes_or_calendar_app",
+        "labelVi": "Ứng dụng ghi chú hoặc lịch biểu",
+        "placeholderVi": "Ví dụ: ứng dụng lịch kết hợp ghi chú dạng văn bản đơn giản",
+        "illustrativeDefaultEn": "a simple calendar paired with plain text notes",
+        "illustrativeDefaultVi": "ứng dụng lịch đơn giản kết hợp ghi chú văn bản gọn nhẹ",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "weekly_review_day",
+        "labelVi": "Ngày rà soát kế hoạch tuần",
+        "placeholderVi": "Ví dụ: tối Chủ nhật hằng tuần",
+        "illustrativeDefaultEn": "every Sunday evening",
+        "illustrativeDefaultVi": "tối Chủ nhật hằng tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "focus_block_length",
+        "labelVi": "Độ dài mỗi phiên học tập trung",
+        "placeholderVi": "Ví dụ: những phiên 25 phút",
+        "illustrativeDefaultEn": "twenty-five-minute focus blocks",
+        "illustrativeDefaultVi": "các phiên tập trung hai mươi lăm phút",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "main_study_goal",
+        "labelVi": "Mục tiêu học tập chính hiện tại",
+        "placeholderVi": "Ví dụ: ôn luyện ngoại ngữ và bài tập chuyên ngành",
+        "illustrativeDefaultEn": "my language practice and coursework deadlines",
+        "illustrativeDefaultVi": "việc luyện ngoại ngữ và các hạn nộp bài môn học",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "tag_or_folder_system",
+        "labelVi": "Cách phân loại thư mục hoặc nhãn",
+        "placeholderVi": "Ví dụ: ba nhóm việc cần làm, tài liệu tham khảo và ghi chú ôn tập",
+        "illustrativeDefaultEn": "three simple folders for weekly tasks, reference summaries, and review logs",
+        "illustrativeDefaultVi": "ba thư mục đơn giản gồm việc trong tuần, tóm tắt tài liệu và nhật ký ôn tập",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "Managing my study schedule and notes digitally helps me stay organized without stress. I rely on {notes_or_calendar_app} to keep track of {main_study_goal}. Every {weekly_review_day}, I spend fifteen minutes breaking big weekly goals down into small, clear tasks. During the week, I work through them in {focus_block_length} with short breaks in between. I also organize my files using {tag_or_folder_system} so I can search and find any note in seconds. Because everything has a clear place, my workload never feels overwhelming.",
+    "accessibleSentences": [
+      {
+        "en": "Managing my study schedule and notes digitally helps me stay organized without stress.",
+        "vi": "Quản lý lịch học và ghi chú bằng công cụ số giúp tôi giữ mọi thứ ngăn nắp mà không bị căng thẳng.",
+        "notesVi": "Mở bài trực tiếp cho chủ đề công nghệ, học tập hoặc quản lý thời gian."
+      },
+      {
+        "en": "I rely on {notes_or_calendar_app} to keep track of {main_study_goal}.",
+        "vi": "Tôi dùng {notes_or_calendar_app} để theo dõi {main_study_goal}.",
+        "notesVi": "Giới thiệu công cụ và mục tiêu chính."
+      },
+      {
+        "en": "Every {weekly_review_day}, I spend fifteen minutes breaking big weekly goals down into small, clear tasks.",
+        "vi": "Mỗi {weekly_review_day}, tôi dành mười lăm phút chia nhỏ các mục tiêu lớn trong tuần thành những đầu việc rõ ràng.",
+        "notesVi": "Thói quen rà soát định kỳ."
+      },
+      {
+        "en": "During the week, I work through them in {focus_block_length} with short breaks in between.",
+        "vi": "Trong tuần, tôi giải quyết từng việc theo {focus_block_length} xen kẽ các quãng nghỉ ngắn.",
+        "notesVi": "Phương pháp chia phiên tập trung 25 phút."
+      },
+      {
+        "en": "I also organize my files using {tag_or_folder_system} so I can search and find any note in seconds.",
+        "vi": "Tôi cũng sắp xếp tài liệu theo {tag_or_folder_system} để có thể tìm thấy bất kỳ ghi chú nào chỉ trong vài giây.",
+        "notesVi": "Ưu điểm tìm kiếm nhanh của ghi chú số."
+      },
+      {
+        "en": "Because everything has a clear place, my workload never feels overwhelming.",
+        "vi": "Vì mọi thứ đều có vị trí rõ ràng, khối lượng bài vở không bao giờ khiến tôi thấy quá tải.",
+        "notesVi": "Kết bài nhấn mạnh sự nhẹ đầu."
+      }
+    ],
+    "fullSpeakingVersionEn": "One digital habit that completely changed how I handle busy weeks is keeping my schedule and study notes inside a clean, lightweight system. In the past, I used sticky notes and scattered paper notebooks, which meant I constantly forgot where I wrote an idea down. Now I stick to {notes_or_calendar_app} to manage {main_study_goal}. Rather than chasing complicated templates full of colors, I rely on {tag_or_folder_system}, so searching for a topic takes two seconds. The key step happens {weekly_review_day}: I look at my large weekly targets and slice them into concrete {focus_block_length}. For example, instead of writing a scary line like 'prepare essay', I write 'outline two body paragraphs - 25 minutes'. Seeing tasks broken into bite-sized blocks removes the urge to procrastinate. On busy weekdays, I just open today's short list, run a quiet timer, and cross things off one by one. Having a trusted digital system frees up my memory so I can focus fully on the task in front of me.",
+    "fullSentences": [
+      {
+        "en": "One digital habit that completely changed how I handle busy weeks is keeping my schedule and study notes inside a clean, lightweight system.",
+        "vi": "Một thói quen số hóa đã thay đổi hoàn toàn cách tôi xử lý những tuần bận rộn là giữ lịch trình và ghi chú học tập trong một hệ thống gọn nhẹ, sạch sẽ.",
+        "notesVi": "Mở bài mượt mà, nhấn mạnh sự gọn nhẹ."
+      },
+      {
+        "en": "In the past, I used sticky notes and scattered paper notebooks, which meant I constantly forgot where I wrote an idea down.",
+        "vi": "Trước đây, tôi dùng giấy nhớ và nhiều cuốn vở rải rác, nên cứ liên tục quên mất mình đã ghi một ý tưởng ở đâu.",
+        "notesVi": "Lý do chuyển sang công cụ số."
+      },
+      {
+        "en": "Now I stick to {notes_or_calendar_app} to manage {main_study_goal}.",
+        "vi": "Hiện tại tôi gắn bó với {notes_or_calendar_app} để quản lý {main_study_goal}.",
+        "notesVi": "Nêu công cụ sử dụng ổn định."
+      },
+      {
+        "en": "Rather than chasing complicated templates full of colors, I rely on {tag_or_folder_system}, so searching for a topic takes two seconds.",
+        "vi": "Thay vì chạy theo các mẫu bảng biểu phức tạp đầy màu sắc, tôi dùng {tag_or_folder_system}, nên tìm một chủ đề chỉ mất hai giây.",
+        "notesVi": "Tránh bẫy trang trí cầu kỳ mà thiếu hiệu quả."
+      },
+      {
+        "en": "The key step happens {weekly_review_day}: I look at my large weekly targets and slice them into concrete {focus_block_length}.",
+        "vi": "Bước quan trọng nhất diễn ra vào {weekly_review_day}: tôi nhìn các mục tiêu lớn trong tuần rồi cắt nhỏ chúng thành từng {focus_block_length} cụ thể.",
+        "notesVi": "'Slice them into...' tạo hình ảnh chia nhỏ rõ ràng."
+      },
+      {
+        "en": "For example, instead of writing a scary line like 'prepare essay', I write 'outline two body paragraphs - 25 minutes'.",
+        "vi": "Ví dụ, thay vì ghi một dòng nghe đáng ngại như 'chuẩn bị bài luận', tôi ghi 'lập dàn ý hai đoạn thân bài - 25 phút'.",
+        "notesVi": "Ví dụ minh họa cụ thể giúp bài nói cực kỳ thuyết phục."
+      },
+      {
+        "en": "Seeing tasks broken into bite-sized blocks removes the urge to procrastinate.",
+        "vi": "Nhìn thấy công việc được chia thành các khối vừa miệng giúp xóa bỏ cảm giác muốn trì hoãn.",
+        "notesVi": "'Bite-sized blocks' là cụm nói hay cho đầu việc nhỏ."
+      },
+      {
+        "en": "On busy weekdays, I just open today's short list, run a quiet timer, and cross things off one by one.",
+        "vi": "Vào những ngày trong tuần bận rộn, tôi chỉ mở danh sách ngắn của hôm nay, bật đồng hồ đếm yên tĩnh và gạch xong từng việc một.",
+        "notesVi": "Mô tả thao tác hằng ngày rất thực tế."
+      },
+      {
+        "en": "Having a trusted digital system frees up my memory so I can focus fully on the task in front of me.",
+        "vi": "Có một hệ thống số đáng tin cậy giúp giải phóng trí nhớ để tôi tập trung trọn vẹn vào việc ngay trước mắt.",
+        "notesVi": "Chốt lại bằng lợi ích nhận thức."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "scattered paper notebooks", "vi": "những cuốn vở giấy rải rác" },
+      { "en": "chasing complicated templates", "vi": "chạy theo các mẫu trình bày phức tạp" },
+      { "en": "broken into bite-sized blocks", "vi": "chia thành các phần nhỏ vừa sức" },
+      { "en": "removes the urge to procrastinate", "vi": "xóa bỏ cảm giác muốn trì hoãn" },
+      { "en": "frees up my memory", "vi": "giải phóng trí nhớ" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do some people fail when they start using digital planning apps?",
+        "questionVi": "Vì sao một số người bỏ cuộc khi mới dùng ứng dụng lập kế hoạch số?",
+        "sampleAnswerEn": "Many spend hours decorating complicated dashboards instead of keeping simple lists, so updating the app starts feeling like extra homework.",
+        "sampleAnswerVi": "Nhiều người mất hàng giờ trang trí bảng điều khiển phức tạp thay vì giữ danh sách đơn giản, khiến việc cập nhật ứng dụng trở thành thêm một bài tập nặng nề."
+      },
+      {
+        "questionEn": "Do you prefer digital notes or paper notebooks?",
+        "questionVi": "Bạn thích ghi chú số hay sổ giấy hơn?",
+        "sampleAnswerEn": "I use paper for quick sketches while brainstorming, then store permanent summaries digitally because searching by keyword is effortless.",
+        "sampleAnswerVi": "Tôi dùng giấy để phác nhanh khi nghĩ ý, rồi lưu bản tóm tắt lâu dài trên công cụ số vì tìm lại theo từ khóa rất nhẹ nhàng."
+      },
+      {
+        "questionEn": "How does breaking tasks into 25-minute blocks help students?",
+        "questionVi": "Việc chia bài tập thành các phiên 25 phút giúp học sinh sinh viên thế nào?",
+        "sampleAnswerEn": "Twenty-five minutes feels short enough to start immediately without dread, which makes getting through difficult subjects much easier.",
+        "sampleAnswerVi": "Hai mươi lăm phút đủ ngắn để bắt đầu ngay mà không thấy ngán, nhờ vậy việc xử lý các môn khó trở nên dễ dàng hơn nhiều."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Trước khi dùng {notes_or_calendar_app}, bạn gặp bất tiện gì với giấy nhớ?",
+      "Bạn tổ chức ghi chú theo {tag_or_folder_system} ra sao để tìm kiếm nhanh?",
+      "Vào {weekly_review_day}, bạn biến mục tiêu lớn thành {focus_block_length} như thế nào?",
+      "Ví dụ cụ thể thay cho dòng 'prepare essay' trong bài nói là gì?"
+    ]
+  }
+]

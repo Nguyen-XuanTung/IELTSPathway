@@ -25,4 +25,18 @@ if (fs.existsSync(translationsSrc)) {
   fs.cpSync(translationsSrc, translationsDest, { recursive: true });
 }
 
+const playbookSrc = path.resolve("content/playbook");
+const playbookDest = path.resolve("dist/client/_playbook");
+if (fs.existsSync(playbookSrc)) {
+  fs.rmSync(playbookDest, { recursive: true, force: true });
+  fs.cpSync(playbookSrc, playbookDest, { recursive: true });
+}
+
+const discoverySrc = path.resolve("content/discovery");
+const discoveryDest = path.resolve("dist/client/_discovery");
+if (fs.existsSync(discoverySrc)) {
+  fs.rmSync(discoveryDest, { recursive: true, force: true });
+  fs.cpSync(discoverySrc, discoveryDest, { recursive: true });
+}
+
 console.log("Server bundle built to dist/server/index.js");

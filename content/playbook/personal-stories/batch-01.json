@@ -1,0 +1,1281 @@
+[
+  {
+    "id": "ps-01",
+    "group": "people",
+    "groupLabelVi": "Con người",
+    "titleVi": "Người hướng dẫn tận tâm trong học tập và lập trình",
+    "titleEn": "A dedicated mentor in study and programming",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một người hướng dẫn gần gũi đã dạy cách gỡ lỗi có hệ thống và xây dựng thói quen tự học bền vững qua một dự án thực hành.",
+    "memoryKeywords": [
+      { "en": "approachable mentor", "vi": "người hướng dẫn dễ gần" },
+      { "en": "step-by-step debugging", "vi": "gỡ lỗi từng bước" },
+      { "en": "patient guidance", "vi": "hướng dẫn kiên nhẫn" },
+      { "en": "structured study habit", "vi": "thói quen học có cấu trúc" },
+      { "en": "isolate the root cause", "vi": "khoanh vùng nguyên nhân gốc" },
+      { "en": "constructive feedback", "vi": "góp ý mang tính xây dựng" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Người đó là ai: {mentor_name}, quen biết trong hoàn cảnh {meeting_context}.",
+      "Ấn tượng ban đầu: điềm tĩnh, giải thích dễ hiểu, không làm người mới bị ngợp.",
+      "Kỷ niệm đáng nhớ: giúp sửa một lỗi khó trong dự án {project_topic} vào thời điểm {study_period}.",
+      "Cách họ hướng dẫn: không viết code hộ mà chỉ cách đọc thông báo lỗi và chia nhỏ vấn đề.",
+      "Ảnh hưởng lâu dài: giúp mình giữ thói quen ghi chép lỗi và tự kiểm tra trước khi hỏi."
+    ],
+    "editableSlots": [
+      {
+        "key": "mentor_name",
+        "labelVi": "Tên hoặc cách gọi người hướng dẫn",
+        "placeholderVi": "Nhập tên thật hoặc biệt danh người hướng dẫn của bạn",
+        "illustrativeDefaultEn": "Anh Minh",
+        "illustrativeDefaultVi": "Anh Minh",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "meeting_context",
+        "labelVi": "Hoàn cảnh quen biết",
+        "placeholderVi": "Ví dụ: một lớp lập trình cuối tuần hoặc câu lạc bộ sinh viên",
+        "illustrativeDefaultEn": "a weekend coding study group",
+        "illustrativeDefaultVi": "một nhóm học lập trình cuối tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "project_topic",
+        "labelVi": "Dự án hoặc bài tập bạn đang làm",
+        "placeholderVi": "Ví dụ: ứng dụng quản lý từ vựng hoặc bài tập web nhỏ",
+        "illustrativeDefaultEn": "a small vocabulary tracker web app",
+        "illustrativeDefaultVi": "một ứng dụng web nhỏ để theo dõi từ vựng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "study_period",
+        "labelVi": "Khoảng thời gian xảy ra",
+        "placeholderVi": "Ví dụ: năm ngoái hoặc học kỳ đầu tiên",
+        "illustrativeDefaultEn": "about a year ago",
+        "illustrativeDefaultVi": "khoảng một năm trước",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "One person who helped me improve how I study is {mentor_name}, whom I met in {meeting_context} {study_period}. At that time, I was building {project_topic} and kept getting stuck on small bugs that made me feel frustrated. Instead of fixing the code for me, {mentor_name} sat down and showed me how to read error messages line by line. They also encouraged me to keep a simple notebook of mistakes I had made so I would not repeat them. Because of that habit, I became much calmer when facing difficult tasks in both programming and English.",
+    "accessibleSentences": [
+      {
+        "id": "ps-01-a1",
+        "en": "One person who helped me improve how I study is {mentor_name}, whom I met in {meeting_context} {study_period}.",
+        "vi": "Một người đã giúp tôi cải thiện cách học là {mentor_name}, người tôi gặp trong {meeting_context} vào {study_period}."
+      },
+      {
+        "id": "ps-01-a2",
+        "en": "At that time, I was building {project_topic} and kept getting stuck on small bugs that made me feel frustrated.",
+        "vi": "Lúc đó, tôi đang làm {project_topic} và liên tục bị kẹt ở những lỗi nhỏ khiến tôi thấy nản."
+      },
+      {
+        "id": "ps-01-a3",
+        "en": "Instead of fixing the code for me, {mentor_name} sat down and showed me how to read error messages line by line.",
+        "vi": "Thay vì sửa code hộ tôi, {mentor_name} ngồi xuống và chỉ tôi cách đọc thông báo lỗi từng dòng một."
+      },
+      {
+        "id": "ps-01-a4",
+        "en": "They also encouraged me to keep a simple notebook of mistakes I had made so I would not repeat them.",
+        "vi": "Họ cũng khuyến khích tôi giữ một cuốn sổ đơn giản ghi lại các lỗi đã gặp để không lặp lại nữa."
+      },
+      {
+        "id": "ps-01-a5",
+        "en": "Because of that habit, I became much calmer when facing difficult tasks in both programming and English.",
+        "vi": "Nhờ thói quen đó, tôi bình tĩnh hơn nhiều khi đối mặt với các nhiệm vụ khó trong cả lập trình lẫn tiếng Anh."
+      }
+    ],
+    "fullSpeakingVersionEn": "A person who had a real impact on my study habits is {mentor_name}, an approachable mentor I first met in {meeting_context} {study_period}. When I started out, I often rushed into writing code without planning, so whenever something broke, I felt completely lost. One afternoon, I was struggling with {project_topic} and spent hours guessing random fixes that only made things worse. {mentor_name} noticed how stressed I looked, pulled up a chair, and asked me to explain what each part of my program was supposed to do. Rather than typing the solution for me, {mentor_name} walked me through testing one small piece at a time until we isolated the root cause. After that session, they suggested I spend ten minutes at the end of every study block writing down what went wrong and how I solved it. That structured routine changed how I learn everything, because now I review my English grammar and speaking errors in the exact same step-by-step way.",
+    "fullSentences": [
+      {
+        "id": "ps-01-f1",
+        "en": "A person who had a real impact on my study habits is {mentor_name}, an approachable mentor I first met in {meeting_context} {study_period}.",
+        "vi": "Một người có ảnh hưởng thực sự đến thói quen học của tôi là {mentor_name}, một người hướng dẫn dễ gần mà tôi gặp lần đầu trong {meeting_context} vào {study_period}."
+      },
+      {
+        "id": "ps-01-f2",
+        "en": "When I started out, I often rushed into writing code without planning, so whenever something broke, I felt completely lost.",
+        "vi": "Khi mới bắt đầu, tôi thường lao vào viết code mà không lập kế hoạch, nên mỗi khi có gì bị hỏng, tôi thấy hoàn toàn bối rối."
+      },
+      {
+        "id": "ps-01-f3",
+        "en": "One afternoon, I was struggling with {project_topic} and spent hours guessing random fixes that only made things worse.",
+        "vi": "Một buổi chiều nọ, tôi vật lộn với {project_topic} và mất hàng giờ đoán sửa bừa bãi khiến mọi thứ chỉ tệ hơn."
+      },
+      {
+        "id": "ps-01-f4",
+        "en": "{mentor_name} noticed how stressed I looked, pulled up a chair, and asked me to explain what each part of my program was supposed to do.",
+        "vi": "{mentor_name} nhận ra tôi trông căng thẳng thế nào, kéo ghế ngồi cạnh và bảo tôi giải thích từng phần trong chương trình đáng ra phải làm gì."
+      },
+      {
+        "id": "ps-01-f5",
+        "en": "Rather than typing the solution for me, {mentor_name} walked me through testing one small piece at a time until we isolated the root cause.",
+        "vi": "Thay vì gõ sẵn lời giải cho tôi, {mentor_name} hướng dẫn tôi kiểm tra từng phần nhỏ một cho đến khi khoanh vùng được nguyên nhân gốc."
+      },
+      {
+        "id": "ps-01-f6",
+        "en": "After that session, they suggested I spend ten minutes at the end of every study block writing down what went wrong and how I solved it.",
+        "vi": "Sau buổi đó, họ gợi ý tôi dành mười phút cuối mỗi buổi học để ghi lại lỗi đã gặp và cách tôi xử lý."
+      },
+      {
+        "id": "ps-01-f7",
+        "en": "That structured routine changed how I learn everything, because now I review my English grammar and speaking errors in the exact same step-by-step way.",
+        "vi": "Thói quen có cấu trúc đó đã thay đổi cách tôi học mọi thứ, vì giờ tôi rà soát lỗi ngữ pháp và kỹ năng nói tiếng Anh theo đúng quy trình từng bước như vậy."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "had a real impact on my study habits", "vi": "có ảnh hưởng thực sự tới thói quen học của tôi" },
+      { "en": "rushed into doing something without planning", "vi": "lao vào làm việc gì đó mà không lập kế hoạch" },
+      { "en": "walked me through testing one small piece at a time", "vi": "hướng dẫn tôi kiểm tra từng phần nhỏ một" },
+      { "en": "isolated the root cause", "vi": "khoanh vùng được nguyên nhân gốc" },
+      { "en": "in the exact same step-by-step way", "vi": "theo đúng cách từng bước như vậy" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "What qualities make someone a good teacher or mentor?",
+        "questionVi": "Những phẩm chất nào giúp một người trở thành thầy cô hoặc người hướng dẫn tốt?",
+        "sampleAnswerEn": "I think patience and clear communication matter most. A good mentor explains ideas in plain language and lets learners try solving problems themselves instead of just handing out answers.",
+        "sampleAnswerVi": "Tôi nghĩ sự kiên nhẫn và cách truyền đạt rõ ràng quan trọng nhất. Người hướng dẫn tốt giải thích ý tưởng bằng ngôn ngữ dễ hiểu và để người học tự thử giải quyết vấn đề thay vì chỉ đưa sẵn đáp án."
+      },
+      {
+        "questionEn": "Do you prefer learning from a mentor in person or online?",
+        "questionVi": "Bạn thích học từ người hướng dẫn trực tiếp hay trực tuyến hơn?",
+        "sampleAnswerEn": "For complex troubleshooting, in-person sessions feel easier because someone can point directly at what is happening on screen. However, online resources are great when I want to review explanations at my own pace.",
+        "sampleAnswerVi": "Với việc xử lý lỗi phức tạp, gặp trực tiếp thấy dễ hơn vì họ có thể chỉ thẳng vào những gì đang diễn ra trên màn hình. Tuy nhiên, tài nguyên trực tuyến rất tiện khi tôi muốn xem lại phần giải thích theo tốc độ của riêng mình."
+      },
+      {
+        "questionEn": "Are you still in touch with this person today?",
+        "questionVi": "Hiện tại bạn có còn giữ liên lạc với người này không?",
+        "sampleAnswerEn": "Yes, we still message occasionally when I finish a new personal project or need quick advice on study priorities.",
+        "sampleAnswerVi": "Có, chúng tôi vẫn thỉnh thoảng nhắn tin khi tôi hoàn thành một dự án cá nhân mới hoặc cần lời khuyên nhanh về thứ tự ưu tiên học tập."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Mở đầu: giới thiệu {mentor_name}, nơi quen ({meeting_context}) và thời điểm ({study_period}).",
+      "Vấn đề trước đó: bạn từng làm gì khi gặp lỗi với {project_topic}?",
+      "Hành động cụ thể: {mentor_name} đã từ chối làm thay điều gì và hướng dẫn từng bước ra sao?",
+      "Thói quen mới: quy tắc 10 phút cuối buổi học là gì?",
+      "Kết nối với hiện tại: cách học đó giúp gì cho việc học lập trình và tiếng Anh của bạn?"
+    ]
+  },
+  {
+    "id": "ps-02",
+    "group": "people",
+    "groupLabelVi": "Con người",
+    "titleVi": "Người bạn thân giữ bình tĩnh khi gặp sự cố",
+    "titleEn": "A close friend who stays calm under pressure",
+    "isNarrativeChronological": true,
+    "summaryVi": "Một người bạn thân không hề hoảng loạn khi kế hoạch dự án hoặc chuyến đi gặp trục trặc bất ngờ, mà nhanh chóng sắp xếp phương án dự phòng.",
+    "memoryKeywords": [
+      { "en": "level-headed", "vi": "điềm tĩnh, sáng suốt" },
+      { "en": "unexpected setback", "vi": "trục trặc bất ngờ" },
+      { "en": "backup plan", "vi": "phương án dự phòng" },
+      { "en": "keep a cool head", "vi": "giữ cái đầu lạnh" },
+      { "en": "practical priorities", "vi": "ưu tiên thực tế" },
+      { "en": "reassuring presence", "vi": "sự hiện diện giúp yên tâm" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Nhân vật: {friend_name}, quen nhau được {friendship_duration}.",
+      "Bối cảnh sự cố: trong {shared_event} tại {event_location}.",
+      "Điều gì hỏng: thiết bị hoặc lịch trình gặp sự cố sát giờ.",
+      "Phản ứng của bạn ấy: không đổ lỗi, hít thở sâu, liệt kê nhanh việc cần làm trước.",
+      "Kết quả & bài học: xử lý ổn thỏa và học được cách giữ bình tĩnh khi gặp áp lực."
+    ],
+    "editableSlots": [
+      {
+        "key": "friend_name",
+        "labelVi": "Tên người bạn thân",
+        "placeholderVi": "Nhập tên hoặc biệt danh người bạn của bạn",
+        "illustrativeDefaultEn": "Huy",
+        "illustrativeDefaultVi": "Huy",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "friendship_duration",
+        "labelVi": "Thời gian quen biết",
+        "placeholderVi": "Ví dụ: gần bốn năm hoặc từ hồi cấp ba",
+        "illustrativeDefaultEn": "nearly four years",
+        "illustrativeDefaultVi": "gần bốn năm",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "shared_event",
+        "labelVi": "Sự kiện hoặc dự án làm chung",
+        "placeholderVi": "Ví dụ: buổi thuyết trình nhóm hoặc chuyến đi cuối tuần",
+        "illustrativeDefaultEn": "a student tech demo presentation",
+        "illustrativeDefaultVi": "một buổi trình bày sản phẩm công nghệ sinh viên",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "event_location",
+        "labelVi": "Địa điểm xảy ra sự việc",
+        "placeholderVi": "Ví dụ: hội trường trường hoặc bến xe",
+        "illustrativeDefaultEn": "a university seminar room",
+        "illustrativeDefaultVi": "một phòng hội thảo của trường",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A close friend I really admire is {friend_name}, whom I have known for {friendship_duration}. {friend_name} is normally quiet, yet stays remarkably calm whenever things go wrong. For instance, during {shared_event} at {event_location}, our main file stopped opening just fifteen minutes before we had to start. While I started panicking, {friend_name} immediately opened a backup copy on their phone and checked what equipment was available in the room. Thanks to their clear thinking, we delivered everything smoothly on time, and I learned not to waste energy worrying during emergencies.",
+    "accessibleSentences": [
+      {
+        "id": "ps-02-a1",
+        "en": "A close friend I really admire is {friend_name}, whom I have known for {friendship_duration}.",
+        "vi": "Một người bạn thân tôi rất quý trọng là {friend_name}, người tôi đã quen được {friendship_duration}."
+      },
+      {
+        "id": "ps-02-a2",
+        "en": "{friend_name} is normally quiet, yet stays remarkably calm whenever things go wrong.",
+        "vi": "{friend_name} bình thường ít nói, nhưng lại giữ bình tĩnh đáng nể mỗi khi mọi việc gặp trục trặc."
+      },
+      {
+        "id": "ps-02-a3",
+        "en": "For instance, during {shared_event} at {event_location}, our main file stopped opening just fifteen minutes before we had to start.",
+        "vi": "Chẳng hạn, trong {shared_event} tại {event_location}, tệp chính của chúng tôi bỗng không mở được chỉ mười lăm phút trước lúc bắt đầu."
+      },
+      {
+        "id": "ps-02-a4",
+        "en": "While I started panicking, {friend_name} immediately opened a backup copy on their phone and checked what equipment was available in the room.",
+        "vi": "Trong lúc tôi bắt đầu hoảng, {friend_name} lập tức mở bản sao lưu trên điện thoại và kiểm tra xem trong phòng có sẵn thiết bị gì."
+      },
+      {
+        "id": "ps-02-a5",
+        "en": "Thanks to their clear thinking, we delivered everything smoothly on time, and I learned not to waste energy worrying during emergencies.",
+        "vi": "Nhờ tư duy tỉnh táo của bạn ấy, chúng tôi đã hoàn thành suôn sẻ đúng giờ, và tôi học được cách không lãng phí sức lực để lo lắng khi có sự cố."
+      }
+    ],
+    "fullSpeakingVersionEn": "Whenever I think of someone who stays calm under pressure, my close friend {friend_name} comes to mind right away. We have been friends for {friendship_duration}, and even though {friend_name} is quite soft-spoken in daily life, they are the most reliable person to have around during a crisis. I saw this clearly during {shared_event} at {event_location}. About fifteen minutes before our turn, the main version of our slides and notes suddenly refused to load properly on the shared computer. My heart started racing because I thought months of effort were about to fall apart. However, {friend_name} did not raise their voice or blame anyone for the technical glitch. Instead, they calmly pulled out a spare USB drive, pulled up an offline backup from the night before, and asked me to focus only on reviewing my opening lines. Within five minutes, everything was set up and ready to go. Watching {friend_name} handle that unexpected setback taught me that keeping a cool head is far more useful than stressing over what already went wrong.",
+    "fullSentences": [
+      {
+        "id": "ps-02-f1",
+        "en": "Whenever I think of someone who stays calm under pressure, my close friend {friend_name} comes to mind right away.",
+        "vi": "Mỗi khi nghĩ đến một người giữ bình tĩnh trước áp lực, người bạn thân {friend_name} hiện lên ngay trong đầu tôi."
+      },
+      {
+        "id": "ps-02-f2",
+        "en": "We have been friends for {friendship_duration}, and even though {friend_name} is quite soft-spoken in daily life, they are the most reliable person to have around during a crisis.",
+        "vi": "Chúng tôi đã làm bạn được {friendship_duration}, và dù {friend_name} thường ngày nói năng nhẹ nhàng, bạn ấy là người đáng tin cậy nhất khi xảy ra khủng hoảng."
+      },
+      {
+        "id": "ps-02-f3",
+        "en": "I saw this clearly during {shared_event} at {event_location}.",
+        "vi": "Tôi thấy rõ điều này trong {shared_event} tại {event_location}."
+      },
+      {
+        "id": "ps-02-f4",
+        "en": "About fifteen minutes before our turn, the main version of our slides and notes suddenly refused to load properly on the shared computer.",
+        "vi": "Khoảng mười lăm phút trước lượt của chúng tôi, bản trình chiếu và ghi chú chính bỗng dưng không tải đúng trên máy tính dùng chung."
+      },
+      {
+        "id": "ps-02-f5",
+        "en": "My heart started racing because I thought months of effort were about to fall apart.",
+        "vi": "Tim tôi đập nhanh vì tưởng công sức nhiều tháng sắp đổ sông đổ bể."
+      },
+      {
+        "id": "ps-02-f6",
+        "en": "However, {friend_name} did not raise their voice or blame anyone for the technical glitch.",
+        "vi": "Tuy nhiên, {friend_name} không hề lớn tiếng hay đổ lỗi cho ai về sự cố kỹ thuật đó."
+      },
+      {
+        "id": "ps-02-f7",
+        "en": "Instead, they calmly pulled out a spare USB drive, pulled up an offline backup from the night before, and asked me to focus only on reviewing my opening lines.",
+        "vi": "Thay vào đó, bạn ấy bình tĩnh rút một chiếc USB dự phòng, mở bản lưu ngoại tuyến từ tối hôm trước và bảo tôi chỉ tập trung xem lại phần mở đầu."
+      },
+      {
+        "id": "ps-02-f8",
+        "en": "Within five minutes, everything was set up and ready to go.",
+        "vi": "Chỉ trong vòng năm phút, mọi thứ đã được cài đặt xong xuôi và sẵn sàng."
+      },
+      {
+        "id": "ps-02-f9",
+        "en": "Watching {friend_name} handle that unexpected setback taught me that keeping a cool head is far more useful than stressing over what already went wrong.",
+        "vi": "Nhìn {friend_name} xử lý trục trặc bất ngờ đó dạy tôi rằng giữ cái đầu lạnh hữu ích hơn nhiều so với việc căng thẳng về chuyện đã lỡ xảy ra."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "stays calm under pressure", "vi": "giữ bình tĩnh dưới áp lực" },
+      { "en": "comes to mind right away", "vi": "hiện lên ngay trong đầu" },
+      { "en": "did not raise their voice or blame anyone", "vi": "không lớn tiếng hay đổ lỗi cho ai" },
+      { "en": "handle an unexpected setback", "vi": "xử lý một trục trặc bất ngờ" },
+      { "en": "keeping a cool head", "vi": "giữ được cái đầu lạnh" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do some people panic easily when plans change?",
+        "questionVi": "Tại sao một số người dễ hoảng loạn khi kế hoạch thay đổi?",
+        "sampleAnswerEn": "Usually it happens when people rely on a single plan and have no backup ready, so any small delay feels like total failure.",
+        "sampleAnswerVi": "Thường điều đó xảy ra khi người ta chỉ dựa vào một kế hoạch duy nhất mà không chuẩn bị phương án dự phòng, nên bất kỳ sự chậm trễ nhỏ nào cũng giống như thất bại hoàn toàn."
+      },
+      {
+        "questionEn": "Can calmness under pressure be learned, or is it just personality?",
+        "questionVi": "Sự bình tĩnh trước áp lực có thể học được hay chỉ do tính cách?",
+        "sampleAnswerEn": "Personality plays a part, of course, but habits matter too. Preparing checklists and backing up work ahead of time makes it much easier to stay composed.",
+        "sampleAnswerVi": "Tính cách tất nhiên có ảnh hưởng, nhưng thói quen cũng rất quan trọng. Việc chuẩn bị danh sách kiểm tra và sao lưu trước giúp giữ bình tĩnh dễ hơn nhiều."
+      },
+      {
+        "questionEn": "What do you usually look for in a close friend?",
+        "questionVi": "Bạn thường coi trọng điều gì ở một người bạn thân?",
+        "sampleAnswerEn": "Honesty and dependability are top of my list. It means a lot when a friend listens without judging and shows up when you genuinely need help.",
+        "sampleAnswerVi": "Sự chân thành và đáng tin cậy đứng đầu danh sách của tôi. Thật đáng quý khi một người bạn biết lắng nghe mà không phán xét và có mặt lúc bạn thực sự cần giúp."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu {friend_name}, thời gian chơi thân ({friendship_duration}) và tính cách thường ngày.",
+      "Kể bối cảnh {shared_event} ở {event_location} và chuyện gì xảy ra 15 phút trước giờ bắt đầu.",
+      "Mô tả phản ứng của bản thân bạn lúc đó so với phản ứng của {friend_name}.",
+      "Nêu 2 hành động cụ thể giúp {friend_name} cứu tình huống trong 5 phút.",
+      "Chốt lại bài học bạn rút ra về việc chuẩn bị và giữ bình tĩnh."
+    ]
+  },
+  {
+    "id": "ps-03",
+    "group": "people",
+    "groupLabelVi": "Con người",
+    "titleVi": "Người thân lớn tuổi với lời khuyên thực tế",
+    "titleEn": "An older relative with practical life advice",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một người thân lớn tuổi sống giản dị đã chia sẻ những lời khuyên rất thực tế về tiết kiệm, kiên nhẫn và kỷ luật hằng ngày.",
+    "memoryKeywords": [
+      { "en": "down-to-earth", "vi": "thực tế, gần gũi" },
+      { "en": "everyday discipline", "vi": "kỷ luật hằng ngày" },
+      { "en": "track small expenses", "vi": "theo dõi các khoản chi nhỏ" },
+      { "en": "steady routine", "vi": "nếp sinh hoạt đều đặn" },
+      { "en": "practical wisdom", "vi": "kinh nghiệm sống thực tế" },
+      { "en": "long-term mindset", "vi": "tư duy dài hạn" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Nhân vật: {relative_role} của mình, tên hoặc cách gọi là {relative_name}.",
+      "Hoàn cảnh sống: làm công việc {relative_occupation} nhiều năm và giữ nếp sống gọn gàng.",
+      "Lời khuyên cụ thể: liên quan đến {advice_topic} khi mình chuẩn bị bước vào giai đoạn tự lập.",
+      "Cách thực hành: quy tắc đơn giản, dễ làm theo mỗi ngày chứ không nói lý thuyết suông.",
+      "Ý nghĩa hiện tại: giúp mình quản lý thời gian và chi tiêu tỉnh táo hơn."
+    ],
+    "editableSlots": [
+      {
+        "key": "relative_role",
+        "labelVi": "Vai vế người thân",
+        "placeholderVi": "Ví dụ: chú, bác, ông ngoại hoặc bà nội",
+        "illustrativeDefaultEn": "uncle",
+        "illustrativeDefaultVi": "chú",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "relative_name",
+        "labelVi": "Tên gọi hoặc biệt danh người thân",
+        "placeholderVi": "Nhập tên gọi trong gia đình",
+        "illustrativeDefaultEn": "Chu Hung",
+        "illustrativeDefaultVi": "Chú Hùng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "relative_occupation",
+        "labelVi": "Nghề nghiệp hoặc thói quen nổi bật",
+        "placeholderVi": "Ví dụ: thợ cơ khí hoặc người buôn bán nhỏ",
+        "illustrativeDefaultEn": "a small repair shop owner",
+        "illustrativeDefaultVi": "chủ một tiệm sửa chữa nhỏ",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "advice_topic",
+        "labelVi": "Chủ đề lời khuyên thực tế",
+        "placeholderVi": "Ví dụ: quản lý tiền tiêu vặt hoặc giữ kỷ luật buổi sáng",
+        "illustrativeDefaultEn": "tracking daily spending and waiting before buying gadgets",
+        "illustrativeDefaultVi": "ghi chép chi tiêu hằng ngày và chờ vài ngày trước khi mua đồ công nghệ",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "An older relative I respect deeply is my {relative_role}, {relative_name}, who worked for years as {relative_occupation}. Despite having a busy schedule, {relative_name} has always kept a steady daily routine and never speaks in complicated words. When I became more independent with my own budget, {relative_name} gave me simple advice about {advice_topic}. Instead of lecturing me, they showed me a small paper notebook where they recorded everyday expenses and repairs. Following that habit helped me avoid impulse purchases and focus my money on study tools I genuinely need.",
+    "accessibleSentences": [
+      {
+        "id": "ps-03-a1",
+        "en": "An older relative I respect deeply is my {relative_role}, {relative_name}, who worked for years as {relative_occupation}.",
+        "vi": "Một người thân lớn tuổi mà tôi rất kính trọng là {relative_role} của tôi, {relative_name}, người đã nhiều năm làm {relative_occupation}."
+      },
+      {
+        "id": "ps-03-a2",
+        "en": "Despite having a busy schedule, {relative_name} has always kept a steady daily routine and never speaks in complicated words.",
+        "vi": "Dù lịch trình bận rộn, {relative_name} luôn giữ nếp sinh hoạt đều đặn và không bao giờ nói những lời sáo rỗng phức tạp."
+      },
+      {
+        "id": "ps-03-a3",
+        "en": "When I became more independent with my own budget, {relative_name} gave me simple advice about {advice_topic}.",
+        "vi": "Khi tôi bắt đầu tự chủ hơn với ngân sách cá nhân, {relative_name} cho tôi lời khuyên đơn giản về {advice_topic}."
+      },
+      {
+        "id": "ps-03-a4",
+        "en": "Instead of lecturing me, they showed me a small paper notebook where they recorded everyday expenses and repairs.",
+        "vi": "Thay vì thuyết giáo, người đó cho tôi xem cuốn sổ giấy nhỏ ghi chép các khoản chi và sửa chữa hằng ngày."
+      },
+      {
+        "id": "ps-03-a5",
+        "en": "Following that habit helped me avoid impulse purchases and focus my money on study tools I genuinely need.",
+        "vi": "Làm theo thói quen đó giúp tôi tránh mua sắm bốc đồng và dồn tiền cho những dụng cụ học tập mình thực sự cần."
+      }
+    ],
+    "fullSpeakingVersionEn": "If I were asked to describe an older family member whose advice truly stuck with me, it would be my {relative_role}, {relative_name}. For decades, {relative_name} has made a living as {relative_occupation}, so everything they say comes straight from hands-on experience rather than textbooks. What stands out most about {relative_name} is their everyday discipline: they wake up early, keep their workspace spotless, and rarely complain when a job takes longer than expected. A couple of years ago, when I started managing my own student expenses, {relative_name} shared a very practical rule about {advice_topic}. They pulled out a worn pocket notebook and explained that writing down even tiny expenses forces you to notice where your money and time actually go. They also suggested waiting three days before buying anything non-essential, just to see if the urge disappears. I tried that rule right away, and it saved me from wasting money on things I barely used. Even today, that down-to-earth advice reminds me that small daily habits matter much more than big promises.",
+    "fullSentences": [
+      {
+        "id": "ps-03-f1",
+        "en": "If I were asked to describe an older family member whose advice truly stuck with me, it would be my {relative_role}, {relative_name}.",
+        "vi": "Nếu được hỏi về một người thân lớn tuổi có lời khuyên đọng lại sâu sắc với tôi, đó sẽ là {relative_role} của tôi, {relative_name}."
+      },
+      {
+        "id": "ps-03-f2",
+        "en": "For decades, {relative_name} has made a living as {relative_occupation}, so everything they say comes straight from hands-on experience rather than textbooks.",
+        "vi": "Suốt nhiều thập kỷ, {relative_name} mưu sinh bằng nghề {relative_occupation}, nên mọi điều người đó nói đều xuất phát từ trải nghiệm thực tế chứ không phải sách vở."
+      },
+      {
+        "id": "ps-03-f3",
+        "en": "What stands out most about {relative_name} is their everyday discipline: they wake up early, keep their workspace spotless, and rarely complain when a job takes longer than expected.",
+        "vi": "Điều nổi bật nhất ở {relative_name} là kỷ luật hằng ngày: dậy sớm, giữ chỗ làm gọn gàng và hiếm khi phàn nàn khi việc kéo dài hơn dự kiến."
+      },
+      {
+        "id": "ps-03-f4",
+        "en": "A couple of years ago, when I started managing my own student expenses, {relative_name} shared a very practical rule about {advice_topic}.",
+        "vi": "Vài năm trước, khi tôi bắt đầu tự quản lý chi tiêu sinh viên, {relative_name} chia sẻ một nguyên tắc rất thực tế về {advice_topic}."
+      },
+      {
+        "id": "ps-03-f5",
+        "en": "They pulled out a worn pocket notebook and explained that writing down even tiny expenses forces you to notice where your money and time actually go.",
+        "vi": "Người đó rút ra một cuốn sổ tay sờn góc và giải thích rằng việc ghi lại cả những khoản nhỏ nhất buộc mình phải nhận ra tiền bạc và thời gian thực sự đi đâu."
+      },
+      {
+        "id": "ps-03-f6",
+        "en": "They also suggested waiting three days before buying anything non-essential, just to see if the urge disappears.",
+        "vi": "Người đó cũng khuyên nên đợi ba ngày trước khi mua bất kỳ thứ gì không thiết yếu, chỉ để xem cảm giác muốn mua có tự hết hay không."
+      },
+      {
+        "id": "ps-03-f7",
+        "en": "I tried that rule right away, and it saved me from wasting money on things I barely used.",
+        "vi": "Tôi thử nguyên tắc đó ngay lập tức và nó giúp tôi tránh lãng phí tiền vào những món hầu như không dùng tới."
+      },
+      {
+        "id": "ps-03-f8",
+        "en": "Even today, that down-to-earth advice reminds me that small daily habits matter much more than big promises.",
+        "vi": "Đến tận hôm nay, lời khuyên thực tế đó vẫn nhắc tôi rằng những thói quen nhỏ mỗi ngày quan trọng hơn nhiều so với những lời hứa lớn."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "advice that truly stuck with me", "vi": "lời khuyên thực sự đọng lại với tôi" },
+      { "en": "comes straight from hands-on experience", "vi": "xuất phát trực tiếp từ kinh nghiệm thực tế" },
+      { "en": "avoid impulse purchases", "vi": "tránh mua sắm bốc đồng" },
+      { "en": "waiting three days before buying anything non-essential", "vi": "chờ ba ngày trước khi mua món đồ chưa thiết yếu" },
+      { "en": "small daily habits matter much more than big promises", "vi": "thói quen nhỏ hằng ngày quan trọng hơn lời hứa lớn" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do young people sometimes ignore advice from older relatives?",
+        "questionVi": "Vì sao người trẻ đôi khi bỏ qua lời khuyên của người lớn tuổi trong gia đình?",
+        "sampleAnswerEn": "Sometimes older relatives sound repetitive, or young people assume life has changed too much for old habits to fit. Yet once you start paying your own bills, those basic rules suddenly make a lot of sense.",
+        "sampleAnswerVi": "Đôi khi người lớn nói hơi lặp lại, hoặc người trẻ cho rằng cuộc sống đã đổi khác quá nhiều nên thói quen cũ không còn hợp. Nhưng khi tự trả chi phí sinh hoạt, những nguyên tắc cơ bản đó bỗng trở nên rất có lý."
+      },
+      {
+        "questionEn": "What kind of skills can older and younger generations learn from each other?",
+        "questionVi": "Thế hệ lớn tuổi và thế hệ trẻ có thể học hỏi những kỹ năng gì từ nhau?",
+        "sampleAnswerEn": "Younger people often help older relatives use smartphones or online banking safely, while older generations pass down patience, budgeting habits, and practical cooking or repair skills.",
+        "sampleAnswerVi": "Người trẻ thường giúp người lớn tuổi dùng điện thoại thông minh hoặc ngân hàng trực tuyến an toàn, còn thế hệ đi trước truyền lại sự kiên nhẫn, thói quen chi tiêu và kỹ năng nấu nướng hay sửa chữa thực tế."
+      },
+      {
+        "questionEn": "Do you prefer keeping notes on paper or in an app?",
+        "questionVi": "Bạn thích ghi chép trên giấy hay trên ứng dụng hơn?",
+        "sampleAnswerEn": "I actually use a simple app for daily tracking because my phone is always with me, though I still respect how focused a paper notebook feels.",
+        "sampleAnswerVi": "Thực ra tôi dùng một ứng dụng đơn giản để ghi chép hằng ngày vì điện thoại luôn ở bên, dù tôi vẫn rất thích cảm giác tập trung khi viết sổ giấy."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu vai vế ({relative_role}), tên ({relative_name}) và nghề nghiệp ({relative_occupation}).",
+      "Mô tả 2-3 thói quen kỷ luật hằng ngày của người thân này.",
+      "Nhắc lại hoàn cảnh bạn nhận được lời khuyên về {advice_topic}.",
+      "Kể chi tiết cuốn sổ tay và quy tắc chờ 3 ngày.",
+      "Nêu kết quả thực tế với thói quen chi tiêu hoặc học tập của bạn."
+    ]
+  },
+  {
+    "id": "ps-04",
+    "group": "people",
+    "groupLabelVi": "Con người",
+    "titleVi": "Người địa phương nhiệt tình giúp đỡ trên đường",
+    "titleEn": "A helpful local person met while travelling",
+    "isNarrativeChronological": true,
+    "summaryVi": "Một người dân địa phương đã chỉ dẫn tận tình tuyến xe buýt, đường đi hoặc quán ăn chuẩn vị khi bạn bị lạc trong một chuyến đi lạ.",
+    "memoryKeywords": [
+      { "en": "unfamiliar neighbourhood", "vi": "khu vực xa lạ" },
+      { "en": "phone battery died", "vi": "điện thoại hết pin" },
+      { "en": "genuine hospitality", "vi": "sự hiếu khách chân thành" },
+      { "en": "clear landmarks", "vi": "các mốc chỉ đường rõ ràng" },
+      { "en": "honest local stall", "vi": "quán ăn địa phương giá phải chăng" },
+      { "en": "warm first impression", "vi": "ấn tượng ban đầu ấm áp" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Địa điểm & thời điểm: khi đi đến {trip_destination} vào {trip_season}.",
+      "Tình huống khó: bị lạc hoặc bối rối tìm {target_place} khi bản đồ không rõ.",
+      "Gặp gỡ ai: {local_person_desc} đang ở gần đó.",
+      "Họ giúp thế nào: chỉ đường theo mốc dễ nhớ, thậm chí viết xuống giấy hoặc đi bộ dẫn ra đầu ngõ.",
+      "Cảm nhận: thấy chuyến đi thân thiện hơn hẳn nhờ sự tử tế nhỏ nhưng đúng lúc."
+    ],
+    "editableSlots": [
+      {
+        "key": "trip_destination",
+        "labelVi": "Thành phố hoặc khu vực bạn đến",
+        "placeholderVi": "Ví dụ: một thành phố ven biển hoặc khu phố mới",
+        "illustrativeDefaultEn": "a coastal town in central Vietnam",
+        "illustrativeDefaultVi": "một thị trấn ven biển ở miền Trung",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "trip_season",
+        "labelVi": "Thời điểm chuyến đi",
+        "placeholderVi": "Ví dụ: kỳ nghỉ hè năm ngoái",
+        "illustrativeDefaultEn": "last summer",
+        "illustrativeDefaultVi": "mùa hè năm ngoái",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "target_place",
+        "labelVi": "Nơi hoặc tuyến đường bạn đang tìm",
+        "placeholderVi": "Ví dụ: trạm xe buýt về trung tâm hoặc một quán ăn bình dân",
+        "illustrativeDefaultEn": "the right bus stop back to the town centre",
+        "illustrativeDefaultVi": "đúng trạm xe buýt để quay về trung tâm thị trấn",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "local_person_desc",
+        "labelVi": "Mô tả người địa phương đã giúp bạn",
+        "placeholderVi": "Ví dụ: một cô bán nước ven đường hoặc chú bảo vệ",
+        "illustrativeDefaultEn": "an elderly woman running a small drink stall",
+        "illustrativeDefaultVi": "một cô lớn tuổi bán quán nước nhỏ ven đường",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "During a short trip to {trip_destination} {trip_season}, I met a very kind local person who helped me when I got lost. Late in the afternoon, I needed to find {target_place}, but my map app kept showing an alley that was closed for repairs. Feeling unsure, I stopped to ask {local_person_desc} for directions. They not only pointed out simple street landmarks, but also walked with me to the corner so I would not miss the turn and recommended an affordable noodle stall nearby. That brief encounter made me feel completely welcome in an unfamiliar place.",
+    "accessibleSentences": [
+      {
+        "id": "ps-04-a1",
+        "en": "During a short trip to {trip_destination} {trip_season}, I met a very kind local person who helped me when I got lost.",
+        "vi": "Trong một chuyến đi ngắn tới {trip_destination} vào {trip_season}, tôi đã gặp một người dân địa phương rất tốt bụng giúp mình khi bị lạc."
+      },
+      {
+        "id": "ps-04-a2",
+        "en": "Late in the afternoon, I needed to find {target_place}, but my map app kept showing an alley that was closed for repairs.",
+        "vi": "Vào cuối buổi chiều, tôi cần tìm {target_place}, nhưng ứng dụng bản đồ cứ chỉ vào một con hẻm đang rào sửa chữa."
+      },
+      {
+        "id": "ps-04-a3",
+        "en": "Feeling unsure, I stopped to ask {local_person_desc} for directions.",
+        "vi": "Thấy phân vân, tôi dừng lại hỏi đường {local_person_desc}."
+      },
+      {
+        "id": "ps-04-a4",
+        "en": "They not only pointed out simple street landmarks, but also walked with me to the corner so I would not miss the turn and recommended an affordable noodle stall nearby.",
+        "vi": "Họ không chỉ chỉ các mốc đường dễ nhận biết mà còn đi bộ cùng tôi ra góc phố để tôi không rẽ nhầm và gợi ý một quán mì giá bình dân gần đó."
+      },
+      {
+        "id": "ps-04-a5",
+        "en": "That brief encounter made me feel completely welcome in an unfamiliar place.",
+        "vi": "Cuộc gặp ngắn ngủi đó khiến tôi cảm thấy hoàn toàn được chào đón ở một nơi xa lạ."
+      }
+    ],
+    "fullSpeakingVersionEn": "One memorable stranger I met while travelling was {local_person_desc} in {trip_destination} {trip_season}. I was visiting the area for the first time on a tight budget, and near the end of the day I was trying to locate {target_place} before dark. Unfortunately, the navigation app on my phone kept looping me around a narrow side street that was blocked for roadwork, and my battery was already dropping fast. Looking around for help, I politely approached {local_person_desc} and asked if I was heading in the right direction. Instead of giving a rushed wave, they smiled, explained the route using clear landmarks like a yellow post office and a corner bakery, and even walked about fifty metres with me to make sure I saw the sign. Before saying goodbye, they also told me which local food stall nearby served fresh dishes at fair prices without tourist markups. That simple act of hospitality saved me a lot of stress and reminded me that asking locals directly is often better than staring at a phone screen.",
+    "fullSentences": [
+      {
+        "id": "ps-04-f1",
+        "en": "One memorable stranger I met while travelling was {local_person_desc} in {trip_destination} {trip_season}.",
+        "vi": "Một người lạ đáng nhớ tôi gặp khi đi du lịch là {local_person_desc} ở {trip_destination} vào {trip_season}."
+      },
+      {
+        "id": "ps-04-f2",
+        "en": "I was visiting the area for the first time on a tight budget, and near the end of the day I was trying to locate {target_place} before dark.",
+        "vi": "Đó là lần đầu tôi đến khu vực này với ngân sách tiết kiệm, và gần cuối ngày tôi đang cố tìm {target_place} trước khi trời tối."
+      },
+      {
+        "id": "ps-04-f3",
+        "en": "Unfortunately, the navigation app on my phone kept looping me around a narrow side street that was blocked for roadwork, and my battery was already dropping fast.",
+        "vi": "Tiếc là ứng dụng chỉ đường trên điện thoại cứ dẫn tôi đi vòng quanh một con hẻm nhỏ đang bị chặn để sửa đường, trong khi pin máy thì tụt nhanh."
+      },
+      {
+        "id": "ps-04-f4",
+        "en": "Looking around for help, I politely approached {local_person_desc} and asked if I was heading in the right direction.",
+        "vi": "Nhìn quanh tìm sự giúp đỡ, tôi lịch sự đến gần {local_person_desc} và hỏi xem mình có đang đi đúng hướng không."
+      },
+      {
+        "id": "ps-04-f5",
+        "en": "Instead of giving a rushed wave, they smiled, explained the route using clear landmarks like a yellow post office and a corner bakery, and even walked about fifty metres with me to make sure I saw the sign.",
+        "vi": "Thay vì xua tay chỉ qua loa, họ mỉm cười, giải thích đường đi bằng các mốc rõ ràng như bưu điện màu vàng và tiệm bánh đầu góc, thậm chí đi cùng tôi khoảng năm mươi mét để chắc rằng tôi nhìn thấy biển chỉ dẫn."
+      },
+      {
+        "id": "ps-04-f6",
+        "en": "Before saying goodbye, they also told me which local food stall nearby served fresh dishes at fair prices without tourist markups.",
+        "vi": "Trước khi tạm biệt, họ còn chỉ cho tôi quán ăn địa phương gần đó bán đồ tươi ngon với giá hợp lý, không bị tăng giá khách du lịch."
+      },
+      {
+        "id": "ps-04-f7",
+        "en": "That simple act of hospitality saved me a lot of stress and reminded me that asking locals directly is often better than staring at a phone screen.",
+        "vi": "Cử chỉ hiếu khách giản dị đó giúp tôi tránh được rất nhiều căng thẳng và nhắc tôi rằng hỏi trực tiếp người bản địa thường hiệu quả hơn nhìn chằm chằm vào màn hình điện thoại."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "on a tight budget", "vi": "với ngân sách tiết kiệm" },
+      { "en": "blocked for roadwork", "vi": "bị chặn để thi công sửa đường" },
+      { "en": "explained the route using clear landmarks", "vi": "chỉ đường bằng các mốc dễ nhận biết" },
+      { "en": "served fresh dishes at fair prices", "vi": "phục vụ món tươi ngon với giá hợp lý" },
+      { "en": "that simple act of hospitality", "vi": "cử chỉ hiếu khách giản dị đó" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Do you think people still ask strangers for directions nowadays?",
+        "questionVi": "Bạn có nghĩ ngày nay mọi người vẫn hỏi đường người lạ không?",
+        "sampleAnswerEn": "Less often than before because map apps are so convenient, yet people still ask locals when apps miss road closures, bus stops, or small alleyways.",
+        "sampleAnswerVi": "Ít hơn trước vì ứng dụng bản đồ rất tiện, nhưng mọi người vẫn hỏi người dân địa phương khi ứng dụng không cập nhật đường cấm, điểm dừng xe buýt hay các ngõ nhỏ."
+      },
+      {
+        "questionEn": "Why is it helpful to talk to local residents when visiting a new place?",
+        "questionVi": "Vì sao trò chuyện với người dân bản địa lại hữu ích khi đến một nơi mới?",
+        "sampleAnswerEn": "Locals know practical details that travel blogs overlook, such as quiet hours, reliable transport routes, and honest family-run eateries.",
+        "sampleAnswerVi": "Người dân bản địa biết những chi tiết thực tế mà bài viết du lịch hay bỏ sót, như khung giờ vắng người, tuyến xe ổn định và những quán ăn gia đình bán đúng giá."
+      },
+      {
+        "questionEn": "Have you ever helped a visitor or tourist in your own city?",
+        "questionVi": "Bạn đã bao giờ giúp một du khách hoặc người lạ ở chính thành phố của mình chưa?",
+        "sampleAnswerEn": "Yes, a couple of times I helped out-of-town visitors read bus route boards and suggested quieter streets to walk through.",
+        "sampleAnswerVi": "Rồi, vài lần tôi giúp khách từ tỉnh khác xem bảng tuyến xe buýt và gợi ý những con phố yên tĩnh hơn để đi bộ."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Kể bối cảnh chuyến đi đến {trip_destination} vào {trip_season}.",
+      "Nêu rắc rối khi bạn tìm {target_place} vào cuối buổi chiều.",
+      "Mô tả {local_person_desc} và cách họ chỉ đường bằng các mốc thực tế.",
+      "Nhớ lại gợi ý thêm về quán ăn gần đó.",
+      "Chốt lại bài học về việc giao tiếp trực tiếp khi đi xa."
+    ]
+  },
+  {
+    "id": "ps-05",
+    "group": "people",
+    "groupLabelVi": "Con người",
+    "titleVi": "Bạn cùng nhóm có tinh thần kỷ luật cao",
+    "titleEn": "A disciplined teammate on a group assignment",
+    "isNarrativeChronological": true,
+    "summaryVi": "Một bạn cùng nhóm giữ kỷ luật tiến độ rất tốt, chia việc công bằng và giúp cả nhóm hoàn thành bài thuyết trình nhẹ nhàng không phải thức khuya chạy nước rút.",
+    "memoryKeywords": [
+      { "en": "fair division of work", "vi": "phân công công việc công bằng" },
+      { "en": "internal deadlines", "vi": "hạn chót nội bộ" },
+      { "en": "transparent checklist", "vi": "bảng đầu việc minh bạch" },
+      { "en": "dependable teammate", "vi": "đồng đội đáng tin cậy" },
+      { "en": "last-minute rush", "vi": "chạy nước rút phút chót" },
+      { "en": "shared ownership", "vi": "trách nhiệm chung" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Nhân vật: {teammate_name}, làm chung trong {course_or_club}.",
+      "Nhiệm vụ: bài thuyết trình hoặc đồ án về {assignment_topic}.",
+      "Cách bạn ấy tổ chức: lập bảng chia việc rõ ràng và đặt mốc sớm hơn hạn nộp 2 ngày.",
+      "Kỷ luật cá nhân: luôn nộp phần mình đúng hẹn và chủ động nhắc nhẹ cả nhóm.",
+      "Kết quả: bài làm đồng bộ, không ai bị quá tải phút cuối."
+    ],
+    "editableSlots": [
+      {
+        "key": "teammate_name",
+        "labelVi": "Tên bạn cùng nhóm",
+        "placeholderVi": "Nhập tên hoặc biệt danh của bạn cùng nhóm",
+        "illustrativeDefaultEn": "Lan",
+        "illustrativeDefaultVi": "Lan",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "course_or_club",
+        "labelVi": "Môn học hoặc câu lạc bộ",
+        "placeholderVi": "Ví dụ: một môn chuyên ngành hoặc nhóm học tập",
+        "illustrativeDefaultEn": "an introductory software course",
+        "illustrativeDefaultVi": "một môn nhập môn phần mềm",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "assignment_topic",
+        "labelVi": "Chủ đề bài thuyết trình hoặc đồ án",
+        "placeholderVi": "Ví dụ: ứng dụng quản lý lịch học hoặc báo cáo môi trường",
+        "illustrativeDefaultEn": "a student time-management prototype",
+        "illustrativeDefaultVi": "một bản mẫu ứng dụng quản lý thời gian cho sinh viên",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "team_size",
+        "labelVi": "Số thành viên trong nhóm",
+        "placeholderVi": "Ví dụ: bốn người hoặc năm người",
+        "illustrativeDefaultEn": "four students",
+        "illustrativeDefaultVi": "bốn sinh viên",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "One teammate I really enjoyed working with is {teammate_name}, whom I paired with in {course_or_club}. There were {team_size} in our group, and we had two weeks to prepare a presentation on {assignment_topic}. On the very first day, {teammate_name} suggested splitting the work fairly according to each person's strengths and setting an internal deadline two days before submission. Because {teammate_name} always finished their own part early and checked in politely, nobody fell behind. As a result, we avoided any stressful late-night cramming and felt confident presenting together.",
+    "accessibleSentences": [
+      {
+        "id": "ps-05-a1",
+        "en": "One teammate I really enjoyed working with is {teammate_name}, whom I paired with in {course_or_club}.",
+        "vi": "Một người bạn cùng nhóm tôi rất thích làm việc cùng là {teammate_name}, người tôi ghép nhóm trong {course_or_club}."
+      },
+      {
+        "id": "ps-05-a2",
+        "en": "There were {team_size} in our group, and we had two weeks to prepare a presentation on {assignment_topic}.",
+        "vi": "Nhóm chúng tôi có {team_size} và có hai tuần để chuẩn bị bài thuyết trình về {assignment_topic}."
+      },
+      {
+        "id": "ps-05-a3",
+        "en": "On the very first day, {teammate_name} suggested splitting the work fairly according to each person's strengths and setting an internal deadline two days before submission.",
+        "vi": "Ngay ngày đầu tiên, {teammate_name} đề xuất chia việc công bằng theo thế mạnh từng người và đặt hạn nội bộ trước ngày nộp hai ngày."
+      },
+      {
+        "id": "ps-05-a4",
+        "en": "Because {teammate_name} always finished their own part early and checked in politely, nobody fell behind.",
+        "vi": "Vì {teammate_name} luôn hoàn thành phần của mình sớm và hỏi thăm tiến độ rất lịch sự, không ai bị trễ nhịp."
+      },
+      {
+        "id": "ps-05-a5",
+        "en": "As a result, we avoided any stressful late-night cramming and felt confident presenting together.",
+        "vi": "Nhờ vậy, chúng tôi tránh được cảnh thức đêm chạy gấp đầy căng thẳng và tự tin khi cùng nhau thuyết trình."
+      }
+    ],
+    "fullSpeakingVersionEn": "In many student group projects, one or two people end up carrying most of the workload, which is why working with {teammate_name} in {course_or_club} felt so refreshing. Our team of {team_size} was assigned to build and present {assignment_topic} within two weeks. Right after class, {teammate_name} set up a shared checklist with clear sections, asked everyone which tasks suited them best, and made sure the workload was balanced. What impressed me most was not bossiness, because {teammate_name} never ordered anyone around, but personal discipline. They finished their research notes ahead of schedule, uploaded clean slides so others could match the layout, and reminded us gently to leave two full days for rehearsal. When one member struggled with formatting charts, {teammate_name} stepped in to help without complaining. Thanks to that steady rhythm, our presentation flowed smoothly from start to finish, and it showed me how much easier teamwork becomes when one person models quiet consistency.",
+    "fullSentences": [
+      {
+        "id": "ps-05-f1",
+        "en": "In many student group projects, one or two people end up carrying most of the workload, which is why working with {teammate_name} in {course_or_club} felt so refreshing.",
+        "vi": "Trong nhiều dự án nhóm của sinh viên, một hai người thường phải gánh phần lớn công việc, vì vậy làm chung với {teammate_name} ở {course_or_club} mang lại cảm giác rất dễ chịu."
+      },
+      {
+        "id": "ps-05-f2",
+        "en": "Our team of {team_size} was assigned to build and present {assignment_topic} within two weeks.",
+        "vi": "Nhóm {team_size} của chúng tôi được giao nhiệm vụ xây dựng và trình bày {assignment_topic} trong vòng hai tuần."
+      },
+      {
+        "id": "ps-05-f3",
+        "en": "Right after class, {teammate_name} set up a shared checklist with clear sections, asked everyone which tasks suited them best, and made sure the workload was balanced.",
+        "vi": "Ngay sau giờ học, {teammate_name} tạo một bảng đầu việc dùng chung chia mục rõ ràng, hỏi từng người xem phần nào hợp nhất và đảm bảo khối lượng công việc cân đối."
+      },
+      {
+        "id": "ps-05-f4",
+        "en": "What impressed me most was not bossiness, because {teammate_name} never ordered anyone around, but personal discipline.",
+        "vi": "Điều làm tôi ấn tượng nhất không phải sự áp đặt, vì {teammate_name} chẳng bao giờ ra lệnh cho ai, mà là kỷ luật cá nhân."
+      },
+      {
+        "id": "ps-05-f5",
+        "en": "They finished their research notes ahead of schedule, uploaded clean slides so others could match the layout, and reminded us gently to leave two full days for rehearsal.",
+        "vi": "Bạn ấy hoàn thành ghi chú tìm hiểu trước hạn, tải lên trang chiếu gọn gàng để mọi người theo cùng bố cục, và nhắc khéo cả nhóm chừa trọn hai ngày để tập dượt."
+      },
+      {
+        "id": "ps-05-f6",
+        "en": "When one member struggled with formatting charts, {teammate_name} stepped in to help without complaining.",
+        "vi": "Khi một thành viên gặp khó lúc chỉnh biểu đồ, {teammate_name} sẵn sàng hỗ trợ mà không phàn nàn."
+      },
+      {
+        "id": "ps-05-f7",
+        "en": "Thanks to that steady rhythm, our presentation flowed smoothly from start to finish, and it showed me how much easier teamwork becomes when one person models quiet consistency.",
+        "vi": "Nhờ nhịp làm việc ổn định đó, bài thuyết trình của chúng tôi trôi chảy từ đầu đến cuối, và điều đó cho tôi thấy làm việc nhóm nhẹ nhàng hơn nhiều khi có người làm gương bằng sự đều đặn."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "end up carrying most of the workload", "vi": "cuối cùng phải gánh phần lớn khối lượng việc" },
+      { "en": "set up a shared checklist", "vi": "tạo một bảng đầu việc dùng chung" },
+      { "en": "finished their part ahead of schedule", "vi": "hoàn thành phần việc trước thời hạn" },
+      { "en": "stepped in to help without complaining", "vi": "vào hỗ trợ mà không than phiền" },
+      { "en": "avoided stressful late-night cramming", "vi": "tránh được cảnh thức đêm chạy gấp căng thẳng" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do group assignments often cause conflict among students?",
+        "questionVi": "Vì sao bài tập nhóm thường gây mâu thuẫn giữa các sinh viên?",
+        "sampleAnswerEn": "Conflict usually starts when roles are vague at the beginning or when one person delays their part until the final night, leaving others to fix everything.",
+        "sampleAnswerVi": "Mâu thuẫn thường bắt đầu khi vai trò bị mơ hồ ngay từ đầu hoặc khi một người trì hoãn phần việc của mình đến đêm cuối cùng, khiến người khác phải sửa lại mọi thứ."
+      },
+      {
+        "questionEn": "What makes a good team leader in a school project?",
+        "questionVi": "Điều gì tạo nên một trưởng nhóm tốt trong dự án học đường?",
+        "sampleAnswerEn": "A good student leader keeps communication clear, divides tasks fairly, and leads by meeting their own deadlines first rather than micromanaging.",
+        "sampleAnswerVi": "Một trưởng nhóm học sinh tốt giữ trao đổi rõ ràng, chia việc công bằng và làm gương bằng cách hoàn thành đúng hạn của mình trước thay vì soi xét từng chi tiết."
+      },
+      {
+        "questionEn": "Do you prefer working alone or in a team?",
+        "questionVi": "Bạn thích làm việc một mình hay làm theo nhóm hơn?",
+        "sampleAnswerEn": "I enjoy solo work for deep tasks like coding or writing essays, but a small, disciplined team is great for exchanging ideas and catching blind spots.",
+        "sampleAnswerVi": "Tôi thích làm một mình với những việc cần tập trung sâu như lập trình hoặc viết luận, nhưng một nhóm nhỏ có kỷ luật rất tốt để trao đổi ý tưởng và phát hiện điểm mù."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Nêu tên bạn cùng nhóm ({teammate_name}), bối cảnh ({course_or_club}) và quy mô ({team_size}).",
+      "Nhắc đề tài ({assignment_topic}) và bước tổ chức ngày đầu tiên.",
+      "Giải thích vì sao bạn ấn tượng: không ra lệnh mà tự làm gương đúng hạn.",
+      "Kể chi tiết hỗ trợ khi thành viên khác gặp khó khăn.",
+      "Kết thúc bằng kết quả buổi thuyết trình và bài học về làm việc nhóm."
+    ]
+  },
+  {
+    "id": "ps-06",
+    "group": "people",
+    "groupLabelVi": "Con người",
+    "titleVi": "Người chia sẻ kiến thức công nghệ dễ hiểu trên mạng",
+    "titleEn": "An educator whose online explanations made a topic click",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một người chia sẻ kiến thức trực tuyến biết dùng ví dụ trực quan, giúp một chủ đề kỹ thuật hoặc tiếng Anh tưởng chừng khô khan trở nên dễ hiểu.",
+    "memoryKeywords": [
+      { "en": "plain-language explanation", "vi": "cách giải thích bằng ngôn ngữ dễ hiểu" },
+      { "en": "visual diagrams", "vi": "sơ đồ trực quan" },
+      { "en": "clicked immediately", "vi": "hiểu ra ngay lập tức" },
+      { "en": "cut out jargon", "vi": "lược bỏ thuật ngữ rườm rà" },
+      { "en": "concise video series", "vi": "chuỗi video ngắn gọn" },
+      { "en": "build intuition first", "vi": "xây dựng trực giác trước" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Người chia sẻ: {creator_name} trên nền tảng {platform_name}.",
+      "Chủ đề từng thấy khó: {hard_topic}.",
+      "Khác biệt trong cách dạy: vẽ tay sơ đồ, lấy ví dụ đời thường trước khi nói thuật ngữ.",
+      "Trải nghiệm thay đổi: xem hết chuỗi bài ngắn và tự làm lại bài tập thực hành.",
+      "Lợi ích lâu dài: biết cách tự đặt câu hỏi 'giải thích sao cho người mới hiểu được'."
+    ],
+    "editableSlots": [
+      {
+        "key": "creator_name",
+        "labelVi": "Tên kênh hoặc người chia sẻ trực tuyến",
+        "placeholderVi": "Nhập tên kênh YouTube, blog hoặc giảng viên trực tuyến bạn theo dõi",
+        "illustrativeDefaultEn": "an independent software instructor named Tuan",
+        "illustrativeDefaultVi": "một giảng viên phần mềm độc lập tên Tuấn",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "platform_name",
+        "labelVi": "Nền tảng học trực tuyến",
+        "placeholderVi": "Ví dụ: YouTube, blog kỹ thuật hoặc trang khóa học mở",
+        "illustrativeDefaultEn": "YouTube",
+        "illustrativeDefaultVi": "YouTube",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "hard_topic",
+        "labelVi": "Chủ đề khó mà bạn hiểu ra nhờ họ",
+        "placeholderVi": "Ví dụ: bất đồng bộ trong JavaScript hoặc cách dùng mệnh đề quan hệ",
+        "illustrativeDefaultEn": "how asynchronous JavaScript works",
+        "illustrativeDefaultVi": "cách hoạt động của lập trình bất đồng bộ trong JavaScript",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "watch_period",
+        "labelVi": "Thời điểm bạn tìm thấy nội dung này",
+        "placeholderVi": "Ví dụ: vài tháng trước hoặc cuối năm ngoái",
+        "illustrativeDefaultEn": "a few months ago",
+        "illustrativeDefaultVi": "vài tháng trước",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "Someone I admire even though we have never met in person is {creator_name}, whom I discovered on {platform_name} {watch_period}. Before finding their lessons, I really struggled to understand {hard_topic} because most textbooks sounded overly technical. Instead of drowning viewers in jargon, {creator_name} drew simple everyday diagrams on screen and explained why each step existed. After watching just two short videos, the whole concept finally clicked, and I was able to apply it in my own study exercises right away.",
+    "accessibleSentences": [
+      {
+        "id": "ps-06-a1",
+        "en": "Someone I admire even though we have never met in person is {creator_name}, whom I discovered on {platform_name} {watch_period}.",
+        "vi": "Một người tôi rất ngưỡng mộ dù chưa từng gặp mặt trực tiếp là {creator_name}, người tôi tình cờ biết trên {platform_name} vào {watch_period}."
+      },
+      {
+        "id": "ps-06-a2",
+        "en": "Before finding their lessons, I really struggled to understand {hard_topic} because most textbooks sounded overly technical.",
+        "vi": "Trước khi tìm thấy các bài giảng đó, tôi rất chật vật để hiểu {hard_topic} vì phần lớn giáo trình viết quá nặng kỹ thuật."
+      },
+      {
+        "id": "ps-06-a3",
+        "en": "Instead of drowning viewers in jargon, {creator_name} drew simple everyday diagrams on screen and explained why each step existed.",
+        "vi": "Thay vì làm người xem ngộp trong thuật ngữ, {creator_name} vẽ những sơ đồ đời thường đơn giản trên màn hình và giải thích vì sao cần từng bước."
+      },
+      {
+        "id": "ps-06-a4",
+        "en": "After watching just two short videos, the whole concept finally clicked, and I was able to apply it in my own study exercises right away.",
+        "vi": "Chỉ sau khi xem hai video ngắn, toàn bộ khái niệm bỗng trở nên sáng rõ và tôi có thể áp dụng ngay vào bài tập tự học của mình."
+      }
+    ],
+    "fullSpeakingVersionEn": "A great educator I follow online is {creator_name}, whose tutorials I stumbled across on {platform_name} {watch_period}. At that point, I had spent weeks trying to grasp {hard_topic}, reading official manuals and long articles that left me even more confused. Most instructors rushed straight into complex terms without building basic intuition first. {creator_name} took the complete opposite approach. In ten-minute lessons, they sketched simple boxes and arrows, compared technical steps to everyday routines like ordering coffee at a counter, and spoke at a steady, clear pace. I remember pausing the video halfway through, testing a tiny example on my own laptop, and feeling amazed that it worked on the first try. Watching {creator_name} also changed how I take notes when studying English or technology: now, whenever I learn a tricky rule, I try to rewrite it in one or two plain sentences as if I were explaining it to a friend.",
+    "fullSentences": [
+      {
+        "id": "ps-06-f1",
+        "en": "A great educator I follow online is {creator_name}, whose tutorials I stumbled across on {platform_name} {watch_period}.",
+        "vi": "Một người chia sẻ kiến thức tuyệt vời mà tôi theo dõi trên mạng là {creator_name}, người có các bài hướng dẫn mà tôi tình cờ thấy trên {platform_name} vào {watch_period}."
+      },
+      {
+        "id": "ps-06-f2",
+        "en": "At that point, I had spent weeks trying to grasp {hard_topic}, reading official manuals and long articles that left me even more confused.",
+        "vi": "Vào thời điểm đó, tôi đã mất nhiều tuần cố hiểu {hard_topic}, đọc tài liệu chính thức và các bài viết dài chỉ khiến mình càng rối hơn."
+      },
+      {
+        "id": "ps-06-f3",
+        "en": "Most instructors rushed straight into complex terms without building basic intuition first.",
+        "vi": "Phần lớn người dạy lao thẳng vào các thuật ngữ phức tạp mà không xây dựng trực giác cơ bản trước."
+      },
+      {
+        "id": "ps-06-f4",
+        "en": "{creator_name} took the complete opposite approach.",
+        "vi": "{creator_name} lại chọn cách tiếp cận hoàn toàn ngược lại."
+      },
+      {
+        "id": "ps-06-f5",
+        "en": "In ten-minute lessons, they sketched simple boxes and arrows, compared technical steps to everyday routines like ordering coffee at a counter, and spoke at a steady, clear pace.",
+        "vi": "Trong các bài học mười phút, người đó phác thảo những ô vuông và mũi tên đơn giản, ví các bước kỹ thuật với sinh hoạt thường ngày như gọi cà phê tại quầy, và nói với tốc độ đều, rõ ràng."
+      },
+      {
+        "id": "ps-06-f6",
+        "en": "I remember pausing the video halfway through, testing a tiny example on my own laptop, and feeling amazed that it worked on the first try.",
+        "vi": "Tôi nhớ mình đã bấm tạm dừng video giữa chừng, thử một ví dụ nhỏ trên máy tính cá nhân và rất bất ngờ khi nó chạy ngay từ lần đầu."
+      },
+      {
+        "id": "ps-06-f7",
+        "en": "Watching {creator_name} also changed how I take notes when studying English or technology: now, whenever I learn a tricky rule, I try to rewrite it in one or two plain sentences as if I were explaining it to a friend.",
+        "vi": "Xem {creator_name} cũng thay đổi cách tôi ghi chú khi học tiếng Anh hoặc công nghệ: giờ đây, mỗi khi học một quy tắc khó, tôi thử viết lại bằng một hai câu đơn giản như đang giải thích cho một người bạn."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "stumbled across a tutorial online", "vi": "tình cờ bắt gặp một bài hướng dẫn trên mạng" },
+      { "en": "without building basic intuition first", "vi": "mà không xây dựng trực giác cơ bản trước" },
+      { "en": "took the complete opposite approach", "vi": "chọn cách tiếp cận hoàn toàn ngược lại" },
+      { "en": "the whole concept finally clicked", "vi": "toàn bộ khái niệm cuối cùng đã sáng tỏ" },
+      { "en": "rewrite it in one or two plain sentences", "vi": "viết lại bằng một hai câu đơn giản dễ hiểu" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "What are the advantages of learning new skills from online videos?",
+        "questionVi": "Việc học kỹ năng mới qua video trực tuyến có những lợi thế gì?",
+        "sampleAnswerEn": "The biggest advantage is control over your own pace. You can pause, rewind a tricky explanation, and test things alongside the instructor without holding up a whole class.",
+        "sampleAnswerVi": "Lợi thế lớn nhất là làm chủ tốc độ học của bản thân. Bạn có thể tạm dừng, tua lại đoạn giải thích khó và thực hành song song với người dạy mà không làm chậm cả lớp."
+      },
+      {
+        "questionEn": "Are there any downsides to relying only on free online tutorials?",
+        "questionVi": "Có nhược điểm nào khi chỉ dựa vào các bài hướng dẫn miễn phí trên mạng không?",
+        "sampleAnswerEn": "Yes, learners can easily fall into passive watching without practicing enough, or jump randomly between topics without a clear order.",
+        "sampleAnswerVi": "Có chứ, người học rất dễ rơi vào trạng thái xem thụ động mà không thực hành đủ, hoặc nhảy cóc giữa các chủ đề mà thiếu trình tự rõ ràng."
+      },
+      {
+        "questionEn": "Do you think teachers will ever be replaced by online content?",
+        "questionVi": "Bạn có nghĩ giáo viên sẽ bị thay thế bởi nội dung trực tuyến không?",
+        "sampleAnswerEn": "No, because recorded content cannot give personalized feedback, notice where an individual learner is stuck, or adjust encouragement in real time.",
+        "sampleAnswerVi": "Không, vì nội dung quay sẵn không thể đưa ra nhận xét cá nhân hóa, nhận ra người học đang kẹt ở đâu hay điều chỉnh sự động viên kịp thời."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu người dạy online ({creator_name}), nền tảng ({platform_name}) và thời điểm ({watch_period}).",
+      "Nêu chủ đề khó ({hard_topic}) và lý do giáo trình cũ làm bạn rối.",
+      "Mô tả 2 kỹ thuật giảng dạy: vẽ sơ đồ đơn giản và ví von đời thường.",
+      "Nhớ lại khoảnh khắc tạm dừng video để thử ví dụ trên laptop.",
+      "Nêu cách bạn áp dụng tư duy giải thích đơn giản vào ghi chú học tập."
+    ]
+  },
+  {
+    "id": "ps-07",
+    "group": "places",
+    "groupLabelVi": "Địa điểm",
+    "titleVi": "Quán cà phê yên tĩnh hoặc góc thư viện quen để tự học",
+    "titleEn": "A quiet study cafe or neighbourhood library corner",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một không gian trong nhà yên tĩnh có ánh sáng tự nhiên, ổ cắm điện và ít tiếng ồn giúp tập trung sâu khi ôn IELTS hoặc viết code.",
+    "memoryKeywords": [
+      { "en": "natural daylight", "vi": "ánh sáng tự nhiên" },
+      { "en": "minimal background noise", "vi": "tiếng ồn nền rất nhỏ" },
+      { "en": "wooden study desk", "vi": "bàn học bằng gỗ" },
+      { "en": "deep concentration", "vi": "sự tập trung sâu" },
+      { "en": "power outlets", "vi": "ổ cắm điện tiện lợi" },
+      { "en": "productive routine", "vi": "nếp học tập hiệu quả" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Tên & vị trí: {study_spot_name}, nằm tại {spot_location}.",
+      "Không gian vật lý: cửa sổ lớn đón sáng, bàn gỗ rộng, có ổ cắm và điều hòa vừa phải.",
+      "Âm thanh & không khí: chỉ có tiếng lật trang hoặc nhạc nhẹ, mọi người xung quanh đều tập trung.",
+      "Bạn làm gì ở đây: ôn đọc viết IELTS hoặc làm bài tập lập trình trong {session_length}.",
+      "Vì sao thích hơn ở nhà: tách khỏi giường ngủ và các yếu tố gây xao nhãng."
+    ],
+    "editableSlots": [
+      {
+        "key": "study_spot_name",
+        "labelVi": "Tên quán cà phê hoặc thư viện quen",
+        "placeholderVi": "Nhập tên quán cà phê học tập hoặc thư viện bạn hay đến",
+        "illustrativeDefaultEn": "a quiet second-floor study cafe",
+        "illustrativeDefaultVi": "một quán cà phê học tập yên tĩnh trên tầng hai",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "spot_location",
+        "labelVi": "Vị trí hoặc con phố",
+        "placeholderVi": "Ví dụ: gần trường học hoặc trong con ngõ yên tĩnh cách nhà mười phút đi bộ",
+        "illustrativeDefaultEn": "a quiet side street ten minutes from my home",
+        "illustrativeDefaultVi": "một con ngõ yên tĩnh cách nhà tôi mười phút đi bộ",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "session_length",
+        "labelVi": "Thời lượng mỗi buổi ngồi học",
+        "placeholderVi": "Ví dụ: hai đến ba tiếng buổi sáng",
+        "illustrativeDefaultEn": "two to three hours each weekend morning",
+        "illustrativeDefaultVi": "hai đến ba tiếng mỗi sáng cuối tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "favorite_seat",
+        "labelVi": "Chỗ ngồi yêu thích",
+        "placeholderVi": "Ví dụ: bàn góc cạnh cửa sổ nhìn ra hàng cây",
+        "illustrativeDefaultEn": "the corner desk beside the window overlooking green trees",
+        "illustrativeDefaultVi": "bàn góc cạnh cửa sổ nhìn ra hàng cây xanh",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "When I need to focus on difficult study tasks, my favourite place to go is {study_spot_name} on {spot_location}. Inside, there is plenty of natural daylight, sturdy wooden desks with power outlets, and very little noise. I usually sit at {favorite_seat} and spend {session_length} reviewing English vocabulary or working on coding exercises. Seeing other students quietly reading around me helps me stay off my phone and finish my checklist faster than I do at home.",
+    "accessibleSentences": [
+      {
+        "id": "ps-07-a1",
+        "en": "When I need to focus on difficult study tasks, my favourite place to go is {study_spot_name} on {spot_location}.",
+        "vi": "Khi cần tập trung cho những bài học khó, nơi tôi thích đến nhất là {study_spot_name} ở {spot_location}."
+      },
+      {
+        "id": "ps-07-a2",
+        "en": "Inside, there is plenty of natural daylight, sturdy wooden desks with power outlets, and very little noise.",
+        "vi": "Bên trong có nhiều ánh sáng tự nhiên, bàn gỗ chắc chắn kèm ổ cắm điện và rất ít tiếng ồn."
+      },
+      {
+        "id": "ps-07-a3",
+        "en": "I usually sit at {favorite_seat} and spend {session_length} reviewing English vocabulary or working on coding exercises.",
+        "vi": "Tôi thường ngồi ở {favorite_seat} và dành {session_length} để ôn từ vựng tiếng Anh hoặc làm bài tập lập trình."
+      },
+      {
+        "id": "ps-07-a4",
+        "en": "Seeing other students quietly reading around me helps me stay off my phone and finish my checklist faster than I do at home.",
+        "vi": "Nhìn những sinh viên khác lặng lẽ đọc sách xung quanh giúp tôi tránh cầm điện thoại và hoàn thành danh sách việc nhanh hơn ở nhà."
+      }
+    ],
+    "fullSpeakingVersionEn": "Whenever I want a calm place for deep concentration, I head to {study_spot_name}, which is tucked away on {spot_location}. Unlike crowded street-level coffee shops where loud music makes it hard to think, this space is designed specifically for reading and quiet laptop work. As soon as you walk in, you notice wide wooden desks, clean lighting, and large windows that let in soft natural daylight without harsh glare. My go-to spot is {favorite_seat}, mainly because it has a reliable power outlet and a comfortable chair that supports my back. I normally go there for {session_length} to practice IELTS reading passages, draft essays, or debug small programming projects. What makes the biggest difference is the shared atmosphere: everyone else is quietly focused on their own books or screens, so it feels natural to put my phone away and work steadily. Coming home afterward feels rewarding because I know my study goals for the day are already done.",
+    "fullSentences": [
+      {
+        "id": "ps-07-f1",
+        "en": "Whenever I want a calm place for deep concentration, I head to {study_spot_name}, which is tucked away on {spot_location}.",
+        "vi": "Mỗi khi muốn tìm một chỗ yên tĩnh để tập trung sâu, tôi lại đến {study_spot_name}, nằm gọn trên {spot_location}."
+      },
+      {
+        "id": "ps-07-f2",
+        "en": "Unlike crowded street-level coffee shops where loud music makes it hard to think, this space is designed specifically for reading and quiet laptop work.",
+        "vi": "Khác với những quán cà phê tầng trệt đông đúc có nhạc lớn khó suy nghĩ, không gian này được bố trí riêng cho việc đọc sách và làm việc yên tĩnh trên laptop."
+      },
+      {
+        "id": "ps-07-f3",
+        "en": "As soon as you walk in, you notice wide wooden desks, clean lighting, and large windows that let in soft natural daylight without harsh glare.",
+        "vi": "Ngay khi bước vào, bạn sẽ thấy những chiếc bàn gỗ rộng, ánh đèn dịu mắt và khung cửa sổ lớn đón ánh sáng tự nhiên nhẹ nhàng không bị chói."
+      },
+      {
+        "id": "ps-07-f4",
+        "en": "My go-to spot is {favorite_seat}, mainly because it has a reliable power outlet and a comfortable chair that supports my back.",
+        "vi": "Chỗ ngồi quen của tôi là {favorite_seat}, chủ yếu vì ở đó có ổ cắm điện ổn định và chiếc ghế tựa lưng dễ chịu."
+      },
+      {
+        "id": "ps-07-f5",
+        "en": "I normally go there for {session_length} to practice IELTS reading passages, draft essays, or debug small programming projects.",
+        "vi": "Tôi thường đến đó trong {session_length} để luyện bài đọc IELTS, phác thảo bài viết hoặc gỡ lỗi cho các dự án lập trình nhỏ."
+      },
+      {
+        "id": "ps-07-f6",
+        "en": "What makes the biggest difference is the shared atmosphere: everyone else is quietly focused on their own books or screens, so it feels natural to put my phone away and work steadily.",
+        "vi": "Điều tạo nên khác biệt lớn nhất là bầu không khí chung: ai cũng lặng lẽ tập trung vào sách vở hoặc màn hình của riêng mình, nên việc cất điện thoại và làm việc đều đặn trở nên rất tự nhiên."
+      },
+      {
+        "id": "ps-07-f7",
+        "en": "Coming home afterward feels rewarding because I know my study goals for the day are already done.",
+        "vi": "Về nhà sau buổi học thấy rất nhẹ nhõm vì tôi biết mục tiêu học trong ngày của mình đã hoàn thành xong."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "a calm place for deep concentration", "vi": "một nơi yên tĩnh để tập trung sâu" },
+      { "en": "tucked away on a quiet side street", "vi": "nằm gọn trong một con phố nhỏ yên tĩnh" },
+      { "en": "soft natural daylight without harsh glare", "vi": "ánh sáng tự nhiên dịu nhẹ không chói" },
+      { "en": "my go-to spot", "vi": "chỗ quen thuộc hay chọn nhất của tôi" },
+      { "en": "put my phone away and work steadily", "vi": "cất điện thoại đi và làm việc đều đặn" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do many students prefer studying in cafes or libraries instead of at home?",
+        "questionVi": "Tại sao nhiều học sinh sinh viên thích học ở quán cà phê hoặc thư viện hơn ở nhà?",
+        "sampleAnswerEn": "At home, it is easy to get distracted by family noise, chores, or lying down on your bed. Changing environments acts like a mental signal that it is time to focus.",
+        "sampleAnswerVi": "Ở nhà rất dễ bị phân tâm bởi tiếng sinh hoạt gia đình, việc vặt hoặc thói quen nằm lên giường. Đổi không gian giống như tín hiệu tâm lý báo rằng đã đến giờ tập trung."
+      },
+      {
+        "questionEn": "Do you think public libraries are still important in the digital age?",
+        "questionVi": "Bạn có nghĩ thư viện công cộng vẫn quan trọng trong thời đại số không?",
+        "sampleAnswerEn": "Yes, definitely. Even if people read e-books, libraries provide free quiet workspace, stable internet, and equal access for students who lack a quiet room at home.",
+        "sampleAnswerVi": "Chắc chắn là có. Dù mọi người đọc sách điện tử, thư viện vẫn cung cấp không gian yên tĩnh miễn phí, mạng ổn định và cơ hội công bằng cho học sinh không có phòng riêng yên tĩnh ở nhà."
+      },
+      {
+        "questionEn": "What kind of noise bothers you most when studying?",
+        "questionVi": "Loại tiếng ồn nào làm bạn khó chịu nhất khi học?",
+        "sampleAnswerEn": "Sudden loud conversations or phone notifications bother me most, whereas gentle steady background sounds like rain or turning pages are easy to ignore.",
+        "sampleAnswerVi": "Những cuộc nói chuyện bất ngờ quá to hoặc tiếng chuông thông báo điện thoại làm tôi khó chịu nhất, còn âm thanh nền đều và nhẹ như tiếng mưa hay tiếng lật trang thì dễ bỏ qua."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu tên nơi học ({study_spot_name}) và vị trí ({spot_location}).",
+      "Mô tả 3 chi tiết vật lý: ánh sáng tự nhiên, bàn gỗ + ổ cắm, và chỗ ngồi ({favorite_seat}).",
+      "Kể những việc bạn làm trong khoảng thời gian ({session_length}).",
+      "Giải thích tác dụng của không khí tập trung chung từ những người xung quanh.",
+      "Nêu cảm giác khi hoàn thành mục tiêu học trước khi về nhà."
+    ]
+  },
+  {
+    "id": "ps-08",
+    "group": "places",
+    "groupLabelVi": "Địa điểm",
+    "titleVi": "Thị trấn ven biển hoặc vùng núi trong chuyến đi ngắn",
+    "titleEn": "A coastal or mountain town visited on a short trip",
+    "isNarrativeChronological": true,
+    "summaryVi": "Một thị trấn ven biển hoặc vùng núi yên ả trong chuyến đi ngắn ngày giúp tạm rời xa khói bụi kẹt xe, đi bộ ngoài trời và lấy lại sự tỉnh táo.",
+    "memoryKeywords": [
+      { "en": "short weekend getaway", "vi": "chuyến đi ngắn cuối tuần" },
+      { "en": "fresh sea or mountain air", "vi": "không khí trong lành miền biển hoặc núi" },
+      { "en": "slow-paced streets", "vi": "những con đường nhịp sống chậm" },
+      { "en": "reset my focus", "vi": "lấy lại sự tập trung" },
+      { "en": "scenic morning walk", "vi": "buổi đi bộ ngắm cảnh sáng sớm" },
+      { "en": "away from heavy traffic", "vi": "rời xa cảnh kẹt xe đông đúc" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Địa điểm: {town_name}, đi cùng {travel_companions} trong {trip_length}.",
+      "Lý do đi: sau đợt thi hoặc dự án căng thẳng, muốn rời thành phố đông đúc.",
+      "Cảnh quan & không khí: đường vắng, không khí mát, nghe tiếng sóng hoặc gió rừng.",
+      "Hoạt động giản dị: đi bộ buổi sáng, ăn món địa phương, không vội chạy lịch trình.",
+      "Cảm nhận khi về: đầu óc nhẹ hơn và quay lại học tập hiệu quả hơn."
+    ],
+    "editableSlots": [
+      {
+        "key": "town_name",
+        "labelVi": "Tên thị trấn ven biển hoặc vùng núi",
+        "placeholderVi": "Nhập tên vùng biển hoặc thị trấn núi bạn từng đến hoặc muốn đến",
+        "illustrativeDefaultEn": "a quiet coastal town a few hours from the city",
+        "illustrativeDefaultVi": "một thị trấn ven biển yên tĩnh cách thành phố vài giờ đi xe",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "travel_companions",
+        "labelVi": "Người đi cùng",
+        "placeholderVi": "Ví dụ: gia đình hoặc hai người bạn thân",
+        "illustrativeDefaultEn": "two close friends",
+        "illustrativeDefaultVi": "hai người bạn thân",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "trip_length",
+        "labelVi": "Thời gian chuyến đi",
+        "placeholderVi": "Ví dụ: hai ngày cuối tuần hoặc ba ngày",
+        "illustrativeDefaultEn": "two days over the weekend",
+        "illustrativeDefaultVi": "hai ngày cuối tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "outdoor_highlight",
+        "labelVi": "Hoạt động ngoài trời đáng nhớ",
+        "placeholderVi": "Ví dụ: đi bộ dọc bờ biển lúc bình minh hoặc leo đồi ngắm thung lũng",
+        "illustrativeDefaultEn": "walking along the quiet shoreline just after sunrise",
+        "illustrativeDefaultVi": "đi bộ dọc bờ biển vắng ngay sau bình minh",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A peaceful place I visited on a short break was {town_name}, where I travelled with {travel_companions} for {trip_length}. After weeks of sitting indoors staring at screens and commuting through heavy traffic, arriving in a slow-paced town felt like a huge relief. My favourite part of the trip was {outdoor_highlight}, with cool fresh air and barely any noise around us. We did not pack our schedule with tourist spots; instead, we just walked, rested, and enjoyed simple local meals. That brief pause helped me clear my head and return to studying with fresh energy.",
+    "accessibleSentences": [
+      {
+        "id": "ps-08-a1",
+        "en": "A peaceful place I visited on a short break was {town_name}, where I travelled with {travel_companions} for {trip_length}.",
+        "vi": "Một nơi yên bình tôi từng ghé trong kỳ nghỉ ngắn là {town_name}, nơi tôi đi cùng {travel_companions} trong {trip_length}."
+      },
+      {
+        "id": "ps-08-a2",
+        "en": "After weeks of sitting indoors staring at screens and commuting through heavy traffic, arriving in a slow-paced town felt like a huge relief.",
+        "vi": "Sau nhiều tuần ngồi trong nhà nhìn màn hình và di chuyển qua cảnh kẹt xe đông đúc, việc đặt chân tới một thị trấn nhịp sống chậm mang lại cảm giác nhẹ nhõm lớn."
+      },
+      {
+        "id": "ps-08-a3",
+        "en": "My favourite part of the trip was {outdoor_highlight}, with cool fresh air and barely any noise around us.",
+        "vi": "Phần tôi thích nhất trong chuyến đi là {outdoor_highlight}, với bầu không khí mát lành và hầu như không có tiếng ồn xung quanh."
+      },
+      {
+        "id": "ps-08-a4",
+        "en": "We did not pack our schedule with tourist spots; instead, we just walked, rested, and enjoyed simple local meals.",
+        "vi": "Chúng tôi không nhồi lịch trình với các điểm du lịch; thay vào đó, cả nhóm chỉ đi bộ, nghỉ ngơi và thưởng thức những bữa ăn địa phương giản dị."
+      },
+      {
+        "id": "ps-08-a5",
+        "en": "That brief pause helped me clear my head and return to studying with fresh energy.",
+        "vi": "Khoảng nghỉ ngắn đó giúp đầu óc tôi thông thoáng và quay lại việc học với nguồn năng lượng mới."
+      }
+    ],
+    "fullSpeakingVersionEn": "One short trip that genuinely helped me recharge took place in {town_name}, where I went with {travel_companions} for {trip_length}. Right before that weekend, I had been staring at code and study notes almost non-stop, and daily city traffic was leaving me exhausted before the afternoon even started. The moment we arrived in {town_name}, the whole atmosphere felt different. The streets were wide and unhurried, there were no endless horn sounds, and the air felt noticeably cleaner. Instead of rushing from one crowded attraction to another to take photos, we kept the schedule loose and focused on resting outdoors. What stands out most in my memory is {outdoor_highlight}. The light was gentle, the breeze was cool, and for the first time in weeks I did not check my phone notifications every ten minutes. Afterward, we sat down for a warm breakfast at a small family restaurant and talked without checking the clock. Returning home on Sunday evening, I realized that even a short break away from routine screens can reset your focus far better than trying to push through tiredness.",
+    "fullSentences": [
+      {
+        "id": "ps-08-f1",
+        "en": "One short trip that genuinely helped me recharge took place in {town_name}, where I went with {travel_companions} for {trip_length}.",
+        "vi": "Một chuyến đi ngắn thực sự giúp tôi nạp lại năng lượng diễn ra ở {town_name}, nơi tôi đến cùng {travel_companions} trong {trip_length}."
+      },
+      {
+        "id": "ps-08-f2",
+        "en": "Right before that weekend, I had been staring at code and study notes almost non-stop, and daily city traffic was leaving me exhausted before the afternoon even started.",
+        "vi": "Ngay trước cuối tuần đó, tôi đã nhìn màn hình code và ghi chú học tập gần như liên tục, còn kẹt xe hằng ngày ở thành phố khiến tôi mệt lử ngay từ trước buổi chiều."
+      },
+      {
+        "id": "ps-08-f3",
+        "en": "The moment we arrived in {town_name}, the whole atmosphere felt different.",
+        "vi": "Khoảnh khắc đặt chân đến {town_name}, toàn bộ bầu không khí đã thấy khác hẳn."
+      },
+      {
+        "id": "ps-08-f4",
+        "en": "The streets were wide and unhurried, there were no endless horn sounds, and the air felt noticeably cleaner.",
+        "vi": "Đường phố thoáng và thong thả, không còn tiếng còi xe inh ỏi liên hồi, và không khí cảm giác trong lành hơn hẳn."
+      },
+      {
+        "id": "ps-08-f5",
+        "en": "Instead of rushing from one crowded attraction to another to take photos, we kept the schedule loose and focused on resting outdoors.",
+        "vi": "Thay vì chạy vội từ điểm tham quan đông đúc này sang điểm khác để chụp ảnh, chúng tôi giữ lịch trình thoải mái và tập trung nghỉ ngơi ngoài trời."
+      },
+      {
+        "id": "ps-08-f6",
+        "en": "What stands out most in my memory is {outdoor_highlight}.",
+        "vi": "Điều đọng lại rõ nhất trong ký ức của tôi là {outdoor_highlight}."
+      },
+      {
+        "id": "ps-08-f7",
+        "en": "The light was gentle, the breeze was cool, and for the first time in weeks I did not check my phone notifications every ten minutes.",
+        "vi": "Ánh sáng dịu nhẹ, làn gió mát và lần đầu tiên sau nhiều tuần tôi không mở xem thông báo điện thoại cứ mỗi mười phút."
+      },
+      {
+        "id": "ps-08-f8",
+        "en": "Afterward, we sat down for a warm breakfast at a small family restaurant and talked without checking the clock.",
+        "vi": "Sau đó, chúng tôi ngồi ăn bữa sáng ấm nóng ở một quán gia đình nhỏ và trò chuyện mà không nhìn đồng hồ."
+      },
+      {
+        "id": "ps-08-f9",
+        "en": "Returning home on Sunday evening, I realized that even a short break away from routine screens can reset your focus far better than trying to push through tiredness.",
+        "vi": "Trở về nhà vào tối Chủ nhật, tôi nhận ra rằng chỉ một kỳ nghỉ ngắn rời xa màn hình quen thuộc cũng giúp lấy lại sự tập trung tốt hơn nhiều so với việc cố gồng khi đã mệt."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "staring at screens almost non-stop", "vi": "nhìn màn hình gần như liên tục" },
+      { "en": "kept the schedule loose", "vi": "giữ lịch trình thoải mái, không gò bó" },
+      { "en": "talked without checking the clock", "vi": "trò chuyện mà không phải canh đồng hồ" },
+      { "en": "reset your focus", "vi": "lấy lại sự tập trung" },
+      { "en": "push through tiredness", "vi": "cố gồng gánh khi đã mệt" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Do people in your country prefer short weekend trips or longer holidays?",
+        "questionVi": "Người dân ở nước bạn thích những chuyến đi ngắn cuối tuần hay kỳ nghỉ dài hơn?",
+        "sampleAnswerEn": "Both are common, though short weekend trips are becoming very popular among students and office workers because they cost less and require fewer days off.",
+        "sampleAnswerVi": "Cả hai đều phổ biến, nhưng các chuyến đi ngắn cuối tuần đang ngày càng được sinh viên và người đi làm ưa chuộng vì tiết kiệm chi phí hơn và ít cần xin nghỉ phép."
+      },
+      {
+        "questionEn": "How does spending time in nature affect people's mood?",
+        "questionVi": "Việc dành thời gian ở thiên nhiên tác động thế nào đến tâm trạng con người?",
+        "sampleAnswerEn": "Open spaces, natural light, and quieter surroundings lower mental fatigue and give people a chance to step away from constant digital alerts.",
+        "sampleAnswerVi": "Không gian mở, ánh sáng tự nhiên và môi trường yên tĩnh hơn giúp giảm mệt mỏi tinh thần và tạo cơ hội rời khỏi dòng thông báo số liên tục."
+      },
+      {
+        "questionEn": "What can small towns do to welcome visitors without losing their quiet charm?",
+        "questionVi": "Các thị trấn nhỏ có thể làm gì để đón khách mà vẫn giữ được nét yên bình?",
+        "sampleAnswerEn": "They can invest in clean pedestrian paths, limit noisy vehicles in central areas, and encourage small local homestays rather than oversized concrete resorts.",
+        "sampleAnswerVi": "Họ có thể đầu tư lối đi bộ sạch sẽ, hạn chế xe cộ ồn ào ở khu trung tâm và khuyến khích các nhà nghỉ gia đình quy mô vừa thay vì các khu nghỉ dưỡng bê tông quá lớn."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Nêu địa điểm ({town_name}), người đi cùng ({travel_companions}) và độ dài chuyến đi ({trip_length}).",
+      "So sánh cảm giác trước chuyến đi (màn hình, kẹt xe) và ngay khi tới nơi.",
+      "Giải thích cách chọn lịch trình nhẹ nhàng thay vì chạy theo điểm check-in.",
+      "Mô tả khoảnh khắc đáng nhớ ({outdoor_highlight}) và bữa sáng không nhìn đồng hồ.",
+      "Chốt lại bài học về việc nghỉ ngơi đúng lúc để phục hồi tập trung."
+    ]
+  }
+]

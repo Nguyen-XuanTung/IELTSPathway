@@ -146,11 +146,19 @@ export function FlashcardsPage() {
 
           {mode === "passive" ? (
             <div className="space-y-3 text-center py-4">
+              {current.vocab.id.startsWith("ctx-") && (
+                <div className="text-xs font-medium text-[var(--accent-primary)]">
+                  Cụm từ theo ngữ cảnh gốc (English Discovery)
+                </div>
+              )}
+              <div className="text-sm font-editorial text-[var(--ink-secondary)]">
+                Ngữ cảnh gốc: {current.vocab.exampleEn}
+              </div>
               <div className="flex items-center justify-center gap-2">
                 <h2 className="text-3xl font-bold">{current.vocab.word}</h2>
                 <button
                   type="button"
-                  onClick={() => speakEnglishText(current.vocab.word)}
+                  onClick={() => speakEnglishText(current.vocab.exampleEn || current.vocab.word)}
                   aria-label="Nghe phát âm"
                   className="p-1.5 rounded hover:bg-[var(--bg-subtle)] cursor-pointer"
                 >
@@ -159,9 +167,6 @@ export function FlashcardsPage() {
               </div>
               <div className="font-mono-num text-sm text-[var(--ink-muted)]">
                 {current.vocab.ipa} ({current.vocab.partOfSpeech})
-              </div>
-              <div className="text-sm font-editorial text-[var(--ink-secondary)]">
-                {current.vocab.exampleEn}
               </div>
             </div>
           ) : (

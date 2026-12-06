@@ -1,0 +1,707 @@
+[
+  {
+    "id": "basic_meer",
+    "titleVi": "Mô hình cơ bản: Ý chính - Giải thích - Ví dụ - Kết quả",
+    "titleEn": "Main Idea - Explanation - Example - Result",
+    "summaryVi": "Mô hình nền tảng dễ nhớ nhất cho mọi dạng đề Task 2. Không bắt buộc đoạn nào cũng đúng bốn câu, nhưng phải đi qua bước giải thích cơ chế trước khi đưa ví dụ.",
+    "flexibilityNoteVi": "Bạn có thể gộp Explanation và Result vào một câu phức nếu ý gọn, hoặc tách Explanation thành hai câu khi cơ chế có nhiều bước. Không cần câu cuối nào cũng mở bằng 'Therefore' hay 'As a result'.",
+    "steps": [
+      {
+        "key": "main",
+        "labelEn": "Main Idea",
+        "labelVi": "Ý chính",
+        "guideVi": "Nêu một luận điểm rõ ràng cho cả đoạn ngay ở câu đầu.",
+        "starterFramesEn": ["One clear advantage of [topic] is that...", "A primary reason why [subject] happens is..."]
+      },
+      {
+        "key": "explain",
+        "labelEn": "Explanation",
+        "labelVi": "Giải thích cơ chế",
+        "guideVi": "Trả lời câu hỏi 'Vì sao hoặc bằng cách nào?' thay vì chỉ lặp lại câu đầu bằng từ đồng nghĩa.",
+        "starterFramesEn": ["This occurs because...", "When [action], people are able to..."]
+      },
+      {
+        "key": "example",
+        "labelEn": "Example",
+        "labelVi": "Ví dụ hợp lý",
+        "guideVi": "Đưa một tình huống đời thường hoặc giả định cụ thể để chứng minh cơ chế hoạt động.",
+        "starterFramesEn": ["For instance, an employee who...", "A practical example is when cities..."]
+      },
+      {
+        "key": "result",
+        "labelEn": "Result",
+        "labelVi": "Hệ quả gắn với đề",
+        "guideVi": "Chốt lại hệ quả thực tế để nối thẳng về câu hỏi của đề bài.",
+        "starterFramesEn": ["Consequently, this helps...", "Over time, this leads to..."]
+      }
+    ],
+    "examples": [
+      {
+        "id": "pm-basic-01",
+        "topicKey": "remote_work",
+        "topicTitleVi": "Làm việc từ xa",
+        "ideaSummaryVi": "Làm việc tại nhà giúp nhân viên tiết kiệm thời gian đi lại để làm việc tập trung hơn.",
+        "frameHintEn": "Main idea (saves commute) -> Explanation (more rest/focus) -> Hypothetical example (1-hour daily commute) -> Result (higher output).",
+        "paragraphEn": "One clear advantage of remote work is that it eliminates daily commuting time. Because employees do not have to sit in rush-hour traffic every morning and evening, they preserve more energy for demanding cognitive tasks. For instance, a worker who normally spends an hour travelling each way can redirect that time to morning rest or uninterrupted project planning. Consequently, staff often start their workday fresher and sustain higher productivity.",
+        "sentences": [
+          { "stepKey": "main", "en": "One clear advantage of remote work is that it eliminates daily commuting time.", "vi": "Một lợi thế rõ ràng của làm việc từ xa là loại bỏ thời gian đi lại hằng ngày." },
+          { "stepKey": "explain", "en": "Because employees do not have to sit in rush-hour traffic every morning and evening, they preserve more energy for demanding cognitive tasks.", "vi": "Vì nhân viên không phải ngồi kẹt xe giờ cao điểm mỗi sáng và tối, họ giữ được nhiều năng lượng hơn cho các công việc cần tập trung trí óc." },
+          { "stepKey": "example", "en": "For instance, a worker who normally spends an hour travelling each way can redirect that time to morning rest or uninterrupted project planning.", "vi": "Ví dụ, một người lao động vốn mất một giờ di chuyển mỗi lượt có thể chuyển thời gian đó sang nghỉ ngơi buổi sáng hoặc lên kế hoạch dự án liền mạch." },
+          { "stepKey": "result", "en": "Consequently, staff often start their workday fresher and sustain higher productivity.", "vi": "Nhờ vậy, nhân viên thường bắt đầu ngày làm việc tỉnh táo hơn và duy trì năng suất cao hơn." }
+        ],
+        "clozeTextEn": "One clear advantage of remote work is that it [slot_1] daily commuting time. Because employees do not have to sit in [slot_2], they preserve more energy for demanding tasks.",
+        "clozeAnswers": ["eliminates", "rush-hour traffic"],
+        "alternativeRewriteEn": "Working from home primarily benefits staff by cutting out long daily commutes. Without stressful morning traffic, workers arrive at their desks with greater mental stamina, as shown by a developer who uses a saved hour for quiet preparation rather than crowded buses.",
+        "alternativeRewriteVi": "Làm việc tại nhà trước hết giúp nhân viên cắt bỏ quãng đường đi làm dài hằng ngày. Không còn cảnh kẹt xe căng thẳng buổi sáng, người lao động bắt đầu công việc với tinh thần bền bỉ hơn, như trường hợp một lập trình viên dùng một giờ tiết kiệm được để chuẩn bị công việc yên tĩnh thay vì chen trên xe buýt đông."
+      },
+      {
+        "id": "pm-basic-02",
+        "topicKey": "transport",
+        "topicTitleVi": "Giao thông công cộng",
+        "ideaSummaryVi": "Mở rộng làn xe buýt riêng giúp giảm kẹt xe giờ cao điểm.",
+        "frameHintEn": "Main (dedicated lanes speed up buses) -> Explain (reliable schedule attracts drivers) -> Example (morning commuters) -> Result (fewer private cars).",
+        "paragraphEn": "Giving buses dedicated road lanes is an effective way to ease urban traffic congestion. When public buses no longer get stuck behind private vehicles, travel times become predictable enough for office workers to rely on. For example, if a commuter knows a morning bus trip consistently takes twenty minutes instead of an uncertain hour, leaving the car at home becomes a practical option. As fewer single-occupancy cars enter city centres, overall road flow improves for everyone.",
+        "sentences": [
+          { "stepKey": "main", "en": "Giving buses dedicated road lanes is an effective way to ease urban traffic congestion.", "vi": "Dành làn đường riêng cho xe buýt là cách hiệu quả để giảm ùn tắc giao thông đô thị." },
+          { "stepKey": "explain", "en": "When public buses no longer get stuck behind private vehicles, travel times become predictable enough for office workers to rely on.", "vi": "Khi xe buýt công cộng không còn bị kẹt sau xe cá nhân, thời gian di chuyển trở nên ổn định đủ để nhân viên văn phòng tin dùng." },
+          { "stepKey": "example", "en": "For example, if a commuter knows a morning bus trip consistently takes twenty minutes instead of an uncertain hour, leaving the car at home becomes a practical option.", "vi": "Ví dụ, nếu người đi làm biết chuyến buýt sáng luôn mất hai mươi phút thay vì một tiếng bấp bênh, việc để ô tô ở nhà trở thành lựa chọn hợp lý." },
+          { "stepKey": "result", "en": "As fewer single-occupancy cars enter city centres, overall road flow improves for everyone.", "vi": "Khi ít xe ô tô chỉ chở một người đi vào trung tâm hơn, dòng xe chung cải thiện cho tất cả mọi người." }
+        ],
+        "clozeTextEn": "Giving buses dedicated road lanes is an effective way to ease urban [slot_1]. When buses no longer get stuck, travel times become [slot_2] for commuters.",
+        "clozeAnswers": ["traffic congestion", "predictable"],
+        "alternativeRewriteEn": "Dedicated bus lanes help clear crowded city streets by making transit reliable. Once buses bypass private car queues, daily commuters can switch away from driving without risking late arrivals.",
+        "alternativeRewriteVi": "Làn riêng cho xe buýt giúp giảm ùn tắc đường phố bằng cách tạo sự ổn định cho vận tải công cộng. Khi xe buýt không còn vướng hàng ô tô cá nhân, người đi làm hằng ngày có thể bỏ xe riêng mà không sợ trễ giờ."
+      },
+      {
+        "id": "pm-basic-03",
+        "topicKey": "education",
+        "topicTitleVi": "Kỹ năng tài chính học đường",
+        "ideaSummaryVi": "Dạy quản lý tiền bạc ở trường phổ thông giúp thanh niên tránh nợ nần sớm.",
+        "frameHintEn": "Main -> Explain (understand interest and budgeting) -> Example (university freshmen) -> Result (fewer costly mistakes).",
+        "paragraphEn": "Teaching basic personal finance in secondary school helps young adults avoid serious debt later in life. Many teenagers enter university or their first job without understanding how compound interest, mobile payment fees, or monthly budgets work. For instance, a student who learns how to separate essential rent from impulse spending is far less likely to overuse high-interest credit cards. Building these habits early reduces financial anxiety during the transition to independence.",
+        "sentences": [
+          { "stepKey": "main", "en": "Teaching basic personal finance in secondary school helps young adults avoid serious debt later in life.", "vi": "Dạy tài chính cá nhân cơ bản ở trường trung học giúp người trẻ tránh nợ nần nghiêm trọng về sau." },
+          { "stepKey": "explain", "en": "Many teenagers enter university or their first job without understanding how compound interest, mobile payment fees, or monthly budgets work.", "vi": "Nhiều thanh thiếu niên bước vào đại học hoặc công việc đầu tiên mà chưa hiểu cách lãi suất, phí thanh toán hay ngân sách tháng vận hành." },
+          { "stepKey": "example", "en": "For instance, a student who learns how to separate essential rent from impulse spending is far less likely to overuse high-interest credit cards.", "vi": "Chẳng hạn, một sinh viên học cách tách tiền thuê nhà thiết yếu khỏi chi tiêu bốc đồng sẽ ít có nguy cơ lạm dụng thẻ tín dụng lãi suất cao." },
+          { "stepKey": "result", "en": "Building these habits early reduces financial anxiety during the transition to independence.", "vi": "Hình thành thói quen này sớm giúp giảm lo âu tài chính trong giai đoạn chuyển sang sống tự lập." }
+        ],
+        "clozeTextEn": "Teaching basic personal finance helps young adults [slot_1]. For instance, learning to separate essential costs from [slot_2] lowers credit card misuse.",
+        "clozeAnswers": ["avoid serious debt", "impulse spending"],
+        "alternativeRewriteEn": "Early financial literacy protects young people from preventable money mistakes. Understanding budgeting before leaving school equips teenagers to handle rent and bills calmly.",
+        "alternativeRewriteVi": "Kiến thức tài chính sớm bảo vệ người trẻ khỏi các sai lầm tiền bạc có thể tránh. Hiểu cách lập ngân sách trước khi rời trường phổ thông giúp thanh thiếu niên xử lý tiền nhà và hóa đơn bình tĩnh hơn."
+      },
+      {
+        "id": "pm-basic-04",
+        "topicKey": "public_health",
+        "topicTitleVi": "Công viên và sức khỏe cộng đồng",
+        "ideaSummaryVi": "Không gian xanh miễn phí khuyến khích người dân vận động hằng ngày.",
+        "frameHintEn": "Main -> Explain (zero cost + safe paths) -> Example (evening walkers) -> Result (lower healthcare burden).",
+        "paragraphEn": "Investing in accessible neighbourhood parks encourages regular physical activity across all age groups. Unlike private gyms that charge high membership fees, safe walking paths and open lawns allow residents to exercise without financial barriers. For example, older adults and busy office workers can easily fit a thirty-minute evening walk into their routine when a park sits within ten minutes of home. Over time, higher daily movement lowers the risk of lifestyle diseases and eases pressure on public clinics.",
+        "sentences": [
+          { "stepKey": "main", "en": "Investing in accessible neighbourhood parks encourages regular physical activity across all age groups.", "vi": "Đầu tư vào công viên khu dân cư dễ tiếp cận khuyến khích vận động đều đặn ở mọi lứa tuổi." },
+          { "stepKey": "explain", "en": "Unlike private gyms that charge high membership fees, safe walking paths and open lawns allow residents to exercise without financial barriers.", "vi": "Khác với phòng tập tư nhân thu phí hội viên cao, đường đi bộ an toàn và bãi cỏ mở cho phép cư dân tập luyện không rào cản chi phí." },
+          { "stepKey": "example", "en": "For example, older adults and busy office workers can easily fit a thirty-minute evening walk into their routine when a park sits within ten minutes of home.", "vi": "Ví dụ, người lớn tuổi và nhân viên bận rộn dễ dàng sắp xếp ba mươi phút đi bộ buổi tối khi có công viên cách nhà mười phút." },
+          { "stepKey": "result", "en": "Over time, higher daily movement lowers the risk of lifestyle diseases and eases pressure on public clinics.", "vi": "Về lâu dài, vận động hằng ngày nhiều hơn giúp giảm nguy cơ bệnh lối sống và giảm áp lực cho phòng khám công." }
+        ],
+        "clozeTextEn": "Accessible neighbourhood parks encourage [slot_1]. Unlike expensive gyms, safe paths let residents exercise without [slot_2].",
+        "clozeAnswers": ["regular physical activity", "financial barriers"],
+        "alternativeRewriteEn": "Free local parks make daily exercise realistic for ordinary families. Proximity and zero entry fees turn casual walking into a sustainable public health habit.",
+        "alternativeRewriteVi": "Công viên địa phương miễn phí giúp việc tập thể dục hằng ngày trở nên khả thi với các gia đình bình thường. Vị trí gần và không thu phí biến việc đi bộ thành thói quen sức khỏe bền vững."
+      },
+      {
+        "id": "pm-basic-05",
+        "topicKey": "environment",
+        "topicTitleVi": "Túi dùng lại và rác thải nhựa",
+        "ideaSummaryVi": "Thu phí túi nilon dùng một lần thay đổi thói quen mang túi vải khi mua sắm.",
+        "frameHintEn": "Main -> Explain (small price nudge breaks habit) -> Example (supermarket shoppers) -> Result (less single-use plastic).",
+        "paragraphEn": "Charging a small fee for disposable plastic bags quickly shifts shoppers toward reusable alternatives. When bags are handed out free at every checkout, customers rarely feel motivated to remember a cloth tote from home. Even a modest surcharge prompts buyers at a local supermarket to keep a foldable bag in their backpack or motorbike compartment. Consequently, total plastic waste generated by routine grocery shopping drops noticeably within months.",
+        "sentences": [
+          { "stepKey": "main", "en": "Charging a small fee for disposable plastic bags quickly shifts shoppers toward reusable alternatives.", "vi": "Thu một khoản phí nhỏ cho túi nhựa dùng một lần nhanh chóng chuyển người mua sang lựa chọn dùng lại." },
+          { "stepKey": "explain", "en": "When bags are handed out free at every checkout, customers rarely feel motivated to remember a cloth tote from home.", "vi": "Khi túi được phát miễn phí ở mọi quầy thanh toán, khách hàng hiếm khi có động lực nhớ mang túi vải từ nhà." },
+          { "stepKey": "example", "en": "Even a modest surcharge prompts buyers at a local supermarket to keep a foldable bag in their backpack or motorbike compartment.", "vi": "Ngay cả một mức phụ phí nhỏ cũng thúc đẩy người mua ở siêu thị giữ sẵn túi gấp gọn trong ba lô hoặc cốp xe." },
+          { "stepKey": "result", "en": "Consequently, total plastic waste generated by routine grocery shopping drops noticeably within months.", "vi": "Nhờ vậy, tổng lượng rác nhựa phát sinh từ việc đi chợ hằng ngày giảm rõ rệt chỉ trong vài tháng." }
+        ],
+        "clozeTextEn": "Charging a small fee for disposable plastic bags shifts shoppers toward [slot_1]. Even a modest [slot_2] prompts buyers to bring foldable bags.",
+        "clozeAnswers": ["reusable alternatives", "surcharge"],
+        "alternativeRewriteEn": "Small checkout fees discourage wasteful plastic bag habits more effectively than posters alone. Paying even a tiny sum per bag nudges everyday shoppers to reuse cloth bags consistently.",
+        "alternativeRewriteVi": "Khoản phí nhỏ tại quầy thu ngân làm giảm thói quen dùng túi nhựa lãng phí hiệu quả hơn chỉ treo áp phích. Trả thêm dù chỉ một khoản nhỏ khiến người đi chợ hằng ngày nhớ mang túi vải đều đặn."
+      }
+    ],
+    "unseenPracticePrompts": [
+      {
+        "promptEn": "Some cities offer free public bicycles for short trips. Explain one practical benefit of this policy.",
+        "promptVi": "Một số thành phố cung cấp xe đạp công cộng miễn phí cho chặng ngắn. Hãy giải thích một lợi ích thực tế của chính sách này.",
+        "targetIdeaVi": "Nối chặng cuối từ trạm xe buýt tới văn phòng, giảm phụ thuộc xe máy ở quãng đường dưới 3 km."
+      },
+      {
+        "promptEn": "Why should workplaces encourage employees to take regular screen breaks?",
+        "promptVi": "Vì sao nơi làm việc nên khuyến khích nhân viên nghỉ mắt rời màn hình định kỳ?",
+        "targetIdeaVi": "Giảm mỏi mắt và đau cổ vai gáy, giữ tốc độ xử lý chính xác hơn vào cuối buổi chiều."
+      }
+    ]
+  },
+  {
+    "id": "peel",
+    "titleVi": "Mô hình PEEL: Luận điểm - Bằng chứng - Giải thích - Liên kết",
+    "titleEn": "Point - Evidence/Example - Explanation - Link",
+    "summaryVi": "Đặt ví dụ lên ngay sau câu chủ đề rồi giải thích ý nghĩa của ví dụ đó để chứng minh cho luận điểm, phù hợp khi bạn muốn viết bài mạch lạc mà tự nhiên.",
+    "flexibilityNoteVi": "Bước Explanation và Link có thể hợp nhất thành một câu gọn nếu câu đó vừa phân tích ví dụ vừa nối về câu hỏi chính.",
+    "steps": [
+      {
+        "key": "point",
+        "labelEn": "Point",
+        "labelVi": "Luận điểm",
+        "guideVi": "Mở đoạn bằng khẳng định rõ phạm vi tác động.",
+        "starterFramesEn": ["A notable strength of [topic] is...", "Critics often highlight that..."]
+      },
+      {
+        "key": "evidence",
+        "labelEn": "Evidence / Example",
+        "labelVi": "Ví dụ minh họa",
+        "guideVi": "Đưa một tình huống quan sát được hoặc ví dụ giả định ngắn.",
+        "starterFramesEn": ["Take the example of...", "Consider a typical situation where..."]
+      },
+      {
+        "key": "explain",
+        "labelEn": "Explanation",
+        "labelVi": "Phân tích ví dụ",
+        "guideVi": "Chỉ rõ vì sao tình huống đó chứng minh được Point.",
+        "starterFramesEn": ["This illustrates that...", "Through this process, ..."]
+      },
+      {
+        "key": "link",
+        "labelEn": "Link",
+        "labelVi": "Liên kết đề bài",
+        "guideVi": "Gắn kết luận của đoạn trực tiếp với lập trường bài viết.",
+        "starterFramesEn": ["This demonstrates why [topic] remains...", "For this reason, [stance]..."]
+      }
+    ],
+    "examples": [
+      {
+        "id": "pm-peel-01",
+        "topicKey": "artificial_intelligence",
+        "topicTitleVi": "Trí tuệ nhân tạo trong giáo dục",
+        "ideaSummaryVi": "Công cụ AI hỗ trợ cá nhân hóa tốc độ luyện tập nhưng không thay được hướng dẫn của giáo viên.",
+        "frameHintEn": "Point (adaptive practice) -> Example (grammar/math tool) -> Explain (immediate feedback without embarrassment) -> Link (supports classroom teachers).",
+        "paragraphEn": "AI tutoring tools can personalize basic practice far faster than paper worksheets. Consider a learner who struggles with English verb tenses or algebra steps and receives instant hints on each mistake at home. Because feedback arrives immediately and privately, shy students can repeat difficult exercises without feeling embarrassed in front of peers. This shows why adaptive software works best as a supplement that frees classroom teachers for deeper discussion.",
+        "sentences": [
+          { "stepKey": "point", "en": "AI tutoring tools can personalize basic practice far faster than paper worksheets.", "vi": "Công cụ gia sư AI có thể cá nhân hóa bài luyện tập cơ bản nhanh hơn nhiều so với phiếu bài tập giấy." },
+          { "stepKey": "evidence", "en": "Consider a learner who struggles with English verb tenses or algebra steps and receives instant hints on each mistake at home.", "vi": "Hãy xét một người học gặp khó với thì động từ tiếng Anh hoặc các bước đại số và nhận được gợi ý tức thì cho từng lỗi sai tại nhà." },
+          { "stepKey": "explain", "en": "Because feedback arrives immediately and privately, shy students can repeat difficult exercises without feeling embarrassed in front of peers.", "vi": "Vì phản hồi đến ngay lập tức và riêng tư, học sinh rụt rè có thể làm lại bài khó mà không thấy ngượng trước bạn bè." },
+          { "stepKey": "link", "en": "This shows why adaptive software works best as a supplement that frees classroom teachers for deeper discussion.", "vi": "Điều này cho thấy phần mềm thích ứng hiệu quả nhất khi đóng vai trò bổ trợ để giải phóng thời gian cho giáo viên thảo luận sâu hơn." }
+        ],
+        "clozeTextEn": "AI tutoring tools can personalize [slot_1]. Because feedback arrives immediately and [slot_2], shy students can repeat difficult exercises calmly.",
+        "clozeAnswers": ["basic practice", "privately"],
+        "alternativeRewriteEn": "Digital study assistants tailor drills to each student's pace. When a learner gets private hints on grammar errors at home, confidence rises before returning to teacher-led lessons.",
+        "alternativeRewriteVi": "Trợ lý học tập số điều chỉnh bài tập theo nhịp của từng học sinh. Khi người học nhận gợi ý riêng tư cho lỗi ngữ pháp tại nhà, sự tự tin tăng lên trước khi quay lại tiết học cùng giáo viên."
+      },
+      {
+        "id": "pm-peel-02",
+        "topicKey": "advertising",
+        "topicTitleVi": "Quảng cáo nhắm tới trẻ em",
+        "ideaSummaryVi": "Quảng cáo đồ ăn vặt bắt mắt ảnh hưởng mạnh tới thói quen đòi mua của trẻ nhỏ.",
+        "frameHintEn": "Point -> Example (cartoon mascots on snack ads) -> Explain (children cannot tell persuasion from fun) -> Link (justifies tighter rules).",
+        "paragraphEn": "Unregulated advertising aimed at children undermines healthy household eating habits. Take television and video ads for sugary cereals that use cheerful cartoon characters and upbeat songs between children's programs. Young viewers rarely recognize persuasive intent, so they remember the mascot and pressure parents to buy those snacks in supermarkets. Restricting child-targeted junk food marketing therefore protects family nutrition more fairly than blaming busy parents alone.",
+        "sentences": [
+          { "stepKey": "point", "en": "Unregulated advertising aimed at children undermines healthy household eating habits.", "vi": "Quảng cáo thiếu kiểm soát nhắm vào trẻ em làm suy yếu thói quen ăn uống lành mạnh trong gia đình." },
+          { "stepKey": "evidence", "en": "Take television and video ads for sugary cereals that use cheerful cartoon characters and upbeat songs between children's programs.", "vi": "Hãy xem các quảng cáo truyền hình và video cho ngũ cốc nhiều đường sử dụng nhân vật hoạt hình vui nhộn và nhạc sôi động xen giữa chương trình thiếu nhi." },
+          { "stepKey": "explain", "en": "Young viewers rarely recognize persuasive intent, so they remember the mascot and pressure parents to buy those snacks in supermarkets.", "vi": "Người xem nhỏ tuổi hiếm khi nhận ra mục đích thuyết phục, nên các em nhớ linh vật và đòi bố mẹ mua món đó trong siêu thị." },
+          { "stepKey": "link", "en": "Restricting child-targeted junk food marketing therefore protects family nutrition more fairly than blaming busy parents alone.", "vi": "Do đó, hạn chế tiếp thị đồ ăn vặt nhắm tới trẻ em bảo vệ dinh dưỡng gia đình công bằng hơn việc chỉ đổ lỗi cho phụ huynh bận rộn." }
+        ],
+        "clozeTextEn": "Young viewers rarely recognize [slot_1], so they pressure parents to buy snacks. Restricting child-targeted marketing protects [slot_2] fairly.",
+        "clozeAnswers": ["persuasive intent", "family nutrition"],
+        "alternativeRewriteEn": "Marketing sweets with cartoon characters exploits children's limited media awareness. Because young kids treat ads like entertainment, clear rules on child-facing ads support healthier diets.",
+        "alternativeRewriteVi": "Tiếp thị đồ ngọt bằng nhân vật hoạt hình khai thác sự non nớt của trẻ trước truyền thông. Vì trẻ nhỏ xem quảng cáo như giải trí, quy định rõ cho quảng cáo trẻ em sẽ hỗ trợ chế độ ăn lành mạnh hơn."
+      },
+      {
+        "id": "pm-peel-03",
+        "topicKey": "tourism",
+        "topicTitleVi": "Du lịch đại chúng",
+        "ideaSummaryVi": "Du lịch thiếu giới hạn đẩy giá thuê nhà của cư dân bản địa tăng cao.",
+        "frameHintEn": "Point -> Example (short-term holiday rentals) -> Explain (landlords earn more from tourists) -> Link (local communities get priced out).",
+        "paragraphEn": "Unchecked mass tourism can quietly price local residents out of historic city centres. In popular coastal or heritage neighborhoods, apartment owners often convert long-term family homes into short-term holiday rentals for visitors. Since nightly tourist rates bring higher profits than monthly local leases, ordinary teachers, shop clerks, and young families struggle to find affordable housing near their workplaces. Without balanced zoning limits, tourism gradually hollows out the very community that makes a destination appealing.",
+        "sentences": [
+          { "stepKey": "point", "en": "Unchecked mass tourism can quietly price local residents out of historic city centres.", "vi": "Du lịch đại chúng thiếu kiểm soát có thể âm thầm đẩy người dân địa phương ra khỏi khu trung tâm lịch sử vì giá cả tăng cao." },
+          { "stepKey": "evidence", "en": "In popular coastal or heritage neighborhoods, apartment owners often convert long-term family homes into short-term holiday rentals for visitors.", "vi": "Ở các khu ven biển hoặc di sản nổi tiếng, chủ căn hộ thường chuyển nhà cho thuê dài hạn thành phòng nghỉ ngắn ngày cho du khách." },
+          { "stepKey": "explain", "en": "Since nightly tourist rates bring higher profits than monthly local leases, ordinary teachers, shop clerks, and young families struggle to find affordable housing near their workplaces.", "vi": "Vì giá thuê theo đêm cho khách du lịch mang lại lợi nhuận cao hơn hợp đồng tháng của dân địa phương, giáo viên, nhân viên cửa hàng và gia đình trẻ chật vật tìm nhà giá hợp lý gần chỗ làm." },
+          { "stepKey": "link", "en": "Without balanced zoning limits, tourism gradually hollows out the very community that makes a destination appealing.", "vi": "Nếu thiếu quy hoạch cân bằng, du lịch dần làm rỗng chính cộng đồng tạo nên sức hút cho điểm đến đó." }
+        ],
+        "clozeTextEn": "Apartment owners convert long-term homes into [slot_1]. Without balanced limits, tourism hollows out the [slot_2] that makes a place appealing.",
+        "clozeAnswers": ["short-term holiday rentals", "community"],
+        "alternativeRewriteEn": "Converting local apartments into tourist lodging raises living costs for permanent residents. When service workers can no longer afford central neighborhoods, local culture suffers alongside housing fairness.",
+        "alternativeRewriteVi": "Việc chuyển căn hộ dân sinh thành phòng du lịch làm tăng chi phí sống của cư dân lâu năm. Khi người lao động dịch vụ không còn đủ tiền thuê ở trung tâm, bản sắc địa phương cũng suy giảm theo."
+      },
+      {
+        "id": "pm-peel-04",
+        "topicKey": "language",
+        "topicTitleVi": "Bảo tồn ngôn ngữ địa phương",
+        "ideaSummaryVi": "Trẻ em học ngôn ngữ mẹ đẻ qua gia đình và trường học giúp giữ ký ức văn hóa.",
+        "frameHintEn": "Point -> Example (bilingual local stories) -> Explain (idioms carry community history) -> Link (prevents cultural loss).",
+        "paragraphEn": "Preserving minority and regional languages protects cultural diversity alongside global communication. Take local schools that pair national curricula with folk songs, proverbs, and family storytelling in the community's mother tongue. Because everyday idioms carry humor, ecological knowledge, and family memory that direct translation often loses, bilingual youth stay connected to older generations. Supporting both a global language and a local tongue therefore enriches identity without blocking modern opportunity.",
+        "sentences": [
+          { "stepKey": "point", "en": "Preserving minority and regional languages protects cultural diversity alongside global communication.", "vi": "Bảo tồn ngôn ngữ thiểu số và tiếng địa phương bảo vệ đa dạng văn hóa song hành cùng giao tiếp toàn cầu." },
+          { "stepKey": "evidence", "en": "Take local schools that pair national curricula with folk songs, proverbs, and family storytelling in the community's mother tongue.", "vi": "Hãy xét các trường địa phương kết hợp chương trình quốc gia với dân ca, tục ngữ và kể chuyện gia đình bằng tiếng mẹ đẻ của cộng đồng." },
+          { "stepKey": "explain", "en": "Because everyday idioms carry humor, ecological knowledge, and family memory that direct translation often loses, bilingual youth stay connected to older generations.", "vi": "Vì thành ngữ đời thường chứa đựng sự hài hước, tri thức bản địa và ký ức gia đình mà dịch thẳng dễ làm mất, người trẻ song ngữ giữ được kết nối với thế hệ lớn tuổi." },
+          { "stepKey": "link", "en": "Supporting both a global language and a local tongue therefore enriches identity without blocking modern opportunity.", "vi": "Vì thế, hỗ trợ cả ngôn ngữ toàn cầu lẫn tiếng địa phương giúp làm giàu bản sắc mà không cản trở cơ hội hiện đại." }
+        ],
+        "clozeTextEn": "Everyday idioms carry memory that [slot_1] often loses. Supporting both global and local languages enriches [slot_2].",
+        "clozeAnswers": ["direct translation", "identity"],
+        "alternativeRewriteEn": "Bilingual education keeps regional traditions alive while preparing youth for wider careers. Local proverbs and stories preserve community heritage that global languages cannot fully translate.",
+        "alternativeRewriteVi": "Giáo dục song ngữ giữ gìn truyền thống vùng miền đồng thời chuẩn bị cho người trẻ cơ hội nghề nghiệp rộng mở. Tục ngữ và câu chuyện bản địa lưu giữ di sản cộng đồng mà ngôn ngữ toàn cầu khó dịch trọn vẹn."
+      },
+      {
+        "id": "pm-peel-05",
+        "topicKey": "employment",
+        "topicTitleVi": "Đào tạo lại kỹ năng nghề",
+        "ideaSummaryVi": "Các khóa học nghề ngắn hạn giúp người lao động lớn tuổi chuyển sang việc mới.",
+        "frameHintEn": "Point -> Example (factory worker learning logistics software) -> Explain (short modules fit family budgets) -> Link (reduces long-term joblessness).",
+        "paragraphEn": "Subsidized retraining courses help mid-career workers adapt when traditional industries shrink. Consider an experienced factory technician who takes a subsidized three-month evening course in inventory software or solar panel maintenance. Short, practical modules allow adults with family bills to upgrade their skills without quitting work for a multi-year degree. Public investment in targeted reskilling therefore lowers long-term unemployment more effectively than passive cash handouts alone.",
+        "sentences": [
+          { "stepKey": "point", "en": "Subsidized retraining courses help mid-career workers adapt when traditional industries shrink.", "vi": "Các khóa đào tạo lại được trợ giá giúp người lao động trung niên thích nghi khi ngành truyền thống thu hẹp." },
+          { "stepKey": "evidence", "en": "Consider an experienced factory technician who takes a subsidized three-month evening course in inventory software or solar panel maintenance.", "vi": "Hãy xét một kỹ thuật viên nhà máy có kinh nghiệm tham gia khóa học buổi tối ba tháng được trợ giá về phần mềm quản lý kho hoặc bảo trì pin mặt trời." },
+          { "stepKey": "explain", "en": "Short, practical modules allow adults with family bills to upgrade their skills without quitting work for a multi-year degree.", "vi": "Các học phần ngắn và thực tế cho phép người trưởng thành đang gánh chi phí gia đình nâng cấp kỹ năng mà không cần nghỉ việc nhiều năm để lấy bằng đại học." },
+          { "stepKey": "link", "en": "Public investment in targeted reskilling therefore lowers long-term unemployment more effectively than passive cash handouts alone.", "vi": "Do đó, đầu tư công vào đào tạo lại có trọng tâm giúp giảm thất nghiệp dài hạn hiệu quả hơn việc chỉ trợ cấp tiền mặt thụ động." }
+        ],
+        "clozeTextEn": "Short, practical modules allow adults to [slot_1] without quitting work. Public investment in reskilling lowers [slot_2].",
+        "clozeAnswers": ["upgrade their skills", "long-term unemployment"],
+        "alternativeRewriteEn": "Practical evening courses keep experienced workers employable during industrial shifts. Unlike multi-year degrees, modular reskilling fits adult responsibilities and speeds up re-entry into growing sectors.",
+        "alternativeRewriteVi": "Các khóa học thực hành buổi tối giúp người lao động có kinh nghiệm giữ được cơ hội việc làm khi ngành nghề dịch chuyển. Khác với bằng cấp nhiều năm, đào tạo theo mô-đun phù hợp với trách nhiệm gia đình."
+      }
+    ],
+    "unseenPracticePrompts": [
+      {
+        "promptEn": "Some museums charge entry fees while others are free. Show one benefit of free museum admission using PEEL.",
+        "promptVi": "Một số bảo tàng thu vé vào cửa trong khi nơi khác miễn phí. Trình bày một lợi ích của việc miễn phí vé bảo tàng theo PEEL.",
+        "targetIdeaVi": "Gia đình thu nhập thấp có thể đưa con tham quan nhiều lần vào cuối tuần thay vì bỏ lỡ cơ hội giáo dục."
+      },
+      {
+        "promptEn": "Explain how community repair cafes help reduce household waste.",
+        "promptVi": "Giải thích cách các điểm sửa đồ cộng đồng giúp giảm rác thải sinh hoạt.",
+        "targetIdeaVi": "Người dân học sửa ấm điện, xe đạp hỏng nhẹ thay vì vứt bỏ và mua mới."
+      }
+    ]
+  },
+  {
+    "id": "cause_effect",
+    "titleVi": "Mô hình Nguyên nhân - Cơ chế - Hệ quả - Hàm ý",
+    "titleEn": "Cause - Mechanism - Consequence - Implication",
+    "summaryVi": "Rất mạnh cho đề Causes/Solutions, Problems/Solutions và các câu hỏi Speaking Part 3 hỏi 'Vì sao xu hướng này diễn ra?'.",
+    "flexibilityNoteVi": "Đoạn Cause-Effect cần tách rõ nguyên nhân gốc và cơ chế dây chuyền, tránh nhảy thẳng từ nguyên nhân sang kết luận quá xa.",
+    "steps": [
+      {
+        "key": "cause",
+        "labelEn": "Cause",
+        "labelVi": "Nguyên nhân gốc",
+        "guideVi": "Xác định động lực kinh tế, công nghệ hoặc hành vi gây ra hiện tượng.",
+        "starterFramesEn": ["A major driver behind [issue] is...", "This trend stems largely from..."]
+      },
+      {
+        "key": "mechanism",
+        "labelEn": "Mechanism",
+        "labelVi": "Cơ chế truyền dẫn",
+        "guideVi": "Giải thích nguyên nhân tác động lên hành vi con người như thế nào.",
+        "starterFramesEn": ["Because [condition], individuals tend to...", "This creates pressure on..."]
+      },
+      {
+        "key": "consequence",
+        "labelEn": "Consequence",
+        "labelVi": "Hệ quả trực tiếp",
+        "guideVi": "Chỉ rõ vấn đề nảy sinh ngay sau cơ chế đó.",
+        "starterFramesEn": ["Over time, this results in...", "Eventually, communities face..."]
+      },
+      {
+        "key": "implication",
+        "labelEn": "Implication",
+        "labelVi": "Hàm ý giải pháp / tầm ảnh hưởng",
+        "guideVi": "Nối sang tác động rộng hơn hoặc gợi mở hướng giải quyết ở đoạn sau.",
+        "starterFramesEn": ["Without intervention, this pattern...", "Addressing this root cause requires..."]
+      }
+    ],
+    "examples": [
+      {
+        "id": "pm-ce-01",
+        "topicKey": "mental_health",
+        "topicTitleVi": "Kiệt sức nghề nghiệp (Burnout)",
+        "ideaSummaryVi": "Văn hóa nhắn tin công việc ngoài giờ khiến nhân viên không phục hồi được tinh thần.",
+        "frameHintEn": "Cause (always-on messaging) -> Mechanism (brain stays alert at night) -> Consequence (poor sleep/exhaustion) -> Implication (higher turnover).",
+        "paragraphEn": "A major driver of workplace burnout is the expectation that employees stay reachable outside office hours. When managers send messages late at night, staff feel pressured to check notifications and stay mentally alert even during dinner or rest. Over weeks and months, the lack of clear downtime disrupts sleep quality and prevents emotional recovery. Without clear digital boundary policies, companies eventually face higher absenteeism and staff turnover.",
+        "sentences": [
+          { "stepKey": "cause", "en": "A major driver of workplace burnout is the expectation that employees stay reachable outside office hours.", "vi": "Một nguyên nhân lớn dẫn tới kiệt sức nơi làm việc là kỳ vọng nhân viên luôn phản hồi ngoài giờ hành chính." },
+          { "stepKey": "mechanism", "en": "When managers send messages late at night, staff feel pressured to check notifications and stay mentally alert even during dinner or rest.", "vi": "Khi quản lý nhắn tin vào tối muộn, nhân viên thấy áp lực phải kiểm tra thông báo và giữ đầu óc căng thẳng ngay cả lúc ăn tối hay nghỉ ngơi." },
+          { "stepKey": "consequence", "en": "Over weeks and months, the lack of clear downtime disrupts sleep quality and prevents emotional recovery.", "vi": "Qua nhiều tuần và tháng, việc thiếu thời gian ngắt kết nối rõ ràng làm rối loạn giấc ngủ và ngăn quá trình phục hồi tinh thần." },
+          { "stepKey": "implication", "en": "Without clear digital boundary policies, companies eventually face higher absenteeism and staff turnover.", "vi": "Nếu thiếu quy định rõ ràng về ranh giới liên lạc số, doanh nghiệp cuối cùng phải đối mặt với tỷ lệ nghỉ ốm và nghỉ việc cao hơn." }
+        ],
+        "clozeTextEn": "When managers send messages late, staff stay [slot_1] during rest. Lack of downtime disrupts sleep and leads to higher [slot_2].",
+        "clozeAnswers": ["mentally alert", "staff turnover"],
+        "alternativeRewriteEn": "Constant after-hours messaging erodes the boundary between work and recovery. Unable to switch off at night, workers accumulate chronic fatigue that eventually lowers retention.",
+        "alternativeRewriteVi": "Việc nhắn tin công việc liên tục ngoài giờ làm mờ ranh giới giữa công việc và nghỉ ngơi. Không thể ngắt nhịp vào buổi tối, người lao động tích tụ mệt mỏi kéo dài và dễ nghỉ việc."
+      },
+      {
+        "id": "pm-ce-02",
+        "topicKey": "urbanisation",
+        "topicTitleVi": "Áp lực hạ tầng đô thị",
+        "ideaSummaryVi": "Tập trung việc làm và trường tốt ở lõi đô thị kéo dân số đổ về quá nhanh.",
+        "frameHintEn": "Cause (concentrated jobs/universities) -> Mechanism (rapid migration outpaces housing/pipes) -> Consequence (crowding/high rent) -> Implication (need regional hubs).",
+        "paragraphEn": "Rapid urban overcrowding often stems from the heavy concentration of universities and corporate offices in a single capital city. Young graduates naturally migrate toward these hubs because rural provinces offer fewer well-paid career paths. As thousands of newcomers arrive faster than municipalities can expand housing, water pipes, and transit lines, rents surge and daily commutes lengthen. Relieving this strain therefore depends on decentralizing quality jobs to secondary cities.",
+        "sentences": [
+          { "stepKey": "cause", "en": "Rapid urban overcrowding often stems from the heavy concentration of universities and corporate offices in a single capital city.", "vi": "Tình trạng quá tải đô thị nhanh thường bắt nguồn từ việc tập trung dày đặc đại học và văn phòng doanh nghiệp vào một thành phố lớn duy nhất." },
+          { "stepKey": "mechanism", "en": "Young graduates naturally migrate toward these hubs because rural provinces offer fewer well-paid career paths.", "vi": "Sinh viên mới tốt nghiệp tự nhiên di chuyển về các trung tâm này vì các tỉnh lẻ có ít lộ trình nghề nghiệp thu nhập tốt hơn." },
+          { "stepKey": "consequence", "en": "As thousands of newcomers arrive faster than municipalities can expand housing, water pipes, and transit lines, rents surge and daily commutes lengthen.", "vi": "Khi hàng nghìn người mới đến nhanh hơn tốc độ thành phố mở rộng nhà ở, đường ống nước và tuyến giao thông, giá thuê nhà tăng vọt và thời gian đi làm kéo dài." },
+          { "stepKey": "implication", "en": "Relieving this strain therefore depends on decentralizing quality jobs to secondary cities.", "vi": "Vì vậy, giảm áp lực này phụ thuộc vào việc phân bổ thêm việc làm chất lượng về các đô thị vệ tinh." }
+        ],
+        "clozeTextEn": "Newcomers arrive faster than cities can expand [slot_1], causing rents to surge. Relieving strain requires [slot_2] quality jobs.",
+        "clozeAnswers": ["housing", "decentralizing"],
+        "alternativeRewriteEn": "When top employers cluster in one metropolis, young workers have little choice but to relocate there. Infrastructure lags behind migration, driving up housing costs until regional job centres develop.",
+        "alternativeRewriteVi": "Khi các nhà tuyển dụng lớn tập trung ở một siêu đô thị, người trẻ hầu như không có lựa chọn nào khác ngoài chuyển đến đó. Hạ tầng không theo kịp làn sóng nhập cư khiến giá nhà tăng mạnh."
+      },
+      {
+        "id": "pm-ce-03",
+        "topicKey": "food",
+        "topicTitleVi": "Thực phẩm chế biến sẵn",
+        "ideaSummaryVi": "Giá rẻ và lịch làm việc bận rộn khiến thực phẩm chế biến sẵn thay thế bữa cơm nhà.",
+        "frameHintEn": "Cause (long shifts + cheap ultra-processed meals) -> Mechanism (skip cooking fresh ingredients) -> Consequence (excess sugar/salt intake) -> Implication (chronic health cost).",
+        "paragraphEn": "The growing reliance on ultra-processed food is closely linked to longer working hours and low retail prices for packaged snacks. Exhausted workers returning home late often lack the time or energy to shop for fresh vegetables and cook from scratch. Ready-made meals fill that gap quickly, yet their high sodium, refined sugar, and additive levels quietly reshape daily nutrition. Over time, this shift raises rates of obesity and diabetes across working-age populations.",
+        "sentences": [
+          { "stepKey": "cause", "en": "The growing reliance on ultra-processed food is closely linked to longer working hours and low retail prices for packaged snacks.", "vi": "Sự phụ thuộc ngày càng tăng vào thực phẩm siêu chế biến gắn chặt với giờ làm việc kéo dài và giá bán lẻ rẻ của đồ ăn đóng gói." },
+          { "stepKey": "mechanism", "en": "Exhausted workers returning home late often lack the time or energy to shop for fresh vegetables and cook from scratch.", "vi": "Người lao động mệt mỏi về nhà muộn thường thiếu thời gian hoặc sức lực để mua rau tươi và tự nấu từ đầu." },
+          { "stepKey": "consequence", "en": "Ready-made meals fill that gap quickly, yet their high sodium, refined sugar, and additive levels quietly reshape daily nutrition.", "vi": "Bữa ăn làm sẵn lấp khoảng trống đó rất nhanh, nhưng hàm lượng muối, đường tinh luyện và phụ gia cao âm thầm làm thay đổi dinh dưỡng hằng ngày." },
+          { "stepKey": "implication", "en": "Over time, this shift raises rates of obesity and diabetes across working-age populations.", "vi": "Theo thời gian, sự dịch chuyển này làm tăng tỷ lệ béo phì và tiểu đường ở nhóm dân số trong độ tuổi lao động." }
+        ],
+        "clozeTextEn": "Exhausted workers lack time to [slot_1] from scratch. High sodium and sugar levels raise rates of [slot_2].",
+        "clozeAnswers": ["cook", "obesity"],
+        "alternativeRewriteEn": "Busy schedules combined with cheap packaged snacks push households away from fresh cooking. Regular intake of excess salt and sugar then increases long-term metabolic illnesses.",
+        "alternativeRewriteVi": "Lịch trình bận rộn cộng với đồ ăn đóng gói giá rẻ đẩy các gia đình xa dần bữa nấu tươi. Việc nạp thường xuyên quá nhiều muối và đường làm gia tăng bệnh chuyển hóa lâu dài."
+      },
+      {
+        "id": "pm-ce-04",
+        "topicKey": "consumerism",
+        "topicTitleVi": "Văn hóa vứt bỏ (Throwaway culture)",
+        "ideaSummaryVi": "Chi phí sửa chữa đắt gần bằng mua mới khiến người tiêu dùng bỏ đồ cũ.",
+        "frameHintEn": "Cause (glued designs + costly repairs) -> Mechanism (consumers choose new cheap replacements) -> Consequence (rising electronic waste) -> Implication (right-to-repair laws).",
+        "paragraphEn": "A throwaway consumer mindset is largely driven by products designed to be harder and costlier to repair than to replace. When a smartphone battery is glued shut or spare appliance parts are unavailable, local repair shops charge nearly the price of a brand-new budget model. Rational buyers understandably choose the new item with a fresh warranty instead of paying almost as much for a repair. As a result, usable materials enter landfills prematurely, making right-to-repair regulations increasingly urgent.",
+        "sentences": [
+          { "stepKey": "cause", "en": "A throwaway consumer mindset is largely driven by products designed to be harder and costlier to repair than to replace.", "vi": "Tâm lý tiêu dùng vứt bỏ phần lớn xuất phát từ việc sản phẩm được thiết kế khó sửa và tốn kém hơn việc mua thay mới." },
+          { "stepKey": "mechanism", "en": "When a smartphone battery is glued shut or spare appliance parts are unavailable, local repair shops charge nearly the price of a brand-new budget model.", "vi": "Khi pin điện thoại bị dán chặt hoặc thiếu linh kiện thay thế, tiệm sửa chữa thu phí gần bằng giá một mẫu máy mới bình dân." },
+          { "stepKey": "consequence", "en": "Rational buyers understandably choose the new item with a fresh warranty instead of paying almost as much for a repair.", "vi": "Người mua tính toán hợp lý thường chọn món đồ mới có bảo hành mới thay vì trả gần bằng số tiền đó để sửa." },
+          { "stepKey": "implication", "en": "As a result, usable materials enter landfills prematurely, making right-to-repair regulations increasingly urgent.", "vi": "Hệ quả là vật liệu còn dùng được bị đưa ra bãi rác sớm, khiến quy định về quyền được sửa chữa ngày càng cấp thiết." }
+        ],
+        "clozeTextEn": "When parts are unavailable, shops charge nearly the price of a [slot_1]. As a result, usable materials enter [slot_2] prematurely.",
+        "clozeAnswers": ["brand-new budget model", "landfills"],
+        "alternativeRewriteEn": "Repair barriers push sensible shoppers toward disposable buying. Until manufacturers provide replaceable parts at fair prices, electronic waste will continue rising rapidly.",
+        "alternativeRewriteVi": "Rào cản sửa chữa đẩy người mua hợp lý sang thói quen thay mới. Cho đến khi nhà sản xuất cung cấp linh kiện dễ thay với giá hợp lý, rác thải điện tử sẽ còn tăng nhanh."
+      },
+      {
+        "id": "pm-ce-05",
+        "topicKey": "social_media",
+        "topicTitleVi": "So sánh bản thân trên mạng xã hội",
+        "ideaSummaryVi": "Nội dung chọn lọc trên mạng khiến thanh thiếu niên dễ tự ti về ngoại hình và thành tích.",
+        "frameHintEn": "Cause (curated highlight feeds) -> Mechanism (viewers compare real flaws to edited posts) -> Consequence (lower self-esteem) -> Implication (media literacy needed).",
+        "paragraphEn": "Frequent social media use can harm adolescent self-confidence because platforms reward idealized, carefully edited posts. Teenagers scrolling through feeds repeatedly compare their ordinary daily struggles and unfiltered appearance with the peak achievements and filtered photos of peers. Since algorithms keep serving similar content once a user pauses on lifestyle posts, unrealistic standards begin to feel normal. Over time, this distorted comparison fuels anxiety and dissatisfaction, highlighting the value of digital media literacy in schools.",
+        "sentences": [
+          { "stepKey": "cause", "en": "Frequent social media use can harm adolescent self-confidence because platforms reward idealized, carefully edited posts.", "vi": "Sử dụng mạng xã hội thường xuyên có thể làm giảm sự tự tin của thanh thiếu niên vì nền tảng ưu tiên các bài đăng được chỉnh sửa lý tưởng hóa." },
+          { "stepKey": "mechanism", "en": "Teenagers scrolling through feeds repeatedly compare their ordinary daily struggles and unfiltered appearance with the peak achievements and filtered photos of peers.", "vi": "Thanh thiếu niên lướt bảng tin liên tục so sánh khó khăn thường nhật và vẻ ngoài mộc mạc của mình với thành tích nổi bật và ảnh đã chỉnh sửa của bạn bè." },
+          { "stepKey": "consequence", "en": "Since algorithms keep serving similar content once a user pauses on lifestyle posts, unrealistic standards begin to feel normal.", "vi": "Vì thuật toán tiếp tục gợi ý nội dung tương tự khi người dùng dừng lại xem bài về lối sống, các tiêu chuẩn thiếu thực tế dần trở nên bình thường." },
+          { "stepKey": "implication", "en": "Over time, this distorted comparison fuels anxiety and dissatisfaction, highlighting the value of digital media literacy in schools.", "vi": "Theo thời gian, sự so sánh lệch lạc này nuôi dưỡng lo âu và bất mãn, cho thấy giá trị của giáo dục kỹ năng hiểu biết truyền thông số ở trường học." }
+        ],
+        "clozeTextEn": "Algorithms keep serving similar content, so [slot_1] begin to feel normal. This comparison fuels [slot_2] and dissatisfaction.",
+        "clozeAnswers": ["unrealistic standards", "anxiety"],
+        "alternativeRewriteEn": "Curated feeds distort how young people judge their own lives. Comparing real daily routines against edited highlights erodes self-worth unless teenagers learn how algorithms shape what they see.",
+        "alternativeRewriteVi": "Bảng tin được chọn lọc làm méo mó cách người trẻ đánh giá cuộc sống của mình. So sánh sinh hoạt thật hằng ngày với khoảnh khắc được trau chuốt làm giảm giá trị bản thân nếu học sinh không hiểu cách thuật toán vận hành."
+      }
+    ],
+    "unseenPracticePrompts": [
+      {
+        "promptEn": "Explain why noise pollution is becoming more common in growing cities and one effect on residents.",
+        "promptVi": "Giải thích vì sao ô nhiễm tiếng ồn ngày càng phổ biến ở các thành phố đang phát triển và một tác động lên cư dân.",
+        "targetIdeaVi": "Thi công đêm và mật độ xe tăng làm gián đoạn giấc ngủ sâu, gây mệt mỏi ban ngày."
+      },
+      {
+        "promptEn": "Explain how rising housing costs affect young couples' decisions about starting a family.",
+        "promptVi": "Giải thích giá nhà tăng ảnh hưởng thế nào đến quyết định lập gia đình và sinh con của các cặp đôi trẻ.",
+        "targetIdeaVi": "Tiền thuê hoặc trả góp chiếm phần lớn thu nhập khiến nhiều cặp đôi trì hoãn sinh con."
+      }
+    ]
+  },
+  {
+    "id": "comparison",
+    "titleVi": "Mô hình So sánh: Khẳng định - Đối chiếu - Giải thích - Liên quan",
+    "titleEn": "Claim - Comparison - Explanation - Relevance",
+    "summaryVi": "Hữu ích khi đề bài yêu cầu so sánh hai lựa chọn (trực tuyến vs trực tiếp, cá nhân vs chính phủ, thành thị vs nông thôn) hoặc trong Speaking Part 3.",
+    "flexibilityNoteVi": "Dùng whereas, while, compared with để đặt hai đối tượng cạnh nhau trong cùng tiêu chí (chi phí, tốc độ, sự gắn kết) thay vì nói tách rời.",
+    "steps": [
+      {
+        "key": "claim",
+        "labelEn": "Claim",
+        "labelVi": "Luận điểm so sánh",
+        "guideVi": "Chọn một tiêu chí so sánh rõ ràng giữa hai đối tượng.",
+        "starterFramesEn": ["When comparing [A] and [B] in terms of [criterion], ...", "[A] differs noticeably from [B] in how..."]
+      },
+      {
+        "key": "compare",
+        "labelEn": "Comparison",
+        "labelVi": "Đối chiếu trực tiếp",
+        "guideVi": "Đặt điểm mạnh/yếu của A và B cạnh nhau trong cùng câu.",
+        "starterFramesEn": ["While [A] offers [benefit_1], [B] excels at [benefit_2].", "Unlike [A], [B] requires..."]
+      },
+      {
+        "key": "explain",
+        "labelEn": "Explanation",
+        "labelVi": "Giải thích sự khác biệt",
+        "guideVi": "Làm rõ vì sao hai lựa chọn lại cho kết quả khác nhau.",
+        "starterFramesEn": ["This difference arises because...", "That structure makes it easier for..."]
+      },
+      {
+        "key": "relevance",
+        "labelEn": "Relevance",
+        "labelVi": "Gắn kết lựa chọn phù hợp",
+        "guideVi": "Chốt lại đối tượng nào hợp bối cảnh nào.",
+        "starterFramesEn": ["Therefore, [A] suits [group], whereas [B] fits...", "As a result, combining both..."]
+      }
+    ],
+    "examples": [
+      {
+        "id": "pm-cmp-01",
+        "topicKey": "education",
+        "topicTitleVi": "Học trực tuyến vs học trực tiếp",
+        "ideaSummaryVi": "So sánh tính linh hoạt thời gian và mức độ kỷ luật tương tác giữa học online và học trên lớp.",
+        "frameHintEn": "Claim (flexibility vs focus) -> Compare (self-paced video vs live seminar) -> Explain (home distractions vs peer presence) -> Relevance (blended suits adults vs youths).",
+        "paragraphEn": "Online courses and physical classrooms differ sharply in how they balance flexibility against sustained focus. While recorded lectures allow working adults to review difficult concepts late at night, live seminars compel students to stay engaged through immediate eye contact and spontaneous questions. At home, phone notifications and household chores easily break concentration, whereas a shared classroom creates natural social discipline. Consequently, online formats suit self-motivated adult learners, whereas younger students often benefit more from in-person guidance.",
+        "sentences": [
+          { "stepKey": "claim", "en": "Online courses and physical classrooms differ sharply in how they balance flexibility against sustained focus.", "vi": "Khóa học trực tuyến và lớp học trực tiếp khác nhau rõ rệt ở cách cân bằng giữa tính linh hoạt và sự tập trung bền bỉ." },
+          { "stepKey": "compare", "en": "While recorded lectures allow working adults to review difficult concepts late at night, live seminars compel students to stay engaged through immediate eye contact and spontaneous questions.", "vi": "Trong khi bài giảng ghi hình cho phép người đi làm ôn lại khái niệm khó vào buổi tối muộn, buổi học trực tiếp buộc học viên giữ tương tác qua ánh mắt và câu hỏi tức thì." },
+          { "stepKey": "explain", "en": "At home, phone notifications and household chores easily break concentration, whereas a shared classroom creates natural social discipline.", "vi": "Ở nhà, thông báo điện thoại và việc vặt dễ cắt đứt sự tập trung, còn lớp học chung tạo kỷ luật xã hội tự nhiên." },
+          { "stepKey": "relevance", "en": "Consequently, online formats suit self-motivated adult learners, whereas younger students often benefit more from in-person guidance.", "vi": "Do đó, hình thức trực tuyến phù hợp với người học trưởng thành tự giác, trong khi học sinh nhỏ tuổi thường hưởng lợi nhiều hơn từ hướng dẫn trực tiếp." }
+        ],
+        "clozeTextEn": "While recorded lectures offer [slot_1], live seminars compel engagement. A shared classroom creates natural [slot_2].",
+        "clozeAnswers": ["flexibility", "social discipline"],
+        "alternativeRewriteEn": "Distance study wins on scheduling convenience, yet physical classrooms retain an edge in peer accountability. Matching the format to the learner's age and discipline produces better outcomes.",
+        "alternativeRewriteVi": "Học từ xa thắng thế về sự tiện lợi lịch học, nhưng lớp học trực tiếp vẫn giữ ưu thế về kỷ luật cùng bạn học. Chọn đúng hình thức theo độ tuổi và tính tự giác sẽ mang lại kết quả tốt hơn."
+      },
+      {
+        "id": "pm-cmp-02",
+        "topicKey": "business",
+        "topicTitleVi": "Cửa hàng nhỏ địa phương vs siêu thị lớn",
+        "ideaSummaryVi": "So sánh giá cả, quy mô và dịch vụ cộng đồng giữa hai mô hình bán lẻ.",
+        "frameHintEn": "Claim -> Compare (bulk discounts vs personal service) -> Explain (supply chain scale vs neighbourhood ties) -> Relevance (why towns need both).",
+        "paragraphEn": "Large supermarket chains and independent neighbourhood shops serve distinct consumer priorities. Supermarkets clearly outcompete small stores on unit prices and product variety, whereas local corner shops often offer faster errands and friendlier personal recognition. Because major chains buy in massive bulk directly from distributors, family-run grocers cannot match weekly discount promotions, yet small shops keep street-level neighborhoods lively and walkable. Preserving retail space for both models keeps everyday groceries affordable without losing local character.",
+        "sentences": [
+          { "stepKey": "claim", "en": "Large supermarket chains and independent neighbourhood shops serve distinct consumer priorities.", "vi": "Chuỗi siêu thị lớn và cửa hàng khu dân cư độc lập đáp ứng những ưu tiên tiêu dùng khác nhau." },
+          { "stepKey": "compare", "en": "Supermarkets clearly outcompete small stores on unit prices and product variety, whereas local corner shops often offer faster errands and friendlier personal recognition.", "vi": "Siêu thị rõ ràng vượt trội cửa hàng nhỏ về đơn giá và độ đa dạng hàng hóa, trong khi tiệm tạp hóa gần nhà mang lại việc mua nhanh và sự thân quen gần gũi hơn." },
+          { "stepKey": "explain", "en": "Because major chains buy in massive bulk directly from distributors, family-run grocers cannot match weekly discount promotions, yet small shops keep street-level neighborhoods lively and walkable.", "vi": "Vì chuỗi lớn nhập số lượng khổng lồ trực tiếp từ nhà phân phối, tiệm gia đình khó đua theo khuyến mãi tuần, nhưng cửa hàng nhỏ giữ cho đường phố sinh động và tiện đi bộ." },
+          { "stepKey": "relevance", "en": "Preserving retail space for both models keeps everyday groceries affordable without losing local character.", "vi": "Giữ không gian bán lẻ cho cả hai mô hình giúp giá thực phẩm hằng ngày hợp lý mà không đánh mất nét đặc trưng địa phương." }
+        ],
+        "clozeTextEn": "Supermarkets outcompete small stores on [slot_1], whereas local shops offer faster errands and [slot_2].",
+        "clozeAnswers": ["unit prices", "personal recognition"],
+        "alternativeRewriteEn": "Big-box grocers lower household bills through bulk purchasing, while independent shops protect walkable street life and quick personal service.",
+        "alternativeRewriteVi": "Siêu thị lớn giảm hóa đơn gia đình nhờ mua số lượng lớn, còn cửa hàng độc lập bảo vệ nhịp phố đi bộ và dịch vụ gần gũi nhanh gọn."
+      },
+      {
+        "id": "pm-cmp-03",
+        "topicKey": "government_spending",
+        "topicTitleVi": "Phạt tiền vs giáo dục nâng cao nhận thức",
+        "ideaSummaryVi": "So sánh tác dụng răn đe tức thời của tiền phạt và thay đổi bền vững của giáo dục.",
+        "frameHintEn": "Claim -> Compare (immediate deterrence vs voluntary habit shift) -> Explain (fear of cost vs understanding impact) -> Relevance (need paired approach).",
+        "paragraphEn": "Financial fines and public education influence citizen behavior through very different timelines. Strict penalties deter careless acts such as illegal dumping immediately, whereas school campaigns and community workshops gradually shift underlying attitudes. Fines work rapidly because people wish to avoid losing money, yet compliance often fades once enforcement patrols leave unless citizens genuinely understand why the rule matters. Pairing fair enforcement with clear public education therefore achieves more durable compliance than relying on punishment alone.",
+        "sentences": [
+          { "stepKey": "claim", "en": "Financial fines and public education influence citizen behavior through very different timelines.", "vi": "Tiền phạt và giáo dục cộng đồng tác động đến hành vi công dân theo những khung thời gian rất khác nhau." },
+          { "stepKey": "compare", "en": "Strict penalties deter careless acts such as illegal dumping immediately, whereas school campaigns and community workshops gradually shift underlying attitudes.", "vi": "Mức phạt nghiêm giúp răn đe ngay các hành vi bất cẩn như xả rác trái phép, trong khi chiến dịch ở trường và hội thảo cộng đồng dần thay đổi thái độ gốc rễ." },
+          { "stepKey": "explain", "en": "Fines work rapidly because people wish to avoid losing money, yet compliance often fades once enforcement patrols leave unless citizens genuinely understand why the rule matters.", "vi": "Tiền phạt phát huy nhanh vì mọi người muốn tránh mất tiền, nhưng việc tuân thủ dễ giảm khi vắng lực lượng kiểm tra trừ phi người dân thực sự hiểu ý nghĩa quy định." },
+          { "stepKey": "relevance", "en": "Pairing fair enforcement with clear public education therefore achieves more durable compliance than relying on punishment alone.", "vi": "Do đó, kết hợp thực thi công bằng với giáo dục rõ ràng mang lại sự tuân thủ bền vững hơn chỉ dựa vào trừng phạt." }
+        ],
+        "clozeTextEn": "Penalties deter careless acts [slot_1], whereas education shifts underlying [slot_2]. Pairing both achieves durable compliance.",
+        "clozeAnswers": ["immediately", "attitudes"],
+        "alternativeRewriteEn": "Fines create quick compliance when monitored, while education builds voluntary habits that survive without constant policing.",
+        "alternativeRewriteVi": "Tiền phạt tạo sự tuân thủ nhanh khi có giám sát, còn giáo dục xây dựng thói quen tự giác bền vững ngay cả khi không có người canh chừng."
+      },
+      {
+        "id": "pm-cmp-04",
+        "topicKey": "housing",
+        "topicTitleVi": "Chung cư cao tầng vs nhà mặt đất",
+        "ideaSummaryVi": "So sánh hiệu quả sử dụng đất và không gian riêng tư giữa chung cư và nhà riêng.",
+        "frameHintEn": "Claim -> Compare (vertical land efficiency vs private yard/flexibility) -> Explain (shared transit proximity vs renovation freedom) -> Relevance (dense cities).",
+        "paragraphEn": "High-rise apartments and detached houses reflect a basic trade-off between land efficiency and private space. Apartment blocks house hundreds of families on a compact footprint close to metro lines, whereas single-family houses provide private yards and greater freedom to renovate. Because central urban land is scarce, vertical housing keeps infrastructure and commuting distances manageable for more residents, even though detached homes remain more comfortable for large multi-generational households.",
+        "sentences": [
+          { "stepKey": "claim", "en": "High-rise apartments and detached houses reflect a basic trade-off between land efficiency and private space.", "vi": "Chung cư cao tầng và nhà mặt đất phản ánh sự đánh đổi cơ bản giữa hiệu quả sử dụng đất và không gian riêng tư." },
+          { "stepKey": "compare", "en": "Apartment blocks house hundreds of families on a compact footprint close to metro lines, whereas single-family houses provide private yards and greater freedom to renovate.", "vi": "Các tòa chung cư chứa hàng trăm gia đình trên diện tích đất gọn gần tuyến tàu, trong khi nhà riêng mang lại sân vườn riêng và tự do sửa chữa hơn." },
+          { "stepKey": "explain", "en": "Because central urban land is scarce, vertical housing keeps infrastructure and commuting distances manageable for more residents, even though detached homes remain more comfortable for large multi-generational households.", "vi": "Vì đất trung tâm đô thị khan hiếm, nhà ở theo chiều dọc giữ hạ tầng và quãng đường đi làm trong tầm kiểm soát cho nhiều cư dân hơn, dù nhà riêng vẫn thoải mái hơn cho gia đình nhiều thế hệ." },
+          { "stepKey": "relevance", "en": "Well-designed mid-rise and high-rise apartments with shared parks therefore offer the most practical path for densely populated cities.", "vi": "Vì vậy, chung cư thiết kế hợp lý có công viên chung mang lại hướng đi thực tế nhất cho các thành phố đông dân." }
+        ],
+        "clozeTextEn": "Apartment blocks house families on a [slot_1] near transit, whereas detached houses offer private yards and freedom to [slot_2].",
+        "clozeAnswers": ["compact footprint", "renovate"],
+        "alternativeRewriteEn": "Vertical housing stretches scarce city land to serve more commuters near transit, whereas detached houses trade higher land use for quiet outdoor space.",
+        "alternativeRewriteVi": "Nhà ở cao tầng tận dụng quỹ đất khan hiếm để phục vụ nhiều người đi làm gần giao thông công cộng, còn nhà mặt đất đổi diện tích đất lớn lấy không gian ngoài trời riêng."
+      },
+      {
+        "id": "pm-cmp-05",
+        "topicKey": "sports",
+        "topicTitleVi": "Thể thao đồng đội vs thể thao cá nhân",
+        "ideaSummaryVi": "So sánh rèn luyện phối hợp xã hội và rèn kỷ luật tự thân giữa hai nhóm môn thể thao.",
+        "frameHintEn": "Claim -> Compare (negotiation/trust vs self-pacing) -> Explain (shared goal vs personal accountability) -> Relevance (different learner needs).",
+        "paragraphEn": "Team sports and individual exercise cultivate different personal strengths. Playing football or volleyball teaches young people how to communicate under pressure and trust teammates, whereas running or swimming builds quiet self-discipline and flexible scheduling. In team games, success depends on coordinating different roles toward a shared goal, while solo training leaves no one else to blame when motivation dips. Schools should therefore offer both options so every student finds a form of movement they enjoy sustaining.",
+        "sentences": [
+          { "stepKey": "claim", "en": "Team sports and individual exercise cultivate different personal strengths.", "vi": "Thể thao đồng đội và tập luyện cá nhân nuôi dưỡng những thế mạnh cá nhân khác nhau." },
+          { "stepKey": "compare", "en": "Playing football or volleyball teaches young people how to communicate under pressure and trust teammates, whereas running or swimming builds quiet self-discipline and flexible scheduling.", "vi": "Chơi bóng đá hay bóng chuyền dạy người trẻ cách giao tiếp dưới áp lực và tin tưởng đồng đội, trong khi chạy bộ hay bơi lội rèn kỷ luật tự thân và lịch tập linh hoạt." },
+          { "stepKey": "explain", "en": "In team games, success depends on coordinating different roles toward a shared goal, while solo training leaves no one else to blame when motivation dips.", "vi": "Ở môn đồng đội, thành công phụ thuộc vào phối hợp các vai trò hướng tới mục tiêu chung, còn tập một mình khiến bạn phải tự chịu trách nhiệm khi động lực giảm." },
+          { "stepKey": "relevance", "en": "Schools should therefore offer both options so every student finds a form of movement they enjoy sustaining.", "vi": "Do đó, nhà trường nên cung cấp cả hai lựa chọn để mọi học sinh tìm được hình thức vận động yêu thích lâu dài." }
+        ],
+        "clozeTextEn": "Team sports teach communication and [slot_1], whereas solo sports build [slot_2] and flexible scheduling.",
+        "clozeAnswers": ["trust teammates", "self-discipline"],
+        "alternativeRewriteEn": "Group athletics strengthen social cooperation, while solo sports teach personal consistency without depending on a team schedule.",
+        "alternativeRewriteVi": "Thể thao tập thể củng cố tinh thần hợp tác xã hội, còn thể thao cá nhân rèn sự kiên trì tự thân mà không phụ thuộc lịch cả nhóm."
+      }
+    ],
+    "unseenPracticePrompts": [
+      {
+        "promptEn": "Compare reading printed newspapers with reading online news updates.",
+        "promptVi": "So sánh việc đọc báo giấy với đọc tin tức trực tuyến.",
+        "targetIdeaVi": "Báo giấy ít xao nhãng và được biên tập kỹ theo ngày; tin trực tuyến cập nhật nhanh nhưng dễ bị cuốn theo tiêu đề giật gân."
+      },
+      {
+        "promptEn": "Compare travelling by high-speed train with flying for medium-distance domestic trips.",
+        "promptVi": "So sánh đi tàu cao tốc với đi máy bay cho các chuyến nội địa cự ly trung bình.",
+        "targetIdeaVi": "Tàu nối thẳng trung tâm thành phố không cần thủ tục sân bay lâu; máy bay nhanh hơn ở chặng rất dài."
+      }
+    ]
+  },
+  {
+    "id": "counter_rebuttal",
+    "titleVi": "Mô hình Phản biện: Quan điểm đối lập - Lý do - Giới hạn - Phản hồi",
+    "titleEn": "Alternative View - Reason - Limitation - Response",
+    "summaryVi": "Giúp bài Discuss Both Views hoặc Agree/Disagree có chiều sâu cân bằng, thừa nhận điểm hợp lý của phía bên kia rồi chỉ ra giới hạn thực tế.",
+    "flexibilityNoteVi": "Không bác bỏ cực đoan bằng lời chê bai; luôn thừa nhận một phần lý do hợp lý trước khi nêu phản hồi chặt chẽ.",
+    "steps": [
+      {
+        "key": "alternative",
+        "labelEn": "Alternative View",
+        "labelVi": "Quan điểm đối lập",
+        "guideVi": "Giới thiệu lập luận phổ biến của phía bên kia một cách khách quan.",
+        "starterFramesEn": ["Supporters of [view] often argue that...", "Admittedly, some people contend that..."]
+      },
+      {
+        "key": "reason",
+        "labelEn": "Reason",
+        "labelVi": "Lý do của họ",
+        "guideVi": "Giải thích ngắn vì sao quan điểm đó nghe hợp lý trong một số tình huống.",
+        "starterFramesEn": ["This perspective is understandable because...", "In principle, [action] can..."]
+      },
+      {
+        "key": "limitation",
+        "labelEn": "Limitation",
+        "labelVi": "Giới hạn thực tế",
+        "guideVi": "Chỉ ra điều kiện bị bỏ sót hoặc tác dụng phụ khi áp dụng đại trà.",
+        "starterFramesEn": ["However, this view overlooks...", "Yet in practice, such an approach..."]
+      },
+      {
+        "key": "response",
+        "labelEn": "Response",
+        "labelVi": "Phản hồi bảo vệ lập trường",
+        "guideVi": "Đưa ra đánh giá thực tế hơn giữ vững lập trường của bạn.",
+        "starterFramesEn": ["Therefore, a more balanced measure is...", "For this reason, [claim] remains..."]
+      }
+    ],
+    "examples": [
+      {
+        "id": "pm-cr-01",
+        "topicKey": "space_exploration",
+        "topicTitleVi": "Ngân sách khám phá vũ trụ",
+        "ideaSummaryVi": "Thừa nhận khám phá vũ trụ tốn kém nhưng phản biện bằng lợi ích công nghệ ứng dụng trên Trái Đất.",
+        "frameHintEn": "Alt view (money should go to earth problems) -> Reason (urgent poverty/hospitals) -> Limitation (space budget is tiny & yields satellite data) -> Response (supports earth).",
+        "paragraphEn": "Critics of space exploration frequently argue that public funds should go exclusively to domestic hospitals and poverty relief. That concern is understandable when many communities still struggle with basic infrastructure and rising healthcare costs. However, this argument assumes that space budgets could single-handedly solve social problems, overlooking how modest those allocations are compared with welfare spending and how weather, climate, and navigation satellites directly protect agriculture and disaster response on Earth. Maintaining targeted space research therefore supports earthly safety rather than competing against it.",
+        "sentences": [
+          { "stepKey": "alternative", "en": "Critics of space exploration frequently argue that public funds should go exclusively to domestic hospitals and poverty relief.", "vi": "Những người phản đối khám phá vũ trụ thường lập luận rằng ngân sách công chỉ nên dành cho bệnh viện trong nước và xóa đói giảm nghèo." },
+          { "stepKey": "reason", "en": "That concern is understandable when many communities still struggle with basic infrastructure and rising healthcare costs.", "vi": "Mối lo đó dễ hiểu khi nhiều cộng đồng vẫn chật vật với hạ tầng cơ bản và chi phí y tế tăng cao." },
+          { "stepKey": "limitation", "en": "However, this argument assumes that space budgets could single-handedly solve social problems, overlooking how modest those allocations are compared with welfare spending and how weather, climate, and navigation satellites directly protect agriculture and disaster response on Earth.", "vi": "Tuy nhiên, lập luận này mặc định rằng ngân sách vũ trụ có thể tự mình giải quyết các vấn đề xã hội, bỏ qua thực tế khoản chi đó khá nhỏ so với phúc lợi và vệ tinh thời tiết, khí hậu, định vị đang trực tiếp bảo vệ nông nghiệp và cứu hộ trên Trái Đất." },
+          { "stepKey": "response", "en": "Maintaining targeted space research therefore supports earthly safety rather than competing against it.", "vi": "Vì thế, duy trì nghiên cứu vũ trụ có trọng tâm thực chất hỗ trợ an toàn trên Trái Đất chứ không đối nghịch với nó." }
+        ],
+        "clozeTextEn": "That concern is understandable when communities face rising [slot_1]. However, weather and climate [slot_2] directly protect agriculture on Earth.",
+        "clozeAnswers": ["healthcare costs", "satellites"],
+        "alternativeRewriteEn": "While spending priorities on Earth deserve scrutiny, cutting all space science would remove vital satellite forecasting that helps farmers and coastal towns prepare for storms.",
+        "alternativeRewriteVi": "Dù thứ tự ưu tiên chi tiêu trên Trái Đất cần được xem xét kỹ, cắt bỏ toàn bộ khoa học vũ trụ sẽ làm mất hệ thống vệ tinh dự báo thiết yếu cho nông dân và vùng ven biển."
+      },
+      {
+        "id": "pm-cr-02",
+        "topicKey": "crime_and_law",
+        "topicTitleVi": "Án tù dài vs cải tạo nghề nghiệp",
+        "ideaSummaryVi": "Thừa nhận nhu cầu răn đe của án tù nhưng chỉ ra hạn chế nếu thiếu đào tạo tái hòa nhập.",
+        "frameHintEn": "Alt view (longer prison sentences deter crime) -> Reason (protects public from violent offenders) -> Limitation (without job skills, released inmates reoffend) -> Response (rehabilitation cuts repeat crime).",
+        "paragraphEn": "Proponents of harsher prison sentences contend that long incarceration periods deter potential offenders and reassure victims. Removing dangerous individuals from society is indeed necessary to protect community safety in severe cases. Yet relying solely on longer confinement without education or job training often leaves released prisoners with no legal income options and stronger criminal ties. Combining firm justice with practical rehabilitation therefore lowers repeat offending far more effectively than punishment alone.",
+        "sentences": [
+          { "stepKey": "alternative", "en": "Proponents of harsher prison sentences contend that long incarceration periods deter potential offenders and reassure victims.", "vi": "Những người ủng hộ án tù nặng hơn cho rằng thời gian giam giữ dài giúp răn đe người có ý định phạm tội và trấn an nạn nhân." },
+          { "stepKey": "reason", "en": "Removing dangerous individuals from society is indeed necessary to protect community safety in severe cases.", "vi": "Cách ly những cá nhân nguy hiểm khỏi xã hội thực sự cần thiết để bảo vệ an toàn cộng đồng trong các vụ việc nghiêm trọng." },
+          { "stepKey": "limitation", "en": "Yet relying solely on longer confinement without education or job training often leaves released prisoners with no legal income options and stronger criminal ties.", "vi": "Tuy vậy, chỉ dựa vào giam giữ kéo dài mà thiếu giáo dục hay dạy nghề thường khiến người mãn hạn tù không có cơ hội thu nhập hợp pháp và gắn chặt hơn với mạng lưới tội phạm." },
+          { "stepKey": "response", "en": "Combining firm justice with practical rehabilitation therefore lowers repeat offending far more effectively than punishment alone.", "vi": "Vì thế, kết hợp công lý nghiêm minh với cải tạo thực tế giúp giảm tái phạm hiệu quả hơn nhiều so với chỉ trừng phạt." }
+        ],
+        "clozeTextEn": "Removing dangerous individuals protects [slot_1]. Yet without job training, released prisoners lack [slot_2] options.",
+        "clozeAnswers": ["community safety", "legal income"],
+        "alternativeRewriteEn": "Strict sentences serve public protection, yet prisons without vocational training risk releasing people straight back into poverty and repeat offenses.",
+        "alternativeRewriteVi": "Bản án nghiêm khắc phục vụ việc bảo vệ cộng đồng, nhưng nhà tù thiếu đào tạo nghề có nguy cơ đẩy người mãn hạn quay lại cảnh nghèo và tái phạm."
+      },
+      {
+        "id": "pm-cr-03",
+        "topicKey": "education",
+        "topicTitleVi": "Bài kiểm tra chuẩn hóa",
+        "ideaSummaryVi": "Thừa nhận thi chuẩn hóa giúp chấm công bằng ở quy mô lớn nhưng bỏ sót kỹ năng thực hành.",
+        "frameHintEn": "Alt view (standardized tests ensure fairness) -> Reason (objective grading across regions) -> Limitation (narrow exam cramming) -> Response (mix with coursework).",
+        "paragraphEn": "Advocates of national standardized exams point out that uniform papers give every student an objective chance regardless of school reputation. Using identical criteria across thousands of applicants reduces personal bias in university admissions. However, when a single test decides a teenager's future, schools inevitably narrow lessons toward memorization and test-taking tricks at the expense of teamwork and oral fluency. Blending standardized checks with project-based coursework offers a fairer measure of real readiness.",
+        "sentences": [
+          { "stepKey": "alternative", "en": "Advocates of national standardized exams point out that uniform papers give every student an objective chance regardless of school reputation.", "vi": "Những người ủng hộ kỳ thi chuẩn hóa quốc gia chỉ ra rằng đề thi thống nhất mang lại cơ hội khách quan cho mọi học sinh bất kể danh tiếng trường." },
+          { "stepKey": "reason", "en": "Using identical criteria across thousands of applicants reduces personal bias in university admissions.", "vi": "Áp dụng tiêu chí giống nhau cho hàng nghìn thí sinh giúp giảm thiên vị cá nhân trong tuyển sinh đại học." },
+          { "stepKey": "limitation", "en": "However, when a single test decides a teenager's future, schools inevitably narrow lessons toward memorization and test-taking tricks at the expense of teamwork and oral fluency.", "vi": "Tuy nhiên, khi một kỳ thi duy nhất quyết định tương lai người trẻ, trường học khó tránh khỏi thu hẹp bài giảng vào học thuộc và mẹo làm bài, làm mất thời gian cho làm việc nhóm và giao tiếp." },
+          { "stepKey": "response", "en": "Blending standardized checks with project-based coursework offers a fairer measure of real readiness.", "vi": "Kết hợp bài kiểm tra chuẩn hóa với đánh giá dự án môn học mang lại thước đo công bằng hơn về năng lực thực tế." }
+        ],
+        "clozeTextEn": "Identical criteria reduce [slot_1] in admissions. However, single-exam pressure pushes schools toward [slot_2] and test tricks.",
+        "clozeAnswers": ["personal bias", "memorization"],
+        "alternativeRewriteEn": "Standardized scoring keeps admissions transparent, yet over-relying on one exam encourages rote cramming instead of practical problem-solving.",
+        "alternativeRewriteVi": "Chấm điểm chuẩn hóa giữ tính minh bạch trong tuyển sinh, nhưng phụ thuộc quá mức vào một kỳ thi lại khuyến khích học nhồi nhét thay vì giải quyết vấn đề thực tế."
+      },
+      {
+        "id": "pm-cr-04",
+        "topicKey": "technology",
+        "topicTitleVi": "Quyền riêng tư và camera giám sát",
+        "ideaSummaryVi": "Thừa nhận camera đường phố hỗ trợ truy vết tội phạm nhưng cần giới hạn lưu trữ để bảo vệ quyền riêng tư.",
+        "frameHintEn": "Alt view (CCTV deters street crime) -> Reason (helps police verify incidents) -> Limitation (unrestricted tracking chills public freedom) -> Response (strict retention/oversight rules).",
+        "paragraphEn": "Supporters of expanding public camera networks argue that constant monitoring deters street theft and speeds up police investigations. Clear footage at busy intersections can indeed help authorities identify hit-and-run drivers or verify accident claims. Nevertheless, deploying facial tracking without strict oversight risks normalizing mass surveillance of ordinary, law-abiding citizens. Public cameras should therefore operate under tight legal limits on data retention and independent judicial review.",
+        "sentences": [
+          { "stepKey": "alternative", "en": "Supporters of expanding public camera networks argue that constant monitoring deters street theft and speeds up police investigations.", "vi": "Người ủng hộ mở rộng mạng lưới camera công cộng cho rằng giám sát liên tục giúp ngăn trộm cắp đường phố và đẩy nhanh điều tra." },
+          { "stepKey": "reason", "en": "Clear footage at busy intersections can indeed help authorities identify hit-and-run drivers or verify accident claims.", "vi": "Hình ảnh rõ nét tại các giao lộ đông đúc thực sự giúp cơ quan chức năng xác minh tai nạn hoặc tìm tài xế bỏ chạy." },
+          { "stepKey": "limitation", "en": "Nevertheless, deploying facial tracking without strict oversight risks normalizing mass surveillance of ordinary, law-abiding citizens.", "vi": "Tuy thế, triển khai nhận diện theo dõi thiếu giám sát chặt có nguy cơ bình thường hóa việc theo dõi đại trà đối với công dân tuân thủ pháp luật." },
+          { "stepKey": "response", "en": "Public cameras should therefore operate under tight legal limits on data retention and independent judicial review.", "vi": "Do đó, camera công cộng cần vận hành dưới giới hạn pháp lý chặt về thời gian lưu dữ liệu và cơ chế giám sát độc lập." }
+        ],
+        "clozeTextEn": "Footage helps authorities [slot_1] accident claims. Nevertheless, facial tracking without oversight risks normalizing [slot_2].",
+        "clozeAnswers": ["verify", "mass surveillance"],
+        "alternativeRewriteEn": "Street cameras assist genuine traffic and crime inquiries, yet unchecked biometric tracking crosses into everyday privacy intrusion unless capped by clear laws.",
+        "alternativeRewriteVi": "Camera đường phố hỗ trợ điều tra giao thông và tội phạm thực tế, nhưng theo dõi sinh trắc thiếu kiểm soát sẽ xâm phạm quyền riêng tư hằng ngày nếu không có luật giới hạn rõ ràng."
+      },
+      {
+        "id": "pm-cr-05",
+        "topicKey": "globalisation",
+        "topicTitleVi": "Chuỗi thương hiệu toàn cầu",
+        "ideaSummaryVi": "Thừa nhận hàng hóa quốc tế mang lại lựa chọn rẻ hơn nhưng cần hỗ trợ nghệ nhân địa phương.",
+        "frameHintEn": "Alt view (global brands bring jobs and lower prices) -> Reason (efficient supply chains) -> Limitation (homogenized streets and squeezed craft makers) -> Response (support local cultural markets).",
+        "paragraphEn": "Defenders of global retail expansion emphasize that international chains create entry-level jobs and offer reliable, affordable goods. Standardized supply chains allow shoppers in smaller towns to access electronics and clothing at competitive prices. Still, when every high street fills with identical storefronts, local family artisans lose foot traffic and cities begin to look interchangeable. Targeted support for local craft markets and fair rent rules helps communities enjoy global trade without erasing regional identity.",
+        "sentences": [
+          { "stepKey": "alternative", "en": "Defenders of global retail expansion emphasize that international chains create entry-level jobs and offer reliable, affordable goods.", "vi": "Những người ủng hộ mở rộng bán lẻ toàn cầu nhấn mạnh rằng chuỗi quốc tế tạo việc làm phổ thông và cung cấp hàng hóa ổn định, giá phải chăng." },
+          { "stepKey": "reason", "en": "Standardized supply chains allow shoppers in smaller towns to access electronics and clothing at competitive prices.", "vi": "Chuỗi cung ứng chuẩn hóa giúp người mua ở các thị trấn nhỏ tiếp cận đồ điện tử và quần áo với giá cạnh tranh." },
+          { "stepKey": "limitation", "en": "Still, when every high street fills with identical storefronts, local family artisans lose foot traffic and cities begin to look interchangeable.", "vi": "Tuy nhiên, khi con phố nào cũng đầy các mặt tiền cửa hàng giống hệt nhau, thợ thủ công gia đình địa phương mất khách và các thành phố dần trông na ná nhau." },
+          { "stepKey": "response", "en": "Targeted support for local craft markets and fair rent rules helps communities enjoy global trade without erasing regional identity.", "vi": "Hỗ trợ có trọng tâm cho chợ thủ công địa phương và quy định giá thuê công bằng giúp cộng đồng hưởng lợi từ thương mại toàn cầu mà không xóa nhòa bản sắc vùng miền." }
+        ],
+        "clozeTextEn": "Standardized chains offer goods at [slot_1]. Still, identical storefronts cause local artisans to lose [slot_2].",
+        "clozeAnswers": ["competitive prices", "foot traffic"],
+        "alternativeRewriteEn": "International retailers bring convenience and lower prices, yet unchecked chain dominance can crowd out small regional crafts unless local markets receive space.",
+        "alternativeRewriteVi": "Nhà bán lẻ quốc tế mang lại sự tiện lợi và giá thấp hơn, nhưng sự áp đảo thiếu kiểm soát của chuỗi lớn dễ đẩy lùi nghề thủ công địa phương nếu thiếu không gian cho chợ bản địa."
+      }
+    ],
+    "unseenPracticePrompts": [
+      {
+        "promptEn": "Some people think unpaid internships help students gain experience, while others see them as unfair. Write one balanced counter-rebuttal paragraph.",
+        "promptVi": "Một số người cho rằng thực tập không lương giúp sinh viên tích lũy kinh nghiệm, số khác thấy thiếu công bằng. Viết một đoạn phản biện cân bằng.",
+        "targetIdeaVi": "Thừa nhận giúp sinh viên làm quen môi trường thật, nhưng thực tập không lương loại trừ sinh viên gia đình thu nhập thấp phải tự trang trải sinh hoạt."
+      },
+      {
+        "promptEn": "Should historic buildings be preserved even if modern housing is scarce? Write a counter-rebuttal paragraph.",
+        "promptVi": "Có nên giữ công trình lịch sử ngay cả khi thiếu nhà ở hiện đại không? Viết một đoạn phản biện cân bằng.",
+        "targetIdeaVi": "Thừa nhận áp lực đất ở, nhưng phá hủy di sản không thể phục hồi; có thể cải tạo công năng bên trong giữ mặt tiền lịch sử."
+      }
+    ]
+  }
+]

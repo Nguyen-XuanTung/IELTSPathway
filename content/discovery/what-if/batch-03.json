@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "whatif-019",
+    "kind": "what_if",
+    "domain": "life_skills",
+    "title": "What If Everyone Stopped Keeping Track of Time for One Week?",
+    "questionHookEn": "If all clocks and calendars went blank for seven days, how would daily routines reorganize?",
+    "questionHookVi": "Nếu mọi đồng hồ và lịch bỗng ngừng hiển thị trong bảy ngày, nhịp sinh hoạt hằng ngày sẽ tự sắp xếp lại ra sao?",
+    "assumptionsEn": [
+      "Digital clocks, watches, and calendars stop showing numbers for seven days, though sunlight rises and sets normally.",
+      "People still need to eat, rest, commute, and coordinate essential services like hospitals and food markets."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-019",
+    "sections": [
+      {
+        "id": "whatif-019-sec-1",
+        "originalEn": "Without minute-by-minute numbers, most people would quickly fall back on natural cues such as sunrise, midday heat, and evening darkness. Your internal body clock, called the circadian rhythm, already uses bright morning light to trigger alertness and darkness to signal sleep, so meal times and rest would shift toward daylight hours.",
+        "simpleEn": "Without clock numbers, people would use sunlight and darkness to plan their day. The body's natural clock already uses morning light to wake up and night darkness to rest.",
+        "meaningChunks": [
+          {
+            "chunkEn": "fall back on natural cues",
+            "roleOrMeaningVi": "quay về dựa vào các dấu hiệu tự nhiên khi thiếu công cụ đo",
+            "simpleNoteEn": "to rely on simpler signals when the usual system stops"
+          },
+          {
+            "chunkEn": "trigger alertness",
+            "roleOrMeaningVi": "kích hoạt trạng thái tỉnh táo vào ban ngày",
+            "simpleNoteEn": "to start a feeling of being awake and focused"
+          }
+        ],
+        "viMeaning": "Khi không có từng con số phút giây, phần lớn mọi người sẽ nhanh chóng quay về dựa vào các dấu hiệu tự nhiên như bình minh, nắng trưa và trời tối. Đồng hồ sinh học bên trong cơ thể, gọi là nhịp sinh học ngày đêm, vốn đã dùng ánh sáng ban mai để kích hoạt sự tỉnh táo và bóng tối để báo hiệu giờ ngủ, nên bữa ăn và giấc nghỉ sẽ dịch chuyển theo giờ có nắng.",
+        "vocabNotes": [
+          {
+            "termEn": "circadian rhythm",
+            "meaningInContextVi": "nhịp sinh học ngày đêm của cơ thể",
+            "simpleEn": "the body's natural 24-hour cycle of sleep and wakefulness",
+            "collocationEn": "disrupt a circadian rhythm"
+          },
+          {
+            "termEn": "natural cues",
+            "meaningInContextVi": "các tín hiệu tự nhiên từ môi trường",
+            "simpleEn": "hints from nature such as daylight or temperature",
+            "collocationEn": "rely on natural cues"
+          }
+        ]
+      },
+      {
+        "id": "whatif-019-sec-2",
+        "originalEn": "Coordination between strangers would face the biggest bottleneck, because trains, deliveries, and shift handovers depend on shared timestamps. Communities would likely replace exact schedules with sequence-based habits, such as opening shops right after dawn or starting meetings once everyone finishes a shared morning task.",
+        "simpleEn": "Strangers would find it hard to meet on time because buses and work shifts need shared hours. People would use task order instead, like meeting right after breakfast.",
+        "meaningChunks": [
+          {
+            "chunkEn": "face the biggest bottleneck",
+            "roleOrMeaningVi": "gặp nút thắt lớn nhất làm chậm toàn bộ hoạt động",
+            "simpleNoteEn": "to hit the main point where progress slows down"
+          },
+          {
+            "chunkEn": "sequence-based habits",
+            "roleOrMeaningVi": "thói quen sắp xếp theo thứ tự việc trước việc sau",
+            "simpleNoteEn": "routines organized by what happens next rather than by the hour"
+          }
+        ],
+        "viMeaning": "Việc phối hợp giữa những người xa lạ sẽ gặp nút thắt lớn nhất, vì tàu xe, giao hàng và ca trực đều phụ thuộc vào mốc giờ dùng chung. Các cộng đồng có lẽ sẽ thay lịch trình chính xác bằng thói quen theo trình tự, chẳng hạn mở cửa hàng ngay sau rạng đông hoặc họp khi mọi người vừa xong một đầu việc buổi sáng.",
+        "vocabNotes": [
+          {
+            "termEn": "bottleneck",
+            "meaningInContextVi": "điểm nghẽn cản trở tiến độ chung",
+            "simpleEn": "a narrow point that slows down a whole process",
+            "collocationEn": "create a bottleneck"
+          },
+          {
+            "termEn": "shift handovers",
+            "meaningInContextVi": "lúc bàn giao giữa hai ca làm việc",
+            "simpleEn": "the moment one worker passes duties to the next worker",
+            "collocationEn": "smooth shift handovers"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Human isolation studies show free-running circadian cycles drift slightly around 24.2 hours without daylight, whereas outdoor sun exposure keeps daily rhythms anchored close to 24 hours.",
+    "sources": [
+      {
+        "title": "Circadian Rhythms and Daylight Cues",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-019-q1",
+        "type": "cause_effect",
+        "promptEn": "Why would public transport and shift work struggle most during a clock-free week?",
+        "promptVi": "Vì sao giao thông công cộng và làm việc theo ca gặp khó khăn nhất trong tuần không có đồng hồ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "People could no longer tell whether it was day or night outside."
+          },
+          {
+            "id": "b",
+            "textEn": "Coordinating many strangers requires shared, exact timestamps rather than personal estimates."
+          },
+          {
+            "id": "c",
+            "textEn": "Sunlight stops helping the human body wake up after two days."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Shared transport and work shifts depend on everyone agreeing on the exact same moment to arrive and leave.",
+        "explanationVi": "Giao thông chung và các ca trực đòi hỏi nhiều người cùng thống nhất chính xác một thời điểm đến và đi, điều mà cảm nhận cá nhân khó thay thế được."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Which daily habit in your life works better by task sequence than by checking the clock?",
+      "How might stress levels change if people checked clocks half as often each day?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Do modern schedules help people stay productive, or do they create unnecessary time pressure?",
+        "How has technology changed the way people plan their free time compared with past generations?"
+      ],
+      "playbookIdeaKeywords": [
+        "circadian rhythm",
+        "shared coordination",
+        "task sequencing",
+        "time pressure"
+      ]
+    }
+  },
+  {
+    "id": "whatif-020",
+    "kind": "what_if",
+    "domain": "astronomy",
+    "title": "What If Earth Had Planetary Rings Like Saturn?",
+    "questionHookEn": "If a bright band of ice and rock circled Earth's equator, how would our sky and seasons look?",
+    "questionHookVi": "Nếu một vành đai băng và đá sáng rực bao quanh xích đạo Trái Đất, bầu trời và các mùa sẽ thay đổi ra sao?",
+    "assumptionsEn": [
+      "Earth gains a stable ring system orbiting above the atmosphere near the equatorial plane, outside the Roche limit where moonlets break apart.",
+      "Earth's mass, tilt, and distance from the Sun stay unchanged."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-020",
+    "sections": [
+      {
+        "id": "whatif-020-sec-1",
+        "originalEn": "Viewed from mid-latitudes, the rings would arch across the sky like a luminous silver ribbon, changing shape depending on how close you stood to the equator. Because ring particles reflect sunlight, nights would rarely become pitch black, which could alter nocturnal wildlife hunting and make faint stars harder to spot.",
+        "simpleEn": "From many places on Earth, the rings would look like a bright silver arc in the sky. Because they reflect sunlight, nights would stay much brighter than today.",
+        "meaningChunks": [
+          {
+            "chunkEn": "arch across the sky",
+            "roleOrMeaningVi": "uốn thành vòng cung vắt ngang bầu trời",
+            "simpleNoteEn": "to curve smoothly from one side of the horizon to the other"
+          },
+          {
+            "chunkEn": "alter nocturnal wildlife hunting",
+            "roleOrMeaningVi": "làm thay đổi tập tính săn mồi của động vật hoạt động ban đêm",
+            "simpleNoteEn": "to change how night-active animals search for food"
+          }
+        ],
+        "viMeaning": "Nhìn từ các vùng vĩ độ trung bình, vành đai sẽ uốn cong vắt ngang bầu trời như một dải ruy băng bạc phát sáng, thay đổi hình dáng tùy theo khoảng cách tới đường xích đạo. Do các hạt trong vành đai phản chiếu ánh nắng, ban đêm hiếm khi tối đen hoàn toàn, điều này có thể làm thay đổi việc săn mồi của động vật ban đêm và khiến các ngôi sao mờ khó quan sát hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "luminous",
+            "meaningInContextVi": "sáng dịu và nổi bật trên nền trời",
+            "simpleEn": "shining softly or brightly in the dark",
+            "collocationEn": "a luminous arc"
+          },
+          {
+            "termEn": "nocturnal",
+            "meaningInContextVi": "hoạt động chủ yếu vào ban đêm",
+            "simpleEn": "awake and active during the night",
+            "collocationEn": "nocturnal wildlife"
+          }
+        ]
+      },
+      {
+        "id": "whatif-020-sec-2",
+        "originalEn": "Earth's 23.5-degree tilt means the rings would cast a huge moving shadow across whichever hemisphere was experiencing winter. Regions under that ring shadow would receive less direct sunlight during the day, sharpening winter cold, while high-speed ring debris near the equator would make launching geostationary satellites far riskier.",
+        "simpleEn": "Because Earth tilts, the rings would throw a wide shadow onto the winter side of the planet, making winters colder. Ring rocks would also make space launches near the equator much harder.",
+        "meaningChunks": [
+          {
+            "chunkEn": "cast a huge moving shadow",
+            "roleOrMeaningVi": "phủ một vùng bóng râm lớn dịch chuyển theo mùa",
+            "simpleNoteEn": "to block sunlight across a wide area that shifts over time"
+          },
+          {
+            "chunkEn": "sharpening winter cold",
+            "roleOrMeaningVi": "làm cái lạnh mùa đông trở nên gay gắt hơn",
+            "simpleNoteEn": "making cold winter temperatures even more extreme"
+          }
+        ],
+        "viMeaning": "Độ nghiêng 23,5 độ của Trái Đất khiến vành đai đổ một chiếc bóng khổng lồ di chuyển ngang qua bán cầu đang vào mùa đông. Những khu vực nằm dưới bóng vành đai sẽ nhận ít nắng trực tiếp hơn vào ban ngày, làm cái lạnh mùa đông thêm sắc lạnh, còn mảnh vụn bay tốc độ cao quanh xích đạo sẽ khiến việc phóng vệ tinh địa tĩnh rủi ro hơn nhiều.",
+        "vocabNotes": [
+          {
+            "termEn": "hemisphere",
+            "meaningInContextVi": "nửa cầu Bắc hoặc nửa cầu Nam",
+            "simpleEn": "half of the Earth, north or south of the equator",
+            "collocationEn": "the winter hemisphere"
+          },
+          {
+            "termEn": "geostationary satellites",
+            "meaningInContextVi": "vệ tinh giữ vị trí cố định phía trên xích đạo",
+            "simpleEn": "satellites that stay over the same spot above the equator",
+            "collocationEn": "launch geostationary satellites"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "At Earth's warm distance from the Sun, pure water-ice rings would sublimate over geological timescales, so persistent rings would need rocky dust or silicate fragments to survive.",
+    "sources": [
+      {
+        "title": "Planetary Ring Geometry and Seasonal Shadows",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-020-q1",
+        "type": "inference",
+        "promptEn": "What double effect would planetary rings have on light and temperature on Earth?",
+        "promptVi": "Vành đai quanh Trái Đất sẽ tạo ra tác động kép nào lên ánh sáng và nhiệt độ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Brighter nights from reflected sunlight, but colder winters under the ring shadow."
+          },
+          {
+            "id": "b",
+            "textEn": "Total darkness at the equator all year and warmer winters at both poles."
+          },
+          {
+            "id": "c",
+            "textEn": "Stronger ocean tides and twice as many solar eclipses every week."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The rings bounce sunlight down at night, yet block direct daytime sun where their shadow falls during winter.",
+        "explanationVi": "Vành đai phản chiếu ánh nắng làm ban đêm sáng hơn, nhưng lại che bớt ánh nắng ban ngày ở vùng bị bóng đổ vào mùa đông."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How might ancient navigation and calendars have developed differently if bright rings crossed the sky?",
+      "If satellites could not safely orbit above the equator, how else could global communication work?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why do people remain fascinated by space exploration even when it does not bring immediate daily benefits?",
+        "How does satellite technology affect ordinary life in cities and rural areas today?"
+      ],
+      "playbookIdeaKeywords": [
+        "planetary tilt",
+        "reflected sunlight",
+        "orbital debris",
+        "seasonal shadow"
+      ]
+    }
+  },
+  {
+    "id": "whatif-021",
+    "kind": "what_if",
+    "domain": "physics",
+    "title": "What If Friction Suddenly Dropped by Half Everywhere?",
+    "questionHookEn": "If every surface on Earth lost half of its grip overnight, what would stop working first?",
+    "questionHookVi": "Nếu mọi bề mặt trên Trái Đất bỗng mất đi một nửa độ ma sát chỉ sau một đêm, thứ gì sẽ trục trặc đầu tiên?",
+    "assumptionsEn": [
+      "Static and kinetic friction coefficients between all solid surfaces drop by 50 percent, while gravity and air drag remain unchanged.",
+      "Structures and machines are already built for normal friction levels."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-021",
+    "sections": [
+      {
+        "id": "whatif-021-sec-1",
+        "originalEn": "We usually treat friction as energy waste, yet walking across a room depends on your shoe pushing backward against the floor without slipping. With half the normal grip, braking distances for cars would roughly double, gentle slopes would feel like wet tile, and everyday objects placed on tilted tables would slide off effortlessly.",
+        "simpleEn": "Walking and stopping depend on grip between surfaces. With half as much friction, cars would need about twice the distance to stop, and people would slip easily even on small slopes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "treat friction as energy waste",
+            "roleOrMeaningVi": "xem ma sát đơn thuần là phần năng lượng bị hao phí",
+            "simpleNoteEn": "to think of friction only as a force that slows machines down"
+          },
+          {
+            "chunkEn": "braking distances for cars would roughly double",
+            "roleOrMeaningVi": "quãng đường phanh xe sẽ tăng gần gấp đôi",
+            "simpleNoteEn": "vehicles travel about twice as far before coming to a stop"
+          }
+        ],
+        "viMeaning": "Ta thường xem ma sát là sự hao phí năng lượng, nhưng ngay cả việc đi bộ qua phòng cũng cần đế giày đẩy ngược lên sàn mà không bị trượt. Khi độ bám giảm một nửa, quãng đường phanh của ô tô sẽ dài gần gấp đôi, các đoạn dốc thoai thoải có cảm giác như nền gạch ướt, và đồ vật đặt trên mặt bàn hơi nghiêng sẽ dễ dàng trượt xuống.",
+        "vocabNotes": [
+          {
+            "termEn": "kinetic friction",
+            "meaningInContextVi": "ma sát trượt khi hai bề mặt chuyển động qua nhau",
+            "simpleEn": "the resistance between two objects already sliding against each other",
+            "collocationEn": "reduce kinetic friction"
+          },
+          {
+            "termEn": "braking distance",
+            "meaningInContextVi": "quãng đường xe chạy thêm từ lúc đạp phanh đến khi dừng hẳn",
+            "simpleEn": "how far a vehicle moves after the brakes are pressed",
+            "collocationEn": "increase braking distance"
+          }
+        ]
+      },
+      {
+        "id": "whatif-021-sec-2",
+        "originalEn": "Hidden inside buildings and clothing, friction quietly holds together shoelaces, threaded bolts, nails in timber, and stacked bricks. Dropping that holding force by half would cause vibrating screws to work loose much faster and allow woven knots to untie under tension, forcing engineers to redesign fasteners with mechanical locks instead of tight fits.",
+        "simpleEn": "Friction also holds knots, screws, and nails in place. With weaker grip, vibrating bolts and shoelaces would loosen quickly, so engineers would need locking clips everywhere.",
+        "meaningChunks": [
+          {
+            "chunkEn": "work loose much faster",
+            "roleOrMeaningVi": "bị lỏng dần ra nhanh hơn nhiều khi rung động",
+            "simpleNoteEn": "to gradually become unfastened because of movement"
+          },
+          {
+            "chunkEn": "mechanical locks instead of tight fits",
+            "roleOrMeaningVi": "khóa gài cơ học thay cho kiểu siết chặt dựa vào ma sát",
+            "simpleNoteEn": "physical latches or pins rather than relying on pressure alone"
+          }
+        ],
+        "viMeaning": "Ẩn bên trong các công trình và trang phục, ma sát âm thầm giữ chặt dây giày, bu lông ren, đinh đóng vào gỗ và từng hàng gạch xếp chồng. Khi lực giữ đó giảm một nửa, các con ốc bị rung sẽ nhanh chóng lỏng ra và nút thắt dây có thể tự tuột khi kéo căng, buộc kỹ sư phải thiết kế lại chi tiết ghép nối bằng chốt khóa cơ học thay vì ép khít.",
+        "vocabNotes": [
+          {
+            "termEn": "threaded bolts",
+            "meaningInContextVi": "bu lông có rãnh xoắn để vặn chặt",
+            "simpleEn": "metal fasteners with spiral grooves that grip nuts",
+            "collocationEn": "tighten threaded bolts"
+          },
+          {
+            "termEn": "fasteners",
+            "meaningInContextVi": "chi tiết kẹp hoặc gắn kết hai bộ phận",
+            "simpleEn": "hardware items like clips, nails, or screws that hold parts together",
+            "collocationEn": "mechanical fasteners"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "For a flat road, minimum stopping distance equals v^2 / (2 * mu * g); halving the friction coefficient mu doubles the stopping distance at the same initial speed v.",
+    "sources": [
+      {
+        "title": "Stopping Distance and Friction Coefficients",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-021-q1",
+        "type": "cause_effect",
+        "promptEn": "Why would bolts and knots fail more often if friction dropped by half?",
+        "promptVi": "Vì sao bu lông và nút thắt dây dễ bị tuột hơn nếu ma sát giảm một nửa?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Gravity would pull metal fasteners straight out of the ceiling."
+          },
+          {
+            "id": "b",
+            "textEn": "They rely on surface friction between threads or fibers to stay locked under vibration and tension."
+          },
+          {
+            "id": "c",
+            "textEn": "Air drag would blow heavy wooden walls apart."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Knots and screws stay tight mainly because friction stops their surfaces from sliding backward.",
+        "explanationVi": "Nút thắt và ốc vít giữ chặt chủ yếu nhờ lực ma sát ngăn các bề mặt ren hoặc sợi vải trượt ngược trở ra."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where in daily life do we try to reduce friction, and where do we try to increase it?",
+      "What simple tools or shoes would people invent quickly in a lower-friction world?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How do safety standards in road transport reduce accidents caused by slippery conditions?",
+        "Why do people often overlook small everyday engineering solutions like screws or shoe soles?"
+      ],
+      "playbookIdeaKeywords": [
+        "stopping distance",
+        "surface grip",
+        "mechanical lock",
+        "hidden engineering"
+      ]
+    }
+  },
+  {
+    "id": "whatif-022",
+    "kind": "what_if",
+    "domain": "biology",
+    "title": "What If Human Cells Could Perform Photosynthesis?",
+    "questionHookEn": "If human skin turned green and made sugar from sunlight, could we skip meals altogether?",
+    "questionHookVi": "Nếu da người chuyển sang màu xanh và tạo ra đường từ ánh nắng, liệu chúng ta có thể bỏ ăn hoàn toàn không?",
+    "assumptionsEn": [
+      "Outer human skin cells contain active chloroplasts working at typical land-plant solar efficiency of roughly 1 to 2 percent.",
+      "Human body size, daily calorie burn, and walking lifestyle stay the same."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-022",
+    "sections": [
+      {
+        "id": "whatif-022-sec-1",
+        "originalEn": "At first glance, making glucose directly from sunshine sounds like free lunch, yet human energy demand is vastly higher than a tree's slow metabolism. Even if an adult stood outdoors in bright midday sun for hours, only one side of the body faces the Sun at a time, exposing less than one square meter of bare skin.",
+        "simpleEn": "Making sugar from sunlight sounds convenient, but humans burn huge amounts of energy. Even in bright sun, only one side of a person's skin faces the light at once.",
+        "meaningChunks": [
+          {
+            "chunkEn": "vastly higher than a tree's slow metabolism",
+            "roleOrMeaningVi": "cao hơn rất nhiều so với nhịp trao đổi chất chậm rãi của cây xanh",
+            "simpleNoteEn": "needing far more energy per hour than stationary plants do"
+          },
+          {
+            "chunkEn": "only one side of the body faces the Sun",
+            "roleOrMeaningVi": "chỉ một phía cơ thể hứng trực tiếp ánh nắng tại cùng một thời điểm",
+            "simpleNoteEn": "sunlight can only hit the side turned toward the sky"
+          }
+        ],
+        "viMeaning": "Thoạt nghe, việc tự tạo đường glucose từ ánh nắng nghe như bữa ăn miễn phí, nhưng nhu cầu năng lượng của con người cao hơn rất nhiều so với nhịp trao đổi chất chậm rãi của cây cối. Ngay cả khi một người trưởng thành đứng ngoài trời nắng gắt suốt nhiều giờ, chỉ một mặt cơ thể hướng về phía Mặt Trời tại một thời điểm, với diện tích da trần hứng sáng chưa tới một mét vuông.",
+        "vocabNotes": [
+          {
+            "termEn": "metabolism",
+            "meaningInContextVi": "quá trình chuyển hóa năng lượng trong cơ thể",
+            "simpleEn": "the chemical processes that keep a living body running",
+            "collocationEn": "slow metabolism"
+          },
+          {
+            "termEn": "chloroplasts",
+            "meaningInContextVi": "lục lạp giúp thực hiện quang hợp",
+            "simpleEn": "tiny green cell parts that turn sunlight into sugar",
+            "collocationEn": "active chloroplasts"
+          }
+        ]
+      },
+      {
+        "id": "whatif-022-sec-2",
+        "originalEn": "At typical plant efficiency, that sunlit skin area would generate only around 50 to 100 kilocalories across several hours, roughly equal to a single slice of bread. That explains why active animals evolved to eat energy-dense plants or other animals rather than growing wide, flat leaves that would make running or wearing clothes impractical.",
+        "simpleEn": "At plant efficiency, hours of sunbathing would produce only about 50 to 100 calories, like one slice of bread. Eating food is far better for active bodies that move around.",
+        "meaningChunks": [
+          {
+            "chunkEn": "roughly equal to a single slice of bread",
+            "roleOrMeaningVi": "xấp xỉ năng lượng của chỉ một lát bánh mì",
+            "simpleNoteEn": "about the same small amount of calories as one piece of bread"
+          },
+          {
+            "chunkEn": "eat energy-dense plants",
+            "roleOrMeaningVi": "ăn thực vật chứa năng lượng cô đặc sẵn",
+            "simpleNoteEn": "consuming food that packs lots of calories into a small space"
+          }
+        ],
+        "viMeaning": "Với hiệu suất quang hợp thông thường của thực vật, phần diện tích da phơi nắng đó chỉ tạo ra khoảng 50 đến 100 kilocalo sau nhiều giờ, xấp xỉ một lát bánh mì. Điều đó lý giải vì sao các loài động vật năng động tiến hóa để ăn nguồn thức ăn giàu năng lượng thay vì mọc lá bản rộng khiến việc chạy nhảy hay mặc quần áo trở nên bất tiện.",
+        "vocabNotes": [
+          {
+            "termEn": "energy-dense",
+            "meaningInContextVi": "chứa nhiều năng lượng trong một lượng nhỏ",
+            "simpleEn": "containing a lot of calories for its weight or size",
+            "collocationEn": "energy-dense food"
+          },
+          {
+            "termEn": "impractical",
+            "meaningInContextVi": "không khả thi trong sinh hoạt thực tế",
+            "simpleEn": "not useful or sensible in real life",
+            "collocationEn": "become impractical"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Peak sunlight is ~1000 W/m^2; over ~0.8 m^2 projected skin area at ~1.5% net photosynthetic efficiency, power is ~12 W, yielding ~43 kJ (~10 kcal) per hour, or ~60 to 100 kcal over a long sunny day.",
+    "sources": [
+      {
+        "title": "Surface Area Limits on Animal Photosynthesis",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-022-q1",
+        "type": "inference",
+        "promptEn": "Why could photosynthetic skin never replace regular meals for an active human?",
+        "promptVi": "Vì sao làn da biết quang hợp vẫn không thể thay thế bữa ăn bình thường cho con người năng động?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Human skin has too little sunlit surface area to capture more than a tiny fraction of daily calories."
+          },
+          {
+            "id": "b",
+            "textEn": "Chloroplasts produce protein instead of sugar when placed in warm air."
+          },
+          {
+            "id": "c",
+            "textEn": "Sunlight only reaches Earth during winter months."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Humans have a small surface area compared to their high energy needs, so skin photosynthesis yields only a snack-sized amount of energy.",
+        "explanationVi": "Diện tích da đón nắng của con người quá nhỏ so với lượng calo tiêu thụ mỗi ngày, nên quang hợp chỉ tạo thêm được một lượng năng lượng rất ít."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What trade-offs do plants accept in exchange for getting energy purely from sunlight?",
+      "If humans gained 100 extra calories per day from sunlight, would clothing habits change in hot regions?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why is it important for school biology lessons to connect energy math with how living organisms behave?",
+        "How are humans finding cleaner ways to copy plant solar capture in modern technology?"
+      ],
+      "playbookIdeaKeywords": [
+        "surface area",
+        "solar efficiency",
+        "calorie budget",
+        "biological trade-off"
+      ]
+    }
+  },
+  {
+    "id": "whatif-023",
+    "kind": "what_if",
+    "domain": "human_body",
+    "title": "What If You Never Blinked While Awake?",
+    "questionHookEn": "Blinking takes only a fraction of a second, so what happens to your eyes if it stops completely?",
+    "questionHookVi": "Mỗi cái chớp mắt chỉ diễn ra trong tích tắc, vậy chuyện gì sẽ xảy ra với đôi mắt nếu hoạt động này dừng hẳn?",
+    "assumptionsEn": [
+      "Eyelids remain open throughout all waking hours while tear glands keep producing fluid at their normal daily rate.",
+      "Ambient room air still evaporates moisture from exposed wet surfaces."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-023",
+    "sections": [
+      {
+        "id": "whatif-023-sec-1",
+        "originalEn": "Each blink works like a soft windshield wiper that spreads a microscopic three-layer tear film across the clear front window of the eye, called the cornea. Without that regular sweep, evaporation dries patches of the surface within seconds, causing stinging irritation and making light scatter unevenly so your vision turns blurry.",
+        "simpleEn": "Each blink spreads a thin layer of tears across the front of the eye. Without blinking, air dries that surface in seconds, making the eyes hurt and look blurry.",
+        "meaningChunks": [
+          {
+            "chunkEn": "works like a soft windshield wiper",
+            "roleOrMeaningVi": "hoạt động giống như cần gạt nước mềm mại trên bề mặt",
+            "simpleNoteEn": "acts like a wiper clearing and smoothing liquid across glass"
+          },
+          {
+            "chunkEn": "making light scatter unevenly",
+            "roleOrMeaningVi": "khiến ánh sáng bị tán xạ không đều khi đi vào mắt",
+            "simpleNoteEn": "causing light rays to bend irregularly instead of focusing cleanly"
+          }
+        ],
+        "viMeaning": "Mỗi lần chớp mắt hoạt động giống như một chiếc cần gạt nước êm ái trải đều màng phim nước mắt siêu mỏng ba lớp lên cửa sổ trong suốt phía trước mắt, gọi là giác mạc. Nếu thiếu nhịp quét đều đặn ấy, sự bay hơi sẽ làm khô từng mảng bề mặt chỉ sau vài giây, gây cảm giác xót rát và khiến ánh sáng tán xạ lệch lạc làm tầm nhìn bị nhòe.",
+        "vocabNotes": [
+          {
+            "termEn": "cornea",
+            "meaningInContextVi": "giác mạc, lớp màng trong suốt ở phía trước mắt",
+            "simpleEn": "the clear curved outer window covering the front of the eye",
+            "collocationEn": "protect the cornea"
+          },
+          {
+            "termEn": "evaporation",
+            "meaningInContextVi": "quá trình chất lỏng bay hơi vào không khí",
+            "simpleEn": "liquid slowly turning into vapor in the air",
+            "collocationEn": "rapid evaporation"
+          }
+        ]
+      },
+      {
+        "id": "whatif-023-sec-2",
+        "originalEn": "Blinking also washes tiny dust specks toward the inner corner of the eye and delivers fresh oxygen dissolved in tears to corneal cells, which lack blood vessels of their own. If blinking stopped for hours, surface tissue could become inflamed and vulnerable to minor scratches, showing why an automatic reflex protects clear sight all day.",
+        "simpleEn": "Blinking also sweeps away dust and brings oxygen to the eye's outer cells. Going hours without blinking could cause swelling and tiny surface damage.",
+        "meaningChunks": [
+          {
+            "chunkEn": "which lack blood vessels of their own",
+            "roleOrMeaningVi": "nơi vốn không có mạch máu nuôi trực tiếp để giữ độ trong suốt",
+            "simpleNoteEn": "cells that have no blood tubes so light can pass straight through"
+          },
+          {
+            "chunkEn": "vulnerable to minor scratches",
+            "roleOrMeaningVi": "dễ bị tổn thương bởi những vết trầy xước nhỏ",
+            "simpleNoteEn": "easily harmed by small bits of grit or rubbing"
+          }
+        ],
+        "viMeaning": "Chớp mắt còn quét các hạt bụi li ti về phía khóe mắt trong và đưa lượng oxy hòa tan trong nước mắt tới nuôi tế bào giác mạc, vốn là vùng không có mạch máu riêng. Nếu ngừng chớp mắt suốt nhiều giờ, lớp mô bề mặt có thể bị viêm và dễ tổn thương trước các vết xước nhỏ, cho thấy phản xạ tự động này bảo vệ thị lực rõ nét suốt cả ngày như thế nào.",
+        "vocabNotes": [
+          {
+            "termEn": "inflamed",
+            "meaningInContextVi": "bị sưng đỏ và kích ứng",
+            "simpleEn": "red, swollen, and sore from irritation",
+            "collocationEn": "become inflamed"
+          },
+          {
+            "termEn": "automatic reflex",
+            "meaningInContextVi": "phản xạ diễn ra tự động không cần suy nghĩ",
+            "simpleEn": "a quick body action that happens without conscious effort",
+            "collocationEn": "trigger an automatic reflex"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Humans typically blink around 15 to 20 times per minute during quiet wakefulness, though blink rate drops noticeably while staring closely at screens, explaining common digital eye dryness.",
+    "sources": [
+      {
+        "title": "Tear Film Dynamics and Corneal Protection",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-023-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does blurred vision happen quickly when someone holds their eyes open without blinking?",
+        "promptVi": "Vì sao tầm nhìn nhanh chóng bị nhòe khi một người mở mắt liên tục mà không chớp?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The uneven drying of the tear film disrupts how smoothly light enters the cornea."
+          },
+          {
+            "id": "b",
+            "textEn": "The pupil shuts completely after ten seconds of daylight."
+          },
+          {
+            "id": "c",
+            "textEn": "Blood vessels suddenly grow across the middle of the lens."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "A smooth wet tear film keeps the front of the eye optically even; once dry patches form, incoming light scatters.",
+        "explanationVi": "Lớp màng nước mắt phẳng mịn giúp ánh sáng đi vào đều đặn; khi các mảng khô xuất hiện, tia sáng bị tán xạ khiến hình ảnh mờ đi."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do people often feel dry eyes after reading or gaming on screens for an hour?",
+      "What other automatic reflexes quietly protect our bodies without us noticing?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "What everyday habits have become unhealthy because people spend long hours looking at digital screens?",
+        "Should workplaces and schools encourage short visual breaks during the day?"
+      ],
+      "playbookIdeaKeywords": [
+        "tear film",
+        "automatic reflex",
+        "screen strain",
+        "preventive habit"
+      ]
+    }
+  },
+  {
+    "id": "whatif-024",
+    "kind": "what_if",
+    "domain": "psychology",
+    "title": "What If People Could See Everyone Else's Confidence Score?",
+    "questionHookEn": "If a visible meter showed how certain every speaker truly felt, would group decisions get smarter?",
+    "questionHookVi": "Nếu một chỉ số hiện rõ mức độ chắc chắn thật sự trong đầu mỗi người nói, quyết định tập thể có thông minh hơn không?",
+    "assumptionsEn": [
+      "A clear number from 0 to 100 appears whenever someone makes a factual claim, measuring their genuine inner certainty rather than objective truth.",
+      "People cannot fake or hide their internal feeling of certainty."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-024",
+    "sections": [
+      {
+        "id": "whatif-024-sec-1",
+        "originalEn": "At first, seeing true certainty would expose bluffers who sound bold while secretly guessing at 30 percent. However, psychological research on the Dunning-Kruger effect shows that beginners often feel 90 percent sure precisely because they do not yet see what they are missing, whereas seasoned specialists may voice lower certainty because they notice subtle edge cases.",
+        "simpleEn": "A certainty score would catch people who bluff, yet high confidence does not always mean being right. Beginners often feel very sure because they miss hidden problems, while experts see more complications.",
+        "meaningChunks": [
+          {
+            "chunkEn": "expose bluffers who sound bold",
+            "roleOrMeaningVi": "lộ rõ những người nói cứng dù thực ra đang đoán mò",
+            "simpleNoteEn": "to reveal people acting confident when they are actually unsure"
+          },
+          {
+            "chunkEn": "notice subtle edge cases",
+            "roleOrMeaningVi": "nhận ra các trường hợp ngoại lệ tinh vi dễ gây sai sót",
+            "simpleNoteEn": "to spot rare exceptions where a simple rule breaks down"
+          }
+        ],
+        "viMeaning": "Ban đầu, việc nhìn thấy mức độ chắc chắn thật sẽ vạch trần những người nói giọng quả quyết dù trong bụng chỉ đoán chừng khoảng 30 phần trăm. Tuy vậy, nghiên cứu tâm lý học về hiệu ứng Dunning-Kruger cho thấy người mới học thường tự tin tới 90 phần trăm chính vì chưa nhận ra những phần kiến thức mình bỏ sót, trong khi chuyên gia dày dạn có thể báo mức chắc chắn thấp hơn vì họ nhìn thấy nhiều tình huống ngoại lệ tinh vi.",
+        "vocabNotes": [
+          {
+            "termEn": "bluffers",
+            "meaningInContextVi": "người làm bộ tự tin dù không nắm chắc thông tin",
+            "simpleEn": "people who pretend to know more than they really do",
+            "collocationEn": "expose bluffers"
+          },
+          {
+            "termEn": "edge cases",
+            "meaningInContextVi": "những tình huống biên hoặc ngoại lệ hiếm gặp",
+            "simpleEn": "unusual situations at the boundary of normal rules",
+            "collocationEn": "account for edge cases"
+          }
+        ]
+      },
+      {
+        "id": "whatif-024-sec-2",
+        "originalEn": "Over time, societies would have to learn the vital gap between subjective confidence and calibrated accuracy. Teams would likely shift away from rewarding whoever feels most certain and instead ask for observable evidence, past prediction records, and clear reasons behind a moderate 70 percent estimate.",
+        "simpleEn": "People would learn that feeling certain is different from being accurate. Good teams would focus on real evidence and track records rather than chasing the highest score.",
+        "meaningChunks": [
+          {
+            "chunkEn": "calibrated accuracy",
+            "roleOrMeaningVi": "độ chính xác được hiệu chỉnh sát với kết quả thực tế",
+            "simpleNoteEn": "confidence levels that match how often predictions actually come true"
+          },
+          {
+            "chunkEn": "observable evidence",
+            "roleOrMeaningVi": "bằng chứng cụ thể có thể cùng kiểm chứng",
+            "simpleNoteEn": "facts or data that anyone can check directly"
+          }
+        ],
+        "viMeaning": "Theo thời gian, xã hội sẽ phải học cách phân biệt khoảng cách cốt lõi giữa sự tự tin chủ quan và độ chính xác đã qua kiểm chứng. Các nhóm làm việc có lẽ sẽ không còn ưu ái người có cảm giác chắc chắn nhất, mà chuyển sang đòi hỏi bằng chứng quan sát được, lịch sử dự đoán trước đây và lập luận rõ ràng đằng sau một mức ước lượng vừa phải như 70 phần trăm.",
+        "vocabNotes": [
+          {
+            "termEn": "subjective",
+            "meaningInContextVi": "mang tính cảm nhận cá nhân từ bên trong",
+            "simpleEn": "based on personal feelings rather than outside measurement",
+            "collocationEn": "subjective confidence"
+          },
+          {
+            "termEn": "prediction records",
+            "meaningInContextVi": "hồ sơ ghi lại mức độ đúng sai của các dự đoán trước đó",
+            "simpleEn": "a history showing how often past forecasts were correct",
+            "collocationEn": "check prediction records"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Forecasting tournaments consistently find that well-calibrated predictors express uncertainty in probabilities (e.g., 65-75%) and update estimates as new data arrives, rather than claiming 100% certainty.",
+    "sources": [
+      {
+        "title": "Confidence Calibration and Metacognitive Bias",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-024-q1",
+        "type": "inference",
+        "promptEn": "Why could following whoever shows a 95 percent certainty meter still mislead a team?",
+        "promptVi": "Vì sao việc tin theo người có chỉ số chắc chắn 95 phần trăm vẫn có thể khiến cả nhóm đi sai hướng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Genuine inner certainty can come from overlooking missing information, not from actual accuracy."
+          },
+          {
+            "id": "b",
+            "textEn": "Experts always lie about how uncertain they feel."
+          },
+          {
+            "id": "c",
+            "textEn": "Numbers above 90 percent automatically turn off critical listening."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "People can honestly feel very sure while still being wrong if they do not know what complexities exist.",
+        "explanationVi": "Một người có thể thật lòng cảm thấy rất chắc chắn nhưng vẫn sai nếu họ chưa nhận ra những yếu tố phức tạp bị bỏ sót."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "When someone speaks calmly and admits uncertainty, do listeners trust them more or less?",
+      "How can students or workers check whether their confidence matches their real understanding?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why do people often trust confident speakers more than cautious experts in public debates?",
+        "How can schools train young people to evaluate evidence rather than persuasive tone alone?"
+      ],
+      "playbookIdeaKeywords": [
+        "confidence bias",
+        "calibrated judgment",
+        "observable evidence",
+        "critical evaluation"
+      ]
+    }
+  },
+  {
+    "id": "whatif-025",
+    "kind": "what_if",
+    "domain": "neuroscience",
+    "title": "What If the Brain Remembered Every Sensory Detail Forever?",
+    "questionHookEn": "If your brain never deleted a single sight, sound, or stray thought, would you become a genius or get stuck?",
+    "questionHookVi": "Nếu bộ não không bao giờ xóa đi bất kỳ hình ảnh, âm thanh hay chi tiết thoáng qua nào, bạn sẽ thành thiên tài hay bị quá tải?",
+    "assumptionsEn": [
+      "Every waking sensory input is encoded at full resolution with zero normal forgetting or synaptic pruning.",
+      "The brain's physical energy budget and speed of neural signaling stay within biological limits."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "advanced",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-025",
+    "sections": [
+      {
+        "id": "whatif-025-sec-1",
+        "originalEn": "Perfect recording sounds like an exam superpower, yet real cognition relies heavily on discarding irrelevant noise. When you look for your parked bicycle, you do not want fifty thousand crisp memories of Tuesday afternoon sidewalks flooding into conscious attention at the same speed as today's spot.",
+        "simpleEn": "Remembering everything sounds helpful for tests, but clear thinking depends on ignoring useless noise. When looking for your bike, you do not want thousands of old street scenes popping up at once.",
+        "meaningChunks": [
+          {
+            "chunkEn": "discarding irrelevant noise",
+            "roleOrMeaningVi": "gạt bỏ những dữ liệu nhiễu không còn hữu ích",
+            "simpleNoteEn": "letting go of details that do not help current decisions"
+          },
+          {
+            "chunkEn": "flooding into conscious attention",
+            "roleOrMeaningVi": "tràn ồ ạt vào vùng chú ý có ý thức cùng một lúc",
+            "simpleNoteEn": "crowding into your active thoughts all together"
+          }
+        ],
+        "viMeaning": "Khả năng ghi chép hoàn hảo nghe như siêu năng lực khi đi thi, nhưng tư duy thực tế lại phụ thuộc rất lớn vào việc loại bỏ nhiễu thông tin vô ích. Khi tìm chiếc xe đạp vừa dựng, bạn không hề muốn năm mươi nghìn ký ức sắc nét về vỉa hè các buổi chiều thứ Ba cũ ồ ạt tràn vào tâm trí với tốc độ ngang bằng chỗ đỗ xe hôm nay.",
+        "vocabNotes": [
+          {
+            "termEn": "cognition",
+            "meaningInContextVi": "quá trình nhận thức, suy luận và xử lý thông tin của não",
+            "simpleEn": "the mental processes used for thinking, learning, and understanding",
+            "collocationEn": "human cognition"
+          },
+          {
+            "termEn": "synaptic pruning",
+            "meaningInContextVi": "sự tinh giản các kết nối thần kinh ít dùng đến",
+            "simpleEn": "the brain trimming weak connections to keep useful pathways efficient",
+            "collocationEn": "natural synaptic pruning"
+          }
+        ]
+      },
+      {
+        "id": "whatif-025-sec-2",
+        "originalEn": "Neuroscientists note that forgetting allows the brain to abstract general rules from messy specific episodes, a process essential for language and problem solving. Furthermore, emotionally painful moments normally fade in sensory sharpness over time; keeping every sharp detail equally vivid could leave people trapped in constant mental fatigue.",
+        "simpleEn": "Forgetting helps the brain turn messy details into general rules we use for language and problem solving. It also lets painful moments soften over time instead of staying overwhelming.",
+        "meaningChunks": [
+          {
+            "chunkEn": "abstract general rules from messy specific episodes",
+            "roleOrMeaningVi": "rút ra quy luật chung từ vô số trải nghiệm riêng lẻ lộn xộn",
+            "simpleNoteEn": "to pull out a simple pattern from many complex experiences"
+          },
+          {
+            "chunkEn": "fade in sensory sharpness",
+            "roleOrMeaningVi": "phai bớt độ sắc nét gây nhức nhối của cảm giác gốc",
+            "simpleNoteEn": "to lose the intense, raw feel of an original moment"
+          }
+        ],
+        "viMeaning": "Các nhà khoa học thần kinh nhận định rằng việc quên đi giúp não khái quát hóa các quy luật chung từ những sự việc riêng lẻ lộn xộn, một bước thiết yếu cho ngôn ngữ và giải quyết vấn đề. Hơn nữa, những khoảnh khắc đau buồn thường phai dần độ sắc nét cảm giác theo thời gian; giữ mọi chi tiết đều sống động ngang nhau có thể khiến con người mắc kẹt trong trạng thái mệt mỏi tinh thần triền miên.",
+        "vocabNotes": [
+          {
+            "termEn": "abstract",
+            "meaningInContextVi": "chắt lọc thành khái niệm hoặc quy luật tổng quát",
+            "simpleEn": "to extract a general idea from many specific examples",
+            "collocationEn": "abstract general rules"
+          },
+          {
+            "termEn": "mental fatigue",
+            "meaningInContextVi": "sự kiệt sức về mặt tập trung và tinh thần",
+            "simpleEn": "deep tiredness in the mind after heavy mental effort",
+            "collocationEn": "chronic mental fatigue"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Rare clinical cases of hyperthymesia (highly superior autobiographical memory) show detailed event recall, yet individuals often report intrusive memory interference rather than universal reasoning gains.",
+    "sources": [
+      {
+        "title": "Memory Compression, Forgetting, and Abstraction",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-025-q1",
+        "type": "inference",
+        "promptEn": "According to the thought experiment, why is selective forgetting valuable for intelligent thinking?",
+        "promptVi": "Theo thí nghiệm tư tưởng này, vì sao sự quên có chọn lọc lại quan trọng đối với tư duy thông minh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It filters out clutter so the brain can spot general patterns and retrieve relevant facts rapidly."
+          },
+          {
+            "id": "b",
+            "textEn": "It forces every person to memorize phone numbers by writing them on paper."
+          },
+          {
+            "id": "c",
+            "textEn": "It prevents the brain from storing any visual information during sleep."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Dropping minor details stops old memories from crowding out current choices and helps the brain build general concepts.",
+        "explanationVi": "Việc lược bỏ chi tiết vụn giúp ký ức cũ không lấn át quyết định hiện tại, đồng thời hỗ trợ não bộ rút ra quy luật chung."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "In what situations is forgetting a strength rather than a flaw?",
+      "How does digital storage on phones change what humans choose to remember mentally?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Does relying on smartphones for facts weaken human memory, or free our minds for deeper thinking?",
+        "Why is understanding general principles usually more useful at work than memorizing isolated details?"
+      ],
+      "playbookIdeaKeywords": [
+        "selective forgetting",
+        "pattern abstraction",
+        "cognitive overload",
+        "memory retrieval"
+      ]
+    }
+  },
+  {
+    "id": "whatif-026",
+    "kind": "what_if",
+    "domain": "nature",
+    "title": "What If All Ocean Waves Stopped Forming Overnight?",
+    "questionHookEn": "If Earth's oceans turned glass-smooth while tides and deep currents kept running, what would change?",
+    "questionHookVi": "Nếu mặt đại dương bỗng phẳng lặng như gương trong khi thủy triều và dòng hải lưu vẫn chảy, điều gì sẽ biến đổi?",
+    "assumptionsEn": [
+      "Wind no longer transfers energy into surface ocean waves, leaving the sea surface nearly flat except for gentle tidal rises.",
+      "Deep ocean currents, solar heating, and atmospheric winds otherwise continue."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-026",
+    "sections": [
+      {
+        "id": "whatif-026-sec-1",
+        "originalEn": "Ships would glide with less hull slamming, yet breaking waves act as a giant mixing engine between the atmosphere and the sea. Without whitecaps and turbulent splashes folding air bubbles downward, surface waters would absorb oxygen and carbon dioxide more slowly, stressing fish and microscopic plankton near calm coastal bays.",
+        "simpleEn": "Boats would have a smoother ride, but waves normally mix air into seawater. Without breaking waves and bubbles, less oxygen enters the upper ocean, which hurts marine life.",
+        "meaningChunks": [
+          {
+            "chunkEn": "act as a giant mixing engine",
+            "roleOrMeaningVi": "đóng vai trò như một cỗ máy khuấy trộn khổng lồ",
+            "simpleNoteEn": "works on a huge scale to stir two things together"
+          },
+          {
+            "chunkEn": "folding air bubbles downward",
+            "roleOrMeaningVi": "cuốn các bọt khí từ bề mặt chìm sâu xuống tầng nước",
+            "simpleNoteEn": "pushing pockets of air under the water surface as waves crash"
+          }
+        ],
+        "viMeaning": "Tàu thuyền sẽ lướt đi êm hơn vì không còn sóng đập vào thân tàu, nhưng những con sóng bạc đầu vốn đóng vai trò như một cỗ máy khuấy trộn khổng lồ giữa khí quyển và biển cả. Khi thiếu sóng vỡ và dòng xoáy cuốn bọt khí xuống dưới, tầng nước mặt sẽ hấp thụ oxy và khí CO2 chậm hơn, gây căng thẳng cho cá và sinh vật phù du tại các vịnh biển lặng gió.",
+        "vocabNotes": [
+          {
+            "termEn": "whitecaps",
+            "meaningInContextVi": "ngọn sóng bạc đầu có bọt trắng",
+            "simpleEn": "foamy white tops that form when ocean waves break",
+            "collocationEn": "breaking whitecaps"
+          },
+          {
+            "termEn": "plankton",
+            "meaningInContextVi": "sinh vật phù du trôi nổi trong nước",
+            "simpleEn": "tiny drifting sea plants and animals that feed larger ocean life",
+            "collocationEn": "microscopic plankton"
+          }
+        ]
+      },
+      {
+        "id": "whatif-026-sec-2",
+        "originalEn": "Breaking waves also toss microscopic salt crystals into the sky as sea spray, giving water vapor tiny seeds on which coastal clouds condense. Meanwhile, beaches would stop shifting sand along the shore during storms, altering habitats for crabs and shorebirds while slowly changing where river mouths deposit mud.",
+        "simpleEn": "Splashing waves also lift tiny salt bits into the air, helping coastal clouds form. Without wave motion, sandy beaches would stop reshaping, changing homes for coastal animals.",
+        "meaningChunks": [
+          {
+            "chunkEn": "giving water vapor tiny seeds",
+            "roleOrMeaningVi": "cung cấp các hạt nhân li ti để hơi nước bám vào ngưng tụ",
+            "simpleNoteEn": "providing microscopic particles that water droplets form around"
+          },
+          {
+            "chunkEn": "deposit mud",
+            "roleOrMeaningVi": "bồi đắp bùn cát ở khu vực cửa sông",
+            "simpleNoteEn": "to drop and build up sediment carried by water"
+          }
+        ],
+        "viMeaning": "Sóng vỗ còn hất những tinh thể muối siêu nhỏ lên bầu trời dưới dạng bụi nước biển, tạo ra các hạt nhân li ti để hơi nước ngưng tụ thành mây ven bờ. Đồng thời, bãi biển sẽ ngừng dịch chuyển cát dọc bờ trong mùa bão, làm thay đổi môi trường sống của cua và chim ven biển cũng như làm đổi chỗ bồi tụ phù sa ở cửa sông.",
+        "vocabNotes": [
+          {
+            "termEn": "condense",
+            "meaningInContextVi": "ngưng tụ từ hơi nước thành giọt lỏng",
+            "simpleEn": "to change from gas or vapor into tiny liquid droplets",
+            "collocationEn": "water vapor condenses"
+          },
+          {
+            "termEn": "habitats",
+            "meaningInContextVi": "môi trường sinh sống tự nhiên của sinh vật",
+            "simpleEn": "the natural homes where plants or animals live",
+            "collocationEn": "coastal habitats"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Ocean-atmosphere gas transfer velocities scale strongly with wind speed and wave-breaking bubble entrainment, while sea-spray aerosols represent one of the largest natural sources of marine cloud condensation nuclei.",
+    "sources": [
+      {
+        "title": "Air-Sea Gas Exchange and Wave Breaking",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-026-q1",
+        "type": "cause_effect",
+        "promptEn": "How do breaking ocean waves support coastal clouds and upper-ocean life at the same time?",
+        "promptVi": "Sóng biển vỡ hỗ trợ đồng thời mây ven bờ và sinh vật tầng nước mặt như thế nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They warm the ocean floor enough to boil shallow water."
+          },
+          {
+            "id": "b",
+            "textEn": "They mix atmospheric gases downward into water and launch tiny salt droplets upward into the air."
+          },
+          {
+            "id": "c",
+            "textEn": "They reverse the direction of Earth's deep ocean currents every twelve hours."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Breaking waves push air bubbles down into the sea for marine organisms and send salty spray up to seed clouds.",
+        "explanationVi": "Sóng vỡ vừa cuốn bọt khí xuống nước cho sinh vật biển hô hấp, vừa tung hạt muối nhỏ lên không trung làm nhân tạo mây."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why are invisible ocean processes like gas mixing often overlooked compared with visible coastal erosion?",
+      "How might coastal towns change economically if storm waves disappeared completely?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why is protecting ocean ecosystems just as important as protecting rainforests on land?",
+        "How can coastal communities balance tourism development with natural shoreline conservation?"
+      ],
+      "playbookIdeaKeywords": [
+        "air-sea gas exchange",
+        "sea spray aerosols",
+        "coastal habitat",
+        "marine food web"
+      ]
+    }
+  },
+  {
+    "id": "whatif-027",
+    "kind": "what_if",
+    "domain": "animals",
+    "title": "What If Birds Could Hear Infrasound Across Whole Continents?",
+    "questionHookEn": "If songbirds heard ultra-low sound waves from storms a thousand kilometers away, how would migration change?",
+    "questionHookVi": "Nếu các loài chim biết hót nghe được sóng hạ âm từ những cơn bão cách xa hàng nghìn km, hành trình di cư sẽ đổi khác ra sao?",
+    "assumptionsEn": [
+      "All migratory and resident birds gain inner-ear sensitivity down to 0.5 to 5 hertz, frequencies far below human hearing.",
+      "Atmospheric sound propagation and modern human infrastructure stay as they are today."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "advanced",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-027",
+    "sections": [
+      {
+        "id": "whatif-027-sec-1",
+        "originalEn": "Unlike high-pitched bird calls that fade within a few hundred meters, ultra-low infrasound travels thousands of kilometers with very little energy loss. Armed with continent-wide hearing, migrating flocks could build an acoustic landscape from constant ocean surf, mountain winds, and distant thunderheads, spotting dangerous storm fronts days before arriving.",
+        "simpleEn": "Very low sounds travel huge distances without fading. With this hearing, birds could listen to distant coastlines, mountain winds, and storms days before reaching them.",
+        "meaningChunks": [
+          {
+            "chunkEn": "with very little energy loss",
+            "roleOrMeaningVi": "với mức suy giảm năng lượng rất nhỏ trên đường truyền xa",
+            "simpleNoteEn": "traveling far without quickly growing quiet"
+          },
+          {
+            "chunkEn": "build an acoustic landscape",
+            "roleOrMeaningVi": "vẽ nên một bản đồ âm thanh về địa hình và thời tiết xung quanh",
+            "simpleNoteEn": "to map out landmarks and weather purely by listening"
+          }
+        ],
+        "viMeaning": "Khác với tiếng chim hót âm cao thường tắt dần chỉ sau vài trăm mét, sóng hạ âm tần số cực thấp có thể truyền đi hàng nghìn kilômét mà hao hụt năng lượng rất ít. Nhờ thính giác bao quát cả lục địa, những đàn chim di cư có thể dựng nên một bản đồ âm thanh từ tiếng sóng biển vỗ bờ liên tục, gió thổi qua dãy núi và các khối mây dông ở xa, giúp phát hiện dải bão nguy hiểm nhiều ngày trước khi bay tới.",
+        "vocabNotes": [
+          {
+            "termEn": "infrasound",
+            "meaningInContextVi": "sóng âm tần số cực thấp dưới ngưỡng nghe của người",
+            "simpleEn": "sound waves too low in pitch for human ears to detect",
+            "collocationEn": "detect distant infrasound"
+          },
+          {
+            "termEn": "thunderheads",
+            "meaningInContextVi": "khối mây dông tích tụ cao báo hiệu bão mạnh",
+            "simpleEn": "tall dark storm clouds that produce thunder and heavy rain",
+            "collocationEn": "distant thunderheads"
+          }
+        ]
+      },
+      {
+        "id": "whatif-027-sec-2",
+        "originalEn": "Yet super-sensitive low-frequency hearing would also carry a serious downside in an industrialized world. Heavy highway traffic, large wind turbines, and ship engines radiate steady low-frequency hums that could drown out natural storm signals or exhaust birds flying through loud urban corridors.",
+        "simpleEn": "However, low-frequency hearing would cause trouble near cities. Traffic, wind turbines, and ship engines make constant low rumbles that could mask nature's signals and tire birds out.",
+        "meaningChunks": [
+          {
+            "chunkEn": "drown out natural storm signals",
+            "roleOrMeaningVi": "lấn át mất các tín hiệu bão tự nhiên yếu hơn",
+            "simpleNoteEn": "to cover up quiet natural cues with louder man-made noise"
+          },
+          {
+            "chunkEn": "loud urban corridors",
+            "roleOrMeaningVi": "các hành lang đô thị ồn ào dọc tuyến bay",
+            "simpleNoteEn": "busy city pathways filled with traffic and machine noise"
+          }
+        ],
+        "viMeaning": "Tuy vậy, thính giác cực nhạy với tần số thấp cũng đi kèm một mặt trái nghiêm trọng trong thế giới công nghiệp hóa. Giao thông đường cao tốc dày đặc, tua-bin gió cỡ lớn và động cơ tàu thủy đều phát ra tiếng ù tần số thấp liên tục, có thể lấn át các tín hiệu bão tự nhiên hoặc làm chim kiệt sức khi bay ngang những hành lang đô thị ồn ào.",
+        "vocabNotes": [
+          {
+            "termEn": "radiate",
+            "meaningInContextVi": "phát tán sóng âm hoặc năng lượng tỏa ra xung quanh",
+            "simpleEn": "to send out energy or sound waves in all directions",
+            "collocationEn": "radiate steady hums"
+          },
+          {
+            "termEn": "mask",
+            "meaningInContextVi": "che lấp một tín hiệu khác khiến khó nhận ra",
+            "simpleEn": "to hide one sound beneath a stronger sound",
+            "collocationEn": "mask natural signals"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Acoustic attenuation in air scales roughly with frequency squared; at 1 Hz, sound loses far less energy per kilometer than at 4,000 Hz, and real pigeons and storm-petrels already show partial sensitivity to low-frequency barometric and infrasonic cues.",
+    "sources": [
+      {
+        "title": "Avian Infrasound Detection and Atmospheric Acoustics",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "whatif-027-q1",
+        "type": "cause_effect",
+        "promptEn": "Why could modern human infrastructure confuse birds that rely heavily on infrasound?",
+        "promptVi": "Vì sao hạ tầng hiện đại của con người có thể gây nhiễu cho các loài chim phụ thuộc mạnh vào hạ âm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Traffic, engines, and large machinery emit low-frequency vibrations that mask faint natural weather cues."
+          },
+          {
+            "id": "b",
+            "textEn": "Glass skyscrapers bounce high-pitched songs directly into outer space."
+          },
+          {
+            "id": "c",
+            "textEn": "Power lines eliminate all ocean waves within five hundred kilometers."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Engines and heavy traffic produce continuous low rumbles in the same frequency zone as distant storms and surf.",
+        "explanationVi": "Động cơ và giao thông hạng nặng phát ra tiếng ù tần số thấp liên tục, nằm cùng dải tần với tín hiệu bão và sóng biển ở xa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What forms of invisible pollution, like noise or artificial light, affect wildlife near your city?",
+      "How could engineers design quieter transport routes along major bird migration paths?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How does urban noise pollution affect both human health and wild animal behavior?",
+        "Should governments restrict noisy construction or lighting near seasonal wildlife migration routes?"
+      ],
+      "playbookIdeaKeywords": [
+        "infrasound navigation",
+        "acoustic masking",
+        "noise pollution",
+        "migration corridor"
+      ]
+    }
+  }
+]

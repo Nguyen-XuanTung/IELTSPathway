@@ -13,6 +13,18 @@ const SmartPracticePage = lazy(() =>
 const BandBoosterPage = lazy(() =>
   import("./pages/BandBoosterPage").then((m) => ({ default: m.BandBoosterPage })),
 );
+const MyPlaybookPage = lazy(() =>
+  import("./pages/MyPlaybookPage").then((m) => ({ default: m.MyPlaybookPage })),
+);
+const ExamPrepHubPage = lazy(() =>
+  import("./pages/ExamPrepHubPage").then((m) => ({ default: m.ExamPrepHubPage })),
+);
+const MySpacePage = lazy(() =>
+  import("./pages/MySpacePage").then((m) => ({ default: m.MySpacePage })),
+);
+const EnglishDiscoveryPages = lazy(() =>
+  import("./pages/EnglishDiscoveryPages").then((m) => ({ default: m.EnglishDiscoveryPages })),
+);
 
 const GrammarAcademyPage = lazy(() =>
   import("./pages/GrammarAcademyPage").then((m) => ({ default: m.GrammarAcademyPage })),
@@ -127,6 +139,27 @@ export function App() {
           <Suspense fallback={<div className="p-6 text-sm text-[var(--ink-secondary)]">Đang tải trang học...</div>}>
             <Routes>
               <Route path="/" element={<DashboardPage />} />
+              <Route path="/exam-prep" element={<ExamPrepHubPage />} />
+              <Route path="/me" element={<MySpacePage />} />
+              <Route path="/discover" element={<EnglishDiscoveryPages viewMode="hub" />} />
+              <Route path="/discover/videos" element={<EnglishDiscoveryPages viewMode="videos" />} />
+              <Route path="/discover/video/:id" element={<EnglishDiscoveryPages viewMode="video_detail" />} />
+              <Route path="/discover/stories" element={<EnglishDiscoveryPages viewMode="stories" />} />
+              <Route path="/discover/story/:id" element={<EnglishDiscoveryPages viewMode="story_detail" />} />
+              <Route path="/discover/serials" element={<EnglishDiscoveryPages viewMode="serials" />} />
+              <Route path="/discover/serial/:seriesId/:chapterNumber" element={<EnglishDiscoveryPages viewMode="serial_detail" />} />
+              <Route path="/discover/world" element={<EnglishDiscoveryPages viewMode="world" />} />
+              <Route path="/discover/world/:id" element={<EnglishDiscoveryPages viewMode="world_detail" />} />
+              <Route path="/discover/what-if" element={<EnglishDiscoveryPages viewMode="what_if" />} />
+              <Route path="/discover/what-if/:id" element={<EnglishDiscoveryPages viewMode="what_if_detail" />} />
+              <Route path="/discover/think" element={<EnglishDiscoveryPages viewMode="think" />} />
+              <Route path="/discover/shadowing" element={<EnglishDiscoveryPages viewMode="shadowing" />} />
+              <Route path="/discover/retell" element={<EnglishDiscoveryPages viewMode="retell" />} />
+              <Route path="/discover/phrases" element={<EnglishDiscoveryPages viewMode="phrases" />} />
+              <Route path="/discover/exercises" element={<EnglishDiscoveryPages viewMode="exercises" />} />
+              <Route path="/discover/collections" element={<EnglishDiscoveryPages viewMode="collections" />} />
+              <Route path="/playbook" element={<MyPlaybookPage />} />
+              <Route path="/playbook/:section" element={<MyPlaybookPage />} />
               <Route path="/train" element={<SmartPracticePage />} />
               <Route path="/band-booster" element={<BandBoosterPage />} />
               <Route path="/study-plan" element={<StudyPlanPage />} />

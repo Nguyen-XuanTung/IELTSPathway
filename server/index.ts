@@ -35,11 +35,31 @@ async function main() {
     return JSON.parse(fs.readFileSync(resolved, "utf-8"));
   };
 
-  const app = createApiApp({ db, contentRepo, translationLoader });
+  const playbookRoot = path.resolve("content/playbook");
+  const playbookLoader = async (relPath: string): Promise<unknown | null> => {
+    const resolved = path.resolve(playbookRoot, relPath);
+    if (!resolved.startsWith(playbookRoot + path.sep) || !fs.existsSync(resolved)) {
+      return null;
+    }
+    return JSON.parse(fs.readFileSync(resolved, "utf-8"));
+  };
+
+  const discoveryRoot = path.resolve("content/discovery");
+  const discoveryLoader = async (relPath: string): Promise<unknown | null> => {
+    const resolved = path.resolve(discoveryRoot, relPath);
+    if (!resolved.startsWith(discoveryRoot + path.sep) || !fs.existsSync(resolved)) {
+      return null;
+    }
+    return JSON.parse(fs.readFileSync(resolved, "utf-8"));
+  };
+
+  const app = createApiApp({ db, contentRepo, translationLoader, playbookLoader, discoveryLoader });
 
   const clientDist = path.resolve("dist/client");
   if (fs.existsSync(clientDist)) {
     app.use("/_translations/*", async (c) => c.text("Not Found", 404));
+    app.use("/_playbook/*", async (c) => c.text("Not Found", 404));
+    app.use("/_discovery/*", async (c) => c.text("Not Found", 404));
     app.use("/*", serveStatic({ root: "./dist/client" }));
     app.get("*", (c) => {
       if (c.req.path.startsWith("/api/")) {

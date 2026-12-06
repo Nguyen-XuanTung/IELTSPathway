@@ -1,0 +1,1147 @@
+[
+  {
+    "id": "pb-wt1-001",
+    "groupKey": "line_graph",
+    "title": "Biểu đồ đường về lượt hành khách sử dụng tàu điện ngầm tại ba thành phố",
+    "topic": "public-transit-ridership",
+    "difficulty": "6.0",
+    "isDynamic": true,
+    "promptEn": "The line graph below shows the average daily number of subway passengers in three cities between 2005 and 2025.",
+    "promptVi": "Biểu đồ đường dưới đây thể hiện số lượng hành khách đi tàu điện ngầm trung bình mỗi ngày tại ba thành phố từ năm 2005 đến năm 2025.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Average daily subway passengers in three cities (2005-2025)",
+      "xLabel": "Year",
+      "yLabel": "Passengers",
+      "unit": "thousands",
+      "xCategories": ["2005", "2010", "2015", "2020", "2025"],
+      "series": [
+        {
+          "name": "Metroville",
+          "values": [420, 480, 560, 510, 640]
+        },
+        {
+          "name": "Harbor City",
+          "values": [310, 350, 410, 460, 520]
+        },
+        {
+          "name": "Oakridge",
+          "values": [260, 240, 220, 190, 210]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Metroville dẫn đầu lượng khách trong toàn bộ giai đoạn, có một nhịp giảm vào năm 2020 trước khi bật tăng lên đỉnh 640 nghìn lượt năm 2025.",
+      "Harbor City tăng trưởng đều đặn qua mọi mốc năm mà không bị gián đoạn, từ 310 nghìn lên 520 nghìn lượt.",
+      "Oakridge đi ngược xu hướng tăng, giảm dần từ năm 2005 xuống mức thấp nhất 190 nghìn vào năm 2020 rồi chỉ phục hồi nhẹ lên 210 nghìn."
+    ],
+    "groupingNoteVi": "Body 1 phân tích thành phố đứng đầu có biến động (Metroville) từ mốc đầu, nhịp giảm 2020 đến đỉnh 2025; Body 2 đối chiếu hai thành phố còn lại có xu hướng ngược chiều (Harbor City tăng liên tục và Oakridge giảm chung).",
+    "essayEn": "The line graph compares average daily subway ridership across Metroville, Harbor City, and Oakridge over a twenty-year period from 2005 to 2025.\n\nOverall, Metroville and Harbor City recorded substantial overall growth in passenger numbers, whereas Oakridge experienced a general downward trend. Metroville remained the busiest network throughout the entire period, while Oakridge consistently attracted the fewest daily commuters.\n\nIn 2005, Metroville carried 420 thousand passengers per day, which was noticeably higher than the figures for Harbor City and Oakridge. Daily ridership in Metroville climbed steadily to 560 thousand by 2015 before dipping to 510 thousand in 2020. By 2025, however, the figure rebounded sharply to reach a peak of 640 thousand passengers.\n\nHarbor City followed a more uniform upward trajectory, rising without interruption from 310 thousand in 2005 to 410 thousand in 2015 and reaching 520 thousand by 2025. By contrast, passenger volume in Oakridge fell gradually from 260 thousand in 2005 to a low of 190 thousand in 2020, before recovering slightly to 210 thousand in 2025.",
+    "annotatedSentences": [
+      {
+        "en": "The line graph compares average daily subway ridership across Metroville, Harbor City, and Oakridge over a twenty-year period from 2005 to 2025.",
+        "vi": "Biểu đồ đường so sánh lượng hành khách đi tàu điện ngầm trung bình mỗi ngày tại Metroville, Harbor City và Oakridge trong giai đoạn hai mươi năm từ 2005 đến 2025.",
+        "section": "intro",
+        "roleVi": "Mở bài: giới thiệu đối tượng, ba thành phố và khung thời gian."
+      },
+      {
+        "en": "Overall, Metroville and Harbor City recorded substantial overall growth in passenger numbers, whereas Oakridge experienced a general downward trend.",
+        "vi": "Nhìn chung, Metroville và Harbor City ghi nhận mức tăng trưởng đáng kể về số lượng hành khách, trong khi Oakridge trải qua xu hướng giảm chung.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: nêu hai xu hướng tăng và giảm đối lập."
+      },
+      {
+        "en": "Metroville remained the busiest network throughout the entire period, while Oakridge consistently attracted the fewest daily commuters.",
+        "vi": "Metroville duy trì là mạng lưới đông đúc nhất trong suốt toàn bộ giai đoạn, còn Oakridge liên tục thu hút ít người đi làm hằng ngày nhất.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: chỉ ra hai thành phố có thứ hạng cao nhất và thấp nhất."
+      },
+      {
+        "en": "In 2005, Metroville carried 420 thousand passengers per day, which was noticeably higher than the figures for Harbor City and Oakridge.",
+        "vi": "Vào năm 2005, Metroville chuyên chở 420 nghìn hành khách mỗi ngày, cao hơn đáng kể so với số liệu của Harbor City và Oakridge.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: nêu mốc khởi đầu của nhóm dẫn đầu và so sánh vị thế ban đầu."
+      },
+      {
+        "en": "Daily ridership in Metroville climbed steadily to 560 thousand by 2015 before dipping to 510 thousand in 2020.",
+        "vi": "Lượng khách hằng ngày tại Metroville tăng đều lên 560 nghìn vào năm 2015 trước khi giảm nhẹ xuống 510 nghìn vào năm 2020.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: mô tả đà tăng giữa kỳ và nhịp sụt giảm năm 2020."
+      },
+      {
+        "en": "By 2025, however, the figure rebounded sharply to reach a peak of 640 thousand passengers.",
+        "vi": "Tuy nhiên, đến năm 2025, con số này phục hồi mạnh mẽ để đạt đỉnh 640 nghìn hành khách.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: chốt lại điểm phục hồi và mức đỉnh cuối giai đoạn."
+      },
+      {
+        "en": "Harbor City followed a more uniform upward trajectory, rising without interruption from 310 thousand in 2005 to 410 thousand in 2015 and reaching 520 thousand by 2025.",
+        "vi": "Harbor City đi theo quỹ đạo tăng đồng đều hơn, tăng không gián đoạn từ 310 nghìn năm 2005 lên 410 nghìn năm 2015 và đạt 520 nghìn vào năm 2025.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: trình bày chuỗi tăng liên tục của Harbor City."
+      },
+      {
+        "en": "By contrast, passenger volume in Oakridge fell gradually from 260 thousand in 2005 to a low of 190 thousand in 2020, before recovering slightly to 210 thousand in 2025.",
+        "vi": "Ngược lại, lượng hành khách ở Oakridge giảm dần từ 260 nghìn năm 2005 xuống mức đáy 190 nghìn năm 2020, trước khi phục hồi nhẹ lên 210 nghìn vào năm 2025.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: đối chiếu diễn biến giảm và điểm đáy của Oakridge."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-002",
+    "groupKey": "line_graph",
+    "title": "Biểu đồ đường về tỷ lệ điện năng từ năng lượng mặt trời và gió tại bốn quốc gia",
+    "topic": "solar-wind-electricity",
+    "difficulty": "7.0",
+    "isDynamic": true,
+    "promptEn": "The line graph illustrates the percentage of total electricity generated from solar and wind power in four countries from 2010 to 2024.",
+    "promptVi": "Biểu đồ đường minh họa tỷ lệ tổng sản lượng điện được tạo ra từ năng lượng mặt trời và gió tại bốn quốc gia từ năm 2010 đến năm 2024.",
+    "visualSpec": {
+      "kind": "line",
+      "title": "Share of electricity from solar and wind power (2010-2024)",
+      "xLabel": "Year",
+      "yLabel": "Share of electricity",
+      "unit": "%",
+      "xCategories": ["2010", "2014", "2018", "2022", "2024"],
+      "series": [
+        {
+          "name": "Denmark",
+          "values": [22, 39, 44, 54, 61]
+        },
+        {
+          "name": "Germany",
+          "values": [9, 17, 26, 33, 41]
+        },
+        {
+          "name": "Spain",
+          "values": [16, 21, 23, 30, 38]
+        },
+        {
+          "name": "Japan",
+          "values": [2, 5, 10, 14, 18]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Cả bốn quốc gia đều tăng tỷ trọng điện mặt trời và điện gió trong giai đoạn 2010-2024.",
+      "Đan Mạch luôn dẫn đầu với khoảng cách lớn, tăng từ 22% lên 61%, trong khi Nhật Bản luôn thấp nhất dù tăng từ 2% lên 18%.",
+      "Đức xuất phát thấp hơn Tây Ban Nha vào năm 2010 (9% so với 16%) nhưng tăng tốc và vượt lên từ trước năm 2018 để giữ vị trí thứ hai."
+    ],
+    "groupingNoteVi": "Body 1 gộp hai đường ở hai cực cao nhất và thấp nhất (Đan Mạch và Nhật Bản); Body 2 phân tích hai đường ở nhóm giữa có điểm giao cắt thứ hạng (Đức vượt Tây Ban Nha).",
+    "essayEn": "The line graph depicts changes in the proportion of electricity produced from solar and wind energy in four nations between 2010 and 2024.\n\nOverall, all four countries expanded their reliance on solar and wind power over the period. Denmark consistently generated the largest share, while Japan remained at the bottom despite steady progress, and Germany overtook Spain midway through the timeframe.\n\nIn 2010, Denmark already led with 22% of its electricity coming from solar and wind sources. This share surged to 39% in 2014 and climbed steadily to 54% in 2022, before reaching 61% in 2024. Meanwhile, Japan started from a minimal 2% in 2010 and grew gradually to 10% in 2018 and 18% by the final year.\n\nTurning to the remaining countries, Spain began in second place at 16% in 2010, ahead of Germany at 9%. Although Spain rose moderately to 21% in 2014, Germany accelerated faster, moving ahead to 26% in 2018 while Spain stood at 23%. By 2024, Germany reached 41% compared with 38% for Spain.",
+    "annotatedSentences": [
+      {
+        "en": "The line graph depicts changes in the proportion of electricity produced from solar and wind energy in four nations between 2010 and 2024.",
+        "vi": "Biểu đồ đường mô tả những thay đổi về tỷ lệ điện năng được sản xuất từ năng lượng mặt trời và gió tại bốn quốc gia từ năm 2010 đến năm 2024.",
+        "section": "intro",
+        "roleVi": "Mở bài: diễn đạt lại đề bài về tỷ lệ điện mặt trời và gió ở bốn nước."
+      },
+      {
+        "en": "Overall, all four countries expanded their reliance on solar and wind power over the period.",
+        "vi": "Nhìn chung, cả bốn quốc gia đều mở rộng mức độ phụ thuộc vào điện mặt trời và điện gió trong giai đoạn này.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: khẳng định xu hướng tăng chung ở cả bốn đường."
+      },
+      {
+        "en": "Denmark consistently generated the largest share, while Japan remained at the bottom despite steady progress, and Germany overtook Spain midway through the timeframe.",
+        "vi": "Đan Mạch liên tục tạo ra tỷ trọng lớn nhất, trong khi Nhật Bản vẫn đứng cuối dù tiến triển đều đặn, còn Đức đã vượt Tây Ban Nha vào khoảng giữa giai đoạn.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: nêu cực cao nhất, cực thấp nhất và điểm đổi ngôi."
+      },
+      {
+        "en": "In 2010, Denmark already led with 22% of its electricity coming from solar and wind sources.",
+        "vi": "Vào năm 2010, Đan Mạch đã dẫn đầu với 22% điện năng đến từ nguồn mặt trời và gió.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: nêu điểm xuất phát của quốc gia đứng đầu."
+      },
+      {
+        "en": "This share surged to 39% in 2014 and climbed steadily to 54% in 2022, before reaching 61% in 2024.",
+        "vi": "Tỷ trọng này tăng vọt lên 39% vào năm 2014 và tăng đều lên 54% năm 2022, trước khi đạt 61% vào năm 2024.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: mô tả diễn biến qua các mốc đến đỉnh của Đan Mạch."
+      },
+      {
+        "en": "Meanwhile, Japan started from a minimal 2% in 2010 and grew gradually to 10% in 2018 and 18% by the final year.",
+        "vi": "Trong khi đó, Nhật Bản khởi đầu từ mức rất thấp 2% năm 2010 và tăng dần lên 10% năm 2018 và 18% vào năm cuối.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: đối chiếu đường thấp nhất của Nhật Bản."
+      },
+      {
+        "en": "Turning to the remaining countries, Spain began in second place at 16% in 2010, ahead of Germany at 9%.",
+        "vi": "Chuyển sang hai quốc gia còn lại, Tây Ban Nha khởi đầu ở vị trí thứ hai với 16% năm 2010, xếp trên Đức ở mức 9%.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: so sánh vị trí ban đầu của Tây Ban Nha và Đức."
+      },
+      {
+        "en": "Although Spain rose moderately to 21% in 2014, Germany accelerated faster, moving ahead to 26% in 2018 while Spain stood at 23%.",
+        "vi": "Dù Tây Ban Nha tăng vừa phải lên 21% vào năm 2014, Đức đã tăng tốc nhanh hơn và vươn lên 26% vào năm 2018 trong khi Tây Ban Nha ở mức 23%.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: làm rõ thời điểm Đức bứt phá vượt qua Tây Ban Nha."
+      },
+      {
+        "en": "By 2024, Germany reached 41% compared with 38% for Spain.",
+        "vi": "Đến năm 2024, Đức đạt 41% so với mức 38% của Tây Ban Nha.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: đối chiếu số liệu cuối giai đoạn của hai nước nhóm giữa."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-003",
+    "groupKey": "bar_chart",
+    "title": "Biểu đồ cột về tỷ lệ sở hữu và thuê nhà ở của hộ gia đình qua ba mốc năm",
+    "topic": "urban-housing-tenures",
+    "difficulty": "6.5",
+    "isDynamic": true,
+    "promptEn": "The bar chart compares the percentage of households living in owned homes, private rentals, and social housing in a European city in 2000, 2010, and 2020.",
+    "promptVi": "Biểu đồ cột so sánh tỷ lệ hộ gia đình sống trong nhà sở hữu riêng, nhà thuê tư nhân và nhà ở xã hội tại một thành phố châu Âu vào các năm 2000, 2010 và 2020.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Household housing tenure in a European city (2000, 2010, 2020)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Tenure type",
+      "yLabel": "Households",
+      "unit": "%",
+      "categories": ["Owned homes", "Private rentals", "Social housing"],
+      "series": [
+        {
+          "name": "2000",
+          "values": [58, 24, 18]
+        },
+        {
+          "name": "2010",
+          "values": [51, 32, 17]
+        },
+        {
+          "name": "2020",
+          "values": [44, 41, 15]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tỷ lệ hộ gia đình sở hữu nhà riêng giảm đều từ 58% năm 2000 xuống 44% năm 2020 nhưng vẫn là nhóm lớn nhất.",
+      "Thuê nhà tư nhân tăng mạnh từ 24% lên 41%, gần bắt kịp nhóm sở hữu nhà vào năm 2020.",
+      "Nhà ở xã hội luôn chiếm tỷ lệ nhỏ nhất và biến động không đáng kể (18% xuống 15%)."
+    ],
+    "groupingNoteVi": "Body 1 tập trung vào nhóm chiếm đa số nhưng suy giảm là sở hữu nhà; Body 2 trình bày hai hình thức thuê nhà (thuê tư nhân tăng nhanh đối lập với nhà ở xã hội ít thay đổi).",
+    "essayEn": "The bar chart illustrates shifts in household housing tenure across three categories in a European city in 2000, 2010, and 2020.\n\nOverall, home ownership declined steadily over the twenty-year span, whereas private renting saw marked expansion. Social housing consistently accounted for the smallest proportion of households and changed only slightly across the three recorded years.\n\nIn 2000, owned homes represented the clear majority at 58% of all households, more than double the figure for private rentals at 24%. Over the following decade, the proportion of owner-occupied dwellings fell to 51% in 2010 and dropped further to 44% by 2020. Despite this steady decline, home ownership remained the largest single category in every year.\n\nConversely, private rentals grew rapidly, climbing from 24% in 2000 to 32% in 2010 before reaching 41% in 2020, nearly matching the ownership rate. In contrast, the share of residents in social housing stayed relatively stable, edging down slightly from 18% in 2000 to 17% in 2010 and finishing at 15% in 2020.",
+    "annotatedSentences": [
+      {
+        "en": "The bar chart illustrates shifts in household housing tenure across three categories in a European city in 2000, 2010, and 2020.",
+        "vi": "Biểu đồ cột minh họa sự dịch chuyển về hình thức sở hữu và thuê nhà của hộ gia đình theo ba nhóm tại một thành phố châu Âu vào năm 2000, 2010 và 2020.",
+        "section": "intro",
+        "roleVi": "Mở bài: giới thiệu chủ đề hình thức nhà ở và ba mốc năm."
+      },
+      {
+        "en": "Overall, home ownership declined steadily over the twenty-year span, whereas private renting saw marked expansion.",
+        "vi": "Nhìn chung, tỷ lệ sở hữu nhà giảm đều trong khoảng thời gian hai mươi năm, trong khi việc thuê nhà tư nhân mở rộng rõ rệt.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: nêu hai xu hướng trái ngược giữa sở hữu nhà và thuê tư nhân."
+      },
+      {
+        "en": "Social housing consistently accounted for the smallest proportion of households and changed only slightly across the three recorded years.",
+        "vi": "Nhà ở xã hội luôn chiếm tỷ trọng hộ gia đình nhỏ nhất và chỉ thay đổi nhẹ qua ba năm được ghi nhận.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: nhấn mạnh vị thế nhỏ nhất và độ ổn định của nhà ở xã hội."
+      },
+      {
+        "en": "In 2000, owned homes represented the clear majority at 58% of all households, more than double the figure for private rentals at 24%.",
+        "vi": "Vào năm 2000, nhà sở hữu riêng chiếm đa số rõ rệt với 58% tổng số hộ gia đình, gấp hơn hai lần con số 24% của nhà thuê tư nhân.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: nêu tỷ lệ ban đầu của nhóm sở hữu nhà và so sánh với thuê tư nhân."
+      },
+      {
+        "en": "Over the following decade, the proportion of owner-occupied dwellings fell to 51% in 2010 and dropped further to 44% by 2020.",
+        "vi": "Trong thập kỷ tiếp theo, tỷ lệ nhà do chủ sở hữu cư trú giảm xuống 51% năm 2010 và tiếp tục hạ xuống 44% vào năm 2020.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: mô tả đà giảm qua hai mốc sau của nhóm sở hữu nhà."
+      },
+      {
+        "en": "Despite this steady decline, home ownership remained the largest single category in every year.",
+        "vi": "Bất chấp đà giảm đều này, sở hữu nhà vẫn là nhóm đơn lẻ lớn nhất trong mọi năm.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: khẳng định thứ hạng dẫn đầu không đổi của sở hữu nhà."
+      },
+      {
+        "en": "Conversely, private rentals grew rapidly, climbing from 24% in 2000 to 32% in 2010 before reaching 41% in 2020, nearly matching the ownership rate.",
+        "vi": "Ngược lại, nhà thuê tư nhân tăng nhanh, leo từ 24% năm 2000 lên 32% năm 2010 trước khi chạm mức 41% năm 2020, gần ngang bằng tỷ lệ sở hữu nhà.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: trình bày bước nhảy vọt của nhóm thuê tư nhân và sự thu hẹp khoảng cách."
+      },
+      {
+        "en": "In contrast, the share of residents in social housing stayed relatively stable, edging down slightly from 18% in 2000 to 17% in 2010 and finishing at 15% in 2020.",
+        "vi": "Trái lại, tỷ lệ cư dân ở nhà ở xã hội khá ổn định, nhích giảm nhẹ từ 18% năm 2000 xuống 17% năm 2010 và kết thúc ở 15% vào năm 2020.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: nêu biến động nhẹ của nhóm nhà ở xã hội."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-004",
+    "groupKey": "bar_chart",
+    "title": "Biểu đồ cột về số phút vận động thể chất trung bình mỗi tuần theo nhóm tuổi",
+    "topic": "weekly-sport-participation",
+    "difficulty": "5.5",
+    "isDynamic": false,
+    "promptEn": "The bar chart compares the average weekly minutes spent on moderate and vigorous exercise by men and women across four age groups in 2023.",
+    "promptVi": "Biểu đồ cột so sánh số phút trung bình mỗi tuần dành cho vận động thể chất vừa và mạnh của nam và nữ thuộc bốn nhóm tuổi trong năm 2023.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Average weekly exercise minutes by age group and gender (2023)",
+      "orientation": "horizontal",
+      "stacked": false,
+      "xLabel": "Age group",
+      "yLabel": "Minutes per week",
+      "unit": "minutes",
+      "categories": ["18-29", "30-44", "45-59", "60+"],
+      "series": [
+        {
+          "name": "Men",
+          "values": [210, 175, 150, 125]
+        },
+        {
+          "name": "Women",
+          "values": [185, 160, 145, 130]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Thời lượng vận động mỗi tuần giảm dần theo độ tuổi ở cả nam và nữ.",
+      "Nam giới vận động nhiều hơn nữ giới ở ba nhóm tuổi trẻ và trung niên (từ 18-29 đến 45-59), với chênh lệch rõ nhất ở nhóm 18-29.",
+      "Ở nhóm 60+, xu hướng đảo ngược nhẹ khi nữ giới đạt 130 phút mỗi tuần so với 125 phút ở nam giới."
+    ],
+    "groupingNoteVi": "Vì đây là biểu đồ tĩnh một năm, Body 1 gộp hai nhóm tuổi trẻ hơn (18-29 và 30-44) nơi nam giới vượt trội hơn; Body 2 gộp hai nhóm lớn tuổi hơn (45-59 và 60+) để làm rõ sự thu hẹp khoảng cách và đảo chiều ở nhóm 60+.",
+    "essayEn": "The horizontal bar chart shows the average number of minutes per week that men and women in four age brackets spent exercising in 2023.\n\nOverall, weekly exercise time declined progressively with age for both genders. Men were more active than women in all age groups below sixty, whereas women recorded a slightly higher average in the oldest bracket.\n\nYoung adults aged 18-29 achieved the highest activity levels. In this group, men exercised for an average of 210 minutes each week, compared with 185 minutes for women. Activity was noticeably lower among those aged 30-44, with men averaging 175 minutes and women averaging 160 minutes per week.\n\nA similar pattern continued in the 45-59 age bracket, although the gender gap narrowed considerably, as men logged 150 minutes while women spent 145 minutes exercising. The trend reversed in the 60+ category, which recorded the lowest totals overall. Here, women completed 130 minutes per week, slightly exceeding the 125 minutes recorded by men.",
+    "annotatedSentences": [
+      {
+        "en": "The horizontal bar chart shows the average number of minutes per week that men and women in four age brackets spent exercising in 2023.",
+        "vi": "Biểu đồ cột ngang cho thấy số phút trung bình mỗi tuần mà nam và nữ ở bốn nhóm tuổi dành cho việc tập luyện trong năm 2023.",
+        "section": "intro",
+        "roleVi": "Mở bài: giới thiệu biểu đồ cột ngang, hai giới tính, bốn nhóm tuổi và năm 2023."
+      },
+      {
+        "en": "Overall, weekly exercise time declined progressively with age for both genders.",
+        "vi": "Nhìn chung, thời gian vận động hằng tuần giảm dần theo độ tuổi ở cả hai giới.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: nêu quy luật giảm theo tuổi của biểu đồ tĩnh."
+      },
+      {
+        "en": "Men were more active than women in all age groups below sixty, whereas women recorded a slightly higher average in the oldest bracket.",
+        "vi": "Nam giới năng động hơn nữ giới ở tất cả các nhóm tuổi dưới sáu mươi, trong khi nữ giới ghi nhận mức trung bình nhỉnh hơn ở nhóm lớn tuổi nhất.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: chỉ ra sự tương phản giữa ba nhóm đầu và nhóm cao tuổi nhất."
+      },
+      {
+        "en": "Young adults aged 18-29 achieved the highest activity levels.",
+        "vi": "Người trưởng thành trẻ tuổi từ 18-29 đạt mức độ vận động cao nhất.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: giới thiệu nhóm có mức cao nhất."
+      },
+      {
+        "en": "In this group, men exercised for an average of 210 minutes each week, compared with 185 minutes for women.",
+        "vi": "Trong nhóm này, nam giới tập luyện trung bình 210 phút mỗi tuần, so với 185 phút ở nữ giới.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: so sánh số liệu cụ thể của nhóm 18-29."
+      },
+      {
+        "en": "Activity was noticeably lower among those aged 30-44, with men averaging 175 minutes and women averaging 160 minutes per week.",
+        "vi": "Mức vận động thấp hơn rõ rệt ở nhóm 30-44 tuổi, với mức trung bình của nam là 175 phút và của nữ là 160 phút mỗi tuần.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: đối chiếu nhóm 30-44 tuổi."
+      },
+      {
+        "en": "A similar pattern continued in the 45-59 age bracket, although the gender gap narrowed considerably, as men logged 150 minutes while women spent 145 minutes exercising.",
+        "vi": "Xu hướng tương tự tiếp diễn ở nhóm tuổi 45-59, dù khoảng cách giới tính thu hẹp đáng kể khi nam đạt 150 phút còn nữ dành 145 phút tập luyện.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: nêu sự thu hẹp chênh lệch ở nhóm 45-59."
+      },
+      {
+        "en": "The trend reversed in the 60+ category, which recorded the lowest totals overall.",
+        "vi": "Xu hướng đảo ngược ở nhóm 60+, nhóm ghi nhận tổng thời lượng thấp nhất.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: giới thiệu điểm đảo chiều ở nhóm 60+."
+      },
+      {
+        "en": "Here, women completed 130 minutes per week, slightly exceeding the 125 minutes recorded by men.",
+        "vi": "Tại đây, nữ giới hoàn thành 130 phút mỗi tuần, nhỉnh hơn nhẹ so với mức 125 phút của nam giới.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: cung cấp số liệu chi tiết của nhóm 60+."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-005",
+    "groupKey": "pie_chart",
+    "title": "Biểu đồ tròn về cơ cấu ngân sách chi tiêu của hai thành phố năm 2022",
+    "topic": "municipal-budget-allocation",
+    "difficulty": "6.0",
+    "isDynamic": false,
+    "promptEn": "The pie charts show the proportion of annual municipal spending allocated to five public sectors in Riverdale and Westfield in 2022.",
+    "promptVi": "Các biểu đồ tròn thể hiện tỷ trọng chi tiêu ngân sách hằng năm phân bổ cho năm lĩnh vực công tại Riverdale và Westfield trong năm 2022.",
+    "visualSpec": {
+      "kind": "pie",
+      "title": "Annual municipal spending by sector in two cities (2022)",
+      "unit": "%",
+      "panels": [
+        {
+          "label": "Riverdale",
+          "slices": [
+            { "name": "Healthcare", "value": 28 },
+            { "name": "Education", "value": 26 },
+            { "name": "Transport", "value": 22 },
+            { "name": "Housing", "value": 14 },
+            { "name": "Parks and culture", "value": 10 }
+          ]
+        },
+        {
+          "label": "Westfield",
+          "slices": [
+            { "name": "Healthcare", "value": 34 },
+            { "name": "Education", "value": 21 },
+            { "name": "Transport", "value": 18 },
+            { "name": "Housing", "value": 19 },
+            { "name": "Parks and culture", "value": 8 }
+          ]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Y tế và giáo dục là hai hạng mục ngốn nhiều ngân sách nhất ở cả Riverdale và Westfield.",
+      "Công viên và văn hóa luôn nhận tỷ trọng thấp nhất tại cả hai thành phố (10% và 8%).",
+      "Westfield chi tỷ trọng cao hơn cho y tế và nhà ở, trong khi Riverdale ưu tiên nhiều hơn cho giáo dục và giao thông."
+    ],
+    "groupingNoteVi": "Thay vì tách mỗi đoạn một biểu đồ khiến khó so sánh chéo, Body 1 so sánh hai hạng mục lớn nhất ở cả hai thành phố (y tế và giáo dục); Body 2 so sánh ba hạng mục nhỏ hơn (giao thông, nhà ở, công viên và văn hóa).",
+    "essayEn": "The two pie charts break down annual municipal expenditure across five public sectors in Riverdale and Westfield in 2022.\n\nOverall, healthcare and education received the largest budget shares in both cities, while parks and culture received the smallest allocation. Westfield devoted noticeably more funding to healthcare and housing than Riverdale, whereas Riverdale spent higher shares on education and transport.\n\nIn both municipalities, healthcare represented the single largest spending category, accounting for 28% of Riverdale's budget and a higher 34% in Westfield. Education ranked second in both places, though Riverdale directed 26% of its funds to schools and universities compared with 21% in Westfield.\n\nRegarding the remaining sectors, transport absorbed 22% of municipal spending in Riverdale, exceeding Westfield's allocation of 18%. By contrast, Westfield dedicated 19% of its budget to housing, which was higher than the 14% spent by Riverdale. Finally, parks and culture received minimal shares in both cities, standing at 10% in Riverdale and 8% in Westfield.",
+    "annotatedSentences": [
+      {
+        "en": "The two pie charts break down annual municipal expenditure across five public sectors in Riverdale and Westfield in 2022.",
+        "vi": "Hai biểu đồ tròn phân tách chi tiêu ngân sách hằng năm theo năm lĩnh vực công tại Riverdale và Westfield trong năm 2022.",
+        "section": "intro",
+        "roleVi": "Mở bài: nêu hai thành phố, năm hạng mục và năm 2022."
+      },
+      {
+        "en": "Overall, healthcare and education received the largest budget shares in both cities, while parks and culture received the smallest allocation.",
+        "vi": "Nhìn chung, y tế và giáo dục nhận tỷ trọng ngân sách lớn nhất ở cả hai thành phố, trong khi công viên và văn hóa nhận phần phân bổ nhỏ nhất.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: chỉ ra các hạng mục lớn nhất và nhỏ nhất ở cả hai biểu đồ."
+      },
+      {
+        "en": "Westfield devoted noticeably more funding to healthcare and housing than Riverdale, whereas Riverdale spent higher shares on education and transport.",
+        "vi": "Westfield dành nguồn kinh phí nhiều hơn đáng kể cho y tế và nhà ở so với Riverdale, trong khi Riverdale chi tỷ trọng cao hơn cho giáo dục và giao thông.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: tóm tắt khác biệt ưu tiên chi tiêu giữa hai thành phố."
+      },
+      {
+        "en": "In both municipalities, healthcare represented the single largest spending category, accounting for 28% of Riverdale's budget and a higher 34% in Westfield.",
+        "vi": "Tại cả hai đô thị, y tế là hạng mục chi tiêu đơn lẻ lớn nhất, chiếm 28% ngân sách của Riverdale và mức cao hơn là 34% ở Westfield.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: so sánh chéo hạng mục lớn nhất là y tế."
+      },
+      {
+        "en": "Education ranked second in both places, though Riverdale directed 26% of its funds to schools and universities compared with 21% in Westfield.",
+        "vi": "Giáo dục xếp thứ hai ở cả hai nơi, dù Riverdale rót 26% ngân sách cho trường học và đại học so với 21% tại Westfield.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: so sánh chéo hạng mục đứng thứ hai là giáo dục."
+      },
+      {
+        "en": "Regarding the remaining sectors, transport absorbed 22% of municipal spending in Riverdale, exceeding Westfield's allocation of 18%.",
+        "vi": "Về các lĩnh vực còn lại, giao thông chiếm 22% chi tiêu đô thị ở Riverdale, vượt mức phân bổ 18% của Westfield.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: đối chiếu tỷ trọng chi cho giao thông."
+      },
+      {
+        "en": "By contrast, Westfield dedicated 19% of its budget to housing, which was higher than the 14% spent by Riverdale.",
+        "vi": "Ngược lại, Westfield dành 19% ngân sách cho nhà ở, cao hơn mức 14% mà Riverdale chi trả.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: đối chiếu chi tiêu cho nhà ở."
+      },
+      {
+        "en": "Finally, parks and culture received minimal shares in both cities, standing at 10% in Riverdale and 8% in Westfield.",
+        "vi": "Cuối cùng, công viên và văn hóa nhận tỷ trọng tối thiểu ở cả hai thành phố, ở mức 10% tại Riverdale và 8% tại Westfield.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: chốt lại hạng mục nhỏ nhất ở hai thành phố."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-006",
+    "groupKey": "pie_chart",
+    "title": "Biểu đồ tròn về nguồn tiếp cận tin tức chính của người trưởng thành năm 2012 và 2024",
+    "topic": "digital-news-sources",
+    "difficulty": "6.5",
+    "isDynamic": true,
+    "promptEn": "The pie charts illustrate changes in the primary sources used by adult residents in Greenfield to access news in 2012 and 2024.",
+    "promptVi": "Các biểu đồ tròn minh họa sự thay đổi về nguồn tiếp cận tin tức chính của cư dân trưởng thành tại Greenfield vào năm 2012 và năm 2024.",
+    "visualSpec": {
+      "kind": "pie",
+      "title": "Primary news sources used by adult residents in Greenfield (2012 and 2024)",
+      "unit": "%",
+      "panels": [
+        {
+          "label": "2012",
+          "slices": [
+            { "name": "Television", "value": 46 },
+            { "name": "Print newspapers", "value": 24 },
+            { "name": "News websites", "value": 18 },
+            { "name": "Social media", "value": 7 },
+            { "name": "Radio", "value": 5 }
+          ]
+        },
+        {
+          "label": "2024",
+          "slices": [
+            { "name": "Television", "value": 25 },
+            { "name": "Print newspapers", "value": 8 },
+            { "name": "News websites", "value": 31 },
+            { "name": "Social media", "value": 32 },
+            { "name": "Radio", "value": 4 }
+          ]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Truyền hình và báo in suy giảm mạnh từ vị trí áp đảo năm 2012 (46% và 24%) xuống còn 25% và 8% vào năm 2024.",
+      "Mạng xã hội tăng vọt từ 7% lên 32%, vượt lên trở thành nguồn tin hàng đầu năm 2024, sát nút với các trang tin tức điện tử (tăng từ 18% lên 31%).",
+      "Đài phát thanh luôn giữ tỷ trọng rất nhỏ ở mức 5% và 4%."
+    ],
+    "groupingNoteVi": "Vì là biểu đồ tròn theo thời gian, Body 1 gộp các kênh truyền thống giảm sút (truyền hình, báo in và radio); Body 2 gộp các kênh trực tuyến tăng trưởng mạnh (mạng xã hội và trang tin điện tử).",
+    "essayEn": "The two pie charts compare the main platforms that adult residents in Greenfield relied on for news in 2012 and 2024.\n\nOverall, there was a dramatic shift away from traditional media toward digital sources over the twelve-year period. While television dominated in 2012, social media and news websites overtook it to become the leading choices in 2024, and radio remained marginal throughout.\n\nIn 2012, television was by far the primary news source, used by 46% of adults, followed by print newspapers at 24%. Twelve years later, both traditional formats had lost substantial ground. Television dropped to 25% in 2024, while print newspapers experienced an even steeper fall to just 8%. Radio also declined slightly from 5% to 4%.\n\nIn sharp contrast, online channels expanded rapidly between the two years. Social media saw the most pronounced rise, jumping from a minor 7% in 2012 to become the top source at 32% in 2024. Similarly, news websites increased from 18% to 31%, placing them closely behind social media.",
+    "annotatedSentences": [
+      {
+        "en": "The two pie charts compare the main platforms that adult residents in Greenfield relied on for news in 2012 and 2024.",
+        "vi": "Hai biểu đồ tròn so sánh các nền tảng chính mà cư dân trưởng thành tại Greenfield dựa vào để cập nhật tin tức vào năm 2012 và năm 2024.",
+        "section": "intro",
+        "roleVi": "Mở bài: giới thiệu đối tượng khảo sát, địa điểm và hai mốc năm."
+      },
+      {
+        "en": "Overall, there was a dramatic shift away from traditional media toward digital sources over the twelve-year period.",
+        "vi": "Nhìn chung, đã có sự dịch chuyển mạnh mẽ từ truyền thông truyền thống sang các nguồn kỹ thuật số trong giai đoạn mười hai năm.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: nêu xu hướng dịch chuyển chính của toàn biểu đồ."
+      },
+      {
+        "en": "While television dominated in 2012, social media and news websites overtook it to become the leading choices in 2024, and radio remained marginal throughout.",
+        "vi": "Trong khi truyền hình chiếm ưu thế vào năm 2012, mạng xã hội và trang tin điện tử đã vượt lên trở thành lựa chọn hàng đầu năm 2024, còn đài phát thanh vẫn giữ vai trò thứ yếu xuyên suốt giai đoạn.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: chỉ rõ sự thay đổi ngôi đầu và kênh nhỏ nhất."
+      },
+      {
+        "en": "In 2012, television was by far the primary news source, used by 46% of adults, followed by print newspapers at 24%.",
+        "vi": "Năm 2012, truyền hình là nguồn tin chính bỏ xa các kênh khác với 46% người trưởng thành sử dụng, theo sau là báo in ở mức 24%.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: nêu tỷ trọng dẫn đầu ban đầu của hai kênh truyền thống."
+      },
+      {
+        "en": "Twelve years later, both traditional formats had lost substantial ground.",
+        "vi": "Mười hai năm sau, cả hai hình thức truyền thống này đều mất đáng kể thị phần.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: câu dẫn chuyển sang mức sụt giảm năm 2024."
+      },
+      {
+        "en": "Television dropped to 25% in 2024, while print newspapers experienced an even steeper fall to just 8%.",
+        "vi": "Truyền hình giảm xuống 25% vào năm 2024, trong khi báo in sụt giảm mạnh hơn nữa xuống chỉ còn 8%.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: đối chiếu mức giảm của truyền hình và báo in."
+      },
+      {
+        "en": "Radio also declined slightly from 5% to 4%.",
+        "vi": "Đài phát thanh cũng giảm nhẹ từ 5% xuống 4%.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 4: hoàn tất nhóm truyền thông truyền thống với số liệu radio."
+      },
+      {
+        "en": "In sharp contrast, online channels expanded rapidly between the two years.",
+        "vi": "Trái ngược hoàn toàn, các kênh trực tuyến mở rộng nhanh chóng giữa hai mốc năm.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: câu mở đoạn chuyển sang nhóm kênh trực tuyến."
+      },
+      {
+        "en": "Social media saw the most pronounced rise, jumping from a minor 7% in 2012 to become the top source at 32% in 2024.",
+        "vi": "Mạng xã hội chứng kiến mức tăng rõ rệt nhất, nhảy vọt từ con số nhỏ 7% năm 2012 lên vị trí nguồn tin số một với 32% năm 2024.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: mô tả mức tăng mạnh nhất của mạng xã hội."
+      },
+      {
+        "en": "Similarly, news websites increased from 18% to 31%, placing them closely behind social media.",
+        "vi": "Tương tự, các trang tin điện tử tăng từ 18% lên 31%, xếp sát phía sau mạng xã hội.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: bổ sung đà tăng của trang tin điện tử."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-007",
+    "groupKey": "table",
+    "title": "Bảng số liệu về lưu lượng hành khách, số đường băng và tỷ lệ đúng giờ tại năm sân bay",
+    "topic": "airport-operations-comparison",
+    "difficulty": "7.0",
+    "isDynamic": false,
+    "promptEn": "The table compares five international airports in terms of annual passenger volume, number of runways, average security wait time, and on-time departure rate in 2023.",
+    "promptVi": "Bảng số liệu so sánh năm sân bay quốc tế xét theo lượng hành khách hằng năm, số đường băng, thời gian chờ kiểm tra an ninh trung bình và tỷ lệ khởi hành đúng giờ trong năm 2023.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Operational figures for five international airports (2023)",
+      "unitNote": "Passengers in millions; wait time in minutes; on-time rate in %",
+      "columns": ["Annual passengers (M)", "Runways", "Security wait (min)", "On-time departures (%)"],
+      "rows": [
+        { "label": "Northgate", "cells": [68, 4, 14, 84] },
+        { "label": "Eastport", "cells": [52, 3, 19, 79] },
+        { "label": "Southbay", "cells": [41, 3, 12, 88] },
+        { "label": "Westmount", "cells": [29, 2, 23, 74] },
+        { "label": "Lakeside", "cells": [18, 2, 11, 91] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Northgate là sân bay lớn nhất với 68 triệu khách và 4 đường băng, trong khi Lakeside nhỏ nhất với 18 triệu khách và 2 đường băng.",
+      "Quy mô lớn không đồng nghĩa với hiệu suất đúng giờ cao hơn: Lakeside đạt thời gian chờ ngắn nhất (11 phút) và tỷ lệ đúng giờ cao nhất (91%).",
+      "Westmount có thời gian chờ lâu nhất (23 phút) và tỷ lệ đúng giờ thấp nhất (74%) dù chỉ có lưu lượng hành khách đứng thứ tư."
+    ],
+    "groupingNoteVi": "Bảng nhiều chỉ số khác đơn vị nên cần chia theo cặp cột liên quan: Body 1 phân tích quy mô hạ tầng và lượng khách (hành khách + đường băng); Body 2 phân tích hiệu quả vận hành (thời gian chờ an ninh + tỷ lệ đúng giờ).",
+    "essayEn": "The table provides operational data for five international airports in 2023, detailing passenger traffic, runway count, average security waiting times, and departure punctuality.\n\nOverall, larger airports naturally possessed more runways and served far greater passenger volumes, though size did not guarantee faster processing or better punctuality. Notably, the smallest hub achieved both the briefest security waits and the highest on-time departure rate.\n\nNorthgate was the busiest airport by a wide margin, handling 68 million passengers across 4 runways. Eastport and Southbay followed, each operating 3 runways while serving 52 million and 41 million travellers respectively. By contrast, Westmount and Lakeside operated only 2 runways and handled smaller totals of 29 million and 18 million passengers.\n\nIn terms of service efficiency, Lakeside led with an average security wait of 11 minutes and an impressive 91% on-time departure rate. Southbay also performed strongly at 12 minutes and 88%, ahead of Northgate at 14 minutes and 84%. Meanwhile, Eastport and Westmount experienced longer queues of 19 and 23 minutes alongside lower punctuality rates of 79% and 74%.",
+    "annotatedSentences": [
+      {
+        "en": "The table provides operational data for five international airports in 2023, detailing passenger traffic, runway count, average security waiting times, and departure punctuality.",
+        "vi": "Bảng số liệu cung cấp dữ liệu vận hành của năm sân bay quốc tế trong năm 2023, nêu chi tiết lưu lượng hành khách, số đường băng, thời gian chờ an ninh trung bình và tỷ lệ khởi hành đúng giờ.",
+        "section": "intro",
+        "roleVi": "Mở bài: tóm tắt đối tượng và bốn nhóm chỉ số của bảng."
+      },
+      {
+        "en": "Overall, larger airports naturally possessed more runways and served far greater passenger volumes, though size did not guarantee faster processing or better punctuality.",
+        "vi": "Nhìn chung, các sân bay lớn hơn tự nhiên sở hữu nhiều đường băng hơn và phục vụ lượng khách lớn hơn nhiều, dù quy mô không bảo đảm quy trình nhanh hơn hay tỷ lệ đúng giờ tốt hơn.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: nêu mối liên hệ nghịch lý giữa quy mô và hiệu suất."
+      },
+      {
+        "en": "Notably, the smallest hub achieved both the briefest security waits and the highest on-time departure rate.",
+        "vi": "Đáng chú ý, đầu mối nhỏ nhất lại đạt được cả thời gian chờ an ninh ngắn nhất lẫn tỷ lệ cất cánh đúng giờ cao nhất.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: làm nổi bật sân bay nhỏ nhất nhưng hiệu quả nhất."
+      },
+      {
+        "en": "Northgate was the busiest airport by a wide margin, handling 68 million passengers across 4 runways.",
+        "vi": "Northgate là sân bay bận rộn nhất với khoảng cách lớn, phục vụ 68 triệu hành khách trên 4 đường băng.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: nêu sân bay đứng đầu về quy mô."
+      },
+      {
+        "en": "Eastport and Southbay followed, each operating 3 runways while serving 52 million and 41 million travellers respectively.",
+        "vi": "Eastport và Southbay xếp tiếp theo, mỗi nơi vận hành 3 đường băng và lần lượt phục vụ 52 triệu và 41 triệu lượt khách.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: gộp hai sân bay cỡ trung."
+      },
+      {
+        "en": "By contrast, Westmount and Lakeside operated only 2 runways and handled smaller totals of 29 million and 18 million passengers.",
+        "vi": "Ngược lại, Westmount và Lakeside chỉ vận hành 2 đường băng và tiếp nhận tổng lượng khách nhỏ hơn là 29 triệu và 18 triệu lượt.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: đối chiếu hai sân bay nhỏ nhất."
+      },
+      {
+        "en": "In terms of service efficiency, Lakeside led with an average security wait of 11 minutes and an impressive 91% on-time departure rate.",
+        "vi": "Xét về hiệu quả dịch vụ, Lakeside dẫn đầu với thời gian chờ an ninh trung bình 11 phút và tỷ lệ khởi hành đúng giờ ấn tượng ở mức 91%.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: nêu sân bay hiệu quả nhất về thời gian chờ và đúng giờ."
+      },
+      {
+        "en": "Southbay also performed strongly at 12 minutes and 88%, ahead of Northgate at 14 minutes and 84%.",
+        "vi": "Southbay cũng thể hiện tốt ở mức 12 phút và 88%, xếp trên Northgate với 14 phút và 84%.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: so sánh hai sân bay hiệu suất tốt tiếp theo."
+      },
+      {
+        "en": "Meanwhile, Eastport and Westmount experienced longer queues of 19 and 23 minutes alongside lower punctuality rates of 79% and 74%.",
+        "vi": "Trong khi đó, Eastport và Westmount gặp hàng chờ lâu hơn là 19 và 23 phút cùng tỷ lệ đúng giờ thấp hơn ở mức 79% và 74%.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: kết thúc bằng hai sân bay kém hiệu quả nhất."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-008",
+    "groupKey": "table",
+    "title": "Bảng số liệu về diện tích đất canh tác hữu cơ tại năm quốc gia giai đoạn 2005-2020",
+    "topic": "organic-farm-land",
+    "difficulty": "6.5",
+    "isDynamic": true,
+    "promptEn": "The table shows the area of certified organic farmland in five European countries in 2005, 2010, 2015, and 2020.",
+    "promptVi": "Bảng số liệu thể hiện diện tích đất nông nghiệp đạt chứng nhận hữu cơ tại năm quốc gia châu Âu vào các năm 2005, 2010, 2015 và 2020.",
+    "visualSpec": {
+      "kind": "table",
+      "title": "Certified organic farmland area in five countries (2005-2020)",
+      "unitNote": "Thousand hectares",
+      "columns": ["2005", "2010", "2015", "2020"],
+      "rows": [
+        { "label": "Austria", "cells": [480, 540, 620, 740] },
+        { "label": "Sweden", "cells": [220, 440, 520, 610] },
+        { "label": "Greece", "cells": [290, 310, 410, 535] },
+        { "label": "Poland", "cells": [160, 520, 580, 510] },
+        { "label": "Portugal", "cells": [230, 200, 240, 320] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tất cả năm quốc gia đều có diện tích đất hữu cơ năm 2020 cao hơn năm 2005.",
+      "Áo đứng đầu xuyên suốt cả bốn mốc thời gian (từ 480 lên 740 nghìn ha), còn Bồ Đào Nha đứng cuối từ năm 2010 đến 2020.",
+      "Thụy Điển và Ba Lan xuất phát thấp nhất năm 2005 nhưng tăng nhanh nhất, riêng Ba Lan đạt đỉnh năm 2015 (580 nghìn ha) rồi giảm nhẹ vào năm 2020 (510 nghìn ha)."
+    ],
+    "groupingNoteVi": "Body 1 nhóm ba quốc gia đứng đầu ở mốc xuất phát 2005 (Áo, Hy Lạp, Bồ Đào Nha); Body 2 gộp hai quốc gia xuất phát thấp nhưng tăng bứt phá mạnh (Thụy Điển và Ba Lan).",
+    "essayEn": "The table details the amount of certified organic agricultural land across five European nations at five-year intervals between 2005 and 2020.\n\nOverall, organic farmland expanded in every country over the fifteen-year period. Austria maintained the largest area throughout, while Portugal consistently held the smallest total, and Poland was the only nation to record a decline in the final five years.\n\nIn 2005, Austria already led with 480 thousand hectares, far ahead of Greece at 290 thousand and Portugal at 230 thousand. Austria expanded steadily to 540 thousand hectares in 2010, 620 thousand in 2015, and 740 thousand in 2020. Greece also climbed continuously to finish at 535 thousand hectares, whereas Portugal dipped to 200 thousand in 2010 before rising to 320 thousand by 2020.\n\nSweden and Poland began with the smallest areas in 2005, at 220 thousand and 160 thousand hectares respectively, yet both grew rapidly over the next decade. Sweden climbed to 440 thousand in 2010 and reached 610 thousand by 2020. Poland surged to 520 thousand in 2010 and peaked at 580 thousand in 2015, before slipping to 510 thousand in 2020.",
+    "annotatedSentences": [
+      {
+        "en": "The table details the amount of certified organic agricultural land across five European nations at five-year intervals between 2005 and 2020.",
+        "vi": "Bảng số liệu trình bày chi tiết diện tích đất nông nghiệp được chứng nhận hữu cơ tại năm quốc gia châu Âu theo chu kỳ năm năm từ 2005 đến 2020.",
+        "section": "intro",
+        "roleVi": "Mở bài: nêu đối tượng, số lượng quốc gia và các mốc thời gian."
+      },
+      {
+        "en": "Overall, organic farmland expanded in every country over the fifteen-year period.",
+        "vi": "Nhìn chung, diện tích đất canh tác hữu cơ đã mở rộng ở mọi quốc gia trong giai đoạn mười lăm năm.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: khẳng định xu hướng tăng trưởng chung."
+      },
+      {
+        "en": "Austria maintained the largest area throughout, while Portugal consistently held the smallest total, and Poland was the only nation to record a decline in the final five years.",
+        "vi": "Áo duy trì diện tích lớn nhất trong suốt giai đoạn, Bồ Đào Nha liên tục giữ tổng diện tích nhỏ nhất, còn Ba Lan là nước duy nhất ghi nhận sự sụt giảm trong năm năm cuối.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: nêu nước dẫn đầu, nước thấp nhất và ngoại lệ giảm cuối kỳ."
+      },
+      {
+        "en": "In 2005, Austria already led with 480 thousand hectares, far ahead of Greece at 290 thousand and Portugal at 230 thousand.",
+        "vi": "Năm 2005, Áo đã dẫn đầu với 480 nghìn hecta, bỏ xa Hy Lạp ở mức 290 nghìn và Bồ Đào Nha ở mức 230 nghìn.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: nêu thứ hạng ban đầu của nhóm ba nước đầu."
+      },
+      {
+        "en": "Austria expanded steadily to 540 thousand hectares in 2010, 620 thousand in 2015, and 740 thousand in 2020.",
+        "vi": "Áo mở rộng đều đặn lên 540 nghìn hecta năm 2010, 620 nghìn năm 2015 và 740 nghìn vào năm 2020.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: mô tả chuỗi tăng liên tục của Áo."
+      },
+      {
+        "en": "Greece also climbed continuously to finish at 535 thousand hectares, whereas Portugal dipped to 200 thousand in 2010 before rising to 320 thousand by 2020.",
+        "vi": "Hy Lạp cũng tăng liên tục để kết thúc ở mức 535 nghìn hecta, trong khi Bồ Đào Nha giảm xuống 200 nghìn vào năm 2010 trước khi tăng lên 320 nghìn vào năm 2020.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: đối chiếu diễn biến của Hy Lạp và Bồ Đào Nha."
+      },
+      {
+        "en": "Sweden and Poland began with the smallest areas in 2005, at 220 thousand and 160 thousand hectares respectively, yet both grew rapidly over the next decade.",
+        "vi": "Thụy Điển và Ba Lan khởi đầu với diện tích nhỏ nhất vào năm 2005, lần lượt ở mức 220 nghìn và 160 nghìn hecta, nhưng cả hai đều tăng nhanh trong thập kỷ tiếp theo.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: giới thiệu nhóm hai nước tăng trưởng nhanh từ nền thấp."
+      },
+      {
+        "en": "Sweden climbed to 440 thousand in 2010 and reached 610 thousand by 2020.",
+        "vi": "Thụy Điển tăng lên 440 nghìn vào năm 2010 và đạt 610 nghìn vào năm 2020.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: nêu mốc tăng của Thụy Điển."
+      },
+      {
+        "en": "Poland surged to 520 thousand in 2010 and peaked at 580 thousand in 2015, before slipping to 510 thousand in 2020.",
+        "vi": "Ba Lan tăng vọt lên 520 nghìn năm 2010 và đạt đỉnh 580 nghìn năm 2015, trước khi giảm nhẹ xuống 510 nghìn vào năm 2020.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: nêu điểm đạt đỉnh và nhịp giảm cuối kỳ của Ba Lan."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-009",
+    "groupKey": "mixed_charts",
+    "title": "Biểu đồ kết hợp về tổng lượt mượn tài liệu và cơ cấu loại hình tại thư viện giai đoạn 2015-2023",
+    "topic": "library-loans-digital-media",
+    "difficulty": "7.5",
+    "isDynamic": true,
+    "promptEn": "The line graph shows total annual loans at Central Public Library between 2015 and 2023, while the pie charts compare the breakdown of loans by format in 2015 and 2023.",
+    "promptVi": "Biểu đồ đường thể hiện tổng số lượt mượn tài liệu hằng năm tại thư viện công cộng Central từ năm 2015 đến năm 2023, trong khi các biểu đồ tròn so sánh cơ cấu lượt mượn theo định dạng vào năm 2015 và năm 2023.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Central Public Library annual loans and format breakdown (2015-2023)",
+      "primary": {
+        "kind": "line",
+        "title": "Total annual loans (2015-2023)",
+        "xLabel": "Year",
+        "yLabel": "Loans",
+        "unit": "thousands",
+        "xCategories": ["2015", "2017", "2019", "2021", "2023"],
+        "series": [
+          {
+            "name": "Total loans",
+            "values": [410, 435, 460, 395, 490]
+          }
+        ]
+      },
+      "secondary": {
+        "kind": "pie",
+        "title": "Loan share by format (2015 and 2023)",
+        "unit": "%",
+        "panels": [
+          {
+            "label": "2015",
+            "slices": [
+              { "name": "Printed books", "value": 68 },
+              { "name": "E-books", "value": 19 },
+              { "name": "Audiobooks", "value": 13 }
+            ]
+          },
+          {
+            "label": "2023",
+            "slices": [
+              { "name": "Printed books", "value": 42 },
+              { "name": "E-books", "value": 37 },
+              { "name": "Audiobooks", "value": 21 }
+            ]
+          }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Tổng lượt mượn tăng từ 410 nghìn năm 2015 lên đỉnh 490 nghìn năm 2023, bất chấp đợt sụt giảm xuống 395 nghìn vào năm 2021.",
+      "Sách in giảm mạnh tỷ trọng từ 68% xuống 42% nhưng vẫn là định dạng đơn lẻ lớn nhất vào năm 2023.",
+      "Sách điện tử tăng gần gấp đôi (19% lên 37%) và sách nói tăng từ 13% lên 21%, giúp nhóm định dạng số vượt quá một nửa tổng lượt mượn năm 2023."
+    ],
+    "groupingNoteVi": "Với dạng biểu đồ kết hợp, cách chia tự nhiên và rõ nhất là Body 1 mô tả biểu đồ đường (tổng lượt mượn qua từng mốc năm) và Body 2 mô tả biểu đồ tròn (sự dịch chuyển cơ cấu từ sách in sang định dạng số).",
+    "essayEn": "The line graph tracks total annual borrowing at Central Public Library from 2015 to 2023, while the pie charts illustrate the share of loans by format in 2015 and 2023.\n\nOverall, total loans increased over the full period despite a temporary downturn in 2021. At the same time, borrowing shifted strongly away from printed books toward digital formats, although physical books still held the largest single share in 2023.\n\nIn 2015, library members borrowed 410 thousand items, and annual loans rose steadily to 435 thousand in 2017 and 460 thousand in 2019. Borrowing then fell to a period low of 395 thousand in 2021, before rebounding sharply to reach a peak of 490 thousand loans in 2023.\n\nRegarding format distribution, printed books dominated in 2015 at 68% of all loans, whereas e-books and audiobooks accounted for 19% and 13% respectively. By 2023, the share of printed books had declined substantially to 42%. Conversely, e-books surged to 37% and audiobooks rose to 21%, meaning digital formats together exceeded half of total borrowing.",
+    "annotatedSentences": [
+      {
+        "en": "The line graph tracks total annual borrowing at Central Public Library from 2015 to 2023, while the pie charts illustrate the share of loans by format in 2015 and 2023.",
+        "vi": "Biểu đồ đường theo dõi tổng lượt mượn hằng năm tại thư viện công cộng Central từ năm 2015 đến năm 2023, trong khi các biểu đồ tròn minh họa tỷ trọng lượt mượn theo định dạng vào năm 2015 và năm 2023.",
+        "section": "intro",
+        "roleVi": "Mở bài: nhắc đủ cả biểu đồ đường và biểu đồ tròn cùng mốc thời gian."
+      },
+      {
+        "en": "Overall, total loans increased over the full period despite a temporary downturn in 2021.",
+        "vi": "Nhìn chung, tổng lượt mượn tăng trong toàn giai đoạn bất chấp một đợt sụt giảm tạm thời vào năm 2021.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: tóm tắt xu hướng chính của biểu đồ đường."
+      },
+      {
+        "en": "At the same time, borrowing shifted strongly away from printed books toward digital formats, although physical books still held the largest single share in 2023.",
+        "vi": "Đồng thời, hoạt động mượn tài liệu dịch chuyển mạnh từ sách in sang các định dạng số, dù sách giấy vẫn giữ tỷ trọng đơn lẻ lớn nhất vào năm 2023.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: tóm tắt sự dịch chuyển cơ cấu ở biểu đồ tròn."
+      },
+      {
+        "en": "In 2015, library members borrowed 410 thousand items, and annual loans rose steadily to 435 thousand in 2017 and 460 thousand in 2019.",
+        "vi": "Năm 2015, thành viên thư viện mượn 410 nghìn lượt tài liệu, và tổng lượt mượn hằng năm tăng đều lên 435 nghìn năm 2017 và 460 nghìn năm 2019.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: trình bày đà tăng nửa đầu của biểu đồ đường."
+      },
+      {
+        "en": "Borrowing then fell to a period low of 395 thousand in 2021, before rebounding sharply to reach a peak of 490 thousand loans in 2023.",
+        "vi": "Lượt mượn sau đó giảm xuống mức thấp nhất giai đoạn là 395 nghìn vào năm 2021, trước khi bật tăng mạnh để đạt đỉnh 490 nghìn lượt vào năm 2023.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: mô tả điểm đáy 2021 và mức đỉnh 2023."
+      },
+      {
+        "en": "Regarding format distribution, printed books dominated in 2015 at 68% of all loans, whereas e-books and audiobooks accounted for 19% and 13% respectively.",
+        "vi": "Về phân bổ định dạng, sách in chiếm ưu thế vào năm 2015 với 68% tổng lượt mượn, trong khi sách điện tử và sách nói lần lượt chiếm 19% và 13%.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: nêu cơ cấu năm 2015 ở biểu đồ tròn."
+      },
+      {
+        "en": "By 2023, the share of printed books had declined substantially to 42%.",
+        "vi": "Đến năm 2023, tỷ trọng sách in đã giảm mạnh xuống còn 42%.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: nêu mức giảm của sách in vào năm 2023."
+      },
+      {
+        "en": "Conversely, e-books surged to 37% and audiobooks rose to 21%, meaning digital formats together exceeded half of total borrowing.",
+        "vi": "Ngược lại, sách điện tử tăng vọt lên 37% và sách nói tăng lên 21%, đồng nghĩa các định dạng số cộng lại đã vượt quá một nửa tổng lượt mượn.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: đối chiếu sự tăng trưởng của hai định dạng số."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-010",
+    "groupKey": "mixed_charts",
+    "title": "Biểu đồ kết hợp về tỷ lệ làm việc từ xa và chi phí văn phòng theo quy mô doanh nghiệp",
+    "topic": "remote-work-productivity-cost",
+    "difficulty": "7.0",
+    "isDynamic": false,
+    "promptEn": "The bar chart compares the proportion of employees working remotely at least two days a week across four company sizes in 2023, while the table shows average annual office cost per worker and staff retention rates.",
+    "promptVi": "Biểu đồ cột so sánh tỷ lệ nhân viên làm việc từ xa ít nhất hai ngày mỗi tuần theo bốn quy mô doanh nghiệp trong năm 2023, trong khi bảng số liệu thể hiện chi phí văn phòng trung bình hằng năm trên mỗi nhân viên và tỷ lệ giữ chân nhân sự.",
+    "visualSpec": {
+      "kind": "mixed",
+      "title": "Remote work adoption, office cost, and staff retention by company size (2023)",
+      "primary": {
+        "kind": "bar",
+        "title": "Staff working remotely 2+ days per week (2023)",
+        "orientation": "vertical",
+        "stacked": false,
+        "xLabel": "Company size",
+        "yLabel": "Remote staff",
+        "unit": "%",
+        "categories": ["Small (10-49)", "Medium (50-249)", "Large (250-999)", "Enterprise (1000+)"],
+        "series": [
+          {
+            "name": "Remote workers",
+            "values": [28, 42, 54, 63]
+          }
+        ]
+      },
+      "secondary": {
+        "kind": "table",
+        "title": "Office cost per worker and annual retention rate (2023)",
+        "unitNote": "Office cost in thousand USD; retention rate in %",
+        "columns": ["Annual office cost (thousand USD)", "Staff retention (%)"],
+        "rows": [
+          { "label": "Small (10-49)", "cells": [6.2, 81] },
+          { "label": "Medium (50-249)", "cells": [5.4, 84] },
+          { "label": "Large (250-999)", "cells": [4.7, 88] },
+          { "label": "Enterprise (1000+)", "cells": [4.1, 91] }
+        ]
+      }
+    },
+    "keyFeaturesVi": [
+      "Tỷ lệ làm việc từ xa tăng đều theo quy mô doanh nghiệp, từ 28% ở công ty nhỏ lên 63% ở tập đoàn lớn (1000+ nhân sự).",
+      "Chi phí văn phòng bình quân đầu người lại đi theo chiều ngược lại, giảm từ 6.2 nghìn USD xuống còn 4.1 nghìn USD.",
+      "Tỷ lệ giữ chân nhân sự cũng tăng song song với quy mô và mức độ linh hoạt, từ 81% lên 91%."
+    ],
+    "groupingNoteVi": "Body 1 báo cáo đầy đủ biểu đồ cột (tỷ lệ làm việc từ xa theo 4 quy mô); Body 2 báo cáo bảng số liệu và làm nổi bật mối tương quan nghịch về chi phí văn phòng cùng tương quan thuận về giữ chân nhân sự.",
+    "essayEn": "The bar chart illustrates the percentage of staff working remotely for two or more days weekly across four firm sizes in 2023, while the table presents per-worker office costs and retention rates.\n\nOverall, remote work adoption and staff retention rose consistently with company size, whereas annual office expenditure per employee declined. Larger enterprises combined the highest hybrid flexibility with the lowest workspace costs and strongest retention.\n\nIn the bar chart, small firms with 10-49 employees recorded the lowest remote participation at 28%. Adoption climbed to 42% among medium companies employing 50-249 workers and reached 54% in large organizations with 250-999 staff. Enterprise employers with 1000+ personnel led the four groups at 63%.\n\nA clear inverse pattern appeared in the table's cost figures. Small companies spent an average of 6.2 thousand USD per worker on office space, compared with 5.4 thousand USD in medium firms and 4.7 thousand USD in large companies. Enterprises spent the least at 4.1 thousand USD per employee, while also achieving a 91% retention rate versus 88% for large firms, 84% for medium businesses, and 81% for small companies.",
+    "annotatedSentences": [
+      {
+        "en": "The bar chart illustrates the percentage of staff working remotely for two or more days weekly across four firm sizes in 2023, while the table presents per-worker office costs and retention rates.",
+        "vi": "Biểu đồ cột minh họa tỷ lệ nhân viên làm việc từ xa từ hai ngày trở lên mỗi tuần theo bốn quy mô doanh nghiệp trong năm 2023, trong khi bảng số liệu trình bày chi phí văn phòng trên mỗi nhân viên và tỷ lệ giữ chân nhân sự.",
+        "section": "intro",
+        "roleVi": "Mở bài: giới thiệu đủ biểu đồ cột, bảng số liệu và năm 2023."
+      },
+      {
+        "en": "Overall, remote work adoption and staff retention rose consistently with company size, whereas annual office expenditure per employee declined.",
+        "vi": "Nhìn chung, tỷ lệ áp dụng làm việc từ xa và giữ chân nhân sự tăng đều theo quy mô công ty, trong khi chi phí văn phòng hằng năm trên mỗi nhân viên giảm xuống.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: nêu hai chiều hướng thuận và nghịch giữa ba chỉ số."
+      },
+      {
+        "en": "Larger enterprises combined the highest hybrid flexibility with the lowest workspace costs and strongest retention.",
+        "vi": "Các doanh nghiệp lớn hơn kết hợp mức độ linh hoạt kết hợp cao nhất với chi phí không gian làm việc thấp nhất và khả năng giữ chân nhân sự mạnh nhất.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: liên kết hai hình để rút ra đặc điểm nổi bật của nhóm tập đoàn lớn."
+      },
+      {
+        "en": "In the bar chart, small firms with 10-49 employees recorded the lowest remote participation at 28%.",
+        "vi": "Trong biểu đồ cột, các công ty nhỏ có 10-49 nhân viên ghi nhận tỷ lệ tham gia làm việc từ xa thấp nhất ở mức 28%.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: mở đầu phần biểu đồ cột với nhóm công ty nhỏ."
+      },
+      {
+        "en": "Adoption climbed to 42% among medium companies employing 50-249 workers and reached 54% in large organizations with 250-999 staff.",
+        "vi": "Tỷ lệ áp dụng tăng lên 42% ở các công ty vừa sử dụng 50-249 lao động và đạt 54% tại các tổ chức lớn có 250-999 nhân viên.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: trình bày số liệu hai nhóm quy mô giữa."
+      },
+      {
+        "en": "Enterprise employers with 1000+ personnel led the four groups at 63%.",
+        "vi": "Các tập đoàn có từ 1000+ nhân sự dẫn đầu bốn nhóm ở mức 63%.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: chốt lại nhóm lớn nhất trong biểu đồ cột."
+      },
+      {
+        "en": "A clear inverse pattern appeared in the table's cost figures.",
+        "vi": "Một quy luật nghịch đảo rõ rệt xuất hiện trong các số liệu chi phí của bảng.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: câu dẫn chuyển sang bảng số liệu."
+      },
+      {
+        "en": "Small companies spent an average of 6.2 thousand USD per worker on office space, compared with 5.4 thousand USD in medium firms and 4.7 thousand USD in large companies.",
+        "vi": "Các công ty nhỏ chi trung bình 6.2 nghìn USD cho mỗi nhân viên về không gian văn phòng, so với 5.4 nghìn USD ở doanh nghiệp vừa và 4.7 nghìn USD ở công ty lớn.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: báo cáo cột chi phí văn phòng cho ba nhóm đầu."
+      },
+      {
+        "en": "Enterprises spent the least at 4.1 thousand USD per employee, while also achieving a 91% retention rate versus 88% for large firms, 84% for medium businesses, and 81% for small companies.",
+        "vi": "Các tập đoàn chi ít nhất ở mức 4.1 nghìn USD mỗi nhân viên, đồng thời đạt tỷ lệ giữ chân 91% so với 88% ở công ty lớn, 84% ở doanh nghiệp vừa và 81% ở công ty nhỏ.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: hoàn tất chi phí của tập đoàn lớn và đối chiếu toàn bộ cột tỷ lệ giữ chân."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-011",
+    "groupKey": "dynamic_charts",
+    "title": "Biểu đồ cột xếp chồng về phương thức xử lý rác thải bao bì giai đoạn 2005-2025",
+    "topic": "packaging-waste-recovery",
+    "difficulty": "6.5",
+    "isDynamic": true,
+    "promptEn": "The stacked bar chart illustrates changes in the percentage of packaging waste managed by recycling, incineration, and landfill in a coastal region from 2005 to 2025.",
+    "promptVi": "Biểu đồ cột xếp chồng minh họa sự thay đổi về tỷ lệ rác thải bao bì được xử lý bằng tái chế, đốt rác và chôn lấp tại một khu vực ven biển từ năm 2005 đến năm 2025.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Packaging waste management methods (2005-2025)",
+      "orientation": "vertical",
+      "stacked": true,
+      "xLabel": "Year",
+      "yLabel": "Share of waste",
+      "unit": "%",
+      "categories": ["2005", "2010", "2015", "2020", "2025"],
+      "series": [
+        {
+          "name": "Recycling",
+          "values": [24, 33, 45, 56, 65]
+        },
+        {
+          "name": "Incineration",
+          "values": [18, 22, 25, 26, 25]
+        },
+        {
+          "name": "Landfill",
+          "values": [58, 45, 30, 18, 10]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Chôn lấp từ phương thức chính năm 2005 (58%) giảm liên tục qua mỗi mốc năm xuống chỉ còn 10% vào năm 2025.",
+      "Tái chế tăng đều từ 24% lên 65%, vượt qua chôn lấp từ năm 2015 để chiếm thế áp đảo.",
+      "Đốt rác tăng nhẹ từ 18% lên khoảng một phần tư tổng lượng rác và giữ ổn định quanh 25%-26% trong thập kỷ cuối."
+    ],
+    "groupingNoteVi": "Với biểu đồ động theo chuỗi 5 mốc năm, không nên liệt kê từng cột năm riêng lẻ; Body 1 đi theo quỹ đạo giảm mạnh của chôn lấp, Body 2 đi theo quỹ đạo tăng của tái chế và trạng thái ổn định sau đó của đốt rác.",
+    "essayEn": "The stacked bar chart shows how the proportions of packaging waste handled through recycling, incineration, and landfill changed in a coastal region between 2005 and 2025.\n\nOverall, landfill disposal fell sharply over the twenty-year period, while recycling grew steadily to become the dominant treatment method. Incineration also expanded moderately before stabilizing during the final decade.\n\nIn 2005, landfill accounted for 58% of all packaging waste, making it the primary disposal route, whereas recycling stood at 24%. Over the next fifteen years, landfill usage dropped continuously to 45% in 2010, 30% in 2015, and 18% in 2020. By 2025, only 10% of packaging waste went to landfill.\n\nConversely, recycling climbed consistently across every five-year interval, reaching 33% in 2010 and overtaking landfill in 2015 at 45%. It continued rising to 56% in 2020 and peaked at 65% in 2025. Meanwhile, incineration grew modestly from 18% in 2005 to 22% in 2010, hovered at 25% in 2015 and 26% in 2020, and returned to 25% in 2025.",
+    "annotatedSentences": [
+      {
+        "en": "The stacked bar chart shows how the proportions of packaging waste handled through recycling, incineration, and landfill changed in a coastal region between 2005 and 2025.",
+        "vi": "Biểu đồ cột xếp chồng cho thấy tỷ lệ rác thải bao bì được xử lý thông qua tái chế, đốt rác và chôn lấp đã thay đổi như thế nào tại một khu vực ven biển từ năm 2005 đến năm 2025.",
+        "section": "intro",
+        "roleVi": "Mở bài: giới thiệu dạng cột xếp chồng, ba phương thức và giai đoạn 2005-2025."
+      },
+      {
+        "en": "Overall, landfill disposal fell sharply over the twenty-year period, while recycling grew steadily to become the dominant treatment method.",
+        "vi": "Nhìn chung, việc chôn lấp giảm mạnh trong giai đoạn hai mươi năm, trong khi tái chế tăng đều để trở thành phương thức xử lý chủ đạo.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: nêu hai xu hướng đối nghịch chính."
+      },
+      {
+        "en": "Incineration also expanded moderately before stabilizing during the final decade.",
+        "vi": "Việc đốt rác cũng mở rộng vừa phải trước khi ổn định lại trong thập kỷ cuối.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: tóm tắt diễn biến của nhóm thứ ba."
+      },
+      {
+        "en": "In 2005, landfill accounted for 58% of all packaging waste, making it the primary disposal route, whereas recycling stood at 24%.",
+        "vi": "Vào năm 2005, chôn lấp chiếm 58% tổng lượng rác thải bao bì và là cách xử lý chính, trong khi tái chế đứng ở mức 24%.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: đối chiếu tỷ trọng khởi đầu năm 2005."
+      },
+      {
+        "en": "Over the next fifteen years, landfill usage dropped continuously to 45% in 2010, 30% in 2015, and 18% in 2020.",
+        "vi": "Trong mười lăm năm tiếp theo, tỷ lệ chôn lấp giảm liên tục xuống 45% năm 2010, 30% năm 2015 và 18% năm 2020.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: nêu chuỗi sụt giảm qua các mốc năm của chôn lấp."
+      },
+      {
+        "en": "By 2025, only 10% of packaging waste went to landfill.",
+        "vi": "Đến năm 2025, chỉ còn 10% rác thải bao bì được đưa đi chôn lấp.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 3: chốt lại mức thấp nhất của chôn lấp."
+      },
+      {
+        "en": "Conversely, recycling climbed consistently across every five-year interval, reaching 33% in 2010 and overtaking landfill in 2015 at 45%.",
+        "vi": "Ngược lại, tái chế tăng liên tiếp qua mỗi chu kỳ năm năm, đạt 33% vào năm 2010 và vượt qua chôn lấp vào năm 2015 ở mức 45%.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: mô tả bước tăng và thời điểm đảo ngôi của tái chế."
+      },
+      {
+        "en": "It continued rising to 56% in 2020 and peaked at 65% in 2025.",
+        "vi": "Phương thức này tiếp tục tăng lên 56% vào năm 2020 và đạt đỉnh 65% vào năm 2025.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: hoàn tất quỹ đạo tăng đến đỉnh của tái chế."
+      },
+      {
+        "en": "Meanwhile, incineration grew modestly from 18% in 2005 to 22% in 2010, hovered at 25% in 2015 and 26% in 2020, and returned to 25% in 2025.",
+        "vi": "Trong khi đó, đốt rác tăng nhẹ từ 18% năm 2005 lên 22% năm 2010, dao động quanh 25% năm 2015 và 26% năm 2020, rồi quay về mức 25% vào năm 2025.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: trình bày xu hướng tăng nhẹ rồi đi ngang của đốt rác."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-012",
+    "groupKey": "dynamic_charts",
+    "title": "Biểu đồ cột về số lượng trạm sạc xe điện theo loại hình qua bốn giai đoạn",
+    "topic": "electric-vehicle-charging-network",
+    "difficulty": "7.5",
+    "isDynamic": true,
+    "promptEn": "The bar chart compares the number of public standard chargers, public fast chargers, and workplace chargers installed in a country between 2016 and 2024.",
+    "promptVi": "Biểu đồ cột so sánh số lượng trạm sạc công cộng tiêu chuẩn, trạm sạc nhanh công cộng và trạm sạc tại nơi làm việc được lắp đặt tại một quốc gia từ năm 2016 đến năm 2024.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Installed electric vehicle chargers by type (2016-2024)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Year",
+      "yLabel": "Number of chargers",
+      "unit": "thousands",
+      "categories": ["2016", "2019", "2022", "2024"],
+      "series": [
+        {
+          "name": "Public standard",
+          "values": [12, 28, 64, 115]
+        },
+        {
+          "name": "Public fast",
+          "values": [4, 11, 29, 58]
+        },
+        {
+          "name": "Workplace",
+          "values": [8, 19, 38, 62]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Cả ba loại trạm sạc đều tăng tốc rất mạnh trong giai đoạn 2016-2024, đặc biệt sau năm 2019.",
+      "Trạm sạc công cộng tiêu chuẩn luôn dẫn đầu với khoảng cách lớn (12 nghìn lên 115 nghìn điểm sạc).",
+      "Trạm sạc tại nơi làm việc luôn nhiều hơn trạm sạc nhanh công cộng trong mọi năm, dù khoảng cách vào năm 2024 thu hẹp lại (62 nghìn so với 58 nghìn)."
+    ],
+    "groupingNoteVi": "Body 1 tập trung vào loại hình dẫn đầu áp đảo là trạm sạc công cộng tiêu chuẩn cùng bối cảnh khởi đầu năm 2016 của cả ba nhóm; Body 2 đối chiếu hai nhóm quy mô nhỏ hơn nhưng cùng tăng tốc mạnh (nơi làm việc và sạc nhanh công cộng).",
+    "essayEn": "The bar chart illustrates the growth in installed electric vehicle charging points across three categories in a country from 2016 to 2024.\n\nOverall, all three charger types experienced rapid expansion throughout the eight-year period, with growth accelerating noticeably after 2019. Public standard chargers remained by far the most numerous category in every year, while workplace chargers consistently outnumbered public fast chargers.\n\nIn 2016, public standard units totalled just 12 thousand, yet they remained ahead of workplace chargers at 8 thousand and public fast units at 4 thousand. Standard installations more than doubled to 28 thousand in 2019, climbed to 64 thousand in 2022, and surged to 115 thousand by 2024.\n\nWorkplace and fast public chargers expanded along parallel upward paths. Workplace points rose from 8 thousand in 2016 to 19 thousand in 2019 and 38 thousand in 2022, reaching 62 thousand in 2024. Over the same timeline, public fast chargers grew from 4 thousand to 11 thousand in 2019, then climbed to 29 thousand in 2022 and 58 thousand in 2024.",
+    "annotatedSentences": [
+      {
+        "en": "The bar chart illustrates the growth in installed electric vehicle charging points across three categories in a country from 2016 to 2024.",
+        "vi": "Biểu đồ cột minh họa sự tăng trưởng về số lượng điểm sạc xe điện được lắp đặt theo ba nhóm tại một quốc gia từ năm 2016 đến năm 2024.",
+        "section": "intro",
+        "roleVi": "Mở bài: giới thiệu đối tượng, ba loại trạm sạc và khung thời gian."
+      },
+      {
+        "en": "Overall, all three charger types experienced rapid expansion throughout the eight-year period, with growth accelerating noticeably after 2019.",
+        "vi": "Nhìn chung, cả ba loại trạm sạc đều trải qua sự mở rộng nhanh chóng trong suốt giai đoạn tám năm, với tốc độ tăng tăng tốc rõ rệt sau năm 2019.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 1: nêu xu hướng tăng chung và bước tăng tốc sau năm 2019."
+      },
+      {
+        "en": "Public standard chargers remained by far the most numerous category in every year, while workplace chargers consistently outnumbered public fast chargers.",
+        "vi": "Trạm sạc công cộng tiêu chuẩn luôn là nhóm nhiều nhất với khoảng cách lớn trong mọi năm, trong khi trạm sạc tại nơi làm việc liên tục nhiều hơn trạm sạc nhanh công cộng.",
+        "section": "overview",
+        "roleVi": "Tổng quan câu 2: xác định thứ hạng tương đối không đổi giữa ba nhóm."
+      },
+      {
+        "en": "In 2016, public standard units totalled just 12 thousand, yet they remained ahead of workplace chargers at 8 thousand and public fast units at 4 thousand.",
+        "vi": "Vào năm 2016, số trụ sạc công cộng tiêu chuẩn chỉ đạt 12 nghìn, nhưng vẫn xếp trên trạm sạc nơi làm việc ở mức 8 nghìn và trụ sạc nhanh công cộng ở mức 4 nghìn.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 1: thiết lập mặt bằng số liệu năm khởi đầu 2016."
+      },
+      {
+        "en": "Standard installations more than doubled to 28 thousand in 2019, climbed to 64 thousand in 2022, and surged to 115 thousand by 2024.",
+        "vi": "Số lượng lắp đặt loại tiêu chuẩn tăng hơn gấp đôi lên 28 nghìn vào năm 2019, leo lên 64 nghìn năm 2022 và tăng vọt lên 115 nghìn vào năm 2024.",
+        "section": "body1",
+        "roleVi": "Thân bài 1 câu 2: mô tả đà tăng trưởng của nhóm dẫn đầu."
+      },
+      {
+        "en": "Workplace and fast public chargers expanded along parallel upward paths.",
+        "vi": "Trạm sạc tại nơi làm việc và trạm sạc nhanh công cộng mở rộng theo các quỹ đạo đi lên song song.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 1: câu dẫn gộp hai nhóm còn lại."
+      },
+      {
+        "en": "Workplace points rose from 8 thousand in 2016 to 19 thousand in 2019 and 38 thousand in 2022, reaching 62 thousand in 2024.",
+        "vi": "Điểm sạc tại nơi làm việc tăng từ 8 nghìn năm 2016 lên 19 nghìn năm 2019 và 38 nghìn năm 2022, đạt 62 nghìn vào năm 2024.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 2: trình bày đầy đủ chuỗi tăng của trạm sạc nơi làm việc."
+      },
+      {
+        "en": "Over the same timeline, public fast chargers grew from 4 thousand to 11 thousand in 2019, then climbed to 29 thousand in 2022 and 58 thousand in 2024.",
+        "vi": "Trong cùng khoảng thời gian, trạm sạc nhanh công cộng tăng từ 4 nghìn lên 11 nghìn vào năm 2019, rồi tăng tiếp lên 29 nghìn năm 2022 và 58 nghìn vào năm 2024.",
+        "section": "body2",
+        "roleVi": "Thân bài 2 câu 3: đối chiếu song song với chuỗi số liệu của trạm sạc nhanh."
+      }
+    ]
+  }
+]

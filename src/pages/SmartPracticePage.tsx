@@ -95,9 +95,14 @@ export function SmartPracticePage() {
             Chọn thời lượng rảnh, chế độ luyện và dạng bài cần nâng điểm để vào thẳng phòng làm bài.
           </p>
         </div>
-        <Link to="/mock-tests" className="text-xs font-semibold text-[var(--accent-primary)] hover:underline">
-          Mở khu Thi thử 3 kỹ năng &rarr;
-        </Link>
+        <div className="flex flex-wrap items-center gap-3">
+          <Link to="/playbook" className="text-xs font-semibold text-[var(--accent-primary)] hover:underline">
+            Mở My Playbook &rarr;
+          </Link>
+          <Link to="/mock-tests" className="text-xs font-semibold text-[var(--accent-primary)] hover:underline">
+            Mở khu Thi thử 3 kỹ năng &rarr;
+          </Link>
+        </div>
       </div>
 
       {/* Quick Duration & Practice Mode */}

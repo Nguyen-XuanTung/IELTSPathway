@@ -33,11 +33,20 @@ export function BandBoosterPage() {
 
   return (
     <div className="space-y-5">
-      <div className="pb-3 border-b border-[var(--border-subtle)] space-y-1">
-        <h1 className="text-2xl font-bold">Band Booster từ 5.5 lên 7.5+</h1>
-        <p className="text-sm text-[var(--ink-secondary)]">
-          Tổng hợp chiến thuật thực chiến theo từng kỹ năng và tiêu chí chấm điểm để gỡ đúng điểm làm mất band.
-        </p>
+      <div className="pb-3 border-b border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-2">
+        <div className="space-y-1">
+          <h1 className="text-2xl font-bold">Band Booster từ 5.5 lên 7.5+</h1>
+          <p className="text-sm text-[var(--ink-secondary)]">
+            Tổng hợp chiến thuật thực chiến theo từng kỹ năng và tiêu chí chấm điểm để gỡ đúng điểm làm mất band.
+          </p>
+        </div>
+        <Link
+          to="/playbook"
+          className="min-h-[36px] inline-flex items-center gap-1 px-3 py-1.5 rounded border border-[var(--accent-primary)] text-[var(--accent-primary)] text-xs font-semibold hover:bg-[var(--bg-subtle)]"
+        >
+          <span>Mở My Playbook & Bộ khung</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
       </div>
 
       <AlertBanner tone="info">

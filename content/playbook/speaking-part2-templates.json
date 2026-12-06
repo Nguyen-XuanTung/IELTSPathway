@@ -1,0 +1,2125 @@
+[
+  {
+    "id": "tpl-sp2-chronological_experience-l1",
+    "skill": "speaking_part_2",
+    "groupKey": "chronological_experience",
+    "groupTitleVi": "Trải nghiệm theo trình tự thời gian (Chronological Experience)",
+    "groupTitleEn": "Chronological Experience",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn kể một sự kiện hoặc trải nghiệm trong 2 phút theo đường thẳng thời gian dễ nhớ nhất: giới thiệu sự kiện, đặt bối cảnh trước khi diễn ra, kể diễn biến chính và khép lại bằng cảm nhận cá nhân.",
+    "sections": [
+      {
+        "key": "opening",
+        "labelVi": "Mở đầu giới thiệu sự kiện",
+        "purposeVi": "Nêu tên sự kiện hoặc trải nghiệm ngay câu đầu để giám khảo nắm được chủ đề.",
+        "templateEn": "I'd like to talk about [event_name], which happened [time_ago] when I was [life_stage].",
+        "translationVi": "Tôi muốn kể về [tên sự kiện], chuyện này xảy ra cách đây [mốc thời gian] khi tôi còn [giai đoạn].",
+        "fixedPhrases": [
+          "I'd like to talk about",
+          "which happened"
+        ]
+      },
+      {
+        "key": "setup",
+        "labelVi": "Bối cảnh ban đầu",
+        "purposeVi": "Trả lời nhanh ý 'ở đâu, với ai, đang làm gì' trước khi bước vào diễn biến chính.",
+        "templateEn": "At the start, I was at [place] with [companion], and we were expecting [initial_expectation].",
+        "translationVi": "Lúc đầu, tôi đang ở [địa điểm] cùng [người đi cùng], và chúng tôi cứ nghĩ [kỳ vọng ban đầu].",
+        "fixedPhrases": [
+          "At the start, I was at",
+          "and we were expecting"
+        ]
+      },
+      {
+        "key": "main_sequence",
+        "labelVi": "Diễn biến theo thứ tự",
+        "purposeVi": "Kể hai hoặc ba hành động nối tiếp nhau bằng từ nối thời gian đơn giản ở thì quá khứ đơn.",
+        "templateEn": "However, [turning_event]. Right after that, [action_1], and then [action_2]. Eventually, [resolution].",
+        "translationVi": "Tuy nhiên, [biến cố xảy ra]. Ngay sau đó, [hành động 1], rồi [hành động 2]. Cuối cùng thì [kết quả giải quyết].",
+        "fixedPhrases": [
+          "Right after that,",
+          "Eventually,"
+        ]
+      },
+      {
+        "key": "reflection",
+        "labelVi": "Cảm nhận cuối bài",
+        "purposeVi": "Trả lời ý cuối của cue card: vì sao bạn vẫn nhớ hoặc học được gì từ trải nghiệm đó.",
+        "templateEn": "Looking back, I felt [emotion] because it taught me [simple_lesson].",
+        "translationVi": "Nhìn lại thì tôi cảm thấy [cảm xúc] vì trải nghiệm đó dạy tôi [bài học đơn giản].",
+        "fixedPhrases": [
+          "Looking back, I felt",
+          "because it taught me"
+        ]
+      }
+    ],
+    "fullTemplateEn": "I'd like to talk about [event_name], which happened [time_ago] when I was [life_stage]. At the start, I was at [place] with [companion], and we were expecting [initial_expectation]. However, [turning_event]. Right after that, [action_1], and then [action_2]. Eventually, [resolution]. Looking back, I felt [emotion] because it taught me [simple_lesson].",
+    "fullTranslationVi": "Tôi muốn kể về [tên sự kiện], chuyện này xảy ra cách đây [mốc thời gian] khi tôi còn [giai đoạn]. Lúc đầu, tôi đang ở [địa điểm] cùng [người đi cùng], và chúng tôi cứ nghĩ [kỳ vọng ban đầu]. Tuy nhiên, [biến cố xảy ra]. Ngay sau đó, [hành động 1], rồi [hành động 2]. Cuối cùng thì [kết quả giải quyết]. Nhìn lại thì tôi cảm thấy [cảm xúc] vì trải nghiệm đó dạy tôi [bài học đơn giản].",
+    "variableSlots": [
+      {
+        "slot": "[event_name]",
+        "meaningVi": "Tên sự kiện hoặc kỷ niệm",
+        "sampleFillEn": "a time my phone battery died and I got lost in a new neighbourhood",
+        "sampleFillVi": "một lần điện thoại hết pin và tôi bị lạc ở khu phố mới"
+      },
+      {
+        "slot": "[time_ago]",
+        "meaningVi": "Khoảng thời gian trong quá khứ",
+        "sampleFillEn": "about two years ago",
+        "sampleFillVi": "khoảng hai năm trước"
+      },
+      {
+        "slot": "[life_stage]",
+        "meaningVi": "Bối cảnh lúc đó",
+        "sampleFillEn": "in my second year at university",
+        "sampleFillVi": "đang học năm hai đại học"
+      },
+      {
+        "slot": "[place]",
+        "meaningVi": "Địa điểm diễn ra câu chuyện",
+        "sampleFillEn": "an unfamiliar district across town",
+        "sampleFillVi": "một quận lạ ở đầu kia thành phố"
+      },
+      {
+        "slot": "[companion]",
+        "meaningVi": "Người đi cùng hoặc nói 'by myself'",
+        "sampleFillEn": "a classmate from my study group",
+        "sampleFillVi": "một bạn cùng nhóm học"
+      },
+      {
+        "slot": "[initial_expectation]",
+        "meaningVi": "Kế hoạch dự tính ban đầu",
+        "sampleFillEn": "a quick thirty-minute ride to visit a small printing shop",
+        "sampleFillVi": "một chuyến đi nhanh ba mươi phút tới tiệm in nhỏ"
+      },
+      {
+        "slot": "[turning_event]",
+        "meaningVi": "Tình huống bất ngờ xảy ra",
+        "sampleFillEn": "my phone screen suddenly went black because I had forgotten to charge it",
+        "sampleFillVi": "màn hình điện thoại tôi bỗng tối đen vì quên sạc"
+      },
+      {
+        "slot": "[resolution]",
+        "meaningVi": "Cách câu chuyện khép lại",
+        "sampleFillEn": "we spotted the main street sign and found our way back before dark",
+        "sampleFillVi": "chúng tôi thấy biển tên đường lớn và tìm được đường về trước khi trời tối"
+      },
+      {
+        "slot": "[simple_lesson]",
+        "meaningVi": "Bài học nhỏ dễ nhớ",
+        "sampleFillEn": "to check street names and carry a power bank instead of relying completely on map apps",
+        "sampleFillVi": "nhớ tên đường và mang sạc dự phòng thay vì phụ thuộc hoàn toàn vào bản đồ điện thoại"
+      }
+    ],
+    "whenToUseVi": "Dùng cho mọi cue card kể lại một lần sự cố, chuyến đi, buổi lễ hoặc trải nghiệm đáng nhớ theo trình tự trước - trong - sau.",
+    "whenNotToUseVi": "Không dùng nếu đề bài yêu cầu miêu tả một người, một đồ vật dùng hằng ngày hay một địa điểm cố định mà không có diễn biến câu chuyện.",
+    "appliedExample": {
+      "promptEn": "Describe a time when you got lost in an unfamiliar place. You should say: where you were, who you were with, what happened, and explain how you felt about it.",
+      "promptVi": "Hãy mô tả một lần bạn bị lạc ở một nơi xa lạ. Bạn nên nói: bạn đã ở đâu, đi với ai, chuyện gì xảy ra và giải thích cảm giác của bạn.",
+      "filledOutputEn": "I'd like to talk about a time my phone battery died and I got lost in a new neighbourhood, which happened about two years ago when I was in my second year at university. At the start, I was in an unfamiliar district across town with a classmate from my study group, and we were expecting a quick thirty-minute ride to visit a small printing shop for our group poster. However, while we were turning through some narrow alleys, my phone screen suddenly went black because I had forgotten to charge it, and my friend had left his phone at home. Right after that, we tried guessing the direction from memory, and then we ended up at a dead end beside a local market. Instead of panicking, we parked near a small tea stall and asked an elderly shopkeeper for directions to the main bridge. Eventually, she pointed out two clear landmarks, so we spotted the main street sign and found our way back before dark. Looking back, I felt relieved and amused because it taught me to notice street names and carry a power bank instead of relying completely on map apps.",
+      "filledSentences": [
+        {
+          "en": "I'd like to talk about a time my phone battery died and I got lost in a new neighbourhood, which happened about two years ago when I was in my second year at university.",
+          "vi": "Tôi muốn kể về một lần điện thoại hết pin và tôi bị lạc ở khu phố mới, chuyện này xảy ra khoảng hai năm trước khi tôi đang học năm hai đại học."
+        },
+        {
+          "en": "At the start, I was in an unfamiliar district across town with a classmate from my study group, and we were expecting a quick thirty-minute ride to visit a small printing shop for our group poster.",
+          "vi": "Lúc đầu, tôi đang ở một quận lạ ở đầu kia thành phố cùng một bạn trong nhóm học, và chúng tôi cứ nghĩ sẽ chỉ mất ba mươi phút chạy xe tới tiệm in nhỏ để in áp phích nhóm."
+        },
+        {
+          "en": "However, while we were turning through some narrow alleys, my phone screen suddenly went black because I had forgotten to charge it, and my friend had left his phone at home.",
+          "vi": "Tuy nhiên, khi đang rẽ qua mấy con hẻm nhỏ, màn hình điện thoại tôi bỗng tối đen vì quên sạc, mà bạn tôi lại để điện thoại ở nhà."
+        },
+        {
+          "en": "Right after that, we tried guessing the direction from memory, and then we ended up at a dead end beside a local market.",
+          "vi": "Ngay sau đó, chúng tôi thử đoán đường theo trí nhớ, rồi đi thẳng vào một ngõ cụt cạnh khu chợ địa phương."
+        },
+        {
+          "en": "Instead of panicking, we parked near a small tea stall and asked an elderly shopkeeper for directions to the main bridge.",
+          "vi": "Thay vì hoảng hốt, chúng tôi dừng xe gần một quán nước nhỏ và hỏi đường bác bán hàng lớn tuổi để ra cây cầu lớn."
+        },
+        {
+          "en": "Eventually, she pointed out two clear landmarks, so we spotted the main street sign and found our way back before dark.",
+          "vi": "Cuối cùng, bác chỉ cho hai mốc đường rất rõ, nhờ vậy chúng tôi thấy biển tên đường lớn và tìm được đường về trước khi trời tối."
+        },
+        {
+          "en": "Looking back, I felt relieved and amused because it taught me to notice street names and carry a power bank instead of relying completely on map apps.",
+          "vi": "Nhìn lại thì tôi thấy nhẹ nhõm và buồn cười vì chuyện đó dạy tôi biết để ý tên đường và mang sạc dự phòng thay vì phụ thuộc hoàn toàn vào ứng dụng bản đồ."
+        }
+      ],
+      "analysisVi": "Bài nói đi qua đầy đủ 4 ý trên cue card theo trật tự thời gian tự nhiên, dùng tốt cặp thì quá khứ tiếp diễn ('while we were turning') và quá khứ đơn để kể lại sự cố."
+    },
+    "commonMistakesVi": [
+      "Trượt sang thì hiện tại đơn giữa chừng khi đang kể chuyện quá khứ.",
+      "Dành quá nhiều thời gian mô tả mở đầu rồi hết giờ trước khi nói phần kết quả và cảm xúc."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho cue card kể về một lần thiết bị bị hỏng.",
+      "newPromptEn": "Describe a time when a piece of equipment broke down. You should say: what the equipment was, when it happened, what you did, and how you felt.",
+      "newPromptVi": "Hãy mô tả một lần một thiết bị bị hỏng. Bạn nên nói: đó là thiết bị gì, xảy ra khi nào, bạn đã làm gì và cảm thấy ra sao.",
+      "slotHintsVi": [
+        "Chọn thiết bị quen thuộc như máy in, laptop hoặc nồi cơm điện.",
+        "Đặt bối cảnh cần dùng gấp ngay trước buổi thuyết trình hoặc bữa tối gia đình.",
+        "Nêu cách xử lý tạm thời và bài học sao lưu dữ liệu hoặc kiểm tra trước."
+      ],
+      "sampleAdaptedEn": "I'd like to talk about a time my laptop charger stopped working right before a class presentation, which happened last semester. At the start, I was in a campus study room with two teammates, and we were expecting to do one final rehearsal. However, my laptop suddenly shut down with a dead battery. Right after that, we tried borrowing a spare cable from a friend nearby, and then we transferred our slides onto my teammate's laptop using a USB drive. Eventually, our presentation went ahead smoothly on time. Looking back, I felt grateful for staying calm because it taught me to always keep a backup copy online.",
+      "sampleAdaptedVi": "Tôi muốn kể về một lần cục sạc laptop của tôi hỏng ngay trước buổi thuyết trình trên lớp, chuyện xảy ra vào học kỳ trước. Lúc đầu, tôi đang ở phòng tự học trong trường cùng hai bạn nhóm, và chúng tôi dự định chạy thử bài lần cuối. Tuy nhiên, laptop của tôi bỗng tắt phụt vì cạn pin. Ngay sau đó, chúng tôi thử mượn dây sạc từ một người bạn gần đó, rồi chép bài chiếu sang máy của bạn cùng nhóm bằng USB. Cuối cùng, buổi thuyết trình vẫn diễn ra trôi chảy đúng giờ. Nhìn lại thì tôi thấy biết ơn vì đã giữ được bình tĩnh, bởi chuyện đó dạy tôi luôn phải lưu một bản dự phòng trên mạng."
+    },
+    "testedPromptIds": [
+      "sp2-039",
+      "sp2-041",
+      "sp2-042",
+      "sp2-044",
+      "sp2-045"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a quiet place where you like to study or read.",
+      "promptVi": "Hãy mô tả một nơi yên tĩnh nơi bạn thích học tập hoặc đọc sách.",
+      "whyUnsuitableVi": "Đề bài yêu cầu miêu tả không gian và đặc điểm của một địa điểm quen thuộc, không phải kể một chuỗi biến cố theo thời gian.",
+      "recommendedAlternativeGroupKey": "place_spatial_memory"
+    }
+  },
+  {
+    "id": "tpl-sp2-chronological_experience-l2",
+    "skill": "speaking_part_2",
+    "groupKey": "chronological_experience",
+    "groupTitleVi": "Trải nghiệm theo trình tự thời gian (Chronological Experience)",
+    "groupTitleEn": "Chronological Experience",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định cho hầu hết đề kể sự kiện trong Part 2 (lễ hội, buổi hòa nhạc, trận đấu, nhận tin vui hoặc kỷ niệm gia đình). Điểm mạnh là bạn xen thêm không khí xung quanh và một khoảnh khắc cao trào rõ nét, giúp bài nói 2 phút đủ ý mà không bị khô như bản tường trình.",
+    "sections": [
+      {
+        "key": "hook_and_context",
+        "labelVi": "Mở đầu và bối cảnh",
+        "purposeVi": "Nêu tên sự kiện, thời gian, địa điểm và lý do bạn có mặt ở đó.",
+        "templateEn": "One experience that still stands out in my mind is [event_name], which took place [time_and_place].",
+        "translationVi": "Một trải nghiệm đến giờ tôi vẫn nhớ rõ là [tên sự kiện], diễn ra vào [thời gian và địa điểm].",
+        "fixedPhrases": [
+          "One experience that still stands out in my mind is",
+          "which took place"
+        ]
+      },
+      {
+        "key": "atmosphere_buildup",
+        "labelVi": "Không khí và nhịp dẫn",
+        "purposeVi": "Tả nhanh khung cảnh, âm thanh hoặc tâm trạng trước thời điểm chính để kéo người nghe vào câu chuyện.",
+        "templateEn": "I went there with [companions], and the atmosphere felt [atmosphere_adj] because [scene_detail].",
+        "translationVi": "Tôi đến đó cùng [người đi cùng], và bầu không khí lúc đó thật [tính từ không khí] vì [chi tiết khung cảnh].",
+        "fixedPhrases": [
+          "and the atmosphere felt"
+        ]
+      },
+      {
+        "key": "turning_highlight",
+        "labelVi": "Điểm nhấn hoặc bước ngoặt",
+        "purposeVi": "Tập trung vào khoảnh khắc đáng nhớ nhất thay vì kể dàn trải mọi chi tiết nhỏ.",
+        "templateEn": "The real highlight for me was when [peak_moment]. Everyone around us [crowd_or_reaction], and I remember thinking [inner_thought].",
+        "translationVi": "Điểm nhấn thật sự với tôi là lúc [khoảnh khắc cao trào]. Mọi người xung quanh [phản ứng chung], và tôi nhớ mình đã nghĩ [suy nghĩ lúc đó].",
+        "fixedPhrases": [
+          "The real highlight for me was when",
+          "and I remember thinking"
+        ]
+      },
+      {
+        "key": "lasting_meaning",
+        "labelVi": "Dư âm và ý nghĩa",
+        "purposeVi": "Kết nối khoảnh khắc đó với cảm xúc còn đọng lại đến hiện tại.",
+        "templateEn": "Even now, whenever I [memory_trigger], it reminds me why [meaningful_takeaway].",
+        "translationVi": "Đến tận bây giờ, mỗi khi tôi [gợi nhớ], chuyện đó lại nhắc tôi lý do vì sao [ý nghĩa đọng lại].",
+        "fixedPhrases": [
+          "Even now, whenever I",
+          "it reminds me why"
+        ]
+      }
+    ],
+    "fullTemplateEn": "One experience that still stands out in my mind is [event_name], which took place [time_and_place]. I went there with [companions], and the atmosphere felt [atmosphere_adj] because [scene_detail]. The real highlight for me was when [peak_moment]. Everyone around us [crowd_or_reaction], and I remember thinking [inner_thought]. Even now, whenever I [memory_trigger], it reminds me why [meaningful_takeaway].",
+    "fullTranslationVi": "Một trải nghiệm đến giờ tôi vẫn nhớ rõ là [tên sự kiện], diễn ra vào [thời gian và địa điểm]. Tôi đến đó cùng [người đi cùng], và bầu không khí lúc đó thật [tính từ không khí] vì [chi tiết khung cảnh]. Điểm nhấn thật sự với tôi là lúc [khoảnh khắc cao trào]. Mọi người xung quanh [phản ứng chung], và tôi nhớ mình đã nghĩ [suy nghĩ lúc đó]. Đến tận bây giờ, mỗi khi tôi [gợi nhớ], chuyện đó lại nhắc tôi lý do vì sao [ý nghĩa đọng lại].",
+    "variableSlots": [
+      {
+        "slot": "[event_name]",
+        "meaningVi": "Sự kiện hoặc buổi tối đáng nhớ",
+        "sampleFillEn": "watching an outdoor acoustic indie concert by the river",
+        "sampleFillVi": "đi xem một buổi hòa nhạc acoustic ngoài trời bên bờ sông"
+      },
+      {
+        "slot": "[time_and_place]",
+        "meaningVi": "Thời điểm và nơi chốn cụ thể",
+        "sampleFillEn": "last October at a small riverside park in my city",
+        "sampleFillVi": "vào tháng Mười năm ngoái tại một công viên nhỏ ven sông ở thành phố tôi"
+      },
+      {
+        "slot": "[companions]",
+        "meaningVi": "Người đi cùng",
+        "sampleFillEn": "two close friends from university",
+        "sampleFillVi": "hai người bạn thân hồi đại học"
+      },
+      {
+        "slot": "[atmosphere_adj]",
+        "meaningVi": "Tính từ gợi không khí",
+        "sampleFillEn": "warm and genuinely relaxed",
+        "sampleFillVi": "ấm áp và thực sự thư giãn"
+      },
+      {
+        "slot": "[scene_detail]",
+        "meaningVi": "Chi tiết giác quan (đèn, gió, tiếng nhạc)",
+        "sampleFillEn": "people were sitting on picnic mats under string lights while a gentle breeze blew off the water",
+        "sampleFillVi": "mọi người ngồi trên thảm dã ngoại dưới ánh đèn dây trong khi gió mát thổi từ mặt sông lên"
+      },
+      {
+        "slot": "[peak_moment]",
+        "meaningVi": "Khoảnh khắc đắt giá nhất của buổi tối",
+        "sampleFillEn": "the band unplugged their microphones for the final song and sang without any speakers",
+        "sampleFillVi": "ban nhạc rút micro ở bài cuối và hát mộc không cần loa"
+      },
+      {
+        "slot": "[crowd_or_reaction]",
+        "meaningVi": "Phản ứng của đám đông hoặc người thân",
+        "sampleFillEn": "went completely quiet and hummed along softly",
+        "sampleFillVi": "im lặng hẳn và khẽ ngân nga theo"
+      },
+      {
+        "slot": "[inner_thought]",
+        "meaningVi": "Suy nghĩ thật lúc đó",
+        "sampleFillEn": "how rare it was to feel so present with hundreds of strangers",
+        "sampleFillVi": "hiếm khi nào lại thấy trọn vẹn trong khoảnh khắc như vậy giữa hàng trăm người lạ"
+      },
+      {
+        "slot": "[memory_trigger]",
+        "meaningVi": "Tác nhân gợi nhớ ở hiện tại",
+        "sampleFillEn": "hear that song on my headphones",
+        "sampleFillVi": "nghe lại bài hát đó qua tai nghe"
+      },
+      {
+        "slot": "[meaningful_takeaway]",
+        "meaningVi": "Ý nghĩa còn giữ lại",
+        "sampleFillEn": "live shared experiences beat scrolling on a screen every single time",
+        "sampleFillVi": "những trải nghiệm trực tiếp cùng mọi người luôn đáng giá hơn hẳn việc lướt màn hình"
+      }
+    ],
+    "whenToUseVi": "Dùng cho mọi đề kể sự kiện cộng đồng, lễ kỷ niệm gia đình, concert, trận đấu thể thao, buổi lễ tốt nghiệp hoặc một buổi tối đáng nhớ.",
+    "whenNotToUseVi": "Không dùng nếu cue card hỏi mô tả tính cách và ngoại hình một người xuyên suốt nhiều năm mà không xoay quanh một sự kiện chính.",
+    "appliedExample": {
+      "promptEn": "Describe an outdoor concert or live performance you enjoyed. You should say: when and where it was, who you went with, what happened during the show, and explain why it was memorable.",
+      "promptVi": "Hãy mô tả một buổi hòa nhạc ngoài trời hoặc buổi biểu diễn trực tiếp mà bạn thích. Bạn nên nói: khi nào và ở đâu, bạn đi với ai, điều gì đã diễn ra và giải thích vì sao nó đáng nhớ.",
+      "filledOutputEn": "One experience that still stands out in my mind is watching an outdoor acoustic indie concert by the river, which took place last October at a small riverside park in my city. I went there with two close friends from university, and the atmosphere felt warm and genuinely relaxed because people were sitting on picnic mats under string lights while a gentle breeze blew off the water. Unlike huge stadium shows, the stage was only a few metres away, so you could actually see the musicians joking between songs. The real highlight for me was when the band unplugged their microphones for the final song and sang without any speakers. Everyone around us went completely quiet and hummed along softly, and I remember thinking how rare it was to feel so present with hundreds of strangers. Even now, whenever I hear that song on my headphones, it reminds me why live shared experiences beat scrolling on a screen every single time.",
+      "filledSentences": [
+        {
+          "en": "One experience that still stands out in my mind is watching an outdoor acoustic indie concert by the river, which took place last October at a small riverside park in my city.",
+          "vi": "Một trải nghiệm đến giờ tôi vẫn nhớ rõ là đi xem một buổi hòa nhạc acoustic ngoài trời bên sông, diễn ra vào tháng Mười năm ngoái tại một công viên nhỏ ven sông ở thành phố tôi."
+        },
+        {
+          "en": "I went there with two close friends from university, and the atmosphere felt warm and genuinely relaxed because people were sitting on picnic mats under string lights while a gentle breeze blew off the water.",
+          "vi": "Tôi đi cùng hai người bạn thân hồi đại học, và bầu không khí lúc đó thật ấm áp, thư giãn vì mọi người ngồi trên thảm dã ngoại dưới ánh đèn dây trong khi gió mát thổi từ mặt sông lên."
+        },
+        {
+          "en": "Unlike huge stadium shows, the stage was only a few metres away, so you could actually see the musicians joking between songs.",
+          "vi": "Khác với những đêm diễn lớn ở sân vận động, sân khấu chỉ cách vài mét nên bạn có thể thấy rõ các nhạc công đùa với nhau giữa các bài hát."
+        },
+        {
+          "en": "The real highlight for me was when the band unplugged their microphones for the final song and sang without any speakers.",
+          "vi": "Điểm nhấn thật sự với tôi là lúc ban nhạc rút micro ở bài cuối và hát mộc không cần loa."
+        },
+        {
+          "en": "Everyone around us went completely quiet and hummed along softly, and I remember thinking how rare it was to feel so present with hundreds of strangers.",
+          "vi": "Mọi người xung quanh im lặng hẳn và khẽ ngân nga theo, và tôi nhớ mình đã nghĩ thật hiếm khi nào thấy trọn vẹn trong khoảnh khắc như vậy giữa hàng trăm người lạ."
+        },
+        {
+          "en": "Even now, whenever I hear that song on my headphones, it reminds me why live shared experiences beat scrolling on a screen every single time.",
+          "vi": "Đến tận bây giờ, mỗi khi nghe lại bài hát đó qua tai nghe, nó lại nhắc tôi vì sao những trải nghiệm trực tiếp cùng mọi người luôn đáng giá hơn hẳn việc lướt màn hình."
+        }
+      ],
+      "analysisVi": "Bài nói kết hợp chi tiết giác quan (đèn dây, gió sông, hát mộc không micro) với suy nghĩ nội tâm ('I remember thinking...'), giúp mạch kể tự nhiên và đủ độ dài 1.5 đến 2 phút."
+    },
+    "commonMistakesVi": [
+      "Kể chi tiết từ lúc chuẩn bị mua vé, đi xe, gửi xe hết 1 phút mà phần buổi diễn chính chỉ nói 2 câu.",
+      "Dùng toàn tính từ chung chung như 'very nice, very good, very exciting' thay vì mô tả một khoảnh khắc cụ thể."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho sự kiện đêm thả đèn lồng Trung thu ở Hội An.",
+      "newPromptEn": "Describe a traditional festival or evening celebration you attended. You should say: when and where it took place, who you were with, what people did, and how you felt.",
+      "newPromptVi": "Hãy mô tả một lễ hội truyền thống hoặc buổi tối ăn mừng mà bạn từng tham dự. Bạn nên nói: diễn ra khi nào và ở đâu, bạn đi cùng ai, mọi người làm gì và bạn cảm thấy thế nào.",
+      "slotHintsVi": [
+        "Đặt bối cảnh phố cổ Hội An buổi tối Trung thu cùng gia đình hoặc bạn bè.",
+        "Tả ánh đèn lồng giấy, tiếng trống múa lân và mùi đồ ăn vặt ven sông.",
+        "Chọn khoảnh khắc thả đèn hoa đăng trên sông Hoài làm điểm nhấn."
+      ],
+      "sampleAdaptedEn": "One experience that still stands out in my mind is spending a Mid-Autumn lantern evening in Hoi An, which took place two years ago during a family trip. I went out along the old streets with my parents and younger brother, and the atmosphere felt magical and lively because hundreds of colourful silk lanterns lit up the wooden shopfronts while distant drumbeats echoed from a lion dance. The real highlight for me was when we stepped down to the riverfront to release small paper lanterns onto the water. Everyone around us slowed down and watched the tiny lights drift past, and I remember thinking how peaceful a busy festival could still feel. Even now, whenever I see autumn lanterns in my city, it reminds me why family traditions stay warm across generations.",
+      "sampleAdaptedVi": "Một trải nghiệm đến giờ tôi vẫn nhớ rõ là buổi tối ngắm đèn lồng Trung thu ở Hội An, diễn ra hai năm trước trong chuyến đi cùng gia đình. Tôi dạo quanh các con phố cổ cùng bố mẹ và em trai, và bầu không khí lúc đó vừa rực rỡ vừa sống động vì hàng trăm chiếc đèn lồng lụa đủ màu thắp sáng các dãy nhà gỗ trong khi tiếng trống múa lân vang lên từ xa. Điểm nhấn thật sự với tôi là lúc cả nhà bước xuống bờ sông để thả những chiếc đèn hoa đăng nhỏ xuống mặt nước. Mọi người xung quanh đều chậm lại ngắm những đốm sáng nhỏ trôi đi, và tôi nhớ mình đã nghĩ một lễ hội đông đúc vẫn có thể mang lại cảm giác bình yên đến thế. Đến tận bây giờ, mỗi khi thấy đèn lồng mùa thu ở thành phố mình, kỷ niệm đó lại nhắc tôi vì sao các truyền thống gia đình luôn giữ được sự ấm áp qua nhiều thế hệ."
+    },
+    "testedPromptIds": [
+      "sp2-031",
+      "sp2-032",
+      "sp2-033",
+      "sp2-034",
+      "sp2-040"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a mechanical watch or useful object passed down in your family.",
+      "promptVi": "Hãy mô tả một chiếc đồng hồ cơ hoặc món đồ hữu ích được truyền lại trong gia đình bạn.",
+      "whyUnsuitableVi": "Đề bài yêu cầu mô tả đặc điểm, cấu tạo và giá trị sử dụng của một đồ vật, không phải trình tự một sự kiện diễn ra tại một thời điểm.",
+      "recommendedAlternativeGroupKey": "object_tech_utility"
+    }
+  },
+  {
+    "id": "tpl-sp2-chronological_experience-l3",
+    "skill": "speaking_part_2",
+    "groupKey": "chronological_experience",
+    "groupTitleVi": "Trải nghiệm theo trình tự thời gian (Chronological Experience)",
+    "groupTitleEn": "Chronological Experience",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 nâng chất lượng kể chuyện lên tầng có chiều sâu: bạn đặt ra một kỳ vọng hoặc nỗi băn khoăn ban đầu, cho thấy sự chuyển biến qua những chi tiết đối lập thực tế (lúc căng thẳng hay do dự vs khoảnh khắc vỡ òa), rồi rút ra sự thay đổi trong cách nhìn nhận của bản thân.",
+    "sections": [
+      {
+        "key": "tension_opener",
+        "labelVi": "Mở đầu bằng tâm thế ban đầu",
+        "purposeVi": "Giới thiệu sự kiện gắn liền với một mong đợi, lo lắng hoặc hoàn cảnh đặc biệt.",
+        "templateEn": "If I had to pick a moment that really shifted my perspective, it would be [event_name], back [time_context].",
+        "translationVi": "Nếu phải chọn một khoảnh khắc thật sự làm thay đổi góc nhìn của tôi, đó là [tên sự kiện], vào khoảng [bối cảnh thời gian].",
+        "fixedPhrases": [
+          "If I had to pick a moment that really shifted my perspective, it would be"
+        ]
+      },
+      {
+        "key": "expectation_vs_reality",
+        "labelVi": "Kỳ vọng và diễn biến bất ngờ",
+        "purposeVi": "Tạo nhịp kể cuốn hút bằng việc đối chiếu điều bạn tưởng sẽ xảy ra với thực tế.",
+        "templateEn": "Leading up to it, I honestly thought [initial_doubt_or_assumption]. Yet once [catalytic_detail], things took an unexpected turn as [developing_action].",
+        "translationVi": "Trước lúc đó, tôi thật lòng cứ nghĩ [nghi ngại hoặc giả định ban đầu]. Thế nhưng ngay khi [chi tiết bước ngoặt], mọi thứ rẽ sang hướng bất ngờ khi [diễn biến tiếp theo].",
+        "fixedPhrases": [
+          "Leading up to it, I honestly thought",
+          "things took an unexpected turn as"
+        ]
+      },
+      {
+        "key": "decisive_scene",
+        "labelVi": "Khoảnh khắc quyết định",
+        "purposeVi": "Khắc họa rõ một cảnh cụ thể thể hiện sự cố gắng, cảm xúc hoặc bước ngoặt của câu chuyện.",
+        "templateEn": "What sealed the memory for me was [decisive_moment] - [sensory_or_dialogue_detail].",
+        "translationVi": "Điều khắc sâu ký ức đó trong tôi là [khoảnh khắc quyết định] - [chi tiết cảm giác hoặc lời nói].",
+        "fixedPhrases": [
+          "What sealed the memory for me was"
+        ]
+      },
+      {
+        "key": "perspective_shift",
+        "labelVi": "Sự thay đổi góc nhìn",
+        "purposeVi": "Khép lại tự nhiên bằng tác động lâu dài lên thói quen hoặc sự tự tin của bạn.",
+        "templateEn": "Walking away from that, I realised [deeper_insight], and I've approached [related_area] differently ever since.",
+        "translationVi": "Bước ra khỏi trải nghiệm đó, tôi nhận ra [nhận thức sâu hơn], và kể từ đó tôi tiếp cận [lĩnh vực liên quan] theo cách khác hẳn.",
+        "fixedPhrases": [
+          "Walking away from that, I realised",
+          "ever since"
+        ]
+      }
+    ],
+    "fullTemplateEn": "If I had to pick a moment that really shifted my perspective, it would be [event_name], back [time_context]. Leading up to it, I honestly thought [initial_doubt_or_assumption]. Yet once [catalytic_detail], things took an unexpected turn as [developing_action]. What sealed the memory for me was [decisive_moment] - [sensory_or_dialogue_detail]. Walking away from that, I realised [deeper_insight], and I've approached [related_area] differently ever since.",
+    "fullTranslationVi": "Nếu phải chọn một khoảnh khắc thật sự làm thay đổi góc nhìn của tôi, đó là [tên sự kiện], vào khoảng [bối cảnh thời gian]. Trước lúc đó, tôi thật lòng cứ nghĩ [nghi ngại hoặc giả định ban đầu]. Thế nhưng ngay khi [chi tiết bước ngoặt], mọi thứ rẽ sang hướng bất ngờ khi [diễn biến tiếp theo]. Điều khắc sâu ký ức đó trong tôi là [khoảnh khắc quyết định] - [chi tiết cảm giác hoặc lời nói]. Bước ra khỏi trải nghiệm đó, tôi nhận ra [nhận thức sâu hơn], và kể từ đó tôi tiếp cận [lĩnh vực liên quan] theo cách khác hẳn.",
+    "variableSlots": [
+      {
+        "slot": "[event_name]",
+        "meaningVi": "Sự kiện hoặc tin tức bước ngoặt",
+        "sampleFillEn": "opening an email offering me a partial exchange scholarship",
+        "sampleFillVi": "lúc mở email thông báo nhận học bổng trao đổi bán phần"
+      },
+      {
+        "slot": "[time_context]",
+        "meaningVi": "Thời điểm xảy ra",
+        "sampleFillEn": "in the middle of my junior year at university",
+        "sampleFillVi": "vào giữa năm ba đại học"
+      },
+      {
+        "slot": "[initial_doubt_or_assumption]",
+        "meaningVi": "Nghi ngại hoặc suy nghĩ trước đó",
+        "sampleFillEn": "my application didn't stand much of a chance against students with higher grades",
+        "sampleFillVi": "hồ sơ của mình khó có cơ hội so với các bạn điểm cao hơn"
+      },
+      {
+        "slot": "[catalytic_detail]",
+        "meaningVi": "Chi tiết mở nút câu chuyện",
+        "sampleFillEn": "a notification popped up on my phone late on a Tuesday evening",
+        "sampleFillVi": "một thông báo hiện lên trên điện thoại vào tối thứ Ba muộn"
+      },
+      {
+        "slot": "[developing_action]",
+        "meaningVi": "Diễn biến cảm xúc và hành động ngay lúc đó",
+        "sampleFillEn": "I read the subject line three times before my hands even stopped shaking",
+        "sampleFillVi": "tôi đọc dòng tiêu đề tới ba lần trước khi tay hết run"
+      },
+      {
+        "slot": "[decisive_moment]",
+        "meaningVi": "Khoảnh khắc đáng nhớ nhất",
+        "sampleFillEn": "calling my mum right away to read the letter out loud",
+        "sampleFillVi": "gọi ngay cho mẹ để đọc to nội dung lá thư"
+      },
+      {
+        "slot": "[sensory_or_dialogue_detail]",
+        "meaningVi": "Chi tiết nhỏ sinh động (giọng nói, ánh mắt)",
+        "sampleFillEn": "she went silent for two seconds and then cheered so loudly my roommate burst out laughing",
+        "sampleFillVi": "mẹ im lặng mất hai giây rồi reo lên to đến mức bạn cùng phòng tôi bật cười"
+      },
+      {
+        "slot": "[deeper_insight]",
+        "meaningVi": "Điều bạn hiểu ra về bản thân hoặc cuộc sống",
+        "sampleFillEn": "self-doubt stops us from trying far more often than actual lack of ability",
+        "sampleFillVi": "sự tự nghi ngờ cản bước mình nhiều hơn hẳn việc thiếu năng lực thật sự"
+      },
+      {
+        "slot": "[related_area]",
+        "meaningVi": "Mảng cuộc sống thay đổi từ đó",
+        "sampleFillEn": "new opportunities and tough applications",
+        "sampleFillVi": "những cơ hội mới và các hồ sơ khó"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các đề kể tin vui bất ngờ, một bước ngoặt cá nhân, thử thách vượt qua nỗi sợ hoặc trải nghiệm tình nguyện làm thay đổi suy nghĩ.",
+    "whenNotToUseVi": "Không dùng cho những đề chỉ hỏi trải nghiệm nhẹ nhàng hằng ngày nếu không có sự thay đổi góc nhìn thật sự (tránh phóng đại một bữa ăn bình thường thành bước ngoặt cuộc đời).",
+    "appliedExample": {
+      "promptEn": "Describe a time when you received unexpected good news. You should say: what the news was, how you found out, who you told first, and explain why it was important to you.",
+      "promptVi": "Hãy mô tả một lần bạn nhận được tin vui bất ngờ. Bạn nên nói: đó là tin gì, bạn biết bằng cách nào, bạn báo cho ai đầu tiên và giải thích vì sao tin đó quan trọng.",
+      "filledOutputEn": "If I had to pick a moment that really shifted my perspective, it would be opening an email offering me a partial exchange scholarship, back in the middle of my junior year at university. Leading up to it, I honestly thought my application didn't stand much of a chance against students with higher grades, so I had almost put it out of my mind. Yet once a notification popped up on my phone late on a Tuesday evening, things took an unexpected turn as I read the subject line three times before my hands even stopped shaking. Because it covered tuition for a semester abroad, it suddenly made a dream I thought was too expensive feel realistic. What sealed the memory for me was calling my mum right away to read the letter out loud - she went silent for two seconds and then cheered so loudly my roommate burst out laughing. Walking away from that, I realised self-doubt stops us from trying far more often than actual lack of ability, and I've approached new opportunities and tough applications differently ever since.",
+      "filledSentences": [
+        {
+          "en": "If I had to pick a moment that really shifted my perspective, it would be opening an email offering me a partial exchange scholarship, back in the middle of my junior year at university.",
+          "vi": "Nếu phải chọn một khoảnh khắc thật sự làm thay đổi góc nhìn của tôi, đó là lúc mở email thông báo nhận học bổng trao đổi bán phần, vào khoảng giữa năm ba đại học."
+        },
+        {
+          "en": "Leading up to it, I honestly thought my application didn't stand much of a chance against students with higher grades, so I had almost put it out of my mind.",
+          "vi": "Trước lúc đó, tôi thật lòng cứ nghĩ hồ sơ của mình khó có cơ hội so với các bạn điểm cao hơn, nên gần như đã gạt nó ra khỏi đầu."
+        },
+        {
+          "en": "Yet once a notification popped up on my phone late on a Tuesday evening, things took an unexpected turn as I read the subject line three times before my hands even stopped shaking.",
+          "vi": "Thế nhưng ngay khi một thông báo hiện lên trên điện thoại vào tối thứ Ba muộn, mọi thứ rẽ sang hướng bất ngờ khi tôi đọc dòng tiêu đề ba lần trước khi tay hết run."
+        },
+        {
+          "en": "Because it covered tuition for a semester abroad, it suddenly made a dream I thought was too expensive feel realistic.",
+          "vi": "Vì học bổng hỗ trợ học phí cho một học kỳ ở nước ngoài, nó bỗng khiến ước mơ mà tôi từng nghĩ quá đắt đỏ trở nên khả thi."
+        },
+        {
+          "en": "What sealed the memory for me was calling my mum right away to read the letter out loud - she went silent for two seconds and then cheered so loudly my roommate burst out laughing.",
+          "vi": "Điều khắc sâu ký ức đó trong tôi là lúc gọi ngay cho mẹ để đọc to lá thư, mẹ im lặng hai giây rồi reo lên to đến mức bạn cùng phòng tôi bật cười."
+        },
+        {
+          "en": "Walking away from that, I realised self-doubt stops us from trying far more often than actual lack of ability, and I've approached new opportunities and tough applications differently ever since.",
+          "vi": "Bước ra khỏi trải nghiệm đó, tôi nhận ra sự tự nghi ngờ cản bước mình nhiều hơn hẳn việc thiếu năng lực thật sự, và kể từ đó tôi tiếp cận các cơ hội mới hay những hồ sơ khó theo cách khác hẳn."
+        }
+      ],
+      "analysisVi": "Cấu trúc kể chuyện có độ căng tự nhiên (nghi ngại ban đầu -> thông báo bất ngờ -> phản ứng gia đình sinh động -> bài học thực tế), dùng ngôn từ tự nhiên như 'didn't stand much of a chance' và 'put it out of my mind'."
+    },
+    "commonMistakesVi": [
+      "Lạm dụng những bài học triết lý sáo rỗng ở câu kết mà không gắn với chi tiết câu chuyện.",
+      "Kể lan man quá trình chuẩn bị hồ sơ từ mấy tháng trước làm loãng khoảnh khắc nhận tin."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 cho trải nghiệm tham gia buổi dọn rác kênh rạch sáng thứ Bảy.",
+      "newPromptEn": "Describe a community activity or volunteer project you took part in. You should say: what it was, why you joined, what happened, and what you learned from it.",
+      "newPromptVi": "Hãy mô tả một hoạt động cộng đồng hoặc dự án tình nguyện bạn từng tham gia. Bạn nên nói: đó là hoạt động gì, vì sao bạn tham gia, chuyện gì đã diễn ra và bạn học được gì.",
+      "slotHintsVi": [
+        "Nêu sự hoài nghi ban đầu (nghĩ rằng vài chục người khó làm sạch được con kênh dài).",
+        "Kể khoảnh khắc cả nhóm chuyền tay từng túi rác và nhiều cư dân mang nước mát ra mời.",
+        "Chốt lại góc nhìn mới về sức lan tỏa của hành động tập thể nhỏ."
+      ],
+      "sampleAdaptedEn": "If I had to pick a moment that really shifted my perspective, it would be joining a Saturday morning canal clean-up, back in my first summer after starting work. Leading up to it, I honestly thought twenty volunteers couldn't make much difference to a stretch of water full of plastic bottles. Yet once we put on gloves and split into small teams along the bank, things took an unexpected turn as local residents walked out to hand us iced tea and even grabbed spare bags to pitch in. What sealed the memory for me was seeing the cleared bank reflect the morning sun three hours later - an old man leaning over the railing gave us a quiet thumbs-up. Walking away from that, I realised visible action inspires people far faster than online complaints, and I've approached local neighbourhood projects differently ever since.",
+      "sampleAdaptedVi": "Nếu phải chọn một khoảnh khắc thật sự làm thay đổi góc nhìn của tôi, đó là buổi tham gia dọn rác kênh rạch sáng thứ Bảy, vào mùa hè đầu tiên sau khi tôi đi làm. Trước lúc đó, tôi thật lòng cứ nghĩ hai mươi tình nguyện viên chẳng thể tạo khác biệt lớn cho đoạn kênh đầy chai nhựa. Thế nhưng ngay khi chúng tôi đeo găng tay và chia thành từng nhóm nhỏ dọc bờ, mọi thứ rẽ sang hướng bất ngờ khi nhiều người dân mang trà đá ra mời rồi cầm luôn bao rác dự phòng để phụ một tay. Điều khắc sâu ký ức đó trong tôi là nhìn thấy bờ kênh sạch sẽ phản chiếu nắng sáng ba tiếng sau đó, một bác lớn tuổi tựa lan can giơ ngón tay cái ra hiệu cảm ơn. Bước ra khỏi trải nghiệm đó, tôi nhận ra hành động thực tế truyền cảm hứng nhanh hơn nhiều so với việc than phiền trên mạng, và kể từ đó tôi tiếp cận các hoạt động khu phố theo cách khác hẳn."
+    },
+    "testedPromptIds": [
+      "sp2-035",
+      "sp2-036",
+      "sp2-037",
+      "sp2-041",
+      "sp2-043"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a friendly neighbour who lives near you.",
+      "promptVi": "Hãy mô tả một người hàng xóm thân thiện sống gần nhà bạn.",
+      "whyUnsuitableVi": "Đề bài trọng tâm là chân dung và tính cách một người quen thuộc chứ không phải một sự kiện hay bước ngoặt đơn lẻ.",
+      "recommendedAlternativeGroupKey": "person_portrait_episode"
+    }
+  },
+  {
+    "id": "tpl-sp2-person_portrait_episode-l1",
+    "skill": "speaking_part_2",
+    "groupKey": "person_portrait_episode",
+    "groupTitleVi": "Chân dung nhân vật và kỷ niệm (Person Portrait & Episode)",
+    "groupTitleEn": "Person Portrait and Episode",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn tránh lỗi chỉ liệt kê tính từ khen ngợi suông khi tả người ('she is kind, helpful, friendly'): bạn chia rõ 4 phần ngắn gọn gồm giới thiệu người đó là ai, mô tả ngoại hình hoặc phong thái, kể một việc cụ thể họ từng làm, và nêu lý do bạn quý mến họ.",
+    "sections": [
+      {
+        "key": "who_and_relation",
+        "labelVi": "Giới thiệu nhân vật",
+        "purposeVi": "Nêu tên hoặc vai trò của người đó và bạn quen họ ra sao.",
+        "templateEn": "I'd like to talk about [person_role], someone I've known since [how_met].",
+        "translationVi": "Tôi muốn kể về [vai trò hoặc tên nhân vật], người mà tôi biết từ lúc [quen biết thế nào].",
+        "fixedPhrases": [
+          "I'd like to talk about",
+          "someone I've known since"
+        ]
+      },
+      {
+        "key": "appearance_and_trait",
+        "labelVi": "Nét đặc trưng và tính cách",
+        "purposeVi": "Tả 1-2 chi tiết dễ hình dung về phong thái và một nét tính cách nổi bật.",
+        "templateEn": "He or she is [age_or_look], and the first thing people notice about them is how [key_trait] they are.",
+        "translationVi": "Người đó trông [tuổi tác hoặc phong thái], và điều đầu tiên mọi người nhận ra ở họ là sự [nét tính cách chính].",
+        "fixedPhrases": [
+          "the first thing people notice about them is how"
+        ]
+      },
+      {
+        "key": "one_clear_episode",
+        "labelVi": "Một việc cụ thể họ làm",
+        "purposeVi": "Chứng minh tính cách vừa nêu bằng một kỷ niệm thật ngắn gọn.",
+        "templateEn": "I still remember one time when [specific_situation], and they immediately [helpful_action].",
+        "translationVi": "Tôi vẫn nhớ một lần khi [tình huống cụ thể], và họ lập tức [hành động cụ thể].",
+        "fixedPhrases": [
+          "I still remember one time when"
+        ]
+      },
+      {
+        "key": "personal_feeling",
+        "labelVi": "Lý do trân trọng",
+        "purposeVi": "Khép lại bằng ảnh hưởng tích cực của họ đối với bạn.",
+        "templateEn": "I really admire them because they always make people feel [positive_impact].",
+        "translationVi": "Tôi thực sự quý mến họ vì họ luôn khiến mọi người cảm thấy [tác động tích cực].",
+        "fixedPhrases": [
+          "I really admire them because"
+        ]
+      }
+    ],
+    "fullTemplateEn": "I'd like to talk about [person_role], someone I've known since [how_met]. They are [age_or_look], and the first thing people notice about them is how [key_trait] they are. I still remember one time when [specific_situation], and they immediately [helpful_action]. I really admire them because they always make people feel [positive_impact].",
+    "fullTranslationVi": "Tôi muốn kể về [vai trò hoặc tên nhân vật], người mà tôi biết từ lúc [quen biết thế nào]. Người đó trông [tuổi tác hoặc phong thái], và điều đầu tiên mọi người nhận ra ở họ là sự [nét tính cách chính]. Tôi vẫn nhớ một lần khi [tình huống cụ thể], và họ lập tức [hành động cụ thể]. Tôi thực sự quý mến họ vì họ luôn khiến mọi người cảm thấy [tác động tích cực].",
+    "variableSlots": [
+      {
+        "slot": "[person_role]",
+        "meaningVi": "Người được tả (hàng xóm, thầy cô, anh chị)",
+        "sampleFillEn": "Mr. Minh, my next-door neighbour",
+        "sampleFillVi": "chú Minh, người hàng xóm cạnh nhà tôi"
+      },
+      {
+        "slot": "[how_met]",
+        "meaningVi": "Mốc thời gian hoặc hoàn cảnh quen biết",
+        "sampleFillEn": "my family moved into our apartment five years ago",
+        "sampleFillVi": "gia đình tôi chuyển vào căn hộ này năm năm trước"
+      },
+      {
+        "slot": "[age_or_look]",
+        "meaningVi": "Mô tả ngắn ngoại hình hoặc trang phục",
+        "sampleFillEn": "in his late fifties with grey hair and a warm smile",
+        "sampleFillVi": "ngoài năm mươi tuổi, tóc muối tiêu và có nụ cười hiền"
+      },
+      {
+        "slot": "[key_trait]",
+        "meaningVi": "Tính từ chỉ tính cách chính",
+        "sampleFillEn": "calm and practical",
+        "sampleFillVi": "bình tĩnh và thực tế"
+      },
+      {
+        "slot": "[specific_situation]",
+        "meaningVi": "Tình huống phát sinh",
+        "sampleFillEn": "a heavy storm knocked out our building's power and flooded our balcony",
+        "sampleFillVi": "một cơn bão lớn làm mất điện tòa nhà và nước tràn vào ban công nhà tôi"
+      },
+      {
+        "slot": "[helpful_action]",
+        "meaningVi": "Hành động giúp đỡ cụ thể",
+        "sampleFillEn": "brought over a rechargeable torch and helped clear the blocked drain",
+        "sampleFillVi": "mang sang một chiếc đèn pin sạc và phụ thông giúp ống thoát nước bị nghẹt"
+      },
+      {
+        "slot": "[positive_impact]",
+        "meaningVi": "Cảm giác người xung quanh nhận được",
+        "sampleFillEn": "safe and supported whenever trouble happens",
+        "sampleFillVi": "an tâm và được nâng đỡ mỗi khi có chuyện xảy ra"
+      }
+    ],
+    "whenToUseVi": "Dùng cho mọi cue card miêu tả một người bạn ngưỡng mộ, hàng xóm, người thân hoặc người từng giúp đỡ bạn.",
+    "whenNotToUseVi": "Không dùng nếu cue card hỏi về một địa điểm du lịch hay một món đồ công nghệ.",
+    "appliedExample": {
+      "promptEn": "Describe a neighbour who helped you. You should say: who this person is, how long you have known them, what they did to help you, and explain how you felt about them.",
+      "promptVi": "Hãy mô tả một người hàng xóm đã giúp đỡ bạn. Bạn nên nói: người đó là ai, bạn biết họ bao lâu rồi, họ đã làm gì để giúp bạn và bạn cảm thấy thế nào.",
+      "filledOutputEn": "I'd like to talk about Mr. Minh, my next-door neighbour, someone I've known since my family moved into our apartment five years ago. He is in his late fifties with short grey hair and a warm smile, and the first thing people notice about him is how calm and practical he is. He used to work as an electrician, so he always knows how to fix small things around the floor without making a fuss. I still remember one time when a heavy summer storm knocked out our building's power and flooded our balcony while my parents were away. I had no idea what to do, so I knocked on his door, and he immediately brought over a rechargeable torch, checked our fuse box, and helped me clear the blocked drain in the rain. Afterward, he even stayed for ten minutes to make sure everything stayed dry. I really admire him because he never asks for anything in return and always makes neighbours feel safe and supported whenever trouble happens.",
+      "filledSentences": [
+        {
+          "en": "I'd like to talk about Mr. Minh, my next-door neighbour, someone I've known since my family moved into our apartment five years ago.",
+          "vi": "Tôi muốn kể về chú Minh, người hàng xóm cạnh nhà tôi, người mà tôi đã biết từ lúc gia đình chuyển vào căn hộ cách đây năm năm."
+        },
+        {
+          "en": "He is in his late fifties with short grey hair and a warm smile, and the first thing people notice about him is how calm and practical he is.",
+          "vi": "Chú ngoài năm mươi tuổi, tóc ngắn muối tiêu với nụ cười hiền, và điều đầu tiên mọi người nhận ra ở chú là sự bình tĩnh và thực tế."
+        },
+        {
+          "en": "He used to work as an electrician, so he always knows how to fix small things around the floor without making a fuss.",
+          "vi": "Chú từng làm thợ điện nên luôn biết cách sửa những trục trặc nhỏ quanh tầng mà không hề phàn nàn."
+        },
+        {
+          "en": "I still remember one time when a heavy summer storm knocked out our building's power and flooded our balcony while my parents were away.",
+          "vi": "Tôi vẫn nhớ một lần cơn bão mùa hè lớn làm mất điện tòa nhà và nước tràn ngập ban công đúng lúc bố mẹ tôi đi vắng."
+        },
+        {
+          "en": "I had no idea what to do, so I knocked on his door, and he immediately brought over a rechargeable torch, checked our fuse box, and helped me clear the blocked drain in the rain.",
+          "vi": "Lúc đó tôi không biết xoay xở thế nào nên sang gõ cửa nhà chú, và chú lập tức mang sang đèn pin sạc, kiểm tra cầu dao rồi phụ tôi thông ống thoát nước dưới mưa."
+        },
+        {
+          "en": "Afterward, he even stayed for ten minutes to make sure everything stayed dry.",
+          "vi": "Sau đó chú còn nán lại mười phút để chắc chắn mọi thứ đã khô ráo an toàn."
+        },
+        {
+          "en": "I really admire him because he never asks for anything in return and always makes neighbours feel safe and supported whenever trouble happens.",
+          "vi": "Tôi thực sự quý mến chú vì chú chẳng bao giờ đòi hỏi đền đáp và luôn khiến hàng xóm cảm thấy an tâm mỗi khi gặp sự cố."
+        }
+      ],
+      "analysisVi": "Bài nói tránh liệt kê tính cách sáo rỗng bằng cách gắn nghề nghiệp cũ (thợ điện) với một câu chuyện cụ thể (mất điện và ngập ban công) rất thuyết phục."
+    },
+    "commonMistakesVi": [
+      "Tả ngoại hình quá chi tiết (mắt, mũi, quần áo) nhưng không kể hành động nào cho thấy tính cách.",
+      "Nhầm đại từ nhân xưng he/she giữa các câu khi đang nói nhanh."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho đề tả một người bạn sáng tạo hay tự làm đồ thủ công.",
+      "newPromptEn": "Describe a creative friend who likes making things by hand. You should say: who they are, what they make, how you know them, and why you admire their skill.",
+      "newPromptVi": "Hãy mô tả một người bạn sáng tạo thích tự làm đồ thủ công. Bạn nên nói: bạn ấy là ai, làm món gì, bạn quen bạn ấy ra sao và vì sao bạn ngưỡng mộ kỹ năng đó.",
+      "slotHintsVi": [
+        "Giới thiệu một người bạn học từ thời cấp ba hoặc câu lạc bộ.",
+        "Tả tính kiên nhẫn, hay mang theo sổ tay phác thảo hoặc tự đóng đồ gỗ/đan móc.",
+        "Kể lần bạn ấy tự tay làm một món quà sinh nhật riêng cho nhóm bạn."
+      ],
+      "sampleAdaptedEn": "I'd like to talk about Lan, a creative friend of mine, someone I've known since our first year in high school. She is quiet and observant, and the first thing people notice about her is how patient she is with tiny details. In her free time, she designs and binds small handmade notebooks using recycled fabric. I still remember one time when our close friend was moving abroad, and Lan spent three evenings stitching a custom travel journal with hand-drawn maps inside. I really admire her because she always makes people feel valued through thoughtful, personal gifts.",
+      "sampleAdaptedVi": "Tôi muốn kể về Lan, một người bạn rất sáng tạo của tôi, người mà tôi quen từ năm đầu cấp ba. Bạn ấy ít nói nhưng hay quan sát, và điều đầu tiên mọi người nhận ra ở Lan là sự kiên nhẫn với từng chi tiết nhỏ. Lúc rảnh, bạn ấy thiết kế và đóng những cuốn sổ tay thủ công từ vải tái chế. Tôi vẫn nhớ một lần bạn thân trong nhóm chuẩn bị đi du học, Lan đã dành ba buổi tối khâu một cuốn sổ du lịch riêng có vẽ bản đồ bằng tay bên trong. Tôi thực sự ngưỡng mộ Lan vì bạn ấy luôn khiến mọi người cảm thấy được trân trọng qua những món quà tinh tế."
+    },
+    "testedPromptIds": [
+      "sp2-001",
+      "sp2-003",
+      "sp2-004",
+      "sp2-008",
+      "sp2-010"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a noisy riverside market you visited in the morning.",
+      "promptVi": "Hãy mô tả một khu chợ ven sông nhộn nhịp mà bạn từng ghé thăm vào buổi sáng.",
+      "whyUnsuitableVi": "Đề bài hỏi về không gian và trải nghiệm tại một địa điểm chứ không tập trung vào chân dung một con người cụ thể.",
+      "recommendedAlternativeGroupKey": "place_spatial_memory"
+    }
+  },
+  {
+    "id": "tpl-sp2-person_portrait_episode-l2",
+    "skill": "speaking_part_2",
+    "groupKey": "person_portrait_episode",
+    "groupTitleVi": "Chân dung nhân vật và kỷ niệm (Person Portrait & Episode)",
+    "groupTitleEn": "Person Portrait and Episode",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định giúp bạn xây dựng chân dung nhân vật có chiều sâu bằng cặp cấu trúc 'Tính cách nổi bật + Tình huống thử thách cụ thể': thay vì kể chung chung họ giỏi thế nào, bạn đặt họ vào một tình huống khó xử hoặc áp lực để tính cách đó tự tỏa sáng.",
+    "sections": [
+      {
+        "key": "identity_hook",
+        "labelVi": "Giới thiệu gắn ấn tượng đầu",
+        "purposeVi": "Mở bài tự nhiên, nêu vai trò của nhân vật và ấn tượng ban đầu của bạn về họ.",
+        "templateEn": "A person who left a lasting impression on me is [person_identity], whom I met [meeting_context].",
+        "translationVi": "Một người để lại ấn tượng sâu đậm với tôi là [danh tính nhân vật], người tôi gặp [bối cảnh gặp gỡ].",
+        "fixedPhrases": [
+          "A person who left a lasting impression on me is",
+          "whom I met"
+        ]
+      },
+      {
+        "key": "habit_and_manner",
+        "labelVi": "Thói quen và phong thái riêng",
+        "purposeVi": "Dùng một chi tiết hành vi lặp lại để nhân vật trở nên sống động thay vì chỉ liệt kê tính từ.",
+        "templateEn": "What sets them apart is their habit of [signature_habit], which shows just how [core_quality] they are.",
+        "translationVi": "Điều khiến họ khác biệt là thói quen [thói quen đặc trưng], cho thấy họ [phẩm chất cốt lõi] đến mức nào.",
+        "fixedPhrases": [
+          "What sets them apart is their habit of",
+          "which shows just how"
+        ]
+      },
+      {
+        "key": "proving_episode",
+        "labelVi": "Tình huống chứng minh phẩm chất",
+        "purposeVi": "Kể lại một lần cụ thể họ xử lý tình huống khó hoặc truyền cảm hứng cho bạn.",
+        "templateEn": "A clear example of this happened when [challenging_moment]. While everyone else [normal_reaction], they [distinctive_response], which completely [positive_result].",
+        "translationVi": "Một ví dụ rõ nhất là khi [tình huống thử thách]. Trong khi mọi người [phản ứng thông thường], họ lại [cách xử lý riêng], và điều đó hoàn toàn [kết quả tích cực].",
+        "fixedPhrases": [
+          "A clear example of this happened when",
+          "While everyone else"
+        ]
+      },
+      {
+        "key": "influence_on_me",
+        "labelVi": "Ảnh hưởng lên bản thân",
+        "purposeVi": "Chốt lại điều bạn học được hoặc thói quen bạn giữ theo từ người đó.",
+        "templateEn": "Thanks to them, I've started [personal_takeaway], and that's why I still look up to them today.",
+        "translationVi": "Nhờ họ mà tôi bắt đầu [thay đổi của bản thân], và đó là lý do đến giờ tôi vẫn rất kính trọng họ.",
+        "fixedPhrases": [
+          "Thanks to them, I've started",
+          "look up to them"
+        ]
+      }
+    ],
+    "fullTemplateEn": "A person who left a lasting impression on me is [person_identity], whom I met [meeting_context]. What sets them apart is their habit of [signature_habit], which shows just how [core_quality] they are. A clear example of this happened when [challenging_moment]. While everyone else [normal_reaction], they [distinctive_response], which completely [positive_result]. Thanks to them, I've started [personal_takeaway], and that's why I still look up to them today.",
+    "fullTranslationVi": "Một người để lại ấn tượng sâu đậm với tôi là [danh tính nhân vật], người tôi gặp [bối cảnh gặp gỡ]. Điều khiến họ khác biệt là thói quen [thói quen đặc trưng], cho thấy họ [phẩm chất cốt lõi] đến mức nào. Một ví dụ rõ nhất là khi [tình huống thử thách]. Trong khi mọi người [phản ứng thông thường], họ lại [cách xử lý riêng], và điều đó hoàn toàn [kết quả tích cực]. Nhờ họ mà tôi bắt đầu [thay đổi của bản thân], và đó là lý do đến giờ tôi vẫn rất kính trọng họ.",
+    "variableSlots": [
+      {
+        "slot": "[person_identity]",
+        "meaningVi": "Tên và vai trò nhân vật",
+        "sampleFillEn": "Ms. Hanh, my high school literature teacher",
+        "sampleFillVi": "cô Hạnh, giáo viên dạy Ngữ văn cấp ba của tôi"
+      },
+      {
+        "slot": "[meeting_context]",
+        "meaningVi": "Hoàn cảnh quen biết",
+        "sampleFillEn": "when I transferred to a new class in grade eleven",
+        "sampleFillVi": "khi tôi chuyển sang lớp mới vào năm lớp mười một"
+      },
+      {
+        "slot": "[signature_habit]",
+        "meaningVi": "Thói quen nhỏ dễ nhớ của nhân vật",
+        "sampleFillEn": "asking 'what makes you doubt that?' instead of simply marking an answer wrong",
+        "sampleFillVi": "hỏi 'điều gì khiến em nghi ngờ nhận định đó?' thay vì chỉ gạch sai câu trả lời"
+      },
+      {
+        "slot": "[core_quality]",
+        "meaningVi": "Phẩm chất nổi bật",
+        "sampleFillEn": "patient and genuinely curious",
+        "sampleFillVi": "kiên nhẫn và thực sự lắng nghe"
+      },
+      {
+        "slot": "[challenging_moment]",
+        "meaningVi": "Khoảnh khắc thử thách hoặc gây bối rối",
+        "sampleFillEn": "I froze halfway through my first oral book report in front of thirty strangers",
+        "sampleFillVi": "tôi bị khựng lại giữa chừng trong bài nói giới thiệu sách đầu tiên trước ba mươi bạn mới"
+      },
+      {
+        "slot": "[normal_reaction]",
+        "meaningVi": "Cách người khác thường phản ứng",
+        "sampleFillEn": "stared awkwardly at their desks",
+        "sampleFillVi": "ngại ngùng nhìn xuống bàn"
+      },
+      {
+        "slot": "[distinctive_response]",
+        "meaningVi": "Cách xử lý khéo léo của nhân vật",
+        "sampleFillEn": "smiled calmly, asked me one simple question about my favourite character, and let me finish like a conversation",
+        "sampleFillVi": "mỉm cười bình tĩnh, hỏi tôi một câu đơn giản về nhân vật tôi thích nhất và để tôi nói tiếp như đang trò chuyện"
+      },
+      {
+        "slot": "[positive_result]",
+        "meaningVi": "Kết quả ngay sau đó",
+        "sampleFillEn": "melted away my stage fright",
+        "sampleFillVi": "xóa tan cảm giác sợ đám đông của tôi"
+      },
+      {
+        "slot": "[personal_takeaway]",
+        "meaningVi": "Thói quen bạn học được",
+        "sampleFillEn": "listening more patiently and breaking big tasks into conversational steps",
+        "sampleFillVi": "lắng nghe kiên nhẫn hơn và chia việc lớn thành từng bước nhẹ nhàng"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các đề tả thầy cô, đồng nghiệp giỏi, người truyền cảm hứng, người giải quyết vấn đề dưới áp lực hoặc trưởng nhóm thuyết phục.",
+    "whenNotToUseVi": "Không dùng nếu câu chuyện đòi hỏi bạn phải miêu tả một sự kiện tập thể lớn nơi nhân vật chỉ xuất hiện thoáng qua.",
+    "appliedExample": {
+      "promptEn": "Describe a teacher who influenced the way you learn. You should say: who the teacher was, what subject they taught, what made them special, and explain how they influenced you.",
+      "promptVi": "Hãy mô tả một giáo viên đã ảnh hưởng đến cách học của bạn. Bạn nên nói: thầy cô đó là ai, dạy môn gì, điều gì khiến thầy cô đặc biệt và giải thích họ ảnh hưởng tới bạn ra sao.",
+      "filledOutputEn": "A person who left a lasting impression on me is Ms. Hanh, my high school literature teacher, whom I met when I transferred to a new class in grade eleven. Before meeting her, I used to memorise sample essays without really understanding why an argument worked. What sets her apart is her habit of asking 'what makes you think that?' instead of simply marking an answer wrong, which shows just how patient and genuinely curious she is. She also wrote short encouraging notes in green ink at the margin of every notebook. A clear example of this happened when I froze halfway through my first oral book report in front of thirty strangers. While everyone else stared awkwardly at their desks, she smiled calmly, asked me one simple question about my favourite character, and let me finish the rest like a normal conversation, which completely melted away my stage fright. Thanks to her, I've started questioning ideas properly instead of copying notes blindly, and that's why I still look up to her today.",
+      "filledSentences": [
+        {
+          "en": "A person who left a lasting impression on me is Ms. Hanh, my high school literature teacher, whom I met when I transferred to a new class in grade eleven.",
+          "vi": "Một người để lại ấn tượng sâu đậm với tôi là cô Hạnh, giáo viên Ngữ văn cấp ba, người tôi gặp khi chuyển vào lớp mới năm lớp mười một."
+        },
+        {
+          "en": "Before meeting her, I used to memorise sample essays without really understanding why an argument worked.",
+          "vi": "Trước khi gặp cô, tôi từng hay học thuộc bài mẫu mà không thật sự hiểu vì sao một lập luận lại thuyết phục."
+        },
+        {
+          "en": "What sets her apart is her habit of asking 'what makes you think that?' instead of simply marking an answer wrong, which shows just how patient and genuinely curious she is.",
+          "vi": "Điều khiến cô khác biệt là thói quen hỏi 'điều gì khiến em nghĩ như vậy?' thay vì chỉ gạch sai câu trả lời, cho thấy cô kiên nhẫn và thực sự lắng nghe đến mức nào."
+        },
+        {
+          "en": "She also wrote short encouraging notes in green ink at the margin of every notebook.",
+          "vi": "Cô cũng hay viết những dòng nhận xét ngắn khích lệ bằng mực xanh bên lề mỗi quyển vở."
+        },
+        {
+          "en": "A clear example of this happened when I froze halfway through my first oral book report in front of thirty strangers.",
+          "vi": "Một ví dụ rõ nhất là khi tôi bị khựng lại giữa bài nói giới thiệu sách đầu tiên trước ba mươi bạn mới."
+        },
+        {
+          "en": "While everyone else stared awkwardly at their desks, she smiled calmly, asked me one simple question about my favourite character, and let me finish the rest like a normal conversation, which completely melted away my stage fright.",
+          "vi": "Trong khi cả lớp ngại ngùng nhìn xuống bàn, cô mỉm cười bình tĩnh, hỏi tôi một câu đơn giản về nhân vật yêu thích và để tôi nói tiếp như đang trò chuyện bình thường, làm tan biến ngay nỗi sợ sân khấu của tôi."
+        },
+        {
+          "en": "Thanks to her, I've started questioning ideas properly instead of copying notes blindly, and that's why I still look up to her today.",
+          "vi": "Nhờ cô mà tôi bắt đầu biết đặt câu hỏi cho các ý tưởng thay vì chép bài máy móc, và đó là lý do đến giờ tôi vẫn rất kính trọng cô."
+        }
+      ],
+      "analysisVi": "Chi tiết nhỏ như cây bút mực xanh và câu hỏi mở của cô giáo khiến nhân vật sống động hẳn lên, đồng thời trả lời trọn vẹn câu hỏi về ảnh hưởng lâu dài."
+    },
+    "commonMistakesVi": [
+      "Lặp lại nhiều lần câu 'she taught me very well' mà không nêu được phương pháp hay khoảnh khắc cụ thể.",
+      "Dùng từ quá trang trọng như 'my esteemed educator' nghe không hợp với ngữ điệu kể chuyện Part 2."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 để tả một người đồng nghiệp hoặc trưởng nhóm giữ bình tĩnh giỏi dưới áp lực.",
+      "newPromptEn": "Describe someone you know who handles stressful situations well. You should say: who they are, how you know them, what stressful situation they faced, and how they solved it.",
+      "newPromptVi": "Hãy mô tả một người bạn biết xử lý tình huống căng thẳng rất tốt. Bạn nên nói: họ là ai, bạn quen họ ra sao, họ gặp tình huống căng thẳng gì và giải quyết thế nào.",
+      "slotHintsVi": [
+        "Chọn trưởng nhóm dự án hoặc quản lý ca làm việc.",
+        "Nêu thói quen ghi nhanh 3 việc ưu tiên ra giấy nhỏ mỗi khi có sự cố.",
+        "Kể tình huống sát hạn chót giao hàng hoặc lỗi hệ thống trước giờ chạy."
+      ],
+      "sampleAdaptedEn": "A person who left a lasting impression on me is Tuan, our team lead at my first part-time job, whom I met at a busy cafe near campus. What sets him apart is his habit of speaking slower whenever things get hectic, which shows just how steady he is under pressure. A clear example of this happened when our payment terminal crashed right in the middle of the Saturday morning rush. While everyone else panicked about the growing queue, he calmly handed out paper order slips, offered waiting guests free iced water, and restarted the router step by step, which completely prevented angry complaints. Thanks to him, I've started pausing for ten seconds before reacting to a problem, and that's why I still look up to him today.",
+      "sampleAdaptedVi": "Một người để lại ấn tượng sâu đậm với tôi là anh Tuấn, trưởng ca ở công việc bán thời gian đầu tiên mà tôi gặp tại một quán cà phê đông khách gần trường. Điều khiến anh khác biệt là thói quen nói chậm lại mỗi khi quán bắt đầu rối, cho thấy anh vững vàng thế nào dưới áp lực. Một ví dụ rõ nhất là khi máy quẹt thẻ bị lỗi đúng lúc cao điểm sáng thứ Bảy. Trong khi mọi người hoảng lên vì hàng khách dài dần, anh bình tĩnh phát phiếu ghi món bằng tay, mời khách đang chờ nước mát miễn phí rồi khởi động lại bộ phát từng bước, nhờ đó tránh được hoàn toàn cảnh khách phàn nàn gay gắt. Nhờ anh mà tôi tập được thói quen dừng lại mười giây trước khi phản ứng với sự cố, và đến giờ tôi vẫn rất nể anh."
+    },
+    "testedPromptIds": [
+      "sp2-002",
+      "sp2-005",
+      "sp2-007",
+      "sp2-008",
+      "sp2-009"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a useful electronic device you bought recently.",
+      "promptVi": "Hãy mô tả một thiết bị điện tử hữu ích bạn mới mua gần đây.",
+      "whyUnsuitableVi": "Đây là đề mô tả đồ vật và công năng sử dụng, không phải miêu tả tính cách và câu chuyện của một con người.",
+      "recommendedAlternativeGroupKey": "object_tech_utility"
+    }
+  },
+  {
+    "id": "tpl-sp2-person_portrait_episode-l3",
+    "skill": "speaking_part_2",
+    "groupKey": "person_portrait_episode",
+    "groupTitleVi": "Chân dung nhân vật và kỷ niệm (Person Portrait & Episode)",
+    "groupTitleEn": "Person Portrait and Episode",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 tạo chiều sâu tâm lý cho chân dung nhân vật: bạn phá bỏ một ấn tượng ban đầu hơi dè dặt (hoặc vẻ ngoài bình dị), giải thích tay nghề hay giá trị sống của họ qua một cảnh quan sát tỉ mỉ, rồi rút ra điều bạn trân trọng ở họ.",
+    "sections": [
+      {
+        "key": "contrasting_intro",
+        "labelVi": "Mở đầu bằng góc nhìn đối chiếu",
+        "purposeVi": "Tạo sự tò mò bằng ấn tượng ban đầu trái ngược với giá trị thật bên trong của nhân vật.",
+        "templateEn": "At first glance, [person_name] comes across as [surface_impression], yet once you spend time with them, you realise [deeper_trait].",
+        "translationVi": "Thoạt nhìn, [tên nhân vật] có vẻ [ấn tượng bề ngoài], nhưng khi tiếp xúc lâu bạn mới nhận ra [phẩm chất sâu bên trong].",
+        "fixedPhrases": [
+          "At first glance,",
+          "comes across as",
+          "yet once you spend time with them"
+        ]
+      },
+      {
+        "key": "craft_or_character",
+        "labelVi": "Quan sát cử chỉ và tay nghề",
+        "purposeVi": "Mô tả chi tiết cách họ làm việc, nói chuyện hoặc đối xử với người khác.",
+        "templateEn": "I know them through [context], and I've always been struck by how effortlessly they [observable_skill_or_manner].",
+        "translationVi": "Tôi biết họ qua [bối cảnh], và tôi luôn ấn tượng với cách họ nhẹ nhàng [kỹ năng hoặc phong thái quan sát được].",
+        "fixedPhrases": [
+          "I've always been struck by how"
+        ]
+      },
+      {
+        "key": "vivid_scene",
+        "labelVi": "Một cảnh quay chậm giàu chi tiết",
+        "purposeVi": "Đặt người nghe vào một khoảnh khắc cụ thể thể hiện trọn vẹn con người họ.",
+        "templateEn": "I remember watching them [detailed_scene] - no rushing, no showing off, just [quiet_dedication].",
+        "translationVi": "Tôi nhớ lần ngồi nhìn họ [cảnh chi tiết] - không vội vã, không phô trương, chỉ có [sự tận tâm lặng lẽ].",
+        "fixedPhrases": [
+          "I remember watching them"
+        ]
+      },
+      {
+        "key": "quiet_admiration",
+        "labelVi": "Cảm nhận sâu sắc",
+        "purposeVi": "Khép lại bằng lý do vì sao nhân vật này có giá trị đặc biệt trong nhịp sống vội vã.",
+        "templateEn": "In a world where everyone seems in a hurry, seeing someone take that much pride in [value_or_craft] is genuinely inspiring.",
+        "translationVi": "Giữa nhịp sống mà ai cũng có vẻ vội vã, nhìn thấy một người đặt nhiều tâm huyết vào [giá trị hoặc công việc] thật sự rất truyền cảm hứng.",
+        "fixedPhrases": [
+          "take that much pride in"
+        ]
+      }
+    ],
+    "fullTemplateEn": "At first glance, [person_name] comes across as [surface_impression], yet once you spend time with them, you realise [deeper_trait]. I know them through [context], and I've always been struck by how effortlessly they [observable_skill_or_manner]. I remember watching them [detailed_scene] - no rushing, no showing off, just [quiet_dedication]. In a world where everyone seems in a hurry, seeing someone take that much pride in [value_or_craft] is genuinely inspiring.",
+    "fullTranslationVi": "Thoạt nhìn, [tên nhân vật] có vẻ [ấn tượng bề ngoài], nhưng khi tiếp xúc lâu bạn mới nhận ra [phẩm chất sâu bên trong]. Tôi biết họ qua [bối cảnh], và tôi luôn ấn tượng với cách họ nhẹ nhàng [kỹ năng hoặc phong thái quan sát được]. Tôi nhớ lần ngồi nhìn họ [cảnh chi tiết] - không vội vã, không phô trương, chỉ có [sự tận tâm lặng lẽ]. Giữa nhịp sống mà ai cũng có vẻ vội vã, nhìn thấy một người đặt nhiều tâm huyết vào [giá trị hoặc công việc] thật sự rất truyền cảm hứng.",
+    "variableSlots": [
+      {
+        "slot": "[person_name]",
+        "meaningVi": "Tên nhân vật hoặc người thân",
+        "sampleFillEn": "Uncle Bao, an elderly bamboo lantern maker in my grandfather's town",
+        "sampleFillVi": "chú Bảo, một nghệ nhân làm đèn lồng tre lớn tuổi ở quê ngoại tôi"
+      },
+      {
+        "slot": "[surface_impression]",
+        "meaningVi": "Ấn tượng ban đầu (ít nói, nghiêm nghị, bình dị)",
+        "sampleFillEn": "quite reserved and almost stern",
+        "sampleFillVi": "khá trầm tính và có phần nghiêm nghị"
+      },
+      {
+        "slot": "[deeper_trait]",
+        "meaningVi": "Phẩm chất thật bên trong",
+        "sampleFillEn": "he has a dry sense of humour and endless patience",
+        "sampleFillVi": "chú có khiếu hài hước nhẹ nhàng và sự kiên nhẫn đáng nể"
+      },
+      {
+        "slot": "[context]",
+        "meaningVi": "Cách bạn quen biết người đó",
+        "sampleFillEn": "visiting his small workshop behind the old market",
+        "sampleFillVi": "những lần ghé xưởng nhỏ của chú phía sau khu chợ cũ"
+      },
+      {
+        "slot": "[observable_skill_or_manner]",
+        "meaningVi": "Hành động hay tay nghề điêu luyện",
+        "sampleFillEn": "bends thin bamboo strips by hand until they curve into a perfect frame",
+        "sampleFillVi": "uốn từng nan tre mỏng bằng tay cho tới khi chúng cong thành khung tròn đều"
+      },
+      {
+        "slot": "[detailed_scene]",
+        "meaningVi": "Cảnh quan sát trực tiếp",
+        "sampleFillEn": "spend an entire afternoon repairing a torn silk lantern for a neighbourhood child without charging a penny",
+        "sampleFillVi": "dành cả buổi chiều sửa lại chiếc đèn lồng lụa bị rách cho một em nhỏ trong xóm mà không lấy đồng nào"
+      },
+      {
+        "slot": "[quiet_dedication]",
+        "meaningVi": "Sự chăm chút thầm lặng",
+        "sampleFillEn": "steady hands and quiet care for every tiny knot",
+        "sampleFillVi": "đôi tay vững vàng và sự tỉ mỉ cho từng nút buộc nhỏ"
+      },
+      {
+        "slot": "[value_or_craft]",
+        "meaningVi": "Nghề truyền thống hoặc giá trị sống",
+        "sampleFillEn": "keeping a traditional craft alive",
+        "sampleFillVi": "giữ gìn một nghề thủ công truyền thống"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các đề tả nghệ nhân truyền thống, người lớn tuổi trong gia đình bạn kính trọng, hoặc người có vẻ ngoài trầm lặng nhưng sâu sắc.",
+    "whenNotToUseVi": "Không dùng nếu nhân vật bạn chọn là một người xa lạ bạn chỉ gặp thoáng qua vài phút (hãy giữ giọng kể tự nhiên ở Cấp 1 hoặc Cấp 2).",
+    "appliedExample": {
+      "promptEn": "Describe an elderly person or traditional craftsperson you admire. You should say: who they are, what they do, how you know them, and why you admire them.",
+      "promptVi": "Hãy mô tả một người lớn tuổi hoặc nghệ nhân truyền thống mà bạn ngưỡng mộ. Bạn nên nói: họ là ai, họ làm gì, bạn biết họ ra sao và vì sao bạn ngưỡng mộ họ.",
+      "filledOutputEn": "At first glance, Uncle Bao, an elderly bamboo lantern maker in my grandfather's town, comes across as quite reserved and almost stern, yet once you spend time with him, you realise he has a dry sense of humour and endless patience. I know him through visiting his small wooden workshop behind the old market whenever my family goes back for Tet. His hands are stained slightly from natural dyes, and I've always been struck by how effortlessly he bends thin bamboo strips by hand until they curve into a symmetrical frame. Whenever younger visitors drop by, he never complains about repeating the basics. I remember watching him spend an entire afternoon repairing a torn silk lantern for a neighbourhood child without charging a penny - no rushing, no showing off, just steady hands and quiet care for every tiny knot. In a world where everyone seems in a hurry, seeing someone take that much pride in keeping a traditional craft alive is genuinely inspiring.",
+      "filledSentences": [
+        {
+          "en": "At first glance, Uncle Bao, an elderly bamboo lantern maker in my grandfather's town, comes across as quite reserved and almost stern, yet once you spend time with him, you realise he has a dry sense of humour and endless patience.",
+          "vi": "Thoạt nhìn, chú Bảo, một nghệ nhân làm đèn lồng tre lớn tuổi ở quê ngoại tôi, có vẻ khá trầm tính và hơi nghiêm nghị, nhưng khi tiếp xúc lâu bạn mới nhận ra chú có khiếu hài hước duyên dáng và sự kiên nhẫn đáng nể."
+        },
+        {
+          "en": "I know him through visiting his small wooden workshop behind the old market whenever my family goes back for Tet.",
+          "vi": "Tôi biết chú qua những lần ghé xưởng gỗ nhỏ phía sau chợ cũ mỗi dịp gia đình về quê ăn Tết."
+        },
+        {
+          "en": "His hands are stained slightly from natural dyes, and I've always been struck by how effortlessly he bends thin bamboo strips by hand until they curve into a symmetrical frame.",
+          "vi": "Đôi tay chú hơi sạm màu thuốc nhuộm tự nhiên, và tôi luôn ấn tượng với cách chú nhẹ nhàng uốn từng nan tre mỏng cho tới khi chúng cong thành bộ khung cân đối."
+        },
+        {
+          "en": "Whenever younger visitors drop by, he never complains about repeating the basics.",
+          "vi": "Mỗi khi có khách trẻ ghé xem, chú chẳng bao giờ phàn nàn chuyện phải chỉ lại những bước cơ bản."
+        },
+        {
+          "en": "I remember watching him spend an entire afternoon repairing a torn silk lantern for a neighbourhood child without charging a penny - no rushing, no showing off, just steady hands and quiet care for every tiny knot.",
+          "vi": "Tôi nhớ lần ngồi nhìn chú dành cả buổi chiều sửa lại chiếc đèn lồng lụa rách cho một em nhỏ trong xóm mà không lấy tiền công - không vội vã, không phô trương, chỉ có đôi tay vững vàng và sự tỉ mỉ cho từng nút buộc nhỏ."
+        },
+        {
+          "en": "In a world where everyone seems in a hurry, seeing someone take that much pride in keeping a traditional craft alive is genuinely inspiring.",
+          "vi": "Giữa nhịp sống mà ai cũng có vẻ vội vã, nhìn thấy một người đặt nhiều tâm huyết vào việc giữ gìn một nghề thủ công truyền thống thật sự rất truyền cảm hứng."
+        }
+      ],
+      "analysisVi": "Bài nói tránh lối khen sáo rỗng, xây dựng chân dung sắc nét bằng tương phản ('reserved' vs 'dry sense of humour') và chi tiết bàn tay nhuốm màu tự nhiên."
+    },
+    "commonMistakesVi": [
+      "Dùng các cụm sáo mòn viết luận như 'In today's modern society' ở câu cuối khi đang kể chuyện về người thân.",
+      "Chỉ kể tiểu sử từ nhỏ đến lớn của nhân vật thay vì tập trung vào một cảnh sinh động."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 để tả một người thân lớn tuổi trong gia đình bạn ngưỡng mộ.",
+      "newPromptEn": "Describe an older relative you admire. You should say: who they are, what kind of person they are, what you do together, and explain why you admire them.",
+      "newPromptVi": "Hãy mô tả một người họ hàng lớn tuổi mà bạn ngưỡng mộ. Bạn nên nói: họ là ai, tính cách thế nào, hai người thường làm gì cùng nhau và vì sao bạn ngưỡng mộ họ.",
+      "slotHintsVi": [
+        "Mở đầu bằng vẻ ngoài nghiêm khắc hoặc ít nói của ông, bà hoặc bác.",
+        "Tả thói quen chăm vườn rau nhỏ hoặc nấu ăn không dùng công thức giấy.",
+        "Kể cảnh người đó dạy bạn tỉa cây hoặc lắng nghe bạn tâm sự chuyện học hành."
+      ],
+      "sampleAdaptedEn": "At first glance, my grandmother comes across as quiet and strict about household habits, yet once you spend time with her, you realise she has the warmest heart and sharpest memory in our family. I know her closely through Sunday lunches at her house, and I've always been struck by how effortlessly she keeps a small rooftop vegetable garden thriving in the city heat. I remember watching her pack fresh herbs and homemade broth for my cousins before exam week - no rushing, no showing off, just steady hands and quiet care in every container. In a world where everyone seems in a hurry, seeing someone take that much pride in caring for family through small daily acts is genuinely inspiring.",
+      "sampleAdaptedVi": "Thoạt nhìn, bà ngoại tôi có vẻ ít nói và khá kỹ tính trong nếp sinh hoạt nhà cửa, nhưng khi ở gần lâu bạn mới nhận ra bà có trái tim ấm áp và trí nhớ sắc sảo nhất nhà. Tôi gắn bó với bà qua những bữa trưa Chủ nhật ở nhà bà, và luôn ấn tượng với cách bà nhẹ nhàng giữ cho vườn rau nhỏ trên sân thượng xanh tốt giữa nắng nóng thành phố. Tôi nhớ cảnh bà gói ghém rau thơm tươi và nồi nước dùng tự nấu cho mấy anh chị em họ trước tuần thi - không vội vã, không phô trương, chỉ có đôi tay thoăn thoắt và sự quan tâm thầm lặng trong từng hộp đồ ăn. Giữa nhịp sống mà ai cũng vội vã, nhìn thấy một người đặt nhiều tâm huyết vào việc chăm lo cho gia đình qua những việc nhỏ mỗi ngày thật sự rất truyền cảm hứng."
+    },
+    "testedPromptIds": [
+      "sp2-002",
+      "sp2-004",
+      "sp2-006",
+      "sp2-009",
+      "sp2-010"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a time when you received unexpected good news.",
+      "promptVi": "Hãy mô tả một lần bạn nhận được tin vui bất ngờ.",
+      "whyUnsuitableVi": "Trọng tâm đề này là diễn biến cảm xúc của một sự kiện bất ngờ xảy ra với bạn, không phải chân dung một người qua thời gian.",
+      "recommendedAlternativeGroupKey": "chronological_experience"
+    }
+  },
+  {
+    "id": "tpl-sp2-place_spatial_memory-l1",
+    "skill": "speaking_part_2",
+    "groupKey": "place_spatial_memory",
+    "groupTitleVi": "Không gian và ký ức địa điểm (Place & Spatial Memory)",
+    "groupTitleEn": "Place and Spatial Memory",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn miêu tả một địa điểm trong 2 phút theo trình tự dễ nhớ từ ngoài vào trong: đặt vị trí nơi đó, tả vài nét không gian dễ nhìn thấy, kể hoạt động bạn hay làm ở đó và nêu cảm giác dễ chịu mang lại.",
+    "sections": [
+      {
+        "key": "location_intro",
+        "labelVi": "Định vị địa điểm",
+        "purposeVi": "Cho giám khảo biết ngay nơi đó tên gì, ở đâu và bạn hay đến khi nào.",
+        "templateEn": "A place I really enjoy visiting is [place_name], which is located [location_phrase].",
+        "translationVi": "Một nơi tôi rất thích ghé thăm là [tên địa điểm], nằm ở [vị trí].",
+        "fixedPhrases": [
+          "A place I really enjoy visiting is",
+          "which is located"
+        ]
+      },
+      {
+        "key": "visual_layout",
+        "labelVi": "Đặc điểm không gian",
+        "purposeVi": "Tả 2-3 chi tiết nổi bật về ánh sáng, cây cối hoặc nội thất.",
+        "templateEn": "When you step inside, you notice [feature_1] and [feature_2], so the whole space feels [mood_adj].",
+        "translationVi": "Khi bước vào, bạn sẽ thấy ngay [chi tiết 1] và [chi tiết 2], nên cả không gian mang lại cảm giác [tính từ tâm trạng].",
+        "fixedPhrases": [
+          "When you step inside, you notice",
+          "so the whole space feels"
+        ]
+      },
+      {
+        "key": "usual_activities",
+        "labelVi": "Hoạt động thường làm",
+        "purposeVi": "Kể bạn thường làm gì ở đó để trả lời đúng trọng tâm cue card.",
+        "templateEn": "Whenever I go there, I usually [activity_1] and sometimes [activity_2].",
+        "translationVi": "Mỗi lần tới đó, tôi thường [hoạt động 1] và thỉnh thoảng [hoạt động 2].",
+        "fixedPhrases": [
+          "Whenever I go there, I usually"
+        ]
+      },
+      {
+        "key": "why_like_it",
+        "labelVi": "Lý do yêu thích",
+        "purposeVi": "Khép lại bằng lý do nơi đó giúp bạn thư giãn hoặc tập trung.",
+        "templateEn": "The main reason I love this place is that it helps me [personal_benefit].",
+        "translationVi": "Lý do chính tôi thích nơi này là vì nó giúp tôi [lợi ích cá nhân].",
+        "fixedPhrases": [
+          "The main reason I love this place is that"
+        ]
+      }
+    ],
+    "fullTemplateEn": "A place I really enjoy visiting is [place_name], which is located [location_phrase]. When you step inside, you notice [feature_1] and [feature_2], so the whole space feels [mood_adj]. Whenever I go there, I usually [activity_1] and sometimes [activity_2]. The main reason I love this place is that it helps me [personal_benefit].",
+    "fullTranslationVi": "Một nơi tôi rất thích ghé thăm là [tên địa điểm], nằm ở [vị trí]. Khi bước vào, bạn sẽ thấy ngay [chi tiết 1] và [chi tiết 2], nên cả không gian mang lại cảm giác [tính từ tâm trạng]. Mỗi lần tới đó, tôi thường [hoạt động 1] và thỉnh thoảng [hoạt động 2]. Lý do chính tôi thích nơi này là vì nó giúp tôi [lợi ích cá nhân].",
+    "variableSlots": [
+      {
+        "slot": "[place_name]",
+        "meaningVi": "Tên quán, thư viện, công viên hoặc căn phòng",
+        "sampleFillEn": "a newly renovated public library near my district centre",
+        "sampleFillVi": "một thư viện công cộng mới được sửa sang gần trung tâm quận tôi"
+      },
+      {
+        "slot": "[location_phrase]",
+        "meaningVi": "Vị trí cụ thể và khoảng cách",
+        "sampleFillEn": "about fifteen minutes from my house by bike, right beside a quiet park",
+        "sampleFillVi": "cách nhà tôi khoảng mười lăm phút đạp xe, ngay cạnh một công viên yên tĩnh"
+      },
+      {
+        "slot": "[feature_1]",
+        "meaningVi": "Chi tiết không gian đầu tiên",
+        "sampleFillEn": "tall glass windows letting in plenty of natural daylight",
+        "sampleFillVi": "những khung cửa kính cao đón rất nhiều ánh sáng tự nhiên"
+      },
+      {
+        "slot": "[feature_2]",
+        "meaningVi": "Chi tiết không gian thứ hai",
+        "sampleFillEn": "rows of light oak wooden desks with small green plants",
+        "sampleFillVi": "những dãy bàn gỗ sồi sáng màu đặt kèm chậu cây xanh nhỏ"
+      },
+      {
+        "slot": "[mood_adj]",
+        "meaningVi": "Cảm giác của không gian",
+        "sampleFillEn": "bright, open, and peaceful",
+        "sampleFillVi": "sáng sủa, thoáng đãng và yên bình"
+      },
+      {
+        "slot": "[activity_1]",
+        "meaningVi": "Việc chính hay làm ở đó",
+        "sampleFillEn": "grab a corner seat near the window to read or prepare study notes",
+        "sampleFillVi": "chọn một chỗ ở góc gần cửa sổ để đọc sách hoặc soạn bài"
+      },
+      {
+        "slot": "[activity_2]",
+        "meaningVi": "Việc phụ thỉnh thoảng làm",
+        "sampleFillEn": "browse the history shelves for new magazines",
+        "sampleFillVi": "dạo qua kệ lịch sử tìm tạp chí mới"
+      },
+      {
+        "slot": "[personal_benefit]",
+        "meaningVi": "Lợi ích tinh thần hoặc học tập",
+        "sampleFillEn": "concentrate for two hours straight without checking my phone",
+        "sampleFillVi": "tập trung liền mạch hai tiếng mà không bị phân tâm bởi điện thoại"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các cue card tả thư viện, quán cà phê học bài, khu vườn, hồ bơi hoặc không gian công cộng quen thuộc.",
+    "whenNotToUseVi": "Không dùng nếu cue card yêu cầu kể một chuyến đi xảy ra biến cố bất ngờ dọc đường thay vì tả không gian chính.",
+    "appliedExample": {
+      "promptEn": "Describe a library or study space you like to visit. You should say: where it is, what it looks like, what you do there, and explain why you enjoy spending time there.",
+      "promptVi": "Hãy mô tả một thư viện hoặc không gian học tập bạn thích ghé thăm. Bạn nên nói: nó ở đâu, trông như thế nào, bạn làm gì ở đó và vì sao bạn thích dành thời gian tại đó.",
+      "filledOutputEn": "A place I really enjoy visiting is a newly renovated public library near my district centre, which is located about fifteen minutes from my house by bike, right beside a quiet park. I first discovered it about a year ago when I was looking for somewhere cooler and quieter than my bedroom during exam season. When you step inside, you notice tall glass windows letting in plenty of natural daylight and rows of light oak wooden desks with small green plants, so the whole space feels bright, open, and peaceful. There is also a small reading corner on the second floor with soft armchairs overlooking the trees outside. Whenever I go there on Saturday mornings, I usually grab a corner seat near the window to read or prepare study notes, and sometimes browse the history shelves for new magazines during my break. The main reason I love this place is that it helps me concentrate for two hours straight without checking my phone, and everyone around is quietly focused too.",
+      "filledSentences": [
+        {
+          "en": "A place I really enjoy visiting is a newly renovated public library near my district centre, which is located about fifteen minutes from my house by bike, right beside a quiet park.",
+          "vi": "Một nơi tôi rất thích ghé thăm là một thư viện công cộng mới được cải tạo gần trung tâm quận, nằm cách nhà tôi khoảng mười lăm phút đạp xe, ngay cạnh một công viên yên tĩnh."
+        },
+        {
+          "en": "I first discovered it about a year ago when I was looking for somewhere cooler and quieter than my bedroom during exam season.",
+          "vi": "Tôi biết tới nơi này lần đầu cách đây khoảng một năm khi đang tìm một chỗ mát mẻ và yên tĩnh hơn phòng ngủ trong mùa thi."
+        },
+        {
+          "en": "When you step inside, you notice tall glass windows letting in plenty of natural daylight and rows of light oak wooden desks with small green plants, so the whole space feels bright, open, and peaceful.",
+          "vi": "Khi bước vào, bạn sẽ thấy ngay những khung cửa kính cao đón nhiều ánh sáng tự nhiên và dãy bàn gỗ sồi sáng màu đặt kèm cây xanh nhỏ, nên cả không gian rất sáng, thoáng và yên bình."
+        },
+        {
+          "en": "There is also a small reading corner on the second floor with soft armchairs overlooking the trees outside.",
+          "vi": "Trên tầng hai còn có một góc đọc sách nhỏ với ghế bành êm nhìn ra hàng cây bên ngoài."
+        },
+        {
+          "en": "Whenever I go there on Saturday mornings, I usually grab a corner seat near the window to read or prepare study notes, and sometimes browse the history shelves for new magazines during my break.",
+          "vi": "Mỗi lần tới đó vào sáng thứ Bảy, tôi thường chọn một chỗ ở góc gần cửa sổ để đọc hoặc soạn bài, và thỉnh thoảng xem qua kệ lịch sử tìm tạp chí mới lúc giải lao."
+        },
+        {
+          "en": "The main reason I love this place is that it helps me concentrate for two hours straight without checking my phone, and everyone around is quietly focused too.",
+          "vi": "Lý do chính tôi thích nơi này là vì nó giúp tôi tập trung liền hai tiếng mà không lướt điện thoại, và mọi người xung quanh ai cũng đang lặng lẽ tập trung như vậy."
+        }
+      ],
+      "analysisVi": "Mạch miêu tả đi từ vị trí bên ngoài, bước vào ánh sáng và bàn ghế bên trong, rồi đến thói quen ngồi học và hiệu ứng tập trung chung."
+    },
+    "commonMistakesVi": [
+      "Chỉ liệt kê đồ vật kiểu 'there is a table, there are chairs, there are books' thiếu tính từ gợi không khí.",
+      "Nói quá nhanh hết phần tả nơi chốn trong 30 giây mà không kể bạn làm gì ở đó."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho cue card tả một hồ bơi hoặc khu thể thao cộng đồng.",
+      "newPromptEn": "Describe a sports facility or swimming complex in your area. You should say: where it is, what features it has, how often you go there, and why you like it.",
+      "newPromptVi": "Hãy mô tả một khu thể thao hoặc bể bơi ở khu vực bạn sống. Bạn nên nói: nó ở đâu, có những tiện ích gì, bạn hay tới mức nào và vì sao bạn thích.",
+      "slotHintsVi": [
+        "Đặt vị trí ở trung tâm thể thao quận cách nhà mười phút đi xe.",
+        "Tả làn bơi ngoài trời có mái che nắng, nước sạch và phòng thay đồ gọn gàng.",
+        "Nêu thói quen bơi hai buổi mỗi tuần để giãn cơ vai lưng."
+      ],
+      "sampleAdaptedEn": "A place I really enjoy visiting is our district swimming complex, which is located ten minutes away from my apartment along a tree-lined road. When you step inside, you notice an Olympic-length outdoor pool under a light shade canopy and clean tiled walkways, so the whole space feels airy and refreshing. Whenever I go there twice a week after work, I usually swim twenty slow laps and sometimes stretch on the benches by the side. The main reason I love this place is that it helps me release shoulder tension from sitting at a desk all day.",
+      "sampleAdaptedVi": "Một nơi tôi rất thích ghé thăm là khu bể bơi của quận, nằm cách căn hộ tôi mười phút đi xe dọc theo con đường rợp bóng cây. Khi bước vào, bạn sẽ thấy ngay bể bơi ngoài trời dài tiêu chuẩn dưới mái che nắng nhẹ và lối đi lát gạch sạch sẽ, nên cả không gian rất thoáng và mát mẻ. Mỗi lần tới đó hai buổi một tuần sau giờ làm, tôi thường bơi chậm hai mươi vòng rồi ngồi giãn cơ nhẹ trên hàng ghế bên cạnh. Lý do chính tôi thích nơi này là vì nó giúp tôi giải tỏa cảm giác mỏi vai gáy sau cả ngày ngồi bàn làm việc."
+    },
+    "testedPromptIds": [
+      "sp2-012",
+      "sp2-016",
+      "sp2-017",
+      "sp2-019",
+      "sp2-020"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a problem solver you know who stays calm under pressure.",
+      "promptVi": "Hãy mô tả một người biết giải quyết vấn đề và giữ bình tĩnh dưới áp lực.",
+      "whyUnsuitableVi": "Đề bài hỏi về tính cách và hành động của một con người chứ không hỏi về vị trí hay đặc điểm một không gian.",
+      "recommendedAlternativeGroupKey": "person_portrait_episode"
+    }
+  },
+  {
+    "id": "tpl-sp2-place_spatial_memory-l2",
+    "skill": "speaking_part_2",
+    "groupKey": "place_spatial_memory",
+    "groupTitleVi": "Không gian và ký ức địa điểm (Place & Spatial Memory)",
+    "groupTitleEn": "Place and Spatial Memory",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định giúp bài tả địa điểm của bạn giàu sức sống nhờ kỹ thuật 'bản đồ 3 giác quan' (thị giác - âm thanh - mùi vị/xúc giác) kết hợp với một ký ức cá nhân gắn tại không gian đó.",
+    "sections": [
+      {
+        "key": "spatial_anchor",
+        "labelVi": "Đặt điểm neo không gian",
+        "purposeVi": "Giới thiệu địa điểm qua sự tương phản nhỏ với khung cảnh xung quanh (ví dụ yên tĩnh giữa phố ồn).",
+        "templateEn": "Hidden away [location_contrast], there's [place_name], a spot I've been visiting since [start_time].",
+        "translationVi": "Nép mình [tương phản vị trí], có [tên địa điểm], một chỗ tôi hay ghé từ [mốc thời gian].",
+        "fixedPhrases": [
+          "Hidden away",
+          "a spot I've been visiting since"
+        ]
+      },
+      {
+        "key": "sensory_layering",
+        "labelVi": "Mô tả đa giác quan",
+        "purposeVi": "Vẽ bức tranh bằng cả hình ảnh, âm thanh và mùi hương hoặc nhiệt độ thay vì chỉ liệt kê đồ đạc.",
+        "templateEn": "What gives the place its charm is the mix of [visual_detail] and [sound_or_scent].",
+        "translationVi": "Điều tạo nên nét cuốn hút cho nơi này là sự kết hợp giữa [chi tiết thị giác] và [âm thanh hoặc mùi hương].",
+        "fixedPhrases": [
+          "What gives the place its charm is the mix of"
+        ]
+      },
+      {
+        "key": "personal_ritual",
+        "labelVi": "Thói quen gắn với một góc riêng",
+        "purposeVi": "Kể cụ thể bạn thường ngồi ở đâu, làm gì và một kỷ niệm nhỏ tại đó.",
+        "templateEn": "My favourite corner is [specific_spot], where I usually [habit_detail]. I even remember [short_memory].",
+        "translationVi": "Góc yêu thích của tôi là [vị trí cụ thể], nơi tôi hay [thói quen chi tiết]. Tôi còn nhớ [kỷ niệm ngắn].",
+        "fixedPhrases": [
+          "My favourite corner is",
+          "I even remember"
+        ]
+      },
+      {
+        "key": "emotional_anchor",
+        "labelVi": "Giá trị tinh thần của nơi chốn",
+        "purposeVi": "Chốt lại vì sao không gian đó khác biệt với những nơi khác.",
+        "templateEn": "Unlike [busier_alternative], this place lets me [emotional_payoff].",
+        "translationVi": "Khác với [nơi ồn ào hơn], chỗ này cho phép tôi [cảm giác giá trị].",
+        "fixedPhrases": [
+          "Unlike",
+          "this place lets me"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Hidden away [location_contrast], there's [place_name], a spot I've been visiting since [start_time]. What gives the place its charm is the mix of [visual_detail] and [sound_or_scent]. My favourite corner is [specific_spot], where I usually [habit_detail]. I even remember [short_memory]. Unlike [busier_alternative], this place lets me [emotional_payoff].",
+    "fullTranslationVi": "Nép mình [tương phản vị trí], có [tên địa điểm], một chỗ tôi hay ghé từ [mốc thời gian]. Điều tạo nên nét cuốn hút cho nơi này là sự kết hợp giữa [chi tiết thị giác] và [âm thanh hoặc mùi hương]. Góc yêu thích của tôi là [vị trí cụ thể], nơi tôi hay [thói quen chi tiết]. Tôi còn nhớ [kỷ niệm ngắn]. Khác với [nơi ồn ào hơn], chỗ này cho phép tôi [cảm giác giá trị].",
+    "variableSlots": [
+      {
+        "slot": "[location_contrast]",
+        "meaningVi": "Vị trí tạo sự bất ngờ (trong con hẻm nhỏ sau đường lớn)",
+        "sampleFillEn": "down a narrow, shaded alleyway just off a busy main road",
+        "sampleFillVi": "trong một con hẻm nhỏ rợp bóng cây ngay sau trục đường lớn"
+      },
+      {
+        "slot": "[place_name]",
+        "meaningVi": "Tên không gian",
+        "sampleFillEn": "a tiny independent book cafe",
+        "sampleFillVi": "một quán cà phê sách nhỏ xinh"
+      },
+      {
+        "slot": "[start_time]",
+        "meaningVi": "Thời điểm biết tới nơi này",
+        "sampleFillEn": "my final year of college",
+        "sampleFillVi": "năm cuối đại học"
+      },
+      {
+        "slot": "[visual_detail]",
+        "meaningVi": "Hình ảnh nổi bật",
+        "sampleFillEn": "warm wooden bookshelves reaching up to the ceiling",
+        "sampleFillVi": "những kệ sách gỗ ấm áp cao sát trần"
+      },
+      {
+        "slot": "[sound_or_scent]",
+        "meaningVi": "Âm thanh, ánh sáng hoặc mùi vị",
+        "sampleFillEn": "the smell of roasted coffee beans with soft rain tapping on the tin roof",
+        "sampleFillVi": "mùi cà phê rang quyện với tiếng mưa nhẹ gõ trên mái tôn"
+      },
+      {
+        "slot": "[specific_spot]",
+        "meaningVi": "Một chỗ ngồi hoặc khu vực cụ thể",
+        "sampleFillEn": "a low window table overlooking a small courtyard full of ferns",
+        "sampleFillVi": "chiếc bàn thấp bên cửa sổ nhìn ra khoảng sân nhỏ đầy dương xỉ"
+      },
+      {
+        "slot": "[habit_detail]",
+        "meaningVi": "Việc bạn làm khi ở góc đó",
+        "sampleFillEn": "order an iced black coffee and read for an hour on rainy Sunday afternoons",
+        "sampleFillVi": "gọi một ly đen đá và ngồi đọc sách cả tiếng vào những chiều Chủ nhật mưa"
+      },
+      {
+        "slot": "[short_memory]",
+        "meaningVi": "Một mẩu ký ức nhỏ tại nơi này",
+        "sampleFillEn": "finishing an entire novel there while waiting out a summer downpour",
+        "sampleFillVi": "đọc xong trọn một cuốn tiểu thuyết ở đó trong lúc chờ tạnh cơn mưa rào mùa hè"
+      },
+      {
+        "slot": "[busier_alternative]",
+        "meaningVi": "Không gian ồn ào thường thấy để đối chiếu",
+        "sampleFillEn": "loud chain coffee shops in shopping malls",
+        "sampleFillVi": "các chuỗi quán cà phê ồn ào trong trung tâm thương mại"
+      },
+      {
+        "slot": "[emotional_payoff]",
+        "meaningVi": "Giá trị thư giãn mang lại",
+        "sampleFillEn": "slow down and feel at home even in the middle of the city",
+        "sampleFillVi": "sống chậm lại và thấy thân thuộc như ở nhà ngay giữa lòng thành phố"
+      }
+    ],
+    "whenToUseVi": "Dùng cho hầu hết đề tả quán cà phê, chợ sáng, làng chài, vườn thực vật, con phố đi bộ hoặc căn bếp gia đình.",
+    "whenNotToUseVi": "Không dùng nguyên cụm 'Hidden away' cho một quảng trường khổng lồ hay địa điểm nổi tiếng quá đông đúc (lúc đó đổi sang 'Set right along...' hoặc 'Overlooking...').",
+    "appliedExample": {
+      "promptEn": "Describe a quiet cafe or restaurant you like to go to. You should say: where it is, what it looks and smells like, what you usually do there, and why you prefer it over other places.",
+      "promptVi": "Hãy mô tả một quán cà phê hoặc nhà hàng yên tĩnh bạn thích lui tới. Bạn nên nói: nó ở đâu, trông và có mùi vị ra sao, bạn thường làm gì ở đó và vì sao bạn thích nó hơn những nơi khác.",
+      "filledOutputEn": "Hidden away down a narrow, shaded alleyway just off a busy main road, there's a tiny independent book cafe, a spot I've been visiting since my final year of college. From the main street, you would walk right past it unless someone showed you the small wooden signboard covered in ivy. What gives the place its charm is the mix of warm wooden bookshelves reaching up to the ceiling and the smell of roasted coffee beans with soft acoustic music playing in the background. My favourite corner is a low window table overlooking a small courtyard full of ferns, where I usually order an iced black coffee and read for an hour on rainy Sunday afternoons. I even remember finishing an entire novel there while waiting out a sudden summer downpour, and the owner brought out a small plate of roasted pumpkin seeds on the house. Unlike loud chain coffee shops in shopping malls, this place lets me slow down and feel at home even in the middle of the city.",
+      "filledSentences": [
+        {
+          "en": "Hidden away down a narrow, shaded alleyway just off a busy main road, there's a tiny independent book cafe, a spot I've been visiting since my final year of college.",
+          "vi": "Nép mình trong một con hẻm nhỏ rợp bóng cây ngay sau trục đường lớn đông đúc, có một quán cà phê sách nhỏ xinh mà tôi hay ghé từ năm cuối đại học."
+        },
+        {
+          "en": "From the main street, you would walk right past it unless someone showed you the small wooden signboard covered in ivy.",
+          "vi": "Từ mặt đường lớn, bạn rất dễ đi lướt qua nếu không có ai chỉ cho tấm biển gỗ nhỏ phủ dây leo."
+        },
+        {
+          "en": "What gives the place its charm is the mix of warm wooden bookshelves reaching up to the ceiling and the smell of roasted coffee beans with soft acoustic music playing in the background.",
+          "vi": "Điều tạo nên nét cuốn hút cho nơi này là sự kết hợp giữa những kệ sách gỗ ấm áp cao sát trần và mùi cà phê rang quyện với tiếng nhạc acoustic dịu nhẹ phía sau."
+        },
+        {
+          "en": "My favourite corner is a low window table overlooking a small courtyard full of ferns, where I usually order an iced black coffee and read for an hour on rainy Sunday afternoons.",
+          "vi": "Góc yêu thích của tôi là chiếc bàn thấp bên cửa sổ nhìn ra khoảng sân nhỏ đầy dương xỉ, nơi tôi hay gọi một ly đen đá và ngồi đọc sách cả tiếng vào những chiều Chủ nhật mưa."
+        },
+        {
+          "en": "I even remember finishing an entire novel there while waiting out a sudden summer downpour, and the owner brought out a small plate of roasted pumpkin seeds on the house.",
+          "vi": "Tôi còn nhớ lần đọc xong trọn một cuốn tiểu thuyết ở đó trong lúc chờ tạnh cơn mưa rào bất chợt mùa hè, và anh chủ quán còn mang tặng thêm một đĩa hạt bí rang nhỏ."
+        },
+        {
+          "en": "Unlike loud chain coffee shops in shopping malls, this place lets me slow down and feel at home even in the middle of the city.",
+          "vi": "Khác với các chuỗi quán cà phê ồn ào trong trung tâm thương mại, chỗ này cho phép tôi sống chậm lại và thấy thân thuộc như ở nhà ngay giữa lòng thành phố."
+        }
+      ],
+      "analysisVi": "Kết cấu không gian đi từ ngoài hẻm vào bên trong quán, sử dụng đủ chi tiết nhìn - ngửi - nghe và lồng mẩu ký ức thực tế khiến bài nói tự nhiên, thuyết phục."
+    },
+    "commonMistakesVi": [
+      "Tả không gian nhưng quên nhắc bản thân có kỷ niệm hoặc thói quen gì gắn với chỗ đó.",
+      "Dùng từ ngữ quá văn hoa kiểu sách hướng dẫn du lịch ('a breathtaking paradise of serenity')."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho cue card tả một khu chợ sáng ven sông nhộn nhịp.",
+      "newPromptEn": "Describe a traditional market you visited. You should say: where it is, what you saw and heard there, what you bought or ate, and how you felt about the atmosphere.",
+      "newPromptVi": "Hãy mô tả một khu chợ truyền thống bạn từng ghé. Bạn nên nói: chợ ở đâu, bạn nhìn và nghe thấy gì, bạn đã mua hay ăn gì và cảm nhận bầu không khí thế nào.",
+      "slotHintsVi": [
+        "Mở bằng 'Set right along the riverbank...' thay cho 'Hidden away'.",
+        "Tả màu sắc rau củ tươi, tiếng rao buổi sớm và mùi nước dùng bún cá nóng.",
+        "Kể một góc sạp quen nơi bạn ăn sáng cùng người thân."
+      ],
+      "sampleAdaptedEn": "Set right along the riverbank on the edge of town, there's an early morning market, a spot I've been visiting since I was a child with my aunt. What gives the place its charm is the mix of colourful baskets of fresh greens and the lively hum of vendors chatting while warm steam rises from noodle stalls. My favourite corner is a small wooden bench near the pier, where I usually grab a bowl of fish noodle soup at six-thirty before the heat kicks in. I even remember bargaining playfully for a bunch of ripe mangoes and getting two extra for free. Unlike sterile supermarket aisles, this place lets me feel the real heartbeat of the neighbourhood.",
+      "sampleAdaptedVi": "Nằm ngay dọc bờ sông ở rìa thị trấn, có một khu chợ sáng sớm mà tôi hay ghé từ hồi nhỏ cùng dì. Điều tạo nên nét cuốn hút cho nơi này là sự hòa quyện giữa những rổ rau xanh tươi rực màu và tiếng trò chuyện rôm rả của các cô bán hàng khi làn khói ấm bốc lên từ mấy hàng bún. Góc yêu thích của tôi là chiếc ghế gỗ nhỏ gần bến thuyền, nơi tôi hay ăn một tô bún cá lúc sáu giờ rưỡi sáng trước khi trời nắng gắt. Tôi còn nhớ lần trả giá vui vẻ cho một chùm xoài chín rồi được cô bán hàng cho thêm hai quả. Khác với những lối đi siêu thị lạnh lẽo, chỗ này cho tôi cảm nhận rõ nhịp sống thật của khu phố."
+    },
+    "testedPromptIds": [
+      "sp2-011",
+      "sp2-013",
+      "sp2-014",
+      "sp2-017",
+      "sp2-020"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a handmade gift or piece of clothing you treasure.",
+      "promptVi": "Hãy mô tả một món quà thủ công hoặc món quần áo bạn rất trân trọng.",
+      "whyUnsuitableVi": "Đề bài hỏi về một đồ vật cá nhân cụ thể (nguồn gốc, chất liệu, công dụng), không phải một không gian hay địa điểm.",
+      "recommendedAlternativeGroupKey": "object_tech_utility"
+    }
+  },
+  {
+    "id": "tpl-sp2-place_spatial_memory-l3",
+    "skill": "speaking_part_2",
+    "groupKey": "place_spatial_memory",
+    "groupTitleVi": "Không gian và ký ức địa điểm (Place & Spatial Memory)",
+    "groupTitleEn": "Place and Spatial Memory",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 tạo chiều sâu cho bài tả địa điểm bằng cách dùng 'ánh sáng và thời gian trong ngày' để làm không gian chuyển động, đồng thời kết nối không gian vật lý với cảm giác gắn bó hoặc thay đổi qua thời gian.",
+    "sections": [
+      {
+        "key": "atmospheric_setting",
+        "labelVi": "Mở đầu bằng khung cảnh sống động",
+        "purposeVi": "Dẫn người nghe tới địa điểm gắn với một khung giờ đặc biệt (sương sớm, hoàng hôn, sau cơn mưa).",
+        "templateEn": "If I had to describe a place that stays vivid in my memory, it would be [place_name], especially [ideal_time].",
+        "translationVi": "Nếu phải tả một nơi còn đọng rất rõ trong trí nhớ tôi, đó là [tên địa điểm], nhất là vào [thời điểm đẹp nhất].",
+        "fixedPhrases": [
+          "a place that stays vivid in my memory, it would be",
+          "especially"
+        ]
+      },
+      {
+        "key": "spatial_progression",
+        "labelVi": "Chuyển động ánh nhìn trong không gian",
+        "purposeVi": "Dẫn mắt người nghe đi từ cảnh rộng bên ngoài tới chi tiết cận cảnh.",
+        "templateEn": "Positioned [geographical_frame], the place stretches from [wide_view] down to [close_detail], creating [visual_effect].",
+        "translationVi": "Nằm ở [khung địa lý], nơi đây trải dài từ [cảnh rộng] xuống tới [chi tiết gần], tạo nên [hiệu ứng thị giác].",
+        "fixedPhrases": [
+          "stretches from",
+          "down to"
+        ]
+      },
+      {
+        "key": "memory_intersection",
+        "labelVi": "Giao điểm giữa không gian và con người",
+        "purposeVi": "Nói về cách mọi người (hoặc chính bạn) sinh hoạt trong không gian đó để bức tranh không bị tĩnh.",
+        "templateEn": "What makes the space feel alive is watching [human_activity] while I [personal_action].",
+        "translationVi": "Điều khiến không gian có hồn là được ngắm [hoạt động con người] trong lúc tôi [hành động cá nhân].",
+        "fixedPhrases": [
+          "What makes the space feel alive is"
+        ]
+      },
+      {
+        "key": "enduring_pull",
+        "labelVi": "Sức hút bền bỉ theo thời gian",
+        "purposeVi": "Chốt lại vì sao bạn luôn muốn quay lại nơi đó khi cần cân bằng.",
+        "templateEn": "Even though [minor_change_or_distance], returning there always resets [mental_state].",
+        "translationVi": "Dù [sự thay đổi nhỏ hoặc khoảng cách xa], mỗi lần quay lại đó đều giúp tôi cân bằng lại [trạng thái tinh thần].",
+        "fixedPhrases": [
+          "returning there always resets"
+        ]
+      }
+    ],
+    "fullTemplateEn": "If I had to describe a place that stays vivid in my memory, it would be [place_name], especially [ideal_time]. Positioned [geographical_frame], the place stretches from [wide_view] down to [close_detail], creating [visual_effect]. What makes the space feel alive is watching [human_activity] while I [personal_action]. Even though [minor_change_or_distance], returning there always resets [mental_state].",
+    "fullTranslationVi": "Nếu phải tả một nơi còn đọng rất rõ trong trí nhớ tôi, đó là [tên địa điểm], nhất là vào [thời điểm đẹp nhất]. Nằm ở [khung địa lý], nơi đây trải dài từ [cảnh rộng] xuống tới [chi tiết gần], tạo nên [hiệu ứng thị giác]. Điều khiến không gian có hồn là được ngắm [hoạt động con người] trong lúc tôi [hành động cá nhân]. Dù [sự thay đổi nhỏ hoặc khoảng cách xa], mỗi lần quay lại đó đều giúp tôi cân bằng lại [trạng thái tinh thần].",
+    "variableSlots": [
+      {
+        "slot": "[place_name]",
+        "meaningVi": "Địa điểm thiên nhiên, làng quê, khu vườn hoặc góc phố",
+        "sampleFillEn": "a quiet fishing village tucked along a curved bay in central Vietnam",
+        "sampleFillVi": "một làng chài yên tĩnh nép mình dọc theo vịnh cong ở miền Trung"
+      },
+      {
+        "slot": "[ideal_time]",
+        "meaningVi": "Thời điểm đẹp nhất trong ngày hoặc mùa",
+        "sampleFillEn": "just after sunrise when the water is still glassy",
+        "sampleFillVi": "ngay sau bình minh khi mặt biển còn phẳng lặng như gương"
+      },
+      {
+        "slot": "[geographical_frame]",
+        "meaningVi": "Vị trí địa lý tổng thể",
+        "sampleFillEn": "at the foot of two rocky headlands",
+        "sampleFillVi": "dưới chân hai mỏm đá nhô ra biển"
+      },
+      {
+        "slot": "[wide_view]",
+        "meaningVi": "Tầm nhìn xa rộng",
+        "sampleFillEn": "rows of painted wooden boats anchored offshore",
+        "sampleFillVi": "hàng dài những chiếc thuyền gỗ sơn màu neo ngoài khơi"
+      },
+      {
+        "slot": "[close_detail]",
+        "meaningVi": "Chi tiết cận cảnh rõ nét",
+        "sampleFillEn": "narrow stone lanes drying blue fishing nets in front of tiled houses",
+        "sampleFillVi": "những ngõ đá hẹp phơi lưới đánh cá màu xanh trước dãy nhà mái ngói"
+      },
+      {
+        "slot": "[visual_effect]",
+        "meaningVi": "Ấn tượng thị giác chung",
+        "sampleFillEn": "a scene that feels completely untouched by tourist crowds",
+        "sampleFillVi": "một khung cảnh gần như chưa bị ảnh hưởng bởi đám đông du lịch"
+      },
+      {
+        "slot": "[human_activity]",
+        "meaningVi": "Sinh hoạt đời thường của người địa phương",
+        "sampleFillEn": "fishermen sorting silver catch into bamboo baskets",
+        "sampleFillVi": "ngư dân phân loại mẻ cá bạc vào những rổ tre"
+      },
+      {
+        "slot": "[personal_action]",
+        "meaningVi": "Việc bạn làm trong khung cảnh đó",
+        "sampleFillEn": "walk barefoot along the damp sand with a warm cup of coffee",
+        "sampleFillVi": "đi chân trần trên nền cát ẩm với ly cà phê ấm trên tay"
+      },
+      {
+        "slot": "[minor_change_or_distance]",
+        "meaningVi": "Khoảng cách hoặc bất tiện nhỏ",
+        "sampleFillEn": "it takes a four-hour train ride to get there",
+        "sampleFillVi": "phải đi tàu bốn tiếng mới tới nơi"
+      },
+      {
+        "slot": "[mental_state]",
+        "meaningVi": "Cảm giác tinh thần được làm mới",
+        "sampleFillEn": "my sense of perspective after months of city noise",
+        "sampleFillVi": "nhịp cân bằng của tôi sau nhiều tháng nghe tiếng ồn đô thị"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các đề tả vùng quê, vườn thực vật cao nguyên, đỉnh núi mùa gặt, làng ven biển hoặc phố đi bộ ven hồ.",
+    "whenNotToUseVi": "Không dùng nếu bạn chưa từng tới nơi đó và thiếu chi tiết cụ thể (lúc đó hãy chuyển về một không gian quen thuộc trong thành phố của bạn).",
+    "appliedExample": {
+      "promptEn": "Describe a peaceful place near water, such as a seaside village or lakeside path, that you visited. You should say: where it is, what you saw there, what you did, and explain why it left a strong impression on you.",
+      "promptVi": "Hãy mô tả một nơi yên bình gần mặt nước, như một ngôi làng ven biển hay lối đi ven hồ mà bạn từng ghé. Bạn nên nói: nó ở đâu, bạn thấy gì, bạn đã làm gì và giải thích vì sao nó để lại ấn tượng mạnh.",
+      "filledOutputEn": "If I had to describe a place that stays vivid in my memory, it would be a quiet fishing village tucked along a curved bay in central Vietnam, especially just after sunrise when the water is still glassy. I stumbled across it three summers ago while taking a slow coastal route with a cousin. Positioned at the foot of two rocky headlands, the village stretches from rows of painted wooden boats anchored offshore down to narrow stone lanes drying blue fishing nets in front of weathered tiled houses, creating a scene that feels completely untouched by tourist crowds. Because there are no big resorts around, you mostly hear gentle waves and distant scooter engines rather than loud music. What makes the space feel alive is watching fishermen sorting silver catch into bamboo baskets while I walk barefoot along the damp sand with a warm cup of coffee from a tiny corner stall. Even though it takes a four-hour train ride to get there, returning there always resets my sense of perspective after months of city noise.",
+      "filledSentences": [
+        {
+          "en": "If I had to describe a place that stays vivid in my memory, it would be a quiet fishing village tucked along a curved bay in central Vietnam, especially just after sunrise when the water is still glassy.",
+          "vi": "Nếu phải tả một nơi còn đọng rất rõ trong trí nhớ tôi, đó là một làng chài yên tĩnh nép mình dọc theo vịnh cong ở miền Trung, nhất là ngay sau bình minh khi mặt biển còn phẳng lặng như gương."
+        },
+        {
+          "en": "I stumbled across it three summers ago while taking a slow coastal route with a cousin.",
+          "vi": "Tôi tình cờ ghé qua nơi này ba mùa hè trước trong lúc chạy xe chầm chậm theo cung đường ven biển cùng anh họ."
+        },
+        {
+          "en": "Positioned at the foot of two rocky headlands, the village stretches from rows of painted wooden boats anchored offshore down to narrow stone lanes drying blue fishing nets in front of weathered tiled houses, creating a scene that feels completely untouched by tourist crowds.",
+          "vi": "Nằm dưới chân hai mỏm đá nhô ra biển, ngôi làng trải dài từ những hàng thuyền gỗ sơn màu neo ngoài khơi vào tới các ngõ đá hẹp phơi lưới xanh trước dãy nhà ngói cũ, tạo nên khung cảnh gần như chưa bị đám đông du lịch chạm tới."
+        },
+        {
+          "en": "Because there are no big resorts around, you mostly hear gentle waves and distant scooter engines rather than loud music.",
+          "vi": "Vì quanh đó không có khu nghỉ dưỡng lớn nên bạn chủ yếu nghe tiếng sóng vỗ nhẹ và tiếng xe máy từ xa chứ không phải nhạc ồn ào."
+        },
+        {
+          "en": "What makes the space feel alive is watching fishermen sorting silver catch into bamboo baskets while I walk barefoot along the damp sand with a warm cup of coffee from a tiny corner stall.",
+          "vi": "Điều khiến không gian có hồn là được ngắm ngư dân phân loại mẻ cá bạc vào rổ tre trong lúc tôi đi chân trần trên nền cát ẩm với ly cà phê ấm mua từ quán góc phố."
+        },
+        {
+          "en": "Even though it takes a four-hour train ride to get there, returning there always resets my sense of perspective after months of city noise.",
+          "vi": "Dù phải đi tàu bốn tiếng mới tới nơi, mỗi lần quay lại đó đều giúp tôi cân bằng lại nhịp sống sau nhiều tháng nghe tiếng ồn đô thị."
+        }
+      ],
+      "analysisVi": "Cách dẫn góc nhìn từ ngoài khơi vào tới ngõ đá và sinh hoạt buổi sáng tạo nên dòng chảy không gian rất mượt, từ vựng tự nhiên và giàu hình ảnh."
+    },
+    "commonMistakesVi": [
+      "Tả phong cảnh đẹp nhưng hoàn toàn vắng bóng con người hay hoạt động của bản thân.",
+      "Dùng tính từ quá trừu tượng như 'magnificently breathtaking' nghe gượng khi nói."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 cho một khu vườn thực vật trên cao nguyên nhiều sương.",
+      "newPromptEn": "Describe a garden or natural park you visited and enjoyed. You should say: where it is located, what plants and features it has, what you did there, and why you remember it.",
+      "newPromptVi": "Hãy mô tả một khu vườn hoặc công viên thiên nhiên bạn từng thăm và rất thích. Bạn nên nói: nó nằm ở đâu, có cây cối và điểm nhấn gì, bạn đã làm gì ở đó và vì sao bạn nhớ mãi.",
+      "slotHintsVi": [
+        "Đặt bối cảnh buổi sáng sớm có sương mù nhẹ trên sườn đồi.",
+        "Tả tầm nhìn từ đồi thông rộng xuống thảm dương xỉ và lối đi lát đá phủ rêu.",
+        "Gắn với hoạt động đi bộ chậm và trò chuyện nhỏ giọng với người đi cùng."
+      ],
+      "sampleAdaptedEn": "If I had to describe a place that stays vivid in my memory, it would be a misty botanical garden in the highlands, especially early on a cool autumn morning. Positioned along a gentle hillside, the garden stretches from tall pine groves under drifting fog down to shaded stone paths lined with wild orchids and ferns, creating a scene that feels quiet and timeless. What makes the space feel alive is watching elderly gardeners misting glass greenhouses while I stroll slowly along the wooden boardwalk taking photos. Even though it takes a long overnight bus trip to get there, returning there always resets my energy after stressful work months.",
+      "sampleAdaptedVi": "Nếu phải tả một nơi còn đọng rất rõ trong trí nhớ tôi, đó là một khu vườn thực vật trên vùng cao nguyên nhiều sương, nhất là vào sáng sớm mùa thu se lạnh. Nằm dọc theo sườn đồi thoai thoải, khu vườn trải dài từ những rặng thông cao ẩn trong sương mù xuống tới lối đá rợp bóng đầy phong lan rừng và dương xỉ, tạo nên khung cảnh tĩnh lặng tách biệt với thời gian. Điều khiến không gian có hồn là được nhìn các bác làm vườn lớn tuổi tưới sương trong nhà kính trong lúc tôi đi dạo chậm rãi trên lối gỗ và chụp vài bức ảnh. Dù phải đi xe khách đêm khá xa mới tới, mỗi lần quay lại đó đều giúp tôi nạp lại năng lượng sau những tháng làm việc căng thẳng."
+    },
+    "testedPromptIds": [
+      "sp2-013",
+      "sp2-014",
+      "sp2-015",
+      "sp2-018",
+      "sp2-020"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a childhood story book you still remember clearly.",
+      "promptVi": "Hãy mô tả một cuốn truyện tuổi thơ bạn vẫn nhớ rất rõ.",
+      "whyUnsuitableVi": "Đề bài hỏi về nội dung và ý nghĩa của một cuốn sách (đối tượng đọc/vật phẩm), không phải một không gian vật lý.",
+      "recommendedAlternativeGroupKey": "object_tech_utility"
+    }
+  },
+  {
+    "id": "tpl-sp2-object_tech_utility-l1",
+    "skill": "speaking_part_2",
+    "groupKey": "object_tech_utility",
+    "groupTitleVi": "Đồ vật, công nghệ và tính hữu dụng (Object & Tech Utility)",
+    "groupTitleEn": "Object, Tech, and Utility",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn tả một đồ vật, thiết bị hoặc cuốn sách theo 4 ý rất gọn: món đồ đó là gì và từ đâu có, hình dáng đơn giản ra sao, bạn dùng nó vào việc gì hằng ngày và vì sao bạn sẽ thấy thiếu nếu không có nó.",
+    "sections": [
+      {
+        "key": "item_origin",
+        "labelVi": "Tên đồ vật và nguồn gốc",
+        "purposeVi": "Giới thiệu món đồ và nói ngắn bạn mua hoặc được tặng khi nào.",
+        "templateEn": "A useful item I rely on almost every day is [item_name], which I [how_acquired] about [time_ago].",
+        "translationVi": "Một món đồ hữu ích tôi dùng gần như mỗi ngày là [tên món đồ], món này tôi [cách có được] cách đây khoảng [thời gian].",
+        "fixedPhrases": [
+          "A useful item I rely on almost every day is"
+        ]
+      },
+      {
+        "key": "simple_look",
+        "labelVi": "Hình dáng và tính năng chính",
+        "purposeVi": "Mô tả ngắn kích thước, màu sắc hoặc tính năng dễ nhớ nhất.",
+        "templateEn": "It's [size_and_look], and the best feature is [main_feature].",
+        "translationVi": "Nó có [kích thước và vẻ ngoài], và điểm hay nhất là [tính năng chính].",
+        "fixedPhrases": [
+          "and the best feature is"
+        ]
+      },
+      {
+        "key": "daily_use",
+        "labelVi": "Cách sử dụng thực tế",
+        "purposeVi": "Kể cụ thể bạn dùng nó vào lúc nào và giúp việc gì nhanh hơn.",
+        "templateEn": "I usually use it when [use_situation], because it helps me [practical_help].",
+        "translationVi": "Tôi thường dùng nó khi [tình huống sử dụng], vì nó giúp tôi [hỗ trợ thực tế].",
+        "fixedPhrases": [
+          "I usually use it when",
+          "because it helps me"
+        ]
+      },
+      {
+        "key": "why_essential",
+        "labelVi": "Lý do không thể thiếu",
+        "purposeVi": "Trả lời ý cuối bằng câu điều kiện đơn giản ('nếu hỏng hoặc mất thì sao').",
+        "templateEn": "Honestly, if it broke tomorrow, I'd really miss it because [dependence_reason].",
+        "translationVi": "Thật lòng mà nói, nếu ngày mai nó hỏng chắc tôi sẽ rất nhớ nó vì [lý do gắn bó].",
+        "fixedPhrases": [
+          "Honestly, if it broke tomorrow, I'd really miss it because"
+        ]
+      }
+    ],
+    "fullTemplateEn": "A useful item I rely on almost every day is [item_name], which I [how_acquired] about [time_ago]. It's [size_and_look], and the best feature is [main_feature]. I usually use it when [use_situation], because it helps me [practical_help]. Honestly, if it broke tomorrow, I'd really miss it because [dependence_reason].",
+    "fullTranslationVi": "Một món đồ hữu ích tôi dùng gần như mỗi ngày là [tên món đồ], món này tôi [cách có được] cách đây khoảng [thời gian]. Nó có [kích thước và vẻ ngoài], và điểm hay nhất là [tính năng chính]. Tôi thường dùng nó khi [tình huống sử dụng], vì nó giúp tôi [hỗ trợ thực tế]. Thật lòng mà nói, nếu ngày mai nó hỏng chắc tôi sẽ rất nhớ nó vì [lý do gắn bó].",
+    "variableSlots": [
+      {
+        "slot": "[item_name]",
+        "meaningVi": "Tên đồ vật hoặc thiết bị",
+        "sampleFillEn": "my adjustable LED desk lamp",
+        "sampleFillVi": "chiếc đèn bàn LED điều chỉnh độ sáng của tôi"
+      },
+      {
+        "slot": "[how_acquired]",
+        "meaningVi": "Cách bạn có được món đồ",
+        "sampleFillEn": "bought online after moving into my current flat",
+        "sampleFillVi": "mua trên mạng sau khi chuyển vào căn hộ hiện tại"
+      },
+      {
+        "slot": "[time_ago]",
+        "meaningVi": "Thời gian sở hữu",
+        "sampleFillEn": "a year and a half ago",
+        "sampleFillVi": "một năm rưỡi trước"
+      },
+      {
+        "slot": "[size_and_look]",
+        "meaningVi": "Mô tả ngắn ngoại hình",
+        "sampleFillEn": "slim, matte white, and light enough to move around easily",
+        "sampleFillVi": "mảnh, màu trắng nhám và đủ nhẹ để di chuyển dễ dàng"
+      },
+      {
+        "slot": "[main_feature]",
+        "meaningVi": "Tính năng thực tế nhất",
+        "sampleFillEn": "its touch bar that switches between cool white light and warm yellow light",
+        "sampleFillVi": "thanh cảm ứng chuyển đổi giữa ánh sáng trắng mát và ánh sáng vàng ấm"
+      },
+      {
+        "slot": "[use_situation]",
+        "meaningVi": "Hoàn cảnh sử dụng hằng ngày",
+        "sampleFillEn": "I study or read late in the evening",
+        "sampleFillVi": "tôi học bài hoặc đọc sách vào buổi tối muộn"
+      },
+      {
+        "slot": "[practical_help]",
+        "meaningVi": "Lợi ích cụ thể",
+        "sampleFillEn": "focus on my desk without straining my eyes or keeping my roommate awake",
+        "sampleFillVi": "tập trung ở bàn mà không bị mỏi mắt hay làm bạn cùng phòng mất ngủ"
+      },
+      {
+        "slot": "[dependence_reason]",
+        "meaningVi": "Lý do thấy thiếu nếu không có nó",
+        "sampleFillEn": "the ceiling light in my room is way too harsh at night",
+        "sampleFillVi": "đèn trần trong phòng tôi quá chói vào ban đêm"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các đề tả đồ gia dụng, đèn bàn, nồi cơm điện, tai nghe, đồng hồ hoặc vật dụng cá nhân quen thuộc.",
+    "whenNotToUseVi": "Không dùng nếu cue card yêu cầu mô tả một món ăn hay một kỷ niệm du lịch.",
+    "appliedExample": {
+      "promptEn": "Describe a practical household item or piece of equipment you use often. You should say: what it is, when you got it, what it looks like, and explain why it is useful to you.",
+      "promptVi": "Hãy mô tả một vật dụng gia đình hoặc thiết bị thực tế bạn dùng thường xuyên. Bạn nên nói: nó là gì, bạn có nó khi nào, trông ra sao và giải thích vì sao nó hữu ích với bạn.",
+      "filledOutputEn": "A useful item I rely on almost every day is my adjustable LED desk lamp, which I bought online after moving into my current flat about a year and a half ago. Before that, I used to work under an old overhead bulb that left shadows across my notebook. This lamp is slim, matte white, and light enough to move around easily, with a flexible neck that bends in any direction. The best feature is its touch bar on the base that switches smoothly between cool white light and warm yellow light. I usually use the bright white mode in the afternoon when I'm working on spreadsheets, and then tap it down to warm light when I read before sleep, because it helps me focus without straining my eyes or keeping my roommate awake. It even has a tiny USB port at the back for charging my phone. Honestly, if it broke tomorrow, I'd really miss it because the ceiling light in my room is way too harsh at night.",
+      "filledSentences": [
+        {
+          "en": "A useful item I rely on almost every day is my adjustable LED desk lamp, which I bought online after moving into my current flat about a year and a half ago.",
+          "vi": "Một món đồ hữu ích tôi dùng gần như mỗi ngày là chiếc đèn bàn LED điều chỉnh được, món này tôi mua trên mạng sau khi chuyển vào căn hộ hiện tại khoảng một năm rưỡi trước."
+        },
+        {
+          "en": "Before that, I used to work under an old overhead bulb that left shadows across my notebook.",
+          "vi": "Trước đó, tôi từng làm việc dưới một bóng đèn trần cũ hay tạo bóng đổ ngang quyển vở."
+        },
+        {
+          "en": "This lamp is slim, matte white, and light enough to move around easily, with a flexible neck that bends in any direction.",
+          "vi": "Chiếc đèn này dáng mảnh, màu trắng nhám và đủ nhẹ để di chuyển dễ dàng, với phần cổ linh hoạt có thể uốn theo mọi hướng."
+        },
+        {
+          "en": "The best feature is its touch bar on the base that switches smoothly between cool white light and warm yellow light.",
+          "vi": "Điểm hay nhất là thanh cảm ứng trên đế đèn cho phép chuyển mượt giữa ánh sáng trắng mát và ánh sáng vàng ấm."
+        },
+        {
+          "en": "I usually use the bright white mode in the afternoon when I'm working on spreadsheets, and then tap it down to warm light when I read before sleep, because it helps me focus without straining my eyes or keeping my roommate awake.",
+          "vi": "Tôi thường bật chế độ sáng trắng vào buổi chiều khi làm bảng tính, rồi chạm giảm xuống ánh sáng vàng ấm lúc đọc sách trước khi ngủ, vì nó giúp tôi tập trung mà không mỏi mắt hay làm bạn cùng phòng thức giấc."
+        },
+        {
+          "en": "It even has a tiny USB port at the back for charging my phone.",
+          "vi": "Nó còn có một cổng USB nhỏ phía sau để sạc điện thoại nữa."
+        },
+        {
+          "en": "Honestly, if it broke tomorrow, I'd really miss it because the ceiling light in my room is way too harsh at night.",
+          "vi": "Thật lòng mà nói, nếu ngày mai nó hỏng chắc tôi sẽ thấy rất thiếu vì đèn trần phòng tôi vào ban đêm chói quá mức."
+        }
+      ],
+      "analysisVi": "Bài nói tập trung vào tính năng dùng thật (đổi tông sáng theo giờ học/đọc) và đối chiếu nhẹ với đèn trần cũ, giúp một đồ vật rất bình thường trở nên dễ nói đủ 2 phút."
+    },
+    "commonMistakesVi": [
+      "Chỉ đọc thông số kỹ thuật khô khan như tờ quảng cáo mà không gắn vào sinh hoạt của mình.",
+      "Quên nói nguồn gốc món đồ (mua ở đâu hoặc ai tặng) dù bullet point có hỏi."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho đề tả một chiếc nồi cơm điện nhỏ gọn có chế độ hẹn giờ.",
+      "newPromptEn": "Describe a kitchen appliance that saves you time. You should say: what it is, how it works, how often you use it, and why you value it.",
+      "newPromptVi": "Hãy mô tả một thiết bị nhà bếp giúp bạn tiết kiệm thời gian. Bạn nên nói: đó là thiết bị gì, hoạt động thế nào, bạn dùng thường xuyên ra sao và vì sao bạn quý nó.",
+      "slotHintsVi": [
+        "Giới thiệu nồi cơm điện mini mua khi bắt đầu sống riêng.",
+        "Tả dáng tròn nhỏ gọn, nắp bấm và màn hình hẹn giờ đơn giản.",
+        "Nêu thói quen hẹn giờ nấu trước khi đi làm về hoặc nấu cháo sáng."
+      ],
+      "sampleAdaptedEn": "A useful item I rely on almost every day is a compact rice cooker with a timer, which I bought when I first moved out on my own two years ago. It's small enough to fit on a narrow counter, with a silver lid and a simple digital timer on the front. I usually use it on busy weekdays to set rice before I leave for work, because it helps me walk into a warm meal ready in the evening. Honestly, if it broke tomorrow, I'd really miss it because I'd end up ordering pricey takeout every night.",
+      "sampleAdaptedVi": "Một món đồ hữu ích tôi dùng gần như mỗi ngày là chiếc nồi cơm điện nhỏ gọn có chế độ hẹn giờ, món tôi mua khi bắt đầu ra ở riêng hai năm trước. Nồi đủ nhỏ để đặt vừa trên kệ bếp hẹp, có nắp bạc và màn hình hẹn giờ đơn giản phía trước. Tôi thường dùng nó vào các ngày bận trong tuần để hẹn giờ nấu cơm trước khi đi làm, vì nhờ vậy tối về tới nhà là có sẵn cơm nóng ăn ngay. Thật lòng mà nói, nếu ngày mai nó hỏng chắc tôi sẽ thấy thiếu lắm vì lại phải đặt đồ ăn ngoài đắt đỏ mỗi tối."
+    },
+    "testedPromptIds": [
+      "sp2-024",
+      "sp2-025",
+      "sp2-027",
+      "sp2-028",
+      "sp2-029"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe an outdoor concert or live show you attended.",
+      "promptVi": "Hãy mô tả một buổi hòa nhạc ngoài trời hoặc buổi biểu diễn trực tiếp bạn từng tham dự.",
+      "whyUnsuitableVi": "Đề bài hỏi về diễn biến và không khí của một sự kiện văn hóa, không phải mô tả cấu tạo và công năng của một món đồ.",
+      "recommendedAlternativeGroupKey": "chronological_experience"
+    }
+  },
+  {
+    "id": "tpl-sp2-object_tech_utility-l2",
+    "skill": "speaking_part_2",
+    "groupKey": "object_tech_utility",
+    "groupTitleVi": "Đồ vật, công nghệ và tính hữu dụng (Object & Tech Utility)",
+    "groupTitleEn": "Object, Tech, and Utility",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định phù hợp với cả đồ công nghệ (tai nghe, máy tính bảng), vật dụng hằng ngày lẫn sách hoặc phim ảnh: bạn kết hợp mô tả thiết kế với một tình huống thực tế chứng minh giá trị của nó và một điểm hạn chế nhỏ để bài nói khách quan, tự nhiên.",
+    "sections": [
+      {
+        "key": "item_context",
+        "labelVi": "Giới thiệu gắn nhu cầu",
+        "purposeVi": "Mở bài bằng vấn đề trước đó khiến bạn tìm mua, đọc hoặc giữ món đồ này.",
+        "templateEn": "One thing I'd hate to be without is [object_or_media], which I ended up getting when [trigger_need].",
+        "translationVi": "Một thứ tôi rất ngại nếu thiếu đi là [đồ vật hoặc sách phim], thứ mà tôi có được khi [nhu cầu phát sinh].",
+        "fixedPhrases": [
+          "One thing I'd hate to be without is",
+          "which I ended up getting when"
+        ]
+      },
+      {
+        "key": "design_or_content",
+        "labelVi": "Đặc điểm thiết kế hoặc nội dung",
+        "purposeVi": "Mô tả ngắn vẻ ngoài gọn gàng hoặc điểm nổi bật nhất về cách vận hành.",
+        "templateEn": "At first, what caught my eye was [notable_feature], and in day-to-day use, [how_it_works].",
+        "translationVi": "Ban đầu, điều thu hút tôi là [điểm nổi bật], còn khi dùng hằng ngày thì [cách hoạt động].",
+        "fixedPhrases": [
+          "what caught my eye was",
+          "and in day-to-day use,"
+        ]
+      },
+      {
+        "key": "proving_scenario",
+        "labelVi": "Tình huống chứng minh giá trị",
+        "purposeVi": "Đưa một ví dụ cụ thể thay vì nói chung chung 'it is very convenient'.",
+        "templateEn": "It really proved its worth when [specific_occasion] - instead of [old_hassle], I could simply [smooth_solution].",
+        "translationVi": "Nó thật sự chứng tỏ giá trị khi [tình huống cụ thể] - thay vì [rắc rối cũ], tôi có thể dễ dàng [giải pháp gọn nhẹ].",
+        "fixedPhrases": [
+          "It really proved its worth when",
+          "instead of"
+        ]
+      },
+      {
+        "key": "balanced_verdict",
+        "labelVi": "Đánh giá cân bằng",
+        "purposeVi": "Nêu thêm một nhược điểm nhỏ (giá hơi cao, nặng, hoặc mau hết pin) rồi chốt lại giá trị tổng thể.",
+        "templateEn": "Of course, it isn't perfect since [minor_flaw], yet overall it's been worth every penny because [lasting_value].",
+        "translationVi": "Tất nhiên nó không hoàn hảo vì [điểm trừ nhỏ], nhưng nhìn chung hoàn toàn đáng giá vì [giá trị lâu dài].",
+        "fixedPhrases": [
+          "Of course, it isn't perfect since",
+          "worth every penny"
+        ]
+      }
+    ],
+    "fullTemplateEn": "One thing I'd hate to be without is [object_or_media], which I ended up getting when [trigger_need]. At first, what caught my eye was [notable_feature], and in day-to-day use, [how_it_works]. It really proved its worth when [specific_occasion] - instead of [old_hassle], I could simply [smooth_solution]. Of course, it isn't perfect since [minor_flaw], yet overall it's been worth every penny because [lasting_value].",
+    "fullTranslationVi": "Một thứ tôi rất ngại nếu thiếu đi là [đồ vật hoặc sách phim], thứ mà tôi có được khi [nhu cầu phát sinh]. Ban đầu, điều thu hút tôi là [điểm nổi bật], còn khi dùng hằng ngày thì [cách hoạt động]. Nó thật sự chứng tỏ giá trị khi [tình huống cụ thể] - thay vì [rắc rối cũ], tôi có thể dễ dàng [giải pháp gọn nhẹ]. Tất nhiên nó không hoàn hảo vì [điểm trừ nhỏ], nhưng nhìn chung hoàn toàn đáng giá vì [giá trị lâu dài].",
+    "variableSlots": [
+      {
+        "slot": "[object_or_media]",
+        "meaningVi": "Món đồ công nghệ hoặc vật dụng chính",
+        "sampleFillEn": "my pair of wireless noise-cancelling headphones",
+        "sampleFillVi": "chiếc tai nghe chống ồn không dây của tôi"
+      },
+      {
+        "slot": "[trigger_need]",
+        "meaningVi": "Nhu cầu thúc đẩy mua hoặc sử dụng",
+        "sampleFillEn": "I started working in a noisy open-plan office last year",
+        "sampleFillVi": "tôi bắt đầu làm việc trong một văn phòng mở khá ồn hồi năm ngoái"
+      },
+      {
+        "slot": "[notable_feature]",
+        "meaningVi": "Đặc điểm thiết kế hoặc tính năng thu hút",
+        "sampleFillEn": "the soft over-ear cushions and clean dark-grey finish",
+        "sampleFillVi": "phần đệm tai êm và lớp vỏ xám đậm gọn gàng"
+      },
+      {
+        "slot": "[how_it_works]",
+        "meaningVi": "Cách dùng thực tế mỗi ngày",
+        "sampleFillEn": "the active noise cancelling cuts out chatter and traffic hum at the press of one button",
+        "sampleFillVi": "chế độ chống ồn chủ động lọc bớt tiếng nói chuyện và tiếng xe cộ chỉ bằng một nút bấm"
+      },
+      {
+        "slot": "[specific_occasion]",
+        "meaningVi": "Tình huống cụ thể chứng minh công dụng",
+        "sampleFillEn": "I had to revise for a certification exam on a crowded overnight train",
+        "sampleFillVi": "tôi phải ôn thi chứng chỉ trên một chuyến tàu đêm đông đúc"
+      },
+      {
+        "slot": "[old_hassle]",
+        "meaningVi": "Vấn đề khó chịu trước kia",
+        "sampleFillEn": "getting distracted every two minutes by announcements and phone calls",
+        "sampleFillVi": "cứ hai phút lại bị phân tâm bởi tiếng loa thông báo và điện thoại"
+      },
+      {
+        "slot": "[smooth_solution]",
+        "meaningVi": "Trải nghiệm nhẹ nhàng có được",
+        "sampleFillEn": "put on light instrumental music and get through three full chapters peacefully",
+        "sampleFillVi": "bật nhạc không lời nhẹ và đọc trọn ba chương sách trong yên tĩnh"
+      },
+      {
+        "slot": "[minor_flaw]",
+        "meaningVi": "Điểm bất tiện nhỏ có thật",
+        "sampleFillEn": "my ears can get a bit warm after wearing them for three hours straight",
+        "sampleFillVi": "tai hơi bị nóng nếu đeo liên tục quá ba tiếng"
+      },
+      {
+        "slot": "[lasting_value]",
+        "meaningVi": "Lợi ích lớn nhất mang lại",
+        "sampleFillEn": "it creates a quiet bubble wherever I happen to be",
+        "sampleFillVi": "nó tạo ra một khoảng không gian yên tĩnh bất cứ nơi đâu tôi ngồi"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các đề về thiết bị điện tử bạn hay dùng, món đồ mua hơi đắt nhưng xứng đáng, cuốn sách tâm lý hoặc ứng dụng giúp cải thiện thói quen.",
+    "whenNotToUseVi": "Không dùng câu 'worth every penny' nếu đề bài là món đồ gia truyền vô giá do ông bà để lại (hãy đổi thành 'it means a great deal to me' thay vì nhắc tiền bạc).",
+    "appliedExample": {
+      "promptEn": "Describe a piece of technology you find very useful. You should say: what it is, when you got it, how you use it, and explain why it is important to you.",
+      "promptVi": "Hãy mô tả một thiết bị công nghệ bạn thấy rất hữu ích. Bạn nên nói: đó là thiết bị gì, bạn có nó khi nào, dùng thế nào và giải thích vì sao nó quan trọng với bạn.",
+      "filledOutputEn": "One thing I'd hate to be without is my pair of wireless noise-cancelling headphones, which I ended up getting when I started working in a noisy open-plan office last year. At first, what caught my eye was the soft over-ear cushions and clean dark-grey finish, and in day-to-day use, the active noise cancelling cuts out background chatter and traffic hum at the press of one button. It really proved its worth when I had to revise for a certification exam on a crowded overnight train. Instead of getting distracted every two minutes by loudspeaker announcements and nearby phone calls, I could simply put on light instrumental music and get through three full chapters peacefully. I also use them for morning podcasts while making coffee without tangling up any cables. Of course, they aren't perfect since my ears can get a bit warm after wearing them for three hours straight, yet overall they've been worth every penny because they create a quiet bubble wherever I happen to be.",
+      "filledSentences": [
+        {
+          "en": "One thing I'd hate to be without is my pair of wireless noise-cancelling headphones, which I ended up getting when I started working in a noisy open-plan office last year.",
+          "vi": "Một thứ tôi rất ngại nếu thiếu đi là chiếc tai nghe chống ồn không dây, thứ tôi mua khi bắt đầu làm việc trong một văn phòng mở khá ồn hồi năm ngoái."
+        },
+        {
+          "en": "At first, what caught my eye was the soft over-ear cushions and clean dark-grey finish, and in day-to-day use, the active noise cancelling cuts out background chatter and traffic hum at the press of one button.",
+          "vi": "Ban đầu điều thu hút tôi là phần đệm tai êm và lớp vỏ xám đậm gọn gàng, còn khi dùng hằng ngày thì chế độ chống ồn chủ động lọc bớt tiếng nói chuyện xung quanh và tiếng xe cộ chỉ bằng một nút bấm."
+        },
+        {
+          "en": "It really proved its worth when I had to revise for a certification exam on a crowded overnight train.",
+          "vi": "Nó thật sự chứng tỏ giá trị khi tôi phải ôn thi chứng chỉ trên một chuyến tàu đêm đông đúc."
+        },
+        {
+          "en": "Instead of getting distracted every two minutes by loudspeaker announcements and nearby phone calls, I could simply put on light instrumental music and get through three full chapters peacefully.",
+          "vi": "Thay vì cứ hai phút lại bị phân tâm bởi tiếng loa thông báo và điện thoại xung quanh, tôi có thể bật nhạc không lời nhẹ và đọc trọn ba chương sách trong yên tĩnh."
+        },
+        {
+          "en": "I also use them for morning podcasts while making coffee without tangling up any cables.",
+          "vi": "Tôi còn dùng tai nghe để nghe podcast buổi sáng trong lúc pha cà phê mà không vướng dây nhợ."
+        },
+        {
+          "en": "Of course, they aren't perfect since my ears can get a bit warm after wearing them for three hours straight, yet overall they've been worth every penny because they create a quiet bubble wherever I happen to be.",
+          "vi": "Tất nhiên tai nghe không hoàn hảo vì tai tôi hơi nóng nếu đeo liền ba tiếng, nhưng nhìn chung hoàn toàn đáng tiền vì nó tạo ra một khoảng không gian yên tĩnh bất cứ nơi đâu tôi ngồi."
+        }
+      ],
+      "analysisVi": "Bài nói có cấu trúc vấn đề - giải pháp - đánh giá cân bằng, thêm điểm trừ nhỏ ('ears get a bit warm') làm cho bài nghe cực kỳ chân thật."
+    },
+    "commonMistakesVi": [
+      "Quên chia số nhiều cho danh từ đôi như 'headphones' hoặc 'glasses' (nói nhầm 'it is' thay vì 'they are').",
+      "Kể chi tiết thông số pin, chip xử lý quá chuyên ngành mà thiếu trải nghiệm cá nhân."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho đề tả một cuốn sách tâm lý hoặc kỹ năng đã giúp bạn bỏ một thói quen xấu.",
+      "newPromptEn": "Describe a book that had a practical impact on your daily life. You should say: what book it was, why you picked it up, what it was about, and how it helped you.",
+      "newPromptVi": "Hãy mô tả một cuốn sách có tác động thực tế tới đời sống hằng ngày của bạn. Bạn nên nói: đó là sách gì, vì sao bạn đọc, nội dung nói về gì và nó giúp bạn ra sao.",
+      "slotHintsVi": [
+        "Thay 'worth every penny' bằng 'worth every hour spent reading'.",
+        "Nêu vấn đề mất ngủ hoặc thức khuya lướt điện thoại trước khi đọc sách.",
+        "Đưa ví dụ thay đổi cụ thể như để điện thoại ngoài bàn làm việc trước giờ ngủ."
+      ],
+      "sampleAdaptedEn": "One book I'd hate not having read is a short sleep-science guide I picked up when I kept waking up exhausted from late-night phone scrolling. At first, what caught my eye was its plain pocket size and practical diagrams, and in day-to-day reading, each chapter offered one small habit experiment rather than dry theory. It really proved its worth during a busy work month when I followed its rule of charging my phone across the room. Instead of lying awake past one in the morning, I started falling asleep within twenty minutes. Of course, a couple of chapters felt repetitive, yet overall it was worth every hour because my morning focus improved noticeably.",
+      "sampleAdaptedVi": "Một cuốn sách tôi rất mừng vì đã đọc là cuốn cẩm nang ngắn về khoa học giấc ngủ, cuốn mà tôi tìm đọc khi liên tục thức dậy mệt mỏi vì thói quen lướt điện thoại khuya. Ban đầu điều thu hút tôi là khổ sách bỏ túi gọn nhẹ với các sơ đồ dễ hiểu, còn khi đọc hằng ngày thì mỗi chương chỉ gợi ý một thử nghiệm thói quen nhỏ chứ không nặng lý thuyết khô khan. Nó thật sự phát huy tác dụng vào một tháng làm việc bận rộn khi tôi áp dụng quy tắc sạc điện thoại ở góc phòng đối diện. Thay vì trằn trọc quá một giờ sáng, tôi bắt đầu ngủ thiếp đi chỉ sau hai mươi phút. Tất nhiên vài chương hơi lặp ý, nhưng nhìn chung rất đáng thời gian đọc vì sự tập trung buổi sáng của tôi cải thiện rõ rệt."
+    },
+    "testedPromptIds": [
+      "sp2-021",
+      "sp2-024",
+      "sp2-028",
+      "sp2-081",
+      "sp2-084"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe an old person in your neighbourhood whom you respect.",
+      "promptVi": "Hãy mô tả một người lớn tuổi trong khu phố mà bạn kính trọng.",
+      "whyUnsuitableVi": "Đây là đề tả chân dung một con người, không phải một đồ vật hay cuốn sách.",
+      "recommendedAlternativeGroupKey": "person_portrait_episode"
+    }
+  },
+  {
+    "id": "tpl-sp2-object_tech_utility-l3",
+    "skill": "speaking_part_2",
+    "groupKey": "object_tech_utility",
+    "groupTitleVi": "Đồ vật, công nghệ và tính hữu dụng (Object & Tech Utility)",
+    "groupTitleEn": "Object, Tech, and Utility",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 dành cho những đồ vật mang giá trị kỷ niệm, thủ công hoặc nghệ thuật (như đồng hồ gia truyền, bức ảnh cũ, bình gốm, cuốn sổ hành trình, bộ phim tài liệu): bạn vượt qua lớp tả bề ngoài để nói về dấu vết thời gian trên vật thể và ý nghĩa tinh thần đằng sau nó.",
+    "sections": [
+      {
+        "key": "meaningful_opening",
+        "labelVi": "Mở đầu bằng giá trị kỷ niệm",
+        "purposeVi": "Tách món đồ khỏi những món hàng tiêu dùng bình thường bằng câu chuyện truyền lại hoặc hoàn cảnh gặp gỡ.",
+        "templateEn": "Most items we own are easy to replace, except for [cherished_object], which came into my life [origin_story].",
+        "translationVi": "Phần lớn đồ đạc ta dùng đều dễ thay thế, ngoại trừ [món đồ trân quý], thứ đến với tôi qua [câu chuyện nguồn gốc].",
+        "fixedPhrases": [
+          "Most items we own are easy to replace, except for",
+          "which came into my life"
+        ]
+      },
+      {
+        "key": "tactile_detail",
+        "labelVi": "Chi tiết chất liệu và dấu vết thời gian",
+        "purposeVi": "Tả những nét nhỏ chỉ có ở món đồ đó (vết xước nhẹ, nước men, tiếng kim chạy, trang giấy ố màu).",
+        "templateEn": "Physically, it's [material_and_craft], complete with [tiny_imperfection_or_mark] that gives it character.",
+        "translationVi": "Về hình thức, nó được làm từ [chất liệu và chế tác], cùng với [dấu vết nhỏ] tạo nên nét riêng không lẫn vào đâu.",
+        "fixedPhrases": [
+          "complete with",
+          "that gives it character"
+        ]
+      },
+      {
+        "key": "symbolic_use",
+        "labelVi": "Khoảnh khắc gắn bó",
+        "purposeVi": "Kể khi nào bạn lấy món đồ ra dùng, ngắm lại hoặc mang theo bên mình.",
+        "templateEn": "Although I don't [daily_comparison], I bring it out whenever [meaningful_occasion], and [sensory_connection].",
+        "translationVi": "Dù tôi không [so sánh dùng hằng ngày], tôi luôn mang nó ra mỗi khi [dịp ý nghĩa], và [kết nối cảm giác].",
+        "fixedPhrases": [
+          "I bring it out whenever"
+        ]
+      },
+      {
+        "key": "emotional_legacy",
+        "labelVi": "Thông điệp lưu giữ",
+        "purposeVi": "Chốt lại vì sao vật đó nhắc bạn nhớ tới một con người, một giai đoạn hay một giá trị bền vững.",
+        "templateEn": "More than just [surface_function], it serves as a quiet reminder of [deeper_meaning].",
+        "translationVi": "Hơn cả [công dụng bề ngoài], nó như một lời nhắc thầm lặng về [ý nghĩa sâu xa].",
+        "fixedPhrases": [
+          "More than just",
+          "it serves as a quiet reminder of"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Most items we own are easy to replace, except for [cherished_object], which came into my life [origin_story]. Physically, it's [material_and_craft], complete with [tiny_imperfection_or_mark] that gives it character. Although I don't [daily_comparison], I bring it out whenever [meaningful_occasion], and [sensory_connection]. More than just [surface_function], it serves as a quiet reminder of [deeper_meaning].",
+    "fullTranslationVi": "Phần lớn đồ đạc ta dùng đều dễ thay thế, ngoại trừ [món đồ trân quý], thứ đến với tôi qua [câu chuyện nguồn gốc]. Về hình thức, nó được làm từ [chất liệu và chế tác], cùng với [dấu vết nhỏ] tạo nên nét riêng không lẫn vào đâu. Dù tôi không [so sánh dùng hằng ngày], tôi luôn mang nó ra mỗi khi [dịp ý nghĩa], và [kết nối cảm giác]. Hơn cả [công dụng bề ngoài], nó như một lời nhắc thầm lặng về [ý nghĩa sâu xa].",
+    "variableSlots": [
+      {
+        "slot": "[cherished_object]",
+        "meaningVi": "Món đồ kỷ niệm hoặc tác phẩm đặc biệt",
+        "sampleFillEn": "my grandfather's mechanical wristwatch",
+        "sampleFillVi": "chiếc đồng hồ cơ cũ của ông nội tôi"
+      },
+      {
+        "slot": "[origin_story]",
+        "meaningVi": "Hoàn cảnh bạn nhận được hoặc bắt gặp",
+        "sampleFillEn": "when he passed it on to me the day I graduated from high school",
+        "sampleFillVi": "khi ông trao lại cho tôi vào ngày tôi tốt nghiệp cấp ba"
+      },
+      {
+        "slot": "[material_and_craft]",
+        "meaningVi": "Chất liệu, mặt số, dây đeo hoặc độ nặng",
+        "sampleFillEn": "a slim stainless-steel watch with a cream dial and a worn brown leather strap",
+        "sampleFillVi": "một chiếc đồng hồ thép mảnh mặt màu kem cùng dây da nâu đã sờn nhẹ"
+      },
+      {
+        "slot": "[tiny_imperfection_or_mark]",
+        "meaningVi": "Vết xước hoặc chi tiết thời gian",
+        "sampleFillEn": "a faint scratch near the edge of the glass",
+        "sampleFillVi": "một vết xước mờ gần viền mặt kính"
+      },
+      {
+        "slot": "[daily_comparison]",
+        "meaningVi": "Cách dùng bình thường để đối chiếu",
+        "sampleFillEn": "wear it to the gym or on rainy motorbike rides",
+        "sampleFillVi": "đeo nó lúc đi tập hay chạy xe máy dưới trời mưa"
+      },
+      {
+        "slot": "[meaningful_occasion]",
+        "meaningVi": "Những dịp bạn dùng hoặc nhớ tới nó",
+        "sampleFillEn": "I attend a family gathering or an important interview",
+        "sampleFillVi": "tôi tham dự buổi họp mặt gia đình hoặc một buổi phỏng vấn quan trọng"
+      },
+      {
+        "slot": "[sensory_connection]",
+        "meaningVi": "Chi tiết âm thanh hoặc cảm giác quen thuộc",
+        "sampleFillEn": "winding the crown and listening to its soft ticking brings an odd sense of calm",
+        "sampleFillVi": "vặn núm lên dây cót và nghe tiếng tích tắc khẽ mang lại cảm giác bình tĩnh lạ thường"
+      },
+      {
+        "slot": "[surface_function]",
+        "meaningVi": "Công dụng thuần túy",
+        "sampleFillEn": "something to tell the time",
+        "sampleFillVi": "một món đồ để xem giờ"
+      },
+      {
+        "slot": "[deeper_meaning]",
+        "meaningVi": "Giá trị tinh thần gắn với người thân hoặc bản thân",
+        "sampleFillEn": "my grandfather's habit of always showing up early and keeping his word",
+        "sampleFillVi": "thói quen luôn đến sớm và giữ lời của ông nội tôi"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các đề tả vật gia truyền, đồ thủ công mỹ nghệ, nhật ký du lịch, bức ảnh kỷ niệm hoặc tác phẩm nghệ thuật mang giá trị tinh thần.",
+    "whenNotToUseVi": "Không dùng câu chuyện 'passed down' nếu bạn chỉ đang tả một món đồ nhựa rẻ tiền hay ứng dụng mới tải tuần trước.",
+    "appliedExample": {
+      "promptEn": "Describe a family heirloom or special object you have kept for a long time. You should say: what it is, where it came from, what it looks like, and explain why it is special to you.",
+      "promptVi": "Hãy mô tả một vật kỷ niệm gia đình hoặc đồ vật đặc biệt bạn giữ đã lâu. Bạn nên nói: nó là gì, từ đâu mà có, trông như thế nào và giải thích vì sao nó đặc biệt với bạn.",
+      "filledOutputEn": "Most items we own are easy to replace, except for my grandfather's mechanical wristwatch, which came into my life when he passed it on to me the day I graduated from high school. He had bought it with his first teaching bonus decades earlier, so it already carried plenty of family history before reaching my wrist. Physically, it's a slim stainless-steel watch with a cream dial and a worn brown leather strap, complete with a faint scratch near the edge of the glass that gives it character. Unlike modern smartwatches that buzz with messages all day, it doesn't track steps or light up in the dark. Although I don't wear it to the gym or on rainy motorbike rides, I bring it out whenever I attend a family gathering or an important interview, and winding the crown and listening to its soft ticking brings an odd sense of calm. More than just something to tell the time, it serves as a quiet reminder of my grandfather's habit of always showing up early and keeping his word.",
+      "filledSentences": [
+        {
+          "en": "Most items we own are easy to replace, except for my grandfather's mechanical wristwatch, which came into my life when he passed it on to me the day I graduated from high school.",
+          "vi": "Phần lớn đồ đạc ta sở hữu đều dễ thay thế, ngoại trừ chiếc đồng hồ cơ cũ của ông nội tôi, món đồ đến với tôi vào ngày tôi tốt nghiệp cấp ba."
+        },
+        {
+          "en": "He had bought it with his first teaching bonus decades earlier, so it already carried plenty of family history before reaching my wrist.",
+          "vi": "Ông đã mua nó bằng khoản tiền thưởng dạy học đầu tiên nhiều thập kỷ trước, nên nó vốn đã mang theo cả một câu chuyện gia đình trước khi nằm trên tay tôi."
+        },
+        {
+          "en": "Physically, it's a slim stainless-steel watch with a cream dial and a worn brown leather strap, complete with a faint scratch near the edge of the glass that gives it character.",
+          "vi": "Về hình thức, đó là chiếc đồng hồ thép mảnh mặt màu kem cùng dây da nâu đã sờn nhẹ, với một vết xước mờ gần viền kính tạo nên nét riêng không lẫn vào đâu."
+        },
+        {
+          "en": "Unlike modern smartwatches that buzz with messages all day, it doesn't track steps or light up in the dark.",
+          "vi": "Khác với đồng hồ thông minh hiện đại rung tin nhắn suốt ngày, nó không đếm bước chân hay phát sáng trong tối."
+        },
+        {
+          "en": "Although I don't wear it to the gym or on rainy motorbike rides, I bring it out whenever I attend a family gathering or an important interview, and winding the crown and listening to its soft ticking brings an odd sense of calm.",
+          "vi": "Dù tôi không đeo nó lúc đi tập hay chạy xe máy dưới trời mưa, tôi luôn mang nó ra mỗi dịp họp mặt gia đình hay phỏng vấn quan trọng, và việc lên dây cót rồi nghe tiếng tích tắc khẽ mang lại cảm giác bình tĩnh lạ thường."
+        },
+        {
+          "en": "More than just something to tell the time, it serves as a quiet reminder of my grandfather's habit of always showing up early and keeping his word.",
+          "vi": "Hơn cả một món đồ để xem giờ, nó như một lời nhắc thầm lặng về thói quen luôn đến sớm và giữ lời của ông nội tôi."
+        }
+      ],
+      "analysisVi": "Cấu trúc bài nói tinh tế khi dùng chi tiết 'faint scratch' và 'soft ticking' để thể hiện sự trân trọng, tránh nói suông 'it is priceless to me'."
+    },
+    "commonMistakesVi": [
+      "Tả đồng hồ nhưng chỉ nói 'it is round and brown' mà không giải thích vì sao kỷ vật đó mang ý nghĩa riêng.",
+      "Dùng văn phong quá kịch tính khiến lời kể mất tính tự nhiên của cuộc trò chuyện."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 cho một cuốn sổ tay du lịch bọc da hoặc một bức ảnh đường phố bạn tự chụp.",
+      "newPromptEn": "Describe a photograph or personal keepsake from a trip that you really treasure. You should say: what it shows, when you took or got it, where you keep it, and why it means so much to you.",
+      "newPromptVi": "Hãy mô tả một bức ảnh hoặc món đồ kỷ niệm từ một chuyến đi mà bạn rất trân trọng. Bạn nên nói: nó thể hiện điều gì, bạn có nó khi nào, giữ ở đâu và vì sao nó có ý nghĩa lớn với bạn.",
+      "slotHintsVi": [
+        "Chọn bức ảnh chụp phố cổ ngày mưa hoặc cuốn sổ ghi chép dán vé tàu.",
+        "Mô tả ánh sáng phản chiếu trên mặt đường ướt hoặc nét chữ viết vội bên lề.",
+        "Chốt lại cảm giác được nhắc nhớ về sự tự lập trong chuyến đi một mình đầu tiên."
+      ],
+      "sampleAdaptedEn": "Most items we own are easy to replace, except for a framed rainy street photograph I took in Hue, which came into my life during my first solo trip four years ago. Physically, it's a small matte print in a simple wooden frame, complete with slightly blurred raindrops along the edge that give it character. Although I don't print photos very often anymore, I keep this one right beside my desk, and glancing at the yellow wall reflecting wet streetlamps brings an odd sense of calm after a long day. More than just a holiday picture, it serves as a quiet reminder of how confident I felt navigating an unfamiliar city entirely on my own.",
+      "sampleAdaptedVi": "Phần lớn đồ đạc ta sở hữu đều dễ thay thế, ngoại trừ bức ảnh chụp một góc phố mưa ở Huế, bức ảnh gắn với chuyến đi một mình đầu tiên của tôi bốn năm trước. Về hình thức, đó là bản in giấy mờ nhỏ lồng trong khung gỗ đơn giản, với vài giọt mưa hơi nhòe bên rìa ảnh tạo nên nét riêng. Dù giờ tôi ít khi rửa ảnh giấy, tôi vẫn đặt bức này ngay cạnh bàn làm việc, và mỗi lần liếc nhìn bức tường vàng phản chiếu ánh đèn đường ướt đều thấy dịu lại sau một ngày dài. Hơn cả một tấm ảnh du lịch, nó như lời nhắc thầm lặng về cảm giác tự tin khi tôi lần đầu tự xoay xở ở một thành phố xa lạ."
+    },
+    "testedPromptIds": [
+      "sp2-022",
+      "sp2-023",
+      "sp2-026",
+      "sp2-030",
+      "sp2-083"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Describe a time when you had to help a stranger in public.",
+      "promptVi": "Hãy mô tả một lần bạn giúp đỡ một người lạ ở nơi công cộng.",
+      "whyUnsuitableVi": "Đề bài hỏi về chuỗi hành động và tình huống giúp đỡ người khác, không hỏi về một đồ vật hay kỷ vật cố định.",
+      "recommendedAlternativeGroupKey": "chronological_experience"
+    }
+  }
+]

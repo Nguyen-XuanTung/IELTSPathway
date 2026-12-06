@@ -1,0 +1,2832 @@
+[
+  {
+    "id": "world-067",
+    "kind": "discover_world",
+    "domain": "economics",
+    "title": "Why does printing more money cause inflation instead of making everyone richer?",
+    "questionHookEn": "If a government controls the printing press, why cannot it simply print enough bills to end poverty?",
+    "questionHookVi": "Nếu chính phủ nắm quyền in tiền, tại sao họ không thể in thật nhiều để ai cũng giàu lên?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-080",
+    "sections": [
+      {
+        "id": "world-067-s1",
+        "originalEn": "Money does not create bread, houses, or electricity on its own; it only acts as a ticket to claim goods that already exist. When a central bank doubles the money supply while farms and factories produce the same output, twice as many bills chase the same items.",
+        "simpleEn": "Money is just a way to buy real things like food and homes. If there is much more money but the same amount of goods, each bill buys less.",
+        "meaningChunks": [
+          {
+            "chunkEn": "acts as a ticket to claim goods",
+            "roleOrMeaningVi": "đóng vai trò như phiếu đổi lấy hàng hóa thật"
+          },
+          {
+            "chunkEn": "produce the same output",
+            "roleOrMeaningVi": "tạo ra cùng một lượng sản phẩm như cũ"
+          },
+          {
+            "chunkEn": "twice as many bills chase the same items",
+            "roleOrMeaningVi": "lượng tiền gấp đôi cùng tranh mua số hàng hóa không đổi"
+          }
+        ],
+        "viMeaning": "Bản thân tiền không tự tạo ra bánh mì, nhà cửa hay điện năng; nó chỉ đóng vai trò như phiếu đổi lấy hàng hóa đã tồn tại. Khi ngân hàng trung ương tăng gấp đôi lượng tiền trong khi nông trại và nhà máy chỉ sản xuất ra lượng hàng như cũ, lượng tiền gấp đôi sẽ cùng đổ vào tranh mua đúng số món hàng đó.",
+        "vocabNotes": [
+          {
+            "termEn": "money supply",
+            "meaningInContextVi": "tổng lượng tiền đang lưu thông trong nền kinh tế",
+            "simpleEn": "the total amount of currency available in an economy",
+            "collocationEn": "expand the money supply"
+          },
+          {
+            "termEn": "output",
+            "meaningInContextVi": "sản lượng hàng hóa và dịch vụ được tạo ra",
+            "simpleEn": "the total quantity of goods and services produced",
+            "collocationEn": "economic output"
+          }
+        ]
+      },
+      {
+        "id": "world-067-s2",
+        "originalEn": "Sellers quickly notice longer lines and empty shelves, so they raise prices to balance demand with supply. As prices climb, each unit of currency loses purchasing power, leaving workers needing larger stacks of cash just to afford the same daily groceries.",
+        "simpleEn": "Because buyers compete for limited items, shops raise prices. Money then loses value, so people need more cash for the same shopping basket.",
+        "meaningChunks": [
+          {
+            "chunkEn": "balance demand with supply",
+            "roleOrMeaningVi": "cân bằng giữa nhu cầu mua và lượng hàng cung ứng"
+          },
+          {
+            "chunkEn": "loses purchasing power",
+            "roleOrMeaningVi": "bị suy giảm sức mua thực tế"
+          },
+          {
+            "chunkEn": "afford the same daily groceries",
+            "roleOrMeaningVi": "chi trả cho cùng lượng nhu yếu phẩm hằng ngày"
+          }
+        ],
+        "viMeaning": "Người bán nhanh chóng nhận ra hàng xếp dài và kệ hàng trống trơn, nên họ tăng giá để cân bằng cung cầu. Khi giá cả leo thang, từng đồng tiền mất dần sức mua, khiến người lao động phải cầm nhiều tiền hơn chỉ để mua đúng giỏ thực phẩm hằng ngày.",
+        "vocabNotes": [
+          {
+            "termEn": "purchasing power",
+            "meaningInContextVi": "sức mua của một đơn vị tiền tệ",
+            "simpleEn": "how much a unit of money can actually buy",
+            "collocationEn": "erode purchasing power"
+          },
+          {
+            "termEn": "demand with supply",
+            "meaningInContextVi": "nhu cầu của người mua và nguồn cung hàng hóa",
+            "simpleEn": "the balance between what buyers want and what sellers offer",
+            "collocationEn": "match demand with supply"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Consistent with the quantity theory of money and historical monetary evidence: rapid money-supply growth without matching real productivity growth produces inflation.",
+    "sources": [
+      {
+        "title": "Inflation and the Money Supply",
+        "publisher": "Federal Reserve Education",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-067-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do prices rise when too much new money enters an economy?",
+        "promptVi": "Vì sao giá cả tăng lên khi quá nhiều tiền mới được bơm vào nền kinh tế?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "More money competes for an unchanged supply of real goods and services"
+          },
+          {
+            "id": "b",
+            "textEn": "Factories automatically shut down whenever new banknotes are printed"
+          },
+          {
+            "id": "c",
+            "textEn": "People stop buying groceries as soon as wages rise"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Extra currency without extra goods causes buyers to bid prices higher.",
+        "explanationVi": "Tiền nhiều hơn nhưng lượng hàng hóa thật không tăng khiến người mua đẩy giá lên cao."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What actually makes a country wealthier over time: printing currency or raising productivity?",
+      "How does rising inflation affect families who keep savings in cash?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some people argue that governments should increase cash handouts during economic slowdowns, while others warn this fuels inflation. Discuss both views and give your opinion.",
+      "speakingPart3Questions": [
+        "How do rising prices change the way ordinary people spend or save?",
+        "Why is controlling inflation an important goal for governments?"
+      ],
+      "playbookIdeaKeywords": [
+        "purchasing power",
+        "real productivity",
+        "supply and demand"
+      ],
+      "playbookSentencePatterns": [
+        "Without a matching rise in real output, expanding the currency supply merely erodes purchasing power."
+      ]
+    }
+  },
+  {
+    "id": "world-068",
+    "kind": "discover_world",
+    "domain": "economics",
+    "title": "Why do airline ticket prices change several times a day?",
+    "questionHookEn": "Why can two passengers sitting side by side on the same flight pay completely different fares?",
+    "questionHookVi": "Tại sao hai hành khách ngồi cạnh nhau trên cùng một chuyến bay lại có thể trả giá vé hoàn toàn khác nhau?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-080",
+    "sections": [
+      {
+        "id": "world-068-s1",
+        "originalEn": "An airline seat is perishable inventory: once the cabin door closes and the plane takes off, an empty seat earns zero revenue forever. Because most flight costs like fuel and crew remain largely fixed, airlines try hard to fill seats while maximizing total ticket revenue.",
+        "simpleEn": "An unsold plane seat becomes worthless once the flight departs. Since flight costs stay nearly the same, airlines adjust prices constantly to earn more from each trip.",
+        "meaningChunks": [
+          {
+            "chunkEn": "perishable inventory",
+            "roleOrMeaningVi": "hàng hóa mất hết giá trị nếu không bán kịp thời điểm"
+          },
+          {
+            "chunkEn": "remain largely fixed",
+            "roleOrMeaningVi": "gần như không thay đổi theo số khách lên máy bay"
+          },
+          {
+            "chunkEn": "maximizing total ticket revenue",
+            "roleOrMeaningVi": "tối đa hóa tổng doanh thu bán vé của cả chuyến"
+          }
+        ],
+        "viMeaning": "Ghế máy bay là loại hàng hóa mất giá trị ngay khi quá hạn: một khi cửa khoang đóng lại và máy bay cất cánh, ghế trống không còn mang lại đồng doanh thu nào nữa. Vì phần lớn chi phí chuyến bay như nhiên liệu và phi hành đoàn gần như cố định, các hãng hàng không cố gắng lấp đầy ghế đồng thời tối đa hóa tổng tiền vé thu được.",
+        "vocabNotes": [
+          {
+            "termEn": "perishable inventory",
+            "meaningInContextVi": "tồn kho có thời hạn sử dụng ngắn, hết hạn là mất giá trị",
+            "simpleEn": "goods or seats that lose all value after a specific deadline",
+            "collocationEn": "manage perishable inventory"
+          },
+          {
+            "termEn": "fixed costs",
+            "meaningInContextVi": "chi phí cố định không đổi theo lượng khách",
+            "simpleEn": "expenses that stay about the same regardless of passenger count",
+            "collocationEn": "cover fixed costs"
+          }
+        ]
+      },
+      {
+        "id": "world-068-s2",
+        "originalEn": "To do this, airlines divide one cabin into invisible fare buckets managed by pricing algorithms. Budget travelers book weeks ahead at lower prices, whereas last-minute business passengers face higher buckets because they have little flexibility and willingness to pay more.",
+        "simpleEn": "Airlines split seats into hidden price tiers updated by software. Early holiday planners pay less, while urgent travelers near departure pay higher fares.",
+        "meaningChunks": [
+          {
+            "chunkEn": "invisible fare buckets",
+            "roleOrMeaningVi": "các nhóm giá vé phân tầng ẩn trong hệ thống bán vé"
+          },
+          {
+            "chunkEn": "have little flexibility",
+            "roleOrMeaningVi": "ít có khả năng dời ngày hay đổi giờ bay"
+          },
+          {
+            "chunkEn": "willingness to pay",
+            "roleOrMeaningVi": "mức giá tối đa mà nhóm khách sẵn sàng chi trả"
+          }
+        ],
+        "viMeaning": "Để làm được điều đó, hãng bay chia một khoang hành khách thành nhiều hạng mức giá ẩn do thuật toán định giá quản lý. Khách du lịch tiết kiệm đặt sớm trước nhiều tuần sẽ mua được giá thấp, còn khách công tác đặt sát giờ bay phải trả mức cao hơn vì họ ít linh hoạt và sẵn sàng chi trả cao hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "pricing algorithm",
+            "meaningInContextVi": "thuật toán tự động điều chỉnh giá theo nhu cầu",
+            "simpleEn": "a computer program that updates prices based on demand data",
+            "collocationEn": "dynamic pricing algorithm"
+          },
+          {
+            "termEn": "willingness to pay",
+            "meaningInContextVi": "mức sẵn lòng chi trả của người tiêu dùng",
+            "simpleEn": "the highest price a customer is ready to accept",
+            "collocationEn": "gauge willingness to pay"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Grounded in revenue management theory and airline yield-management economics used across commercial aviation.",
+    "sources": [
+      {
+        "title": "Revenue Management and Dynamic Pricing",
+        "publisher": "MIT Sloan Management Review",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-068-q1",
+        "type": "paraphrase_match",
+        "promptEn": "Why do late-booking business travelers usually pay more than early holiday planners?",
+        "promptVi": "Vì sao khách công tác đặt vé muộn thường trả cao hơn người đặt vé du lịch từ sớm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Their travel dates are urgent and inflexible, so algorithms assign higher fare tiers"
+          },
+          {
+            "id": "b",
+            "textEn": "Airlines charge extra because business travelers carry heavier suitcases"
+          },
+          {
+            "id": "c",
+            "textEn": "Planes burn twice as much fuel during the final week before departure"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Urgent travelers cannot easily wait for cheaper flights, so airlines reserve higher-priced tiers for them.",
+        "explanationVi": "Khách đi gấp khó đổi lịch bay, nên hệ thống dành các bậc giá cao hơn cho nhóm khách đặt sát ngày."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Do you think dynamic pricing for flights and hotels is fair to consumers?",
+      "In what other industries do prices shift rapidly based on demand?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Dynamic pricing allows companies to raise prices during peak demand for transport and accommodation. Do the benefits for businesses outweigh the drawbacks for consumers?",
+      "speakingPart3Questions": [
+        "Why are people willing to pay much more for convenience or speed?",
+        "Should governments limit how high transport prices can rise during holidays?"
+      ],
+      "playbookIdeaKeywords": [
+        "dynamic pricing",
+        "perishable inventory",
+        "price sensitivity"
+      ],
+      "playbookSentencePatterns": [
+        "By segmenting customers according to urgency, firms can match fares to differing levels of price sensitivity."
+      ]
+    }
+  },
+  {
+    "id": "world-069",
+    "kind": "discover_world",
+    "domain": "economics",
+    "title": "Why do central banks raise interest rates when prices rise too fast?",
+    "questionHookEn": "How can changing a single benchmark interest rate slow down price increases across an entire country?",
+    "questionHookVi": "Làm thế nào việc điều chỉnh một mức lãi suất cơ bản lại có thể hạ nhiệt đà tăng giá trên cả nước?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-080",
+    "sections": [
+      {
+        "id": "world-069-s1",
+        "originalEn": "When inflation accelerates because households and firms are spending faster than an economy can supply goods, a central bank raises its policy interest rate. Commercial banks quickly pass that higher cost onto mortgages, car loans, and corporate credit lines.",
+        "simpleEn": "If spending grows too fast and pushes prices up, central banks make borrowing more expensive. Regular banks then charge higher interest on home and business loans.",
+        "meaningChunks": [
+          {
+            "chunkEn": "accelerates because households and firms are spending faster",
+            "roleOrMeaningVi": "tăng tốc do hộ gia đình và doanh nghiệp chi tiêu vượt tốc độ cung ứng"
+          },
+          {
+            "chunkEn": "raises its policy interest rate",
+            "roleOrMeaningVi": "nâng mức lãi suất điều hành chủ chốt"
+          },
+          {
+            "chunkEn": "pass that higher cost onto mortgages",
+            "roleOrMeaningVi": "chuyển chi phí vốn cao hơn sang các khoản vay mua nhà"
+          }
+        ],
+        "viMeaning": "Khi lạm phát tăng nhanh vì các hộ gia đình và doanh nghiệp chi tiêu vượt quá tốc độ cung ứng hàng hóa của nền kinh tế, ngân hàng trung ương sẽ nâng lãi suất điều hành. Các ngân hàng thương mại lập tức chuyển phần chi phí cao hơn đó sang khoản vay mua nhà, vay mua xe và hạn mức tín dụng doanh nghiệp.",
+        "vocabNotes": [
+          {
+            "termEn": "policy interest rate",
+            "meaningInContextVi": "lãi suất điều hành do ngân hàng trung ương ấn định",
+            "simpleEn": "the baseline rate set by a central bank to guide borrowing costs",
+            "collocationEn": "hike the policy interest rate"
+          },
+          {
+            "termEn": "credit lines",
+            "meaningInContextVi": "hạn mức tín dụng cho phép doanh nghiệp vay khi cần",
+            "simpleEn": "borrowing limits offered by banks to businesses or individuals",
+            "collocationEn": "tighten credit lines"
+          }
+        ]
+      },
+      {
+        "id": "world-069-s2",
+        "originalEn": "Higher borrowing costs encourage people to save more and delay major purchases, while companies postpone risky expansions. This cooling of aggregate demand eases competition for scarce workers and materials, gradually slowing the pace at which prices climb.",
+        "simpleEn": "Costlier loans make people save rather than borrow and spend. With less overall spending, businesses face less pressure to keep raising prices.",
+        "meaningChunks": [
+          {
+            "chunkEn": "delay major purchases",
+            "roleOrMeaningVi": "trì hoãn các khoản mua sắm lớn như nhà cửa hay xe cộ"
+          },
+          {
+            "chunkEn": "cooling of aggregate demand",
+            "roleOrMeaningVi": "sự hạ nhiệt của tổng cầu trong toàn nền kinh tế"
+          },
+          {
+            "chunkEn": "eases competition for scarce workers",
+            "roleOrMeaningVi": "giảm bớt áp lực tranh giành lao động và nguyên liệu khan hiếm"
+          }
+        ],
+        "viMeaning": "Chi phí đi vay cao hơn khiến người dân tiết kiệm nhiều hơn và hoãn các khoản mua sắm lớn, còn doanh nghiệp tạm dừng kế hoạch mở rộng rủi ro. Việc tổng cầu hạ nhiệt giúp giảm cạnh tranh lao động và nguyên liệu khan hiếm, từ đó làm chậm dần tốc độ tăng giá.",
+        "vocabNotes": [
+          {
+            "termEn": "aggregate demand",
+            "meaningInContextVi": "tổng nhu cầu chi tiêu hàng hóa và dịch vụ trong nền kinh tế",
+            "simpleEn": "the total demand for goods and services across an economy",
+            "collocationEn": "cool aggregate demand"
+          },
+          {
+            "termEn": "postpone",
+            "meaningInContextVi": "tạm hoãn sang thời điểm sau",
+            "simpleEn": "to delay a planned action until later",
+            "collocationEn": "postpone capital expansion"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Reflects standard monetary policy transmission mechanisms documented by central banks and macroeconomics research.",
+    "sources": [
+      {
+        "title": "Monetary Policy Transmission Mechanism",
+        "publisher": "Bank of England",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-069-q1",
+        "type": "cause_effect",
+        "promptEn": "What is the main intended effect of raising interest rates during high inflation?",
+        "promptVi": "Tác động chính mà việc tăng lãi suất hướng tới khi lạm phát cao là gì?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "To encourage people to borrow more money for shopping"
+          },
+          {
+            "id": "b",
+            "textEn": "To cool total borrowing and spending so price pressures ease"
+          },
+          {
+            "id": "c",
+            "textEn": "To double the speed at which factories print bank notes"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Higher rates make loans pricier, reducing overall spending and slowing inflation.",
+        "explanationVi": "Lãi suất cao khiến việc vay tiền đắt đỏ hơn, làm giảm tổng chi tiêu và hạ nhiệt lạm phát."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why must central banks balance fighting inflation against avoiding a sharp rise in unemployment?",
+      "How might higher interest rates affect young adults trying to buy their first home?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Raising interest rates can curb inflation, yet it also slows business investment and job creation. Why is monetary policy such a delicate balancing act?",
+      "speakingPart3Questions": [
+        "How do economic policies affect ordinary families' financial plans?",
+        "Why do people often complain about high interest rates even when they help stop inflation?"
+      ],
+      "playbookIdeaKeywords": [
+        "monetary policy",
+        "borrowing costs",
+        "aggregate demand"
+      ],
+      "playbookSentencePatterns": [
+        "Although tighter monetary policy helps restrain inflation, it inevitably raises borrowing costs for households and firms."
+      ]
+    }
+  },
+  {
+    "id": "world-070",
+    "kind": "discover_world",
+    "domain": "economics",
+    "title": "Why do coffee shops often open right next to their competitors?",
+    "questionHookEn": "Instead of spreading out across different neighborhoods, why do rival cafes and gas stations cluster on the same corner?",
+    "questionHookVi": "Thay vì chia đều ra các khu phố khác nhau, tại sao các quán cà phê hay cửa hàng đối thủ lại hay mở sát cạnh nhau?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-080",
+    "sections": [
+      {
+        "id": "world-070-s1",
+        "originalEn": "Imagine a long beach with two ice-cream carts. If each cart starts near one end of the sand, either seller can gain extra customers by moving closer to the center. Eventually, both carts end up standing right beside each other in the middle.",
+        "simpleEn": "Think of two ice-cream sellers on a beach. Moving toward the middle lets a seller reach more people, so both end up right next to each other.",
+        "meaningChunks": [
+          {
+            "chunkEn": "gain extra customers by moving closer",
+            "roleOrMeaningVi": "giành thêm khách hàng nhờ dịch chuyển về phía gần hơn"
+          },
+          {
+            "chunkEn": "end up standing right beside each other",
+            "roleOrMeaningVi": "cuối cùng lại đứng sát cạnh nhau ở điểm giữa"
+          }
+        ],
+        "viMeaning": "Hãy tưởng tượng một bãi biển dài có hai xe bán kem. Nếu mỗi xe bắt đầu ở gần một đầu bãi biển, người bán nào dịch về gần trung tâm hơn sẽ hút thêm được khách của đối thủ. Cuối cùng, cả hai xe đều tiến sát vào giữa và đứng ngay cạnh nhau.",
+        "vocabNotes": [
+          {
+            "termEn": "competitor",
+            "meaningInContextVi": "đối thủ cạnh tranh trên cùng thị trường",
+            "simpleEn": "a business selling similar products to the same customers",
+            "collocationEn": "closest competitor"
+          },
+          {
+            "termEn": "end up",
+            "meaningInContextVi": "rốt cuộc rơi vào trạng thái hoặc vị trí nào đó",
+            "simpleEn": "to finally arrive at a situation or place",
+            "collocationEn": "end up side by side"
+          }
+        ]
+      },
+      {
+        "id": "world-070-s2",
+        "originalEn": "Economist Harold Hotelling described this clustering behavior in 1929. Shops also gain shared foot traffic when clustered: a busy street known for cafes attracts coffee lovers from across town, expanding total sales for every store on that block.",
+        "simpleEn": "Economists call this clustering effect Hotelling's law. Being together also turns one street into a popular destination, bringing more buyers to every shop.",
+        "meaningChunks": [
+          {
+            "chunkEn": "described this clustering behavior",
+            "roleOrMeaningVi": "mô tả hiện tượng tụ tập về cùng một vị trí này"
+          },
+          {
+            "chunkEn": "gain shared foot traffic",
+            "roleOrMeaningVi": "hưởng chung lượng khách đi bộ qua lại đông đúc"
+          },
+          {
+            "chunkEn": "expanding total sales for every store",
+            "roleOrMeaningVi": "mở rộng tổng lượng khách chung cho mọi cửa hàng"
+          }
+        ],
+        "viMeaning": "Nhà kinh tế học Harold Hotelling đã mô tả hành vi co cụm này vào năm 1929. Các cửa hàng còn hưởng lợi từ lượng khách qua lại chung: một con phố nổi tiếng có nhiều quán cà phê sẽ thu hút người mê cà phê từ khắp thành phố, làm tăng tổng lượng khách cho mọi quán trên tuyến phố đó.",
+        "vocabNotes": [
+          {
+            "termEn": "clustering",
+            "meaningInContextVi": "sự tập trung nhiều cửa hàng cùng loại tại một khu vực",
+            "simpleEn": "grouping similar businesses close together in one area",
+            "collocationEn": "retail clustering"
+          },
+          {
+            "termEn": "foot traffic",
+            "meaningInContextVi": "lượng người đi bộ qua lại trước cửa hàng",
+            "simpleEn": "the number of people walking past a shop",
+            "collocationEn": "attract heavy foot traffic"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Based on Hotelling's spatial competition model (1929) and urban agglomeration economics.",
+    "sources": [
+      {
+        "title": "Stability in Competition (Hotelling's Law)",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-070-q1",
+        "type": "inference",
+        "promptEn": "Why does moving away from the center hurt an ice-cream cart in Hotelling's beach example?",
+        "promptVi": "Trong ví dụ bãi biển của Hotelling, vì sao xe kem dời xa khỏi trung tâm lại bị thiệt?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The rival near the center captures a larger share of beachgoers"
+          },
+          {
+            "id": "b",
+            "textEn": "Ice cream melts faster near the ends of the beach"
+          },
+          {
+            "id": "c",
+            "textEn": "Customers only buy ice cream when two carts have identical menus"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Being closer to the center lets the rival reach more customers along the whole beach.",
+        "explanationVi": "Xe đứng gần trung tâm hơn sẽ tiếp cận được phần lớn khách hàng dọc bãi biển hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where in your city do similar shops or restaurants cluster together on one street?",
+      "Why might clustering help a shopper even if it sounds bad for competition?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Large shopping districts often contain many competing brands in one small area, while smaller neighborhood stores struggle. What are the advantages and disadvantages of retail clustering?",
+      "speakingPart3Questions": [
+        "Why do people prefer visiting streets filled with similar shops?",
+        "How can a small cafe survive when several big chains open nearby?"
+      ],
+      "playbookIdeaKeywords": [
+        "spatial competition",
+        "foot traffic",
+        "agglomeration"
+      ],
+      "playbookSentencePatterns": [
+        "Although clustering intensifies direct rivalry, it simultaneously draws a larger pool of motivated buyers to the district."
+      ]
+    }
+  },
+  {
+    "id": "world-071",
+    "kind": "discover_world",
+    "domain": "economics",
+    "title": "Why can a country export cars and import other cars at the exact same time?",
+    "questionHookEn": "If Germany or Japan already builds millions of cars, why do drivers there still buy imported vehicles from abroad?",
+    "questionHookVi": "Nếu một nước đã tự sản xuất hàng triệu ô tô, tại sao người dân nước đó vẫn nhập khẩu thêm ô tô từ nước khác?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-080",
+    "sections": [
+      {
+        "id": "world-071-s1",
+        "originalEn": "Early trade textbooks emphasized comparative advantage between completely different goods, like trading wine for cloth. Yet modern trade data shows huge two-way flows within the same industry, known as intra-industry trade, where nations simultaneously export and import automobiles, pharmaceuticals, and electronics.",
+        "simpleEn": "Classic trade theory focused on exchanging totally different products. Today, however, countries often sell and buy similar goods like cars back and forth.",
+        "meaningChunks": [
+          {
+            "chunkEn": "emphasized comparative advantage",
+            "roleOrMeaningVi": "nhấn mạnh lợi thế so sánh giữa các ngành hoàn toàn khác nhau"
+          },
+          {
+            "chunkEn": "huge two-way flows within the same industry",
+            "roleOrMeaningVi": "dòng trao đổi hai chiều khổng lồ ngay trong cùng một ngành hàng"
+          },
+          {
+            "chunkEn": "simultaneously export and import",
+            "roleOrMeaningVi": "vừa xuất khẩu vừa nhập khẩu song song cùng lúc"
+          }
+        ],
+        "viMeaning": "Các giáo trình thương mại đời đầu thường nhấn mạnh lợi thế so sánh giữa những mặt hàng hoàn toàn khác nhau, như đổi rượu vang lấy vải vóc. Tuy nhiên, số liệu thương mại hiện đại cho thấy dòng trao đổi hai chiều rất lớn diễn ra trong cùng một ngành, gọi là thương mại nội ngành, nơi các quốc gia vừa xuất khẩu vừa nhập khẩu ô tô, dược phẩm và đồ điện tử cùng lúc.",
+        "vocabNotes": [
+          {
+            "termEn": "intra-industry trade",
+            "meaningInContextVi": "thương mại hai chiều đối với sản phẩm thuộc cùng một ngành",
+            "simpleEn": "the simultaneous export and import of similar goods between nations",
+            "collocationEn": "drive intra-industry trade"
+          },
+          {
+            "termEn": "comparative advantage",
+            "meaningInContextVi": "lợi thế sản xuất một mặt hàng với chi phí cơ hội thấp hơn",
+            "simpleEn": "the ability to produce a good at a lower opportunity cost than rivals",
+            "collocationEn": "build comparative advantage"
+          }
+        ]
+      },
+      {
+        "id": "world-071-s2",
+        "originalEn": "Two forces explain this pattern: economies of scale and consumer taste for variety. Instead of building fifty low-volume car models poorly at home, each factory specializes in one high-volume model to cut unit costs, then trades across borders so drivers gain wider choices.",
+        "simpleEn": "Factories save money by making huge numbers of just one model. Countries then trade models so drivers everywhere can choose from many styles and prices.",
+        "meaningChunks": [
+          {
+            "chunkEn": "economies of scale",
+            "roleOrMeaningVi": "lợi thế giảm chi phí trên mỗi đơn vị khi sản xuất quy mô lớn"
+          },
+          {
+            "chunkEn": "cut unit costs",
+            "roleOrMeaningVi": "hạ giá thành sản xuất trên từng chiếc xe"
+          },
+          {
+            "chunkEn": "gain wider choices",
+            "roleOrMeaningVi": "có thêm nhiều lựa chọn đa dạng hơn về mẫu mã"
+          }
+        ],
+        "viMeaning": "Hai động lực giải thích quy luật này là lợi thế quy mô và nhu cầu đa dạng mẫu mã của người tiêu dùng. Thay vì tự lắp ráp năm mươi dòng xe sản lượng nhỏ một cách kém hiệu quả trong nước, mỗi nhà máy chuyên sâu sản xuất một mẫu số lượng lớn để hạ giá thành, rồi trao đổi qua biên giới giúp người lái có nhiều lựa chọn phong phú hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "economies of scale",
+            "meaningInContextVi": "lợi thế kinh tế theo quy mô sản xuất lớn",
+            "simpleEn": "cost savings per item gained when producing in large quantities",
+            "collocationEn": "achieve economies of scale"
+          },
+          {
+            "termEn": "unit costs",
+            "meaningInContextVi": "chi phí sản xuất tính trên một đơn vị sản phẩm",
+            "simpleEn": "the expense required to produce one single item",
+            "collocationEn": "lower unit costs"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Grounded in New Trade Theory (Paul Krugman, 1979) linking increasing returns to scale and product differentiation to two-way trade.",
+    "sources": [
+      {
+        "title": "Intra-Industry Trade and Economies of Scale",
+        "publisher": "OECD Trade Policy Papers",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-071-q1",
+        "type": "cause_effect",
+        "promptEn": "How do economies of scale encourage countries to import and export similar products?",
+        "promptVi": "Lợi thế kinh tế theo quy mô thúc đẩy các nước vừa xuất vừa nhập sản phẩm cùng ngành như thế nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Specializing in fewer models lowers production cost per item while trade preserves variety"
+          },
+          {
+            "id": "b",
+            "textEn": "Shipping cars across oceans makes every vehicle heavier and cheaper"
+          },
+          {
+            "id": "c",
+            "textEn": "Governments ban domestic buyers from purchasing locally built vehicles"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Focusing each factory on one model lowers costs, and trading supplies all remaining varieties.",
+        "explanationVi": "Chuyên môn hóa từng nhà máy vào ít mẫu xe giúp hạ chi phí, còn thương mại bù đắp sự đa dạng lựa chọn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What everyday products in your home are both manufactured locally and imported from abroad?",
+      "Why do consumers value variety even when local alternatives already exist?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "International trade brings greater product variety to consumers, yet critics worry it exposes local factories to intense foreign competition. Discuss both sides and give your view.",
+      "speakingPart3Questions": [
+        "Why do many shoppers prefer imported brands over local goods in certain categories?",
+        "How does global specialization benefit smaller economies?"
+      ],
+      "playbookIdeaKeywords": [
+        "economies of scale",
+        "specialization",
+        "product differentiation"
+      ],
+      "playbookSentencePatterns": [
+        "By concentrating production on specialized lines, firms achieve economies of scale while trade satisfies consumer demand for variety."
+      ]
+    }
+  },
+  {
+    "id": "world-072",
+    "kind": "discover_world",
+    "domain": "economics",
+    "title": "Why do many items cost 9.99 instead of 10.00?",
+    "questionHookEn": "Everyone knows one cent is almost nothing, so why do stores across the world still price goods ending in .99?",
+    "questionHookVi": "Ai cũng biết một xu gần như không đáng kể, vậy tại sao cửa hàng khắp thế giới vẫn hay để giá kết thúc bằng .99?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-080",
+    "sections": [
+      {
+        "id": "world-072-s1",
+        "originalEn": "When shoppers scan price tags quickly down a supermarket aisle, their brains process numbers from left to right. Behavioral economists call the resulting shortcut left-digit bias: the leading nine in 9.99 anchors attention far more strongly than the trailing cents.",
+        "simpleEn": "People read price numbers starting from the left digit. Because 9.99 begins with nine, the brain quickly treats it as noticeably cheaper than ten.",
+        "meaningChunks": [
+          {
+            "chunkEn": "process numbers from left to right",
+            "roleOrMeaningVi": "đọc và xử lý các con số theo thứ tự từ trái sang phải"
+          },
+          {
+            "chunkEn": "anchors attention far more strongly",
+            "roleOrMeaningVi": "neo giữ sự chú ý mạnh mẽ hơn nhiều"
+          }
+        ],
+        "viMeaning": "Khi người mua hàng lướt nhanh qua các thẻ giá dọc lối đi siêu thị, não bộ xử lý các chữ số từ trái sang phải. Các nhà kinh tế học hành vi gọi lối tắt nhận thức này là thiên kiến chữ số đầu bên trái: con số 9 đứng đầu trong 9.99 neo giữ sự chú ý mạnh hơn nhiều so với mấy xu lẻ phía sau.",
+        "vocabNotes": [
+          {
+            "termEn": "left-digit bias",
+            "meaningInContextVi": "xu hướng đánh giá giá cả dựa quá nhiều vào chữ số ngoài cùng bên trái",
+            "simpleEn": "a mental habit of judging a price mainly by its first digit",
+            "collocationEn": "exploit left-digit bias"
+          },
+          {
+            "termEn": "cognitive shortcut",
+            "meaningInContextVi": "lối tắt tư duy giúp não ra quyết định nhanh",
+            "simpleEn": "a quick mental rule that saves thinking effort",
+            "collocationEn": "rely on a mental shortcut"
+          }
+        ]
+      },
+      {
+        "id": "world-072-s2",
+        "originalEn": "Field studies confirm that dropping a price from 10.00 to 9.99 boosts sales noticeably more than cutting from 9.99 to 9.98, even though both reductions equal one cent. Over decades, retailers kept charm pricing because tiny perceptual nudges add up across millions of transactions.",
+        "simpleEn": "Tests show that lowering a price across a round number sells more items than an equal cut inside the same tier. Shops keep using it because small boosts add up.",
+        "meaningChunks": [
+          {
+            "chunkEn": "boosts sales noticeably more",
+            "roleOrMeaningVi": "thúc đẩy doanh số tăng rõ rệt hơn hẳn"
+          },
+          {
+            "chunkEn": "add up across millions of transactions",
+            "roleOrMeaningVi": "tích lũy thành con số lớn qua hàng triệu giao dịch"
+          }
+        ],
+        "viMeaning": "Các nghiên cứu thực địa xác nhận rằng giảm giá từ 10.00 xuống 9.99 giúp tăng doanh số rõ rệt hơn nhiều so với giảm từ 9.99 xuống 9.98, dù cả hai lần đều giảm đúng một xu. Suốt nhiều thập kỷ, các nhà bán lẻ vẫn giữ mức giá lẻ vì những tác động tâm lý nhỏ này cộng dồn lại rất lớn qua hàng triệu giao dịch.",
+        "vocabNotes": [
+          {
+            "termEn": "transactions",
+            "meaningInContextVi": "các giao dịch mua bán thanh toán",
+            "simpleEn": "individual instances of buying and selling",
+            "collocationEn": "retail transactions"
+          },
+          {
+            "termEn": "perceptual nudge",
+            "meaningInContextVi": "cú hích nhẹ tác động vào cảm nhận người mua",
+            "simpleEn": "a subtle cue that gently influences a choice",
+            "collocationEn": "subtle perceptual nudge"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Supported by peer-reviewed behavioral economics and marketing studies on left-digit price perception.",
+    "sources": [
+      {
+        "title": "Left-Digit Bias in Consumer Pricing",
+        "publisher": "Harvard Business Review",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-072-q1",
+        "type": "inference",
+        "promptEn": "What do field studies reveal when comparing a drop from 10.00 to 9.99 against 9.99 to 9.98?",
+        "promptVi": "Các nghiên cứu thực địa chỉ ra điều gì khi so sánh mức giảm từ 10.00 xuống 9.99 với từ 9.99 xuống 9.98?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Crossing the round-number boundary produces a disproportionately larger jump in sales"
+          },
+          {
+            "id": "b",
+            "textEn": "Shoppers completely ignore prices that end in nine"
+          },
+          {
+            "id": "c",
+            "textEn": "Both one-cent reductions always generate identical sales gains"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Changing the leftmost digit from 10 to 9 makes the price feel like a lower tier.",
+        "explanationVi": "Thay đổi chữ số đầu tiên từ 10 xuống 9 khiến người mua cảm nhận sản phẩm thuộc mức giá thấp hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Have you ever noticed yourself feeling that 199,000 VND looks much cheaper than 200,000 VND?",
+      "Should advertisers be restricted from using psychological pricing tricks on essential items?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern retailers rely heavily on psychological pricing and store layouts to encourage impulse buying. To what extent should consumers be protected from such techniques?",
+      "speakingPart3Questions": [
+        "What marketing tricks make people buy things they did not plan to purchase?",
+        "Are younger shoppers more aware of advertising psychology than older generations?"
+      ],
+      "playbookIdeaKeywords": [
+        "behavioral economics",
+        "left-digit bias",
+        "impulse purchasing"
+      ],
+      "playbookSentencePatterns": [
+        "Retailers often exploit subtle cognitive shortcuts, such as left-digit bias, to make prices appear lower at a glance."
+      ]
+    }
+  },
+  {
+    "id": "world-073",
+    "kind": "discover_world",
+    "domain": "technology",
+    "title": "How do noise-canceling headphones silence a loud airplane cabin?",
+    "questionHookEn": "How can headphones block out a roaring jet engine without sealing your ears in thick concrete?",
+    "questionHookVi": "Làm thế nào một chiếc tai nghe nhỏ gọn lại dập tắt được tiếng ồn động cơ máy bay mà không cần bọc kín tai bằng vật liệu dày?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-081",
+    "sections": [
+      {
+        "id": "world-073-s1",
+        "originalEn": "Sound travels through air as invisible pressure waves with high peaks and low troughs. Active noise-canceling headphones place tiny microphones on the outside earcups to listen continuously to steady background rumble like airplane engines or train tracks.",
+        "simpleEn": "Sound moves as waves of air pressure. Tiny microphones on noise-canceling headphones constantly record steady background noise around your head.",
+        "meaningChunks": [
+          {
+            "chunkEn": "invisible pressure waves with high peaks",
+            "roleOrMeaningVi": "những sóng áp suất vô hình có đỉnh sóng cao và đáy sóng thấp"
+          },
+          {
+            "chunkEn": "listen continuously to steady background rumble",
+            "roleOrMeaningVi": "lắng nghe liên tục tiếng ù nền ổn định xung quanh"
+          }
+        ],
+        "viMeaning": "Âm thanh truyền qua không khí dưới dạng những sóng áp suất vô hình gồm đỉnh sóng cao và đáy sóng thấp. Tai nghe chống ồn chủ động gắn các micro siêu nhỏ ở mặt ngoài chụp tai để liên tục thu lại tiếng ù nền đều đặn như động cơ máy bay hay đường ray tàu hỏa.",
+        "vocabNotes": [
+          {
+            "termEn": "pressure waves",
+            "meaningInContextVi": "sóng áp suất truyền âm thanh trong không khí",
+            "simpleEn": "repeating rises and drops in air pressure that carry sound",
+            "collocationEn": "detect pressure waves"
+          },
+          {
+            "termEn": "background rumble",
+            "meaningInContextVi": "tiếng ồn trầm kéo dài ở môi trường xung quanh",
+            "simpleEn": "a low, continuous noise in the environment",
+            "collocationEn": "reduce background rumble"
+          }
+        ]
+      },
+      {
+        "id": "world-073-s2",
+        "originalEn": "Within fractions of a millisecond, an internal processor creates an exact mirror-image sound wave: wherever engine noise pushes air pressure up, the speaker pulls it down. When both waves meet, they cancel through destructive interference, leaving quiet space for your music.",
+        "simpleEn": "A tiny chip builds an opposite sound wave right away. When the original noise and the opposite wave meet, they cancel each other out.",
+        "meaningChunks": [
+          {
+            "chunkEn": "creates an exact mirror-image sound wave",
+            "roleOrMeaningVi": "tạo ra sóng âm đảo ngược chính xác như ảnh phản chiếu"
+          },
+          {
+            "chunkEn": "cancel through destructive interference",
+            "roleOrMeaningVi": "triệt tiêu lẫn nhau nhờ hiện tượng giao thoa hủy"
+          }
+        ],
+        "viMeaning": "Chỉ trong vài phần nghìn giây, bộ xử lý bên trong tạo ra một sóng âm đối ngược chính xác: chỗ nào tiếng ồn động cơ đẩy áp suất không khí lên, loa tai nghe lại kéo áp suất xuống. Khi hai sóng gặp nhau, chúng tự triệt tiêu nhờ giao thoa hủy, trả lại không gian yên tĩnh cho bản nhạc của bạn.",
+        "vocabNotes": [
+          {
+            "termEn": "destructive interference",
+            "meaningInContextVi": "hiện tượng hai sóng ngược pha triệt tiêu lẫn nhau",
+            "simpleEn": "when two opposite waves meet and flatten each other out",
+            "collocationEn": "cancel via destructive interference"
+          },
+          {
+            "termEn": "mirror-image",
+            "meaningInContextVi": "đối xứng ngược chiều chính xác",
+            "simpleEn": "matching in shape but reversed in direction",
+            "collocationEn": "mirror-image wave"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Active noise cancellation operates on linear acoustic superposition and phase inversion, established physics principles.",
+    "sources": [
+      {
+        "title": "Active noise cancellation principles",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-073-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does noise cancellation work much better on steady engine hum than on sudden voices?",
+        "promptVi": "Vì sao tính năng chống ồn chủ động hiệu quả với tiếng động cơ đều đặn hơn là giọng nói bất chợt?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Steady low-frequency waves are predictable enough for the chip to invert in real time"
+          },
+          {
+            "id": "b",
+            "textEn": "Human voices travel faster than the speed of light inside airplanes"
+          },
+          {
+            "id": "c",
+            "textEn": "Microphones automatically turn off whenever anyone speaks nearby"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Predictable, steady sounds give the processor time to generate an accurate opposite wave.",
+        "explanationVi": "Âm thanh ổn định và lặp lại giúp vi xử lý kịp tạo ra sóng đối ngược chính xác theo thời gian thực."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Do people rely too heavily on noise-canceling headphones in public places?",
+      "In which jobs could active noise cancellation protect workers' hearing?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Personal audio devices allow people to shut out surrounding noise in cities and public transport. Does this trend improve daily well-being or reduce social awareness?",
+      "speakingPart3Questions": [
+        "How does constant city noise affect people's concentration and health?",
+        "What kinds of everyday technology quietly solve physics problems for users?"
+      ],
+      "playbookIdeaKeywords": [
+        "acoustic interference",
+        "urban noise pollution",
+        "sensory isolation"
+      ],
+      "playbookSentencePatterns": [
+        "By generating an inverted wave in milliseconds, modern audio hardware neutralizes predictable ambient noise."
+      ]
+    }
+  },
+  {
+    "id": "world-074",
+    "kind": "discover_world",
+    "domain": "technology",
+    "title": "Why do lithium-ion phone batteries lose capacity after two years?",
+    "questionHookEn": "Your phone has no moving parts inside its battery, so why does a brand-new battery hold less charge after 500 recharges?",
+    "questionHookVi": "Pin điện thoại không hề có bộ phận chuyển động cơ học nào, vậy tại sao sau khoảng 500 lần sạc nó lại chai đi rõ rệt?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-081",
+    "sections": [
+      {
+        "id": "world-074-s1",
+        "originalEn": "Inside a lithium-ion cell, tiny charged lithium atoms shuttle back and forth between two electrodes every time you charge or use your phone. Think of those electrodes as microscopic parking garages that swell slightly when ions squeeze in and shrink when ions leave.",
+        "simpleEn": "Every charge moves lithium ions from one side of the battery to the other. Over hundreds of cycles, the electrode material slowly wears down from expanding and shrinking.",
+        "meaningChunks": [
+          {
+            "chunkEn": "shuttle back and forth between two electrodes",
+            "roleOrMeaningVi": "di chuyển qua lại giữa hai điện cực trong mỗi lần sạc xả"
+          },
+          {
+            "chunkEn": "swell slightly when ions squeeze in",
+            "roleOrMeaningVi": "phồng nhẹ lên khi các ion chen vào cấu trúc điện cực"
+          }
+        ],
+        "viMeaning": "Bên trong viên pin lithium-ion, các ion lithium mang điện nhỏ xíu di chuyển qua lại giữa hai điện cực mỗi khi bạn sạc hoặc dùng điện thoại. Hãy hình dung hai điện cực giống như những bãi đỗ xe hiển vi hơi phồng lên khi ion chui vào và co lại khi ion rời đi.",
+        "vocabNotes": [
+          {
+            "termEn": "electrodes",
+            "meaningInContextVi": "hai cực dẫn điện nơi ion lưu trú trong pin",
+            "simpleEn": "the two solid terminals inside a battery where ions enter and leave",
+            "collocationEn": "degrade battery electrodes"
+          },
+          {
+            "termEn": "charge cycle",
+            "meaningInContextVi": "một chu kỳ sử dụng và sạc đầy dung lượng pin",
+            "simpleEn": "using 100 percent of a battery's capacity and recharging it",
+            "collocationEn": "hundreds of charge cycles"
+          }
+        ]
+      },
+      {
+        "id": "world-074-s2",
+        "originalEn": "Over hundreds of cycles, unwanted side reactions trap active lithium ions in crusty layers along the electrode surface. High heat and staying at 100 percent charge speed up this chemical aging, leaving fewer mobile ions available to carry energy.",
+        "simpleEn": "Slow chemical reactions lock some lithium ions permanently in place so they can no longer move. Heat and constant full charges make this aging happen faster.",
+        "meaningChunks": [
+          {
+            "chunkEn": "unwanted side reactions trap active lithium ions",
+            "roleOrMeaningVi": "các phản ứng phụ ngoài ý muốn giữ chặt ion lithium hoạt động"
+          },
+          {
+            "chunkEn": "fewer mobile ions available to carry energy",
+            "roleOrMeaningVi": "ít ion tự do di chuyển để mang năng lượng hơn trước"
+          }
+        ],
+        "viMeaning": "Qua hàng trăm chu kỳ, các phản ứng hóa học phụ ngoài ý muốn làm kẹt nhiều ion lithium hoạt động vào lớp màng bám trên bề mặt điện cực. Nhiệt độ cao và việc giữ pin đầy 100 phần trăm kéo dài làm quá trình lão hóa hóa học này diễn ra nhanh hơn, khiến lượng ion linh động còn lại để tích trữ năng lượng ít dần đi.",
+        "vocabNotes": [
+          {
+            "termEn": "side reactions",
+            "meaningInContextVi": "phản ứng hóa học phụ làm hao hụt vật chất hoạt động",
+            "simpleEn": "unintended chemical changes that gradually reduce battery efficiency",
+            "collocationEn": "slow down side reactions"
+          },
+          {
+            "termEn": "chemical aging",
+            "meaningInContextVi": "sự suy giảm tự nhiên theo thời gian của hợp chất pin",
+            "simpleEn": "gradual loss of battery performance caused by internal chemistry changes",
+            "collocationEn": "accelerate chemical aging"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Based on standard electrochemistry of lithium-ion SEI layer growth and active lithium inventory loss.",
+    "sources": [
+      {
+        "title": "Why Do Lithium-Ion Batteries Degrade?",
+        "publisher": "MIT Energy Initiative",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-074-q1",
+        "type": "cause_effect",
+        "promptEn": "What directly reduces the total energy a worn phone battery can store?",
+        "promptVi": "Điều gì trực tiếp làm giảm lượng năng lượng tối đa mà viên pin cũ có thể tích trữ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Side reactions lock away mobile lithium ions inside surface layers"
+          },
+          {
+            "id": "b",
+            "textEn": "Charging cables physically leak lithium metal out of the phone"
+          },
+          {
+            "id": "c",
+            "textEn": "Screen apps delete battery cells over time"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "When lithium ions become trapped in surface layers, fewer ions remain to store and deliver charge.",
+        "explanationVi": "Khi ion lithium bị giữ lại trong lớp màng bề mặt, số ion tự do còn lại để tích và xả điện sẽ giảm xuống."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Should smartphone makers be legally required to make batteries easy for owners to replace?",
+      "How does battery lifespan affect electronic waste around the world?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many modern devices have sealed batteries that wear out within a few years, encouraging consumers to buy new products. Should governments require replaceable batteries to cut electronic waste?",
+      "speakingPart3Questions": [
+        "Why do people replace smartphones more often than older household appliances?",
+        "How can manufacturers design electronics to last longer?"
+      ],
+      "playbookIdeaKeywords": [
+        "battery degradation",
+        "electronic waste",
+        "repairability"
+      ],
+      "playbookSentencePatterns": [
+        "Designing devices with modular, replaceable batteries could substantially extend product lifespans and curb electronic waste."
+      ]
+    }
+  },
+  {
+    "id": "world-075",
+    "kind": "discover_world",
+    "domain": "technology",
+    "title": "How does a phone GPS chip know your location without sending signals to space?",
+    "questionHookEn": "Your phone works even in airplane mode with GPS on, so how do satellites track you without receiving anything from your device?",
+    "questionHookVi": "Điện thoại vẫn định vị GPS được ngay cả khi không phát tín hiệu lên vệ tinh, vậy vệ tinh biết vị trí của bạn bằng cách nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-081",
+    "sections": [
+      {
+        "id": "world-075-s1",
+        "originalEn": "GPS satellites never know where you are; they act like orbital lighthouses. Every satellite carries ultra-precise atomic clocks and continuously broadcasts two simple facts across Earth: its exact position in orbit and the exact nanosecond the radio message left space.",
+        "simpleEn": "GPS satellites do not track your phone. They only broadcast the exact time and their own location in space, like clocks in the sky.",
+        "meaningChunks": [
+          {
+            "chunkEn": "act like orbital lighthouses",
+            "roleOrMeaningVi": "hoạt động giống như những ngọn hải đăng trên quỹ đạo"
+          },
+          {
+            "chunkEn": "exact nanosecond the radio message left space",
+            "roleOrMeaningVi": "thời khắc chính xác tới từng phần tỷ giây khi tín hiệu rời vệ tinh"
+          }
+        ],
+        "viMeaning": "Vệ tinh GPS hoàn toàn không biết bạn đang ở đâu; chúng hoạt động như những ngọn hải đăng trên quỹ đạo. Mỗi vệ tinh mang theo đồng hồ nguyên tử siêu chính xác và liên tục phát xuống Trái Đất hai thông tin đơn giản: vị trí của chính nó trên quỹ đạo và thời điểm từng phần tỷ giây mà tín hiệu vô tuyến rời khỏi vệ tinh.",
+        "vocabNotes": [
+          {
+            "termEn": "atomic clock",
+            "meaningInContextVi": "đồng hồ nguyên tử đo thời gian với sai số cực nhỏ",
+            "simpleEn": "an extremely accurate clock regulated by atomic vibrations",
+            "collocationEn": "synchronize atomic clocks"
+          },
+          {
+            "termEn": "broadcast",
+            "meaningInContextVi": "phát tín hiệu rộng khắp ra xung quanh",
+            "simpleEn": "to send out radio signals for any receiver to pick up",
+            "collocationEn": "continuously broadcast signals"
+          }
+        ]
+      },
+      {
+        "id": "world-075-s2",
+        "originalEn": "Your phone chip simply listens and compares when each signal arrives. Because radio waves travel at the speed of light, multiplying that tiny travel delay by light speed gives the distance to each satellite. Signals from four satellites pinpoint your 3D position via trilateration.",
+        "simpleEn": "Your phone measures how long each radio signal took to arrive, then turns time delay into distance. Using four satellites lets the chip calculate your exact spot on Earth.",
+        "meaningChunks": [
+          {
+            "chunkEn": "multiplying that tiny travel delay by light speed",
+            "roleOrMeaningVi": "nhân độ trễ truyền sóng nhỏ xíu đó với tốc độ ánh sáng"
+          },
+          {
+            "chunkEn": "pinpoint your 3D position via trilateration",
+            "roleOrMeaningVi": "xác định chính xác tọa độ ba chiều bằng phép đo giao khoảng cách"
+          }
+        ],
+        "viMeaning": "Con chip trong điện thoại chỉ cần lắng nghe và so sánh thời điểm từng tín hiệu tới nơi. Vì sóng vô tuyến truyền đi với tốc độ ánh sáng, việc nhân khoảng trễ nhỏ xíu đó với tốc độ ánh sáng sẽ ra khoảng cách tới từng vệ tinh. Tín hiệu từ bốn vệ tinh giúp máy tính toán chính xác tọa độ ba chiều của bạn qua phép định vị giao khoảng cách.",
+        "vocabNotes": [
+          {
+            "termEn": "trilateration",
+            "meaningInContextVi": "phương pháp xác định vị trí dựa vào khoảng cách tới các điểm mốc",
+            "simpleEn": "finding a location by measuring distances from several known points",
+            "collocationEn": "calculate position via trilateration"
+          },
+          {
+            "termEn": "pinpoint",
+            "meaningInContextVi": "xác định vị trí một cách chuẩn xác",
+            "simpleEn": "to find the exact position of something",
+            "collocationEn": "pinpoint a location"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Verified against GPS navigation engineering: passive receivers require at least four satellites to solve x, y, z coordinates plus receiver clock bias, including relativistic clock corrections.",
+    "sources": [
+      {
+        "title": "How GPS Works",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-075-q1",
+        "type": "inference",
+        "promptEn": "Why does a GPS receiver only listen rather than transmit back to satellites?",
+        "promptVi": "Vì sao bộ thu GPS trên điện thoại chỉ cần lắng nghe mà không cần phát tín hiệu ngược lên vệ tinh?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It calculates its own distance from timestamped broadcasts sent by the satellites"
+          },
+          {
+            "id": "b",
+            "textEn": "Satellites use cameras to photograph every smartphone user from space"
+          },
+          {
+            "id": "c",
+            "textEn": "Cellular towers physically push GPS signals into orbit"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because each satellite broadcasts its position and departure time, any passive receiver can compute distances locally.",
+        "explanationVi": "Vì mỗi vệ tinh đã phát sẵn tọa độ và thời điểm phát sóng, máy thu thụ động có thể tự tính khoảng cách ngay tại chỗ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How has instant satellite navigation changed everyday travel and delivery services?",
+      "What skills might people lose if they rely exclusively on digital maps?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Satellite navigation and digital maps have made paper maps rare, yet some argue people are losing their natural sense of direction. Discuss the advantages and disadvantages of relying on navigation apps.",
+      "speakingPart3Questions": [
+        "Do navigation apps make driving safer or more distracting?",
+        "How would city logistics change if satellite navigation stopped working for a week?"
+      ],
+      "playbookIdeaKeywords": [
+        "spatial awareness",
+        "satellite navigation",
+        "passive receiver"
+      ],
+      "playbookSentencePatterns": [
+        "While satellite navigation minimizes travel errors, overdependence on turn-by-turn prompts can weaken personal spatial memory."
+      ]
+    }
+  },
+  {
+    "id": "world-076",
+    "kind": "discover_world",
+    "domain": "technology",
+    "title": "Why do modern computer chips pack billions of switches smaller than a virus?",
+    "questionHookEn": "Why do chip engineers shrink transistors down to a few atoms wide instead of simply building larger processors?",
+    "questionHookVi": "Tại sao kỹ sư bán dẫn phải thu nhỏ bóng bán dẫn tới kích thước nhỏ hơn cả virus thay vì làm con chip to hơn?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-081",
+    "sections": [
+      {
+        "id": "world-076-s1",
+        "originalEn": "Every calculation on a phone or laptop relies on billions of microscopic switches called transistors flipping rapidly between on and off. Making each switch smaller shortens the tiny distance electrons must travel, allowing processors to run faster while consuming far less electrical energy per operation.",
+        "simpleEn": "Computer chips work by flipping billions of tiny switches. Smaller switches let electrical signals finish trips faster and use less power each time.",
+        "meaningChunks": [
+          {
+            "chunkEn": "flipping rapidly between on and off",
+            "roleOrMeaningVi": "đóng mở liên tục với tốc độ cực cao giữa hai trạng thái bật tắt"
+          },
+          {
+            "chunkEn": "consuming far less electrical energy per operation",
+            "roleOrMeaningVi": "tiêu tốn ít điện năng hơn hẳn cho mỗi phép tính"
+          }
+        ],
+        "viMeaning": "Mọi phép tính trên điện thoại hay máy tính đều dựa vào hàng tỷ công tắc siêu nhỏ gọi là bóng bán dẫn đóng mở liên tục giữa trạng thái bật và tắt. Thu nhỏ từng công tắc giúp rút ngắn quãng đường di chuyển của electron, cho phép bộ xử lý chạy nhanh hơn trong khi tốn ít điện năng hơn cho mỗi thao tác.",
+        "vocabNotes": [
+          {
+            "termEn": "transistors",
+            "meaningInContextVi": "bóng bán dẫn đóng vai trò công tắc điện tử siêu nhỏ trên chip",
+            "simpleEn": "tiny semiconductor switches that process digital ones and zeros",
+            "collocationEn": "pack billions of transistors"
+          },
+          {
+            "termEn": "per operation",
+            "meaningInContextVi": "tính trên từng phép xử lý đơn lẻ",
+            "simpleEn": "for each single computing step performed",
+            "collocationEn": "energy cost per operation"
+          }
+        ]
+      },
+      {
+        "id": "world-076-s2",
+        "originalEn": "If engineers simply built room-sized chips instead, signals racing across meters of wire would suffer huge delays and overheat the building. Using extreme ultraviolet light, photolithography etches dense circuits onto silicon wafers, fitting supercomputing power inside a pocket.",
+        "simpleEn": "Huge chips would waste time sending signals across long wires and generate too much heat. Shrinking circuits with special ultraviolet light puts huge power into a tiny square.",
+        "meaningChunks": [
+          {
+            "chunkEn": "suffer huge delays and overheat",
+            "roleOrMeaningVi": "gặp độ trễ tín hiệu lớn và tỏa nhiệt quá mức"
+          },
+          {
+            "chunkEn": "etches dense circuits onto silicon wafers",
+            "roleOrMeaningVi": "khắc mạch điện dày đặc lên các tấm nền silicon"
+          }
+        ],
+        "viMeaning": "Nếu kỹ sư chỉ làm con chip to bằng cả căn phòng, tín hiệu chạy qua hàng mét dây dẫn sẽ bị trễ nghiêm trọng và làm nóng rực cả tòa nhà. Nhờ dùng tia cực tím bước sóng siêu ngắn, công nghệ quang khắc in các mạch điện dày đặc lên tấm silicon, đưa sức mạnh tính toán khổng lồ vào gọn trong túi áo.",
+        "vocabNotes": [
+          {
+            "termEn": "photolithography",
+            "meaningInContextVi": "kỹ thuật quang khắc dùng ánh sáng in mạch lên silicon",
+            "simpleEn": "a light-based printing process used to carve microscopic chip patterns",
+            "collocationEn": "extreme ultraviolet photolithography"
+          },
+          {
+            "termEn": "silicon wafers",
+            "meaningInContextVi": "tấm bán dẫn silicon mỏng dùng để chế tạo vi mạch",
+            "simpleEn": "thin round slices of pure silicon crystal used to build microchips",
+            "collocationEn": "print circuits on silicon wafers"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Consistent with semiconductor scaling physics, propagation delay limits, and EUV lithography manufacturing.",
+    "sources": [
+      {
+        "title": "Microprocessors and Semiconductor Scaling",
+        "publisher": "IEEE Spectrum",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-076-q1",
+        "type": "paraphrase_match",
+        "promptEn": "Why would making a processor physically huge solve nothing?",
+        "promptVi": "Vì sao việc chế tạo bộ vi xử lý có kích thước khổng lồ không giải quyết được bài toán hiệu năng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Longer wiring distances slow down electrical signals and create severe heat problems"
+          },
+          {
+            "id": "b",
+            "textEn": "Silicon disappears when cut into pieces larger than a fingernail"
+          },
+          {
+            "id": "c",
+            "textEn": "Large processors cannot flip between on and off states"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Long wires add signal delay and waste energy as heat.",
+        "explanationVi": "Dây dẫn dài làm tăng độ trễ truyền tín hiệu và lãng phí năng lượng dưới dạng nhiệt."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why are semiconductor factories among the most expensive engineering facilities on Earth?",
+      "What everyday industries depend on faster, cooler microchips today?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Global supply chains for advanced microchips depend on a handful of specialized regions. Why is semiconductor manufacturing both economically vital and geopolitically sensitive?",
+      "speakingPart3Questions": [
+        "How have smaller, faster chips transformed healthcare or education?",
+        "What challenges arise when a few countries control critical technology?"
+      ],
+      "playbookIdeaKeywords": [
+        "semiconductor scaling",
+        "energy efficiency",
+        "signal propagation"
+      ],
+      "playbookSentencePatterns": [
+        "Shrinking transistors reduces signal travel distance, yielding dramatic gains in both speed and energy efficiency."
+      ]
+    }
+  },
+  {
+    "id": "world-077",
+    "kind": "discover_world",
+    "domain": "technology",
+    "title": "How does end-to-end encryption keep messages private even from the app company?",
+    "questionHookEn": "If your chat travels through a company's servers, why cannot the engineers running those servers read what you wrote?",
+    "questionHookVi": "Nếu tin nhắn đi qua máy chủ của công ty ứng dụng, tại sao chính kỹ sư vận hành máy chủ đó cũng không đọc được nội dung?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-081",
+    "sections": [
+      {
+        "id": "world-077-s1",
+        "originalEn": "In ordinary messaging, your phone encrypts text only on its trip to the company's server, where the company can unlock and read it. End-to-end encryption changes the design: your device locks the message using a secret key shared mathematically only with your friend's phone.",
+        "simpleEn": "Normal apps unlock messages at their own servers. With end-to-end encryption, your phone scrambles the text so only your friend's device holds the matching key.",
+        "meaningChunks": [
+          {
+            "chunkEn": "encrypts text only on its trip",
+            "roleOrMeaningVi": "chỉ mã hóa nội dung trên chặng đường truyền tới máy chủ"
+          },
+          {
+            "chunkEn": "locks the message using a secret key",
+            "roleOrMeaningVi": "khóa chặt tin nhắn bằng khóa bí mật ngay trên thiết bị"
+          }
+        ],
+        "viMeaning": "Ở cách nhắn tin thông thường, điện thoại chỉ mã hóa văn bản trên đường đi tới máy chủ của công ty, nơi máy chủ vẫn mở khóa đọc được. Mã hóa đầu cuối thay đổi thiết kế này: thiết bị của bạn khóa tin nhắn bằng một khóa bí mật chỉ được thiết lập toán học giữa máy bạn và máy người nhận.",
+        "vocabNotes": [
+          {
+            "termEn": "end-to-end encryption",
+            "meaningInContextVi": "mã hóa đầu cuối chỉ người gửi và người nhận giải mã được",
+            "simpleEn": "a security method where only the sender and receiver can read messages",
+            "collocationEn": "enable end-to-end encryption"
+          },
+          {
+            "termEn": "secret key",
+            "meaningInContextVi": "khóa mật mã dùng để khóa và mở dữ liệu",
+            "simpleEn": "a mathematical code used to scramble and unlock information",
+            "collocationEn": "protect a secret key"
+          }
+        ]
+      },
+      {
+        "id": "world-077-s2",
+        "originalEn": "Because the private key never leaves your pocket, the central server only forwards meaningless scrambled text called ciphertext. Even if hackers steal the server's database, they recover random-looking gibberish rather than private conversations.",
+        "simpleEn": "The private key stays inside your phone at all times. Servers only pass along unreadable scrambled text, keeping chats safe even during data breaches.",
+        "meaningChunks": [
+          {
+            "chunkEn": "forwards meaningless scrambled text",
+            "roleOrMeaningVi": "chỉ chuyển tiếp chuỗi ký tự xáo trộn vô nghĩa"
+          },
+          {
+            "chunkEn": "recover random-looking gibberish",
+            "roleOrMeaningVi": "thu được mớ ký tự ngẫu nhiên không thể đọc hiểu"
+          }
+        ],
+        "viMeaning": "Vì khóa riêng tư không bao giờ rời khỏi điện thoại của bạn, máy chủ trung tâm chỉ chuyển tiếp chuỗi văn bản đã bị xáo trộn vô nghĩa gọi là bản mã. Ngay cả khi tin tặc đánh cắp được cơ sở dữ liệu máy chủ, chúng cũng chỉ thu về mớ ký tự hỗn độn chứ không thấy nội dung trò chuyện.",
+        "vocabNotes": [
+          {
+            "termEn": "ciphertext",
+            "meaningInContextVi": "văn bản đã được mã hóa thành dạng không đọc trực tiếp được",
+            "simpleEn": "data that has been scrambled into unreadable code",
+            "collocationEn": "transmit ciphertext"
+          },
+          {
+            "termEn": "data breach",
+            "meaningInContextVi": "sự cố rò rỉ hoặc bị đánh cắp dữ liệu",
+            "simpleEn": "an incident where protected records are stolen or exposed",
+            "collocationEn": "prevent a data breach"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Grounded in public-key cryptography and authenticated key exchange protocols such as Diffie-Hellman and Signal Protocol.",
+    "sources": [
+      {
+        "title": "Public-Key Cryptography Basics",
+        "publisher": "NIST",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-077-q1",
+        "type": "inference",
+        "promptEn": "What happens if an attacker breaks into the app company's server when end-to-end encryption is active?",
+        "promptVi": "Điều gì xảy ra nếu kẻ tấn công xâm nhập vào máy chủ công ty khi mã hóa đầu cuối đang bật?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The attacker finds only scrambled ciphertext because the decryption keys stay on users' devices"
+          },
+          {
+            "id": "b",
+            "textEn": "The server automatically deletes every user's smartphone contact list"
+          },
+          {
+            "id": "c",
+            "textEn": "The attacker reads messages cleanly because servers store every private key"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Without the private keys kept on user devices, stolen server messages remain unreadable.",
+        "explanationVi": "Do khóa giải mã nằm tại thiết bị người dùng, dữ liệu lấy từ máy chủ vẫn chỉ là bản mã không đọc được."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is strong encryption a debated issue between privacy advocates and law enforcement?",
+      "What habits help ordinary users protect their digital privacy alongside encryption?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Strong encryption protects citizens from cybercrime, yet governments argue it can hinder police investigations. Should technology firms be required to leave access doors for authorities?",
+      "speakingPart3Questions": [
+        "How worried should ordinary internet users be about personal data security?",
+        "Who bears more responsibility for online safety: individuals or tech platforms?"
+      ],
+      "playbookIdeaKeywords": [
+        "digital privacy",
+        "cryptographic security",
+        "cybersecurity trade-offs"
+      ],
+      "playbookSentencePatterns": [
+        "While end-to-end encryption shields personal correspondence from breaches, it sparks debate over lawful investigative access."
+      ]
+    }
+  },
+  {
+    "id": "world-078",
+    "kind": "discover_world",
+    "domain": "technology",
+    "title": "Why does fiber-optic internet carry data much faster than copper cables?",
+    "questionHookEn": "How can a hair-thin strand of glass carry thousands of video streams across an ocean without slowing down?",
+    "questionHookVi": "Làm thế nào một sợi thủy tinh mảnh như sợi tóc lại truyền được hàng nghìn luồng video xuyên đại dương với tốc độ cực cao?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-081",
+    "sections": [
+      {
+        "id": "world-078-s1",
+        "originalEn": "Older telephone lines send data as electrical currents pushed through copper wire, where resistance weakens the signal and nearby motors create static noise. Fiber-optic cables replace electricity with rapid flashes of laser light bouncing down ultra-pure glass strands.",
+        "simpleEn": "Copper wires carry electricity, which loses strength quickly and picks up interference. Fiber cables send fast blinks of laser light through clear glass threads.",
+        "meaningChunks": [
+          {
+            "chunkEn": "resistance weakens the signal",
+            "roleOrMeaningVi": "điện trở làm suy yếu tín hiệu trên đường truyền"
+          },
+          {
+            "chunkEn": "rapid flashes of laser light bouncing",
+            "roleOrMeaningVi": "những chớp sáng laser tốc độ cao phản xạ dọc sợi thủy tinh"
+          }
+        ],
+        "viMeaning": "Đường dây điện thoại cũ truyền dữ liệu bằng dòng điện chạy qua dây đồng, nơi điện trở làm yếu tín hiệu còn các động cơ gần đó dễ gây nhiễu sóng. Cáp quang thay dòng điện bằng những chớp sáng laser tốc độ cao dội dọc theo các sợi thủy tinh siêu tinh khiết.",
+        "vocabNotes": [
+          {
+            "termEn": "resistance",
+            "meaningInContextVi": "điện trở cản trở dòng điện chạy qua dây dẫn",
+            "simpleEn": "opposition in a material that slows electrical flow and turns energy to heat",
+            "collocationEn": "electrical resistance"
+          },
+          {
+            "termEn": "fiber-optic",
+            "meaningInContextVi": "công nghệ truyền dẫn bằng sợi quang học",
+            "simpleEn": "using thin glass fibers to carry signals with pulses of light",
+            "collocationEn": "fiber-optic network"
+          }
+        ]
+      },
+      {
+        "id": "world-078-s2",
+        "originalEn": "Because light pulses reflect smoothly inside the glass core via total internal reflection, signals travel kilometers with minimal fading. Moreover, engineers can send dozens of different light colors down one strand simultaneously, multiplying total bandwidth enormously.",
+        "simpleEn": "Light stays trapped inside the glass fiber and barely fades over miles. Different colors of light can also travel together in one strand, carrying huge amounts of data.",
+        "meaningChunks": [
+          {
+            "chunkEn": "via total internal reflection",
+            "roleOrMeaningVi": "nhờ hiện tượng phản xạ toàn phần bên trong lõi thủy tinh"
+          },
+          {
+            "chunkEn": "multiplying total bandwidth enormously",
+            "roleOrMeaningVi": "nhân tổng băng thông truyền tải lên gấp bội"
+          }
+        ],
+        "viMeaning": "Nhờ các xung ánh sáng phản xạ trọn vẹn bên trong lõi thủy tinh theo nguyên lý phản xạ toàn phần, tín hiệu truyền đi nhiều kilômét mà ít bị suy hao. Hơn nữa, kỹ sư có thể gửi hàng chục màu ánh sáng khác nhau qua cùng một sợi cùng lúc, làm tăng băng thông tổng lên gấp nhiều lần.",
+        "vocabNotes": [
+          {
+            "termEn": "total internal reflection",
+            "meaningInContextVi": "phản xạ toàn phần giữ tia sáng không thoát ra ngoài lõi",
+            "simpleEn": "the bouncing of light inside glass so almost none leaks out",
+            "collocationEn": "guide light via total internal reflection"
+          },
+          {
+            "termEn": "bandwidth",
+            "meaningInContextVi": "dung lượng dữ liệu tối đa truyền qua kết nối trong một giây",
+            "simpleEn": "the maximum amount of data a connection can carry per second",
+            "collocationEn": "increase network bandwidth"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Grounded in optical physics (total internal reflection, low silica attenuation near 1550 nm) and wavelength-division multiplexing.",
+    "sources": [
+      {
+        "title": "Fiber Optics and Optical Communication",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-078-q1",
+        "type": "cause_effect",
+        "promptEn": "How can a single thin glass fiber carry so many independent data streams at once?",
+        "promptVi": "Làm thế nào một sợi thủy tinh mảnh lại truyền tải được nhiều luồng dữ liệu độc lập cùng lúc?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Multiple distinct wavelengths or colors of light travel together without mixing"
+          },
+          {
+            "id": "b",
+            "textEn": "The glass expands to the width of a highway during heavy downloads"
+          },
+          {
+            "id": "c",
+            "textEn": "Copper wires inside the glass carry backup electrical charges"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Different colors of laser light carry separate data streams through the same glass strand.",
+        "explanationVi": "Nhiều bước sóng màu ánh sáng khác nhau có thể mang các luồng dữ liệu riêng đi chung một sợi quang."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why does fast internet infrastructure matter for rural schools and small towns?",
+      "How did undersea fiber cables change global communication compared with satellites?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "High-speed internet is increasingly viewed as an essential public utility like water or electricity. Should governments fund fiber networks in remote areas even when profits are low?",
+      "speakingPart3Questions": [
+        "How does reliable high-speed internet affect remote work and education?",
+        "What problems occur when parts of a country lack fast internet access?"
+      ],
+      "playbookIdeaKeywords": [
+        "digital infrastructure",
+        "bandwidth capacity",
+        "regional connectivity"
+      ],
+      "playbookSentencePatterns": [
+        "Expanding high-capacity fiber networks bridges regional inequality by giving rural communities equal access to online education and commerce."
+      ]
+    }
+  },
+  {
+    "id": "world-079",
+    "kind": "discover_world",
+    "domain": "artificial_intelligence",
+    "title": "How does a large language model predict the next word without reading like a human?",
+    "questionHookEn": "When an AI chatbot writes a clear paragraph in two seconds, is it looking up saved answers or guessing one piece at a time?",
+    "questionHookVi": "Khi chatbot AI viết một đoạn văn mạch lạc chỉ trong hai giây, nó đang tra cứu câu trả lời có sẵn hay đoán từng mảnh một?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-082",
+    "sections": [
+      {
+        "id": "world-079-s1",
+        "originalEn": "A large language model does not read letters or store an encyclopedia of ready-made paragraphs. First, software breaks your prompt into small chunks called tokens, then maps each token into a long list of numbers that encode patterns of meaning learned during training.",
+        "simpleEn": "AI chatbots do not copy stored answers from a folder. They split text into short word pieces called tokens and turn each piece into numbers representing context.",
+        "meaningChunks": [
+          {
+            "chunkEn": "breaks your prompt into small chunks",
+            "roleOrMeaningVi": "tách câu hỏi của bạn thành những mảnh từ ngắn"
+          },
+          {
+            "chunkEn": "encode patterns of meaning",
+            "roleOrMeaningVi": "mã hóa các quy luật ngữ nghĩa thành chuỗi số học"
+          }
+        ],
+        "viMeaning": "Mô hình ngôn ngữ lớn không đọc từng chữ cái hay lưu sẵn một kho đoạn văn soạn sẵn. Đầu tiên, phần mềm chia câu lệnh của bạn thành các mảnh nhỏ gọi là token, rồi ánh xạ từng token thành một dãy số dài mã hóa các quy luật ý nghĩa học được trong lúc huấn luyện.",
+        "vocabNotes": [
+          {
+            "termEn": "tokens",
+            "meaningInContextVi": "các đơn vị từ hoặc mảnh từ mà mô hình ngôn ngữ xử lý",
+            "simpleEn": "small pieces of words or characters used as basic units by AI models",
+            "collocationEn": "split text into tokens"
+          },
+          {
+            "termEn": "training",
+            "meaningInContextVi": "quá trình mô hình học quy luật từ khối lượng dữ liệu lớn",
+            "simpleEn": "the phase where an AI adjusts internal numbers by reading huge datasets",
+            "collocationEn": "pre-training phase"
+          }
+        ]
+      },
+      {
+        "id": "world-079-s2",
+        "originalEn": "Next, layers of mathematical weights score how strongly every earlier token relates to the blank space ahead. The model outputs a probability ranking for tens of thousands of possible next tokens, picks one, appends it to the text, and repeats the step until finished.",
+        "simpleEn": "The model checks how earlier pieces connect, calculates probabilities for the next word piece, picks a strong fit, and repeats this loop word by word.",
+        "meaningChunks": [
+          {
+            "chunkEn": "outputs a probability ranking",
+            "roleOrMeaningVi": "tính ra bảng xếp hạng xác suất cho các mảnh từ kế tiếp"
+          },
+          {
+            "chunkEn": "appends it to the text, and repeats",
+            "roleOrMeaningVi": "nối tiếp mảnh vừa chọn vào chuỗi rồi lặp lại quy trình"
+          }
+        ],
+        "viMeaning": "Tiếp theo, các tầng trọng số toán học chấm điểm mức độ liên hệ của mọi token đứng trước đối với vị trí tiếp theo. Mô hình xuất ra bảng xếp hạng xác suất cho hàng chục nghìn token ứng viên, chọn một token, gắn vào cuối đoạn rồi lặp lại đúng bước đó cho tới khi hoàn thành câu trả lời.",
+        "vocabNotes": [
+          {
+            "termEn": "probability ranking",
+            "meaningInContextVi": "danh sách sắp xếp theo mức độ khả dĩ về xác suất",
+            "simpleEn": "an ordered list showing how likely each candidate option is",
+            "collocationEn": "generate a probability ranking"
+          },
+          {
+            "termEn": "appends",
+            "meaningInContextVi": "gắn nối tiếp vào phần cuối",
+            "simpleEn": "adds a new item to the end of an existing sequence",
+            "collocationEn": "append to the sequence"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Matches standard autoregressive Transformer architecture: subword tokenization, embedding vectors, and next-token probability sampling.",
+    "sources": [
+      {
+        "title": "Transformer Language Models Explained",
+        "publisher": "ACM Communications",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-079-q1",
+        "type": "paraphrase_match",
+        "promptEn": "Which description best matches how an AI language model constructs a reply?",
+        "promptVi": "Mô tả nào đúng nhất với cách mô hình ngôn ngữ AI tạo ra một câu trả lời?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It repeatedly predicts the most likely next token based on all preceding tokens"
+          },
+          {
+            "id": "b",
+            "textEn": "It searches a hidden folder for an identical pre-written paragraph"
+          },
+          {
+            "id": "c",
+            "textEn": "It drafts the final sentence first and works backward to the opening"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The model builds answers step by step, predicting one token at a time from prior context.",
+        "explanationVi": "Mô hình ghép câu trả lời từng bước một bằng cách dự đoán token tiếp theo dựa trên ngữ cảnh trước đó."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why does knowing that AI predicts probabilities change how you verify its answers?",
+      "In what school or office tasks can next-token prediction genuinely save time?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Artificial intelligence tools can now draft essays, emails, and summaries in seconds. How might widespread use of generative text tools change education and workplace writing?",
+      "speakingPart3Questions": [
+        "Why is it still important for students to practice writing without AI assistance?",
+        "Do you think people trust fluent-sounding AI answers too easily?"
+      ],
+      "playbookIdeaKeywords": [
+        "statistical prediction",
+        "generative AI",
+        "critical verification"
+      ],
+      "playbookSentencePatterns": [
+        "Because language models generate fluent text via probability rather than genuine understanding, users must still verify factual claims."
+      ]
+    }
+  },
+  {
+    "id": "world-080",
+    "kind": "discover_world",
+    "domain": "artificial_intelligence",
+    "title": "Why do AI chatbots sometimes invent confident-sounding false facts?",
+    "questionHookEn": "Why can an AI answer a difficult science question brilliantly and then invent a fake book title seconds later?",
+    "questionHookVi": "Tại sao một hệ thống AI có thể giải thích khoa học rất hay nhưng ngay sau đó lại bịa ra tên sách không có thật với giọng điệu tự tin?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-082",
+    "sections": [
+      {
+        "id": "world-080-s1",
+        "originalEn": "Language models are trained primarily to produce fluent, natural-sounding continuations rather than to check a live database of verified facts. When a prompt asks about an obscure person or rare statistic, the model lacks a strong memory trace for the exact truth.",
+        "simpleEn": "AI models learn to sound natural, not to verify every detail against a truth ledger. When asked about rare facts, they do not have reliable records to check.",
+        "meaningChunks": [
+          {
+            "chunkEn": "produce fluent, natural-sounding continuations",
+            "roleOrMeaningVi": "tạo ra phần nối tiếp trôi chảy và tự nhiên như người viết"
+          },
+          {
+            "chunkEn": "lacks a strong memory trace",
+            "roleOrMeaningVi": "thiếu dấu vết thông tin rõ ràng trong bộ tham số đã học"
+          }
+        ],
+        "viMeaning": "Các mô hình ngôn ngữ được huấn luyện chủ yếu để tạo ra những đoạn tiếp nối trôi chảy, tự nhiên chứ không phải để đối chiếu một cơ sở dữ liệu sự thật trực tiếp. Khi câu hỏi chạm tới nhân vật ít người biết hay số liệu hiếm, mô hình thiếu dấu vết thông tin chắc chắn cho sự thật chính xác.",
+        "vocabNotes": [
+          {
+            "termEn": "fluent",
+            "meaningInContextVi": "trôi chảy và tự nhiên về mặt diễn đạt",
+            "simpleEn": "smooth, effortless, and natural in language style",
+            "collocationEn": "generate fluent prose"
+          },
+          {
+            "termEn": "obscure",
+            "meaningInContextVi": "ít được biết đến hoặc hiếm xuất hiện",
+            "simpleEn": "not well known or rarely mentioned in public records",
+            "collocationEn": "obscure historical detail"
+          }
+        ]
+      },
+      {
+        "id": "world-080-s2",
+        "originalEn": "Instead of pausing to admit ignorance, standard generation fills the gap with words that statistically fit the pattern of an academic citation or biography. Researchers call this failure mode hallucination: the grammar looks authoritative, even when the underlying claim is fabricated.",
+        "simpleEn": "Rather than saying it does not know, the AI fills missing spots with plausible-looking words. This produces confident errors known as hallucinations.",
+        "meaningChunks": [
+          {
+            "chunkEn": "statistically fit the pattern",
+            "roleOrMeaningVi": "khớp về mặt thống kê với khuôn mẫu thường gặp"
+          },
+          {
+            "chunkEn": "underlying claim is fabricated",
+            "roleOrMeaningVi": "thông tin cốt lõi thực chất là bịa đặt không có thật"
+          }
+        ],
+        "viMeaning": "Thay vì dừng lại để thừa nhận mình không biết, cơ chế sinh văn bản thông thường lấp chỗ trống bằng những từ ngữ hợp khuôn mẫu thống kê của một trích dẫn học thuật hay tiểu sử. Giới nghiên cứu gọi lỗi này là ảo giác AI: ngữ pháp nhìn rất uy tín dù thông tin cốt lõi hoàn toàn không có thật.",
+        "vocabNotes": [
+          {
+            "termEn": "hallucination",
+            "meaningInContextVi": "hiện tượng AI tự tạo thông tin sai nhưng trình bày như thật",
+            "simpleEn": "an AI output that sounds confident and realistic yet states false information",
+            "collocationEn": "reduce AI hallucinations"
+          },
+          {
+            "termEn": "authoritative",
+            "meaningInContextVi": "nghe có vẻ đáng tin cậy và có thẩm quyền",
+            "simpleEn": "sounding expert, confident, and reliable",
+            "collocationEn": "authoritative tone"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Consistent with AI reliability literature explaining stochastic pattern completion and confabulation/hallucination risks.",
+    "sources": [
+      {
+        "title": "Why Language Models Hallucinate",
+        "publisher": "Stanford HAI",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-080-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do AI hallucinations often look convincing to human readers?",
+        "promptVi": "Vì sao hiện tượng ảo giác của AI thường khiến người đọc dễ tin nhầm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The model imitates the smooth grammar and tone of expert writing while guessing missing facts"
+          },
+          {
+            "id": "b",
+            "textEn": "The AI deliberately alters real books on library websites"
+          },
+          {
+            "id": "c",
+            "textEn": "Every hallucination comes from broken internet cables"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Fluent grammar and confident style mask the lack of verified factual grounding.",
+        "explanationVi": "Ngữ pháp trôi chảy và giọng văn chắc chắn che khuất việc thông tin thiếu nguồn kiểm chứng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "In which fields like medicine or law are AI hallucinations most dangerous?",
+      "What simple habits help readers spot fake citations or statistics quickly?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "People increasingly turn to AI chatbots for medical, legal, and study advice despite frequent factual errors. Should AI assistants carry strict warning labels, or should users bear responsibility?",
+      "speakingPart3Questions": [
+        "Why do people often equate smooth writing with factual accuracy?",
+        "How can schools teach students to fact-check digital information effectively?"
+      ],
+      "playbookIdeaKeywords": [
+        "fact verification",
+        "algorithmic reliability",
+        "information literacy"
+      ],
+      "playbookSentencePatterns": [
+        "Because fluent syntax can disguise fabricated evidence, human oversight remains indispensable in high-stakes fields."
+      ]
+    }
+  },
+  {
+    "id": "world-081",
+    "kind": "discover_world",
+    "domain": "artificial_intelligence",
+    "title": "How does self-attention help AI tell a river bank from a money bank?",
+    "questionHookEn": "One English word can have two completely unrelated meanings, so how does a mathematical AI network pick the right sense from context?",
+    "questionHookVi": "Một từ tiếng Anh có thể mang hai nghĩa hoàn toàn khác nhau, vậy mạng AI toán học chọn đúng nghĩa theo ngữ cảnh bằng cách nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-082",
+    "sections": [
+      {
+        "id": "world-081-s1",
+        "originalEn": "Older word-embedding models gave the word 'bank' a single fixed mathematical vector, blending financial institutions and muddy riverbanks together. Modern Transformer networks solve this ambiguity through self-attention, a mechanism that lets every word inspect all surrounding words in the sentence.",
+        "simpleEn": "Older AI gave each word one frozen meaning number. Modern Transformers use self-attention so each word can look at neighboring words before choosing its meaning.",
+        "meaningChunks": [
+          {
+            "chunkEn": "gave the word a single fixed mathematical vector",
+            "roleOrMeaningVi": "gán cho từ đó một vector toán học cố định duy nhất"
+          },
+          {
+            "chunkEn": "lets every word inspect all surrounding words",
+            "roleOrMeaningVi": "cho phép từng từ xem xét toàn bộ các từ xung quanh trong câu"
+          }
+        ],
+        "viMeaning": "Các mô hình nhúng từ thế hệ cũ chỉ gán cho từ 'bank' một vector toán học cố định, trộn lẫn nghĩa ngân hàng tài chính và bờ sông vào làm một. Mạng Transformer hiện đại giải quyết sự mơ hồ này bằng cơ chế tự chú ý, cho phép mỗi từ rà soát toàn bộ các từ lân cận trong câu.",
+        "vocabNotes": [
+          {
+            "termEn": "ambiguity",
+            "meaningInContextVi": "tính đa nghĩa hoặc sự mơ hồ của ngôn từ",
+            "simpleEn": "the state of having more than one possible meaning",
+            "collocationEn": "resolve lexical ambiguity"
+          },
+          {
+            "termEn": "self-attention",
+            "meaningInContextVi": "cơ chế tự chú ý giúp mô hình liên kết các từ trong cùng văn bản",
+            "simpleEn": "a neural mechanism that weighs how strongly words in a text relate to one another",
+            "collocationEn": "self-attention layer"
+          }
+        ]
+      },
+      {
+        "id": "world-081-s2",
+        "originalEn": "During self-attention, the token 'bank' compares itself with clues nearby. If 'river' and 'boat' score high relevance, the model blends their directional signals into a water-side meaning; if 'deposit' and 'account' stand out, it shifts the vector toward finance.",
+        "simpleEn": "The word 'bank' scores how closely it matches nearby clues like 'river' or 'deposit', then adjusts its internal meaning vector to fit that exact scene.",
+        "meaningChunks": [
+          {
+            "chunkEn": "score high relevance",
+            "roleOrMeaningVi": "đạt điểm mức độ liên quan cao với nhau"
+          },
+          {
+            "chunkEn": "shifts the vector toward finance",
+            "roleOrMeaningVi": "dịch chuyển biểu diễn số của từ về phía nghĩa tài chính"
+          }
+        ],
+        "viMeaning": "Trong quá trình tự chú ý, token 'bank' tự đối chiếu với các manh mối gần đó. Nếu 'river' và 'boat' đạt điểm liên quan cao, mô hình hòa trộn hướng tín hiệu của chúng để ra nghĩa bờ sông; còn nếu 'deposit' và 'account' nổi bật, nó dịch chuyển vector biểu diễn về phía nghĩa tài chính.",
+        "vocabNotes": [
+          {
+            "termEn": "relevance",
+            "meaningInContextVi": "mức độ gắn kết và liên quan ngữ nghĩa",
+            "simpleEn": "how closely one piece of context connects to another",
+            "collocationEn": "measure contextual relevance"
+          },
+          {
+            "termEn": "directional signals",
+            "meaningInContextVi": "tín hiệu định hướng trong không gian vector",
+            "simpleEn": "mathematical nudges pulling a word representation toward a specific sense",
+            "collocationEn": "combine directional signals"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Directly describes scaled dot-product self-attention introduced in 'Attention Is All You Need' (Vaswani et al., 2017).",
+    "sources": [
+      {
+        "title": "Attention Mechanisms in Natural Language Processing",
+        "publisher": "MIT Press / Deep Learning",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-081-q1",
+        "type": "inference",
+        "promptEn": "What major limitation of older word embeddings did self-attention overcome?",
+        "promptVi": "Cơ chế tự chú ý đã khắc phục hạn chế lớn nào của các mô hình biểu diễn từ thế hệ cũ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Older models assigned one static meaning to a word regardless of its sentence context"
+          },
+          {
+            "id": "b",
+            "textEn": "Older models could only read numbers and never processed English letters"
+          },
+          {
+            "id": "c",
+            "textEn": "Older models deleted every noun before reading verbs"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Self-attention lets word representations adapt dynamically to surrounding context clues.",
+        "explanationVi": "Cơ chế tự chú ý giúp biểu diễn của một từ thay đổi linh hoạt theo các từ gợi ý xung quanh nó."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do human readers also use surrounding words to decode unfamiliar vocabulary?",
+      "Why do translation tools work much better on full paragraphs than on single isolated words?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Machine translation has become accurate enough for daily travel and business communication. Will automated translation reduce the need for people to learn foreign languages?",
+      "speakingPart3Questions": [
+        "Why do automatic translators still struggle with humor, idioms, and cultural references?",
+        "What advantages does learning a language yourself still offer over using translation apps?"
+      ],
+      "playbookIdeaKeywords": [
+        "contextual meaning",
+        "machine translation",
+        "cultural nuance"
+      ],
+      "playbookSentencePatterns": [
+        "While contextual algorithms resolve basic ambiguity rapidly, they still miss subtle cultural undertones that human speakers grasp naturally."
+      ]
+    }
+  },
+  {
+    "id": "world-082",
+    "kind": "discover_world",
+    "domain": "artificial_intelligence",
+    "title": "Why can AI trained on past human data repeat unfair bias automatically?",
+    "questionHookEn": "Algorithms have no personal feelings or prejudices, so how can software end up discriminating against certain groups?",
+    "questionHookVi": "Thuật toán không hề có cảm xúc hay định kiến cá nhân, vậy làm sao phần mềm vẫn có thể tạo ra sự phân biệt đối xử?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 5,
+    "visualId": "vis-world-082",
+    "sections": [
+      {
+        "id": "world-082-s1",
+        "originalEn": "Machine-learning models learn by finding statistical patterns that best predict outcomes inside historical records. If past hiring files, loan approvals, or medical charts reflect unequal human decisions or missing data from certain communities, the training set encodes those disparities as normal rules.",
+        "simpleEn": "AI learns patterns directly from past records. If old human decisions were unfair or left some groups out, the model treats those uneven patterns as lessons to follow.",
+        "meaningChunks": [
+          {
+            "chunkEn": "predict outcomes inside historical records",
+            "roleOrMeaningVi": "dự đoán kết quả dựa trên hồ sơ dữ liệu trong quá khứ"
+          },
+          {
+            "chunkEn": "encodes those disparities as normal rules",
+            "roleOrMeaningVi": "ghi nhận chính sự chênh lệch đó thành quy luật bình thường"
+          }
+        ],
+        "viMeaning": "Các mô hình học máy học bằng cách tìm ra quy luật thống kê dự đoán chuẩn nhất các kết quả có trong hồ sơ lịch sử. Nếu hồ sơ tuyển dụng, duyệt vay vốn hay bệnh án trước đây chứa đựng những quyết định thiếu công bằng của con người hoặc thiếu dữ liệu từ một số nhóm cộng đồng, tập dữ liệu huấn luyện sẽ mặc nhiên mã hóa sự chênh lệch đó thành quy luật.",
+        "vocabNotes": [
+          {
+            "termEn": "historical records",
+            "meaningInContextVi": "dữ liệu hồ sơ được ghi nhận từ quá khứ",
+            "simpleEn": "past files and outcomes used to train predictive software",
+            "collocationEn": "train on historical records"
+          },
+          {
+            "termEn": "disparities",
+            "meaningInContextVi": "sự chênh lệch bất bình đẳng giữa các nhóm",
+            "simpleEn": "unfair differences in treatment or representation between groups",
+            "collocationEn": "address algorithmic disparities"
+          }
+        ]
+      },
+      {
+        "id": "world-082-s2",
+        "originalEn": "Even when programmers delete sensitive columns like gender or race, algorithms often rediscover hidden proxies such as postal codes, school names, or career gaps. Because software applies learned correlations consistently at massive scale, bias becomes faster and harder to spot without regular audits.",
+        "simpleEn": "Removing obvious labels does not always fix bias, because AI spots clues like zip codes that point to the same groups. Automated tools then repeat that bias at huge scale.",
+        "meaningChunks": [
+          {
+            "chunkEn": "rediscover hidden proxies",
+            "roleOrMeaningVi": "tự tìm ra các biến đại diện ẩn thay thế"
+          },
+          {
+            "chunkEn": "harder to spot without regular audits",
+            "roleOrMeaningVi": "khó phát hiện hơn nếu thiếu các đợt kiểm toán định kỳ"
+          }
+        ],
+        "viMeaning": "Ngay cả khi lập trình viên xóa bỏ các cột nhạy cảm như giới tính hay chủng tộc, thuật toán vẫn thường tự tìm ra các biến đại diện ẩn như mã bưu chính, tên trường học hay khoảng trống nghề nghiệp. Vì phần mềm áp dụng các mối tương quan đã học một cách đồng loạt ở quy mô khổng lồ, thiên kiến trở nên nhanh hơn và khó nhận ra hơn nếu không kiểm toán thường xuyên.",
+        "vocabNotes": [
+          {
+            "termEn": "hidden proxies",
+            "meaningInContextVi": "dữ liệu gián tiếp phản ánh lại thuộc tính đã bị ẩn đi",
+            "simpleEn": "indirect clues that secretly stand in for sensitive traits",
+            "collocationEn": "detect hidden proxies"
+          },
+          {
+            "termEn": "audits",
+            "meaningInContextVi": "hoạt động rà soát và đánh giá tính công bằng của hệ thống",
+            "simpleEn": "formal checks to test whether a system works fairly and accurately",
+            "collocationEn": "conduct fairness audits"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Reflects consensus research in algorithmic fairness on historical bias, representation gaps, and proxy variables.",
+    "sources": [
+      {
+        "title": "Algorithmic Bias and Fairness",
+        "publisher": "NIST AI Risk Management Framework",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-082-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does simply removing labels like gender from training data often fail to prevent biased AI decisions?",
+        "promptVi": "Vì sao chỉ xóa các nhãn như giới tính khỏi dữ liệu huấn luyện thường chưa đủ để ngăn AI thiên vị?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Algorithms can infer those traits indirectly from proxy clues like postal codes or career histories"
+          },
+          {
+            "id": "b",
+            "textEn": "Computers automatically invent human emotions after reading spreadsheets"
+          },
+          {
+            "id": "c",
+            "textEn": "Deleting columns stops neural networks from calculating averages"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Other remaining fields often correlate closely with the removed label and act as proxies.",
+        "explanationVi": "Các trường dữ liệu còn lại thường liên hệ chặt với nhãn đã xóa và đóng vai trò biến đại diện ngầm."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Should automated systems ever make final hiring or loan decisions without a human reviewer?",
+      "Who should be held accountable when an algorithm causes unfair outcomes?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Companies and public agencies increasingly use automated software to screen job applicants and credit requests. Do the efficiency gains outweigh the risks of hidden bias?",
+      "speakingPart3Questions": [
+        "Could an algorithm ever be fairer than a human judge if designed carefully?",
+        "Why do people sometimes assume computer decisions are completely objective?"
+      ],
+      "playbookIdeaKeywords": [
+        "algorithmic bias",
+        "proxy variables",
+        "human accountability"
+      ],
+      "playbookSentencePatterns": [
+        "Far from being purely objective, predictive algorithms risk amplifying historical inequities encoded in their training data."
+      ]
+    }
+  },
+  {
+    "id": "world-083",
+    "kind": "discover_world",
+    "domain": "artificial_intelligence",
+    "title": "How does computer vision tell a blueberry muffin from a puppy in a photo?",
+    "questionHookEn": "To a computer, a photo is only a grid of numbers, so how does vision AI recognize objects across lighting and angles?",
+    "questionHookVi": "Với máy tính, bức ảnh chỉ là một bảng các con số, vậy AI thị giác nhận ra vật thể bất chấp góc chụp và ánh sáng bằng cách nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-082",
+    "sections": [
+      {
+        "id": "world-083-s1",
+        "originalEn": "A digital photograph arrives at a computer as millions of pixel numbers showing red, green, and blue brightness. Computer vision models pass small sliding filters across that grid. Early layers detect simple building blocks such as sharp edges, diagonal curves, and sudden shifts in color.",
+        "simpleEn": "Photos start as grids of color numbers. First, an AI network scans tiny patches to spot basic shapes like lines, corners, and color changes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "millions of pixel numbers",
+            "roleOrMeaningVi": "hàng triệu con số biểu thị cường độ màu tại từng điểm ảnh"
+          },
+          {
+            "chunkEn": "detect simple building blocks such as sharp edges",
+            "roleOrMeaningVi": "phát hiện các thành phần cơ bản như đường viền sắc nét"
+          }
+        ],
+        "viMeaning": "Một bức ảnh số đi vào máy tính dưới dạng hàng triệu con số điểm ảnh biểu thị độ sáng đỏ, xanh lục và xanh dương. Mô hình thị giác máy tính quét những bộ lọc nhỏ trượt qua bảng số đó. Các tầng đầu tiên phát hiện những mảnh ghép đơn giản như cạnh thẳng, đường cong chéo và vùng đổi màu đột ngột.",
+        "vocabNotes": [
+          {
+            "termEn": "pixel",
+            "meaningInContextVi": "điểm ảnh cơ bản tạo nên hình ảnh kỹ thuật số",
+            "simpleEn": "one tiny colored square inside a digital image grid",
+            "collocationEn": "pixel brightness"
+          },
+          {
+            "termEn": "sliding filters",
+            "meaningInContextVi": "các bộ lọc quét trượt qua từng vùng ảnh nhỏ",
+            "simpleEn": "small math windows that scan across an image to spot patterns",
+            "collocationEn": "apply sliding filters"
+          }
+        ]
+      },
+      {
+        "id": "world-083-s2",
+        "originalEn": "Deeper layers combine those simple edges into textures and parts: baked dough crumbs versus fur, or three dark circles arranged in a triangle like eyes and a nose. By stacking dozens of stages, the network distinguishes subtle visual differences that look surprisingly tricky at a glance.",
+        "simpleEn": "Deeper layers join lines into textures and object parts, such as fur versus crust. Combining all clues lets the system separate look-alike objects accurately.",
+        "meaningChunks": [
+          {
+            "chunkEn": "combine those simple edges into textures",
+            "roleOrMeaningVi": "ghép các đường nét đơn giản thành bề mặt chất liệu"
+          },
+          {
+            "chunkEn": "distinguishes subtle visual differences",
+            "roleOrMeaningVi": "phân biệt được các khác biệt thị giác tinh tế"
+          }
+        ],
+        "viMeaning": "Các tầng sâu hơn kết hợp những đường nét đơn giản đó thành chất liệu và bộ phận: vỏ bánh nướng giòn khác với lớp lông, hay ba chấm tròn sẫm xếp thành hình tam giác giống hai mắt và mũi. Nhờ xếp chồng hàng chục tầng xử lý, mạng nơ-ron phân biệt được các chi tiết tinh tế ở những bức ảnh thoạt nhìn rất dễ nhầm lẫn.",
+        "vocabNotes": [
+          {
+            "termEn": "textures",
+            "meaningInContextVi": "cấu trúc bề mặt nhìn thấy như lông, vải hay vỏ bánh",
+            "simpleEn": "surface patterns such as fur, wood grain, or baked crust",
+            "collocationEn": "distinguish surface textures"
+          },
+          {
+            "termEn": "stacking",
+            "meaningInContextVi": "xếp chồng nhiều lớp xử lý nối tiếp nhau",
+            "simpleEn": "placing multiple processing layers one after another",
+            "collocationEn": "stack neural layers"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Grounded in hierarchical feature representation in convolutional and vision-transformer neural networks.",
+    "sources": [
+      {
+        "title": "Deep Learning for Computer Vision",
+        "publisher": "Royal Society",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-083-q1",
+        "type": "paraphrase_match",
+        "promptEn": "How do multi-layer vision networks move from raw pixel numbers to recognizing a whole object?",
+        "promptVi": "Mạng thị giác nhiều tầng đi từ con số điểm ảnh thô tới nhận diện trọn vẹn vật thể bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Early layers detect edges and colors, while deeper layers assemble them into textures and parts"
+          },
+          {
+            "id": "b",
+            "textEn": "The software zooms into a single pixel and guesses the whole photo from that dot"
+          },
+          {
+            "id": "c",
+            "textEn": "Every image file already carries hidden text labels naming each pixel"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Visual recognition builds upward step by step from simple edges to complex object parts.",
+        "explanationVi": "Quá trình nhận diện hình ảnh xây dựng từ dưới lên: từ đường viền đơn giản đến bề mặt và bộ phận phức tạp."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where is computer vision already helpful in everyday life, such as medicine or farming?",
+      "Why do security cameras with facial recognition raise privacy debates?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Automated camera systems using facial recognition are expanding in airports and city streets. Do the safety benefits justify the loss of public anonymity?",
+      "speakingPart3Questions": [
+        "How could visual AI help doctors detect diseases earlier?",
+        "Should public spaces inform citizens whenever automated cameras scan faces?"
+      ],
+      "playbookIdeaKeywords": [
+        "pattern recognition",
+        "public surveillance",
+        "medical imaging"
+      ],
+      "playbookSentencePatterns": [
+        "By extracting hierarchical patterns from raw pixels, computer vision can assist radiologists in spotting tiny anomalies."
+      ]
+    }
+  },
+  {
+    "id": "world-084",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why does compound interest grow slowly at first and then explode later?",
+    "questionHookEn": "Why does leaving savings untouched for thirty years produce far more wealth than saving the exact same amount for ten years?",
+    "questionHookVi": "Tại sao gửi tiết kiệm không đụng tới trong 30 năm lại sinh ra số tiền lớn hơn gấp bội so với chỉ gửi 10 năm?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-083",
+    "sections": [
+      {
+        "id": "world-084-s1",
+        "originalEn": "Simple interest pays a fixed bonus calculated only on your starting deposit, creating a straight, steady line on a graph. Compound interest works differently: each year's earned interest joins your balance, so the following year pays interest on both your original money and past gains.",
+        "simpleEn": "Simple interest only pays on your first deposit. Compound interest adds past earnings into your total, so your interest begins earning its own interest.",
+        "meaningChunks": [
+          {
+            "chunkEn": "calculated only on your starting deposit",
+            "roleOrMeaningVi": "chỉ tính trên số tiền gốc ban đầu gửi vào"
+          },
+          {
+            "chunkEn": "pays interest on both your original money and past gains",
+            "roleOrMeaningVi": "trả lãi trên cả tiền gốc lẫn phần lãi đã tích lũy trước đó"
+          }
+        ],
+        "viMeaning": "Lãi đơn chỉ trả một khoản cố định tính trên số tiền gửi ban đầu, tạo nên đường thẳng tăng đều trên biểu đồ. Lãi kép vận hành khác hẳn: tiền lãi kiếm được mỗi năm sẽ nhập vào số dư, nên năm sau bạn được nhận lãi trên cả vốn gốc lẫn phần lãi của các năm trước.",
+        "vocabNotes": [
+          {
+            "termEn": "compound interest",
+            "meaningInContextVi": "lãi kép khi tiền lãi tiếp tục sinh ra lãi mới",
+            "simpleEn": "interest calculated on both initial money and accumulated past interest",
+            "collocationEn": "benefit from compound interest"
+          },
+          {
+            "termEn": "balance",
+            "meaningInContextVi": "tổng số dư hiện có trong tài khoản",
+            "simpleEn": "the total amount of money currently held in an account",
+            "collocationEn": "grow your account balance"
+          }
+        ]
+      },
+      {
+        "id": "world-084-s2",
+        "originalEn": "Mathematically, this produces exponential growth rather than linear addition. Early on, the extra gain looks tiny, tempting impatient savers to quit. After many compounding periods, however, annual interest alone can exceed the original deposit, turning a gentle slope into a steep upward curve.",
+        "simpleEn": "Exponential math starts quietly, which makes early years look boring. Given enough time, each year's percentage gain becomes huge because the base has grown so large.",
+        "meaningChunks": [
+          {
+            "chunkEn": "exponential growth rather than linear addition",
+            "roleOrMeaningVi": "tăng trưởng theo hàm mũ thay vì cộng tuyến tính từng bước đều"
+          },
+          {
+            "chunkEn": "turning a gentle slope into a steep upward curve",
+            "roleOrMeaningVi": "biến đường dốc thoai thoải thành đường cong vút thẳng lên"
+          }
+        ],
+        "viMeaning": "Về mặt toán học, điều này tạo ra tăng trưởng hàm mũ chứ không phải phép cộng tuyến tính. Ban đầu, khoản lãi thêm trông rất nhỏ khiến người thiếu kiên nhẫn dễ nản lòng. Nhưng sau nhiều chu kỳ ghép lãi, chỉ riêng tiền lãi hằng năm cũng có thể vượt cả số vốn ban đầu, biến đường dốc thoai thoải thành đường cong tăng vọt.",
+        "vocabNotes": [
+          {
+            "termEn": "exponential growth",
+            "meaningInContextVi": "tốc độ tăng trưởng ngày càng nhanh theo tỷ lệ phần trăm",
+            "simpleEn": "growth that speeds up continuously because each increase scales the total",
+            "collocationEn": "follow exponential growth"
+          },
+          {
+            "termEn": "steep upward curve",
+            "meaningInContextVi": "đường biểu đồ dốc đứng hướng lên trên",
+            "simpleEn": "a graph line that bends sharply upward over time",
+            "collocationEn": "form a steep upward curve"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Verified by the standard compounding formula A = P(1 + r/n)^(nt): exponential scaling causes late-period gains to dominate early-period gains.",
+    "sources": [
+      {
+        "title": "Compound Interest and Exponential Growth",
+        "publisher": "Khan Academy / Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-084-q1",
+        "type": "inference",
+        "promptEn": "Why does compound interest make starting to save early far more powerful than starting ten years later?",
+        "promptVi": "Vì sao lãi kép khiến việc bắt đầu tiết kiệm sớm mang lại hiệu quả vượt trội hơn hẳn so với bắt đầu muộn 10 năm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Extra years add the steepest final compounding periods where the accumulated balance is largest"
+          },
+          {
+            "id": "b",
+            "textEn": "Banks illegally double interest rates for customers under thirty"
+          },
+          {
+            "id": "c",
+            "textEn": "Simple interest stops paying anything after the tenth year"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "More time allows exponential growth to reach its steep later stages on a much larger base.",
+        "explanationVi": "Nhiều thời gian hơn giúp tăng trưởng hàm mũ chạm tới giai đoạn dốc đứng phía sau trên nền số dư đã phình to."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do human brains find exponential growth harder to picture than straight-line growth?",
+      "How does compound interest work against borrowers who carry high-interest credit card debt?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many young adults leave school without understanding personal finance concepts such as compound interest and debt. Should financial literacy be a mandatory school subject?",
+      "speakingPart3Questions": [
+        "Why do many people struggle to save money consistently for long-term goals?",
+        "How could schools make practical mathematics feel more relevant to teenagers?"
+      ],
+      "playbookIdeaKeywords": [
+        "financial literacy",
+        "exponential scaling",
+        "long-term saving"
+      ],
+      "playbookSentencePatterns": [
+        "Understanding exponential growth early helps young adults appreciate both the rewards of saving and the danger of high-interest debt."
+      ]
+    }
+  },
+  {
+    "id": "world-085",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why do just 23 people give over a 50 percent chance of a shared birthday?",
+    "questionHookEn": "There are 365 days in a year, so how can a small classroom of 23 students already have better than even odds of two sharing a birthday?",
+    "questionHookVi": "Một năm có tới 365 ngày, vậy làm sao một lớp học chỉ có 23 người đã có hơn 50 phần trăm cơ hội có hai người trùng ngày sinh?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-083",
+    "sections": [
+      {
+        "id": "world-085-s1",
+        "originalEn": "Most people estimate the odds wrong because they picture matching one specific date, such as someone sharing their own birthday. In the birthday paradox, however, any two people in the room can match each other, turning the problem into counting total pairs.",
+        "simpleEn": "We often think of matching our own birthday, which is rare. Yet a shared birthday happens if any two people in the room match, creating far more chances.",
+        "meaningChunks": [
+          {
+            "chunkEn": "picture matching one specific date",
+            "roleOrMeaningVi": "hình dung việc trùng khớp với đúng một ngày cố định"
+          },
+          {
+            "chunkEn": "turning the problem into counting total pairs",
+            "roleOrMeaningVi": "chuyển bài toán thành việc đếm tổng số cặp có thể ghép"
+          }
+        ],
+        "viMeaning": "Phần lớn mọi người đoán sai xác suất vì họ hình dung đến việc có ai đó trùng đúng ngày sinh nhật của riêng mình. Tuy nhiên, trong nghịch lý ngày sinh, bất kỳ hai người nào trong phòng trùng nhau đều tính, biến bài toán thành việc đếm tổng số cặp ghép đôi.",
+        "vocabNotes": [
+          {
+            "termEn": "odds",
+            "meaningInContextVi": "tỷ lệ xác suất xảy ra của một sự kiện",
+            "simpleEn": "the probability or likelihood that an event will occur",
+            "collocationEn": "beat the odds"
+          },
+          {
+            "termEn": "paradox",
+            "meaningInContextVi": "nghịch lý nghe trái trực giác nhưng đúng về mặt toán học",
+            "simpleEn": "a result that seems surprising at first yet proves logically true",
+            "collocationEn": "famous probability paradox"
+          }
+        ]
+      },
+      {
+        "id": "world-085-s2",
+        "originalEn": "With 23 people, there are 253 distinct pairs to compare. Multiplying the chance that each new person avoids every previous birthday gives only about 49.3 percent for all 23 dates being different, leaving a 50.7 percent probability that at least two match.",
+        "simpleEn": "Twenty-three people form 253 pairs. When we multiply the shrinking odds that nobody matches anyone else, the chance of all different birthdays drops below half.",
+        "meaningChunks": [
+          {
+            "chunkEn": "253 distinct pairs to compare",
+            "roleOrMeaningVi": "253 cặp đôi riêng biệt để đối chiếu với nhau"
+          },
+          {
+            "chunkEn": "leaving a 50.7 percent probability",
+            "roleOrMeaningVi": "tạo ra xác suất khoảng 50,7 phần trăm cho việc trùng ngày sinh"
+          }
+        ],
+        "viMeaning": "Với 23 người, ta có tới 253 cặp đôi riêng biệt để so sánh. Khi nhân liên tiếp xác suất để mỗi người mới thêm vào tránh trùng tất cả các ngày trước đó, cơ hội cả 23 người đều khác ngày sinh chỉ còn khoảng 49,3 phần trăm, đồng nghĩa xác suất có ít nhất một cặp trùng nhau lên tới 50,7 phần trăm.",
+        "vocabNotes": [
+          {
+            "termEn": "distinct pairs",
+            "meaningInContextVi": "các cặp hai người không trùng lặp nhau",
+            "simpleEn": "different two-person combinations inside a group",
+            "collocationEn": "count distinct pairs"
+          },
+          {
+            "termEn": "probability",
+            "meaningInContextVi": "xác suất xảy ra của một khả năng",
+            "simpleEn": "the mathematical measure of how likely something is to happen",
+            "collocationEn": "compute the probability"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Exact calculation assuming 365 equally likely birthdays: 1 - (365! / (365^23 * (365-23)!)) is approximately 0.5073.",
+    "sources": [
+      {
+        "title": "The Birthday Problem",
+        "publisher": "Cambridge Mathematics",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-085-q1",
+        "type": "inference",
+        "promptEn": "Why does 23 feel far too small to most people for a 50 percent birthday match?",
+        "promptVi": "Vì sao trực giác thông thường thấy con số 23 người quá nhỏ để đạt xác suất trùng sinh nhật 50 phần trăm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Intuition focuses on individual people instead of the 253 pairs formed among them"
+          },
+          {
+            "id": "b",
+            "textEn": "Most people forget that February exists on calendars"
+          },
+          {
+            "id": "c",
+            "textEn": "Only twins are included when calculating classroom probabilities"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The number of possible pairs grows quadratically, reaching 253 comparisons with just 23 people.",
+        "explanationVi": "Số cặp ghép đôi tăng theo bình phương, đạt tới 253 phép so sánh chỉ với 23 người."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where else in life does human intuition misjudge probability?",
+      "How does understanding combinations help computer scientists protect passwords against collisions?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Statistics and probability appear constantly in news reports, yet many citizens misread percentages and risk figures. Should probability literacy be taught more practically in secondary schools?",
+      "speakingPart3Questions": [
+        "Why do people often fear rare dramatic events more than common everyday risks?",
+        "How can charts or examples make probability easier to understand?"
+      ],
+      "playbookIdeaKeywords": [
+        "statistical intuition",
+        "pairwise combinations",
+        "risk perception"
+      ],
+      "playbookSentencePatterns": [
+        "Because human intuition handles linear counts better than combinatorial growth, people routinely underestimate coincidence probabilities."
+      ]
+    }
+  },
+  {
+    "id": "world-086",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "How did ancient Greeks measure Earth's size using only a stick and shadows?",
+    "questionHookEn": "Over two thousand years before satellites or airplanes, how did a librarian in Egypt calculate Earth's circumference within a few percent?",
+    "questionHookVi": "Hơn hai nghìn năm trước khi có vệ tinh hay máy bay, làm sao một thủ thư ở Ai Cập đo được chu vi Trái Đất với sai số rất nhỏ?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-083",
+    "sections": [
+      {
+        "id": "world-086-s1",
+        "originalEn": "Around 240 BCE, Eratosthenes read that at noon on the summer solstice in Syene, sunlight shone straight down a deep well without casting any shadow. Yet at that exact hour north in Alexandria, an upright pole cast a clear angled shadow.",
+        "simpleEn": "On the longest day of the year, noon sunlight went straight to the bottom of a well in one Egyptian city, while a vertical stick in a northern city still cast a shadow.",
+        "meaningChunks": [
+          {
+            "chunkEn": "shone straight down a deep well",
+            "roleOrMeaningVi": "chiếu thẳng đứng xuống tận đáy một cái giếng sâu"
+          },
+          {
+            "chunkEn": "cast a clear angled shadow",
+            "roleOrMeaningVi": "đổ ra một cái bóng nghiêng có góc đo rõ rệt"
+          }
+        ],
+        "viMeaning": "Khoảng năm 240 trước Công nguyên, nhà bác học Eratosthenes đọc được rằng vào đúng trưa ngày hạ chí ở thành Syene, ánh nắng chiếu thẳng đứng xuống tận đáy một giếng sâu mà không tạo bóng. Thế nhưng vào đúng giờ đó ở phía bắc tại Alexandria, một cây cột thẳng đứng lại đổ một chiếc bóng nghiêng rõ rệt.",
+        "vocabNotes": [
+          {
+            "termEn": "summer solstice",
+            "meaningInContextVi": "ngày hạ chí có thời gian ban ngày dài nhất trong năm",
+            "simpleEn": "the day of the year when the Sun reaches its highest noon path",
+            "collocationEn": "noon on the summer solstice"
+          },
+          {
+            "termEn": "upright pole",
+            "meaningInContextVi": "cây gậy hoặc cột dựng vuông góc mặt đất",
+            "simpleEn": "a vertical stick standing straight up from flat ground",
+            "collocationEn": "shadow of an upright pole"
+          }
+        ]
+      },
+      {
+        "id": "world-086-s2",
+        "originalEn": "Because parallel sun rays struck a curved planet, that shadow angle of about 7.2 degrees equaled the central angle between the two cities. Recognizing that 7.2 degrees is one-fiftieth of a 360-degree circle, Eratosthenes simply multiplied the overland distance between them by fifty.",
+        "simpleEn": "Because Earth is round, the shadow angle matched the slice of the globe between the two cities. Multiplying the road distance by fifty gave Earth's full circumference.",
+        "meaningChunks": [
+          {
+            "chunkEn": "equaled the central angle between the two cities",
+            "roleOrMeaningVi": "bằng đúng góc ở tâm Trái Đất kẹp giữa hai thành phố"
+          },
+          {
+            "chunkEn": "multiplied the overland distance by fifty",
+            "roleOrMeaningVi": "nhân khoảng cách đường bộ giữa hai nơi lên năm mươi lần"
+          }
+        ],
+        "viMeaning": "Vì các tia nắng song song chiếu xuống một hành tinh cong, góc bóng khoảng 7,2 độ đó bằng đúng góc ở tâm Trái Đất kẹp giữa hai thành phố. Nhận ra 7,2 độ bằng đúng một phần năm mươi của vòng tròn 360 độ, Eratosthenes chỉ việc nhân khoảng cách đo được giữa hai thành phố lên năm mươi lần để ra chu vi Trái Đất.",
+        "vocabNotes": [
+          {
+            "termEn": "circumference",
+            "meaningInContextVi": "chu vi đường tròn bao quanh một hành tinh hay vật thể tròn",
+            "simpleEn": "the full distance all the way around a circle or sphere",
+            "collocationEn": "measure Earth's circumference"
+          },
+          {
+            "termEn": "overland distance",
+            "meaningInContextVi": "khoảng cách đo dọc theo mặt đất giữa hai địa điểm",
+            "simpleEn": "the distance measured along the ground between two places",
+            "collocationEn": "estimate overland distance"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Confirmed by classical spherical geometry (360 / 7.2 = 50) and historical accounts of Eratosthenes' measurement.",
+    "sources": [
+      {
+        "title": "Eratosthenes Measures the Earth",
+        "publisher": "NASA Earth Observatory",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-086-q1",
+        "type": "inference",
+        "promptEn": "What did the difference between no shadow in Syene and a 7.2-degree shadow in Alexandria prove?",
+        "promptVi": "Sự khác biệt giữa việc không có bóng ở Syene và bóng nghiêng 7,2 độ ở Alexandria chứng minh điều gì?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Earth's surface curves smoothly between the two cities, turning parallel sun rays into different angles"
+          },
+          {
+            "id": "b",
+            "textEn": "Sunlight stopped reaching Alexandria at noon on summer days"
+          },
+          {
+            "id": "c",
+            "textEn": "Vertical poles in northern cities naturally leaned sideways"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "If Earth were flat, parallel sun rays would hit both vertical poles at the exact same angle.",
+        "explanationVi": "Nếu Trái Đất phẳng, các tia nắng song song sẽ tạo cùng một góc chiếu ở cả hai thành phố."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What makes Eratosthenes' method still impressive compared with modern high-tech tools?",
+      "What everyday observations show that Earth is round rather than flat?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Scientific breakthroughs often depend more on clever reasoning than on expensive equipment. To what extent do you agree with this view?",
+      "speakingPart3Questions": [
+        "Why is it valuable for students to learn how ancient thinkers solved big problems?",
+        "Does modern technology make people rely less on basic observation and reasoning?"
+      ],
+      "playbookIdeaKeywords": [
+        "geometric reasoning",
+        "empirical observation",
+        "scientific ingenuity"
+      ],
+      "playbookSentencePatterns": [
+        "Using little more than geometry and careful timing, early scientists inferred planetary measurements with remarkable accuracy."
+      ]
+    }
+  },
+  {
+    "id": "world-087",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why can a positive medical test still mean you are likely healthy?",
+    "questionHookEn": "If a screening test is 99 percent accurate and comes back positive, why could the actual chance of being sick still be under 10 percent?",
+    "questionHookVi": "Nếu một xét nghiệm sàng lọc chính xác tới 99 phần trăm và cho kết quả dương tính, tại sao khả năng mắc bệnh thực tế vẫn có thể dưới 10 phần trăm?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 5,
+    "visualId": "vis-world-083",
+    "sections": [
+      {
+        "id": "world-087-s1",
+        "originalEn": "Suppose a rare condition affects only 1 person in every 1,000, and a test has a 1 percent false-positive rate. If 1,000 people take the test, that 1 truly sick person tests positive, yet roughly 10 of the 999 healthy people also trigger false alarms.",
+        "simpleEn": "Imagine a rare illness affecting 1 in 1,000 people, and a test that makes mistakes 1 percent of the time. Out of 1,000 people, you get 1 true positive and about 10 false alarms.",
+        "meaningChunks": [
+          {
+            "chunkEn": "false-positive rate",
+            "roleOrMeaningVi": "tỷ lệ người khỏe mạnh bị báo nhầm kết quả dương tính"
+          },
+          {
+            "chunkEn": "trigger false alarms",
+            "roleOrMeaningVi": "tạo ra những cảnh báo dương tính giả ở người lành"
+          }
+        ],
+        "viMeaning": "Hãy giả sử một căn bệnh hiếm chỉ gặp ở 1 trong 1.000 người, và bộ xét nghiệm có tỷ lệ dương tính giả là 1 phần trăm. Nếu 1.000 người cùng đi xét nghiệm, 1 người mắc bệnh thật sẽ ra kết quả dương tính, nhưng đồng thời khoảng 10 trong số 999 người khỏe mạnh cũng bị báo nhầm dương tính.",
+        "vocabNotes": [
+          {
+            "termEn": "false-positive",
+            "meaningInContextVi": "kết quả dương tính giả khi người được kiểm tra thực chất không mắc bệnh",
+            "simpleEn": "a test result incorrectly saying a condition is present when it is not",
+            "collocationEn": "minimize false-positive results"
+          },
+          {
+            "termEn": "prevalence",
+            "meaningInContextVi": "tỷ lệ phổ biến của một căn bệnh trong cộng đồng",
+            "simpleEn": "how common a disease or trait is within a whole population",
+            "collocationEn": "low disease prevalence"
+          }
+        ]
+      },
+      {
+        "id": "world-087-s2",
+        "originalEn": "Out of those 11 positive results in total, only 1 is actually ill - roughly 9 percent! Bayes' theorem explains why: when a condition is rare, the huge crowd of healthy people produces more false positives than the tiny group of patients produces true positives, which is why doctors confirm screenings with second tests.",
+        "simpleEn": "Only 1 out of 11 positive tests belongs to a sick person. Because healthy people vastly outnumber sick ones, doctors use follow-up tests to confirm rare screenings.",
+        "meaningChunks": [
+          {
+            "chunkEn": "vastly outnumber",
+            "roleOrMeaningVi": "chiếm số lượng áp đảo hơn nhiều"
+          },
+          {
+            "chunkEn": "confirm screenings with second tests",
+            "roleOrMeaningVi": "kiểm tra xác nhận lại kết quả sàng lọc bằng xét nghiệm thứ hai"
+          }
+        ],
+        "viMeaning": "Trong tổng số 11 kết quả dương tính đó, chỉ có 1 người thật sự mắc bệnh, tức khoảng 9 phần trăm! Định lý Bayes giải thích điều này: khi bệnh hiếm gặp, nhóm người khỏe mạnh đông đảo tạo ra nhiều ca dương tính giả hơn số ca dương tính thật từ nhóm bệnh nhân ít ỏi, đó là lý do bác sĩ luôn làm xét nghiệm xác nhận lần hai.",
+        "vocabNotes": [
+          {
+            "termEn": "Bayes' theorem",
+            "meaningInContextVi": "định lý toán học cập nhật xác suất khi có bằng chứng mới",
+            "simpleEn": "a mathematical rule for updating probabilities using both test accuracy and base rates",
+            "collocationEn": "apply Bayes' theorem"
+          },
+          {
+            "termEn": "screening",
+            "meaningInContextVi": "xét nghiệm sàng lọc ban đầu trên diện rộng",
+            "simpleEn": "an initial medical check given to wide groups without symptoms",
+            "collocationEn": "routine medical screening"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Exact Bayesian calculation: P(Disease|+) = (0.99 * 0.001) / (0.99 * 0.001 + 0.01 * 0.999) = 0.00099 / 0.01098 ≈ 9.02%.",
+    "sources": [
+      {
+        "title": "Predictive value of medical screening tests",
+        "publisher": "NIH / National Library of Medicine",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-087-q1",
+        "type": "cause_effect",
+        "promptEn": "Why do false positives outnumber true positives when screening an entire population for a rare disease?",
+        "promptVi": "Vì sao số ca dương tính giả lại nhiều hơn dương tính thật khi sàng lọc toàn dân đối với bệnh hiếm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Even a tiny error rate across 999 healthy people yields more positives than 1 sick person"
+          },
+          {
+            "id": "b",
+            "textEn": "A 99 percent accurate test always fails half the time on sick patients"
+          },
+          {
+            "id": "c",
+            "textEn": "Healthy people actively spread false test chemicals in clinics"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because almost everyone tested is healthy, 1 percent of that large group exceeds 99 percent of the tiny sick group.",
+        "explanationVi": "Do phần lớn người đi xét nghiệm là người khỏe, 1 phần trăm sai số của đám đông lớn vẫn nhiều hơn 99 phần trăm của nhóm bệnh nhân rất nhỏ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is it helpful for doctors to explain test probabilities clearly before patients panic?",
+      "Where else, like spam filters or airport security, does a low base rate create lots of false alarms?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Preventive health screenings can catch illnesses early, yet broad testing on healthy populations also creates anxiety from false alarms. Discuss the benefits and drawbacks of mass medical screening.",
+      "speakingPart3Questions": [
+        "Why might patients misinterpret raw percentages from medical tests?",
+        "How should healthcare systems balance early detection against unnecessary follow-up procedures?"
+      ],
+      "playbookIdeaKeywords": [
+        "base-rate neglect",
+        "preventive screening",
+        "probabilistic reasoning"
+      ],
+      "playbookSentencePatterns": [
+        "When condition prevalence is low, mass screening inevitably generates false positives that require careful confirmatory testing."
+      ]
+    }
+  },
+  {
+    "id": "world-088",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why is it impossible to draw a completely accurate flat map of Earth?",
+    "questionHookEn": "Why do world maps always make Greenland look huge, distort continent shapes, or stretch ocean distances?",
+    "questionHookVi": "Tại sao mọi bản đồ thế giới phẳng luôn làm đảo Greenland trông quá khổ hoặc bóp méo hình dáng và khoảng cách lục địa?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-083",
+    "sections": [
+      {
+        "id": "world-088-s1",
+        "originalEn": "Try pressing half an orange peel completely flat onto a kitchen table: the skin either tears open or stretches unevenly. That frustration reveals a deep geometric truth proven by Carl Friedrich Gauss in 1827, known as his Remarkable Theorem on curved surfaces.",
+        "simpleEn": "If you press a curved orange peel flat, it always splits or stretches. Mathematician Carl Friedrich Gauss proved this is a strict law of geometry, not bad luck.",
+        "meaningChunks": [
+          {
+            "chunkEn": "either tears open or stretches unevenly",
+            "roleOrMeaningVi": "hoặc bị rách toạc ra hoặc bị kéo giãn không đều"
+          },
+          {
+            "chunkEn": "deep geometric truth proven",
+            "roleOrMeaningVi": "chân lý hình học sâu sắc đã được chứng minh chặt chẽ"
+          }
+        ],
+        "viMeaning": "Hãy thử ép phẳng nửa vỏ cam xuống mặt bàn bếp: vỏ cam chắc chắn sẽ bị rách hoặc giãn méo không đều. Điều gây bực bội đó bộc lộ một chân lý hình học sâu sắc do nhà toán học Carl Friedrich Gauss chứng minh năm 1827, mang tên Định lý Tuyệt diệu về mặt cong.",
+        "vocabNotes": [
+          {
+            "termEn": "tears open",
+            "meaningInContextVi": "bị xé rách do không thể trải phẳng",
+            "simpleEn": "splits apart under stress when forced into a new shape",
+            "collocationEn": "tear without stretching"
+          },
+          {
+            "termEn": "geometric",
+            "meaningInContextVi": "thuộc về hình học không gian và đường nét",
+            "simpleEn": "relating to shapes, curves, angles, and spatial laws",
+            "collocationEn": "geometric constraint"
+          }
+        ]
+      },
+      {
+        "id": "world-088-s2",
+        "originalEn": "A sphere carries positive intrinsic curvature, whereas a flat sheet of paper has zero curvature. Because bending without stretching preserves curvature, no cartographer can flatten Earth without distortion; every flat map must choose whether to sacrifice true area, shape, or distance.",
+        "simpleEn": "A globe has natural curvature that flat paper lacks. Every flat world map must trade off accuracy, distorting either continent sizes, shapes, or distances.",
+        "meaningChunks": [
+          {
+            "chunkEn": "positive intrinsic curvature",
+            "roleOrMeaningVi": "độ cong nội tại dương đặc trưng của mặt cầu"
+          },
+          {
+            "chunkEn": "sacrifice true area, shape, or distance",
+            "roleOrMeaningVi": "hy sinh độ chính xác về diện tích, hình dạng hoặc khoảng cách"
+          }
+        ],
+        "viMeaning": "Mặt cầu mang độ cong nội tại dương, trong khi một tờ giấy phẳng có độ cong bằng không. Vì việc uốn cong mà không kéo giãn luôn giữ nguyên độ cong này, không nhà lập bản đồ nào có thể trải phẳng Trái Đất mà không gây sai lệch; mọi bản đồ phẳng đều buộc phải đánh đổi giữa diện tích, hình dạng hoặc khoảng cách thực.",
+        "vocabNotes": [
+          {
+            "termEn": "intrinsic curvature",
+            "meaningInContextVi": "độ cong tự thân của một bề mặt đo từ bên trong chính nó",
+            "simpleEn": "the built-in bending of a surface that stays unchanged unless stretched",
+            "collocationEn": "preserve intrinsic curvature"
+          },
+          {
+            "termEn": "cartographer",
+            "meaningInContextVi": "chuyên gia vẽ và thiết kế bản đồ địa lý",
+            "simpleEn": "a specialist who designs and produces geographic maps",
+            "collocationEn": "skilled cartographer"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Based on Gauss's Theorema Egregium (1827): a sphere (Gaussian curvature 1/R^2) is not locally isometric to the Euclidean plane (curvature 0).",
+    "sources": [
+      {
+        "title": "Map Projections and Distortion",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-088-q1",
+        "type": "paraphrase_match",
+        "promptEn": "What trade-off must every flat world map make according to Gauss's theorem?",
+        "promptVi": "Theo định lý của Gauss, mọi bản đồ thế giới phẳng đều phải chấp nhận sự đánh đổi nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It must distort at least one property such as area, shape, or distance"
+          },
+          {
+            "id": "b",
+            "textEn": "It can avoid distortion entirely if printed on extra-large paper"
+          },
+          {
+            "id": "c",
+            "textEn": "It can only show oceans accurately when mountains are erased"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because a sphere cannot flatten without stretching, at least one spatial property must be distorted.",
+        "explanationVi": "Vì mặt cầu không thể trải phẳng mà không kéo giãn, ít nhất một yếu tố như diện tích, hình dạng hoặc khoảng cách sẽ bị méo."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How might distorted world maps quietly shape people's mental picture of continent sizes?",
+      "Why do airline flight paths often look curved on a flat map yet are actually the shortest routes?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Digital globes and interactive maps have largely replaced traditional printed wall maps in schools. Does this change improve geographic understanding?",
+      "speakingPart3Questions": [
+        "Why is an interactive 3D globe better than a flat map for understanding global distances?",
+        "What basic geography knowledge should everyone still learn today?"
+      ],
+      "playbookIdeaKeywords": [
+        "spatial distortion",
+        "geographic literacy",
+        "mathematical constraints"
+      ],
+      "playbookSentencePatterns": [
+        "Due to fundamental geometric constraints, flat projections inevitably trade true landmass area for navigational convenience."
+      ]
+    }
+  }
+]

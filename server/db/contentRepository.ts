@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { DatabaseSync } from "node:sqlite";
+import { stripVietnameseDiacritics } from "../../shared/utils/vietnameseSearch.js";
 import type {
   DiagnosticPack,
   GrammarLesson,
@@ -27,7 +28,6 @@ import type {
   VocabVisualSpec,
   WritingTask2IdeaMap,
 } from "../../shared/schemas/visuals.js";
-
 import type {
   ContentArrayCollections,
   ContentCollectionKey,
@@ -587,7 +587,8 @@ export class ContentRepository implements ContentStore {
         "INSERT INTO content_fts (id, skill, topic, difficulty, title, body) VALUES (?, ?, ?, ?, ?, ?)",
       );
       for (const e of entries) {
-        stmt.run(e.id, e.skill, e.topic, e.difficulty, e.title, e.body);
+        const asciiBody = `${e.body} ${stripVietnameseDiacritics(e.title)} ${stripVietnameseDiacritics(e.body)}`;
+        stmt.run(e.id, e.skill, e.topic, e.difficulty, e.title, asciiBody);
       }
       db.exec("COMMIT;");
     } catch (err) {
@@ -602,29 +603,36 @@ export class ContentRepository implements ContentStore {
     if (this.ftsDb) {
       return this.searchFts(this.ftsDb, query, skillFilter, limit);
     }
-    const q = query.trim().toLowerCase();
+    const q = stripVietnameseDiacritics(query.trim());
     if (!q) return [];
+    const tokens = q.split(/\s+/).filter((t) => t.length >= 2 && t !== "or");
     const hits: ContentSearchHit[] = [];
     const check = (id: string, skill: string, topic: string, difficulty: string, title: string, text: string) => {
       if (skillFilter && skillFilter !== "all" && skill !== skillFilter) return;
-      if (title.toLowerCase().includes(q) || text.toLowerCase().includes(q)) {
+      const hay = stripVietnameseDiacritics(`${title} ${text}`);
+      if (hay.includes(q) || (tokens.length > 0 && tokens.some((t) => hay.includes(t)))) {
         hits.push({ id, skill, topic, difficulty, title, snippet: text.slice(0, 120) });
       }
     };
     for (const g of this.bank.grammar) check(g.id, g.skill, g.topic, g.difficulty, g.title, g.explanationVi);
     for (const v of this.bank.vocabulary) check(v.id, v.skill, v.topic, v.difficulty, `${v.word} - ${v.viMeaning}`, v.exampleEn);
+    for (const w1 of this.bank.writingTask1) check(w1.id, w1.skill, w1.topic, w1.difficulty, w1.title, `${w1.chartType} ${w1.promptEn} ${w1.explanationVi}`);
+    for (const w2 of this.bank.writingTask2) check(w2.id, w2.skill, w2.topic, w2.difficulty, w2.title, `${w2.questionType} ${w2.promptEn} ${w2.explanationVi}`);
     for (const r of this.bank.readingPassages) check(r.id, r.skill, r.topic, r.difficulty, r.title, r.subtitle);
+    for (const t of this.bank.topics) check(t.id, t.skill, t.topic, t.difficulty, t.title, t.backgroundVi);
     return hits.slice(0, limit);
   }
 
   searchFts(db: DatabaseSync, query: string, skillFilter?: string, limit = 30): ContentSearchHit[] {
-    const cleaned = query
+    const rawTerms = query
       .trim()
       .replace(/["'*^(){}[\]:]/g, " ")
       .split(/\s+/)
-      .filter(Boolean)
-      .map((term) => `${term}*`)
-      .join(" ");
+      .filter(Boolean);
+    const cleaned = rawTerms
+      .map((term) => (term.toUpperCase() === "OR" ? "OR" : `${stripVietnameseDiacritics(term)}*`))
+      .join(" ")
+      .replace(/^(OR\s+)+|(\s+OR)+$/g, "");
 
     if (!cleaned) return [];
 

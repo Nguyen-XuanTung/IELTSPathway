@@ -1,0 +1,1279 @@
+[
+  {
+    "id": "ps-09",
+    "group": "places",
+    "groupLabelVi": "Địa điểm",
+    "titleVi": "Khu chợ địa phương hoặc phố ẩm thực bình dân",
+    "titleEn": "A lively local market or street food area",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một khu chợ dân sinh hoặc dãy quán bình dân quen thuộc đầy nông sản tươi, mùi đồ ăn ấm nóng và những người bán hàng thân thiện mỗi sáng.",
+    "memoryKeywords": [
+      { "en": "bustling morning atmosphere", "vi": "không khí nhộn nhịp buổi sáng" },
+      { "en": "fresh seasonal produce", "vi": "nông sản tươi theo mùa" },
+      { "en": "familiar vendors", "vi": "người bán hàng quen mặt" },
+      { "en": "warm street food aroma", "vi": "mùi đồ ăn đường phố ấm nóng" },
+      { "en": "reasonable local prices", "vi": "mức giá bình dân hợp lý" },
+      { "en": "neighbourhood community", "vi": "nét cộng đồng khu phố" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Tên & vị trí: {market_name}, nằm ở {market_area}.",
+      "Thời điểm hay ghé: {visit_time}, thường đi cùng {shopping_companion}.",
+      "Ấn tượng giác quan: màu xanh rau củ, tiếng chào hỏi rôm rả, mùi đồ ăn sáng nghi ngút.",
+      "Điểm đáng mến: người bán nhớ khẩu vị quen và hay bỏ thêm ít rau thơm.",
+      "Lý do thích hơn siêu thị: không khí sống động và cảm giác gắn bó với khu dân cư."
+    ],
+    "editableSlots": [
+      {
+        "key": "market_name",
+        "labelVi": "Tên khu chợ hoặc phố ẩm thực",
+        "placeholderVi": "Nhập tên chợ gần nhà hoặc con phố ẩm thực bạn hay ghé",
+        "illustrativeDefaultEn": "a neighbourhood morning market",
+        "illustrativeDefaultVi": "một khu chợ sáng gần khu nhà ở",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "market_area",
+        "labelVi": "Khu vực hoặc khoảng cách từ nhà",
+        "placeholderVi": "Ví dụ: cách nhà năm phút đi bộ hoặc cuối con ngõ nhỏ",
+        "illustrativeDefaultEn": "two blocks away from my home",
+        "illustrativeDefaultVi": "cách nhà tôi hai dãy phố",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "visit_time",
+        "labelVi": "Khung giờ hay đi chợ",
+        "placeholderVi": "Ví dụ: khoảng bảy giờ sáng cuối tuần hoặc chiều tan học",
+        "illustrativeDefaultEn": "around seven in the morning on weekends",
+        "illustrativeDefaultVi": "khoảng bảy giờ sáng vào cuối tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "shopping_companion",
+        "labelVi": "Người thường đi cùng",
+        "placeholderVi": "Ví dụ: mẹ, bạn cùng phòng hoặc đi một mình",
+        "illustrativeDefaultEn": "my mother",
+        "illustrativeDefaultVi": "mẹ tôi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "favorite_dish",
+        "labelVi": "Món ăn hoặc thức uống quen thuộc ở đó",
+        "placeholderVi": "Ví dụ: một tô bún nóng hoặc bánh mì giòn",
+        "illustrativeDefaultEn": "a hot bowl of noodle soup",
+        "illustrativeDefaultVi": "một tô bún nóng",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A lively local spot I enjoy visiting is {market_name}, located {market_area}. I usually go there {visit_time} with {shopping_companion} to buy fresh fruit and vegetables for the week. The narrow lane is always colourful, filled with friendly greetings and the warm scent of {favorite_dish} cooking at small stalls. Even though supermarkets are cleaner and quieter, I still prefer {market_name} because the produce tastes fresher and the regular vendors always greet us with a smile.",
+    "accessibleSentences": [
+      {
+        "id": "ps-09-a1",
+        "en": "A lively local spot I enjoy visiting is {market_name}, located {market_area}.",
+        "vi": "Một địa điểm địa phương nhộn nhịp tôi thích ghé là {market_name}, nằm {market_area}."
+      },
+      {
+        "id": "ps-09-a2",
+        "en": "I usually go there {visit_time} with {shopping_companion} to buy fresh fruit and vegetables for the week.",
+        "vi": "Tôi thường đến đó vào {visit_time} cùng {shopping_companion} để mua trái cây và rau củ tươi cho cả tuần."
+      },
+      {
+        "id": "ps-09-a3",
+        "en": "The narrow lane is always colourful, filled with friendly greetings and the warm scent of {favorite_dish} cooking at small stalls.",
+        "vi": "Con ngõ nhỏ lúc nào cũng nhiều màu sắc, rộn ràng tiếng chào hỏi và mùi thơm ấm nóng của món {favorite_dish} nấu tại các quầy nhỏ."
+      },
+      {
+        "id": "ps-09-a4",
+        "en": "Even though supermarkets are cleaner and quieter, I still prefer {market_name} because the produce tastes fresher and the regular vendors always greet us with a smile.",
+        "vi": "Dù siêu thị sạch sẽ và yên tĩnh hơn, tôi vẫn thích {market_name} vì nông sản tươi ngon hơn và những cô chú bán quen luôn niềm nở cười chào."
+      }
+    ],
+    "fullSpeakingVersionEn": "One of the liveliest places in my neighbourhood is {market_name}, which sits just {market_area}. Unlike big air-conditioned supermarkets where everything is wrapped in plastic, this open-air market feels energetic and personal from the moment you step in. I normally stop by {visit_time} together with {shopping_companion}. Right at the entrance, baskets of leafy greens, ripe bananas, and herbs line both sides of the walkway, while motorbikes pass carefully at walking speed. What I love most is the sensory mix: you can hear vendors calling out daily prices, smell fresh coffee and {favorite_dish} simmering in large pots, and watch neighbours catch up on weekly news. Over time, several stall owners have come to recognize us, so they automatically pick out the ripest fruit or toss in a handful of extra herbs without charging more. After picking up groceries, we often sit on low plastic stools for {favorite_dish} before heading home. Visiting {market_name} reminds me how much warmth everyday community spaces add to city life.",
+    "fullSentences": [
+      {
+        "id": "ps-09-f1",
+        "en": "One of the liveliest places in my neighbourhood is {market_name}, which sits just {market_area}.",
+        "vi": "Một trong những nơi nhộn nhịp nhất ở khu tôi sống là {market_name}, nằm ngay {market_area}."
+      },
+      {
+        "id": "ps-09-f2",
+        "en": "Unlike big air-conditioned supermarkets where everything is wrapped in plastic, this open-air market feels energetic and personal from the moment you step in.",
+        "vi": "Khác với các siêu thị máy lạnh lớn nơi mọi thứ đều bọc trong túi nhựa, khu chợ ngoài trời này mang lại cảm giác tràn đầy sức sống và gần gũi ngay khi bạn bước vào."
+      },
+      {
+        "id": "ps-09-f3",
+        "en": "I normally stop by {visit_time} together with {shopping_companion}.",
+        "vi": "Tôi thường ghé qua vào {visit_time} cùng với {shopping_companion}."
+      },
+      {
+        "id": "ps-09-f4",
+        "en": "Right at the entrance, baskets of leafy greens, ripe bananas, and herbs line both sides of the walkway, while motorbikes pass carefully at walking speed.",
+        "vi": "Ngay ở lối vào, những rổ rau xanh, chuối chín và rau thơm xếp dọc hai bên lối đi, trong khi xe máy đi chậm cẩn thận ngang qua."
+      },
+      {
+        "id": "ps-09-f5",
+        "en": "What I love most is the sensory mix: you can hear vendors calling out daily prices, smell fresh coffee and {favorite_dish} simmering in large pots, and watch neighbours catch up on weekly news.",
+        "vi": "Điều tôi thích nhất là sự hòa quyện của các giác quan: bạn nghe tiếng người bán rao giá trong ngày, ngửi thấy mùi cà phê mới pha cùng {favorite_dish} đang sôi trong nồi lớn, và thấy hàng xóm hỏi thăm chuyện trong tuần."
+      },
+      {
+        "id": "ps-09-f6",
+        "en": "Over time, several stall owners have come to recognize us, so they automatically pick out the ripest fruit or toss in a handful of extra herbs without charging more.",
+        "vi": "Lâu dần, vài chủ sạp đã quen mặt nên tự động chọn giúp trái chín ngon nhất hoặc cho thêm ít rau thơm mà không tính thêm tiền."
+      },
+      {
+        "id": "ps-09-f7",
+        "en": "After picking up groceries, we often sit on low plastic stools for {favorite_dish} before heading home.",
+        "vi": "Sau khi mua đồ xong, chúng tôi hay ngồi trên những chiếc ghế nhựa thấp ăn {favorite_dish} rồi mới về nhà."
+      },
+      {
+        "id": "ps-09-f8",
+        "en": "Visiting {market_name} reminds me how much warmth everyday community spaces add to city life.",
+        "vi": "Ghé {market_name} nhắc tôi nhớ rằng những không gian sinh hoạt cộng đồng bình dị mang lại thật nhiều hơi ấm cho đời sống đô thị."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "feels energetic and personal", "vi": "mang lại cảm giác giàu sức sống và gần gũi" },
+      { "en": "line both sides of the walkway", "vi": "xếp dọc hai bên lối đi" },
+      { "en": "catch up on weekly news", "vi": "trò chuyện hỏi thăm chuyện trong tuần" },
+      { "en": "recognize us and pick out the best items", "vi": "quen mặt và chọn giúp đồ ngon nhất" },
+      { "en": "everyday community spaces", "vi": "những không gian sinh hoạt cộng đồng thường ngày" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do many young people still visit traditional markets even when supermarkets are everywhere?",
+        "questionVi": "Vì sao nhiều người trẻ vẫn đi chợ truyền thống dù siêu thị có ở khắp nơi?",
+        "sampleAnswerEn": "Traditional markets are often faster for grabbing a few fresh ingredients on your way home, and prices for local vegetables and herbs are usually lower.",
+        "sampleAnswerVi": "Chợ truyền thống thường nhanh gọn hơn khi cần mua nhanh vài nguyên liệu tươi trên đường về, và giá rau củ địa phương thường rẻ hơn."
+      },
+      {
+        "questionEn": "Do you think traditional street markets will disappear in the future?",
+        "questionVi": "Bạn có nghĩ chợ truyền thống sẽ biến mất trong tương lai không?",
+        "sampleAnswerEn": "Some smaller alleys might shrink due to traffic rules, yet food-focused local markets will likely survive if they improve hygiene and keep convenient cashless payments.",
+        "sampleAnswerVi": "Một số khu chợ hẻm nhỏ có thể thu hẹp vì quy định giao thông, nhưng những khu chợ ẩm thực địa phương vẫn sẽ tồn tại nếu cải thiện vệ sinh và giữ thanh toán không tiền mặt tiện lợi."
+      },
+      {
+        "questionEn": "What is your favourite kind of local street food?",
+        "questionVi": "Món ăn đường phố địa phương yêu thích của bạn là gì?",
+        "sampleAnswerEn": "I prefer warm noodle dishes or simple savoury snacks made fresh to order, especially from stalls where locals line up every morning.",
+        "sampleAnswerVi": "Tôi thích các món bún phở nóng hoặc món ăn nhẹ làm mới tại chỗ, nhất là ở những quán có người dân địa phương xếp hàng mỗi sáng."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu tên khu chợ ({market_name}), vị trí ({market_area}) và khung giờ ({visit_time}).",
+      "So sánh nhanh với siêu thị điều hòa: không gian mở và cảm giác gần gũi.",
+      "Mô tả cảnh vật, âm thanh và mùi hương của {favorite_dish} khi đi cùng {shopping_companion}.",
+      "Kể sự thân thiện của người bán hàng quen.",
+      "Kết thúc bằng thói quen ngồi ăn sáng trước khi về và ý nghĩa cộng đồng."
+    ]
+  },
+  {
+    "id": "ps-10",
+    "group": "places",
+    "groupLabelVi": "Địa điểm",
+    "titleVi": "Công viên hoặc bờ hồ gần nhà vào buổi tối",
+    "titleEn": "A neighbourhood park or lakeside visited in the evening",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một công viên hoặc bờ hồ gần nhà vào buổi tối là nơi lý tưởng để đi bộ thư giãn sau cả ngày ngồi bàn học, hít thở khí trời và giải tỏa căng thẳng.",
+    "memoryKeywords": [
+      { "en": "evening breeze", "vi": "làn gió mát buổi tối" },
+      { "en": "shaded walking loop", "vi": "đường đi bộ rợp bóng cây" },
+      { "en": "stretch my legs", "vi": "vận động giãn gân cốt" },
+      { "en": "clear my head", "vi": "giải tỏa đầu óc" },
+      { "en": "gentle streetlights", "vi": "ánh đèn đường dịu nhẹ" },
+      { "en": "screen-free break", "vi": "khoảng nghỉ không màn hình" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Địa điểm: {park_name}, cách nhà {distance_from_home}.",
+      "Thời điểm thường ra: {evening_time}, sau khi học hoặc làm dự án trên máy tính.",
+      "Khung cảnh buổi tối: đèn vàng phản chiếu mặt nước, người dân đi bộ, chạy nhẹ, trò chuyện.",
+      "Hoạt động của bản thân: đi bộ {walk_duration}, không nhìn điện thoại, đôi khi nghe nhạc nhẹ hoặc nhẩm ý nói.",
+      "Lợi ích: ngủ ngon hơn và hết cảm giác ì ạch sau một ngày ngồi nhiều."
+    ],
+    "editableSlots": [
+      {
+        "key": "park_name",
+        "labelVi": "Tên công viên hoặc bờ hồ gần nhà",
+        "placeholderVi": "Nhập tên công viên hoặc hồ nước bạn hay ra đi dạo",
+        "illustrativeDefaultEn": "a small neighbourhood park with a quiet pond",
+        "illustrativeDefaultVi": "một công viên nhỏ gần nhà có hồ nước yên tĩnh",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "distance_from_home",
+        "labelVi": "Khoảng cách từ nhà",
+        "placeholderVi": "Ví dụ: khoảng mười phút đi bộ",
+        "illustrativeDefaultEn": "about a ten-minute walk from my place",
+        "illustrativeDefaultVi": "khoảng mười phút đi bộ từ nhà tôi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "evening_time",
+        "labelVi": "Giờ thường ra vào buổi tối",
+        "placeholderVi": "Ví dụ: khoảng bảy rưỡi tối sau bữa cơm",
+        "illustrativeDefaultEn": "around seven-thirty after dinner",
+        "illustrativeDefaultVi": "khoảng bảy giờ rưỡi tối sau bữa cơm",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "walk_duration",
+        "labelVi": "Thời gian đi bộ mỗi lần",
+        "placeholderVi": "Ví dụ: ba mươi đến bốn mươi phút",
+        "illustrativeDefaultEn": "thirty to forty minutes",
+        "illustrativeDefaultVi": "ba mươi đến bốn mươi phút",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "My favourite place to relax after a long day of studying is {park_name}, which is {distance_from_home}. Because I spend hours sitting at a desk in front of a laptop, I try to visit {park_name} {evening_time} for a simple walk. The walking path is lined with trees and soft lamps, and there is always a cool breeze coming off the water. Walking there for {walk_duration} without looking at my phone helps loosen my stiff shoulders, clear my mind, and prepare for a better night's sleep.",
+    "accessibleSentences": [
+      {
+        "id": "ps-10-a1",
+        "en": "My favourite place to relax after a long day of studying is {park_name}, which is {distance_from_home}.",
+        "vi": "Nơi tôi thích nhất để thư giãn sau một ngày dài học tập là {park_name}, nằm {distance_from_home}."
+      },
+      {
+        "id": "ps-10-a2",
+        "en": "Because I spend hours sitting at a desk in front of a laptop, I try to visit {park_name} {evening_time} for a simple walk.",
+        "vi": "Vì tôi dành nhiều giờ ngồi bàn học trước màn hình laptop, tôi cố gắng ghé {park_name} vào {evening_time} để đi bộ nhẹ nhàng."
+      },
+      {
+        "id": "ps-10-a3",
+        "en": "The walking path is lined with trees and soft lamps, and there is always a cool breeze coming off the water.",
+        "vi": "Lối đi bộ có hàng cây và đèn chiếu dịu mắt, và lúc nào cũng có làn gió mát thổi từ mặt nước."
+      },
+      {
+        "id": "ps-10-a4",
+        "en": "Walking there for {walk_duration} without looking at my phone helps loosen my stiff shoulders, clear my mind, and prepare for a better night's sleep.",
+        "vi": "Đi bộ ở đó trong {walk_duration} mà không nhìn điện thoại giúp tôi đỡ mỏi vai, thoáng đầu óc và dễ ngủ ngon hơn vào ban đêm."
+      }
+    ],
+    "fullSpeakingVersionEn": "When I want to unwind outdoors without spending any money or travelling far, I always head over to {park_name}, located {distance_from_home}. As someone who spends most of the daytime sitting at a desk reading English or writing code, my eyes and back often feel tired by late afternoon. That is why going out {evening_time} has become one of my healthiest habits. By evening, the harsh daytime heat has faded, and warm lights reflect softly across the water and paved path. The park feels lively yet never chaotic: older residents walk briskly in pairs, parents push strollers, and students jog around the outer loop. I normally leave my phone in my pocket and walk at a steady pace for {walk_duration}, breathing fresh air instead of indoor air-conditioning. Surprisingly, whenever I am stuck on a tough programming bug or cannot organize an essay idea, taking two laps around {park_name} often lets the solution surface naturally. By the time I get back home, my mind feels noticeably lighter and ready for rest.",
+    "fullSentences": [
+      {
+        "id": "ps-10-f1",
+        "en": "When I want to unwind outdoors without spending any money or travelling far, I always head over to {park_name}, located {distance_from_home}.",
+        "vi": "Khi muốn thư giãn ngoài trời mà không tốn tiền hay phải đi xa, tôi luôn tìm đến {park_name}, nằm {distance_from_home}."
+      },
+      {
+        "id": "ps-10-f2",
+        "en": "As someone who spends most of the daytime sitting at a desk reading English or writing code, my eyes and back often feel tired by late afternoon.",
+        "vi": "Là người dành phần lớn ban ngày ngồi bàn đọc tiếng Anh hoặc viết code, mắt và lưng tôi thường mỏi nhừ vào cuối buổi chiều."
+      },
+      {
+        "id": "ps-10-f3",
+        "en": "That is why going out {evening_time} has become one of my healthiest habits.",
+        "vi": "Đó là lý do việc ra ngoài vào {evening_time} đã trở thành một trong những thói quen lành mạnh nhất của tôi."
+      },
+      {
+        "id": "ps-10-f4",
+        "en": "By evening, the harsh daytime heat has faded, and warm lights reflect softly across the water and paved path.",
+        "vi": "Đến tối, cái nắng gắt ban ngày đã dịu hẳn, còn ánh đèn ấm phản chiếu nhẹ nhàng trên mặt nước và lối đi lát gạch."
+      },
+      {
+        "id": "ps-10-f5",
+        "en": "The park feels lively yet never chaotic: older residents walk briskly in pairs, parents push strollers, and students jog around the outer loop.",
+        "vi": "Công viên có sức sống nhưng không hề ồn ào hỗn loạn: các bác lớn tuổi đi bộ nhanh theo từng đôi, phụ huynh đẩy xe em bé, còn sinh viên chạy bộ vòng ngoài."
+      },
+      {
+        "id": "ps-10-f6",
+        "en": "I normally leave my phone in my pocket and walk at a steady pace for {walk_duration}, breathing fresh air instead of indoor air-conditioning.",
+        "vi": "Tôi thường để điện thoại trong túi và đi bộ đều bước khoảng {walk_duration}, hít thở khí trời thay cho không khí điều hòa trong phòng."
+      },
+      {
+        "id": "ps-10-f7",
+        "en": "Surprisingly, whenever I am stuck on a tough programming bug or cannot organize an essay idea, taking two laps around {park_name} often lets the solution surface naturally.",
+        "vi": "Điều bất ngờ là mỗi khi bị kẹt ở một lỗi lập trình hóc búa hoặc chưa sắp xếp được ý bài viết, đi hai vòng quanh {park_name} thường giúp hướng giải quyết tự nhiên nảy ra."
+      },
+      {
+        "id": "ps-10-f8",
+        "en": "By the time I get back home, my mind feels noticeably lighter and ready for rest.",
+        "vi": "Đến lúc về tới nhà, đầu óc tôi nhẹ nhõm hẳn và sẵn sàng nghỉ ngơi."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "unwind outdoors without travelling far", "vi": "thư giãn ngoài trời mà không phải đi xa" },
+      { "en": "the harsh daytime heat has faded", "vi": "cái nắng gắt ban ngày đã dịu xuống" },
+      { "en": "lively yet never chaotic", "vi": "có sức sống nhưng không hỗn loạn" },
+      { "en": "leave my phone in my pocket", "vi": "cất điện thoại trong túi" },
+      { "en": "lets the solution surface naturally", "vi": "giúp hướng giải quyết tự nhiên nảy ra" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why are public parks important for people living in crowded cities?",
+        "questionVi": "Tại sao công viên công cộng lại quan trọng với người sống ở các thành phố đông đúc?",
+        "sampleAnswerEn": "They offer free open space for exercise, social contact, and shade, which helps balance out dense apartment buildings and heavy traffic.",
+        "sampleAnswerVi": "Chúng mang lại không gian mở miễn phí để tập thể dục, giao lưu và có bóng cây xanh, giúp cân bằng lại mật độ chung cư dày đặc và giao thông đông đúc."
+      },
+      {
+        "questionEn": "Do people use parks differently in the morning compared to the evening?",
+        "questionVi": "Mọi người sử dụng công viên vào buổi sáng có khác buổi tối không?",
+        "sampleAnswerEn": "Yes. Early mornings attract more intense exercise like badminton or brisk workouts, whereas evenings are more relaxed, with families and students strolling to cool down.",
+        "sampleAnswerVi": "Có chứ. Sáng sớm thu hút các hoạt động vận động mạnh hơn như cầu lông hay tập thể dục nhanh, còn buổi tối nhẹ nhàng hơn với các gia đình và sinh viên đi dạo hóng mát."
+      },
+      {
+        "questionEn": "How could local parks in your area be improved?",
+        "questionVi": "Các công viên ở khu vực bạn sống có thể được cải thiện thêm ở điểm nào?",
+        "sampleAnswerEn": "Adding clearer lighting along side paths, cleaner public restrooms, and better separated lanes for joggers and cyclists would make them even safer.",
+        "sampleAnswerVi": "Lắp thêm đèn rõ hơn dọc các lối phụ, giữ nhà vệ sinh công cộng sạch hơn và phân làn riêng cho người chạy bộ với xe đạp sẽ giúp công viên an toàn hơn nữa."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu tên công viên/hồ ({park_name}), khoảng cách ({distance_from_home}) và giờ đi ({evening_time}).",
+      "Giải thích lý do cần đi bộ: ngồi cả ngày trước màn hình laptop.",
+      "Mô tả khung cảnh buổi tối: ánh đèn, mặt nước và những nhóm người xung quanh.",
+      "Kể thói quen cất điện thoại và đi bộ trong {walk_duration}.",
+      "Nêu lợi ích bất ngờ khi bị bí ý bài viết hoặc lỗi code."
+    ]
+  },
+  {
+    "id": "ps-11",
+    "group": "places",
+    "groupLabelVi": "Địa điểm",
+    "titleVi": "Bảo tàng hoặc khu phố cổ mang dấu ấn lịch sử",
+    "titleEn": "A historical museum or old quarter worth revisiting",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một bảo tàng lịch sử hoặc khu phố cổ lưu giữ kiến trúc xưa và những vật dụng đời thường qua các thời kỳ, mang lại cảm giác lắng đọng đáng quay lại.",
+    "memoryKeywords": [
+      { "en": "preserved architecture", "vi": "kiến trúc được bảo tồn" },
+      { "en": "everyday historical artifacts", "vi": "hiện vật đời sống lịch sử" },
+      { "en": "quiet courtyard", "vi": "khoảng sân yên tĩnh" },
+      { "en": "step back in time", "vi": "bước ngược dòng thời gian" },
+      { "en": "bilingual display plaques", "vi": "bảng thuyết minh song ngữ" },
+      { "en": "worth revisiting", "vi": "đáng để quay lại" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Tên địa điểm: {heritage_place}, ở {heritage_city}.",
+      "Lần đầu ghé thăm: {first_visit_context}.",
+      "Điều ấn tượng về kiến trúc: mái ngói, tường cũ, cửa gỗ hoặc khoảng sân rợp bóng.",
+      "Hiện vật hoặc góc nhớ nhất: {memorable_exhibit}.",
+      "Vì sao muốn quay lại: mỗi lần xem lại bảng thuyết minh đều thấy thêm chi tiết đời thường thú vị."
+    ],
+    "editableSlots": [
+      {
+        "key": "heritage_place",
+        "labelVi": "Tên bảo tàng hoặc khu phố cổ",
+        "placeholderVi": "Nhập tên bảo tàng hoặc khu phố cổ bạn từng tham quan",
+        "illustrativeDefaultEn": "a regional history museum",
+        "illustrativeDefaultVi": "một bảo tàng lịch sử địa phương",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "heritage_city",
+        "labelVi": "Thành phố hoặc tỉnh",
+        "placeholderVi": "Ví dụ: trung tâm thành phố hoặc một đô thị cổ",
+        "illustrativeDefaultEn": "the city centre",
+        "illustrativeDefaultVi": "khu vực trung tâm thành phố",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "first_visit_context",
+        "labelVi": "Hoàn cảnh lần đầu đến thăm",
+        "placeholderVi": "Ví dụ: một chuyến tham quan của lớp hoặc chiều cuối tuần rảnh rỗi",
+        "illustrativeDefaultEn": "a quiet Sunday afternoon visit",
+        "illustrativeDefaultVi": "một buổi chiều Chủ nhật yên tĩnh",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "memorable_exhibit",
+        "labelVi": "Góc trưng bày hoặc chi tiết kiến trúc nhớ nhất",
+        "placeholderVi": "Ví dụ: gian trưng bày đồ gốm, ảnh phố xưa hoặc dãy nhà mái ngói cổ",
+        "illustrativeDefaultEn": "a gallery of handwritten letters and black-and-white street photos",
+        "illustrativeDefaultVi": "gian trưng bày thư viết tay và ảnh phố phường đen trắng xưa",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A historical place I find well worth revisiting is {heritage_place} in {heritage_city}. I first went there during {first_visit_context} and expected it to feel dry like a school textbook. Instead, the preserved wooden doors, tiled roofs, and peaceful courtyard immediately drew me in. My favourite part was {memorable_exhibit}, which showed how ordinary families lived and worked decades ago. Walking through those quiet rooms made history feel concrete and human rather than just dates to memorize.",
+    "accessibleSentences": [
+      {
+        "id": "ps-11-a1",
+        "en": "A historical place I find well worth revisiting is {heritage_place} in {heritage_city}.",
+        "vi": "Một địa điểm lịch sử tôi thấy rất đáng quay lại là {heritage_place} ở {heritage_city}."
+      },
+      {
+        "id": "ps-11-a2",
+        "en": "I first went there during {first_visit_context} and expected it to feel dry like a school textbook.",
+        "vi": "Tôi đến đó lần đầu trong {first_visit_context} và ban đầu cứ nghĩ nơi này sẽ khô khan như sách giáo khoa."
+      },
+      {
+        "id": "ps-11-a3",
+        "en": "Instead, the preserved wooden doors, tiled roofs, and peaceful courtyard immediately drew me in.",
+        "vi": "Ngược lại, những cánh cửa gỗ được giữ gìn, mái ngói cũ và khoảng sân yên bình lập tức thu hút tôi."
+      },
+      {
+        "id": "ps-11-a4",
+        "en": "My favourite part was {memorable_exhibit}, which showed how ordinary families lived and worked decades ago.",
+        "vi": "Phần tôi thích nhất là {memorable_exhibit}, nơi tái hiện cách các gia đình bình thường sinh sống và làm việc nhiều thập kỷ trước."
+      },
+      {
+        "id": "ps-11-a5",
+        "en": "Walking through those quiet rooms made history feel concrete and human rather than just dates to memorize.",
+        "vi": "Đi qua những căn phòng yên tĩnh đó khiến lịch sử trở nên cụ thể và gần gũi với con người hơn chứ không chỉ là những mốc năm tháng cần học thuộc."
+      }
+    ],
+    "fullSpeakingVersionEn": "One cultural place I genuinely enjoy revisiting is {heritage_place}, situated in {heritage_city}. Before going there for {first_visit_context}, I honestly assumed historical sites were mostly about memorizing dates and looking at dusty glass cases. Once I stepped past the main gate, though, the atmosphere completely changed my mind. The preserved architecture, with thick plaster walls, weathered timber beams, and a shaded inner courtyard, felt like a calm pocket hidden inside a modern city. What captured my attention most was {memorable_exhibit}. Seeing everyday tools, old bicycles, and clear bilingual captions helped me picture what ordinary daily routines were like for people my age generations ago. Even the small details, like worn stone steps and hand-painted shop signs, told stories without needing loud audio effects. I like going back whenever friends visit from out of town, because it moves at a thoughtful pace and gives you a deeper appreciation for how the neighbourhood grew over time.",
+    "fullSentences": [
+      {
+        "id": "ps-11-f1",
+        "en": "One cultural place I genuinely enjoy revisiting is {heritage_place}, situated in {heritage_city}.",
+        "vi": "Một địa điểm văn hóa tôi thực sự thích quay lại tham quan là {heritage_place}, tọa lạc tại {heritage_city}."
+      },
+      {
+        "id": "ps-11-f2",
+        "en": "Before going there for {first_visit_context}, I honestly assumed historical sites were mostly about memorizing dates and looking at dusty glass cases.",
+        "vi": "Trước khi đến đó vào {first_visit_context}, thành thật mà nói tôi từng nghĩ các di tích lịch sử chủ yếu chỉ là học thuộc ngày tháng và nhìn những tủ kính bám bụi."
+      },
+      {
+        "id": "ps-11-f3",
+        "en": "Once I stepped past the main gate, though, the atmosphere completely changed my mind.",
+        "vi": "Thế nhưng ngay khi bước qua cổng chính, bầu không khí nơi đây khiến tôi thay đổi suy nghĩ hoàn toàn."
+      },
+      {
+        "id": "ps-11-f4",
+        "en": "The preserved architecture, with thick plaster walls, weathered timber beams, and a shaded inner courtyard, felt like a calm pocket hidden inside a modern city.",
+        "vi": "Kiến trúc được bảo tồn với tường vữa dày, xà gỗ nhuốm màu thời gian và khoảng sân trong rợp bóng mát giống như một góc bình yên ẩn giữa lòng đô thị hiện đại."
+      },
+      {
+        "id": "ps-11-f5",
+        "en": "What captured my attention most was {memorable_exhibit}.",
+        "vi": "Điều thu hút sự chú ý của tôi nhất là {memorable_exhibit}."
+      },
+      {
+        "id": "ps-11-f6",
+        "en": "Seeing everyday tools, old bicycles, and clear bilingual captions helped me picture what ordinary daily routines were like for people my age generations ago.",
+        "vi": "Ngắm nhìn những vật dụng thường ngày, xe đạp cũ và phần chú thích song ngữ rõ ràng giúp tôi hình dung nhịp sống thường nhật của những người trạc tuổi mình từ nhiều thế hệ trước."
+      },
+      {
+        "id": "ps-11-f7",
+        "en": "Even the small details, like worn stone steps and hand-painted shop signs, told stories without needing loud audio effects.",
+        "vi": "Ngay cả những chi tiết nhỏ như bậc đá mòn hay biển hiệu vẽ tay cũng tự kể câu chuyện của mình mà không cần hiệu ứng âm thanh ồn ào."
+      },
+      {
+        "id": "ps-11-f8",
+        "en": "I like going back whenever friends visit from out of town, because it moves at a thoughtful pace and gives you a deeper appreciation for how the neighbourhood grew over time.",
+        "vi": "Tôi thích quay lại mỗi khi có bạn từ xa tới thăm, vì nơi đây giữ nhịp chậm rãi sâu lắng và giúp mình trân trọng hơn quá trình khu phố phát triển qua thời gian."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "well worth revisiting", "vi": "rất đáng để quay lại tham quan" },
+      { "en": "completely changed my mind", "vi": "làm tôi thay đổi suy nghĩ hoàn toàn" },
+      { "en": "a calm pocket hidden inside a modern city", "vi": "một góc bình yên ẩn trong lòng thành phố hiện đại" },
+      { "en": "made history feel concrete and human", "vi": "khiến lịch sử trở nên cụ thể và gần gũi với con người" },
+      { "en": "moves at a thoughtful pace", "vi": "mang nhịp điệu chậm rãi đầy chiêm nghiệm" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why is it important to preserve old buildings instead of replacing them with modern towers?",
+        "questionVi": "Tại sao việc bảo tồn các công trình cũ lại quan trọng thay vì thay thế bằng những tòa nhà hiện đại?",
+        "sampleAnswerEn": "Historic buildings anchor a city's identity and show physical craftsmanship that modern glass towers cannot replicate, while also attracting cultural tourism.",
+        "sampleAnswerVi": "Các công trình lịch sử giữ bản sắc cho thành phố và thể hiện dấu ấn thủ công mà những tòa nhà kính hiện đại không sao chép được, đồng thời thu hút du lịch văn hóa."
+      },
+      {
+        "questionEn": "How can museums attract more young visitors?",
+        "questionVi": "Bảo tàng có thể làm gì để thu hút thêm khách tham quan trẻ tuổi?",
+        "sampleAnswerEn": "They can display stories of ordinary people rather than only royal objects, offer clear bilingual descriptions, and host evening talks or photography walks.",
+        "sampleAnswerVi": "Họ có thể kể câu chuyện về đời sống người dân bình thường thay vì chỉ trưng bày đồ cung đình, cung cấp chú thích song ngữ rõ ràng và tổ chức tọa đàm buổi tối hoặc buổi đi bộ chụp ảnh."
+      },
+      {
+        "questionEn": "Should entry to public museums be free for students?",
+        "questionVi": "Vé vào các bảo tàng công lập có nên miễn phí cho học sinh sinh viên không?",
+        "sampleAnswerEn": "Yes, free or low-cost entry encourages students to drop in casually for an hour rather than treating a museum like an expensive once-a-year event.",
+        "sampleAnswerVi": "Có chứ, miễn phí hoặc giá vé thấp khuyến khích sinh viên ghé vào xem một tiếng bất cứ lúc nào thay vì coi bảo tàng là dịp đắt đỏ mỗi năm đi một lần."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu {heritage_place} tại {heritage_city} và hoàn cảnh lần đầu đến ({first_visit_context}).",
+      "Nêu định kiến ban đầu (khô khan, chỉ học thuộc mốc thời gian) và cảm giác thay đổi khi bước vào.",
+      "Mô tả kiến trúc: tường, cửa gỗ, mái ngói, sân trong.",
+      "Kể chi tiết điểm nhấn ({memorable_exhibit}) và các đồ vật đời thường.",
+      "Giải thích lý do bạn vẫn đưa bạn bè quay lại đây."
+    ]
+  },
+  {
+    "id": "ps-12",
+    "group": "places",
+    "groupLabelVi": "Địa điểm",
+    "titleVi": "Quận trung tâm nhộn nhịp đối lập với quê nhà yên bình",
+    "titleEn": "A bustling city district contrasted with a quiet hometown",
+    "isNarrativeChronological": false,
+    "summaryVi": "So sánh sự tiện lợi, nhịp sống nhanh và giao thông công cộng ở một quận trung tâm sầm uất với không gian thoáng đãng, yên bình nơi quê nhà.",
+    "memoryKeywords": [
+      { "en": "fast-paced urban life", "vi": "nhịp sống đô thị nhanh" },
+      { "en": "convenient public transport", "vi": "giao thông công cộng tiện lợi" },
+      { "en": "stark contrast", "vi": "sự đối lập rõ rệt" },
+      { "en": "calmer roots", "vi": "cội nguồn yên ả hơn" },
+      { "en": "late-night convenience", "vi": "sự tiện nghi tới khuya" },
+      { "en": "wide open horizon", "vi": "tầm nhìn thoáng rộng" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Hai nơi so sánh: {city_district} nhộn nhịp và {hometown_area} yên bình.",
+      "Nhịp sống ở quận trung tâm: xe cộ tấp nập, hàng quán mở khuya, dễ tiếp cận thư viện và sự kiện học tập.",
+      "Nhịp sống ở quê nhà: đường thoáng, ít tiếng còi, hàng xóm quen biết nhau.",
+      "Điểm thích ở mỗi nơi: thành phố cho cơ hội học và tiện ích; quê nhà giúp hồi phục tinh thần.",
+      "Cảm nhận cân bằng: trân trọng cả hai giai đoạn sống và biết mình cần gì ở từng lúc."
+    ],
+    "editableSlots": [
+      {
+        "key": "city_district",
+        "labelVi": "Tên quận hoặc khu trung tâm sầm uất",
+        "placeholderVi": "Nhập tên quận trung tâm nơi bạn học tập hoặc từng ghé",
+        "illustrativeDefaultEn": "a busy central university district",
+        "illustrativeDefaultVi": "một quận trung tâm đông đúc quanh khu đại học",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "hometown_area",
+        "labelVi": "Tên quê nhà hoặc khu vực yên bình",
+        "placeholderVi": "Nhập tên tỉnh, huyện hoặc vùng quê yên tĩnh của bạn",
+        "illustrativeDefaultEn": "my quieter hometown",
+        "illustrativeDefaultVi": "quê nhà yên tĩnh hơn của tôi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "urban_convenience",
+        "labelVi": "Tiện ích nổi bật ở khu trung tâm",
+        "placeholderVi": "Ví dụ: xe buýt chạy thường xuyên, hiệu sách mở muộn hoặc nhiều sự kiện công nghệ",
+        "illustrativeDefaultEn": "frequent bus routes, late-night study cafes, and tech meetups",
+        "illustrativeDefaultVi": "tuyến xe buýt dày, quán cà phê học bài mở muộn và các buổi gặp gỡ công nghệ",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "hometown_feature",
+        "labelVi": "Nét yên bình đặc trưng của quê nhà",
+        "placeholderVi": "Ví dụ: con đường rợp bóng cây, bầu trời thoáng đãng hoặc bữa cơm gia đình sớm",
+        "illustrativeDefaultEn": "quiet tree-lined roads and wide open skies",
+        "illustrativeDefaultVi": "những con đường rợp bóng cây yên ắng và bầu trời thoáng rộng",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "One place that feels completely different from {hometown_area} is {city_district}. In {city_district}, streets stay busy from early morning until late at night, and you can easily find {urban_convenience} within a few minutes. By contrast, {hometown_area} is known for {hometown_feature} and a much slower daily rhythm where people rarely rush. Even though living in {city_district} gives me better study and career opportunities, going back to {hometown_area} always helps me slow down and breathe.",
+    "accessibleSentences": [
+      {
+        "id": "ps-12-a1",
+        "en": "One place that feels completely different from {hometown_area} is {city_district}.",
+        "vi": "Một nơi mang lại cảm giác hoàn toàn khác với {hometown_area} là {city_district}."
+      },
+      {
+        "id": "ps-12-a2",
+        "en": "In {city_district}, streets stay busy from early morning until late at night, and you can easily find {urban_convenience} within a few minutes.",
+        "vi": "Ở {city_district}, đường phố nhộn nhịp từ sáng sớm đến tận khuya, và bạn dễ dàng tiếp cận {urban_convenience} chỉ trong vài phút."
+      },
+      {
+        "id": "ps-12-a3",
+        "en": "By contrast, {hometown_area} is known for {hometown_feature} and a much slower daily rhythm where people rarely rush.",
+        "vi": "Trái lại, {hometown_area} lại gắn với {hometown_feature} và nhịp sinh hoạt chậm rãi hơn nhiều, nơi mọi người ít khi vội vã."
+      },
+      {
+        "id": "ps-12-a4",
+        "en": "Even though living in {city_district} gives me better study and career opportunities, going back to {hometown_area} always helps me slow down and breathe.",
+        "vi": "Dù sống ở {city_district} mang lại nhiều cơ hội học tập và công việc hơn, việc trở về {hometown_area} luôn giúp tôi sống chậm lại và thư thái hơn."
+      }
+    ],
+    "fullSpeakingVersionEn": "Whenever I compare two places that shaped my routine, I think of the stark contrast between {city_district} and {hometown_area}. During the school term, I spend most of my time around {city_district}, where the energy never really stops. Buses, delivery riders, and office workers fill the avenues, and the convenience is hard to beat: within a short ride, you have access to {urban_convenience}. That fast-paced environment pushes me to stay sharp, meet peers interested in technology, and try new learning resources. However, whenever I return to {hometown_area} for a holiday, the shift in atmosphere hits me right away. Instead of tall apartment blocks and constant traffic lights, there are {hometown_feature}. Shops close earlier, neighbours still chat across front yards, and evening silence actually feels silent. Sometimes I miss the convenience of the city after a week at home, yet I equally miss the calm of my roots during busy exam months. Looking at both places together, I appreciate how {city_district} fuels my growth while {hometown_area} keeps me grounded.",
+    "fullSentences": [
+      {
+        "id": "ps-12-f1",
+        "en": "Whenever I compare two places that shaped my routine, I think of the stark contrast between {city_district} and {hometown_area}.",
+        "vi": "Mỗi khi so sánh hai nơi định hình nếp sống của mình, tôi nghĩ ngay đến sự đối lập rõ rệt giữa {city_district} và {hometown_area}."
+      },
+      {
+        "id": "ps-12-f2",
+        "en": "During the school term, I spend most of my time around {city_district}, where the energy never really stops.",
+        "vi": "Trong học kỳ, tôi dành phần lớn thời gian quanh {city_district}, nơi nhịp sống gần như không lúc nào dừng lại."
+      },
+      {
+        "id": "ps-12-f3",
+        "en": "Buses, delivery riders, and office workers fill the avenues, and the convenience is hard to beat: within a short ride, you have access to {urban_convenience}.",
+        "vi": "Xe buýt, người giao hàng và nhân viên văn phòng đi lại tấp nập trên các đại lộ, và sự tiện lợi khó nơi nào sánh bằng: chỉ đi một đoạn ngắn là có {urban_convenience}."
+      },
+      {
+        "id": "ps-12-f4",
+        "en": "That fast-paced environment pushes me to stay sharp, meet peers interested in technology, and try new learning resources.",
+        "vi": "Môi trường nhịp độ nhanh đó thúc đẩy tôi giữ sự nhạy bén, gặp gỡ những bạn cùng quan tâm công nghệ và thử nghiệm nhiều nguồn học mới."
+      },
+      {
+        "id": "ps-12-f5",
+        "en": "However, whenever I return to {hometown_area} for a holiday, the shift in atmosphere hits me right away.",
+        "vi": "Tuy nhiên, mỗi lần về {hometown_area} nghỉ lễ, sự thay đổi bầu không khí khiến tôi cảm nhận được ngay lập tức."
+      },
+      {
+        "id": "ps-12-f6",
+        "en": "Instead of tall apartment blocks and constant traffic lights, there are {hometown_feature}.",
+        "vi": "Thay cho những dãy chung cư cao tầng và đèn giao thông liên tiếp là {hometown_feature}."
+      },
+      {
+        "id": "ps-12-f7",
+        "en": "Shops close earlier, neighbours still chat across front yards, and evening silence actually feels silent.",
+        "vi": "Hàng quán đóng cửa sớm hơn, hàng xóm vẫn trò chuyện qua khoảng sân trước nhà, và sự yên tĩnh buổi tối thực sự lắng đọng."
+      },
+      {
+        "id": "ps-12-f8",
+        "en": "Sometimes I miss the convenience of the city after a week at home, yet I equally miss the calm of my roots during busy exam months.",
+        "vi": "Đôi khi tôi nhớ sự tiện nghi của thành phố sau một tuần ở quê, nhưng tôi cũng nhớ sự bình yên nơi quê nhà chẳng kém trong những tháng ôn thi bận rộn."
+      },
+      {
+        "id": "ps-12-f9",
+        "en": "Looking at both places together, I appreciate how {city_district} fuels my growth while {hometown_area} keeps me grounded.",
+        "vi": "Đặt hai nơi cạnh nhau, tôi trân trọng cách {city_district} tiếp động lực phát triển cho mình trong khi {hometown_area} giúp tôi giữ sự cân bằng."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "the stark contrast between", "vi": "sự đối lập rõ rệt giữa" },
+      { "en": "the convenience is hard to beat", "vi": "sự tiện lợi rất khó sánh bằng" },
+      { "en": "pushes me to stay sharp", "vi": "thúc đẩy tôi luôn nhạy bén" },
+      { "en": "the shift in atmosphere hits me right away", "vi": "sự thay đổi không khí cảm nhận được ngay lập tức" },
+      { "en": "fuels my growth while keeping me grounded", "vi": "tiếp động lực phát triển đồng thời giúp tôi giữ sự cân bằng" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do so many young people move from smaller towns to big cities?",
+        "questionVi": "Tại sao nhiều người trẻ chuyển từ thị trấn nhỏ lên các thành phố lớn?",
+        "sampleAnswerEn": "Big cities concentrate universities, tech companies, and part-time jobs, so young people feel they have more choices for building a career.",
+        "sampleAnswerVi": "Thành phố lớn tập trung nhiều trường đại học, công ty công nghệ và việc làm thêm, nên người trẻ cảm thấy có nhiều lựa chọn hơn để xây dựng sự nghiệp."
+      },
+      {
+        "questionEn": "What are the main disadvantages of living in a bustling city centre?",
+        "questionVi": "Những bất lợi chính khi sống ở khu trung tâm thành phố nhộn nhịp là gì?",
+        "sampleAnswerEn": "High rent, cramped living spaces, traffic noise, and air pollution make daily life more stressful if you cannot afford a quiet apartment.",
+        "sampleAnswerVi": "Tiền thuê nhà cao, không gian sống chật hẹp, tiếng ồn giao thông và ô nhiễm không khí khiến sinh hoạt hằng ngày căng thẳng hơn nếu chưa có điều kiện thuê chỗ yên tĩnh."
+      },
+      {
+        "questionEn": "Has your hometown changed much over the past ten years?",
+        "questionVi": "Quê nhà của bạn có thay đổi nhiều trong mười năm qua không?",
+        "sampleAnswerEn": "Yes, roads have been paved wider, more delivery services have arrived, and internet access is much faster, though the overall pace is still calmer than a major city.",
+        "sampleAnswerVi": "Có chứ, đường sá được mở rộng trải nhựa hơn, dịch vụ giao hàng xuất hiện nhiều hơn và mạng internet nhanh hơn hẳn, dù nhịp sống chung vẫn dịu hơn nhiều so với thành phố lớn."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Mở đầu bằng sự tương phản giữa {city_district} và {hometown_area}.",
+      "Mô tả sự bận rộn và các tiện ích ở quận trung tâm ({urban_convenience}).",
+      "Chuyển sang hình ảnh quê nhà với {hometown_feature} và sinh hoạt buổi tối.",
+      "Nêu cảm xúc hai chiều: nhớ thành phố khi ở quê, nhớ quê khi ôn thi.",
+      "Chốt lại vai trò bổ trợ của cả hai nơi."
+    ]
+  },
+  {
+    "id": "ps-13",
+    "group": "objects",
+    "groupLabelVi": "Đồ vật",
+    "titleVi": "Chiếc laptop bền bỉ phục vụ việc học và làm dự án",
+    "titleEn": "A reliable laptop used for studying and coding projects",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một chiếc máy tính xách tay bền bỉ là công cụ hằng ngày để viết code, ghi chép ôn IELTS và tham gia các buổi học trực tuyến.",
+    "memoryKeywords": [
+      { "en": "everyday study companion", "vi": "người bạn đồng hành học tập hằng ngày" },
+      { "en": "lightweight and durable", "vi": "gọn nhẹ và bền bỉ" },
+      { "en": "tactile keyboard", "vi": "bàn phím gõ êm tay" },
+      { "en": "battery lasts through sessions", "vi": "pin đủ dùng qua các buổi học" },
+      { "en": "build personal projects", "vi": "làm các dự án cá nhân" },
+      { "en": "take good care of it", "vi": "giữ gìn cẩn thận" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Đồ vật: {laptop_desc}, có được vào {acquisition_time}.",
+      "Ngoại hình & điểm mạnh: màu trung tính, nhẹ vừa ba lô, pin khỏe, bàn phím gõ thoải mái.",
+      "Công dụng chính: viết code dự án học tập, ghi chú IELTS, tham gia lớp học online.",
+      "Cách bảo quản: dùng túi chống sốc, vệ sinh bụi định kỳ, không để nước gần máy.",
+      "Ý nghĩa: không chỉ là thiết bị điện tử mà gắn liền với từng bước tiến bộ của bản thân."
+    ],
+    "editableSlots": [
+      {
+        "key": "laptop_desc",
+        "labelVi": "Mô tả ngắn chiếc laptop của bạn",
+        "placeholderVi": "Ví dụ: chiếc laptop vỏ nhôm xám màn hình 14 inch",
+        "illustrativeDefaultEn": "a compact 14-inch silver laptop",
+        "illustrativeDefaultVi": "một chiếc laptop 14 inch màu bạc nhỏ gọn",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "acquisition_time",
+        "labelVi": "Thời điểm và cách có chiếc máy",
+        "placeholderVi": "Ví dụ: đầu năm nhất đại học hoặc khi bắt đầu tự học lập trình",
+        "illustrativeDefaultEn": "when I started university",
+        "illustrativeDefaultVi": "khi tôi bắt đầu vào đại học",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "main_coding_use",
+        "labelVi": "Hoạt động lập trình hoặc dự án hay làm trên máy",
+        "placeholderVi": "Ví dụ: viết bài tập Python, dựng giao diện web hoặc thử nghiệm ứng dụng nhỏ",
+        "illustrativeDefaultEn": "building small web study tools and practicing Python exercises",
+        "illustrativeDefaultVi": "xây dựng các công cụ học tập web nhỏ và làm bài tập Python",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "usage_duration",
+        "labelVi": "Thời gian đã gắn bó",
+        "placeholderVi": "Ví dụ: hơn hai năm nay",
+        "illustrativeDefaultEn": "over two years",
+        "illustrativeDefaultVi": "hơn hai năm",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "The piece of technology I rely on most every single day is {laptop_desc} that I got {acquisition_time}. Although it is not the newest or most expensive model, it has stayed fast and dependable for {usage_duration}. I use it mainly for {main_coding_use}, writing IELTS practice essays, and joining online speaking sessions. Because its keyboard is comfortable and the battery lasts for several hours, I can easily carry it to a library or cafe and get work done anywhere.",
+    "accessibleSentences": [
+      {
+        "id": "ps-13-a1",
+        "en": "The piece of technology I rely on most every single day is {laptop_desc} that I got {acquisition_time}.",
+        "vi": "Thiết bị công nghệ tôi dựa vào nhiều nhất mỗi ngày là {laptop_desc} mà tôi có từ {acquisition_time}."
+      },
+      {
+        "id": "ps-13-a2",
+        "en": "Although it is not the newest or most expensive model, it has stayed fast and dependable for {usage_duration}.",
+        "vi": "Dù không phải dòng mới nhất hay đắt tiền nhất, chiếc máy vẫn chạy mượt và đáng tin cậy suốt {usage_duration}."
+      },
+      {
+        "id": "ps-13-a3",
+        "en": "I use it mainly for {main_coding_use}, writing IELTS practice essays, and joining online speaking sessions.",
+        "vi": "Tôi dùng máy chủ yếu để {main_coding_use}, viết bài luận luyện IELTS và tham gia các buổi luyện nói trực tuyến."
+      },
+      {
+        "id": "ps-13-a4",
+        "en": "Because its keyboard is comfortable and the battery lasts for several hours, I can easily carry it to a library or cafe and get work done anywhere.",
+        "vi": "Vì bàn phím gõ rất êm và pin trụ được nhiều giờ, tôi dễ dàng mang máy tới thư viện hay quán cà phê để học tập ở bất kỳ đâu."
+      }
+    ],
+    "fullSpeakingVersionEn": "If I had to pick one everyday object I could hardly manage without, it would be {laptop_desc} that came into my life {acquisition_time}. It is not a flashy gaming machine with glowing lights; in fact, its matte finish is simple and practical, and it fits neatly inside a regular backpack. Over the past {usage_duration}, this laptop has been my central workspace for almost everything I care about. Every morning, I open it to review English flashcards, draft IELTS Writing paragraphs, and join online lessons without worrying about random crashes. In the afternoons, I switch to {main_coding_use}, where having a crisp screen and a responsive keyboard makes long typing sessions far less tiring. What I appreciate most is its reliability: even after thousands of hours of use, the hinge is still solid and the battery easily gets me through a study block away from home. Because it represents my daily progress in both English and programming, I always keep it in a padded sleeve, wipe down the keys regularly, and never leave drinks right next to it.",
+    "fullSentences": [
+      {
+        "id": "ps-13-f1",
+        "en": "If I had to pick one everyday object I could hardly manage without, it would be {laptop_desc} that came into my life {acquisition_time}.",
+        "vi": "Nếu phải chọn một đồ vật hằng ngày mà tôi khó lòng xoay xở nếu thiếu, đó chính là {laptop_desc} đã đồng hành cùng tôi từ {acquisition_time}."
+      },
+      {
+        "id": "ps-13-f2",
+        "en": "It is not a flashy gaming machine with glowing lights; in fact, its matte finish is simple and practical, and it fits neatly inside a regular backpack.",
+        "vi": "Nó không phải chiếc máy chơi game hào nhoáng nhiều đèn màu; thực tế lớp vỏ nhám rất đơn giản, thực dụng và nằm gọn trong một chiếc ba lô thông thường."
+      },
+      {
+        "id": "ps-13-f3",
+        "en": "Over the past {usage_duration}, this laptop has been my central workspace for almost everything I care about.",
+        "vi": "Trong suốt {usage_duration} qua, chiếc laptop này là không gian làm việc trung tâm cho hầu như mọi thứ tôi theo đuổi."
+      },
+      {
+        "id": "ps-13-f4",
+        "en": "Every morning, I open it to review English flashcards, draft IELTS Writing paragraphs, and join online lessons without worrying about random crashes.",
+        "vi": "Mỗi sáng, tôi mở máy để ôn thẻ từ vựng tiếng Anh, viết nháp các đoạn văn IELTS Writing và tham gia buổi học trực tuyến mà không lo máy bị treo bất ngờ."
+      },
+      {
+        "id": "ps-13-f5",
+        "en": "In the afternoons, I switch to {main_coding_use}, where having a crisp screen and a responsive keyboard makes long typing sessions far less tiring.",
+        "vi": "Buổi chiều, tôi chuyển sang {main_coding_use}, nơi màn hình sắc nét và bàn phím phản hồi tốt giúp những buổi gõ phím dài đỡ mỏi hơn nhiều."
+      },
+      {
+        "id": "ps-13-f6",
+        "en": "What I appreciate most is its reliability: even after thousands of hours of use, the hinge is still solid and the battery easily gets me through a study block away from home.",
+        "vi": "Điều tôi trân trọng nhất là độ bền bỉ: ngay cả sau hàng nghìn giờ sử dụng, bản lề vẫn chắc chắn và viên pin đủ giúp tôi hoàn thành trọn một buổi học bên ngoài."
+      },
+      {
+        "id": "ps-13-f7",
+        "en": "Because it represents my daily progress in both English and programming, I always keep it in a padded sleeve, wipe down the keys regularly, and never leave drinks right next to it.",
+        "vi": "Vì chiếc máy gắn với tiến bộ mỗi ngày trong cả tiếng Anh lẫn lập trình, tôi luôn cất máy trong túi chống sốc, lau bàn phím định kỳ và không bao giờ đặt nước uống ngay sát bên."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "could hardly manage without", "vi": "khó lòng xoay xở nếu thiếu" },
+      { "en": "simple and practical", "vi": "đơn giản và thực dụng" },
+      { "en": "my central workspace", "vi": "không gian làm việc trung tâm của tôi" },
+      { "en": "gets me through a study block", "vi": "đủ trụ qua trọn một buổi học" },
+      { "en": "represents my daily progress", "vi": "gắn liền với sự tiến bộ hằng ngày của tôi" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Do students today rely too much on laptops and tablets for studying?",
+        "questionVi": "Học sinh sinh viên ngày nay có đang phụ thuộc quá mức vào laptop và máy tính bảng để học không?",
+        "sampleAnswerEn": "Digital devices are essential for research, coding, and online classes, though combining them with brief handwritten summaries helps prevent passive screen fatigue.",
+        "sampleAnswerVi": "Thiết bị số rất thiết yếu cho việc tra cứu, lập trình và học trực tuyến, nhưng kết hợp thêm việc tóm tắt nhanh bằng tay giúp tránh mỏi mắt thụ động trước màn hình."
+      },
+      {
+        "questionEn": "What matters more when choosing a study laptop: raw speed or portability?",
+        "questionVi": "Khi chọn laptop học tập, điều gì quan trọng hơn: tốc độ xử lý mạnh hay tính gọn nhẹ?",
+        "sampleAnswerEn": "For most students, portability, battery life, and a comfortable keyboard matter more than top-end speed, because you carry the machine to classes and libraries every day.",
+        "sampleAnswerVi": "Với đa số sinh viên, sự gọn nhẹ, thời lượng pin và bàn phím thoải mái quan trọng hơn cấu hình quá mạnh, vì bạn mang máy đến lớp và thư viện hằng ngày."
+      },
+      {
+        "questionEn": "How often do people replace their electronic devices in your country?",
+        "questionVi": "Mọi người ở nước bạn thường thay thiết bị điện tử bao lâu một lần?",
+        "sampleAnswerEn": "Phones are often upgraded every two or three years, whereas laptops tend to be kept for four or five years as long as they still run smoothly.",
+        "sampleAnswerVi": "Điện thoại thường được nâng cấp mỗi hai đến ba năm, trong khi laptop thường được giữ dùng bốn đến năm năm miễn là máy vẫn chạy ổn định."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu {laptop_desc}, thời điểm có máy ({acquisition_time}) và thời gian gắn bó ({usage_duration}).",
+      "Mô tả vẻ ngoài thực dụng (không đèn màu, vừa ba lô).",
+      "Nêu việc dùng buổi sáng (IELTS, lớp online) và buổi chiều ({main_coding_use}).",
+      "Nhấn mạnh độ bền bản lề, bàn phím êm và thời lượng pin.",
+      "Kể cách bạn bảo quản máy cẩn thận."
+    ]
+  },
+  {
+    "id": "ps-14",
+    "group": "objects",
+    "groupLabelVi": "Đồ vật",
+    "titleVi": "Ứng dụng học tập và ghi chú giúp quản lý thời gian",
+    "titleEn": "A practical mobile or web app for organizing study",
+    "isNarrativeChronological": false,
+    "summaryVi": "Một ứng dụng gọn nhẹ dùng hằng ngày để ghi chú nhanh, lên lịch ôn từ vựng và theo dõi hạn nộp bài tập giúp giảm cảm giác rối rắm.",
+    "memoryKeywords": [
+      { "en": "lightweight study tool", "vi": "công cụ học tập gọn nhẹ" },
+      { "en": "spaced repetition", "vi": "lặp lại ngắt quãng" },
+      { "en": "clutter-free interface", "vi": "giao diện thoáng gọn không rối mắt" },
+      { "en": "track upcoming deadlines", "vi": "theo dõi hạn nộp sắp tới" },
+      { "en": "sync across devices", "vi": "đồng bộ giữa các thiết bị" },
+      { "en": "consistent daily habit", "vi": "thói quen đều đặn hằng ngày" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Tên & loại ứng dụng: {app_name}, dùng được trên {device_setup}.",
+      "Biết đến khi nào: {discovery_time}, khi lịch học và tự học bắt đầu chồng chéo.",
+      "Tính năng dùng nhiều nhất: {core_feature} và danh sách việc cần làm theo ngày.",
+      "Điểm thích nhất: mở nhanh, không quảng cáo rối mắt, đồng bộ giữa điện thoại và laptop.",
+      "Thay đổi tạo ra: ít quên hạn nộp, ôn từ vựng đều 15 phút mỗi ngày."
+    ],
+    "editableSlots": [
+      {
+        "key": "app_name",
+        "labelVi": "Tên hoặc mô tả ứng dụng học tập",
+        "placeholderVi": "Nhập tên ứng dụng ghi chú, thẻ nhớ hoặc quản lý công việc bạn đang dùng",
+        "illustrativeDefaultEn": "a simple note-taking and flashcard web app",
+        "illustrativeDefaultVi": "một ứng dụng web ghi chú và thẻ từ vựng đơn giản",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "device_setup",
+        "labelVi": "Thiết bị bạn cài đặt và sử dụng",
+        "placeholderVi": "Ví dụ: cả điện thoại lẫn laptop",
+        "illustrativeDefaultEn": "both my phone and my laptop",
+        "illustrativeDefaultVi": "cả điện thoại và laptop của tôi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "discovery_time",
+        "labelVi": "Thời điểm bắt đầu dùng ứng dụng",
+        "placeholderVi": "Ví dụ: khoảng sáu tháng trước hoặc đầu học kỳ",
+        "illustrativeDefaultEn": "about six months ago",
+        "illustrativeDefaultVi": "khoảng sáu tháng trước",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "core_feature",
+        "labelVi": "Tính năng bạn dùng nhiều nhất",
+        "placeholderVi": "Ví dụ: nhắc lịch ôn từ vựng ngắt quãng và bảng đầu việc trong tuần",
+        "illustrativeDefaultEn": "daily vocabulary review reminders and a clean weekly task checklist",
+        "illustrativeDefaultVi": "nhắc lịch ôn từ vựng hằng ngày và danh sách việc theo tuần gọn gàng",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A practical digital tool I use every day is {app_name}, which runs smoothly on {device_setup}. I started using it {discovery_time} when I kept forgetting small assignments and English review sessions. Its most useful part for me is {core_feature}, displayed in a clean layout with no distracting ads. Spending just fifteen minutes each morning checking the app helps me stay organized, finish tasks on time, and feel much less stressed about deadlines.",
+    "accessibleSentences": [
+      {
+        "id": "ps-14-a1",
+        "en": "A practical digital tool I use every day is {app_name}, which runs smoothly on {device_setup}.",
+        "vi": "Một công cụ số thực dụng tôi dùng mỗi ngày là {app_name}, chạy mượt trên {device_setup}."
+      },
+      {
+        "id": "ps-14-a2",
+        "en": "I started using it {discovery_time} when I kept forgetting small assignments and English review sessions.",
+        "vi": "Tôi bắt đầu dùng nó từ {discovery_time} khi tôi cứ hay quên các bài tập nhỏ và buổi ôn tiếng Anh."
+      },
+      {
+        "id": "ps-14-a3",
+        "en": "Its most useful part for me is {core_feature}, displayed in a clean layout with no distracting ads.",
+        "vi": "Phần hữu ích nhất với tôi là {core_feature}, hiển thị trên giao diện gọn gàng không có quảng cáo gây xao nhãng."
+      },
+      {
+        "id": "ps-14-a4",
+        "en": "Spending just fifteen minutes each morning checking the app helps me stay organized, finish tasks on time, and feel much less stressed about deadlines.",
+        "vi": "Chỉ dành mười lăm phút mỗi sáng kiểm tra ứng dụng giúp tôi giữ mọi thứ ngăn nắp, hoàn thành việc đúng hạn và đỡ căng thẳng trước hạn chót."
+      }
+    ],
+    "fullSpeakingVersionEn": "An app I genuinely recommend to other students is {app_name}, which I keep synced across {device_setup}. Before trying it {discovery_time}, I used to scatter my study notes across paper scraps, chat messages, and browser tabs, which meant I constantly forgot what needed reviewing. What drew me to {app_name} was how lightweight and clutter-free it felt compared to complicated productivity software. Instead of forcing you to spend hours setting up fancy templates, it opens straight to {core_feature}. Whenever I learn a useful English phrase while reading, I type it into my phone in ten seconds, and it automatically appears on my laptop when I sit down to write essays later that evening. It also groups upcoming deadlines by priority so I do not waste an entire evening on minor chores while ignoring an urgent project. Because it takes almost zero effort to maintain, {app_name} actually stuck as a daily habit and helped turn disorganized cramming into steady, manageable progress.",
+    "fullSentences": [
+      {
+        "id": "ps-14-f1",
+        "en": "An app I genuinely recommend to other students is {app_name}, which I keep synced across {device_setup}.",
+        "vi": "Một ứng dụng tôi thực sự muốn giới thiệu cho các bạn sinh viên khác là {app_name}, được tôi đồng bộ trên {device_setup}."
+      },
+      {
+        "id": "ps-14-f2",
+        "en": "Before trying it {discovery_time}, I used to scatter my study notes across paper scraps, chat messages, and browser tabs, which meant I constantly forgot what needed reviewing.",
+        "vi": "Trước khi dùng thử nó vào {discovery_time}, tôi thường ghi chép rải rác trên giấy vụn, tin nhắn tự gửi và hàng loạt thẻ trình duyệt, khiến tôi liên tục quên những gì cần ôn."
+      },
+      {
+        "id": "ps-14-f3",
+        "en": "What drew me to {app_name} was how lightweight and clutter-free it felt compared to complicated productivity software.",
+        "vi": "Điều thu hút tôi ở {app_name} là cảm giác gọn nhẹ và thoáng mắt so với các phần mềm quản lý quá phức tạp."
+      },
+      {
+        "id": "ps-14-f4",
+        "en": "Instead of forcing you to spend hours setting up fancy templates, it opens straight to {core_feature}.",
+        "vi": "Thay vì bắt người dùng mất hàng giờ trang trí mẫu bảng cầu kỳ, ứng dụng mở thẳng vào {core_feature}."
+      },
+      {
+        "id": "ps-14-f5",
+        "en": "Whenever I learn a useful English phrase while reading, I type it into my phone in ten seconds, and it automatically appears on my laptop when I sit down to write essays later that evening.",
+        "vi": "Mỗi khi gặp một cụm từ tiếng Anh hay lúc đọc bài, tôi gõ vào điện thoại trong mười giây, và nó tự động hiện trên laptop khi tôi ngồi viết bài luận vào buổi tối."
+      },
+      {
+        "id": "ps-14-f6",
+        "en": "It also groups upcoming deadlines by priority so I do not waste an entire evening on minor chores while ignoring an urgent project.",
+        "vi": "Nó cũng gom các hạn nộp sắp tới theo mức ưu tiên để tôi không phí cả buổi tối cho việc lặt vặt mà bỏ quên dự án gấp."
+      },
+      {
+        "id": "ps-14-f7",
+        "en": "Because it takes almost zero effort to maintain, {app_name} actually stuck as a daily habit and helped turn disorganized cramming into steady, manageable progress.",
+        "vi": "Vì gần như không tốn công duy trì, {app_name} thực sự trở thành thói quen hằng ngày và giúp biến việc học dồn lộn xộn thành tiến độ đều đặn, dễ kiểm soát."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "scatter my notes across different places", "vi": "ghi chú rải rác ở nhiều chỗ khác nhau" },
+      { "en": "lightweight and clutter-free", "vi": "gọn nhẹ và không rối mắt" },
+      { "en": "groups upcoming deadlines by priority", "vi": "gom các hạn nộp sắp tới theo mức ưu tiên" },
+      { "en": "takes almost zero effort to maintain", "vi": "gần như không tốn công duy trì" },
+      { "en": "steady, manageable progress", "vi": "tiến độ đều đặn và dễ kiểm soát" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do people sometimes download productivity apps and stop using them after a week?",
+        "questionVi": "Tại sao mọi người đôi khi tải ứng dụng quản lý công việc rồi bỏ sau một tuần?",
+        "sampleAnswerEn": "Many apps are overloaded with buttons and setup steps, so keeping them updated starts feeling like extra homework rather than help.",
+        "sampleAnswerVi": "Nhiều ứng dụng nhồi quá nhiều nút bấm và bước cài đặt, nên việc cập nhật chúng bắt đầu giống như thêm bài tập về nhà thay vì hỗ trợ."
+      },
+      {
+        "questionEn": "Do mobile apps really improve time management, or does discipline matter more?",
+        "questionVi": "Ứng dụng di động có thực sự cải thiện quản lý thời gian không, hay kỷ luật cá nhân quan trọng hơn?",
+        "sampleAnswerEn": "Discipline is the foundation, because an app cannot force you to start working. Still, a clear reminder list removes guesswork so you waste less time deciding what to do next.",
+        "sampleAnswerVi": "Kỷ luật vẫn là nền tảng, vì ứng dụng không thể ép bạn bắt đầu làm việc. Tuy nhiên, một danh sách nhắc việc rõ ràng giúp giảm sự phân vân để bạn đỡ tốn thời gian chọn việc tiếp theo."
+      },
+      {
+        "questionEn": "What kind of apps do university students use most nowadays?",
+        "questionVi": "Sinh viên đại học ngày nay dùng những loại ứng dụng nào nhiều nhất?",
+        "sampleAnswerEn": "Besides messaging apps for group projects, students rely heavily on note-taking tools, calendar reminders, dictionary apps, and cloud storage.",
+        "sampleAnswerVi": "Ngoài ứng dụng nhắn tin để làm bài nhóm, sinh viên dùng rất nhiều công cụ ghi chú, lịch nhắc hẹn, từ điển và lưu trữ đám mây."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu {app_name}, thiết bị sử dụng ({device_setup}) và thời điểm bắt đầu ({discovery_time}).",
+      "Kể tình trạng lộn xộn trước đây (giấy vụn, tin nhắn, nhiều tab).",
+      "So sánh điểm mạnh: gọn nhẹ, mở thẳng vào {core_feature}.",
+      "Lấy ví dụ đồng bộ cụm từ tiếng Anh từ điện thoại sang laptop và xếp hạng ưu tiên.",
+      "Chốt kết quả: duy trì nhẹ nhàng biến học dồn thành tiến bộ đều."
+    ]
+  },
+  {
+    "id": "ps-15",
+    "group": "objects",
+    "groupLabelVi": "Đồ vật",
+    "titleVi": "Món quà thực dụng và ý nghĩa nhận được từ người thân",
+    "titleEn": "A meaningful practical gift received for a milestone",
+    "isNarrativeChronological": true,
+    "summaryVi": "Nhận được một món đồ dùng hằng ngày rất thiết thực từ người thân vào dịp dấu mốc quan trọng, giúp tiết kiệm công sức và luôn gợi nhớ sự quan tâm của gia đình.",
+    "memoryKeywords": [
+      { "en": "thoughtful practical gift", "vi": "món quà thực tế đầy chu đáo" },
+      { "en": "milestone occasion", "vi": "dịp đánh dấu cột mốc" },
+      { "en": "noticed what I needed", "vi": "để ý đúng thứ mình cần" },
+      { "en": "saved everyday effort", "vi": "tiết kiệm công sức hằng ngày" },
+      { "en": "built to last", "vi": "được làm chắc chắn bền lâu" },
+      { "en": "family support", "vi": "sự ủng hộ từ gia đình" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Món quà & người tặng: {gift_item}, do {gift_giver} tặng vào dịp {gift_occasion}.",
+      "Bối cảnh trước đó: đồ cũ đã hỏng hoặc bạn hay than phiền bất tiện lúc học/đi lại.",
+      "Khoảnh khắc nhận quà: bất ngờ vì người thân âm thầm để ý nhu cầu thực tế.",
+      "Lợi ích hằng ngày: dùng suốt {gift_usage_context} rất bền và tiện.",
+      "Ý nghĩa tinh thần: mỗi lần dùng đều thấy được tiếp thêm động lực từ gia đình."
+    ],
+    "editableSlots": [
+      {
+        "key": "gift_item",
+        "labelVi": "Món quà thực dụng bạn nhận được",
+        "placeholderVi": "Ví dụ: một chiếc ba lô chống nước, đèn bàn chống cận hoặc tai nghe học tập",
+        "illustrativeDefaultEn": "a sturdy water-resistant backpack with a padded laptop sleeve",
+        "illustrativeDefaultVi": "một chiếc ba lô chống nước chắc chắn có ngăn chống sốc cho laptop",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "gift_giver",
+        "labelVi": "Người thân đã tặng quà",
+        "placeholderVi": "Ví dụ: bố mẹ, chị gái hoặc anh trai",
+        "illustrativeDefaultEn": "my parents",
+        "illustrativeDefaultVi": "bố mẹ tôi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "gift_occasion",
+        "labelVi": "Dịp tặng quà",
+        "placeholderVi": "Ví dụ: ngày đỗ đại học, sinh nhật hoặc dịp chuẩn bị thi cử",
+        "illustrativeDefaultEn": "right before my first semester away from home",
+        "illustrativeDefaultVi": "ngay trước học kỳ đầu tiên tôi đi học xa nhà",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "gift_usage_context",
+        "labelVi": "Cách bạn sử dụng món quà hằng ngày",
+        "placeholderVi": "Ví dụ: mang laptop và sách vở đi học mỗi ngày kể cả trời mưa",
+        "illustrativeDefaultEn": "carrying my laptop, charger, and notebooks to class every day even in sudden rain",
+        "illustrativeDefaultVi": "mang laptop, sạc và vở ghi đi học mỗi ngày kể cả khi gặp mưa bất chợt",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A meaningful gift I received from family is {gift_item}, which {gift_giver} gave me {gift_occasion}. Before that, I had been using an old worn-out item that made daily studying uncomfortable. Receiving {gift_item} surprised me because {gift_giver} quietly noticed what I genuinely needed instead of buying something decorative. I still use it for {gift_usage_context}, and every time I reach for it, it reminds me of my family's steady support.",
+    "accessibleSentences": [
+      {
+        "id": "ps-15-a1",
+        "en": "A meaningful gift I received from family is {gift_item}, which {gift_giver} gave me {gift_occasion}.",
+        "vi": "Một món quà ý nghĩa tôi nhận được từ gia đình là {gift_item}, do {gift_giver} tặng tôi {gift_occasion}."
+      },
+      {
+        "id": "ps-15-a2",
+        "en": "Before that, I had been using an old worn-out item that made daily studying uncomfortable.",
+        "vi": "Trước đó, tôi vẫn dùng một món đồ cũ sờn khiến việc học và đi lại hằng ngày khá bất tiện."
+      },
+      {
+        "id": "ps-15-a3",
+        "en": "Receiving {gift_item} surprised me because {gift_giver} quietly noticed what I genuinely needed instead of buying something decorative.",
+        "vi": "Nhận được {gift_item} khiến tôi rất bất ngờ vì {gift_giver} đã âm thầm để ý đúng thứ tôi thực sự cần thay vì mua đồ chỉ để trang trí."
+      },
+      {
+        "id": "ps-15-a4",
+        "en": "I still use it for {gift_usage_context}, and every time I reach for it, it reminds me of my family's steady support.",
+        "vi": "Tôi vẫn dùng nó cho việc {gift_usage_context}, và mỗi lần cầm đến đều nhớ tới sự quan tâm bền bỉ của gia đình."
+      }
+    ],
+    "fullSpeakingVersionEn": "One gift that means a great deal to me is {gift_item}, which {gift_giver} surprised me with {gift_occasion}. Unlike expensive gifts that end up sitting untouched on a shelf, this was something deeply practical. At that point, I had never asked for a replacement, even though my old gear was already falling apart and causing minor headaches every week. Still, {gift_giver} paid attention to my daily routine and picked out something well-built that solved the problem right away. When I unwrapped it, I immediately noticed the thoughtful details and sturdy quality. Since then, I have relied on it almost every single day for {gift_usage_context}. It has saved me a lot of small frustrations and held up remarkably well over time without showing signs of damage. More importantly, whenever I have a stressful week of deadlines or exam prep, using {gift_item} quietly reminds me that my family notices my effort and wants to make my path a little easier.",
+    "fullSentences": [
+      {
+        "id": "ps-15-f1",
+        "en": "One gift that means a great deal to me is {gift_item}, which {gift_giver} surprised me with {gift_occasion}.",
+        "vi": "Một món quà có ý nghĩa rất lớn với tôi là {gift_item}, món quà mà {gift_giver} đã tạo bất ngờ cho tôi {gift_occasion}."
+      },
+      {
+        "id": "ps-15-f2",
+        "en": "Unlike expensive gifts that end up sitting untouched on a shelf, this was something deeply practical.",
+        "vi": "Khác với những món quà đắt tiền cuối cùng chỉ nằm phủ bụi trên kệ, đây là thứ vô cùng thực tế."
+      },
+      {
+        "id": "ps-15-f3",
+        "en": "At that point, I had never asked for a replacement, even though my old gear was already falling apart and causing minor headaches every week.",
+        "vi": "Lúc đó tôi chưa hề mở lời xin mua mới, dù đồ cũ đã xuống cấp và gây phiền toái nhỏ mỗi tuần."
+      },
+      {
+        "id": "ps-15-f4",
+        "en": "Still, {gift_giver} paid attention to my daily routine and picked out something well-built that solved the problem right away.",
+        "vi": "Vậy mà {gift_giver} đã để ý sinh hoạt hằng ngày của tôi và chọn một món đồ chắc chắn giải quyết đúng vấn đề ngay lập tức."
+      },
+      {
+        "id": "ps-15-f5",
+        "en": "When I unwrapped it, I immediately noticed the thoughtful details and sturdy quality.",
+        "vi": "Khi mở quà, tôi nhận ra ngay những chi tiết chu đáo và chất lượng bền chắc của nó."
+      },
+      {
+        "id": "ps-15-f6",
+        "en": "Since then, I have relied on it almost every single day for {gift_usage_context}.",
+        "vi": "Từ đó đến nay, tôi sử dụng nó gần như mỗi ngày để {gift_usage_context}."
+      },
+      {
+        "id": "ps-15-f7",
+        "en": "It has saved me a lot of small frustrations and held up remarkably well over time without showing signs of damage.",
+        "vi": "Nó giúp tôi tránh được rất nhiều phiền phức nhỏ và giữ độ bền đáng nể theo thời gian mà chưa hề hư hỏng."
+      },
+      {
+        "id": "ps-15-f8",
+        "en": "More importantly, whenever I have a stressful week of deadlines or exam prep, using {gift_item} quietly reminds me that my family notices my effort and wants to make my path a little easier.",
+        "vi": "Quan trọng hơn, mỗi khi trải qua một tuần áp lực vì hạn nộp bài hoặc ôn thi, việc dùng {gift_item} nhẹ nhàng nhắc tôi rằng gia đình luôn thấy nỗ lực của mình và muốn chặng đường của tôi bớt vất vả hơn."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "end up sitting untouched on a shelf", "vi": "cuối cùng chỉ nằm yên trên kệ không dùng tới" },
+      { "en": "paid attention to my daily routine", "vi": "để ý tới thói quen sinh hoạt hằng ngày của tôi" },
+      { "en": "saved me a lot of small frustrations", "vi": "giúp tôi tránh được nhiều phiền toái nhỏ" },
+      { "en": "held up remarkably well over time", "vi": "giữ được độ bền đáng nể theo thời gian" },
+      { "en": "wants to make my path a little easier", "vi": "muốn chặng đường của tôi bớt vất vả hơn" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Do you prefer giving practical gifts or sentimental keepsakes?",
+        "questionVi": "Bạn thích tặng những món quà thực dụng hay đồ lưu niệm mang tính kỷ niệm hơn?",
+        "sampleAnswerEn": "I usually lean toward practical gifts that match the receiver's hobbies or daily routine, because seeing someone actually use your gift feels more meaningful than giving something decorative.",
+        "sampleAnswerVi": "Tôi thường nghiêng về quà thực dụng gắn với sở thích hoặc sinh hoạt hằng ngày của người nhận, vì thấy họ thực sự dùng món quà mình tặng ý nghĩa hơn đồ trang trí."
+      },
+      {
+        "questionEn": "Why is choosing the right gift for someone sometimes difficult?",
+        "questionVi": "Tại sao việc chọn đúng món quà cho ai đó đôi khi lại khó?",
+        "sampleAnswerEn": "People often guess based on what they personally like instead of observing what the other person uses or struggles with every day.",
+        "sampleAnswerVi": "Mọi người thường đoán theo sở thích của bản thân thay vì quan sát xem người kia hằng ngày hay dùng gì hoặc đang gặp bất tiện ở đâu."
+      },
+      {
+        "questionEn": "Are expensive gifts always appreciated more than inexpensive ones?",
+        "questionVi": "Quà đắt tiền có phải lúc nào cũng được trân trọng hơn quà ít tiền không?",
+        "sampleAnswerEn": "Not at all. An affordable gift that shows genuine thought, such as a book on a topic someone mentioned months ago, often leaves a much warmer impression.",
+        "sampleAnswerVi": "Không hẳn. Một món quà vừa túi tiền nhưng thể hiện sự quan tâm thật lòng, như cuốn sách đúng chủ đề người ta từng nhắc vài tháng trước, thường để lại ấn tượng ấm áp hơn nhiều."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Nêu món quà ({gift_item}), người tặng ({gift_giver}) và dịp nhận ({gift_occasion}).",
+      "Giải thích vì sao món quà thực tế hơn đồ trang trí (đồ cũ đang hỏng).",
+      "Kể cảm nhận lúc mở quà và chi tiết bền chắc.",
+      "Nêu cách sử dụng hằng ngày ({gift_usage_context}).",
+      "Chốt ý nghĩa tinh thần: sự đồng hành thầm lặng của gia đình."
+    ]
+  },
+  {
+    "id": "ps-16",
+    "group": "objects",
+    "groupLabelVi": "Đồ vật",
+    "titleVi": "Cuốn sách hoặc khóa học thay đổi thói quen học tiếng Anh",
+    "titleEn": "A book or structured course that reshaped study habits",
+    "isNarrativeChronological": true,
+    "summaryVi": "Một cuốn sách hoặc chương trình học có hệ thống đã giúp chuyển từ cách học nhồi nhét thụ động sang luyện tập chủ động và rà soát lỗi cẩn thận.",
+    "memoryKeywords": [
+      { "en": "structured practice", "vi": "luyện tập có cấu trúc" },
+      { "en": "passive cramming", "vi": "học nhồi nhét thụ động" },
+      { "en": "error logbook", "vi": "nhật ký rà soát lỗi sai" },
+      { "en": "active recall", "vi": "gợi nhớ chủ động" },
+      { "en": "break the plateau", "vi": "vượt qua giai đoạn chững lại" },
+      { "en": "measurable steady habits", "vi": "thói quen đều đặn đo lường được" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Tài liệu/khóa học: {resource_name}, tiếp cận vào {learning_period}.",
+      "Thói quen cũ trước đó: {old_bad_habit}, học nhiều giờ nhưng nhanh quên và hay lặp lỗi.",
+      "Điểm mới của tài liệu: chia bài ngắn, bắt tự diễn đạt lại và kiểm tra lỗi ngay.",
+      "Sự thay đổi áp dụng: lập sổ ghi lỗi sai và luyện nói viết theo khung rõ ràng.",
+      "Kết quả: học nhẹ đầu hơn, tự tin diễn đạt mạch lạc bằng tiếng Anh."
+    ],
+    "editableSlots": [
+      {
+        "key": "resource_name",
+        "labelVi": "Tên cuốn sách hoặc khóa học bạn theo",
+        "placeholderVi": "Nhập tên cuốn sách hướng dẫn tự học hoặc khóa học cấu trúc bạn từng dùng",
+        "illustrativeDefaultEn": "a structured English self-study workbook",
+        "illustrativeDefaultVi": "một cuốn sách bài tập tự học tiếng Anh theo lộ trình",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "learning_period",
+        "labelVi": "Thời điểm bạn bắt đầu thay đổi cách học",
+        "placeholderVi": "Ví dụ: năm ngoái hoặc vài tháng trước kỳ thi",
+        "illustrativeDefaultEn": "about eight months ago",
+        "illustrativeDefaultVi": "khoảng tám tháng trước",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "old_bad_habit",
+        "labelVi": "Thói quen học cũ chưa hiệu quả",
+        "placeholderVi": "Ví dụ: chép hàng trang từ vựng rời rạc hoặc chỉ đọc đáp án mẫu",
+        "illustrativeDefaultEn": "copying long lists of isolated words and passively reading model answers",
+        "illustrativeDefaultVi": "chép hàng dài từ đơn lẻ và chỉ đọc lướt bài mẫu một cách thụ động",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "new_habit_rule",
+        "labelVi": "Thói quen mới bạn giữ được nhờ tài liệu",
+        "placeholderVi": "Ví dụ: tự viết lại câu bằng ý của mình và kiểm tra sổ lỗi mỗi cuối tuần",
+        "illustrativeDefaultEn": "rewriting key patterns into personal examples and reviewing an error log every weekend",
+        "illustrativeDefaultVi": "viết lại mẫu câu thành ví dụ cá nhân và rà soát sổ lỗi mỗi cuối tuần",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "One resource that genuinely changed how I study English is {resource_name}, which I picked up {learning_period}. Before reading it, I spent a lot of time {old_bad_habit}, yet I still froze whenever I had to speak or write on my own. Instead of promising quick tricks, {resource_name} focused on short active drills and careful error review. Following its routine of {new_habit_rule} helped me stop cramming and express my ideas far more clearly.",
+    "accessibleSentences": [
+      {
+        "id": "ps-16-a1",
+        "en": "One resource that genuinely changed how I study English is {resource_name}, which I picked up {learning_period}.",
+        "vi": "Một tài liệu thực sự làm thay đổi cách tôi học tiếng Anh là {resource_name}, thứ tôi bắt đầu dùng từ {learning_period}."
+      },
+      {
+        "id": "ps-16-a2",
+        "en": "Before reading it, I spent a lot of time {old_bad_habit}, yet I still froze whenever I had to speak or write on my own.",
+        "vi": "Trước khi đọc nó, tôi từng mất rất nhiều thời gian cho việc {old_bad_habit}, vậy mà vẫn khựng lại mỗi khi phải tự nói hoặc tự viết."
+      },
+      {
+        "id": "ps-16-a3",
+        "en": "Instead of promising quick tricks, {resource_name} focused on short active drills and careful error review.",
+        "vi": "Thay vì hứa hẹn mẹo học nhanh, {resource_name} tập trung vào các bài luyện chủ động ngắn và việc rà soát lỗi cẩn thận."
+      },
+      {
+        "id": "ps-16-a4",
+        "en": "Following its routine of {new_habit_rule} helped me stop cramming and express my ideas far more clearly.",
+        "vi": "Theo sát quy trình {new_habit_rule} giúp tôi bỏ kiểu học nhồi nhét và diễn đạt ý tưởng rõ ràng hơn nhiều."
+      }
+    ],
+    "fullSpeakingVersionEn": "A learning resource that completely reshaped my study habits is {resource_name}, which I started following {learning_period}. Up until then, my routine was mostly {old_bad_habit}. Even though I sat at my desk for long hours, my progress felt stuck on a plateau because I was consuming information passively without forcing my brain to recall or produce language. What attracted me to {resource_name} was its honest, down-to-earth tone. Right in the opening pages, it pointed out that reading ten model paragraphs does far less for fluency than writing one paragraph yourself and fixing three real mistakes in it. Each short unit guided me through {new_habit_rule} before moving on to the next topic. At first, slowing down to check my own tense and preposition errors felt frustrating, because I noticed how many slips I made. Within a few weeks, though, those repeated mistakes started disappearing on their own. Looking back, {resource_name} taught me that consistent, structured practice beats last-minute cramming every single time, and I now apply that same habit to learning technical skills as well.",
+    "fullSentences": [
+      {
+        "id": "ps-16-f1",
+        "en": "A learning resource that completely reshaped my study habits is {resource_name}, which I started following {learning_period}.",
+        "vi": "Một tài liệu học tập đã thay đổi hoàn toàn thói quen học của tôi là {resource_name}, thứ tôi bắt đầu theo học từ {learning_period}."
+      },
+      {
+        "id": "ps-16-f2",
+        "en": "Up until then, my routine was mostly {old_bad_habit}.",
+        "vi": "Cho đến trước lúc đó, thói quen của tôi chủ yếu là {old_bad_habit}."
+      },
+      {
+        "id": "ps-16-f3",
+        "en": "Even though I sat at my desk for long hours, my progress felt stuck on a plateau because I was consuming information passively without forcing my brain to recall or produce language.",
+        "vi": "Dù ngồi bàn học rất nhiều giờ, tiến bộ của tôi vẫn bị chững lại vì tôi tiếp nhận thông tin thụ động mà không buộc não phải nhớ lại hay tự tạo câu."
+      },
+      {
+        "id": "ps-16-f4",
+        "en": "What attracted me to {resource_name} was its honest, down-to-earth tone.",
+        "vi": "Điều thu hút tôi ở {resource_name} là giọng văn thẳng thắn, thực tế."
+      },
+      {
+        "id": "ps-16-f5",
+        "en": "Right in the opening pages, it pointed out that reading ten model paragraphs does far less for fluency than writing one paragraph yourself and fixing three real mistakes in it.",
+        "vi": "Ngay ở những trang đầu, tài liệu chỉ rõ rằng đọc mười đoạn mẫu ít giúp ích cho sự trôi chảy hơn nhiều so với việc tự viết một đoạn và sửa ba lỗi thực tế trong đó."
+      },
+      {
+        "id": "ps-16-f6",
+        "en": "Each short unit guided me through {new_habit_rule} before moving on to the next topic.",
+        "vi": "Mỗi bài ngắn hướng dẫn tôi thực hiện {new_habit_rule} trước khi chuyển sang chủ đề tiếp theo."
+      },
+      {
+        "id": "ps-16-f7",
+        "en": "At first, slowing down to check my own tense and preposition errors felt frustrating, because I noticed how many slips I made.",
+        "vi": "Ban đầu, việc chậm lại để tự kiểm tra lỗi thì và giới từ khiến tôi hơi nản, vì nhận ra mình mắc nhiều lỗi nhỏ đến vậy."
+      },
+      {
+        "id": "ps-16-f8",
+        "en": "Within a few weeks, though, those repeated mistakes started disappearing on their own.",
+        "vi": "Thế nhưng chỉ sau vài tuần, những lỗi hay lặp lại đó bắt đầu giảm dần một cách tự nhiên."
+      },
+      {
+        "id": "ps-16-f9",
+        "en": "Looking back, {resource_name} taught me that consistent, structured practice beats last-minute cramming every single time, and I now apply that same habit to learning technical skills as well.",
+        "vi": "Nhìn lại, {resource_name} dạy tôi rằng việc luyện tập đều đặn có cấu trúc luôn vượt trội hơn kiểu học nhồi nhét phút chót, và giờ tôi áp dụng đúng thói quen đó cả khi học kỹ năng kỹ thuật."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "stuck on a plateau", "vi": "bị chững lại ở một mức cố định" },
+      { "en": "consuming information passively", "vi": "tiếp nhận thông tin một cách thụ động" },
+      { "en": "slowing down to check my own errors", "vi": "chậm lại để tự rà soát lỗi của bản thân" },
+      { "en": "started disappearing on their own", "vi": "bắt đầu giảm dần một cách tự nhiên" },
+      { "en": "structured practice beats last-minute cramming", "vi": "luyện tập có cấu trúc hiệu quả hơn học nhồi nhét phút chót" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do many learners prefer passive reading or watching videos over active practice?",
+        "questionVi": "Tại sao nhiều người học thích đọc lướt hoặc xem video thụ động hơn là thực hành chủ động?",
+        "sampleAnswerEn": "Passive reading feels comfortable because it hides your mistakes, whereas speaking or writing forces you to confront gaps in your vocabulary and grammar.",
+        "sampleAnswerVi": "Đọc thụ động tạo cảm giác dễ chịu vì nó che đi lỗi sai, trong khi nói hoặc viết buộc bạn phải đối diện với lỗ hổng từ vựng và ngữ pháp của mình."
+      },
+      {
+        "questionEn": "Do paper workbooks still have value when so many courses are online?",
+        "questionVi": "Sách bài tập giấy còn giá trị không khi có quá nhiều khóa học trực tuyến?",
+        "sampleAnswerEn": "Yes, a well-organized workbook or distraction-free module keeps you focused on one sequence instead of clicking endlessly between dozens of unrelated tips.",
+        "sampleAnswerVi": "Có chứ, một cuốn sách bài tập bố cục rõ ràng hoặc lộ trình ít xao nhãng giúp bạn bám sát một trình tự thay vì bấm nhảy liên tục giữa hàng tá mẹo rời rạc."
+      },
+      {
+        "questionEn": "What is one mistake you often see people make when learning a foreign language?",
+        "questionVi": "Một sai lầm bạn thường thấy mọi người mắc khi học ngoại ngữ là gì?",
+        "sampleAnswerEn": "Many learners memorize rare words out of context instead of mastering how common everyday verbs and connectors work naturally in full sentences.",
+        "sampleAnswerVi": "Nhiều người học thuộc các từ hiếm ngoài ngữ cảnh thay vì nắm vững cách những động từ và từ nối thông dụng hoạt động tự nhiên trong câu hoàn chỉnh."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Giới thiệu tài liệu/khóa học ({resource_name}) và thời điểm bắt đầu ({learning_period}).",
+      "Mô tả thói quen cũ ({old_bad_habit}) và cảm giác bị chững lại.",
+      "Nhắc lại thông điệp cốt lõi ở những trang đầu (viết 1 đoạn và tự sửa 3 lỗi).",
+      "Kể quá trình áp dụng ({new_habit_rule}) và cảm giác hơi nản lúc đầu rồi tiến bộ.",
+      "Chốt bài học về luyện tập đều đặn cho cả tiếng Anh và kỹ năng kỹ thuật."
+    ]
+  }
+]

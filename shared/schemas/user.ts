@@ -199,6 +199,16 @@ export const BackupBundleSchema = z.object({
     smart_review_items: z.array(z.record(z.unknown())).optional().default([]),
     sentence_lab_attempts: z.array(z.record(z.unknown())).optional().default([]),
     vocab_memory_dimensions: z.array(z.record(z.unknown())).optional().default([]),
+    playbook_user_templates: z.array(z.record(z.unknown())).optional().default([]),
+    playbook_template_versions: z.array(z.record(z.unknown())).optional().default([]),
+    playbook_item_states: z.array(z.record(z.unknown())).optional().default([]),
+    playbook_personal_stories: z.array(z.record(z.unknown())).optional().default([]),
+    playbook_practice_attempts: z.array(z.record(z.unknown())).optional().default([]),
+    discovery_item_states: z.array(z.record(z.unknown())).optional().default([]),
+    discovery_highlights_notes: z.array(z.record(z.unknown())).optional().default([]),
+    discovery_collections: z.array(z.record(z.unknown())).optional().default([]),
+    discovery_profile: z.array(z.record(z.unknown())).optional().default([]),
+    discovery_context_cards: z.array(z.record(z.unknown())).optional().default([]),
   }),
 });
 export type BackupBundle = z.infer<typeof BackupBundleSchema>;

@@ -1,0 +1,529 @@
+{
+  "introductionBank": [
+    {
+      "id": "wt1-intro-01",
+      "groupKeys": ["line_graph", "dynamic_charts"],
+      "patternEn": "The line graph illustrates changes in [subject] in [place] over a [number]-year period from [start_year] to [end_year].",
+      "translationVi": "Biểu đồ đường minh họa những thay đổi về [đối tượng] tại [địa điểm] trong giai đoạn [số] năm từ [năm đầu] đến [năm cuối].",
+      "completeExampleEn": "The line graph illustrates changes in the proportion of households with home internet access in four countries from 2005 to 2020.",
+      "completeExampleVi": "Biểu đồ đường minh họa những thay đổi về tỷ lệ hộ gia đình có internet tại nhà ở bốn quốc gia từ năm 2005 đến năm 2020.",
+      "ruleNoteVi": "Không cần thay mọi từ trong đề bằng từ đồng nghĩa lạ; giữ nguyên tên quốc gia, đơn vị đo và mốc năm."
+    },
+    {
+      "id": "wt1-intro-02",
+      "groupKeys": ["bar_chart", "dynamic_charts"],
+      "patternEn": "The bar chart compares [metric] across [categories] between [start_year] and [end_year].",
+      "translationVi": "Biểu đồ cột so sánh [chỉ số] giữa [các nhóm] từ [năm đầu] đến [năm cuối].",
+      "completeExampleEn": "The bar chart compares annual public spending on rail and road infrastructure across five European cities between 2010 and 2020.",
+      "completeExampleVi": "Biểu đồ cột so sánh chi tiêu công hằng năm cho hạ tầng đường sắt và đường bộ tại năm thành phố châu Âu giữa năm 2010 và năm 2020.",
+      "ruleNoteVi": "Dùng 'compares' khi biểu đồ có nhiều nhóm hoặc nhiều quốc gia song song."
+    },
+    {
+      "id": "wt1-intro-03",
+      "groupKeys": ["bar_chart", "static_charts"],
+      "patternEn": "The chart provides information on how [groups] differed in terms of [metric] in [single_year].",
+      "translationVi": "Biểu đồ cung cấp thông tin về sự khác biệt giữa [các nhóm] xét theo [chỉ số] vào năm [một năm].",
+      "completeExampleEn": "The chart provides information on how five age groups differed in terms of weekly leisure reading hours in 2022.",
+      "completeExampleVi": "Biểu đồ cung cấp thông tin về sự khác biệt giữa năm nhóm tuổi xét theo số giờ đọc sách giải trí mỗi tuần trong năm 2022.",
+      "ruleNoteVi": "Với biểu đồ tĩnh chỉ có một năm, tránh dùng 'changes over time' hay 'trends'."
+    },
+    {
+      "id": "wt1-intro-04",
+      "groupKeys": ["pie_chart", "static_charts"],
+      "patternEn": "The pie charts break down the proportion of [whole_topic] by [category_type] in [place_and_year].",
+      "translationVi": "Các biểu đồ tròn phân tách tỷ trọng của [tổng thể] theo [loại hạng mục] tại [địa điểm và năm].",
+      "completeExampleEn": "The pie charts break down the proportion of household water consumption by daily activity in two Australian towns in 2019.",
+      "completeExampleVi": "Các biểu đồ tròn phân tách tỷ trọng tiêu thụ nước hộ gia đình theo hoạt động hằng ngày tại hai thị trấn ở Úc vào năm 2019.",
+      "ruleNoteVi": "Đảm bảo giữ đúng đối tượng tổng 100% (household water consumption, không rút gọn sai thành water)."
+    },
+    {
+      "id": "wt1-intro-05",
+      "groupKeys": ["table", "static_charts", "dynamic_charts"],
+      "patternEn": "The table compares figures for [subject] across [rows_count] [row_type] in [time_scope].",
+      "translationVi": "Bảng số liệu so sánh các con số về [đối tượng] giữa [số hàng] [loại đối tượng] trong [phạm vi thời gian].",
+      "completeExampleEn": "The table compares figures for average monthly rent, commute time, and green space across six metropolitan areas in 2021.",
+      "completeExampleVi": "Bảng số liệu so sánh các con số về tiền thuê nhà trung bình hằng tháng, thời gian đi làm và không gian xanh tại sáu khu đô thị trong năm 2021.",
+      "ruleNoteVi": "Bảng nhiều chỉ số khác đơn vị nên nêu tóm tắt các nhóm chỉ số trong Introduction thay vì chép dài."
+    },
+    {
+      "id": "wt1-intro-06",
+      "groupKeys": ["mixed_charts"],
+      "patternEn": "The [chart_a] illustrates [topic_a], while the [chart_b] shows [topic_b] over the same period.",
+      "translationVi": "[Biểu đồ A] minh họa [nội dung A], trong khi [biểu đồ B] cho thấy [nội dung B] trong cùng giai đoạn.",
+      "completeExampleEn": "The line graph illustrates total passenger journeys by rail, while the table shows ticket prices and punctuality rates from 2012 to 2022.",
+      "completeExampleVi": "Biểu đồ đường minh họa tổng số lượt đi tàu, trong khi bảng số liệu cho thấy giá vé và tỷ lệ đúng giờ từ năm 2012 đến năm 2022.",
+      "ruleNoteVi": "Biểu đồ kết hợp bắt buộc phải nhắc cả hai loại hình và đối tượng đo của từng hình."
+    },
+    {
+      "id": "wt1-intro-07",
+      "groupKeys": ["process_diagram", "natural_process", "manufacturing_process"],
+      "patternEn": "The diagram shows how [subject] is [produced_or_recycled_or_develops] through a series of [number] main stages.",
+      "translationVi": "Sơ đồ cho thấy cách [đối tượng] được [sản xuất hoặc tái chế hoặc phát triển] qua một chuỗi gồm [số] bước chính.",
+      "completeExampleEn": "The diagram shows how waste glass bottles are collected, cleaned, melted, and reshaped into new containers.",
+      "completeExampleVi": "Sơ đồ cho thấy cách chai thủy tinh đã qua sử dụng được thu gom, làm sạch, nung chảy và tạo hình thành vật chứa mới.",
+      "ruleNoteVi": "Quy trình tự nhiên dùng động từ chủ động (develops, grows); quy trình sản xuất dùng bị động (is produced, are sorted)."
+    },
+    {
+      "id": "wt1-intro-08",
+      "groupKeys": ["map_layout", "multiple_maps"],
+      "patternEn": "The maps illustrate the changes that took place in [area_name] between [year_before] and [year_after].",
+      "translationVi": "Các bản đồ minh họa những thay đổi đã diễn ra tại [tên khu vực] giữa năm [trước] và năm [sau].",
+      "completeExampleEn": "The maps illustrate the redevelopment that took place in the Riverside library district between 1995 and 2020.",
+      "completeExampleVi": "Các bản đồ minh họa sự tái quy hoạch đã diễn ra tại khu thư viện Riverside giữa năm 1995 và năm 2020.",
+      "ruleNoteVi": "Nếu bản đồ có phần dự kiến trong tương lai (planned / proposed), không viết hoàn toàn bằng thì quá khứ."
+    }
+  ],
+  "overviewBank": [
+    {
+      "id": "wt1-ov-01",
+      "chartCategory": "dynamic",
+      "titleVi": "Biểu đồ động: hai nhóm tăng và giảm đối lập",
+      "patternEn": "Overall, [group_a] increased considerably over the period, while [group_b] showed a downward trend.",
+      "translationVi": "Nhìn chung, [nhóm A] tăng đáng kể trong suốt giai đoạn, trong khi [nhóm B] cho thấy xu hướng đi xuống.",
+      "whenToUseVi": "Dùng khi có ít nhất một đối tượng tăng rõ và một đối tượng giảm rõ qua nhiều mốc thời gian.",
+      "whenNotToUseVi": "Không dùng cho biểu đồ tĩnh chỉ có 1 năm hoặc khi tất cả các đường cùng tăng.",
+      "exampleEn": "Overall, renewable electricity generation increased considerably from 2000 to 2020, while coal and nuclear shares showed a clear downward trend.",
+      "exampleVi": "Nhìn chung, sản lượng điện tái tạo tăng đáng kể từ năm 2000 đến năm 2020, trong khi tỷ trọng than đá và hạt nhân giảm rõ rệt."
+    },
+    {
+      "id": "wt1-ov-02",
+      "chartCategory": "dynamic",
+      "titleVi": "Biểu đồ động: cùng xu hướng nhưng thu hẹp hoặc giãn khoảng cách",
+      "patternEn": "Overall, all [categories] experienced upward growth, with [leader] remaining highest and [challenger] narrowing the gap.",
+      "translationVi": "Nhìn chung, tất cả [các nhóm] đều tăng trưởng đi lên, trong đó [nhóm dẫn đầu] giữ mức cao nhất và [nhóm theo sau] thu hẹp khoảng cách.",
+      "whenToUseVi": "Dùng khi mọi đường đều tăng nhưng khác tốc độ (hội tụ hoặc phân kỳ).",
+      "whenNotToUseVi": "Không dùng nếu có đối tượng giảm mạnh ngược chiều.",
+      "exampleEn": "Overall, household internet access expanded across all four countries, with South Korea remaining highest and Vietnam substantially narrowing the initial gap.",
+      "exampleVi": "Nhìn chung, tỷ lệ hộ gia đình có internet mở rộng ở cả bốn nước, với Hàn Quốc giữ mức cao nhất và Việt Nam thu hẹp đáng kể khoảng cách ban đầu."
+    },
+    {
+      "id": "wt1-ov-03",
+      "chartCategory": "static",
+      "titleVi": "Biểu đồ tĩnh: hạng mục lớn nhất và nhỏ nhất",
+      "patternEn": "Overall, [largest_item] accounted for the largest proportion, whereas [smallest_item] represented the smallest share.",
+      "translationVi": "Nhìn chung, [hạng mục lớn nhất] chiếm tỷ trọng lớn nhất, trong khi [hạng mục nhỏ nhất] đại diện cho phần nhỏ nhất.",
+      "whenToUseVi": "Dùng cho pie chart, bar chart hoặc table không có yếu tố thời gian.",
+      "whenNotToUseVi": "Không dùng từ ngữ tăng/giảm (rose, fell) vì biểu đồ tĩnh chỉ có một thời điểm.",
+      "exampleEn": "Overall, housing accounted for the largest share of monthly household expenditure in both cities, whereas cultural activities represented the smallest proportion.",
+      "exampleVi": "Nhìn chung, nhà ở chiếm tỷ trọng lớn nhất trong chi tiêu hộ gia đình hằng tháng ở cả hai thành phố, trong khi hoạt động văn hóa chiếm phần nhỏ nhất."
+    },
+    {
+      "id": "wt1-ov-04",
+      "chartCategory": "static",
+      "titleVi": "Biểu đồ tĩnh: chênh lệch giữa hai nhóm so sánh",
+      "patternEn": "Overall, [group_a] consistently recorded higher figures than [group_b] across nearly all categories, with the widest gap seen in [category].",
+      "translationVi": "Nhìn chung, [nhóm A] ghi nhận mức cao hơn [nhóm B] ở hầu hết các hạng mục, với khoảng cách lớn nhất nằm ở [hạng mục].",
+      "whenToUseVi": "Phù hợp cho bảng hoặc biểu đồ cột so sánh hai quốc gia hoặc hai nhóm tuổi ở một năm.",
+      "whenNotToUseVi": "Không dùng nếu thứ hạng đảo chiều liên tục giữa hai nhóm.",
+      "exampleEn": "Overall, full-time employees reported higher weekly work hours than part-time staff in every sector, with the widest gap seen in logistics.",
+      "exampleVi": "Nhìn chung, nhân viên toàn thời gian ghi nhận số giờ làm mỗi tuần cao hơn nhân viên bán thời gian ở mọi lĩnh vực, với khoảng cách lớn nhất ở ngành hậu cần."
+    },
+    {
+      "id": "wt1-ov-05",
+      "chartCategory": "mixed",
+      "titleVi": "Biểu đồ kết hợp: liên kết điểm chính của hai hình",
+      "patternEn": "Overall, while [chart_1_trend], the [chart_2_subject] reveals that [key_contrast].",
+      "translationVi": "Nhìn chung, trong khi [xu hướng hình 1], [biểu đồ 2] cho thấy [sự tương phản chính].",
+      "whenToUseVi": "Bắt buộc bao quát được cả hai biểu đồ trong cùng một đoạn Overview.",
+      "whenNotToUseVi": "Không bỏ sót biểu đồ thứ hai trong Overview.",
+      "exampleEn": "Overall, while total rail trips climbed steadily over the decade, the table shows that commuter satisfaction fell as peak-hour fares rose.",
+      "exampleVi": "Nhìn chung, trong khi tổng số chuyến tàu tăng đều qua thập kỷ, bảng số liệu cho thấy mức hài lòng của hành khách giảm khi giá vé giờ cao điểm tăng."
+    },
+    {
+      "id": "wt1-ov-06",
+      "chartCategory": "process",
+      "titleVi": "Quy trình sản xuất tuyến tính (Linear Manufacturing)",
+      "patternEn": "Overall, the process consists of [count] main stages, beginning with [start_stage] and ending with [end_stage].",
+      "translationVi": "Nhìn chung, quy trình gồm [số] giai đoạn chính, bắt đầu từ [bước đầu] và kết thúc ở [bước cuối].",
+      "whenToUseVi": "Dùng cho sơ đồ sản xuất đi từ nguyên liệu thô tới thành phẩm.",
+      "whenNotToUseVi": "Không dùng cho chu trình tuần hoàn khép kín nếu cuối quy trình quay lại bước đầu.",
+      "exampleEn": "Overall, the coffee production process consists of eight main stages, beginning with harvesting ripe cherries and ending with packaging roasted beans for retail.",
+      "exampleVi": "Nhìn chung, quy trình sản xuất cà phê gồm tám giai đoạn chính, bắt đầu từ thu hoạch quả chín và kết thúc bằng đóng gói hạt rang để bán lẻ."
+    },
+    {
+      "id": "wt1-ov-07",
+      "chartCategory": "process",
+      "titleVi": "Chu trình tự nhiên hoặc tái chế tuần hoàn (Cyclic)",
+      "patternEn": "Overall, the cycle operates continuously across [count] stages, transforming [input] into [output] before returning to [start_state].",
+      "translationVi": "Nhìn chung, chu trình vận hành liên tục qua [số] giai đoạn, chuyển hóa [đầu vào] thành [đầu ra] trước khi quay lại [trạng thái đầu].",
+      "whenToUseVi": "Dùng cho vòng đời sinh vật, chu trình nước, hoặc sơ đồ tái chế khép kín.",
+      "whenNotToUseVi": "Không viết 'it ends permanently' đối với chu trình lặp lại.",
+      "exampleEn": "Overall, the salmon life cycle spans four continuous stages, moving from freshwater eggs to open-ocean adulthood before returning upstream to spawn.",
+      "exampleVi": "Nhìn chung, vòng đời cá hồi trải qua bốn giai đoạn liên tục, di chuyển từ trứng ở nước ngọt tới cá trưởng thành ngoài đại dương trước khi quay về thượng nguồn sinh sản."
+    },
+    {
+      "id": "wt1-ov-08",
+      "chartCategory": "map",
+      "titleVi": "Bản đồ thay đổi qua hai mốc thời gian",
+      "patternEn": "Overall, the area underwent substantial modernization, shifting from [old_character] to [new_character] with new [key_additions].",
+      "translationVi": "Nhìn chung, khu vực đã trải qua quá trình hiện đại hóa đáng kể, chuyển từ [đặc trưng cũ] sang [đặc trưng mới] với các [hạng mục mới].",
+      "whenToUseVi": "Dùng khi so sánh bản đồ trước và sau khi quy hoạch.",
+      "whenNotToUseVi": "Không liệt kê từng tòa nhà nhỏ trong Overview; chỉ nêu bức tranh chuyển đổi chức năng.",
+      "exampleEn": "Overall, the coastal village underwent substantial commercialization between 1990 and 2020, shifting from farmland and fishing docks to tourist hotels and a wider coastal road.",
+      "exampleVi": "Nhìn chung, ngôi làng ven biển đã thương mại hóa mạnh mẽ giữa năm 1990 và năm 2020, chuyển từ đất nông nghiệp và bến cá sang khách sạn du lịch và đường ven biển rộng hơn."
+    },
+    {
+      "id": "wt1-ov-09",
+      "chartCategory": "map",
+      "titleVi": "Bản đồ đơn hoặc so sánh hai phương án vị trí",
+      "patternEn": "Overall, the layout organizes [zone_a] around [landmark] while separating [zone_b] to improve access.",
+      "translationVi": "Nhìn chung, bố cục sắp xếp [khu A] quanh [mốc chính] trong khi tách [khu B] để thuận tiện tiếp cận.",
+      "whenToUseVi": "Dùng cho bản đồ hiện tại đơn lẻ hoặc so sánh hai địa điểm đề xuất S1 và S2.",
+      "whenNotToUseVi": "Không dùng từ 'modernized' nếu bản đồ không có yếu tố thời gian trước sau.",
+      "exampleEn": "Overall, Site A offers direct access to residential neighborhoods and rail transport, whereas Site B sits closer to the highway on the outskirts.",
+      "exampleVi": "Nhìn chung, Vị trí A thuận tiện tiếp cận khu dân cư và đường sắt, trong khi Vị trí B nằm gần đường cao tốc ở vùng ngoại ô."
+    }
+  ],
+  "bodyBank": [
+    {
+      "id": "wt1-body-01",
+      "category": "increase",
+      "titleVi": "Mô tả tăng",
+      "patterns": [
+        {
+          "en": "[Subject] rose steadily from [start] in [year1] to [end] in [year2].",
+          "vi": "[Đối tượng] tăng đều từ [mức đầu] năm [1] lên [mức cuối] năm [2].",
+          "exampleEn": "Online book sales rose steadily from 12% in 2010 to 38% in 2020.",
+          "exampleVi": "Doanh số sách trực tuyến tăng đều từ 12% năm 2010 lên 38% năm 2020.",
+          "noteVi": "Không dùng thể bị động cho rise/increase khi mô tả số liệu tự thay đổi."
+        },
+        {
+          "en": "There was a sharp increase of [diff] in [subject], reaching [end] by [year2].",
+          "vi": "Có một mức tăng mạnh thêm [chênh lệch] ở [đối tượng], đạt [mức cuối] vào năm [2].",
+          "exampleEn": "There was a sharp increase of 20 percentage points in solar output, reaching 35% by 2020.",
+          "exampleVi": "Có một mức tăng mạnh 20 điểm phần trăm ở sản lượng điện mặt trời, đạt 35% vào năm 2020.",
+          "noteVi": "Khi nói hiệu số giữa hai phần trăm, luôn dùng percentage points."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-02",
+      "category": "decrease",
+      "titleVi": "Mô tả giảm",
+      "patterns": [
+        {
+          "en": "[Subject] declined gradually from [start] to [end] over the decade.",
+          "vi": "[Đối tượng] giảm dần từ [mức đầu] xuống [mức cuối] trong thập kỷ.",
+          "exampleEn": "Newspaper readership declined gradually from 44% to 19% over the decade.",
+          "exampleVi": "Tỷ lệ đọc báo giấy giảm dần từ 44% xuống 19% trong thập kỷ.",
+          "noteVi": "Chọn trạng từ đúng mức độ: slightly (nhẹ), gradually (dần), sharply (mạnh)."
+        },
+        {
+          "en": "[Subject] experienced a noticeable drop, falling to [end] in [year2].",
+          "vi": "[Đối tượng] trải qua một cú giảm đáng chú ý, xuống còn [mức cuối] vào năm [2].",
+          "exampleEn": "Coal consumption experienced a noticeable drop, falling to 24% in 2020.",
+          "exampleVi": "Mức tiêu thụ than trải qua một đợt giảm đáng chú ý, xuống còn 24% vào năm 2020.",
+          "noteVi": "Mệnh đề phân từ 'falling to...' giúp nối dữ liệu gọn trong một câu."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-03",
+      "category": "fluctuation",
+      "titleVi": "Mô tả dao động",
+      "patterns": [
+        {
+          "en": "[Subject] fluctuated between [low] and [high] during the [start]-[end] period.",
+          "vi": "[Đối tượng] dao động trong khoảng [thấp] đến [cao] trong giai đoạn [đầu]-[cuối].",
+          "exampleEn": "Monthly rainfall fluctuated between 45 mm and 110 mm during the 2015-2020 period.",
+          "exampleVi": "Lượng mưa hằng tháng dao động trong khoảng 45 mm đến 110 mm trong giai đoạn 2015-2020.",
+          "noteVi": "Chỉ dùng fluctuate khi số liệu thực sự lên xuống nhiều lần, không dùng khi chỉ tăng rồi giảm một lần."
+        },
+        {
+          "en": "Despite minor fluctuations, [subject] ended the period at roughly [end].",
+          "vi": "Dù có những dao động nhỏ, [đối tượng] khép lại giai đoạn ở mức khoảng [cuối].",
+          "exampleEn": "Despite minor fluctuations, bus ridership ended the period at roughly 30 million trips.",
+          "exampleVi": "Dù có những dao động nhỏ, lượt đi xe buýt khép lại giai đoạn ở mức khoảng 30 triệu lượt.",
+          "noteVi": "Giúp tóm gọn đường gấp khúc mà không phải đọc từng điểm nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-04",
+      "category": "stability",
+      "titleVi": "Mô tả giữ ổn định",
+      "patterns": [
+        {
+          "en": "[Subject] remained relatively stable at around [value] throughout the period.",
+          "vi": "[Đối tượng] duy trì tương đối ổn định quanh mức [giá trị] xuyên suốt giai đoạn.",
+          "exampleEn": "Public library visits remained relatively stable at around 18% throughout the period.",
+          "exampleVi": "Tỷ lệ đến thư viện công cộng duy trì tương đối ổn định quanh mức 18% xuyên suốt giai đoạn.",
+          "noteVi": "Tránh viết 'remained unchanged' nếu đường biểu đồ vẫn nhích nhẹ 1 đến 2 đơn vị; dùng 'relatively stable'."
+        },
+        {
+          "en": "[Subject] levelled off at [value] after [year].",
+          "vi": "[Đối tượng] chững lại và đi ngang ở mức [giá trị] sau năm [năm].",
+          "exampleEn": "Car ownership levelled off at 620 vehicles per 1,000 residents after 2015.",
+          "exampleVi": "Tỷ lệ sở hữu ô tô đi ngang ở mức 620 xe trên 1.000 dân sau năm 2015.",
+          "noteVi": "Dùng sau một giai đoạn tăng hoặc giảm trước đó."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-05",
+      "category": "peak",
+      "titleVi": "Mô tả đạt đỉnh",
+      "patterns": [
+        {
+          "en": "[Subject] reached a peak of [peak_val] in [peak_year] before easing to [end_val].",
+          "vi": "[Đối tượng] đạt đỉnh [giá trị đỉnh] vào năm [năm] trước khi dịu xuống còn [giá trị cuối].",
+          "exampleEn": "Tourist arrivals reached a peak of 4.2 million in 2019 before easing to 1.1 million in 2020.",
+          "exampleVi": "Lượng khách du lịch đạt đỉnh 4,2 triệu vào năm 2019 trước khi giảm xuống 1,1 triệu vào năm 2020.",
+          "noteVi": "Giới từ đi với danh từ peak là 'of': reached a peak of..., peaked at..."
+        },
+        {
+          "en": "Output peaked at [peak_val] in [peak_year], the highest figure on the chart.",
+          "vi": "Sản lượng chạm đỉnh tại [giá trị đỉnh] vào năm [năm], mức cao nhất trên biểu đồ.",
+          "exampleEn": "Wind power output peaked at 54 TWh in 2021, the highest figure on the chart.",
+          "exampleVi": "Sản lượng điện gió đạt đỉnh tại 54 TWh vào năm 2021, mức cao nhất trên biểu đồ.",
+          "noteVi": "Động từ peak đi với giới từ 'at'."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-06",
+      "category": "trough",
+      "titleVi": "Mô tả chạm đáy",
+      "patterns": [
+        {
+          "en": "[Subject] fell to a low of [low_val] in [low_year] before recovering slightly.",
+          "vi": "[Đối tượng] rơi xuống mức thấp nhất là [giá trị] vào năm [năm] trước khi hồi phục nhẹ.",
+          "exampleEn": "Retail footfall fell to a low of 28% in 2012 before recovering slightly to 36%.",
+          "exampleVi": "Lượng khách đến cửa hàng rơi xuống mức thấp 28% vào năm 2012 trước khi hồi nhẹ lên 36%.",
+          "noteVi": "Dùng 'fell to a low of' tự nhiên và dễ nhớ hơn từ hiếm 'trough'."
+        },
+        {
+          "en": "[Subject] hit its lowest point of [low_val] in [low_year].",
+          "vi": "[Đối tượng] chạm điểm thấp nhất là [giá trị] vào năm [năm].",
+          "exampleEn": "Steel exports hit their lowest point of 140,000 tonnes in 2009.",
+          "exampleVi": "Xuất khẩu thép chạm mức thấp nhất là 140.000 tấn vào năm 2009.",
+          "noteVi": "Lưu ý chia sở hữu cách đúng số ít/nhiều (its vs their)."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-07",
+      "category": "comparison",
+      "titleVi": "Mô tả so sánh trực tiếp",
+      "patterns": [
+        {
+          "en": "[Group_a] stood at [val_a], whereas [group_b] was considerably lower at [val_b].",
+          "vi": "[Nhóm A] đứng ở mức [A], trong khi [nhóm B] thấp hơn đáng kể ở mức [B].",
+          "exampleEn": "Spending on healthcare stood at 34%, whereas spending on arts was considerably lower at 6%.",
+          "exampleVi": "Chi tiêu cho y tế đứng ở mức 34%, trong khi chi cho nghệ thuật thấp hơn đáng kể ở mức 6%.",
+          "noteVi": "Luôn đối chiếu hai con số cùng loại trong một câu so sánh."
+        },
+        {
+          "en": "[Group_a] spent twice as much on [item] as [group_b] ([val_a] versus [val_b]).",
+          "vi": "[Nhóm A] chi gấp đôi cho [hạng mục] so với [nhóm B] ([A] so với [B]).",
+          "exampleEn": "Town A spent twice as much on transit as Town B (24% versus 12%).",
+          "exampleVi": "Thị trấn A chi gấp đôi cho giao thông so với Thị trấn B (24% so với 12%).",
+          "noteVi": "Chỉ dùng 'twice as much/high as' khi tỷ lệ gần hoặc đúng 2:1."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-08",
+      "category": "difference",
+      "titleVi": "Mô tả chênh lệch (Gap)",
+      "patterns": [
+        {
+          "en": "The gap between [a] and [b] widened from [gap1] in [year1] to [gap2] in [year2].",
+          "vi": "Khoảng cách giữa [A] và [B] nới rộng từ [chênh lệch 1] năm [1] lên [chênh lệch 2] năm [2].",
+          "exampleEn": "The gap between urban and rural internet access widened from 12 percentage points in 2010 to 25 percentage points in 2020.",
+          "exampleVi": "Khoảng cách tiếp cận internet giữa thành thị và nông thôn nới rộng từ 12 điểm phần trăm năm 2010 lên 25 điểm phần trăm năm 2020.",
+          "noteVi": "Kiểm tra phép trừ thật kỹ trước khi viết con số chênh lệch."
+        },
+        {
+          "en": "[Group_a] exceeded [group_b] by [diff] in [year].",
+          "vi": "[Nhóm A] vượt [nhóm B] một khoảng [chênh lệch] vào năm [năm].",
+          "exampleEn": "Rail freight volume exceeded road freight by 18 million tonnes in 2018.",
+          "exampleVi": "Khối lượng vận tải đường sắt vượt đường bộ 18 triệu tấn vào năm 2018.",
+          "noteVi": "Dùng 'exceeded ... by [số chênh lệch]' rất gọn cho bảng số liệu."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-09",
+      "category": "proportion",
+      "titleVi": "Mô tả tỷ lệ và tỷ trọng",
+      "patterns": [
+        {
+          "en": "[Category] accounted for [pct]% of total [noun], followed by [cat2] at [pct2]%.",
+          "vi": "[Hạng mục] chiếm [pct]% tổng [danh từ], theo sau là [hạng mục 2] ở mức [pct2]%.",
+          "exampleEn": "Services accounted for 62% of total employment, followed by manufacturing at 24%.",
+          "exampleVi": "Ngành dịch vụ chiếm 62% tổng việc làm, theo sau là sản xuất ở mức 24%.",
+          "noteVi": "Không viết 'accounted 62%' thiếu giới từ 'for'."
+        },
+        {
+          "en": "Together, [cat1] and [cat2] made up over [fraction] of the total.",
+          "vi": "Gộp lại, [mục 1] và [mục 2] tạo nên hơn [phân số] của tổng số.",
+          "exampleEn": "Together, heating and water cooling made up nearly three-quarters of household energy use.",
+          "exampleVi": "Gộp lại, sưởi ấm và làm mát nước chiếm gần ba phần tư năng lượng hộ gia đình.",
+          "noteVi": "Cộng nhẩm hai phần trăm rồi quy đổi ra phân số ước lượng (half, a third, three-quarters) chỉ khi chính xác."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-10",
+      "category": "approximation",
+      "titleVi": "Mô tả số liệu xấp xỉ",
+      "patterns": [
+        {
+          "en": "Roughly [val] of [group] reported [behavior], just under [round_val].",
+          "vi": "Khoảng [giá trị] [nhóm] báo cáo [hành vi], ngay dưới mốc [số tròn].",
+          "exampleEn": "Roughly 49% of respondents preferred train travel, just under half of the sample.",
+          "exampleVi": "Khoảng 49% người tham gia thích đi tàu, ngay dưới một nửa mẫu khảo sát.",
+          "noteVi": "Dùng 'just under' cho 48-49%, 'just over' cho 51-52%, không dùng sai chiều."
+        },
+        {
+          "en": "The figure stood at approximately [val], slightly more than [benchmark].",
+          "vi": "Con số đứng ở mức xấp xỉ [giá trị], nhỉnh hơn một chút so với [mốc].",
+          "exampleEn": "The figure stood at approximately 26%, slightly more than a quarter.",
+          "exampleVi": "Con số đứng ở mức xấp xỉ 26%, nhỉnh hơn một phần tư một chút.",
+          "noteVi": "Giúp tránh lặp ký hiệu % liên tục trong đoạn văn."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-11",
+      "category": "time_change",
+      "titleVi": "Mô tả thay đổi theo các mốc thời gian",
+      "patterns": [
+        {
+          "en": "Between [y1] and [y2], [subject] grew steadily, after which it [next_action] until [y3].",
+          "vi": "Từ [năm 1] đến [năm 2], [đối tượng] tăng đều, sau đó [diễn biến tiếp] cho đến [năm 3].",
+          "exampleEn": "Between 2000 and 2010, bike commuting grew steadily, after which it accelerated until 2020.",
+          "exampleVi": "Từ năm 2000 đến năm 2010, đi làm bằng xe đạp tăng đều, sau đó tăng tốc cho đến năm 2020.",
+          "noteVi": "Cấu trúc ', after which + clause' giúp nối hai giai đoạn tự nhiên thay vì dùng 'Next, ...'."
+        },
+        {
+          "en": "Over the subsequent five years, [subject] more than doubled to [end_val].",
+          "vi": "Trong năm năm tiếp theo, [đối tượng] tăng hơn gấp đôi lên mức [giá trị cuối].",
+          "exampleEn": "Over the subsequent five years, solar capacity more than doubled from 12 GW to 27 GW.",
+          "exampleVi": "Trong năm năm tiếp theo, công suất điện mặt trời tăng hơn gấp đôi từ 12 GW lên 27 GW.",
+          "noteVi": "Kiểm tra số cuối phải thực sự lớn hơn 2 lần số đầu trước khi dùng 'more than doubled'."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-12",
+      "category": "location_change",
+      "titleVi": "Mô tả thay đổi địa điểm và phương hướng (Maps)",
+      "patterns": [
+        {
+          "en": "In the [compass] of the site, the former [old_feature] was demolished to make way for [new_feature].",
+          "vi": "Ở phía [hướng] của khu vực, [hạng mục cũ] trước đây đã bị phá bỏ để nhường chỗ cho [hạng mục mới].",
+          "exampleEn": "In the north-east of the town, the former warehouse was demolished to make way for a public sports complex.",
+          "exampleVi": "Ở phía đông bắc thị trấn, nhà kho cũ trước đây đã bị phá bỏ để nhường chỗ cho khu liên hợp thể thao công cộng.",
+          "noteVi": "Luôn đối chiếu la bàn (N/S/E/W) trên hình trước khi viết phương hướng."
+        },
+        {
+          "en": "While [unchanged_feature] remained intact, [road_or_facility] was extended toward the [direction].",
+          "vi": "Trong khi [hạng mục giữ nguyên] không đổi, [tuyến đường/tiện ích] đã được mở rộng về phía [hướng].",
+          "exampleEn": "While the central fountain remained intact, the pedestrian path was extended toward the southern gate.",
+          "exampleVi": "Trong khi đài phun nước trung tâm giữ nguyên, lối đi bộ được kéo dài về phía cổng nam.",
+          "noteVi": "Dùng động từ bị động quá khứ (was demolished, was converted into, was relocated) cho bản đồ thay đổi đã hoàn tất."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-13",
+      "category": "process_sequence",
+      "titleVi": "Mô tả trình tự quy trình",
+      "patterns": [
+        {
+          "en": "Once [stage_1] is complete, the [material] is transferred to [location] for [stage_2].",
+          "vi": "Một khi [bước 1] hoàn tất, [nguyên liệu] được chuyển sang [vị trí] để [bước 2].",
+          "exampleEn": "Once sorting is complete, the crushed glass is transferred to a furnace for melting.",
+          "exampleVi": "Khi phân loại hoàn tất, thủy tinh nghiền được chuyển vào lò nung để nấu chảy.",
+          "noteVi": "Dùng 'Once + clause' và 'Following this' thay vì lặp 'Then... Then... Then...'."
+        },
+        {
+          "en": "Before being [past_participle], the [material] undergoes [step_noun].",
+          "vi": "Trước khi được [động từ phân từ], [nguyên liệu] trải qua [bước xử lý].",
+          "exampleEn": "Before being packaged, the dried cocoa beans undergo a brief roasting stage.",
+          "exampleVi": "Trước khi được đóng gói, hạt ca cao khô trải qua một công đoạn rang ngắn.",
+          "noteVi": "Giúp đảo nhịp câu tự nhiên giữa hai bước nối tiếp."
+        }
+      ]
+    },
+    {
+      "id": "wt1-body-14",
+      "category": "passive_voice",
+      "titleVi": "Dùng câu bị động phù hợp trong quy trình và bản đồ",
+      "patterns": [
+        {
+          "en": "Raw [material] is collected and [verb_pp] by [device_or_method].",
+          "vi": "[Nguyên liệu thô] được thu gom và [xử lý] bằng [thiết bị/phương pháp].",
+          "exampleEn": "Raw clay is excavated and crushed by heavy rollers before water is added.",
+          "exampleVi": "Đất sét thô được đào lên và nghiền bằng trục lăn nặng trước khi thêm nước.",
+          "noteVi": "Chỉ dùng bị động cho quy trình sản xuất hoặc bản đồ có tác động con người; không dùng cho quy trình tự nhiên hoặc số liệu tăng giảm."
+        },
+        {
+          "en": "The resulting mixture is then shaped into [product] and left to cool.",
+          "vi": "Hỗn hợp thu được sau đó được tạo hình thành [sản phẩm] và để nguội.",
+          "exampleEn": "The resulting pulp is then pressed into thin sheets and dried by heated cylinders.",
+          "exampleVi": "Bột giấy thu được sau đó được ép thành tấm mỏng và sấy khô bằng trục gia nhiệt.",
+          "noteVi": "Chỉ cần chia 'is/are' một lần khi nối hai động từ bị động cùng chủ ngữ."
+        }
+      ]
+    }
+  ],
+  "grammarContrasts": [
+    {
+      "id": "gc-01",
+      "pairTitle": "increase by vs increase to",
+      "ruleVi": "'increase to + mốc cuối' chỉ giá trị đạt được sau khi tăng; 'increase by + mức chênh lệch' chỉ phần tăng thêm.",
+      "wrongEn": "Sales rose from 20 to 50, increasing to 30.",
+      "wrongMeaningVi": "Viết nhầm 'increasing to 30' khiến người đọc hiểu doanh số giảm về 30 thay vì tăng thêm 30.",
+      "rightEn": "Sales rose from 20 to 50, increasing by 30.",
+      "rightVi": "Doanh số tăng từ 20 lên 50, tức tăng thêm 30."
+    },
+    {
+      "id": "gc-02",
+      "pairTitle": "from ... to vs between ... and",
+      "ruleVi": "Cặp giới từ chuẩn đi với 'from' là 'to'; cặp đi với 'between' là 'and'. Không trộn 'from 2010 and 2020' hoặc 'between 2010 to 2020'.",
+      "wrongEn": "Spending grew steadily between 2010 to 2020.",
+      "wrongMeaningVi": "Sai cặp giới từ 'between ... to'.",
+      "rightEn": "Spending grew steadily from 2010 to 2020.",
+      "rightVi": "Chi tiêu tăng đều từ năm 2010 đến năm 2020."
+    },
+    {
+      "id": "gc-03",
+      "pairTitle": "percentage vs percentage point",
+      "ruleVi": "Khi nói hiệu số của hai con số phần trăm (ví dụ 20% lên 35%), độ chênh là 15 percentage points, không phải 15%.",
+      "wrongEn": "Internet access rose from 20% to 35%, an increase of 15%.",
+      "wrongMeaningVi": "15% của 20% chỉ là 3%, không phải hiệu số 15 điểm phần trăm.",
+      "rightEn": "Internet access rose from 20% to 35%, an increase of 15 percentage points.",
+      "rightVi": "Tiếp cận internet tăng từ 20% lên 35%, mức tăng 15 điểm phần trăm."
+    },
+    {
+      "id": "gc-04",
+      "pairTitle": "the number of vs the amount of",
+      "ruleVi": "'the number of + danh từ đếm được số nhiều' (people, cars, trips); 'the amount of + danh từ không đếm được' (water, energy, money). Cả hai đều chia động từ số ít.",
+      "wrongEn": "The amount of train passengers increased sharply.",
+      "wrongMeaningVi": "Passengers đếm được nên không đi với 'amount of'.",
+      "rightEn": "The number of train passengers increased sharply.",
+      "rightVi": "Số lượng hành khách đi tàu tăng mạnh."
+    },
+    {
+      "id": "gc-05",
+      "pairTitle": "more than vs approximately",
+      "ruleVi": "'more than X' nghĩa là lớn hơn hẳn X (ví dụ 54% là more than half); 'approximately X' nghĩa là gần bằng X (49% hoặc 51%).",
+      "wrongEn": "At 48%, coal represented more than half of electricity.",
+      "wrongMeaningVi": "48% nhỏ hơn 50% nên không thể viết 'more than half'.",
+      "rightEn": "At 48%, coal represented approximately half of electricity.",
+      "rightVi": "Ở mức 48%, than đá chiếm xấp xỉ một nửa sản lượng điện."
+    },
+    {
+      "id": "gc-06",
+      "pairTitle": "double (verb) vs twice as high as",
+      "ruleVi": "'double' là động từ chỉ sự thay đổi theo thời gian (tăng gấp đôi từ năm A sang năm B); 'twice as high as' dùng so sánh hai giá trị tại cùng một thời điểm hoặc hai đối tượng.",
+      "wrongEn": "In 2020, City A doubled City B at 40% versus 20%.",
+      "wrongMeaningVi": "Không dùng động từ 'doubled' để so sánh hai thành phố tĩnh cùng năm như vậy; dễ gây hiểu nhầm City A tự tăng gấp đôi.",
+      "rightEn": "In 2020, the rate in City A was twice as high as that in City B, at 40% versus 20%.",
+      "rightVi": "Năm 2020, tỷ lệ ở Thành phố A cao gấp đôi so với Thành phố B, ở mức 40% so với 20%."
+    }
+  ]
+}

@@ -40,12 +40,13 @@ export function Button({
 export function Card({
   children,
   className = "",
-}: {
+  ...rest
+}: React.HTMLAttributes<HTMLElement> & {
   children: React.ReactNode;
-  className?: string;
 }) {
   return (
     <section
+      {...rest}
       className={`bg-[var(--bg-surface)] border border-[var(--border-subtle)] rounded-md p-4 sm:p-5 ${className}`}
     >
       {children}

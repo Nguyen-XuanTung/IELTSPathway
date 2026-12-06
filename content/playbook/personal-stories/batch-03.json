@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "ps-17",
+    "group": "objects",
+    "groupLabelVi": "Đồ vật và công cụ",
+    "titleVi": "Món đồ dùng hằng ngày tự tiết kiệm tiền để mua",
+    "titleEn": "An everyday item saved up for carefully",
+    "isNarrativeChronological": true,
+    "summaryVi": "Câu chuyện về việc tự dành dụm từng khoản nhỏ, so sánh giá kỹ lưỡng giữa các cửa hàng, kiên nhẫn chờ đợi và giữ gìn cẩn thận một vật dụng thiết yếu hằng ngày.",
+    "memoryKeywords": [
+      { "en": "put money aside", "vi": "dành dụm tiền" },
+      { "en": "compare specifications and prices", "vi": "so sánh thông số và giá cả" },
+      { "en": "resist impulse buying", "vi": "kiềm chế mua sắm bốc đồng" },
+      { "en": "value for money", "vi": "đáng đồng tiền" },
+      { "en": "look after it carefully", "vi": "giữ gìn nó cẩn thận" },
+      { "en": "sense of achievement", "vi": "cảm giác tự hào khi đạt được" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Mở bài: giới thiệu món đồ {item_name} bạn mua vào khoảng {time_period} và lý do cần nó mỗi ngày.",
+      "Quá trình chuẩn bị: mất {saving_duration} để gom đủ số tiền {price_amount} từ tiền tiêu vặt hoặc thu nhập cá nhân.",
+      "Cách chọn mua: so sánh giá ở {store_or_platform}, đọc nhận xét thực tế và cân nhắc tính năng {key_feature}.",
+      "Khoảnh khắc sở hữu: cảm giác nhẹ nhõm và trân trọng khi tự trả tiền mà không phải vay mượn.",
+      "Thói quen sử dụng: vệ sinh, bảo quản cẩn thận và bài học về chi tiêu có kế hoạch."
+    ],
+    "editableSlots": [
+      {
+        "key": "item_name",
+        "labelVi": "Tên món đồ",
+        "placeholderVi": "Ví dụ: một chiếc tai nghe chống ồn / balo đi học",
+        "illustrativeDefaultEn": "a sturdy mechanical keyboard",
+        "illustrativeDefaultVi": "một chiếc bàn phím cơ bền bỉ",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "time_period",
+        "labelVi": "Thời điểm mua",
+        "placeholderVi": "Ví dụ: cuối năm ngoái / học kỳ trước",
+        "illustrativeDefaultEn": "about a year ago",
+        "illustrativeDefaultVi": "khoảng một năm trước",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "saving_duration",
+        "labelVi": "Thời gian tiết kiệm",
+        "placeholderVi": "Ví dụ: ba tháng / sáu tuần",
+        "illustrativeDefaultEn": "three months",
+        "illustrativeDefaultVi": "ba tháng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "price_amount",
+        "labelVi": "Mức giá ước chừng",
+        "placeholderVi": "Ví dụ: khoảng một triệu đồng",
+        "illustrativeDefaultEn": "around two million VND",
+        "illustrativeDefaultVi": "khoảng hai triệu đồng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "store_or_platform",
+        "labelVi": "Nơi tìm hiểu và mua",
+        "placeholderVi": "Ví dụ: một cửa hàng gần nhà hoặc trang thương mại điện tử",
+        "illustrativeDefaultEn": "two local electronics shops and an online store",
+        "illustrativeDefaultVi": "hai cửa hàng điện tử gần nhà và một trang bán hàng trực tuyến",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "key_feature",
+        "labelVi": "Tính năng quan trọng nhất",
+        "placeholderVi": "Ví dụ: độ bền cao / pin dùng lâu",
+        "illustrativeDefaultEn": "comfortable typing feel and long-term durability",
+        "illustrativeDefaultVi": "cảm giác gõ thoải mái và độ bền lâu dài",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "One everyday item that I saved up carefully to buy is {item_name}. I got it {time_period} because my old one was worn out and slowing down my daily work. Instead of buying the cheapest option right away, I spent {saving_duration} putting a small amount aside each week until I reached {price_amount}. During that time, I compared prices across {store_or_platform} and checked reviews carefully. I finally chose a model known for {key_feature}. Because I waited and paid for it with my own savings, I still clean and look after it every week.",
+    "accessibleSentences": [
+      {
+        "en": "One everyday item that I saved up carefully to buy is {item_name}.",
+        "vi": "Một món đồ dùng hằng ngày mà tôi đã tiết kiệm cẩn thận để mua là {item_name}.",
+        "notesVi": "Mở bài trực tiếp, nêu ngay đối tượng và hành động chính."
+      },
+      {
+        "en": "I got it {time_period} because my old one was worn out and slowing down my daily work.",
+        "vi": "Tôi mua nó vào {time_period} vì món đồ cũ đã xuống cấp và làm chậm việc hằng ngày của tôi.",
+        "notesVi": "Nêu thời điểm và lý do thực tế khiến bạn cần mua."
+      },
+      {
+        "en": "Instead of buying the cheapest option right away, I spent {saving_duration} putting a small amount aside each week until I reached {price_amount}.",
+        "vi": "Thay vì mua ngay lựa chọn rẻ nhất, tôi dành {saving_duration} trích một khoản nhỏ mỗi tuần cho đến khi đủ {price_amount}.",
+        "notesVi": "Cụm 'put a small amount aside' tự nhiên cho ngữ cảnh tiết kiệm."
+      },
+      {
+        "en": "During that time, I compared prices across {store_or_platform} and checked reviews carefully.",
+        "vi": "Trong thời gian đó, tôi so sánh giá qua {store_or_platform} và đọc kỹ các đánh giá.",
+        "notesVi": "Cho thấy sự cân nhắc kỹ lưỡng trước khi quyết định."
+      },
+      {
+        "en": "I finally chose a model known for {key_feature}.",
+        "vi": "Cuối cùng tôi chọn một mẫu nổi tiếng về {key_feature}.",
+        "notesVi": "Nêu tiêu chí lựa chọn cụ thể."
+      },
+      {
+        "en": "Because I waited and paid for it with my own savings, I still clean and look after it every week.",
+        "vi": "Vì đã chờ đợi và tự trả bằng tiền tiết kiệm, đến nay tôi vẫn lau chùi và giữ gìn nó mỗi tuần.",
+        "notesVi": "Kết nối quá trình tiết kiệm với thói quen bảo quản hiện tại."
+      }
+    ],
+    "fullSpeakingVersionEn": "If I have to talk about an everyday item that truly means something to me, I would pick {item_name} that I bought {time_period}. At that point, the one I had been using was falling apart, so I knew I needed a reliable replacement for my daily study and work. Rather than asking anyone for help or choosing a cheap temporary fix, I set a clear budget of {price_amount} and saved steadily for {saving_duration}. To stay on track, I skipped unnecessary snacks and small impulse purchases each week. While saving, I also did a lot of homework, comparing warranty policies and prices across {store_or_platform}. What mattered most to me was {key_feature}, not flashy looks. When I finally brought it home, I felt a quiet sense of pride because every single coin came from my own patience. Even now, I keep it covered when not in use and clean it regularly, so it still feels almost brand new.",
+    "fullSentences": [
+      {
+        "en": "If I have to talk about an everyday item that truly means something to me, I would pick {item_name} that I bought {time_period}.",
+        "vi": "Nếu phải nói về một vật dụng hằng ngày thực sự có ý nghĩa với tôi, tôi sẽ chọn {item_name} mà tôi mua vào {time_period}.",
+        "notesVi": "Mở bài tự nhiên theo phong cách Speaking Part 2."
+      },
+      {
+        "en": "At that point, the one I had been using was falling apart, so I knew I needed a reliable replacement for my daily study and work.",
+        "vi": "Lúc đó, chiếc cũ tôi đang dùng đã sắp hỏng hẳn, nên tôi biết mình cần một món thay thế đáng tin cậy cho việc học và làm hằng ngày.",
+        "notesVi": "Dùng 'falling apart' để miêu tả đồ vật cũ một cách tự nhiên."
+      },
+      {
+        "en": "Rather than asking anyone for help or choosing a cheap temporary fix, I set a clear budget of {price_amount} and saved steadily for {saving_duration}.",
+        "vi": "Thay vì nhờ ai giúp hoặc chọn một giải pháp tạm bợ giá rẻ, tôi đặt ngân sách rõ ràng là {price_amount} và tiết kiệm đều đặn trong {saving_duration}.",
+        "notesVi": "Tạo sự tương phản rõ giữa mua tạm và đầu tư có kế hoạch."
+      },
+      {
+        "en": "To stay on track, I skipped unnecessary snacks and small impulse purchases each week.",
+        "vi": "Để giữ đúng kế hoạch, mỗi tuần tôi cắt giảm đồ ăn vặt không cần thiết và các khoản mua sắm bốc đồng nhỏ.",
+        "notesVi": "Chi tiết đời thường giúp câu chuyện chân thực."
+      },
+      {
+        "en": "While saving, I also did a lot of homework, comparing warranty policies and prices across {store_or_platform}.",
+        "vi": "Trong lúc tiết kiệm, tôi cũng tìm hiểu rất kỹ, so sánh chính sách bảo hành và giá cả ở {store_or_platform}.",
+        "notesVi": "'Do a lot of homework' nghĩa bóng là tìm hiểu kỹ trước khi làm."
+      },
+      {
+        "en": "What mattered most to me was {key_feature}, not flashy looks.",
+        "vi": "Điều quan trọng nhất với tôi là {key_feature}, chứ không phải vẻ ngoài hào nhoáng.",
+        "notesVi": "Nhấn mạnh tính thực tế khi chọn mua đồ."
+      },
+      {
+        "en": "When I finally brought it home, I felt a quiet sense of pride because every single coin came from my own patience.",
+        "vi": "Khi cuối cùng mang nó về nhà, tôi thấy tự hào một cách nhẹ nhàng vì từng đồng đều đến từ sự kiên nhẫn của chính mình.",
+        "notesVi": "Thể hiện cảm xúc vừa phải, chân thật."
+      },
+      {
+        "en": "Even now, I keep it covered when not in use and clean it regularly, so it still feels almost brand new.",
+        "vi": "Ngay cả bây giờ, tôi vẫn che đậy khi không dùng và vệ sinh đều đặn, nên nó trông vẫn gần như mới tinh.",
+        "notesVi": "Chốt lại bằng kết quả tích cực lâu dài."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "a cheap temporary fix", "vi": "một giải pháp tạm bợ giá rẻ" },
+      { "en": "set a clear budget", "vi": "đặt ra một ngân sách rõ ràng" },
+      { "en": "small impulse purchases", "vi": "những khoản mua sắm bốc đồng nhỏ" },
+      { "en": "do a lot of homework", "vi": "tìm hiểu kỹ lưỡng trước khi quyết định" },
+      { "en": "a quiet sense of pride", "vi": "cảm giác tự hào âm thầm" },
+      { "en": "still feels almost brand new", "vi": "vẫn có cảm giác gần như mới" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do people take better care of things they buy with their own savings?",
+        "questionVi": "Vì sao mọi người thường giữ gìn đồ tự tiết kiệm tiền mua cẩn thận hơn?",
+        "sampleAnswerEn": "Because they remember the time and small sacrifices behind that purchase, so replacing it feels costly both financially and emotionally.",
+        "sampleAnswerVi": "Bởi vì họ nhớ khoảng thời gian và những lần cắt giảm chi tiêu nhỏ đằng sau món đồ đó, nên việc làm hỏng hay thay mới tạo cảm giác rất tiếc cả về tiền bạc lẫn công sức."
+      },
+      {
+        "questionEn": "Do you think comparing prices online makes people better shoppers?",
+        "questionVi": "Bạn có nghĩ việc so sánh giá trên mạng giúp mọi người mua sắm thông minh hơn không?",
+        "sampleAnswerEn": "Mostly yes, as long as people check real user feedback and warranty terms instead of blindly picking the lowest price.",
+        "sampleAnswerVi": "Phần lớn là có, miễn là người mua kiểm tra phản hồi thực tế và điều kiện bảo hành thay vì chỉ nhắm vào mức giá thấp nhất."
+      },
+      {
+        "questionEn": "Is it harder for young people to save money today?",
+        "questionVi": "Ngày nay người trẻ có khó tiết kiệm tiền hơn không?",
+        "sampleAnswerEn": "It can be, mainly because cashless payments and daily promotions make small purchases feel effortless, so tracking expenses takes more discipline.",
+        "sampleAnswerVi": "Có thể khó hơn, chủ yếu vì thanh toán không tiền mặt và khuyến mãi hằng ngày khiến việc chi những khoản nhỏ trở nên quá dễ, nên việc theo dõi chi tiêu đòi hỏi nhiều kỷ luật hơn."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Món đồ {item_name} được bạn mua vào lúc nào và vì sao đồ cũ không còn đáp ứng được?",
+      "Bạn đã áp dụng cách tiết kiệm nào trong suốt {saving_duration} để đủ {price_amount}?",
+      "Khi so sánh ở {store_or_platform}, tiêu chí nào quan trọng hơn vẻ ngoài?",
+      "Bạn giữ gìn món đồ như thế nào để nó vẫn gần như mới?"
+    ]
+  },
+  {
+    "id": "ps-18",
+    "group": "experiences",
+    "groupLabelVi": "Trải nghiệm và kỷ niệm",
+    "titleVi": "Lần tự tìm ra lỗi kỹ thuật khó sát hạn nộp bài",
+    "titleEn": "Solving a stubborn technical bug right before a deadline",
+    "isNarrativeChronological": true,
+    "summaryVi": "Kinh nghiệm xử lý sự cố kỹ thuật cứng đầu ngay trước giờ nộp bài bằng cách giữ bình tĩnh, chia nhỏ vấn đề thành các phép thử ngắn và quan sát kết quả chạy ổn định.",
+    "memoryKeywords": [
+      { "en": "stubborn bug", "vi": "lỗi kỹ thuật cứng đầu" },
+      { "en": "right before the deadline", "vi": "ngay sát hạn nộp" },
+      { "en": "stay calm under pressure", "vi": "giữ bình tĩnh dưới áp lực" },
+      { "en": "isolate the problem", "vi": "cô lập nguyên nhân vấn đề" },
+      { "en": "step-by-step testing", "vi": "kiểm tra từng bước nhỏ" },
+      { "en": "huge sense of relief", "vi": "cảm giác nhẹ nhõm lớn" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Bối cảnh: làm {project_or_task} bằng {tool_or_language} vào {time_period}, chỉ còn {deadline_window} là hết hạn.",
+      "Sự cố: gặp tình trạng {bug_symptom} khiến toàn bộ kết quả không chạy được dù nhìn qua có vẻ đúng.",
+      "Bước ngoặt tâm lý: suýt hoảng loạn nhưng quyết định hít thở sâu và chia bài toán lớn thành từng phép thử nhỏ.",
+      "Cách giải quyết: tắt từng phần, kiểm tra dữ liệu đầu vào và phát hiện nguyên nhân là {root_cause}.",
+      "Kết quả và bài học: chương trình chạy mượt mà kịp giờ nộp và rút ra cách kiểm tra có hệ thống."
+    ],
+    "editableSlots": [
+      {
+        "key": "project_or_task",
+        "labelVi": "Tên bài tập hoặc dự án",
+        "placeholderVi": "Ví dụ: bài tập lớn môn lập trình / trang web cá nhân",
+        "illustrativeDefaultEn": "a class data project",
+        "illustrativeDefaultVi": "một bài tập xử lý dữ liệu trên lớp",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "time_period",
+        "labelVi": "Thời điểm xảy ra",
+        "placeholderVi": "Ví dụ: học kỳ vừa rồi / tháng trước",
+        "illustrativeDefaultEn": "during my final semester",
+        "illustrativeDefaultVi": "vào học kỳ cuối",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "deadline_window",
+        "labelVi": "Thời gian còn lại trước hạn",
+        "placeholderVi": "Ví dụ: khoảng ba tiếng / một buổi tối",
+        "illustrativeDefaultEn": "about three hours before submission",
+        "illustrativeDefaultVi": "khoảng ba tiếng trước giờ nộp",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "tool_or_language",
+        "labelVi": "Công cụ hoặc ngôn ngữ dùng",
+        "placeholderVi": "Ví dụ: Python / JavaScript / Excel",
+        "illustrativeDefaultEn": "a Python script",
+        "illustrativeDefaultVi": "một đoạn mã Python",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "bug_symptom",
+        "labelVi": "Biểu hiện của lỗi",
+        "placeholderVi": "Ví dụ: chương trình đứng im hoặc báo sai kết quả",
+        "illustrativeDefaultEn": "it kept crashing silently on the final export step",
+        "illustrativeDefaultVi": "chương trình liên tục dừng đột ngột ở bước xuất kết quả cuối",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "root_cause",
+        "labelVi": "Nguyên nhân thực sự",
+        "placeholderVi": "Ví dụ: sai định dạng ngày tháng / thiếu một dấu ngoặc",
+        "illustrativeDefaultEn": "a small mismatch in how missing values were formatted",
+        "illustrativeDefaultVi": "một sai lệch nhỏ ở cách định dạng các ô dữ liệu trống",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A stressful but memorable experience happened {time_period} when I was finishing {project_or_task}. With {deadline_window}, I ran {tool_or_language} for a final check, and {bug_symptom}. At first, I felt panicked and kept changing random lines, which only made things worse. Then I stopped for two minutes, wrote down each step on paper, and tested one small part at a time. That slow process helped me spot {root_cause}. Once I fixed that tiny detail, everything ran cleanly, and I submitted the work right on time.",
+    "accessibleSentences": [
+      {
+        "en": "A stressful but memorable experience happened {time_period} when I was finishing {project_or_task}.",
+        "vi": "Một trải nghiệm căng thẳng nhưng đáng nhớ xảy ra vào {time_period} khi tôi đang hoàn thành {project_or_task}.",
+        "notesVi": "Mở đầu bằng khung thời gian và bối cảnh rõ ràng."
+      },
+      {
+        "en": "With {deadline_window}, I ran {tool_or_language} for a final check, and {bug_symptom}.",
+        "vi": "Khi chỉ còn {deadline_window}, tôi chạy thử {tool_or_language} lần cuối và {bug_symptom}.",
+        "notesVi": "Tạo cao trào ngay câu thứ hai."
+      },
+      {
+        "en": "At first, I felt panicked and kept changing random lines, which only made things worse.",
+        "vi": "Ban đầu, tôi thấy hoảng và cứ sửa đại vài dòng ngẫu nhiên, điều đó chỉ làm mọi thứ rối thêm.",
+        "notesVi": "Phản ứng tự nhiên trước khi bình tĩnh lại."
+      },
+      {
+        "en": "Then I stopped for two minutes, wrote down each step on paper, and tested one small part at a time.",
+        "vi": "Sau đó tôi dừng lại hai phút, viết từng bước ra giấy và kiểm tra lần lượt từng phần nhỏ.",
+        "notesVi": "Hành động giải quyết vấn đề cụ thể và dễ hiểu."
+      },
+      {
+        "en": "That slow process helped me spot {root_cause}.",
+        "vi": "Quy trình chậm mà chắc đó đã giúp tôi phát hiện ra {root_cause}.",
+        "notesVi": "Nêu rõ nguyên nhân cốt lõi."
+      },
+      {
+        "en": "Once I fixed that tiny detail, everything ran cleanly, and I submitted the work right on time.",
+        "vi": "Ngay khi sửa xong chi tiết nhỏ đó, mọi thứ chạy mượt mà và tôi đã nộp bài đúng hạn.",
+        "notesVi": "Kết thúc trọn vẹn với kết quả thực tế."
+      }
+    ],
+    "fullSpeakingVersionEn": "One technical challenge that really taught me how to stay calm happened {time_period} while I was wrapping up {project_or_task}. Everything seemed fine until I did a final test with {deadline_window} left. I ran {tool_or_language}, and suddenly {bug_symptom}. My heart sank because I had already checked the main logic twice, and time was running out fast. For the first fifteen minutes, I made the classic mistake of guessing wildly and editing several parts at once, which only created new errors. Realizing that panic would not save me, I stepped away from the screen, took a slow breath, and decided to break the whole flow into tiny, isolated checks. I tested the input first, then each middle step, watching the output carefully after every single change. Twenty minutes later, the bug finally showed itself: it was {root_cause}. Fixing it took less than a minute, and watching all the green test lines pass on screen felt incredible. Since that night, I always test small pieces early instead of waiting until the last hour.",
+    "fullSentences": [
+      {
+        "en": "One technical challenge that really taught me how to stay calm happened {time_period} while I was wrapping up {project_or_task}.",
+        "vi": "Một thử thách kỹ thuật thực sự dạy tôi cách giữ bình tĩnh đã xảy ra vào {time_period} khi tôi đang hoàn tất {project_or_task}.",
+        "notesVi": "'Wrapping up' là cụm nói tự nhiên thay cho 'finishing'."
+      },
+      {
+        "en": "Everything seemed fine until I did a final test with {deadline_window} left.",
+        "vi": "Mọi thứ có vẻ ổn cho đến khi tôi kiểm tra lần cuối lúc chỉ còn {deadline_window}.",
+        "notesVi": "Đặt rõ mốc thời gian gấp gáp."
+      },
+      {
+        "en": "I ran {tool_or_language}, and suddenly {bug_symptom}.",
+        "vi": "Tôi chạy {tool_or_language} và đột nhiên {bug_symptom}.",
+        "notesVi": "Mô tả trực tiếp sự cố."
+      },
+      {
+        "en": "My heart sank because I had already checked the main logic twice, and time was running out fast.",
+        "vi": "Tôi hụt hẫng vì đã kiểm tra phần xử lý chính hai lần rồi, mà thời gian thì trôi đi rất nhanh.",
+        "notesVi": "'My heart sank' diễn tả cảm giác lo lắng, hụt hẫng rất tự nhiên."
+      },
+      {
+        "en": "For the first fifteen minutes, I made the classic mistake of guessing wildly and editing several parts at once, which only created new errors.",
+        "vi": "Trong mười lăm phút đầu, tôi mắc sai lầm kinh điển là đoán mò và sửa nhiều chỗ cùng lúc, khiến lỗi mới lại phát sinh.",
+        "notesVi": "Chi tiết rất thật với người làm kỹ thuật."
+      },
+      {
+        "en": "Realizing that panic would not save me, I stepped away from the screen, took a slow breath, and decided to break the whole flow into tiny, isolated checks.",
+        "vi": "Nhận ra hoảng loạn không giúp ích gì, tôi rời mắt khỏi màn hình, hít một hơi chậm và quyết định chia toàn bộ luồng xử lý thành các phép thử nhỏ, tách biệt.",
+        "notesVi": "Chuyển đoạn mượt bằng mệnh đề phân từ 'Realizing that...'."
+      },
+      {
+        "en": "I tested the input first, then each middle step, watching the output carefully after every single change.",
+        "vi": "Tôi kiểm tra dữ liệu đầu vào trước, rồi đến từng bước ở giữa, theo dõi kỹ kết quả sau mỗi lần chỉnh sửa.",
+        "notesVi": "Mô tả phương pháp gỡ lỗi có trình tự."
+      },
+      {
+        "en": "Twenty minutes later, the bug finally showed itself: it was {root_cause}.",
+        "vi": "Hai mươi phút sau, lỗi cuối cùng cũng lộ diện: đó là {root_cause}.",
+        "notesVi": "Dùng dấu hai chấm để dẫn giải nguyên nhân."
+      },
+      {
+        "en": "Fixing it took less than a minute, and watching all the green test lines pass on screen felt incredible.",
+        "vi": "Sửa nó chỉ mất chưa đầy một phút, và nhìn toàn bộ các dòng kiểm tra báo đạt hiện xanh trên màn hình thật sự rất nhẹ nhõm.",
+        "notesVi": "Hình ảnh cụ thể giúp bài nói sinh động."
+      },
+      {
+        "en": "Since that night, I always test small pieces early instead of waiting until the last hour.",
+        "vi": "Từ tối hôm đó, tôi luôn kiểm tra sớm từng phần nhỏ thay vì đợi đến giờ chót.",
+        "notesVi": "Bài học rút ra gắn với hiện tại."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "my heart sank", "vi": "tôi cảm thấy hụt hẫng, lo lắng" },
+      { "en": "time was running out fast", "vi": "thời gian đang cạn dần rất nhanh" },
+      { "en": "guessing wildly", "vi": "đoán mò không có cơ sở" },
+      { "en": "break the whole flow into tiny, isolated checks", "vi": "chia toàn bộ quy trình thành các bước kiểm tra nhỏ tách biệt" },
+      { "en": "the bug finally showed itself", "vi": "lỗi cuối cùng cũng lộ ra" },
+      { "en": "test small pieces early", "vi": "kiểm tra từng phần nhỏ từ sớm" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why is breaking a big problem into smaller parts effective?",
+        "questionVi": "Tại sao việc chia một vấn đề lớn thành các phần nhỏ lại hiệu quả?",
+        "sampleAnswerEn": "It lowers mental stress and lets you rule out working areas one by one, so you do not waste time fixing the wrong thing.",
+        "sampleAnswerVi": "Cách này giảm căng thẳng tâm lý và giúp bạn loại trừ dần những phần đang chạy đúng, nhờ đó không mất thời gian sửa nhầm chỗ."
+      },
+      {
+        "questionEn": "How do you usually avoid last-minute technical surprises now?",
+        "questionVi": "Hiện tại bạn thường làm gì để tránh sự cố kỹ thuật vào phút chót?",
+        "sampleAnswerEn": "I finish the core version at least a day early and leave the final evening only for backup copies and clean checks.",
+        "sampleAnswerVi": "Tôi cố gắng hoàn thành phần lõi trước hạn ít nhất một ngày và chỉ dành buổi tối cuối cho việc sao lưu và kiểm tra lại."
+      },
+      {
+        "questionEn": "Do you prefer solving tech issues on your own or asking someone right away?",
+        "questionVi": "Bạn thích tự tìm cách sửa lỗi công nghệ hay hỏi người khác ngay?",
+        "sampleAnswerEn": "I try to debug it myself for twenty or thirty minutes first because I learn faster that way, and I only ask for help if I am completely stuck.",
+        "sampleAnswerVi": "Tôi thường tự tìm lỗi khoảng hai mươi đến ba mươi phút trước vì cách đó giúp nhớ lâu hơn, và chỉ hỏi người khác khi thật sự bế tắc."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Lỗi kỹ thuật trong {project_or_task} xảy ra lúc nào và có biểu hiện gì?",
+      "Sai lầm trong 15 phút đầu của bạn là gì trước khi đổi cách làm?",
+      "Bạn đã tách các bước kiểm tra như thế nào để tìm ra {root_cause}?",
+      "Thói quen làm việc của bạn thay đổi ra sao sau tối hôm đó?"
+    ]
+  },
+  {
+    "id": "ps-19",
+    "group": "experiences",
+    "groupLabelVi": "Trải nghiệm và kỷ niệm",
+    "titleVi": "Chuyến đi bị trễ vì thời tiết nhưng trở thành kỷ niệm đẹp",
+    "titleEn": "A trip delayed by rain that turned memorable",
+    "isNarrativeChronological": true,
+    "summaryVi": "Câu chuyện về một chuyến đi gặp mưa bất ngờ phải đổi kế hoạch gấp, tìm chỗ trú tại một quán địa phương và biến khoảng thời gian chờ đợi thành kỷ niệm đáng nhớ.",
+    "memoryKeywords": [
+      { "en": "sudden downpour", "vi": "cơn mưa rào bất ngờ" },
+      { "en": "change plans on the spot", "vi": "đổi kế hoạch ngay tại chỗ" },
+      { "en": "take shelter", "vi": "tìm chỗ trú mưa" },
+      { "en": "make the best of a delay", "vi": "tận dụng tốt nhất khoảng thời gian bị trễ" },
+      { "en": "unhurried conversation", "vi": "cuộc trò chuyện không vội vã" },
+      { "en": "unexpected highlight", "vi": "điểm nhấn bất ngờ" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Mở bài: lên kế hoạch đi {destination_name} vào {time_period} cùng {companion} với lịch trình tham quan ngoài trời.",
+      "Tình huống bất ngờ: vừa tới gần nơi thì trời đổ mưa lớn, gió mạnh khiến mọi dự định ngoài trời phải hủy.",
+      "Cách xoay xở: nhanh chóng tìm vào {shelter_spot} gần đó để tránh ướt và đợi tạnh.",
+      "Khoảnh khắc đẹp: gọi {local_drink_or_snack}, cùng nhau {backup_activity} và trò chuyện thoải mái không vội.",
+      "Kết thúc: dù lỡ lịch trình ban đầu, buổi trú mưa lại trở thành phần đáng nhớ nhất của chuyến đi."
+    ],
+    "editableSlots": [
+      {
+        "key": "destination_name",
+        "labelVi": "Địa điểm chuyến đi",
+        "placeholderVi": "Ví dụ: một khu du lịch ngoại thành / phố cổ",
+        "illustrativeDefaultEn": "a quiet coastal town",
+        "illustrativeDefaultVi": "một thị trấn ven biển yên tĩnh",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "time_period",
+        "labelVi": "Thời điểm chuyến đi",
+        "placeholderVi": "Ví dụ: kỳ nghỉ hè năm ngoái / một cuối tuần",
+        "illustrativeDefaultEn": "last summer",
+        "illustrativeDefaultVi": "mùa hè năm ngoái",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "companion",
+        "labelVi": "Người đi cùng",
+        "placeholderVi": "Ví dụ: hai người bạn thân / gia đình",
+        "illustrativeDefaultEn": "two close friends",
+        "illustrativeDefaultVi": "hai người bạn thân",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "shelter_spot",
+        "labelVi": "Nơi trú mưa địa phương",
+        "placeholderVi": "Ví dụ: một quán cà phê nhỏ / hiệu sách cũ",
+        "illustrativeDefaultEn": "a small family-run cafe",
+        "illustrativeDefaultVi": "một quán cà phê nhỏ do gia đình tự mở",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "local_drink_or_snack",
+        "labelVi": "Đồ uống hoặc món ăn gọi lúc trú mưa",
+        "placeholderVi": "Ví dụ: trà gừng nóng và bánh ngọt",
+        "illustrativeDefaultEn": "hot ginger tea and simple toasted snacks",
+        "illustrativeDefaultVi": "trà gừng nóng và vài món bánh nướng đơn giản",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "backup_activity",
+        "labelVi": "Hoạt động thay thế khi chờ tạnh mưa",
+        "placeholderVi": "Ví dụ: chơi trò rút gỗ / chia sẻ chuyện cũ",
+        "illustrativeDefaultEn": "played a quick card game and chatted with the owner",
+        "illustrativeDefaultVi": "chơi vài ván bài nhẹ và trò chuyện cùng chủ quán",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A trip that did not go as planned happened {time_period} when I visited {destination_name} with {companion}. We had a full outdoor schedule, but a heavy rainstorm started right after we arrived and delayed everything for hours. Instead of complaining, we quickly changed our plan and took shelter inside {shelter_spot}. While watching the rain outside, we ordered {local_drink_or_snack} and {backup_activity}. Because nobody was rushing to check off tourist spots anymore, we felt completely relaxed. Even though our trip was delayed, that slow afternoon became my favorite memory.",
+    "accessibleSentences": [
+      {
+        "en": "A trip that did not go as planned happened {time_period} when I visited {destination_name} with {companion}.",
+        "vi": "Một chuyến đi không diễn ra như dự tính đã xảy ra vào {time_period} khi tôi đến {destination_name} cùng {companion}.",
+        "notesVi": "Mở đầu bằng bối cảnh chuyến đi bị thay đổi kế hoạch."
+      },
+      {
+        "en": "We had a full outdoor schedule, but a heavy rainstorm started right after we arrived and delayed everything for hours.",
+        "vi": "Chúng tôi có lịch trình ngoài trời kín mít, nhưng một cơn mưa lớn bất ngờ trút xuống ngay lúc vừa tới và làm trễ mọi thứ suốt nhiều giờ.",
+        "notesVi": "Giải thích rõ nguyên nhân khiến lịch trình bị hoãn."
+      },
+      {
+        "en": "Instead of complaining, we quickly changed our plan and took shelter inside {shelter_spot}.",
+        "vi": "Thay vì than phiền, chúng tôi nhanh chóng đổi kế hoạch và vào trú mưa bên trong {shelter_spot}.",
+        "notesVi": "Thể hiện phản ứng linh hoạt."
+      },
+      {
+        "en": "While watching the rain outside, we ordered {local_drink_or_snack} and {backup_activity}.",
+        "vi": "Vừa ngắm mưa bên ngoài, chúng tôi vừa gọi {local_drink_or_snack} và {backup_activity}.",
+        "notesVi": "Kết hợp chi tiết không gian và hoạt động."
+      },
+      {
+        "en": "Because nobody was rushing to check off tourist spots anymore, we felt completely relaxed.",
+        "vi": "Vì không còn ai phải vội vã chạy cho kịp các điểm tham quan nữa, chúng tôi cảm thấy hoàn toàn thư giãn.",
+        "notesVi": "'Check off tourist spots' diễn đạt rất tự nhiên."
+      },
+      {
+        "en": "Even though our trip was delayed, that slow afternoon became my favorite memory.",
+        "vi": "Dù chuyến đi bị trễ, buổi chiều chậm rãi đó lại trở thành kỷ niệm tôi thích nhất.",
+        "notesVi": "Tổng kết lại giá trị tích cực của sự cố."
+      }
+    ],
+    "fullSpeakingVersionEn": "I would like to share a short trip I took {time_period} to {destination_name} with {companion}. Before leaving, we carefully listed every outdoor viewpoint we wanted to visit in one day, so we felt slightly frustrated when dark clouds rolled in right after lunch. Within ten minutes, a sudden downpour flooded the street and forced all transport and walking plans to stop. Instead of standing around checking weather apps every minute, we decided to adapt quickly and ducked into {shelter_spot} just around the corner. The place was warm, quiet, and smelled faintly of rain and wood. We ordered {local_drink_or_snack} to warm up, and then we {backup_activity} while listening to rain tapping on the roof. Without a strict timetable hanging over our heads, our conversation lasted for nearly two hours, covering stories we normally never have time to share. By the time the sky finally cleared, we realized the delay had actually given us the calmest part of the whole journey. It reminded me that a good trip depends more on attitude than on perfect weather.",
+    "fullSentences": [
+      {
+        "en": "I would like to share a short trip I took {time_period} to {destination_name} with {companion}.",
+        "vi": "Tôi muốn kể về một chuyến đi ngắn vào {time_period} tới {destination_name} cùng {companion}.",
+        "notesVi": "Câu mở tự nhiên, đi thẳng vào đề."
+      },
+      {
+        "en": "Before leaving, we carefully listed every outdoor viewpoint we wanted to visit in one day, so we felt slightly frustrated when dark clouds rolled in right after lunch.",
+        "vi": "Trước khi đi, chúng tôi đã liệt kê kỹ từng điểm ngắm cảnh ngoài trời muốn ghé trong một ngày, nên cảm thấy hơi hụt hẫng khi mây đen kéo tới ngay sau bữa trưa.",
+        "notesVi": "Làm rõ sự đối lập giữa kỳ vọng và thời tiết."
+      },
+      {
+        "en": "Within ten minutes, a sudden downpour flooded the street and forced all transport and walking plans to stop.",
+        "vi": "Chỉ trong mười phút, một cơn mưa rào bất ngờ làm ngập đường và buộc mọi kế hoạch di chuyển lẫn đi bộ phải dừng lại.",
+        "notesVi": "Miêu tả diễn biến nhanh của cơn mưa."
+      },
+      {
+        "en": "Instead of standing around checking weather apps every minute, we decided to adapt quickly and ducked into {shelter_spot} just around the corner.",
+        "vi": "Thay vì đứng chờ và mở ứng dụng thời tiết từng phút, chúng tôi quyết định thích nghi nhanh và ghé vào {shelter_spot} ngay góc phố.",
+        "notesVi": "'Ducked into' tạo cảm giác hành động nhanh gọn khi trời mưa."
+      },
+      {
+        "en": "The place was warm, quiet, and smelled faintly of rain and wood.",
+        "vi": "Quán ấm áp, yên tĩnh và thoang thoảng mùi mưa cùng mùi gỗ.",
+        "notesVi": "Chi tiết giác quan ngắn gọn nhưng rất hiệu quả."
+      },
+      {
+        "en": "We ordered {local_drink_or_snack} to warm up, and then we {backup_activity} while listening to rain tapping on the roof.",
+        "vi": "Chúng tôi gọi {local_drink_or_snack} cho ấm người, rồi {backup_activity} trong lúc nghe tiếng mưa gõ nhẹ trên mái.",
+        "notesVi": "Hình ảnh và âm thanh chân thực."
+      },
+      {
+        "en": "Without a strict timetable hanging over our heads, our conversation lasted for nearly two hours, covering stories we normally never have time to share.",
+        "vi": "Không còn thời gian biểu gò bó thúc giục, cuộc trò chuyện của chúng tôi kéo dài gần hai tiếng, nhắc lại nhiều chuyện thường ngày chẳng có dịp kể.",
+        "notesVi": "'Hanging over our heads' là cụm rất tự nhiên cho áp lực lịch trình."
+      },
+      {
+        "en": "By the time the sky finally cleared, we realized the delay had actually given us the calmest part of the whole journey.",
+        "vi": "Đến khi trời quang trở lại, chúng tôi nhận ra sự chậm trễ đó hóa ra lại mang đến khoảng lặng dễ chịu nhất của cả chuyến đi.",
+        "notesVi": "Chuyển biến cảm xúc từ tiếc nuối sang trân trọng."
+      },
+      {
+        "en": "It reminded me that a good trip depends more on attitude than on perfect weather.",
+        "vi": "Điều đó nhắc tôi rằng một chuyến đi vui phụ thuộc vào thái độ nhiều hơn là thời tiết hoàn hảo.",
+        "notesVi": "Kết câu nhẹ nhàng, đúng trọng tâm."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "dark clouds rolled in", "vi": "mây đen kéo tới" },
+      { "en": "ducked into a quiet spot", "vi": "tạt nhanh vào một chỗ yên tĩnh" },
+      { "en": "without a strict timetable hanging over our heads", "vi": "không có thời gian biểu gò bó đè nặng" },
+      { "en": "make the best of an unexpected delay", "vi": "tận dụng tốt nhất một sự chậm trễ bất ngờ" },
+      { "en": "by the time the sky finally cleared", "vi": "đến khi trời quang trở lại" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Do you prefer planning every hour of a trip or keeping the schedule flexible?",
+        "questionVi": "Bạn thích lên lịch chi tiết từng giờ cho chuyến đi hay giữ lịch trình linh hoạt?",
+        "sampleAnswerEn": "I usually prepare a short list of must-see places, but I always leave open gaps so delays or small discoveries do not ruin the mood.",
+        "sampleAnswerVi": "Tôi thường chuẩn bị một danh sách ngắn các nơi muốn đến, nhưng luôn chừa khoảng trống để những lúc trễ giờ hay khám phá ngẫu nhiên không làm hỏng tâm trạng."
+      },
+      {
+        "questionEn": "How does unexpected weather affect people's travel moods?",
+        "questionVi": "Thời tiết bất ngờ ảnh hưởng thế nào đến tâm trạng đi chơi của mọi người?",
+        "sampleAnswerEn": "It often disappoints people at first, especially if they packed a tight outdoor plan, though small indoor alternatives can quickly turn the day around.",
+        "sampleAnswerVi": "Ban đầu mọi người thường thấy hụt hẫng, nhất là khi đã lên lịch ngoài trời dày đặc, nhưng các phương án trong nhà đơn giản có thể nhanh chóng cứu vãn cả ngày."
+      },
+      {
+        "questionEn": "Would you revisit that place again?",
+        "questionVi": "Bạn có muốn quay lại địa điểm đó lần nữa không?",
+        "sampleAnswerEn": "Yes, definitely, because I still want to see the outdoor spots we missed, while also stopping by that same shelter spot.",
+        "sampleAnswerVi": "Chắc chắn là có, vì tôi vẫn muốn ngắm những điểm ngoài trời đã lỡ hẹn và đồng thời ghé lại chính quán trú mưa hôm đó."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bạn đi {destination_name} cùng ai và lịch trình ban đầu bị cơn mưa làm gián đoạn ra sao?",
+      "Bạn đã phản ứng thế nào để tìm vào {shelter_spot}?",
+      "Khi ngồi chờ mưa tạnh cùng {local_drink_or_snack}, mọi người đã làm gì?",
+      "Bài học về thái độ du lịch rút ra từ sự cố này là gì?"
+    ]
+  },
+  {
+    "id": "ps-20",
+    "group": "experiences",
+    "groupLabelVi": "Trải nghiệm và kỷ niệm",
+    "titleVi": "Lần giúp người khác cài đặt hoặc sửa lỗi máy tính",
+    "titleEn": "Helping someone fix a computer or tech issue",
+    "isNarrativeChronological": true,
+    "summaryVi": "Trải nghiệm kiên nhẫn giải thích các bước công nghệ bằng ngôn ngữ dễ hiểu, giúp người lớn tuổi hoặc bạn bè tự tin sử dụng công cụ mà không cần phụ thuộc.",
+    "memoryKeywords": [
+      { "en": "plain everyday language", "vi": "ngôn ngữ đời thường dễ hiểu" },
+      { "en": "avoid technical jargon", "vi": "tránh thuật ngữ kỹ thuật rắc rối" },
+      { "en": "walk someone through the steps", "vi": "hướng dẫn từng bước cho ai đó" },
+      { "en": "let them try it themselves", "vi": "để họ tự thao tác thử" },
+      { "en": "build confidence", "vi": "tạo sự tự tin" },
+      { "en": "patient guidance", "vi": "sự hướng dẫn kiên nhẫn" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Hoàn cảnh: vào {time_period}, {person_relation} gặp rắc rối với {device_or_app} và nhờ bạn xem giúp.",
+      "Vấn đề cụ thể: thiết bị gặp tình trạng {tech_problem}, khiến người đó khá ngại bấm vì sợ làm hỏng thêm.",
+      "Cách tiếp cận: thay vì cầm máy làm hộ nhanh cho xong, bạn ngồi cạnh và giải thích bằng từ ngữ đời thường.",
+      "Thực hành cùng nhau: hướng dẫn {simple_fix_step} rồi để họ tự bấm thử và ghi chú lại hai bước chính.",
+      "Kết quả: lỗi được xử lý gọn gàng và người đó tự tin hơn hẳn khi dùng máy về sau."
+    ],
+    "editableSlots": [
+      {
+        "key": "person_relation",
+        "labelVi": "Người bạn đã giúp",
+        "placeholderVi": "Ví dụ: bác tôi / mẹ tôi / một người bạn cùng lớp",
+        "illustrativeDefaultEn": "my aunt",
+        "illustrativeDefaultVi": "dì của tôi",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "time_period",
+        "labelVi": "Thời điểm xảy ra",
+        "placeholderVi": "Ví dụ: vài tháng trước / dịp cuối tuần vừa rồi",
+        "illustrativeDefaultEn": "a few months ago",
+        "illustrativeDefaultVi": "vài tháng trước",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "device_or_app",
+        "labelVi": "Thiết bị hoặc phần mềm",
+        "placeholderVi": "Ví dụ: máy tính xách tay / ứng dụng gọi video",
+        "illustrativeDefaultEn": "her laptop and email account",
+        "illustrativeDefaultVi": "chiếc laptop và tài khoản email của dì",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "tech_problem",
+        "labelVi": "Sự cố kỹ thuật gặp phải",
+        "placeholderVi": "Ví dụ: không mở được tệp đính kèm / máy chạy chậm",
+        "illustrativeDefaultEn": "important files seemed to disappear and pop-ups kept blocking the screen",
+        "illustrativeDefaultVi": "các tệp quan trọng tưởng như biến mất và nhiều cửa sổ quảng cáo liên tục che màn hình",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "simple_fix_step",
+        "labelVi": "Cách xử lý và hướng dẫn đơn giản",
+        "placeholderVi": "Ví dụ: dọn trình duyệt và tạo thư mục lưu rõ ràng",
+        "illustrativeDefaultEn": "closing unwanted browser notifications and saving documents in one clear desktop folder",
+        "illustrativeDefaultVi": "tắt thông báo rác trên trình duyệt và lưu tài liệu vào một thư mục rõ ràng trên màn hình chính",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A rewarding time when I helped someone with technology was {time_period}, when {person_relation} had trouble using {device_or_app}. At that time, {tech_problem}, and she felt nervous about clicking the wrong button. Instead of taking the device and fixing everything silently in five minutes, I sat beside her and explained each step in simple everyday words. I showed her {simple_fix_step}, and then asked her to repeat the steps once while I watched. By the end of our session, the issue was gone and she felt much more confident using the tool alone.",
+    "accessibleSentences": [
+      {
+        "en": "A rewarding time when I helped someone with technology was {time_period}, when {person_relation} had trouble using {device_or_app}.",
+        "vi": "Một lần ý nghĩa khi tôi giúp người khác về công nghệ là vào {time_period}, lúc {person_relation} gặp khó khăn với {device_or_app}.",
+        "notesVi": "Lưu ý: có thể điều chỉnh đại từ 'she/he' khi nói theo người bạn chọn."
+      },
+      {
+        "en": "At that time, {tech_problem}, and she felt nervous about clicking the wrong button.",
+        "vi": "Lúc đó, {tech_problem}, và người thân của tôi rất ngại vì sợ bấm nhầm nút.",
+        "notesVi": "Nêu rõ tâm lý sợ thao tác sai của người dùng."
+      },
+      {
+        "en": "Instead of taking the device and fixing everything silently in five minutes, I sat beside her and explained each step in simple everyday words.",
+        "vi": "Thay vì cầm lấy máy rồi tự sửa im lặng trong năm phút cho xong, tôi ngồi bên cạnh và giải thích từng bước bằng những từ ngữ hằng ngày dễ hiểu.",
+        "notesVi": "Điểm nhấn của câu chuyện nằm ở cách hướng dẫn kiên nhẫn."
+      },
+      {
+        "en": "I showed her {simple_fix_step}, and then asked her to repeat the steps once while I watched.",
+        "vi": "Tôi chỉ cách {simple_fix_step}, rồi mời người thân tự thao tác lại một lần dưới sự quan sát của tôi.",
+        "notesVi": "Giúp người học ghi nhớ bằng hành động thực tế."
+      },
+      {
+        "en": "By the end of our session, the issue was gone and she felt much more confident using the tool alone.",
+        "vi": "Đến cuối buổi, sự cố đã hết và người thân của tôi cảm thấy tự tin hơn hẳn khi tự dùng công cụ một mình.",
+        "notesVi": "Kết bài nhấn mạnh sự tự lập của người được giúp."
+      }
+    ],
+    "fullSpeakingVersionEn": "One small moment when I felt genuinely useful happened {time_period}, when {person_relation} asked me to check {device_or_app}. Apparently, {tech_problem}, which made simple daily tasks stressful and frustrating. Many people in that situation feel afraid that one wrong click might break the system, so my first step was simply reassuring them that nothing was permanently lost. Rather than grabbing the mouse and fixing it silently in a few minutes, I decided to slow down and treat it like a mini lesson. I avoided technical jargon completely and compared folders and tabs to physical drawers on a desk. Together, we walked through {simple_fix_step}. After I demonstrated once, I handed the mouse back and let them try the exact steps on their own while writing two short reminders on a sticky note. Seeing their face light up when everything worked smoothly was honestly better than fixing the device itself. It showed me that patience matters just as much as technical skill when helping others.",
+    "fullSentences": [
+      {
+        "en": "One small moment when I felt genuinely useful happened {time_period}, when {person_relation} asked me to check {device_or_app}.",
+        "vi": "Một khoảnh khắc nhỏ mà tôi thấy mình thực sự có ích đã diễn ra vào {time_period}, khi {person_relation} nhờ tôi xem giúp {device_or_app}.",
+        "notesVi": "Mở bài ấm áp, tự nhiên."
+      },
+      {
+        "en": "Apparently, {tech_problem}, which made simple daily tasks stressful and frustrating.",
+        "vi": "Hóa ra là {tech_problem}, khiến những việc đơn giản hằng ngày trở nên căng thẳng và bực bội.",
+        "notesVi": "'Apparently' giúp dẫn vào tình huống mượt mà."
+      },
+      {
+        "en": "Many people in that situation feel afraid that one wrong click might break the system, so my first step was simply reassuring them that nothing was permanently lost.",
+        "vi": "Nhiều người trong tình huống đó thường sợ bấm nhầm một cái là hỏng cả máy, nên bước đầu tiên của tôi chỉ là trấn an rằng chưa có gì mất hẳn cả.",
+        "notesVi": "Dùng 'they/them' trung tính giúp dễ áp dụng cho mọi đối tượng."
+      },
+      {
+        "en": "Rather than grabbing the mouse and fixing it silently in a few minutes, I decided to slow down and treat it like a mini lesson.",
+        "vi": "Thay vì giật lấy chuột rồi sửa im lặng trong vài phút, tôi quyết định làm chậm lại và coi đó như một buổi hướng dẫn nhỏ.",
+        "notesVi": "Thể hiện rõ lựa chọn có chủ đích."
+      },
+      {
+        "en": "I avoided technical jargon completely and compared folders and tabs to physical drawers on a desk.",
+        "vi": "Tôi tránh hoàn toàn thuật ngữ kỹ thuật và ví các thư mục cùng thẻ trình duyệt như những ngăn kéo trên bàn làm việc.",
+        "notesVi": "Phép so sánh dễ hình dung, ghi điểm về diễn đạt."
+      },
+      {
+        "en": "Together, we walked through {simple_fix_step}.",
+        "vi": "Cùng nhau, chúng tôi thực hiện từng bước {simple_fix_step}.",
+        "notesVi": "Nêu hành động trọng tâm."
+      },
+      {
+        "en": "After I demonstrated once, I handed the mouse back and let them try the exact steps on their own while writing two short reminders on a sticky note.",
+        "vi": "Sau khi làm mẫu một lần, tôi đưa lại chuột để người thân tự bấm đúng các bước đó, đồng thời ghi hai dòng nhắc ngắn vào tờ giấy nhớ.",
+        "notesVi": "Chi tiết tờ giấy nhớ tạo sự chân thực cao."
+      },
+      {
+        "en": "Seeing their face light up when everything worked smoothly was honestly better than fixing the device itself.",
+        "vi": "Nhìn gương mặt họ rạng rỡ lên khi mọi thứ chạy trơn tru thật sự còn vui hơn cả việc sửa xong chiếc máy.",
+        "notesVi": "Cụm 'face light up' giàu cảm xúc tự nhiên."
+      },
+      {
+        "en": "It showed me that patience matters just as much as technical skill when helping others.",
+        "vi": "Trải nghiệm đó cho tôi thấy sự kiên nhẫn quan trọng không kém gì kỹ năng kỹ thuật khi giúp đỡ người khác.",
+        "notesVi": "Kết luận ngắn gọn, ý nghĩa."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "avoid technical jargon completely", "vi": "tránh hoàn toàn thuật ngữ chuyên môn" },
+      { "en": "treat it like a mini lesson", "vi": "coi đó như một buổi hướng dẫn nhỏ" },
+      { "en": "reassuring them that nothing was lost", "vi": "trấn an họ rằng chưa có dữ liệu nào bị mất" },
+      { "en": "handed the mouse back", "vi": "đưa lại chuột để họ tự thao tác" },
+      { "en": "seeing their face light up", "vi": "nhìn gương mặt họ rạng rỡ lên" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do older adults sometimes feel anxious when learning new apps?",
+        "questionVi": "Vì sao người lớn tuổi đôi khi thấy lo lắng khi học dùng ứng dụng mới?",
+        "sampleAnswerEn": "Menus change often and error messages sound intimidating, so people worry they might delete important files or lose money by accident.",
+        "sampleAnswerVi": "Giao diện thay đổi liên tục còn thông báo lỗi nghe khá đáng sợ, nên họ lo mình vô tình xóa mất dữ liệu quan trọng hoặc mất tiền."
+      },
+      {
+        "questionEn": "What is the best way to explain technology to a beginner?",
+        "questionVi": "Cách tốt nhất để giải thích công nghệ cho người mới bắt đầu là gì?",
+        "sampleAnswerEn": "Focus on one task at a time, speak without jargon, and let the learner control the mouse or screen instead of doing everything for them.",
+        "sampleAnswerVi": "Tập trung vào từng việc một, nói không dùng thuật ngữ rối rắm và để người học trực tiếp cầm chuột hoặc chạm màn hình thay vì làm thay toàn bộ."
+      },
+      {
+        "questionEn": "Should schools or community centers offer basic digital workshops?",
+        "questionVi": "Trường học hoặc trung tâm cộng đồng có nên mở lớp kỹ năng số cơ bản không?",
+        "sampleAnswerEn": "Yes, short hands-on workshops are helpful because essential services like banking and healthcare now rely heavily on apps.",
+        "sampleAnswerVi": "Có, các buổi thực hành ngắn rất hữu ích vì nhiều dịch vụ thiết yếu như ngân hàng hay y tế hiện nay phụ thuộc nhiều vào ứng dụng."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Ai là người nhờ bạn giúp {device_or_app} và vấn đề cụ thể là gì?",
+      "Vì sao bạn không tự sửa nhanh trong năm phút mà lại ngồi giải thích?",
+      "Bạn đã dùng phép so sánh nào để thay cho thuật ngữ kỹ thuật?",
+      "Hai chi tiết giúp người được giúp nhớ lâu là gì?"
+    ]
+  },
+  {
+    "id": "ps-21",
+    "group": "experiences",
+    "groupLabelVi": "Trải nghiệm và kỷ niệm",
+    "titleVi": "Lần thuyết trình trước lớp dù ban đầu rất hồi hộp",
+    "titleEn": "Giving a presentation despite feeling nervous at first",
+    "isNarrativeChronological": true,
+    "summaryVi": "Trải nghiệm vượt qua cảm giác run trước đám đông bằng cách chuẩn bị thẻ ghi chú từ khóa thay vì học thuộc lòng nguyên bài, hít thở chậm và nói rõ ràng từng ý.",
+    "memoryKeywords": [
+      { "en": "butterflies in my stomach", "vi": "cảm giác hồi hộp cồn cào" },
+      { "en": "keyword bullet points", "vi": "các gạch đầu dòng từ khóa" },
+      { "en": "memorize word for word", "vi": "học thuộc lòng từng chữ" },
+      { "en": "steady breathing", "vi": "hít thở đều đặn" },
+      { "en": "eye contact", "vi": "giao tiếp bằng mắt" },
+      { "en": "speak at a natural pace", "vi": "nói với tốc độ tự nhiên" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Bối cảnh: có bài nói trước {class_or_event} vào {time_period} với chủ đề {presentation_topic} trước {audience_size}.",
+      "Khó khăn ban đầu: tay run, tim đập nhanh vì trước đây hay học thuộc lòng kịch bản rồi bị quên chữ giữa chừng.",
+      "Cách chuẩn bị mới: bỏ kịch bản dài, chỉ ghi ba đến năm từ khóa chính mỗi phần và tập nói to hai lần.",
+      "Lúc trình bày: hít thở chậm trước câu mở đầu {opening_hook}, nhìn vào một vài gương mặt thân thiện và giữ nhịp vừa phải.",
+      "Kết quả: bài nói trôi chảy bất ngờ, không bị khựng lại vì quên câu chữ và nhận phản hồi tích cực."
+    ],
+    "editableSlots": [
+      {
+        "key": "class_or_event",
+        "labelVi": "Lớp học hoặc buổi thuyết trình",
+        "placeholderVi": "Ví dụ: lớp kỹ năng giao tiếp / buổi báo cáo đồ án",
+        "illustrativeDefaultEn": "a university seminar class",
+        "illustrativeDefaultVi": "một buổi học chuyên đề ở đại học",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "time_period",
+        "labelVi": "Thời điểm thuyết trình",
+        "placeholderVi": "Ví dụ: đầu năm học này / học kỳ trước",
+        "illustrativeDefaultEn": "early last semester",
+        "illustrativeDefaultVi": "đầu học kỳ trước",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "presentation_topic",
+        "labelVi": "Chủ đề bài nói",
+        "placeholderVi": "Ví dụ: thói quen đọc sách / cách giảm rác thải nhựa",
+        "illustrativeDefaultEn": "how urban parks support mental well-being",
+        "illustrativeDefaultVi": "cách công viên đô thị hỗ trợ sức khỏe tinh thần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "audience_size",
+        "labelVi": "Quy mô người nghe",
+        "placeholderVi": "Ví dụ: khoảng ba mươi sinh viên / cả nhóm",
+        "illustrativeDefaultEn": "around thirty classmates and our lecturer",
+        "illustrativeDefaultVi": "khoảng ba mươi bạn cùng lớp và giảng viên",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "opening_hook",
+        "labelVi": "Câu mở đầu thu hút",
+        "placeholderVi": "Ví dụ: một câu hỏi ngắn về thói quen buổi tối",
+        "illustrativeDefaultEn": "a simple question asking who had walked outside that week",
+        "illustrativeDefaultVi": "một câu hỏi đơn giản xem tuần đó ai đã đi dạo ngoài trời",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "One time I gave a presentation despite feeling very nervous was {time_period} in {class_or_event}. My topic was {presentation_topic}, and I had to speak in front of {audience_size}. In the past, I used to write a full script and panic whenever I forgot one word. This time, I prepared only short keyword notes on a small card so I could speak naturally. Right before starting, I took a slow breath and opened with {opening_hook}. Once the first minute passed, my voice became steady, and I finished the whole talk clearly.",
+    "accessibleSentences": [
+      {
+        "en": "One time I gave a presentation despite feeling very nervous was {time_period} in {class_or_event}.",
+        "vi": "Một lần tôi thuyết trình dù ban đầu rất hồi hộp là vào {time_period} tại {class_or_event}.",
+        "notesVi": "Mở bài trực tiếp vào trải nghiệm."
+      },
+      {
+        "en": "My topic was {presentation_topic}, and I had to speak in front of {audience_size}.",
+        "vi": "Chủ đề của tôi là {presentation_topic}, và tôi phải nói trước {audience_size}.",
+        "notesVi": "Nêu rõ nội dung và đối tượng khán giả."
+      },
+      {
+        "en": "In the past, I used to write a full script and panic whenever I forgot one word.",
+        "vi": "Trước đây, tôi thường viết kịch bản đầy đủ rồi cuống lên mỗi khi quên một chữ.",
+        "notesVi": "Nêu vấn đề cũ để làm nổi bật thay đổi mới."
+      },
+      {
+        "en": "This time, I prepared only short keyword notes on a small card so I could speak naturally.",
+        "vi": "Lần này, tôi chỉ chuẩn bị các từ khóa ngắn trên một tấm thẻ nhỏ để có thể nói tự nhiên.",
+        "notesVi": "Chiến lược cốt lõi của câu chuyện."
+      },
+      {
+        "en": "Right before starting, I took a slow breath and opened with {opening_hook}.",
+        "vi": "Ngay trước khi bắt đầu, tôi hít một hơi chậm và mở lời bằng {opening_hook}.",
+        "notesVi": "Miêu tả cách xử lý khoảnh khắc hồi hộp nhất."
+      },
+      {
+        "en": "Once the first minute passed, my voice became steady, and I finished the whole talk clearly.",
+        "vi": "Qua phút đầu tiên, giọng tôi vững dần lại và tôi hoàn thành cả bài nói một cách rõ ràng.",
+        "notesVi": "Kết thúc tích cực và thực tế."
+      }
+    ],
+    "fullSpeakingVersionEn": "Speaking in front of a group used to terrify me, so one presentation I gave {time_period} in {class_or_event} stands out clearly in my memory. I had to present on {presentation_topic} in front of {audience_size}, and just thinking about it made my palms sweat. Usually, I made the mistake of memorizing every single sentence word for word, which meant my mind went blank the second I lost my place. That week, I forced myself to try a simpler approach: I wrote down just five bullet keywords per slide on an index card and practiced explaining them aloud as if talking to a friend. When my turn came, my heart was still racing, so I paused for two quiet seconds, breathed out slowly, and began with {opening_hook}. Seeing a few classmates nod right away helped me relax almost instantly. Instead of rushing to get off the stage, I kept a steady pace and made eye contact across the room. At the end, the feedback was encouraging, and I finally understood that preparation does not mean memorizing a robot script.",
+    "fullSentences": [
+      {
+        "en": "Speaking in front of a group used to terrify me, so one presentation I gave {time_period} in {class_or_event} stands out clearly in my memory.",
+        "vi": "Việc nói trước đám đông từng làm tôi rất sợ, nên một buổi thuyết trình vào {time_period} ở {class_or_event} vẫn in rõ trong trí nhớ của tôi.",
+        "notesVi": "'Stands out clearly in my memory' dùng tốt cho nhiều đề trải nghiệm."
+      },
+      {
+        "en": "I had to present on {presentation_topic} in front of {audience_size}, and just thinking about it made my palms sweat.",
+        "vi": "Tôi phải trình bày về {presentation_topic} trước {audience_size}, chỉ nghĩ tới thôi đã làm lòng bàn tay tôi đổ mồ hôi.",
+        "notesVi": "'Made my palms sweat' diễn đạt sự hồi hộp rất sinh động."
+      },
+      {
+        "en": "Usually, I made the mistake of memorizing every single sentence word for word, which meant my mind went blank the second I lost my place.",
+        "vi": "Thông thường, tôi mắc lỗi học thuộc từng câu từng chữ, điều đó khiến đầu óc tôi trống rỗng ngay giây phút quên mất mình đang nói tới đâu.",
+        "notesVi": "'My mind went blank' là thành ngữ tự nhiên, phổ biến."
+      },
+      {
+        "en": "That week, I forced myself to try a simpler approach: I wrote down just five bullet keywords per slide on an index card and practiced explaining them aloud as if talking to a friend.",
+        "vi": "Tuần đó, tôi tự buộc mình thử cách đơn giản hơn: chỉ ghi năm từ khóa gạch đầu dòng cho mỗi trang chiếu lên thẻ giấy và tập nói thành tiếng như đang trò chuyện với bạn.",
+        "notesVi": "Mô tả kỹ thuật chuẩn bị từ khóa rất sát thực tế."
+      },
+      {
+        "en": "When my turn came, my heart was still racing, so I paused for two quiet seconds, breathed out slowly, and began with {opening_hook}.",
+        "vi": "Khi tới lượt, tim tôi vẫn đập nhanh, nên tôi dừng lại hai giây yên lặng, thở ra chậm rãi và bắt đầu bằng {opening_hook}.",
+        "notesVi": "Hành động điều chỉnh nhịp thở trước khi nói."
+      },
+      {
+        "en": "Seeing a few classmates nod right away helped me relax almost instantly.",
+        "vi": "Nhìn thấy vài bạn gật đầu ngay lập tức giúp tôi dịu xuống gần như tức thì.",
+        "notesVi": "Phản hồi phi ngôn ngữ từ người nghe."
+      },
+      {
+        "en": "Instead of rushing to get off the stage, I kept a steady pace and made eye contact across the room.",
+        "vi": "Thay vì nói vội cho xong để xuống chỗ, tôi giữ nhịp độ ổn định và nhìn bao quát khắp phòng.",
+        "notesVi": "Thể hiện sự làm chủ tốc độ nói."
+      },
+      {
+        "en": "At the end, the feedback was encouraging, and I finally understood that preparation does not mean memorizing a robot script.",
+        "vi": "Cuối buổi, nhận xét nhận được rất tích cực, và cuối cùng tôi hiểu rằng chuẩn bị kỹ không có nghĩa là học thuộc một kịch bản cứng nhắc.",
+        "notesVi": "Bài học áp dụng được cho cả kỹ năng Speaking."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "made my palms sweat", "vi": "khiến lòng bàn tay tôi đổ mồ hôi" },
+      { "en": "my mind went blank", "vi": "đầu óc tôi bỗng trống rỗng" },
+      { "en": "word for word", "vi": "từng chữ một (học vẹt)" },
+      { "en": "bullet keywords on an index card", "vi": "gạch đầu dòng từ khóa trên thẻ ghi chú" },
+      { "en": "kept a steady pace", "vi": "giữ nhịp độ nói ổn định" },
+      { "en": "made eye contact across the room", "vi": "giao tiếp bằng mắt khắp phòng" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why is speaking from keywords better than memorizing a full speech?",
+        "questionVi": "Tại sao nói theo từ khóa lại tốt hơn học thuộc nguyên bài nói?",
+        "sampleAnswerEn": "Keywords keep your voice natural and flexible, so even if you forget one phrase, you can still explain the idea in your own words.",
+        "sampleAnswerVi": "Từ khóa giúp giọng nói tự nhiên và linh hoạt hơn, nên dù có quên một cụm từ thì bạn vẫn diễn đạt được ý bằng lời của mình."
+      },
+      {
+        "questionEn": "What helps you calm down right before speaking in public?",
+        "questionVi": "Điều gì giúp bạn bình tĩnh lại ngay trước khi nói trước đám đông?",
+        "sampleAnswerEn": "Taking two slow breaths before the first sentence and looking at one friendly listener usually slows my heartbeat down.",
+        "sampleAnswerVi": "Hít thở chậm hai nhịp trước câu đầu tiên và nhìn vào một người nghe thân thiện thường giúp nhịp tim tôi chậm lại."
+      },
+      {
+        "questionEn": "Should presentation skills be practiced more in school?",
+        "questionVi": "Kỹ năng thuyết trình có nên được luyện tập nhiều hơn ở trường học không?",
+        "sampleAnswerEn": "Yes, because explaining ideas clearly to others is useful in almost every workplace, not just in classrooms.",
+        "sampleAnswerVi": "Có, vì khả năng trình bày ý tưởng rõ ràng với người khác hữu ích trong hầu hết mọi môi trường làm việc, không chỉ trong lớp học."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bài thuyết trình ở {class_or_event} nói về chủ đề gì và trước bao nhiêu người?",
+      "Vì sao cách học thuộc từng chữ trước đây lại phản tác dụng?",
+      "Bạn đã dùng thẻ từ khóa và cách mở đầu {opening_hook} như thế nào?",
+      "Điều gì giúp bạn thư giãn ngay sau phút đầu tiên?"
+    ]
+  },
+  {
+    "id": "ps-22",
+    "group": "experiences",
+    "groupLabelVi": "Trải nghiệm và kỷ niệm",
+    "titleVi": "Quyết định thay đổi thói quen thức khuya kém hiệu quả",
+    "titleEn": "Changing an unproductive late-night routine",
+    "isNarrativeChronological": true,
+    "summaryVi": "Quá trình nhận ra tác hại của việc thức khuya lướt điện thoại, điều chỉnh dần giờ ngủ, đặt điện thoại xa giường và lấy lại sự tỉnh táo ổn định vào buổi sáng.",
+    "memoryKeywords": [
+      { "en": "unproductive late nights", "vi": "những đêm thức khuya kém hiệu quả" },
+      { "en": "mindless scrolling", "vi": "lướt điện thoại vô thức" },
+      { "en": "reset my body clock", "vi": "điều chỉnh lại đồng hồ sinh học" },
+      { "en": "leave the phone outside", "vi": "để điện thoại ngoài tầm với" },
+      { "en": "steady morning energy", "vi": "năng lượng ổn định vào buổi sáng" },
+      { "en": "gradual adjustment", "vi": "sự điều chỉnh từng bước" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Thói quen cũ: khoảng {time_period}, thường xuyên thức tới {old_bedtime} dù không làm được việc gì đáng kể.",
+      "Nguyên nhân chính: hay sa vào {night_distraction} khiến sáng hôm sau mệt mỏi và mất tập trung.",
+      "Quyết định thay đổi: đặt mục tiêu ngủ trước {new_bedtime} bằng cách chỉnh sớm dần mỗi tuần 20 phút.",
+      "Hành động thực tế: sạc điện thoại xa giường ngủ, đọc vài trang sách nhẹ trước khi tắt đèn.",
+      "Kết quả: chỉ sau vài tuần đã có {morning_benefit} và làm việc hiệu quả hơn hẳn ban ngày."
+    ],
+    "editableSlots": [
+      {
+        "key": "time_period",
+        "labelVi": "Thời điểm thay đổi thói quen",
+        "placeholderVi": "Ví dụ: đầu năm nay / vài tháng trước",
+        "illustrativeDefaultEn": "about six months ago",
+        "illustrativeDefaultVi": "khoảng sáu tháng trước",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "old_bedtime",
+        "labelVi": "Giờ đi ngủ cũ",
+        "placeholderVi": "Ví dụ: gần 2 giờ sáng",
+        "illustrativeDefaultEn": "around two in the morning",
+        "illustrativeDefaultVi": "khoảng hai giờ sáng",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "new_bedtime",
+        "labelVi": "Giờ đi ngủ mới",
+        "placeholderVi": "Ví dụ: 11 giờ 15 tối",
+        "illustrativeDefaultEn": "eleven-fifteen at night",
+        "illustrativeDefaultVi": "mười một giờ mười lăm tối",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "night_distraction",
+        "labelVi": "Thói quen gây mất ngủ ban đêm",
+        "placeholderVi": "Ví dụ: xem video ngắn và kiểm tra tin nhắn",
+        "illustrativeDefaultEn": "scrolling through short videos and random feeds on my phone",
+        "illustrativeDefaultVi": "lướt các video ngắn và bảng tin ngẫu nhiên trên điện thoại",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "morning_benefit",
+        "labelVi": "Lợi ích rõ nhất vào buổi sáng",
+        "placeholderVi": "Ví dụ: thức dậy nhẹ nhàng và tập trung đọc bài tốt hơn",
+        "illustrativeDefaultEn": "waking up clear-headed without needing extra coffee",
+        "illustrativeDefaultVi": "thức dậy tỉnh táo mà không cần uống thêm cà phê",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "One positive decision I made {time_period} was fixing my late-night routine. For months, I used to stay up until {old_bedtime}, mostly {night_distraction}. Even though I felt busy at night, I achieved very little and always woke up tired the next morning. I decided to shift my bedtime gradually toward {new_bedtime}. To make it work, I started charging my phone on my desk instead of beside my pillow and read a few paper pages before sleeping. Within three weeks, I noticed {morning_benefit}, and my daytime focus improved noticeably.",
+    "accessibleSentences": [
+      {
+        "en": "One positive decision I made {time_period} was fixing my late-night routine.",
+        "vi": "Một quyết định tích cực tôi thực hiện vào {time_period} là sửa lại thói quen thức khuya.",
+        "notesVi": "Mở bài rõ ràng, trúng trọng tâm thay đổi thói quen."
+      },
+      {
+        "en": "For months, I used to stay up until {old_bedtime}, mostly {night_distraction}.",
+        "vi": "Trong nhiều tháng, tôi thường thức tới {old_bedtime}, chủ yếu để {night_distraction}.",
+        "notesVi": "Chỉ ra nguyên nhân cụ thể gây thức khuya."
+      },
+      {
+        "en": "Even though I felt busy at night, I achieved very little and always woke up tired the next morning.",
+        "vi": "Dù cảm giác ban đêm vẫn bận rộn, tôi chẳng làm được bao nhiêu việc và sáng hôm sau luôn thức dậy mệt mỏi.",
+        "notesVi": "Làm rõ tính kém hiệu quả của thói quen cũ."
+      },
+      {
+        "en": "I decided to shift my bedtime gradually toward {new_bedtime}.",
+        "vi": "Tôi quyết định dịch chuyển giờ ngủ dần về mốc {new_bedtime}.",
+        "notesVi": "'Shift ... gradually' cho thấy sự điều chỉnh thực tế."
+      },
+      {
+        "en": "To make it work, I started charging my phone on my desk instead of beside my pillow and read a few paper pages before sleeping.",
+        "vi": "Để làm được điều đó, tôi bắt đầu sạc điện thoại trên bàn làm việc thay vì cạnh gối và đọc vài trang sách giấy trước khi ngủ.",
+        "notesVi": "Biện pháp vật lý đơn giản nhưng hiệu quả."
+      },
+      {
+        "en": "Within three weeks, I noticed {morning_benefit}, and my daytime focus improved noticeably.",
+        "vi": "Chỉ trong ba tuần, tôi nhận thấy {morning_benefit}, và khả năng tập trung ban ngày cải thiện rõ rệt.",
+        "notesVi": "Nêu kết quả đo lường được bằng cảm nhận hằng ngày."
+      }
+    ],
+    "fullSpeakingVersionEn": "If I talk about a lifestyle change that made a real difference to my daily focus, it would be breaking my late-night habit {time_period}. Before that, I fell into a cycle of staying awake until {old_bedtime} almost every night. I always told myself I worked better in the quiet hours, yet in reality most of that time went into {night_distraction}. The next morning, I would hit snooze three times and feel sluggish until noon. Eventually, I realized I was just borrowing energy from the next day. Rather than trying to jump straight to sleeping early overnight, I moved my schedule forward by twenty minutes every few days until I hit {new_bedtime}. The biggest rule was simple: my phone stayed across the room on my study desk after ten-thirty, and I switched to a dim lamp and a light book. The first few nights felt awkward because my brain wanted entertainment, but after two weeks my body clock adjusted. Soon I began {morning_benefit}, and tasks that used to drag on until midnight started getting finished before dinner.",
+    "fullSentences": [
+      {
+        "en": "If I talk about a lifestyle change that made a real difference to my daily focus, it would be breaking my late-night habit {time_period}.",
+        "vi": "Nếu nói về một thay đổi lối sống tạo khác biệt thật sự cho sự tập trung hằng ngày, đó là việc bỏ thói quen thức khuya vào {time_period}.",
+        "notesVi": "Mở bài mượt, tự nhiên."
+      },
+      {
+        "en": "Before that, I fell into a cycle of staying awake until {old_bedtime} almost every night.",
+        "vi": "Trước đó, tôi rơi vào vòng lặp thức đến {old_bedtime} gần như mỗi tối.",
+        "notesVi": "'Fell into a cycle of...' diễn tả thói quen lặp lại khó bỏ."
+      },
+      {
+        "en": "I always told myself I worked better in the quiet hours, yet in reality most of that time went into {night_distraction}.",
+        "vi": "Tôi luôn tự nhủ mình làm việc tốt hơn vào giờ yên tĩnh, nhưng thực tế phần lớn thời gian đó lại trôi vào {night_distraction}.",
+        "notesVi": "Nhận thức trung thực về thói quen."
+      },
+      {
+        "en": "The next morning, I would hit snooze three times and feel sluggish until noon.",
+        "vi": "Sáng hôm sau, tôi thường bấm tắt báo thức ba lần và thấy uể oải đến tận trưa.",
+        "notesVi": "'Hit snooze' và 'feel sluggish' rất đời thường."
+      },
+      {
+        "en": "Eventually, I realized I was just borrowing energy from the next day.",
+        "vi": "Cuối cùng, tôi nhận ra mình chỉ đang vay mượn năng lượng của ngày hôm sau.",
+        "notesVi": "Một câu nhận xét ngắn gọn, dễ nhớ."
+      },
+      {
+        "en": "Rather than trying to jump straight to sleeping early overnight, I moved my schedule forward by twenty minutes every few days until I hit {new_bedtime}.",
+        "vi": "Thay vì cố ép mình ngủ sớm ngay lập tức sau một đêm, tôi đẩy lịch ngủ sớm lên hai mươi phút sau mỗi vài ngày cho đến khi đạt mốc {new_bedtime}.",
+        "notesVi": "Cách triển khai từng bước thực tế."
+      },
+      {
+        "en": "The biggest rule was simple: my phone stayed across the room on my study desk after ten-thirty, and I switched to a dim lamp and a light book.",
+        "vi": "Quy tắc lớn nhất rất đơn giản: điện thoại nằm ở bàn học phía bên kia phòng sau mười giờ rưỡi, còn tôi chuyển sang đèn vàng dịu và một cuốn sách nhẹ nhàng.",
+        "notesVi": "Quy tắc rõ ràng giúp hình thành thói quen mới."
+      },
+      {
+        "en": "The first few nights felt awkward because my brain wanted entertainment, but after two weeks my body clock adjusted.",
+        "vi": "Vài đêm đầu thấy khá bứt rứt vì não vẫn quen tìm thứ giải trí, nhưng sau hai tuần đồng hồ sinh học của tôi đã thích nghi.",
+        "notesVi": "Kể cả giai đoạn khó khăn ban đầu để bài nói thuyết phục hơn."
+      },
+      {
+        "en": "Soon I began {morning_benefit}, and tasks that used to drag on until midnight started getting finished before dinner.",
+        "vi": "Chẳng bao lâu tôi bắt đầu {morning_benefit}, và những việc trước đây hay kéo dài tới nửa đêm nay được làm xong trước bữa tối.",
+        "notesVi": "Chốt lại bằng hiệu quả công việc ban ngày."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "fell into a cycle of staying up late", "vi": "rơi vào vòng lặp thức khuya" },
+      { "en": "hit snooze three times", "vi": "bấm hoãn báo thức ba lần" },
+      { "en": "feel sluggish until noon", "vi": "cảm thấy uể oải đến tận trưa" },
+      { "en": "borrowing energy from the next day", "vi": "vay mượn năng lượng của ngày hôm sau" },
+      { "en": "my body clock adjusted", "vi": "đồng hồ sinh học đã điều chỉnh" },
+      { "en": "tasks that used to drag on", "vi": "những công việc trước đây hay kéo dài lê thê" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do people find it hard to stop checking their phones at night?",
+        "questionVi": "Tại sao mọi người thấy khó ngừng kiểm tra điện thoại vào ban đêm?",
+        "sampleAnswerEn": "Because apps are built to keep offering new clips or messages endlessly, and night is often the only quiet time people feel free from duties.",
+        "sampleAnswerVi": "Vì các ứng dụng được thiết kế để liên tục đưa ra nội dung hoặc tin nhắn mới, và ban đêm thường là khoảng thời gian yên tĩnh hiếm hoi mà người ta thấy thoát khỏi trách nhiệm."
+      },
+      {
+        "questionEn": "Do you think getting enough sleep affects study efficiency?",
+        "questionVi": "Bạn có nghĩ ngủ đủ giấc ảnh hưởng đến hiệu quả học tập không?",
+        "sampleAnswerEn": "Definitely. When I sleep well, I remember new vocabulary much faster and make fewer careless mistakes.",
+        "sampleAnswerVi": "Chắc chắn có. Khi ngủ đủ, tôi nhớ từ vựng mới nhanh hơn nhiều và ít mắc lỗi bất cẩn hơn."
+      },
+      {
+        "questionEn": "What is one small change anyone can try to improve sleep?",
+        "questionVi": "Một thay đổi nhỏ nào mà ai cũng có thể thử để cải thiện giấc ngủ?",
+        "sampleAnswerEn": "Putting the charger outside the bedroom or at least away from the bed removes half the temptation immediately.",
+        "sampleAnswerVi": "Đặt dây sạc ngoài phòng ngủ hoặc ít nhất là xa giường ngủ sẽ giảm ngay một nửa cám dỗ cầm máy."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Trước {time_period}, bạn thường thức tới mấy giờ và làm gì vào ban đêm?",
+      "Vì sao bạn tự nhủ mình làm việc tốt ban đêm nhưng thực tế lại kém hiệu quả?",
+      "Bạn đã dịch giờ ngủ về {new_bedtime} bằng cách nào?",
+      "Quy tắc với điện thoại và kết quả buổi sáng {morning_benefit} là gì?"
+    ]
+  },
+  {
+    "id": "ps-23",
+    "group": "experiences",
+    "groupLabelVi": "Trải nghiệm và kỷ niệm",
+    "titleVi": "Khoảng thời gian kiên nhẫn chờ đợi một kết quả quan trọng",
+    "titleEn": "Waiting patiently for an important academic result",
+    "isNarrativeChronological": true,
+    "summaryVi": "Cách giữ tâm lý ổn định trong thời gian chờ kết quả học tập quan trọng bằng việc duy trì nhịp học và sinh hoạt hằng ngày thay vì liên tục kiểm tra email trong lo âu.",
+    "memoryKeywords": [
+      { "en": "period of uncertainty", "vi": "giai đoạn không chắc chắn" },
+      { "en": "refreshing my inbox", "vi": "tải lại hộp thư liên tục" },
+      { "en": "stick to a daily routine", "vi": "bám sát nhịp sinh hoạt hằng ngày" },
+      { "en": "focus on what I can control", "vi": "tập trung vào điều mình kiểm soát được" },
+      { "en": "stay grounded", "vi": "giữ tâm lý vững vàng" },
+      { "en": "calm acceptance", "vi": "sự đón nhận bình tĩnh" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Hoàn cảnh: vào {time_period}, sau khi hoàn thành {exam_or_application}, phải chờ kết quả trong {waiting_duration}.",
+      "Thử thách tinh thần: hai ngày đầu cứ mở điện thoại kiểm tra thông báo liên tục, khiến tâm trạng rất căng thẳng.",
+      "Cách điều chỉnh: tự quy định chỉ kiểm tra hộp thư một lần vào cuối ngày và tập trung vào {daily_anchor_task}.",
+      "Lợi ích của nhịp sinh hoạt đều: giữ tay chân và đầu óc bận rộn một cách lành mạnh, ngủ ngon hơn.",
+      "Ngày có kết quả: đón nhận tin tức với tâm thế bình tĩnh ({result_day_feeling}) và trân trọng thói quen kỷ luật."
+    ],
+    "editableSlots": [
+      {
+        "key": "exam_or_application",
+        "labelVi": "Kỳ thi hoặc hồ sơ đang chờ kết quả",
+        "placeholderVi": "Ví dụ: kỳ thi cuối kỳ / đơn xét học bổng",
+        "illustrativeDefaultEn": "my university entrance scholarship application",
+        "illustrativeDefaultVi": "hồ sơ xét học bổng đầu vào đại học",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "time_period",
+        "labelVi": "Thời điểm chờ đợi",
+        "placeholderVi": "Ví dụ: mùa hè hai năm trước / cuối năm ngoái",
+        "illustrativeDefaultEn": "a couple of years ago",
+        "illustrativeDefaultVi": "cách đây vài năm",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "waiting_duration",
+        "labelVi": "Thời gian chờ kết quả",
+        "placeholderVi": "Ví dụ: ba tuần / gần một tháng",
+        "illustrativeDefaultEn": "nearly three weeks",
+        "illustrativeDefaultVi": "gần ba tuần",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "daily_anchor_task",
+        "labelVi": "Việc học hoặc thói quen giữ nhịp hằng ngày",
+        "placeholderVi": "Ví dụ: ôn từ vựng mỗi sáng và tập thể dục nhẹ",
+        "illustrativeDefaultEn": "reading English articles every morning and helping with chores at home",
+        "illustrativeDefaultVi": "đọc báo tiếng Anh mỗi sáng và phụ giúp việc nhà",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "result_day_feeling",
+        "labelVi": "Cảm giác khi nhận kết quả",
+        "placeholderVi": "Ví dụ: nhẹ nhõm và mừng vì đã không lãng phí ba tuần",
+        "illustrativeDefaultEn": "relieved and glad I had not wasted those weeks worrying",
+        "illustrativeDefaultVi": "nhẹ nhõm và mừng vì đã không lãng phí mấy tuần đó chỉ để lo lắng",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A period when I had to be very patient happened {time_period} while waiting for the result of {exam_or_application}. The waiting period lasted {waiting_duration}, and for the first two days I kept refreshing my email every hour. Quickly, I saw that worrying would not change anything, so I set a rule to check my inbox only once at night. To stay calm, I stuck to a steady routine of {daily_anchor_task}. Keeping my days structured stopped my mind from overthinking. When the email finally arrived, I felt {result_day_feeling}.",
+    "accessibleSentences": [
+      {
+        "en": "A period when I had to be very patient happened {time_period} while waiting for the result of {exam_or_application}.",
+        "vi": "Một giai đoạn tôi phải rèn tính kiên nhẫn đã diễn ra vào {time_period} khi chờ kết quả của {exam_or_application}.",
+        "notesVi": "Mở bài trực tiếp cho đề bài về sự kiên nhẫn."
+      },
+      {
+        "en": "The waiting period lasted {waiting_duration}, and for the first two days I kept refreshing my email every hour.",
+        "vi": "Thời gian chờ kéo dài {waiting_duration}, và trong hai ngày đầu tôi cứ tải lại hộp thư mỗi tiếng một lần.",
+        "notesVi": "Tả phản ứng tự nhiên khi mới chờ đợi."
+      },
+      {
+        "en": "Quickly, I saw that worrying would not change anything, so I set a rule to check my inbox only once at night.",
+        "vi": "Chẳng mấy chốc, tôi nhận ra lo lắng không thay đổi được gì, nên tôi đặt quy tắc chỉ kiểm tra hộp thư một lần vào buổi tối.",
+        "notesVi": "Quy tắc đơn giản giúp cắt vòng lặp lo âu."
+      },
+      {
+        "en": "To stay calm, I stuck to a steady routine of {daily_anchor_task}.",
+        "vi": "Để giữ bình tĩnh, tôi bám sát thói quen đều đặn là {daily_anchor_task}.",
+        "notesVi": "Nêu điểm tựa sinh hoạt cụ thể."
+      },
+      {
+        "en": "Keeping my days structured stopped my mind from overthinking.",
+        "vi": "Việc giữ cho mỗi ngày có cấu trúc rõ ràng đã ngăn đầu óc tôi suy nghĩ quá đà.",
+        "notesVi": "Giải thích tác dụng của thói quen."
+      },
+      {
+        "en": "When the email finally arrived, I felt {result_day_feeling}.",
+        "vi": "Khi email thông báo cuối cùng cũng tới, tôi cảm thấy {result_day_feeling}.",
+        "notesVi": "Kết lại cảm xúc nhẹ nhàng."
+      }
+    ],
+    "fullSpeakingVersionEn": "Waiting for something you care about can be surprisingly exhausting, and I learned that firsthand {time_period} after submitting {exam_or_application}. The official announcement was set to take {waiting_duration}, which sounded short on paper but felt endless in reality. During the first couple of days, I found myself refreshing my email and checking group chats ten times a day, hoping someone had heard early news. All that checking left me restless and unable to focus on anything else. Eventually, I reminded myself that the outcome was already out of my hands, so I needed to focus on what I could still control. I turned off email notifications on my phone and agreed with myself to check only once after dinner. In the meantime, I built a predictable daily schedule centered on {daily_anchor_task}. Having small, concrete tasks to complete every day kept me grounded and gave me a sense of normal progress. By the time the result finally came through, I felt {result_day_feeling}. That experience taught me that patience is not just sitting still; it is keeping your regular habits alive while things are uncertain.",
+    "fullSentences": [
+      {
+        "en": "Waiting for something you care about can be surprisingly exhausting, and I learned that firsthand {time_period} after submitting {exam_or_application}.",
+        "vi": "Chờ đợi điều mình thực sự quan tâm đôi khi mệt mỏi đến bất ngờ, và tôi đã trải qua điều đó vào {time_period} sau khi nộp {exam_or_application}.",
+        "notesVi": "'Learned that firsthand' nghĩa là tự mình trải nghiệm trực tiếp."
+      },
+      {
+        "en": "The official announcement was set to take {waiting_duration}, which sounded short on paper but felt endless in reality.",
+        "vi": "Thông báo chính thức dự kiến mất {waiting_duration}, nghe trên giấy thì ngắn nhưng ngoài thực tế lại thấy dài dằng dặc.",
+        "notesVi": "Tương phản 'on paper' và 'in reality' rất tự nhiên."
+      },
+      {
+        "en": "During the first couple of days, I found myself refreshing my email and checking group chats ten times a day, hoping someone had heard early news.",
+        "vi": "Trong vài ngày đầu, tôi thấy mình cứ tải lại email và mở nhóm trò chuyện chục lần mỗi ngày, hy vọng có ai đó nghe được tin sớm.",
+        "notesVi": "Chi tiết đời thường ai cũng dễ đồng cảm."
+      },
+      {
+        "en": "All that checking left me restless and unable to focus on anything else.",
+        "vi": "Việc kiểm tra liên tục đó khiến tôi bồn chồn và không thể tập trung vào việc gì khác.",
+        "notesVi": "Nêu hệ quả trực tiếp lên tâm lý."
+      },
+      {
+        "en": "Eventually, I reminded myself that the outcome was already out of my hands, so I needed to focus on what I could still control.",
+        "vi": "Cuối cùng, tôi tự nhắc mình rằng kết quả đã nằm ngoài tầm tay rồi, nên cần tập trung vào những gì mình vẫn kiểm soát được.",
+        "notesVi": "'Out of my hands' là cụm nói tự nhiên về việc không thể can thiệp."
+      },
+      {
+        "en": "I turned off email notifications on my phone and agreed with myself to check only once after dinner.",
+        "vi": "Tôi tắt thông báo email trên điện thoại và tự giao kèo chỉ kiểm tra đúng một lần sau bữa tối.",
+        "notesVi": "Hành động cụ thể để quản lý sự lo lắng."
+      },
+      {
+        "en": "In the meantime, I built a predictable daily schedule centered on {daily_anchor_task}.",
+        "vi": "Trong lúc đó, tôi giữ một lịch trình hằng ngày dễ đoán xoay quanh {daily_anchor_task}.",
+        "notesVi": "'Predictable daily schedule' nghe rất tự nhiên."
+      },
+      {
+        "en": "Having small, concrete tasks to complete every day kept me grounded and gave me a sense of normal progress.",
+        "vi": "Có những đầu việc nhỏ cụ thể để hoàn thành mỗi ngày giúp tôi giữ vững tâm lý và cảm thấy mọi thứ vẫn tiến triển bình thường.",
+        "notesVi": "'Kept me grounded' diễn tả sự ổn định tinh thần."
+      },
+      {
+        "en": "By the time the result finally came through, I felt {result_day_feeling}.",
+        "vi": "Đến lúc kết quả cuối cùng được gửi về, tôi cảm thấy {result_day_feeling}.",
+        "notesVi": "'Came through' hay dùng cho kết quả hoặc tin tức."
+      },
+      {
+        "en": "That experience taught me that patience is not just sitting still; it is keeping your regular habits alive while things are uncertain.",
+        "vi": "Trải nghiệm đó dạy tôi rằng kiên nhẫn không chỉ là ngồi yên chờ; đó là duy trì các thói quen đều đặn ngay cả khi mọi thứ còn chưa rõ ràng.",
+        "notesVi": "Câu đúc kết sâu sắc nhưng vẫn giản dị."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "sounded short on paper", "vi": "nghe trên lý thuyết thì ngắn" },
+      { "en": "out of my hands", "vi": "nằm ngoài tầm kiểm soát của tôi" },
+      { "en": "focus on what I can control", "vi": "tập trung vào điều mình kiểm soát được" },
+      { "en": "kept me grounded", "vi": "giúp tôi giữ tâm lý vững vàng" },
+      { "en": "a sense of normal progress", "vi": "cảm giác tiến triển bình thường" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why do many people become impatient when waiting for news today?",
+        "questionVi": "Vì sao ngày nay nhiều người dễ mất kiên nhẫn khi chờ đợi tin tức?",
+        "sampleAnswerEn": "We are used to instant replies and fast delivery, so waiting days or weeks for a human decision feels unusually slow.",
+        "sampleAnswerVi": "Chúng ta đã quen với phản hồi tức thì và giao hàng nhanh, nên việc chờ nhiều ngày hoặc nhiều tuần cho một quyết định trở nên chậm một cách bất thường."
+      },
+      {
+        "questionEn": "Is staying busy a good way to handle uncertainty?",
+        "questionVi": "Giữ bản thân bận rộn có phải cách hay để đối mặt với sự bất định không?",
+        "sampleAnswerEn": "Yes, as long as it is calm, meaningful activity like studying or exercise rather than mindless distraction.",
+        "sampleAnswerVi": "Có, miễn đó là hoạt động điềm tĩnh và có ích như học tập hay vận động chứ không phải chỉ làm cho quên đi một cách vô thức."
+      },
+      {
+        "questionEn": "When is patience most important in learning?",
+        "questionVi": "Khi nào sự kiên nhẫn quan trọng nhất trong việc học?",
+        "sampleAnswerEn": "It matters most during plateau stages, when daily practice does not immediately show up as higher test scores.",
+        "sampleAnswerVi": "Nó quan trọng nhất ở giai đoạn chững lại, khi việc luyện tập hằng ngày chưa thể hiện ngay thành điểm số cao hơn."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Bạn phải chờ kết quả của {exam_or_application} trong bao lâu?",
+      "Hai ngày đầu bạn làm gì khiến bản thân bồn chồn?",
+      "Quy tắc kiểm tra email và thói quen {daily_anchor_task} giúp ích thế nào?",
+      "Định nghĩa về sự kiên nhẫn ở cuối bài nói là gì?"
+    ]
+  },
+  {
+    "id": "ps-24",
+    "group": "experiences",
+    "groupLabelVi": "Trải nghiệm và kỷ niệm",
+    "titleVi": "Một lựa chọn khó khăn giữa học nhanh và học chắc nền tảng",
+    "titleEn": "A difficult choice between rushing and building basics",
+    "isNarrativeChronological": true,
+    "summaryVi": "Quyết định khó khăn khi chọn dành thêm thời gian củng cố kiến thức nền tảng thay vì chạy theo mẹo học nhanh và các đường tắt ngắn hạn.",
+    "memoryKeywords": [
+      { "en": "build a solid foundation", "vi": "xây dựng nền tảng vững chắc" },
+      { "en": "chase quick shortcuts", "vi": "chạy theo đường tắt nhanh chóng" },
+      { "en": "steep learning curve", "vi": "quá trình học ban đầu khá dốc và khó" },
+      { "en": "step back and review basics", "vi": "lùi lại một bước để ôn nền tảng" },
+      { "en": "pay off in the long run", "vi": "mang lại kết quả xứng đáng về lâu dài" },
+      { "en": "resist peer pressure", "vi": "không bị cuốn theo áp lực bạn bè" }
+    ],
+    "oneMinuteOutlineVi": [
+      "Bối cảnh: vào {time_period}, khi học {skill_or_subject}, đứng trước hai lựa chọn rõ ràng.",
+      "Sự cám dỗ của đường tắt: thấy nhiều người chọn {tempting_shortcut} để làm bài trông nhanh hơn ngay lập tức.",
+      "Nhận thức thực tế: phát hiện bản thân còn hổng kiến thức gốc, nếu nhảy cóc sẽ nhanh chóng kẹt ở phần nâng cao.",
+      "Quyết định khó khăn: chấp nhận chậm lại vài tuần để tập trung vào {foundation_method} dù ban đầu thấy hơi nản.",
+      "Kết quả: về sau nhận được {later_payoff} và tự tin xử lý được các dạng bài mới."
+    ],
+    "editableSlots": [
+      {
+        "key": "skill_or_subject",
+        "labelVi": "Môn học hoặc kỹ năng",
+        "placeholderVi": "Ví dụ: tiếng Anh / lập trình / toán ứng dụng",
+        "illustrativeDefaultEn": "English writing and speaking",
+        "illustrativeDefaultVi": "kỹ năng viết và nói tiếng Anh",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "time_period",
+        "labelVi": "Thời điểm đưa ra lựa chọn",
+        "placeholderVi": "Ví dụ: năm ngoái / đầu học kỳ hai",
+        "illustrativeDefaultEn": "about a year ago",
+        "illustrativeDefaultVi": "khoảng một năm trước",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "tempting_shortcut",
+        "labelVi": "Cách học tắt hấp dẫn lúc đó",
+        "placeholderVi": "Ví dụ: học thuộc bài mẫu có sẵn hoặc mẹo đoán đáp án",
+        "illustrativeDefaultEn": "memorizing ready-made sample paragraphs and fancy vocabulary lists",
+        "illustrativeDefaultVi": "học thuộc các đoạn văn mẫu có sẵn và danh sách từ vựng cầu kỳ",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "foundation_method",
+        "labelVi": "Cách học nền tảng bạn đã chọn",
+        "placeholderVi": "Ví dụ: sửa lỗi ngữ pháp cơ bản và luyện cấu trúc câu ngắn rõ ràng",
+        "illustrativeDefaultEn": "fixing basic sentence grammar and practicing clear, simple structures",
+        "illustrativeDefaultVi": "sửa ngữ pháp câu cơ bản và luyện các cấu trúc rõ ràng, mạch lạc",
+        "isUnconfirmedPlaceholder": true
+      },
+      {
+        "key": "later_payoff",
+        "labelVi": "Thành quả nhận lại về sau",
+        "placeholderVi": "Ví dụ: tự viết được câu đúng khi gặp đề hoàn toàn mới",
+        "illustrativeDefaultEn": "I could express unfamiliar topics accurately without freezing",
+        "illustrativeDefaultVi": "tôi có thể diễn đạt các chủ đề lạ một cách chính xác mà không bị khựng",
+        "isUnconfirmedPlaceholder": true
+      }
+    ],
+    "accessibleVersionEn": "A difficult choice I had to make {time_period} was deciding how to study {skill_or_subject}. Many people around me were using {tempting_shortcut} to get quick results, and I felt tempted to copy them. However, I noticed that whenever I faced a new question, my basics were too weak to adapt. So I chose the slower path and spent extra weeks on {foundation_method}. At first, my progress seemed invisible compared to others. Over time, though, that decision paid off because {later_payoff}.",
+    "accessibleSentences": [
+      {
+        "en": "A difficult choice I had to make {time_period} was deciding how to study {skill_or_subject}.",
+        "vi": "Một lựa chọn khó khăn mà tôi phải đưa ra vào {time_period} là quyết định cách học {skill_or_subject}.",
+        "notesVi": "Mở bài trực tiếp nêu rõ quyết định học tập."
+      },
+      {
+        "en": "Many people around me were using {tempting_shortcut} to get quick results, and I felt tempted to copy them.",
+        "vi": "Nhiều người xung quanh tôi dùng cách {tempting_shortcut} để thấy kết quả nhanh, và tôi từng rất muốn làm theo.",
+        "notesVi": "Thể hiện áp lực và sự hấp dẫn của đường tắt."
+      },
+      {
+        "en": "However, I noticed that whenever I faced a new question, my basics were too weak to adapt.",
+        "vi": "Tuy nhiên, tôi nhận ra mỗi khi gặp câu hỏi mới, nền tảng của mình quá yếu nên không xoay xở được.",
+        "notesVi": "Lý do thực tế buộc phải thay đổi."
+      },
+      {
+        "en": "So I chose the slower path and spent extra weeks on {foundation_method}.",
+        "vi": "Vì vậy tôi chọn con đường chậm hơn và dành thêm nhiều tuần cho việc {foundation_method}.",
+        "notesVi": "Quyết định cốt lõi của câu chuyện."
+      },
+      {
+        "en": "At first, my progress seemed invisible compared to others.",
+        "vi": "Ban đầu, sự tiến bộ của tôi có vẻ chẳng thấy đâu so với người khác.",
+        "notesVi": "Nêu rõ mặt khó chịu của lựa chọn đúng."
+      },
+      {
+        "en": "Over time, though, that decision paid off because {later_payoff}.",
+        "vi": "Dù vậy, theo thời gian quyết định đó đã xứng đáng vì {later_payoff}.",
+        "notesVi": "Kết lại bằng hiệu quả dài hạn."
+      }
+    ],
+    "fullSpeakingVersionEn": "One of the toughest learning decisions I made {time_period} was choosing to slow down instead of rushing ahead with {skill_or_subject}. At that stage, I felt real pressure to show fast progress, especially when classmates were talking about {tempting_shortcut}. Honestly, taking a shortcut looked very attractive because it promised quick confidence with half the effort. Yet every time I tried an unfamiliar task on my own, I got stuck and realized my core understanding was shaky. After thinking about it for a weekend, I decided to put advanced tricks aside and invest two full months into {foundation_method}. Those first few weeks were genuinely discouraging. While other people were showing off complicated material, I felt like I was back at square one doing simple drills. Still, I trusted the process and kept practicing steadily for forty minutes a day. Slowly, things started clicking together, and a few months later I saw the real difference: {later_payoff}. That choice taught me that strong basics always travel farther than fragile shortcuts.",
+    "fullSentences": [
+      {
+        "en": "One of the toughest learning decisions I made {time_period} was choosing to slow down instead of rushing ahead with {skill_or_subject}.",
+        "vi": "Một trong những quyết định học tập khó nhất tôi từng đưa ra vào {time_period} là chọn đi chậm lại thay vì vội vàng chạy tiếp với {skill_or_subject}.",
+        "notesVi": "Câu mở có trọng lượng và đúng tinh thần đề bài."
+      },
+      {
+        "en": "At that stage, I felt real pressure to show fast progress, especially when classmates were talking about {tempting_shortcut}.",
+        "vi": "Ở giai đoạn đó, tôi chịu áp lực phải cho thấy tiến bộ nhanh, nhất là khi bạn bè xung quanh đều bàn về {tempting_shortcut}.",
+        "notesVi": "Nêu bối cảnh áp lực từ môi trường xung quanh."
+      },
+      {
+        "en": "Honestly, taking a shortcut looked very attractive because it promised quick confidence with half the effort.",
+        "vi": "Thật lòng mà nói, đi đường tắt trông rất hấp dẫn vì nó hứa hẹn sự tự tin nhanh chóng với chỉ một nửa công sức.",
+        "notesVi": "Thừa nhận lý do khiến lựa chọn trở nên khó khăn."
+      },
+      {
+        "en": "Yet every time I tried an unfamiliar task on my own, I got stuck and realized my core understanding was shaky.",
+        "vi": "Thế nhưng mỗi lần tự làm một bài mới hoàn toàn, tôi lại bị khựng và nhận ra phần hiểu cốt lõi của mình còn rất lung lay.",
+        "notesVi": "'Shaky' diễn tả nền tảng chưa vững rất chuẩn."
+      },
+      {
+        "en": "After thinking about it for a weekend, I decided to put advanced tricks aside and invest two full months into {foundation_method}.",
+        "vi": "Sau một cuối tuần suy nghĩ, tôi quyết định gác các mẹo nâng cao sang một bên và đầu tư trọn hai tháng vào {foundation_method}.",
+        "notesVi": "'Put ... aside' và 'invest ... into' tạo sắc thái dứt khoát."
+      },
+      {
+        "en": "Those first few weeks were genuinely discouraging.",
+        "vi": "Vài tuần đầu tiên thật sự khá nản lòng.",
+        "notesVi": "Câu ngắn tạo nhịp điệu tự nhiên khi nói."
+      },
+      {
+        "en": "While other people were showing off complicated material, I felt like I was back at square one doing simple drills.",
+        "vi": "Trong khi người khác khoe những phần phức tạp, tôi lại có cảm giác như quay về vạch xuất phát làm các bài tập đơn giản.",
+        "notesVi": "'Back at square one' là thành ngữ tự nhiên."
+      },
+      {
+        "en": "Still, I trusted the process and kept practicing steadily for forty minutes a day.",
+        "vi": "Dù vậy, tôi tin vào lộ trình này và tiếp tục luyện tập đều đặn bốn mươi phút mỗi ngày.",
+        "notesVi": "Thể hiện sự kiên trì."
+      },
+      {
+        "en": "Slowly, things started clicking together, and a few months later I saw the real difference: {later_payoff}.",
+        "vi": "Dần dần, mọi thứ bắt đầu khớp lại với nhau, và vài tháng sau tôi thấy rõ sự khác biệt: {later_payoff}.",
+        "notesVi": "'Clicking together' diễn tả khoảnh khắc hiểu thông suốt."
+      },
+      {
+        "en": "That choice taught me that strong basics always travel farther than fragile shortcuts.",
+        "vi": "Lựa chọn đó dạy tôi rằng nền tảng vững luôn đi xa hơn những đường tắt mong manh.",
+        "notesVi": "Thông điệp kết bài cô đọng, không sáo rỗng."
+      }
+    ],
+    "reusableChunks": [
+      { "en": "my core understanding was shaky", "vi": "phần hiểu cốt lõi của tôi còn chưa vững" },
+      { "en": "put advanced tricks aside", "vi": "gác các mẹo nâng cao sang một bên" },
+      { "en": "back at square one", "vi": "quay lại vạch xuất phát" },
+      { "en": "things started clicking together", "vi": "mọi thứ bắt đầu kết nối thông suốt" },
+      { "en": "strong basics travel farther than fragile shortcuts", "vi": "nền tảng vững đi xa hơn đường tắt mong manh" }
+    ],
+    "followUpQuestions": [
+      {
+        "questionEn": "Why are shortcuts so appealing to learners today?",
+        "questionVi": "Vì sao đường tắt học nhanh lại hấp dẫn người học ngày nay đến vậy?",
+        "sampleAnswerEn": "People often face tight exam deadlines and see fast success stories online, so slow foundational work feels less exciting at first.",
+        "sampleAnswerVi": "Mọi người thường đối mặt với hạn thi gấp gáp và thấy nhiều câu chuyện thành công nhanh trên mạng, nên việc xây nền tảng chậm rãi ban đầu kém hấp dẫn hơn."
+      },
+      {
+        "questionEn": "How can someone tell if they need to go back and review the basics?",
+        "questionVi": "Làm sao biết lúc nào mình cần quay lại ôn phần cơ bản?",
+        "sampleAnswerEn": "A clear sign is when you keep making the same small mistakes even after learning advanced rules, or when slight changes in a question confuse you.",
+        "sampleAnswerVi": "Dấu hiệu rõ nhất là khi bạn cứ lặp lại những lỗi nhỏ giống nhau dù đã học kiến thức nâng cao, hoặc bị lúng túng chỉ vì đề bài đổi cách hỏi một chút."
+      },
+      {
+        "questionEn": "Does building basics take more discipline than cramming?",
+        "questionVi": "Việc xây dựng nền tảng có đòi hỏi nhiều kỷ luật hơn học nhồi nhét không?",
+        "sampleAnswerEn": "Yes, because foundational study rarely gives instant excitement; it requires showing up calmly every day before results appear.",
+        "sampleAnswerVi": "Có, vì học nền tảng hiếm khi mang lại cảm giác phấn khích tức thì; nó đòi hỏi bạn phải kiên trì mỗi ngày trước khi kết quả hiện rõ."
+      }
+    ],
+    "blindRecallPromptsVi": [
+      "Khi học {skill_or_subject}, đường tắt nào khiến bạn suýt làm theo?",
+      "Dấu hiệu nào cho thấy nền tảng của bạn chưa đủ vững?",
+      "Vì sao vài tuần đầu theo phương pháp {foundation_method} lại thấy nản?",
+      "Kết quả {later_payoff} chứng minh điều gì ở cuối câu chuyện?"
+    ]
+  }
+]

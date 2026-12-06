@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "whatif-010",
+    "kind": "what_if",
+    "domain": "neuroscience",
+    "title": "What If Nobody Needed to Sleep?",
+    "questionHookEn": "If humans never felt sleepy, could our brains still stay sharp and organized around the clock?",
+    "questionHookVi": "Nếu con người không bao giờ buồn ngủ, liệu bộ não có thể giữ được sự minh mẫn và ngăn nắp suốt ngày đêm không?",
+    "assumptionsEn": [
+      "Assume humans lose the sensation of drowsiness and can stay physically awake for 24 hours a day.",
+      "Assume basic brain biochemistry, including neural firing and metabolic waste buildup, still follows known biology."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-no-sleep",
+    "sections": [
+      {
+        "id": "wif010-s1",
+        "originalEn": "Staying awake all night sounds like a huge gift of extra time, yet sleep does far more than simply rest tired muscles. During deep sleep, fluid moves more freely between brain cells through the glymphatic system, helping flush out metabolic byproducts that build up during hours of active thinking.",
+        "simpleEn": "Being awake all night sounds useful, but sleep does more than rest your body. In deep sleep, fluid flows more easily between brain cells and helps wash away daily chemical waste.",
+        "meaningChunks": [
+          {
+            "chunkEn": "does far more than simply rest tired muscles",
+            "roleOrMeaningVi": "nhấn mạnh rằng giấc ngủ đảm nhiệm nhiều vai trò sâu hơn việc chỉ giúp cơ bắp nghỉ ngơi",
+            "simpleNoteEn": "Contrasts a common assumption with deeper biological functions."
+          },
+          {
+            "chunkEn": "helping flush out metabolic byproducts",
+            "roleOrMeaningVi": "diễn tả quá trình hỗ trợ đẩy các chất thải trao đổi chất tích tụ khỏi mô não",
+            "simpleNoteEn": "Describes waste removal between active brain cells."
+          }
+        ],
+        "viMeaning": "Thức suốt đêm nghe như một món quà thời gian khổng lồ, nhưng giấc ngủ làm được nhiều hơn việc chỉ cho cơ bắp mệt mỏi nghỉ ngơi. Trong giấc ngủ sâu, dịch não tủy di chuyển thông thoáng hơn giữa các tế bào thần kinh qua hệ thống glymphatic, giúp rửa trôi các sản phẩm phụ trao đổi chất tích tụ sau nhiều giờ tư duy liên tục.",
+        "vocabNotes": [
+          {
+            "termEn": "metabolic byproducts",
+            "meaningInContextVi": "chất thải sinh ra từ quá trình trao đổi chất",
+            "simpleEn": "leftover chemicals made when cells use energy",
+            "collocationEn": "clear metabolic byproducts"
+          },
+          {
+            "termEn": "flush out",
+            "meaningInContextVi": "rửa trôi, đẩy ra ngoài",
+            "simpleEn": "to wash away unwanted material using fluid",
+            "collocationEn": "flush out cellular waste"
+          }
+        ]
+      },
+      {
+        "id": "wif010-s2",
+        "originalEn": "A sleepless brain would also face a memory traffic jam unless it evolved an awake cleaning mode. Sleep helps weaken less important neural connections so key memories stand out cleanly; without that quiet sorting period, focus would blur and societies would likely still schedule daily low-stimulus rest hours.",
+        "simpleEn": "Without sleep, the brain would also struggle to sort memories. Sleep trims weak connections so important memories stay clear, so humans might still need quiet downtime every day.",
+        "meaningChunks": [
+          {
+            "chunkEn": "unless it evolved an awake cleaning mode",
+            "roleOrMeaningVi": "đưa ra điều kiện giả định rằng não phải tiến hóa một chế độ dọn dẹp ngay khi thức",
+            "simpleNoteEn": "Sets the condition needed to avoid overload."
+          },
+          {
+            "chunkEn": "weaken less important neural connections so key memories stand out cleanly",
+            "roleOrMeaningVi": "giải thích cơ chế cắt tỉa liên kết thần kinh phụ để làm nổi bật ký ức quan trọng",
+            "simpleNoteEn": "Shows how synaptic pruning keeps memory organized."
+          }
+        ],
+        "viMeaning": "Một bộ não không ngủ cũng sẽ đối mặt với tình trạng tắc nghẽn ký ức trừ khi nó tiến hóa được cơ chế dọn dẹp ngay lúc thức. Giấc ngủ giúp làm yếu bớt những kết nối thần kinh ít quan trọng để các ký ức cốt lõi nổi bật rõ ràng; nếu thiếu khoảng thời gian phân loại yên tĩnh đó, sự tập trung sẽ mờ nhòa và xã hội có lẽ vẫn phải sắp xếp giờ nghỉ ít kích thích mỗi ngày.",
+        "vocabNotes": [
+          {
+            "termEn": "low-stimulus",
+            "meaningInContextVi": "ít kích thích giác quan và thông tin",
+            "simpleEn": "calm and quiet, with few sights or sounds to process",
+            "collocationEn": "low-stimulus environment"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Neuroscience findings indicate that deep sleep accelerates interstitial fluid exchange for waste clearance and supports synaptic downscaling; eliminating sleep without replacing these processes would impair cognition.",
+    "sources": [
+      {
+        "title": "Brain waste clearance and synaptic maintenance during sleep",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif010-1",
+        "type": "cause_effect",
+        "promptEn": "Why would a brain that never sleeps still struggle if it lacked a replacement maintenance process?",
+        "promptVi": "Vì sao bộ não không bao giờ ngủ vẫn gặp khó khăn nếu thiếu một cơ chế bảo trì thay thế?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Cellular waste and unneeded neural links would build up without quiet sorting and clearance."
+          },
+          {
+            "id": "b",
+            "textEn": "Human muscles would permanently lose the ability to move after 24 hours."
+          },
+          {
+            "id": "c",
+            "textEn": "Blood would stop carrying oxygen to the brain whenever the room stays bright."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Even without sleepiness, the brain still needs a way to clear metabolic waste and trim weak connections so important memories stay clear.",
+        "explanationVi": "Ngay cả khi không thấy buồn ngủ, não vẫn cần cơ chế rửa trôi chất thải trao đổi chất và tinh gọn các liên kết yếu để giữ ký ức rõ ràng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "If humans had 24 waking hours a day, would workdays grow longer or would people spend more time learning?",
+      "Why do people often overestimate how well they function on five hours of sleep?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How has modern technology changed the balance between work hours and rest in cities?",
+        "Should companies restrict late-night work messages to protect employee recovery?"
+      ],
+      "playbookIdeaKeywords": [
+        "glymphatic clearance",
+        "synaptic pruning",
+        "cognitive recovery"
+      ]
+    }
+  },
+  {
+    "id": "whatif-011",
+    "kind": "what_if",
+    "domain": "technology",
+    "title": "What If the Internet Stopped Working for a Day?",
+    "questionHookEn": "If every internet link dropped offline for 24 hours, would lights stay on while digital routines stalled?",
+    "questionHookVi": "Nếu toàn bộ kết nối internet ngừng hoạt động trong 24 giờ, liệu điện vẫn sáng trong khi các thói quen số bị chững lại không?",
+    "assumptionsEn": [
+      "Assume public internet routing, web servers, and mobile data networks pause simultaneously for exactly 24 hours.",
+      "Assume local electrical grids, water plants, and offline computers continue running without physical damage."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-no-internet",
+    "sections": [
+      {
+        "id": "wif011-s1",
+        "originalEn": "During a one-day outage, your home lights and refrigerator would normally keep running because core power stations use separate, private control networks rather than the public web. However, cloud-based work tools, instant messaging, and online maps would stop responding within seconds.",
+        "simpleEn": "If the internet stopped for one day, home lights and fridges would still work because power plants run on private local systems. Still, cloud apps, chat tools, and online maps would stop right away.",
+        "meaningChunks": [
+          {
+            "chunkEn": "use separate, private control networks rather than the public web",
+            "roleOrMeaningVi": "giải thích lý do hạ tầng điện vẫn chạy vì dùng mạng điều khiển tách biệt thay cho internet công cộng",
+            "simpleNoteEn": "Separates critical infrastructure from public internet routing."
+          },
+          {
+            "chunkEn": "would stop responding within seconds",
+            "roleOrMeaningVi": "diễn tả tốc độ gián đoạn gần như tức thời của các dịch vụ phụ thuộc đám mây",
+            "simpleNoteEn": "Shows immediate impact on cloud services."
+          }
+        ],
+        "viMeaning": "Trong một ngày mất mạng, đèn trong nhà và tủ lạnh thường vẫn hoạt động vì các nhà máy điện chủ chốt dùng mạng điều khiển riêng tách biệt chứ không chạy trên mạng công cộng. Tuy nhiên, công cụ làm việc đám mây, tin nhắn tức thời và bản đồ trực tuyến sẽ ngừng phản hồi chỉ trong vài giây.",
+        "vocabNotes": [
+          {
+            "termEn": "outage",
+            "meaningInContextVi": "sự cố gián đoạn dịch vụ tạm thời",
+            "simpleEn": "a temporary period when a system stops working",
+            "collocationEn": "network outage"
+          },
+          {
+            "termEn": "cloud-based",
+            "meaningInContextVi": "vận hành và lưu dữ liệu trên máy chủ từ xa qua mạng",
+            "simpleEn": "stored and run on remote internet servers",
+            "collocationEn": "cloud-based work tools"
+          }
+        ]
+      },
+      {
+        "id": "wif011-s2",
+        "originalEn": "Everyday commerce would slow down quickly because card readers, bank apps, and delivery scanners rely on live verification. Stores would switch back to cash and handwritten receipts, while hospitals and airports would rely on local backups and radio channels until normal routing returned.",
+        "simpleEn": "Shopping and shipping would slow down because card machines and delivery apps need live checks online. Shops would use cash and paper notes, while hospitals and airports would switch to local backups.",
+        "meaningChunks": [
+          {
+            "chunkEn": "rely on live verification",
+            "roleOrMeaningVi": "chỉ sự phụ thuộc vào bước kiểm tra dữ liệu trực tiếp qua máy chủ ngân hàng hoặc kho vận",
+            "simpleNoteEn": "Explains why digital payments pause offline."
+          },
+          {
+            "chunkEn": "rely on local backups and radio channels",
+            "roleOrMeaningVi": "nêu phương án dự phòng tại chỗ giúp cơ quan thiết yếu duy trì liên lạc an toàn",
+            "simpleNoteEn": "Shows built-in resilience in critical services."
+          }
+        ],
+        "viMeaning": "Hoạt động mua bán hằng ngày sẽ chậm lại nhanh chóng vì máy quẹt thẻ, ứng dụng ngân hàng và máy quét giao hàng đều phụ thuộc vào xác thực trực tuyến tức thời. Cửa hàng sẽ chuyển lại sang tiền mặt và hóa đơn viết tay, còn bệnh viện và sân bay sẽ dựa vào bản sao lưu nội bộ và kênh vô tuyến cho đến khi định tuyến bình thường trở lại.",
+        "vocabNotes": [
+          {
+            "termEn": "local backups",
+            "meaningInContextVi": "dữ liệu dự phòng lưu trữ ngay tại thiết bị hoặc máy chủ nội bộ",
+            "simpleEn": "saved copies kept on site instead of online",
+            "collocationEn": "switch to local backups"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Critical infrastructure typically runs on isolated or redundant telemetry links, whereas retail payments, cloud SaaS, and real-time logistics depend directly on public packet routing.",
+    "sources": [
+      {
+        "title": "How internet routing and offline critical infrastructure differ",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif011-1",
+        "type": "inference",
+        "promptEn": "What does a one-day internet shutdown reveal about modern city systems?",
+        "promptVi": "Việc mất internet trong một ngày cho thấy điều gì về các hệ thống đô thị hiện đại?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Payment and cloud workflows pause immediately, while isolated utilities and local backups keep core services running."
+          },
+          {
+            "id": "b",
+            "textEn": "Every household battery and water pipe stops working without Wi-Fi signals."
+          },
+          {
+            "id": "c",
+            "textEn": "Cash registers and paper records can no longer function when servers are offline."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Online payments and cloud apps depend on live servers, but power grids and emergency backups are built to work offline.",
+        "explanationVi": "Thanh toán trực tuyến và ứng dụng đám mây phụ thuộc vào máy chủ kết nối liên tục, còn lưới điện và bản sao lưu khẩn cấp được thiết kế để chạy ngoại tuyến."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How long could your school or workplace function smoothly without an internet connection?",
+      "Should cities keep cash payments and offline bus schedules available as backups?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Are modern societies too dependent on cashless payments and cloud software?",
+        "What offline skills remain valuable even in a highly connected world?"
+      ],
+      "playbookIdeaKeywords": [
+        "digital infrastructure",
+        "offline resilience",
+        "live verification"
+      ]
+    }
+  },
+  {
+    "id": "whatif-012",
+    "kind": "what_if",
+    "domain": "physics",
+    "title": "What If Humans Were as Small as Ants?",
+    "questionHookEn": "If you shrank to half a centimeter tall, would a single raindrop feel like a sticky trap?",
+    "questionHookVi": "Nếu bạn thu nhỏ lại chỉ còn cao nửa xăng-ti-mét, liệu một giọt mưa có trở thành cái bẫy dính chặt không?",
+    "assumptionsEn": [
+      "Assume an adult human scales down evenly by about 300 times in height to roughly 5.5 millimeters.",
+      "Assume the physical properties of air, water, gravity, and molecular diffusion remain unchanged."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-ant-size",
+    "sections": [
+      {
+        "id": "wif012-s1",
+        "originalEn": "When an object shrinks 300 times in length, its surface area drops 90,000 times, while its volume and mass drop 27 million times. Because muscle strength scales roughly with cross-sectional area rather than body weight, a tiny human could lift objects many times their own body weight and survive long falls with little injury.",
+        "simpleEn": "When you shrink 300 times, your weight drops much faster than your skin area or muscle area. That means a tiny person would be very strong for their size and would barely get hurt from a high fall.",
+        "meaningChunks": [
+          {
+            "chunkEn": "surface area drops 90,000 times, while its volume and mass drop 27 million times",
+            "roleOrMeaningVi": "so sánh tốc độ giảm khác biệt giữa diện tích bề mặt (bình phương) và khối lượng (lập phương) khi thu nhỏ kích thước",
+            "simpleNoteEn": "Illustrates the square-cube law with concrete numbers."
+          },
+          {
+            "chunkEn": "scales roughly with cross-sectional area rather than body weight",
+            "roleOrMeaningVi": "chỉ quy luật sức cơ phụ thuộc vào tiết diện ngang thay vì trọng lượng toàn thân",
+            "simpleNoteEn": "Explains why small creatures look unusually strong."
+          }
+        ],
+        "viMeaning": "Khi một vật thể thu nhỏ 300 lần về chiều dài, diện tích bề mặt giảm 90.000 lần, trong khi thể tích và khối lượng giảm tới 27 triệu lần. Vì sức mạnh cơ bắp tỷ lệ gần với diện tích tiết diện ngang hơn là trọng lượng cơ thể, một người tí hon có thể nhấc vật nặng gấp nhiều lần cơ thể mình và sống sót qua cú rơi cao mà ít bị thương.",
+        "vocabNotes": [
+          {
+            "termEn": "cross-sectional area",
+            "meaningInContextVi": "diện tích tiết diện cắt ngang của cơ bắp",
+            "simpleEn": "the flat area you see if you slice straight across a muscle",
+            "collocationEn": "scale with cross-sectional area"
+          },
+          {
+            "termEn": "body weight",
+            "meaningInContextVi": "trọng lượng cơ thể",
+            "simpleEn": "how heavy a living body is under gravity",
+            "collocationEn": "relative to body weight"
+          }
+        ]
+      },
+      {
+        "id": "wif012-s2",
+        "originalEn": "At ant scale, however, everyday physics turns hostile to warm-blooded bodies. Water's surface tension becomes stronger than tiny limbs, so taking a sip could pull a miniature human inside a droplet, while rapid heat loss and narrow airways would stop mammalian lungs from supplying enough oxygen.",
+        "simpleEn": "At ant size, everyday physics creates big dangers for human bodies. Water surface tension acts like glue that can trap tiny limbs, while fast heat loss and tiny airways would make breathing fail.",
+        "meaningChunks": [
+          {
+            "chunkEn": "turns hostile to warm-blooded bodies",
+            "roleOrMeaningVi": "diễn tả sự thay đổi khắc nghiệt của các lực vật lý nhỏ đối với sinh vật máu nóng",
+            "simpleNoteEn": "Signals a shift from advantages to survival limits."
+          },
+          {
+            "chunkEn": "pull a miniature human inside a droplet",
+            "roleOrMeaningVi": "mô tả tác động của sức căng bề mặt nước khi lực dính vượt xa trọng lực ở kích thước nhỏ",
+            "simpleNoteEn": "Shows how surface tension dominates at millimeter scale."
+          }
+        ],
+        "viMeaning": "Tuy nhiên, ở kích thước loài kiến, vật lý đời thường lại trở nên khắc nghiệt với cơ thể máu nóng. Sức căng bề mặt của nước trở nên mạnh hơn đôi tay tí hon, nên việc uống nước có thể kéo một người thu nhỏ vào trong giọt nước, đồng thời sự thất thoát nhiệt nhanh và đường thở quá hẹp sẽ khiến phổi động vật có vú không thể cung cấp đủ oxy.",
+        "vocabNotes": [
+          {
+            "termEn": "surface tension",
+            "meaningInContextVi": "sức căng bề mặt của chất lỏng",
+            "simpleEn": "the elastic pull at the outer skin of water",
+            "collocationEn": "water surface tension"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Under the square-cube law, scaling linear size by 1/300 reduces area by 1/90,000 and mass by 1/27,000,000, making surface tension and thermal loss dominant over gravity.",
+    "sources": [
+      {
+        "title": "Scaling laws, surface tension, and biological size limits",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif012-1",
+        "type": "cause_effect",
+        "promptEn": "Why does water become a sticky hazard at ant scale?",
+        "promptVi": "Vì sao nước trở thành mối nguy có tính kết dính ở kích thước bằng con kiến?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Surface tension acts across surface area and easily overpowers the tiny mass and limbs of an ant-sized body."
+          },
+          {
+            "id": "b",
+            "textEn": "Water molecules freeze instantly whenever they touch objects smaller than one centimeter."
+          },
+          {
+            "id": "c",
+            "textEn": "Gravity pulls much more strongly on tiny bodies than on full-sized humans."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "As mass shrinks with volume, surface forces like surface tension become much stronger relative to body weight and muscle force.",
+        "explanationVi": "Khi khối lượng giảm theo lập phương kích thước, các lực bề mặt như sức căng bề mặt trở nên áp đảo so với trọng lượng và lực cơ nhỏ bé."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do ants and beetles use breathing tubes along their bodies instead of lungs like humans?",
+      "Which everyday object in your room would become most dangerous if you were the size of an ant?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why do science documentaries often use extreme scale comparisons to explain physics?",
+        "How can studying insects inspire safer engineering designs for tiny robots?"
+      ],
+      "playbookIdeaKeywords": [
+        "square-cube law",
+        "surface tension",
+        "heat loss"
+      ]
+    }
+  },
+  {
+    "id": "whatif-013",
+    "kind": "what_if",
+    "domain": "everyday_science",
+    "title": "What If Ice Sank Instead of Floating?",
+    "questionHookEn": "If frozen water dropped to the bottom of every lake and sea, what would happen to Earth's oceans?",
+    "questionHookVi": "Nếu nước đóng băng chìm xuống đáy mọi hồ và đại dương, điều gì sẽ xảy ra với các vùng nước trên Trái Đất?",
+    "assumptionsEn": [
+      "Assume solid water ice becomes denser than liquid water, similar to how most solid metals sink in their own liquids.",
+      "Assume sunlight intensity and seasonal temperature swings on Earth stay unchanged."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-ice-sinks",
+    "sections": [
+      {
+        "id": "wif013-s1",
+        "originalEn": "Most liquids shrink and grow denser when they freeze, yet water behaves unusually. Below four degrees Celsius, hydrogen bonds push water molecules into an open crystal pattern, making ice about nine percent less dense than liquid water so it floats and insulates the water underneath.",
+        "simpleEn": "Most liquids get heavier when they freeze, but water is special. Its molecules form an open pattern when freezing, so ice is about nine percent lighter than liquid water and floats like a blanket on top.",
+        "meaningChunks": [
+          {
+            "chunkEn": "push water molecules into an open crystal pattern",
+            "roleOrMeaningVi": "mô tả cấu trúc tinh thể rỗng hơn được tạo ra bởi liên kết hydro khi nước đóng băng",
+            "simpleNoteEn": "Explains the molecular reason why ice floats."
+          },
+          {
+            "chunkEn": "floats and insulates the water underneath",
+            "roleOrMeaningVi": "nêu tác dụng giữ nhiệt của lớp băng nổi giúp phần nước bên dưới không đóng băng hoàn toàn",
+            "simpleNoteEn": "Shows how surface ice protects aquatic life in winter."
+          }
+        ],
+        "viMeaning": "Hầu hết chất lỏng co lại và đặc hơn khi đóng băng, nhưng nước lại có tính chất khác thường. Dưới 4 độ C, các liên kết hydro đẩy phân tử nước thành mạng tinh thể rỗng mở, khiến băng nhẹ hơn nước lỏng khoảng 9 phần trăm nên nổi lên và cách nhiệt cho lớp nước phía dưới.",
+        "vocabNotes": [
+          {
+            "termEn": "less dense",
+            "meaningInContextVi": "có khối lượng riêng nhỏ hơn, nhẹ hơn trên cùng một thể tích",
+            "simpleEn": "having less mass packed into the same amount of space",
+            "collocationEn": "less dense than liquid water"
+          },
+          {
+            "termEn": "insulate",
+            "meaningInContextVi": "cách nhiệt, hạn chế sự mất nhiệt",
+            "simpleEn": "to slow down heat escaping from something",
+            "collocationEn": "insulate the water underneath"
+          }
+        ]
+      },
+      {
+        "id": "wif013-s2",
+        "originalEn": "If ice sank instead, freezing surface water in winter would drop straight to the lake bed, leaving fresh liquid exposed to freezing air above. Over many winters, deep lakes and polar seas would build permanent ice layers from the bottom up because summer warmth stays near the surface and fails to melt deep bottoms.",
+        "simpleEn": "If ice sank, cold surface ice would fall to the bottom each winter and expose more water to cold air. Over time, deep lakes and cold seas would fill with ice from the bottom up because summer sun cannot reach the deep floor.",
+        "meaningChunks": [
+          {
+            "chunkEn": "leaving fresh liquid exposed to freezing air above",
+            "roleOrMeaningVi": "chỉ vòng lặp liên tục khiến lớp nước mới lại tiếp xúc trực tiếp với không khí lạnh",
+            "simpleNoteEn": "Explains why bottom-up freezing accelerates."
+          },
+          {
+            "chunkEn": "summer warmth stays near the surface and fails to melt deep bottoms",
+            "roleOrMeaningVi": "lý giải vì sao nhiệt mùa hè chỉ làm ấm tầng mặt mà không làm tan được băng tích tụ dưới đáy sâu",
+            "simpleNoteEn": "Explains why deep bottom ice accumulates year after year."
+          }
+        ],
+        "viMeaning": "Nếu băng chìm xuống, lớp băng đóng trên mặt vào mùa đông sẽ rơi thẳng xuống đáy hồ, để phần nước mới tiếp tục lộ ra trước không khí giá rét phía trên. Qua nhiều mùa đông, các hồ sâu và biển vùng cực sẽ tích tụ tầng băng vĩnh cửu từ đáy lên vì hơi ấm mùa hè chỉ ở gần bề mặt và không thể làm tan chảy đáy sâu.",
+        "vocabNotes": [
+          {
+            "termEn": "bottom-up",
+            "meaningInContextVi": "tích tụ hoặc phát triển từ dưới đáy lên trên",
+            "simpleEn": "building upward starting from the lowest level",
+            "collocationEn": "freeze from the bottom up"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Water reaches maximum density near 4 degrees Celsius and ice has a density near 0.917 g/cm3; without this anomaly, vertical convection and surface insulation would fail to protect deep aquatic habitats.",
+    "sources": [
+      {
+        "title": "Water density anomaly and aquatic ecosystems",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif013-1",
+        "type": "cause_effect",
+        "promptEn": "Why would summer sunlight struggle to melt ice that sank to the bottom of deep lakes?",
+        "promptVi": "Vì sao ánh nắng mùa hè khó làm tan lớp băng chìm xuống đáy các hồ sâu?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Warm summer water stays near the surface, so heat rarely reaches deep lake beds."
+          },
+          {
+            "id": "b",
+            "textEn": "Sunken ice absorbs extra sunlight and turns into solid rock."
+          },
+          {
+            "id": "c",
+            "textEn": "Winter winds push summer sunlight away from freshwater lakes."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Sunlight heats only the upper water layer, and warm water stays on top because it is lighter than cold water near the bottom.",
+        "explanationVi": "Ánh nắng chủ yếu làm ấm tầng nước mặt, và nước ấm nhẹ hơn nên nằm ở trên thay vì truyền nhiệt mạnh xuống đáy sâu."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How does a single small property of water help explain why life thrived in Earth's oceans?",
+      "What everyday kitchen habits, like chilling drinks or storing bottles in a freezer, depend on ice expanding?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why is protecting freshwater lakes important for long-term food and climate stability?",
+        "How can schools make chemistry lessons feel more connected to everyday life?"
+      ],
+      "playbookIdeaKeywords": [
+        "hydrogen bonds",
+        "thermal insulation",
+        "aquatic habitat"
+      ]
+    }
+  },
+  {
+    "id": "whatif-014",
+    "kind": "what_if",
+    "domain": "artificial_intelligence",
+    "title": "What If AI Systems Forgot Every Conversation After Midnight?",
+    "questionHookEn": "If artificial intelligence assistants erased all memory of past chats each night, how would people work with them?",
+    "questionHookVi": "Nếu các trợ lý trí tuệ nhân tạo xóa sạch toàn bộ ký ức trò chuyện mỗi đêm, con người sẽ phối hợp với chúng như thế nào?",
+    "assumptionsEn": [
+      "Assume AI models retain their core pre-trained weights for language, math, and coding.",
+      "Assume all session history, user preferences, and long-term workspace memory reset to zero every midnight."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-014",
+    "sections": [
+      {
+        "id": "wif014-s1",
+        "originalEn": "Even after a midnight wipe, an AI model would still answer general questions accurately because its foundational knowledge sits inside fixed numerical weights rather than chat logs. One-off tasks such as translating a paragraph, checking a formula, or summarizing an attached article would continue working smoothly.",
+        "simpleEn": "Even after a midnight reset, an AI model would still answer general questions well because its core training lives in fixed model settings, not chat history. Single tasks like translating or summarizing would still work.",
+        "meaningChunks": [
+          {
+            "chunkEn": "sits inside fixed numerical weights rather than chat logs",
+            "roleOrMeaningVi": "phân biệt kiến thức nền đã huấn luyện sẵn với lịch sử hội thoại lưu trữ theo phiên",
+            "simpleNoteEn": "Clarifies the difference between model weights and context memory."
+          },
+          {
+            "chunkEn": "One-off tasks such as translating a paragraph",
+            "roleOrMeaningVi": "chỉ các tác vụ độc lập không cần ngữ cảnh kéo dài qua nhiều ngày",
+            "simpleNoteEn": "Gives clear examples of stateless tasks."
+          }
+        ],
+        "viMeaning": "Ngay cả sau lần xóa lúc nửa đêm, một mô hình AI vẫn trả lời chính xác các câu hỏi phổ thông vì kiến thức nền tảng của nó nằm trong các trọng số cố định chứ không nằm trong nhật ký trò chuyện. Những tác vụ đơn lẻ như dịch một đoạn văn, kiểm tra công thức hay tóm tắt bài viết đính kèm vẫn sẽ vận hành trơn tru.",
+        "vocabNotes": [
+          {
+            "termEn": "foundational knowledge",
+            "meaningInContextVi": "kiến thức nền tảng được học từ quá trình huấn luyện ban đầu",
+            "simpleEn": "basic skills and facts learned during initial training",
+            "collocationEn": "retain foundational knowledge"
+          },
+          {
+            "termEn": "one-off tasks",
+            "meaningInContextVi": "các đầu việc thực hiện một lần, độc lập",
+            "simpleEn": "single tasks that do not rely on past sessions",
+            "collocationEn": "handle one-off tasks"
+          }
+        ]
+      },
+      {
+        "id": "wif014-s2",
+        "originalEn": "Long-running projects, however, would lose continuity unless users rebuilt context manually every morning. Adaptive study tutors, multi-week software helpers, and personalized schedules would depend on crisp external summary files, forcing people to write clearer project briefs instead of relying on unspoken shared history.",
+        "simpleEn": "Multi-day projects would lose continuity unless people rebuilt the context each morning. Study tutors and coding helpers would need clean summary notes stored outside the chat, making people write clearer instructions.",
+        "meaningChunks": [
+          {
+            "chunkEn": "unless users rebuilt context manually every morning",
+            "roleOrMeaningVi": "nêu giải pháp bắt buộc là người dùng phải tự nạp lại ngữ cảnh công việc vào đầu mỗi ngày",
+            "simpleNoteEn": "Shows the daily overhead of stateless assistants."
+          },
+          {
+            "chunkEn": "relying on unspoken shared history",
+            "roleOrMeaningVi": "ám chỉ thói quen kỳ vọng công cụ tự nhớ ngầm bối cảnh từ các cuộc trò chuyện cũ",
+            "simpleNoteEn": "Contrasts implicit memory with explicit briefs."
+          }
+        ],
+        "viMeaning": "Tuy nhiên, các dự án dài ngày sẽ mất tính liên tục trừ khi người dùng tự dựng lại ngữ cảnh vào mỗi buổi sáng. Gia sư học tập thích ứng, trợ lý lập trình nhiều tuần và lịch trình cá nhân hóa sẽ phụ thuộc vào các tệp tóm tắt rõ ràng bên ngoài, buộc con người phải viết yêu cầu dự án mạch lạc hơn thay vì dựa vào lịch sử ngầm hiểu.",
+        "vocabNotes": [
+          {
+            "termEn": "continuity",
+            "meaningInContextVi": "tính liên tục, mạch nối giữa các buổi làm việc",
+            "simpleEn": "a smooth, connected flow from one day to the next",
+            "collocationEn": "lose continuity"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Pre-trained transformer weights store static patterns from training, whereas session continuity depends on external context windows, retrieved documents, and user state logs.",
+    "sources": [
+      {
+        "title": "Stateless model weights versus external memory in AI tools",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif014-1",
+        "type": "inference",
+        "promptEn": "Why could an AI still translate text after losing all chat memory at midnight?",
+        "promptVi": "Vì sao AI vẫn có thể dịch văn bản sau khi mất toàn bộ trí nhớ trò chuyện lúc nửa đêm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Core language abilities are stored in trained model weights rather than in past chat history."
+          },
+          {
+            "id": "b",
+            "textEn": "Translating text requires copying answers from previous users' private messages."
+          },
+          {
+            "id": "c",
+            "textEn": "Midnight resets only affect numbers and leave every personal preference intact."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Language skills come from training weights, while chat history only tracks recent context and personal preferences.",
+        "explanationVi": "Năng lực ngôn ngữ nằm trong trọng số đã huấn luyện, còn lịch sử trò chuyện chỉ lưu ngữ cảnh gần đây và sở thích cá nhân."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What are the privacy advantages if digital tools forget conversations automatically each night?",
+      "Why does writing a short, clear brief often produce better results than a long rambling conversation?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How should companies balance helpful personalization with user privacy in AI tools?",
+        "Which skills do students still need to practice themselves when AI assistants are available?"
+      ],
+      "playbookIdeaKeywords": [
+        "model weights",
+        "external context",
+        "data privacy"
+      ]
+    }
+  },
+  {
+    "id": "whatif-015",
+    "kind": "what_if",
+    "domain": "mathematics",
+    "title": "What If Pi Were Exactly Equal to Three?",
+    "questionHookEn": "Can you simply round pi down to 3 without bending the very geometry of space?",
+    "questionHookVi": "Liệu ta có thể chỉ làm tròn số pi xuống còn 3 mà không làm uốn cong chính hình học của không gian không?",
+    "assumptionsEn": [
+      "Assume we test what happens when a circle's circumference equals three times its diameter.",
+      "Assume physical laws of geometry on curved surfaces still hold consistently."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "advanced",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-015",
+    "sections": [
+      {
+        "id": "wif015-s1",
+        "originalEn": "On a flat sheet of paper, pi cannot equal three because a regular hexagon inscribed inside a circle already has a perimeter of exactly three diameters. Since the curved arc between each corner is slightly longer than a straight chord, any flat Euclidean circle must measure slightly above three, around 3.14159.",
+        "simpleEn": "On flat paper, pi cannot be three. A six-sided shape drawn inside a circle already has a border equal to three diameters, and the curved circle edge outside it must be slightly longer, giving about 3.14159.",
+        "meaningChunks": [
+          {
+            "chunkEn": "already has a perimeter of exactly three diameters",
+            "roleOrMeaningVi": "dùng chu vi lục giác nội tiếp làm mốc chứng minh trực quan vì sao tỷ số đường tròn phẳng phải lớn hơn 3",
+            "simpleNoteEn": "Uses a hexagon to prove pi > 3 in flat space."
+          },
+          {
+            "chunkEn": "slightly longer than a straight chord",
+            "roleOrMeaningVi": "nhấn mạnh độ dài cung cong luôn vượt đoạn dây cung thẳng nối hai đỉnh",
+            "simpleNoteEn": "Explains why the circular rim exceeds 3 diameters."
+          }
+        ],
+        "viMeaning": "Trên một tờ giấy phẳng, số pi không thể bằng 3 vì một hình lục giác đều nội tiếp trong đường tròn vốn đã có chu vi đúng bằng ba lần đường kính. Do cung cong giữa mỗi cặp đỉnh hơi dài hơn dây cung thẳng, mọi đường tròn trong không gian phẳng Euclid bắt buộc phải có tỷ số lớn hơn 3 một chút, vào khoảng 3,14159.",
+        "vocabNotes": [
+          {
+            "termEn": "inscribed",
+            "meaningInContextVi": "được vẽ lọt bên trong sao cho các đỉnh chạm đường tròn",
+            "simpleEn": "drawn inside a circle with every corner touching its edge",
+            "collocationEn": "hexagon inscribed inside a circle"
+          },
+          {
+            "termEn": "chord",
+            "meaningInContextVi": "đoạn thẳng nối hai điểm nằm trên đường tròn",
+            "simpleEn": "a straight line connecting two points on a curve",
+            "collocationEn": "straight chord"
+          }
+        ]
+      },
+      {
+        "id": "wif015-s2",
+        "originalEn": "To make a physical circle's circumference equal three times its measured diameter across its surface, space itself would need positive curvature, just like drawing a huge circle on a globe. On a sphere, the center bulges upward, so the measured diameter stretches across the curve while the ratio shrinks below 3.14159.",
+        "simpleEn": "For a real circle to have a border equal to three times its surface width, space would need to curve like the surface of a ball. On a globe, the middle bulges outward, which makes the ratio shrink below 3.14159.",
+        "meaningChunks": [
+          {
+            "chunkEn": "would need positive curvature, just like drawing a huge circle on a globe",
+            "roleOrMeaningVi": "chỉ điều kiện hình học cầu khi bề mặt cong dương làm thay đổi tỷ lệ chu vi và đường kính",
+            "simpleNoteEn": "Connects non-Euclidean geometry to a familiar globe."
+          },
+          {
+            "chunkEn": "measured diameter stretches across the curve",
+            "roleOrMeaningVi": "giải thích đường kính đo dọc theo mặt cầu lồi dài hơn so với mặt phẳng, khiến tỷ số nhỏ lại",
+            "simpleNoteEn": "Shows why spherical circles have smaller C/d ratios."
+          }
+        ],
+        "viMeaning": "Để chu vi một đường tròn vật lý bằng đúng ba lần đường kính đo dọc theo bề mặt của nó, bản thân không gian phải có độ cong dương, giống hệt như khi vẽ một vòng tròn lớn trên quả địa cầu. Trên mặt cầu, phần tâm phồng lên trên nên đường kính đo theo bề mặt cong dài ra, khiến tỷ số thu nhỏ xuống dưới 3,14159.",
+        "vocabNotes": [
+          {
+            "termEn": "positive curvature",
+            "meaningInContextVi": "độ cong dương kiểu bề mặt hình cầu",
+            "simpleEn": "curving outward in every direction like a ball",
+            "collocationEn": "surface with positive curvature"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "An inscribed regular hexagon proves C/d > 3 in flat Euclidean space; on a sphere of radius R, a geodesic circle of surface diameter D = 2R*theta reaches C/D = 3 when sin(theta)/theta = 3/pi, near theta = 0.54 radians.",
+    "sources": [
+      {
+        "title": "Euclidean versus spherical circle ratios",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif015-1",
+        "type": "inference",
+        "promptEn": "How can an inscribed hexagon immediately show that pi must exceed 3 on a flat plane?",
+        "promptVi": "Hình lục giác nội tiếp cho thấy ngay vì sao số pi phải lớn hơn 3 trên mặt phẳng bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Its six straight sides already total three diameters, and the circle's curved arcs around them are longer."
+          },
+          {
+            "id": "b",
+            "textEn": "A hexagon has fewer corners than a triangle, so its perimeter is larger than any circle."
+          },
+          {
+            "id": "c",
+            "textEn": "The radius of a flat circle always equals half of its total circumference."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "A six-sided polygon inside the circle has six sides equal to the radius, totaling three diameters, while the curved circle goes farther around.",
+        "explanationVi": "Lục giác đều nội tiếp có sáu cạnh bằng bán kính nên chu vi đúng bằng ba đường kính, trong khi các cung tròn bên ngoài còn dài hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do engineers keep many decimal places of pi for spacecraft orbits even though 3.14 works for rough kitchen estimates?",
+      "Where in real life do spherical geometry rules matter, such as in long-distance flight routes?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why do some students find pure mathematics abstract until they see visual examples?",
+        "How does precision in math affect real-world safety in bridges, aviation, and navigation?"
+      ],
+      "playbookIdeaKeywords": [
+        "Euclidean geometry",
+        "positive curvature",
+        "geodesic measurement"
+      ]
+    }
+  },
+  {
+    "id": "whatif-016",
+    "kind": "what_if",
+    "domain": "engineering",
+    "title": "What If Friction Disappeared from Every Road and Machine?",
+    "questionHookEn": "Engineers work hard to cut friction inside engines, so what would happen if all friction vanished everywhere?",
+    "questionHookVi": "Các kỹ sư luôn tìm cách giảm ma sát trong động cơ, vậy chuyện gì sẽ xảy ra nếu mọi ma sát biến mất hoàn toàn?",
+    "assumptionsEn": [
+      "Assume dry and lubricated friction between all solid surfaces drops to zero for one hour.",
+      "Assume gravity, air resistance, and molecular bonds inside solid objects stay intact."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-016",
+    "sections": [
+      {
+        "id": "wif016-s1",
+        "originalEn": "At first glance, zero friction sounds like free efficiency because engine pistons and conveyor rollers would glide without wearing down. Yet modern transport depends on controlled grip: without static friction between rubber and asphalt, car wheels would spin uselessly in place, and disc brakes could not slow a moving train.",
+        "simpleEn": "At first, zero friction sounds helpful because machine parts would glide without wearing out. However, cars and trains need grip to work: without friction, tires would spin in place and brakes could not stop.",
+        "meaningChunks": [
+          {
+            "chunkEn": "depends on controlled grip",
+            "roleOrMeaningVi": "nhấn mạnh giao thông vận tải thực chất dựa vào độ bám được kiểm soát có chủ đích",
+            "simpleNoteEn": "Reframes friction as a useful engineering force."
+          },
+          {
+            "chunkEn": "spin uselessly in place",
+            "roleOrMeaningVi": "miêu tả bánh xe quay tròn tại chỗ mà không tạo được lực đẩy tiến về phía trước",
+            "simpleNoteEn": "Shows why propulsion fails without tire-road grip."
+          }
+        ],
+        "viMeaning": "Thoạt nhìn, không có ma sát nghe như hiệu suất miễn phí vì pít-tông động cơ và con lăn băng chuyền sẽ trượt êm mà không bị mòn. Tuy nhiên, giao thông hiện đại lại phụ thuộc vào độ bám được kiểm soát: nếu thiếu ma sát nghỉ giữa cao su và mặt đường nhựa, bánh xe ô tô sẽ quay trơn tại chỗ và phanh đĩa không thể hãm một đoàn tàu đang chạy.",
+        "vocabNotes": [
+          {
+            "termEn": "static friction",
+            "meaningInContextVi": "lực ma sát nghỉ giúp bề mặt bám chắc không trượt",
+            "simpleEn": "grip between two surfaces that are not sliding past each other",
+            "collocationEn": "rely on static friction"
+          },
+          {
+            "termEn": "wearing down",
+            "meaningInContextVi": "bị mài mòn dần theo thời gian sử dụng",
+            "simpleEn": "slowly losing material through rubbing",
+            "collocationEn": "glide without wearing down"
+          }
+        ]
+      },
+      {
+        "id": "wif016-s2",
+        "originalEn": "Construction and everyday tools would unravel just as quickly. Nails, screws, knotted ropes, and stacked bricks rely on friction to stay locked together, so wooden frames and unsecured loads would slide apart, while pedestrians could only move by pushing off solid walls or catching wind resistance.",
+        "simpleEn": "Buildings and tools would also come apart fast. Nails, screws, knots, and stacked bricks all need friction to hold tight, and people on sidewalks could only move by pushing off walls.",
+        "meaningChunks": [
+          {
+            "chunkEn": "rely on friction to stay locked together",
+            "roleOrMeaningVi": "chỉ cơ chế giữ chặt cơ học của đinh, vít và nút thắt dây nhờ lực ép ma sát",
+            "simpleNoteEn": "Explains why fasteners fail without friction."
+          },
+          {
+            "chunkEn": "pushing off solid walls",
+            "roleOrMeaningVi": "nêu cách duy nhất để tạo phản lực di chuyển khi chân không thể bám xuống mặt đất",
+            "simpleNoteEn": "Illustrates Newton's third law without floor grip."
+          }
+        ],
+        "viMeaning": "Công trình xây dựng và đồ dùng hằng ngày cũng sẽ bung rã nhanh tương tự. Đinh, ốc vít, dây buộc nút và gạch xếp chồng đều cần ma sát để khóa chặt vào nhau, nên khung gỗ và hàng hóa chưa hàn kín sẽ trượt tách ra, còn người đi bộ chỉ có thể di chuyển bằng cách đạp vào tường cứng hoặc nhờ lực cản không khí.",
+        "vocabNotes": [
+          {
+            "termEn": "unravel",
+            "meaningInContextVi": "bung rã, mất liên kết ổn định",
+            "simpleEn": "to come undone or fall apart step by step",
+            "collocationEn": "structures unravel quickly"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Standard mechanical fasteners, threaded bolts, rubber tires, and friction brakes rely on static coefficients of friction typically between 0.15 and 0.9; reducing them to zero eliminates traction and clamping hold.",
+    "sources": [
+      {
+        "title": "Why mechanical fasteners and traction depend on friction",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif016-1",
+        "type": "cause_effect",
+        "promptEn": "Why would threaded screws and nails fail to hold wooden pieces together without friction?",
+        "promptVi": "Vì sao ốc vít có ren và đinh sẽ không giữ được các thanh gỗ lại với nhau nếu thiếu ma sát?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Without sideways grip against the wood, tension forces push screws and nails smoothly back out."
+          },
+          {
+            "id": "b",
+            "textEn": "Metal fasteners instantly melt whenever solid friction disappears."
+          },
+          {
+            "id": "c",
+            "textEn": "Gravity pulls upward on wooden frames whenever air resistance stays present."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Nails and screws hold materials together because friction presses against the surrounding wood and stops them from slipping out.",
+        "explanationVi": "Đinh và vít giữ chặt vật liệu nhờ lực ma sát ép vào thớ gỗ xung quanh, ngăn không cho chúng tự trượt tuột ra ngoài."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where should engineers try to reduce friction, and where should they try to increase it?",
+      "Why do winter drivers use chains or special tread patterns on icy roads?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How do everyday engineering designs quietly keep city transport safe?",
+        "Why is balancing opposing forces often more important than maximizing just one factor in design?"
+      ],
+      "playbookIdeaKeywords": [
+        "controlled grip",
+        "static friction",
+        "mechanical fastener"
+      ]
+    }
+  },
+  {
+    "id": "whatif-017",
+    "kind": "what_if",
+    "domain": "astronomy",
+    "title": "What If Earth Orbited Twice as Far from the Sun?",
+    "questionHookEn": "If Earth moved to twice its present distance from the Sun, how long would a year be and could oceans stay liquid?",
+    "questionHookVi": "Nếu Trái Đất chuyển đến quỹ đạo xa Mặt Trời gấp đôi hiện tại, một năm sẽ dài bao lâu và đại dương có giữ được dạng lỏng không?",
+    "assumptionsEn": [
+      "Assume Earth's orbital radius doubles from 1 astronomical unit to 2 astronomical units.",
+      "Assume the Sun's brightness and Earth's current atmosphere initially remain the same."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-020",
+    "sections": [
+      {
+        "id": "wif017-s1",
+        "originalEn": "At twice the distance from the Sun, Earth would sit beyond the orbit of Mars and travel along a much wider path. By Kepler's third law of planetary motion, doubling orbital distance stretches one full trip around the Sun from 12 months to roughly 34 months, making every season nearly three times longer.",
+        "simpleEn": "At twice the distance from the Sun, Earth would orbit farther out than Mars. Because the path is much wider and gravity pulls more weakly, one year would stretch from 12 months to about 34 months.",
+        "meaningChunks": [
+          {
+            "chunkEn": "travel along a much wider path",
+            "roleOrMeaningVi": "chỉ chu vi quỹ đạo mở rộng lớn hơn khi bán kính tăng gấp đôi",
+            "simpleNoteEn": "Explains one reason the orbital year gets longer."
+          },
+          {
+            "chunkEn": "stretches one full trip around the Sun from 12 months to roughly 34 months",
+            "roleOrMeaningVi": "nêu kết quả tính toán theo định luật Kepler rằng chu kỳ quay tăng lên gần ba lần",
+            "simpleNoteEn": "Gives the 2^1.5 = 2.83 year orbital result."
+          }
+        ],
+        "viMeaning": "Ở khoảng cách xa Mặt Trời gấp đôi, Trái Đất sẽ nằm ngoài quỹ đạo của Sao Hỏa và đi theo một đường tròn rộng hơn rất nhiều. Theo định luật thứ ba của Kepler về chuyển động hành tinh, việc tăng gấp đôi bán kính quỹ đạo sẽ kéo dài một vòng quay quanh Mặt Trời từ 12 tháng lên khoảng 34 tháng, khiến mỗi mùa dài gần gấp ba lần.",
+        "vocabNotes": [
+          {
+            "termEn": "orbital distance",
+            "meaningInContextVi": "khoảng cách từ hành tinh đến ngôi sao trung tâm",
+            "simpleEn": "how far a planet travels from its star",
+            "collocationEn": "double the orbital distance"
+          },
+          {
+            "termEn": "planetary motion",
+            "meaningInContextVi": "chuyển động quỹ đạo của các hành tinh",
+            "simpleEn": "the way planets move around a star",
+            "collocationEn": "laws of planetary motion"
+          }
+        ]
+      },
+      {
+        "id": "wif017-s2",
+        "originalEn": "Sunlight would also grow four times dimmer because light spreads out across distance squared. With only a quarter of our current solar energy arriving, oceans would freeze across the globe unless volcanic gases built a far thicker greenhouse blanket to trap outgoing heat.",
+        "simpleEn": "Sunlight would also be four times weaker because light spreads wider as it travels. With only one quarter of today's warmth, Earth's seas would freeze unless a much thicker atmosphere trapped heat inside.",
+        "meaningChunks": [
+          {
+            "chunkEn": "light spreads out across distance squared",
+            "roleOrMeaningVi": "giải thích quy luật bình phương nghịch đảo khiến mật độ năng lượng ánh sáng giảm bốn lần khi khoảng cách tăng đôi",
+            "simpleNoteEn": "Explains the inverse-square law in plain terms."
+          },
+          {
+            "chunkEn": "built a far thicker greenhouse blanket to trap outgoing heat",
+            "roleOrMeaningVi": "nêu điều kiện khí quyển giữ nhiệt cần thiết nếu muốn duy trì nước lỏng ở khoảng cách xa",
+            "simpleNoteEn": "Connects distance to atmospheric warming."
+          }
+        ],
+        "viMeaning": "Ánh sáng Mặt Trời cũng sẽ yếu đi bốn lần vì ánh sáng tỏa rộng theo bình phương khoảng cách. Khi chỉ còn một phần tư lượng năng lượng mặt trời hiện nay chiếu tới, các đại dương sẽ đóng băng trên toàn cầu trừ khi khí núi lửa tạo nên một lớp nhà kính dày hơn hẳn để giữ lại nhiệt thoát ra.",
+        "vocabNotes": [
+          {
+            "termEn": "outgoing heat",
+            "meaningInContextVi": "lượng nhiệt bức xạ thoát khỏi bề mặt hành tinh ra không gian",
+            "simpleEn": "warmth leaving a planet's surface toward space",
+            "collocationEn": "trap outgoing heat"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "By Kepler's third law, T = 2^(3/2) = 2.828 years (about 33.9 months), and by the inverse-square law, solar irradiance drops to 1/(2^2) = 25 percent of Earth's current ~1,361 W/m2.",
+    "sources": [
+      {
+        "title": "Planetary orbits and the inverse-square law of sunlight",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif017-1",
+        "type": "cause_effect",
+        "promptEn": "Why does doubling Earth's distance from the Sun cut incoming sunlight to one quarter instead of one half?",
+        "promptVi": "Vì sao tăng gấp đôi khoảng cách tới Mặt Trời lại làm ánh sáng chiếu xuống giảm còn một phần tư thay vì một nửa?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Sunlight spreads across a two-dimensional sphere surface, so intensity drops with distance squared."
+          },
+          {
+            "id": "b",
+            "textEn": "Mars blocks half of the Sun's light whenever Earth moves farther away."
+          },
+          {
+            "id": "c",
+            "textEn": "Slower planets reflect twice as much light back into deep space."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Light spreads both sideways and up and down, so doubling distance covers four times the area and leaves one quarter as much energy per square meter.",
+        "explanationVi": "Ánh sáng lan tỏa theo cả hai chiều rộng và cao trên mặt cầu, nên khi khoảng cách tăng gấp đôi, diện tích nhận sáng tăng gấp bốn và năng lượng trên mỗi mét vuông chỉ còn một phần tư."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do astronomers search for rocky planets inside a star's habitable zone where liquid water can exist?",
+      "If a year lasted 34 months, how might calendars, farming, and school schedules change?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "Why do governments still invest in space exploration when there are problems on Earth?",
+        "What makes an astronomy documentary engaging for non-scientists?"
+      ],
+      "playbookIdeaKeywords": [
+        "habitable zone",
+        "inverse-square law",
+        "orbital period"
+      ]
+    }
+  },
+  {
+    "id": "whatif-018",
+    "kind": "what_if",
+    "domain": "biology",
+    "title": "What If Humans Had Compound Eyes Like Dragonflies?",
+    "questionHookEn": "Would thousands of tiny eye facets give humans sharper vision, or turn our faces into giant domes?",
+    "questionHookVi": "Liệu hàng nghìn mắt nhỏ ghép lại có giúp con người nhìn sắc nét hơn, hay sẽ biến khuôn mặt thành hai khối cầu khổng lồ?",
+    "assumptionsEn": [
+      "Assume humans replace their two single-lens camera eyes with arthropod-style compound eyes.",
+      "Assume optical diffraction limits for visible light remain governed by standard wave physics."
+    ],
+    "isThoughtExperiment": true,
+    "safetyOrPhysicsNoteVi": "Thí nghiệm tư tưởng khoa học minh họa nguyên lý vật lý hoặc sinh học, không thực hành hay tái tạo ngoài đời thực.",
+    "level": "advanced",
+    "estimatedMinutes": 3,
+    "visualId": "vis-whatif-022",
+    "sections": [
+      {
+        "id": "wif018-s1",
+        "originalEn": "Dragonflies pack up to 30,000 tiny optical tubes called ommatidia onto curved surfaces, giving them nearly all-around motion tracking with zero need to swivel their eyeballs. If humans shared that design at normal head size, we would spot movement beside or behind us quickly, yet fine text on a page would blur into coarse mosaic tiles.",
+        "simpleEn": "Dragonflies use thousands of tiny eye tubes on curved domes to spot movement in almost every direction. If humans had small compound eyes on a normal head, we would notice motion fast, but reading small text would look blurry like coarse pixels.",
+        "meaningChunks": [
+          {
+            "chunkEn": "nearly all-around motion tracking with zero need to swivel their eyeballs",
+            "roleOrMeaningVi": "nêu ưu thế góc nhìn rộng và khả năng bắt chuyển động tức thì của mắt kép",
+            "simpleNoteEn": "Highlights the strength of insect compound eyes."
+          },
+          {
+            "chunkEn": "fine text on a page would blur into coarse mosaic tiles",
+            "roleOrMeaningVi": "diễn tả hạn chế về độ phân giải chi tiết khi mỗi thấu kính quá nhỏ",
+            "simpleNoteEn": "Explains why compound eyes trade sharpness for field of view."
+          }
+        ],
+        "viMeaning": "Chuồn chuồn xếp tới 30.000 ống quang học nhỏ gọi là mắt đơn ommatidia trên bề mặt cong, giúp chúng theo dõi chuyển động gần như mọi hướng mà không cần liếc nhãn cầu. Nếu con người có thiết kế đó trên kích thước đầu bình thường, ta sẽ phát hiện chuyển động hai bên hoặc phía sau rất nhanh, nhưng chữ nhỏ trên trang giấy sẽ nhòe thành các ô khảm thô.",
+        "vocabNotes": [
+          {
+            "termEn": "motion tracking",
+            "meaningInContextVi": "khả năng phát hiện và bám theo vật chuyển động",
+            "simpleEn": "following moving objects smoothly with your eyes",
+            "collocationEn": "fast motion tracking"
+          },
+          {
+            "termEn": "coarse mosaic",
+            "meaningInContextVi": "hình ảnh ghép thô với ít điểm ảnh chi tiết",
+            "simpleEn": "a rough picture made of big blocks instead of sharp lines",
+            "collocationEn": "blur into a coarse mosaic"
+          }
+        ]
+      },
+      {
+        "id": "wif018-s2",
+        "originalEn": "Wave physics explains why nature rarely puts compound eyes on large animals. Because light bends as it squeezes through narrow openings, shrinking a lens forces each facet to blur nearby angles; matching human single-lens sharpness with compound facets would require an eye roughly a meter wide.",
+        "simpleEn": "Light physics explains why large animals use single-lens eyes instead. Light spreads out when passing through tiny holes, so making a compound eye as sharp as a human eye would require each eye to grow about one meter across.",
+        "meaningChunks": [
+          {
+            "chunkEn": "light bends as it squeezes through narrow openings",
+            "roleOrMeaningVi": "giải thích hiện tượng nhiễu xạ khiến tia sáng bị loe rộng khi đi qua lỗ thấu kính nhỏ",
+            "simpleNoteEn": "Explains optical diffraction in everyday terms."
+          },
+          {
+            "chunkEn": "require an eye roughly a meter wide",
+            "roleOrMeaningVi": "chỉ kích thước khổng lồ phi thực tế cần có nếu muốn đạt độ sắc nét ngang mắt đơn",
+            "simpleNoteEn": "Shows the physical scaling constraint."
+          }
+        ],
+        "viMeaning": "Vật lý sóng lý giải vì sao tự nhiên hiếm khi tạo mắt kép cho động vật lớn. Do ánh sáng bị uốn cong nhiễu xạ khi đi qua khe hẹp, việc thu nhỏ từng thấu kính khiến mỗi mắt đơn làm nhòe các góc lân cận; để đạt độ sắc nét ngang mắt đơn thấu kính của người bằng các mắt kép, mỗi mắt sẽ phải rộng khoảng một mét.",
+        "vocabNotes": [
+          {
+            "termEn": "narrow openings",
+            "meaningInContextVi": "các khe hoặc khẩu độ hẹp nơi ánh sáng đi qua",
+            "simpleEn": "very small holes that let light enter",
+            "collocationEn": "pass through narrow openings"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Diffraction sets minimum angular resolution near lambda/D; matching human ~1 arcminute acuity requires facet apertures of roughly 2 mm each, scaling a full-field compound eye past 1 meter in radius.",
+    "sources": [
+      {
+        "title": "Compound eyes, diffraction limits, and animal vision scaling",
+        "publisher": "Introductory Physics / NASA Public Education / Biology Reference",
+        "scopeNoteVi": "Ước lượng khoa học phổ thông phục vụ thí nghiệm tư tưởng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-wif018-1",
+        "type": "cause_effect",
+        "promptEn": "Why do large animals use single-lens camera eyes rather than compound eyes?",
+        "promptVi": "Vì sao động vật lớn dùng mắt đơn một thấu kính thay vì mắt kép?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Diffraction blurs tiny lenses, so achieving high sharpness with compound facets would demand impossibly huge eyes."
+          },
+          {
+            "id": "b",
+            "textEn": "Single-lens eyes let large mammals see directly behind their heads without turning."
+          },
+          {
+            "id": "c",
+            "textEn": "Compound eyes stop working whenever animals grow taller than ten centimeters."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Tiny lenses blur light through diffraction, so a single large lens packs much sharper detail into a compact head.",
+        "explanationVi": "Các thấu kính tí hon làm ánh sáng bị nhòe do nhiễu xạ, nên một thấu kính lớn duy nhất gói gọn độ nét cao hơn nhiều trong kích thước đầu nhỏ gọn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What trade-offs appear when engineers design cameras for wide fields of view versus sharp zoom?",
+      "Which animal sense, such as insect vision or bat echolocation, would be most fascinating to experience safely?"
+    ],
+    "ieltsBridge": {
+      "speakingPart3Questions": [
+        "How can studying animal senses inspire better medical or robotic cameras?",
+        "Why is biodiversity loss a problem for future scientific and technological discoveries?"
+      ],
+      "playbookIdeaKeywords": [
+        "diffraction limit",
+        "optical resolution",
+        "evolutionary trade-off"
+      ]
+    }
+  }
+]

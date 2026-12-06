@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BookOpen, Mic, PenTool, FileText, Timer, AlertTriangle, Zap, Play } from "lucide-react";
+import { ArrowRight, BookMarked, BookOpen, Compass, Mic, PenTool, FileText, Timer, AlertTriangle, Zap, Play } from "lucide-react";
 import { apiGet, apiPost, apiPut } from "../lib/api";
+import { fetchDiscoveryBootstrap, type DiscoveryBootstrapResponse } from "../lib/discovery";
 import { AlertBanner, BandBadge, Button, Card } from "../components/ui/Primitives";
 import type { DailyEnglishSession } from "@shared/domain/dailySession";
 import type { PlateauBottleneck } from "@shared/domain/bandImprovement";
@@ -62,19 +63,22 @@ export function DashboardPage() {
     ratioSplit: { practice: 70, fix: 20, theory: 10 },
   });
   const [dailySession, setDailySession] = useState<DailyEnglishSession | null>(null);
+  const [discoveryBoot, setDiscoveryBoot] = useState<DiscoveryBootstrapResponse | null>(null);
   const [listeningInput, setListeningInput] = useState("");
   const [msg, setMsg] = useState("");
   const [ratioEditOpen, setRatioEditOpen] = useState(false);
 
   async function load() {
-    const [res, prefRes, dailyRes] = await Promise.all([
+    const [res, prefRes, dailyRes, discRes] = await Promise.all([
       apiGet<DashboardData>("/api/learning/dashboard"),
       apiGet<ExamPreferences>("/api/user/preferences").catch(() => null),
       apiGet<{ session: DailyEnglishSession }>("/api/learning/daily-session").catch(() => null),
+      fetchDiscoveryBootstrap().catch(() => null),
     ]);
     setData(res);
     if (prefRes) setPrefs(prefRes);
     setDailySession(dailyRes?.session ?? null);
+    setDiscoveryBoot(discRes);
     if (res.profile.manualListeningBand !== null) {
       setListeningInput(String(res.profile.manualListeningBand));
     }
@@ -114,7 +118,13 @@ export function DashboardPage() {
   const nextTask = data.plan.todayQueue.find((t) => !t.completed) ?? data.plan.todayQueue[0];
   const primaryBottleneck = data.topBottlenecks?.[0];
   const unfinishedReading = data.unfinishedReading ?? [];
-  const hasResume = data.unfinishedDrafts.length > 0 || unfinishedReading.length > 0;
+  const continueDiscovery = discoveryBoot?.continueItems ?? [];
+  const hasResume =
+    data.unfinishedDrafts.length > 0 ||
+    unfinishedReading.length > 0 ||
+    continueDiscovery.length > 0;
+  const spotlightDiscovery =
+    discoveryBoot?.recommended[0] ?? discoveryBoot?.index.summaries[0] ?? null;
 
   return (
     <div className="space-y-5">
@@ -143,6 +153,37 @@ export function DashboardPage() {
           <BandBadge label="Speaking" band={data.estimates.speaking} estimated />
           <BandBadge label="Overall" band={data.estimates.overall} estimated />
         </div>
+      </div>
+
+      {/* Clear Two-Door Choice for First-Time & Daily Clarity (Section 34) */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3" data-testid="dashboard-two-doors">
+        <Link
+          to="/exam-prep"
+          className="p-4 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] hover:border-[var(--accent-primary)] flex items-center justify-between gap-3"
+        >
+          <div className="space-y-1">
+            <div className="font-bold text-base text-[var(--ink-primary)]">Tôi muốn luyện IELTS</div>
+            <div className="text-xs text-[var(--ink-secondary)]">
+              Reading, Writing, Speaking, My Playbook và Thi thử bám tiêu chí.
+            </div>
+          </div>
+          <ArrowRight className="w-5 h-5 text-[var(--accent-primary)] shrink-0" aria-hidden="true" />
+        </Link>
+
+        <Link
+          to="/discover"
+          className="p-4 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] hover:border-[var(--accent-primary)] flex items-center justify-between gap-3"
+        >
+          <div className="space-y-1">
+            <div className="font-bold text-base text-[var(--ink-primary)]">
+              Tôi muốn học qua nội dung thú vị
+            </div>
+            <div className="text-xs text-[var(--ink-secondary)]">
+              Xem video, đọc truyện, khám phá What If? và hiểu tiếng Anh trực tiếp theo ngữ cảnh.
+            </div>
+          </div>
+          <Compass className="w-5 h-5 text-[var(--accent-primary)] shrink-0" aria-hidden="true" />
+        </Link>
       </div>
 
       {ratioEditOpen && (
@@ -235,6 +276,29 @@ export function DashboardPage() {
                 </span>
               </Link>
             ))}
+            {continueDiscovery.slice(0, 2).map(({ summary }) => (
+              <Link
+                key={summary.key}
+                to={
+                  summary.kind === "video"
+                    ? `/discover/video/${summary.id}`
+                    : summary.kind === "story"
+                      ? `/discover/story/${summary.id}`
+                      : summary.kind === "serial"
+                        ? `/discover/serial/${summary.id}/1`
+                        : summary.kind === "discover_world"
+                          ? `/discover/world/${summary.id}`
+                          : `/discover/what-if/${summary.id}`
+                }
+                className="p-3 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] hover:border-[var(--accent-primary)] flex items-center justify-between gap-2"
+              >
+                <div>
+                  <div className="text-xs text-[var(--ink-muted)]">Đang đọc/xem ({summary.kind})</div>
+                  <div className="font-semibold">{summary.title}</div>
+                </div>
+                <span className="text-xs text-[var(--accent-primary)]">Tiếp tục &rarr;</span>
+              </Link>
+            ))}
           </div>
         </Card>
       )}
@@ -291,6 +355,46 @@ export function DashboardPage() {
               className="min-h-[36px] inline-flex items-center px-3 py-1 rounded border border-[var(--border-subtle)] bg-[var(--bg-subtle)] hover:border-[var(--accent-primary)] font-mono-num font-medium"
             >
               {min} phút
+            </Link>
+          ))}
+        </div>
+      </Card>
+
+      {/* Block 2b: My IELTS Playbook Quick Launch */}
+      <Card className="space-y-3 border-[var(--accent-primary)]/40" data-testid="dashboard-playbook-card">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-base font-bold flex items-center gap-2">
+              <BookMarked className="w-4 h-4 text-[var(--accent-primary)]" aria-hidden="true" />
+              <span>My IELTS Playbook | Bộ khung của tôi</span>
+            </h2>
+            <p className="text-xs text-[var(--ink-secondary)]">
+              Hệ thống khung Writing 3 cấp độ, Idea Bank, Story Bank Part 2 và phương án cứu nguy khi gặp đề khó.
+            </p>
+          </div>
+          <Link
+            to="/playbook"
+            className="min-h-[38px] inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-[var(--accent-primary)] text-white text-xs font-medium"
+          >
+            <span>Mở My Playbook</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+        <div className="flex flex-wrap gap-1.5 text-xs">
+          {[
+            { to: "/playbook/writing", label: "Khung Writing" },
+            { to: "/playbook/speaking", label: "Khung Speaking" },
+            { to: "/playbook/banks", label: "Idea Finder & Mẫu câu" },
+            { to: "/playbook/stories", label: "Câu chuyện của tôi" },
+            { to: "/playbook/practice", label: "Luyện nhớ FSRS & Biến tấu" },
+            { to: "/playbook/rescue", label: "Cứu nguy & Ôn trước thi" },
+          ].map((chip) => (
+            <Link
+              key={chip.to}
+              to={chip.to}
+              className="min-h-[34px] inline-flex items-center px-2.5 py-1 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] hover:border-[var(--accent-primary)] font-medium"
+            >
+              {chip.label}
             </Link>
           ))}
         </div>
@@ -404,6 +508,30 @@ export function DashboardPage() {
               Ôn từ FSRS ({data.mastery.vocabDue} đến hạn)
             </Link>
           </div>
+          {spotlightDiscovery && (
+            <div className="pt-2 border-t border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div>
+                <span className="font-semibold text-[var(--accent-primary)]">Khám phá thú vị hôm nay: </span>
+                <span className="text-[var(--ink-primary)]">{spotlightDiscovery.title}</span>
+              </div>
+              <Link
+                to={
+                  spotlightDiscovery.kind === "video"
+                    ? `/discover/video/${spotlightDiscovery.id}`
+                    : spotlightDiscovery.kind === "story"
+                      ? `/discover/story/${spotlightDiscovery.id}`
+                      : spotlightDiscovery.kind === "serial"
+                        ? `/discover/serial/${spotlightDiscovery.id}/1`
+                        : spotlightDiscovery.kind === "discover_world"
+                          ? `/discover/world/${spotlightDiscovery.id}`
+                          : `/discover/what-if/${spotlightDiscovery.id}`
+                }
+                className="px-2.5 py-1 rounded border border-[var(--border-strong)] bg-[var(--bg-canvas)] font-medium"
+              >
+                Mở đọc / xem ngay
+              </Link>
+            </div>
+          )}
         </Card>
       </div>
 

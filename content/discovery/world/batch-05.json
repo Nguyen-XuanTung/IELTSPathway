@@ -1,0 +1,2716 @@
+[
+  {
+    "id": "world-089",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "Why do suspension bridges have curved main cables?",
+    "questionHookEn": "How can thin steel cables hold up thousands of tons of concrete road above deep water?",
+    "questionHookVi": "Làm thế nào những sợi cáp thép mảnh mai lại có thể nâng đỡ hàng nghìn tấn mặt đường bê tông phía trên mặt nước sâu?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-089",
+    "sections": [
+      {
+        "id": "world-089-s1",
+        "originalEn": "On a suspension bridge, the weight of the road deck hangs from vertical suspender ropes attached to two thick main cables. Under this steady downward load, the main cables naturally form a smooth parabolic curve between the tall towers.",
+        "simpleEn": "Vertical ropes pull the road's weight up to two thick main cables. Because the heavy road pulls down evenly along the span, the main cables bend into a gentle curve.",
+        "meaningChunks": [
+          {
+            "chunkEn": "hangs from vertical suspender ropes",
+            "roleOrMeaningVi": "được treo lên nhờ các dây cáp treo thẳng đứng",
+            "simpleNoteEn": "Vertical cables lift the road from above."
+          },
+          {
+            "chunkEn": "Under this steady downward load",
+            "roleOrMeaningVi": "Dưới tác động của tải trọng hướng xuống ổn định này",
+            "simpleNoteEn": "Describes the constant weight pulling downward."
+          },
+          {
+            "chunkEn": "form a smooth parabolic curve",
+            "roleOrMeaningVi": "tạo thành một đường cong parabol mượt mà",
+            "simpleNoteEn": "A U-like mathematical curve created by even weight."
+          }
+        ],
+        "viMeaning": "Trên cầu treo dây võng, trọng lượng của mặt cầu được treo lên bằng các dây cáp đứng gắn vào hai sợi cáp chính dày. Dưới tải trọng kéo xuống đều đặn này, hai sợi cáp chính tự nhiên tạo thành một đường cong parabol mượt giữa các trụ tháp cao.",
+        "vocabNotes": [
+          {
+            "termEn": "downward load",
+            "meaningInContextVi": "tải trọng tác dụng theo phương thẳng đứng xuống dưới",
+            "simpleEn": "weight or force pulling straight down",
+            "collocationEn": "bear a heavy downward load",
+            "commonMistakeVi": "Tránh nhầm load (tải trọng kỹ thuật) với weight (khối lượng thông thường) trong ngữ cảnh kết cấu."
+          },
+          {
+            "termEn": "parabolic curve",
+            "meaningInContextVi": "đường cong dạng parabol",
+            "simpleEn": "a symmetrical U-shaped curve",
+            "collocationEn": "follow a parabolic curve"
+          }
+        ]
+      },
+      {
+        "id": "world-089-s2",
+        "originalEn": "That curve lets the steel stay purely in tension, which is the direction steel resists most strongly. The cables transfer the pulling force to the tower tops, which press straight down into the bedrock, while massive anchor blocks at both ends lock the cables in place.",
+        "simpleEn": "Steel is strongest when pulled tight rather than pushed or bent. The curved cables guide the pulling force into the tall towers and heavy stone anchors on land.",
+        "meaningChunks": [
+          {
+            "chunkEn": "stay purely in tension",
+            "roleOrMeaningVi": "luôn chịu lực kéo thuần túy",
+            "simpleNoteEn": "Being pulled tight along its length."
+          },
+          {
+            "chunkEn": "press straight down into the bedrock",
+            "roleOrMeaningVi": "nén thẳng xuống tầng đá nền bên dưới",
+            "simpleNoteEn": "Towers carry compression down to solid rock."
+          }
+        ],
+        "viMeaning": "Đường cong đó giúp cáp thép chỉ chịu lực kéo thuần túy, là hướng chịu lực bền nhất của thép. Dây cáp truyền lực kéo lên đỉnh trụ tháp để trụ nén thẳng xuống tầng đá nền, trong khi các khối neo khổng lồ ở hai đầu giữ chặt hai đầu cáp.",
+        "vocabNotes": [
+          {
+            "termEn": "in tension",
+            "meaningInContextVi": "ở trạng thái chịu lực kéo căng",
+            "simpleEn": "being stretched or pulled tight",
+            "collocationEn": "remain in tension",
+            "commonMistakeVi": "Không nhầm tension (lực kéo căng) với compression (lực nén ép)."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Established structural mechanics confirms that uniformly loaded suspension cables follow a parabolic profile in pure tension, transferring vertical compression through towers and horizontal pull to anchorages.",
+    "sources": [
+      {
+        "title": "Suspension bridge engineering principles",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phân bố lực kéo và lực nén trên cầu treo dây võng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-089-q1",
+        "type": "cause_effect",
+        "promptEn": "Why is the curved shape of the main cables effective for steel?",
+        "promptVi": "Vì sao hình dáng cong của dây cáp chính lại phát huy hiệu quả tốt với vật liệu thép?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It keeps the steel cables in tension, where steel has great strength."
+          },
+          {
+            "id": "b",
+            "textEn": "It stops the towers from touching the ground underneath."
+          },
+          {
+            "id": "c",
+            "textEn": "It eliminates the need for anchor blocks on either shore."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Steel resists pulling forces very well, and the curve keeps the cables in tension.",
+        "explanationVi": "Thép chịu lực kéo rất tốt, và hình dạng cong giúp dây cáp luôn làm việc ở trạng thái chịu kéo."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do engineers choose suspension bridges instead of stone arch bridges for very wide rivers?",
+      "What natural forces besides vehicle weight must bridge designers plan for?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Large public infrastructure projects such as major bridges cost billions to build. Do the long-term economic benefits outweigh the initial expense?",
+      "speakingPart3Questions": [
+        "How do major bridges change daily life for communities on both sides of a river?",
+        "Should governments prioritize maintaining old infrastructure or building new landmarks?"
+      ],
+      "playbookIdeaKeywords": [
+        "structural tension",
+        "load distribution",
+        "long-span connectivity",
+        "bedrock foundation"
+      ],
+      "playbookSentencePatterns": [
+        "By distributing forces evenly across..., engineers can...",
+        "Although upfront construction costs are substantial, improved connectivity..."
+      ]
+    }
+  },
+  {
+    "id": "world-090",
+    "kind": "discover_world",
+    "domain": "everyday_science",
+    "title": "Why can hot water sometimes freeze faster than cold water?",
+    "questionHookEn": "Could a cup of warm water ever turn into ice sooner than an identical cup of cold water?",
+    "questionHookVi": "Liệu một cốc nước ấm có bao giờ đóng băng nhanh hơn một cốc nước lạnh giống hệt nhau không?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-090",
+    "sections": [
+      {
+        "id": "world-090-s1",
+        "originalEn": "Under specific conditions, initially warmer water has been observed to freeze before cooler water, a puzzle named the Mpemba effect after Tanzanian student Erasto Mpemba. It does not happen in every test, because small differences in containers, air flow, and water purity strongly affect cooling.",
+        "simpleEn": "In certain careful experiments, warm water can freeze faster than cold water. Scientists call this the Mpemba effect, though it only happens under special conditions.",
+        "meaningChunks": [
+          {
+            "chunkEn": "Under specific conditions",
+            "roleOrMeaningVi": "Trong những điều kiện thí nghiệm nhất định",
+            "simpleNoteEn": "Happens only when particular factors line up."
+          },
+          {
+            "chunkEn": "strongly affect cooling",
+            "roleOrMeaningVi": "tác động mạnh đến tốc độ làm nguội",
+            "simpleNoteEn": "Change how quickly heat leaves the liquid."
+          }
+        ],
+        "viMeaning": "Trong những điều kiện nhất định, nước ban đầu ấm hơn từng được quan sát thấy đóng băng trước nước mát hơn, một hiện tượng mang tên hiệu ứng Mpemba theo tên học sinh người Tanzania Erasto Mpemba. Điều này không xảy ra ở mọi phép thử vì những khác biệt nhỏ về vật chứa, luồng khí và độ tinh khiết của nước ảnh hưởng rất mạnh đến quá trình làm nguội.",
+        "vocabNotes": [
+          {
+            "termEn": "initially warmer",
+            "meaningInContextVi": "ấm hơn ở thời điểm ban đầu",
+            "simpleEn": "having a higher temperature at the start",
+            "collocationEn": "initially warmer sample"
+          }
+        ]
+      },
+      {
+        "id": "world-090-s2",
+        "originalEn": "Researchers point to several overlapping causes rather than one single trick. Faster evaporation removes some warm water mass and carries away heat, stronger convection currents circulate warm liquid to cold walls, and differences in supercooling can let the warmer sample nucleate ice slightly earlier.",
+        "simpleEn": "Several physical processes work together. Warm water loses mass by evaporation, mixes faster through circulation, and sometimes starts forming ice crystals at a slightly higher freezing point.",
+        "meaningChunks": [
+          {
+            "chunkEn": "several overlapping causes",
+            "roleOrMeaningVi": "nhiều nguyên nhân cùng tác động đan xen",
+            "simpleNoteEn": "Multiple mechanisms acting at the same time."
+          },
+          {
+            "chunkEn": "carries away heat",
+            "roleOrMeaningVi": "mang bớt nhiệt lượng ra ngoài",
+            "simpleNoteEn": "Steam takes energy out of the cup."
+          }
+        ],
+        "viMeaning": "Các nhà nghiên cứu chỉ ra nhiều nguyên nhân cộng hưởng thay vì một mẹo đơn lẻ. Sự bay hơi nhanh làm giảm bớt khối lượng nước ấm và mang đi nhiệt lượng, dòng đối lưu mạnh hơn đưa chất lỏng ấm ra thành cốc lạnh, và sự khác biệt về quá trình siêu lạnh có thể khiến mẫu nước ấm kết tinh băng sớm hơn một chút.",
+        "vocabNotes": [
+          {
+            "termEn": "convection currents",
+            "meaningInContextVi": "các dòng đối lưu truyền nhiệt trong chất lỏng",
+            "simpleEn": "circulating flows caused by temperature differences",
+            "collocationEn": "drive convection currents",
+            "commonMistakeVi": "Không nhầm convection (đối lưu) với conduction (dẫn nhiệt trực tiếp)."
+          },
+          {
+            "termEn": "evaporation",
+            "meaningInContextVi": "sự bay hơi",
+            "simpleEn": "liquid turning into gas at the surface",
+            "collocationEn": "heat loss through evaporation"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Thermal physics consensus holds that the Mpemba effect is real only in specific setups where evaporation, convection, container geometry, and supercooling interact; it is not a universal rule.",
+    "sources": [
+      {
+        "title": "The Mpemba effect and freezing kinetics",
+        "publisher": "Royal Society",
+        "scopeNoteVi": "Giải thích các cơ chế vật lý có thể góp phần gây ra hiệu ứng Mpemba."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-090-q1",
+        "type": "paraphrase_match",
+        "promptEn": "What do scientists currently conclude about the Mpemba effect?",
+        "promptVi": "Các nhà khoa học hiện nay kết luận gì về hiệu ứng Mpemba?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Hot water always freezes faster than cold water in every freezer."
+          },
+          {
+            "id": "b",
+            "textEn": "Multiple heat-loss factors can sometimes make warm water freeze sooner."
+          },
+          {
+            "id": "c",
+            "textEn": "Ice crystals form only when water reaches boiling temperature first."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Evaporation, convection, and supercooling can combine under specific conditions.",
+        "explanationVi": "Sự bay hơi, đối lưu và siêu lạnh có thể kết hợp trong một số điều kiện đặc biệt."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do everyday kitchen observations sometimes seem to disagree with simple textbook rules?",
+      "Why is repeating an experiment under identical conditions so important in science?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Curiosity about everyday mysteries often inspires major scientific discoveries. Why is encouraging students to question common assumptions valuable?",
+      "speakingPart3Questions": [
+        "Should school science lessons focus more on hands-on experiments than memorizing formulas?",
+        "Why do people sometimes distrust scientific explanations that sound counterintuitive?"
+      ],
+      "playbookIdeaKeywords": [
+        "counterintuitive observation",
+        "evaporation heat loss",
+        "controlled conditions",
+        "scientific curiosity"
+      ],
+      "playbookSentencePatterns": [
+        "Contrary to common intuition, ... can occur when...",
+        "Rather than stemming from a single cause, this phenomenon reflects..."
+      ]
+    }
+  },
+  {
+    "id": "world-091",
+    "kind": "discover_world",
+    "domain": "philosophy",
+    "title": "If every plank of a ship is replaced, is it still the same ship?",
+    "questionHookEn": "When every physical piece of something changes over time, what makes it stay the same object?",
+    "questionHookVi": "Khi mọi bộ phận vật chất của một vật đều được thay thế theo thời gian, điều gì khiến nó vẫn là cùng một vật đó?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-091",
+    "sections": [
+      {
+        "id": "world-091-s1",
+        "originalEn": "Ancient Greek writer Plutarch described a famous puzzle known as the Ship of Theseus. As wooden planks rotted on a preserved ship, workers replaced them one by one until not a single original board remained, leading thinkers to debate whether the repaired vessel was still the same ship.",
+        "simpleEn": "In a famous ancient story, workers slowly replaced every rotting wooden board on a historic ship. Philosophers asked whether the ship was still the original one after every part changed.",
+        "meaningChunks": [
+          {
+            "chunkEn": "replaced them one by one",
+            "roleOrMeaningVi": "thay thế từng tấm ván một theo thời gian",
+            "simpleNoteEn": "Gradual swapping rather than building anew at once."
+          },
+          {
+            "chunkEn": "not a single original board remained",
+            "roleOrMeaningVi": "không còn lại một mảnh gỗ ban đầu nào",
+            "simpleNoteEn": "All original material is eventually gone."
+          }
+        ],
+        "viMeaning": "Nhà văn Hy Lạp cổ đại Plutarch từng kể về một bài toán triết học nổi tiếng mang tên Con tàu của Theseus. Khi các tấm ván gỗ trên một con tàu được bảo tồn bị mục nát, người ta thay từng tấm một cho đến khi không còn mảnh gỗ ban đầu nào, khiến các nhà tư tưởng tranh luận liệu con tàu đã sửa có còn là con tàu cũ hay không.",
+        "vocabNotes": [
+          {
+            "termEn": "original board",
+            "meaningInContextVi": "tấm ván gỗ nguyên bản ban đầu",
+            "simpleEn": "a piece of wood from the very first version",
+            "collocationEn": "preserve the original parts"
+          }
+        ]
+      },
+      {
+        "id": "world-091-s2",
+        "originalEn": "Later philosopher Thomas Hobbes added a twist: what if someone collected all the old planks and rebuilt a second ship? This puzzle clarifies two ways we define identity: continuity of form, function, and history versus continuity of raw physical matter.",
+        "simpleEn": "Another philosopher asked what would happen if someone saved the old wood and built a second ship. The puzzle shows that identity can mean either the same ongoing story or the same physical material.",
+        "meaningChunks": [
+          {
+            "chunkEn": "added a twist",
+            "roleOrMeaningVi": "đưa thêm một tình tiết bất ngờ vào câu hỏi",
+            "simpleNoteEn": "Introduced a new complication."
+          },
+          {
+            "chunkEn": "continuity of form, function, and history",
+            "roleOrMeaningVi": "sự liên tục về hình dáng, công năng và lịch sử tồn tại",
+            "simpleNoteEn": "Staying connected in purpose and timeline."
+          }
+        ],
+        "viMeaning": "Triết gia sau này là Thomas Hobbes thêm một tình huống mới: nếu có người gom toàn bộ số ván cũ rồi đóng lại một con tàu thứ hai thì sao? Bài toán này làm rõ hai cách con người định nghĩa bản sắc: sự liên tục về hình thức, chức năng và lịch sử so với sự liên tục về vật chất thuần túy.",
+        "vocabNotes": [
+          {
+            "termEn": "continuity",
+            "meaningInContextVi": "tính liên tục không đứt quãng",
+            "simpleEn": "unbroken connection over time",
+            "collocationEn": "maintain historical continuity",
+            "commonMistakeVi": "Chú ý danh từ là continuity, không dùng continue làm danh từ."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "The Ship of Theseus is a classical philosophical puzzle documented by Plutarch and expanded by Thomas Hobbes to examine theories of numerical identity and persistence over time.",
+    "sources": [
+      {
+        "title": "Identity over time and the Ship of Theseus",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "scopeNoteVi": "Giới thiệu câu hỏi triết học về bản sắc vật thể qua thời gian."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-091-q1",
+        "type": "inference",
+        "promptEn": "What practical question about human life resembles the Ship of Theseus?",
+        "promptVi": "Câu hỏi thực tế nào trong đời sống con người tương đồng với bài toán Con tàu của Theseus?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Why wooden boats float better in salt water than fresh water"
+          },
+          {
+            "id": "b",
+            "textEn": "How a person remains the same person even as body cells and habits change"
+          },
+          {
+            "id": "c",
+            "textEn": "Which type of wood resists ocean water for the longest time"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Like the ship, people change physically and mentally over years yet keep an ongoing identity.",
+        "explanationVi": "Giống con tàu, cơ thể và thói quen của con người thay đổi qua nhiều năm nhưng bản sắc cá nhân vẫn liên tục."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "If a historic building is restored with modern materials after a fire, does it keep its original identity?",
+      "What makes you the same person today that you were ten years ago?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some cities spend heavily to rebuild damaged historic monuments using modern materials, while others leave them as ruins. Which approach do you think is better?",
+      "speakingPart3Questions": [
+        "When an old neighborhood changes its buildings and residents, how does it keep its cultural identity?",
+        "Do people stay attached to physical objects mainly for their material value or their memories?"
+      ],
+      "playbookIdeaKeywords": [
+        "personal identity",
+        "historical continuity",
+        "material replacement",
+        "cultural preservation"
+      ],
+      "playbookSentencePatterns": [
+        "Even when physical components change over time, ... preserves a sense of...",
+        "This dilemma highlights the tension between ... and ..."
+      ]
+    }
+  },
+  {
+    "id": "world-092",
+    "kind": "discover_world",
+    "domain": "life_skills",
+    "title": "Why does spaced repetition beat cramming before an exam?",
+    "questionHookEn": "Why do you forget almost everything after an all-night cramming session, even when you read the notes five times?",
+    "questionHookVi": "Vì sao bạn gần như quên sạch sau một đêm học dồn, dù đã đọc lại ghi chú tới năm lần?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-092",
+    "sections": [
+      {
+        "id": "world-092-s1",
+        "originalEn": "When you review the same idea ten times in one evening, your brain recognizes it right away and mistakes that short-term familiarity for lasting memory. Psychologist Hermann Ebbinghaus showed over a century ago that fresh memories drop sharply within hours unless they are revisited later.",
+        "simpleEn": "Reading the same page many times in one night feels easy because the words are still fresh. However, our brains naturally forget new facts quickly unless we review them after a delay.",
+        "meaningChunks": [
+          {
+            "chunkEn": "mistakes that short-term familiarity for lasting memory",
+            "roleOrMeaningVi": "nhầm lẫn cảm giác quen mắt ngắn hạn thành trí nhớ bền vững",
+            "simpleNoteEn": "Thinking you know something just because you saw it a minute ago."
+          },
+          {
+            "chunkEn": "drop sharply within hours",
+            "roleOrMeaningVi": "giảm sút nhanh chóng chỉ sau vài giờ",
+            "simpleNoteEn": "Memory fades quickly right after learning."
+          }
+        ],
+        "viMeaning": "Khi bạn xem đi xem lại cùng một ý mười lần trong một buổi tối, não nhận ra nó ngay lập tức và dễ nhầm sự quen thuộc ngắn hạn đó với trí nhớ lâu dài. Nhà tâm lý học Hermann Ebbinghaus đã chứng minh hơn một thế kỷ trước rằng ký ức mới sẽ tụt giảm nhanh trong vài giờ nếu không được ôn lại sau đó.",
+        "vocabNotes": [
+          {
+            "termEn": "short-term familiarity",
+            "meaningInContextVi": "cảm giác quen thuộc tạm thời trong ngắn hạn",
+            "simpleEn": "recognizing something only because you saw it very recently",
+            "collocationEn": "mistake familiarity for mastery"
+          }
+        ]
+      },
+      {
+        "id": "world-092-s2",
+        "originalEn": "Spaced repetition works because pulling an answer from memory just as it starts to fade forces neural pathways to strengthen. Reviewing after one day, then three days, then a week takes the same total study minutes as cramming, yet builds far stronger long-term recall.",
+        "simpleEn": "Testing yourself after a short break makes your brain work harder to find the answer. That gentle effort signals the brain to store the knowledge for months instead of hours.",
+        "meaningChunks": [
+          {
+            "chunkEn": "pulling an answer from memory just as it starts to fade",
+            "roleOrMeaningVi": "gợi nhớ lại câu trả lời đúng lúc trí nhớ sắp mờ đi",
+            "simpleNoteEn": "Active recall right before forgetting."
+          },
+          {
+            "chunkEn": "builds far stronger long-term recall",
+            "roleOrMeaningVi": "tạo ra khả năng ghi nhớ dài hạn vững chắc hơn nhiều",
+            "simpleNoteEn": "Helps you remember months later."
+          }
+        ],
+        "viMeaning": "Lặp lại ngắt quãng hiệu quả vì việc tự rút câu trả lời ra khỏi trí nhớ đúng lúc nó bắt đầu phai nhạt sẽ buộc các đường dẫn thần kinh củng cố mạnh hơn. Ôn lại sau một ngày, rồi ba ngày, rồi một tuần tốn tổng thời gian học tương đương học dồn, nhưng giúp nhớ lâu hơn rất nhiều.",
+        "vocabNotes": [
+          {
+            "termEn": "long-term recall",
+            "meaningInContextVi": "khả năng gợi nhớ thông tin trong dài hạn",
+            "simpleEn": "remembering information weeks or months later",
+            "collocationEn": "improve long-term recall",
+            "commonMistakeVi": "Recall (chủ động tự nhớ lại) khác với recognition (chỉ nhận ra khi nhìn thấy đáp án)."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Cognitive psychology research consistently demonstrates the spacing effect and retrieval practice advantage over massed cramming for durable memory retention.",
+    "sources": [
+      {
+        "title": "Memory consolidation and spaced practice",
+        "publisher": "NIH",
+        "scopeNoteVi": "Tổng hợp cơ chế củng cố trí nhớ dài hạn nhờ ôn tập ngắt quãng và tự kiểm tra."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-092-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does spaced review strengthen memory better than cramming?",
+        "promptVi": "Vì sao ôn tập giãn cách giúp trí nhớ bền hơn so với học dồn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Retrieving an idea after a delay forces the brain to reinforce its memory trace."
+          },
+          {
+            "id": "b",
+            "textEn": "Studying late at night stops the brain from storing any new words."
+          },
+          {
+            "id": "c",
+            "textEn": "Reading notes ten times in a row requires fewer total hours of sleep."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Effortful retrieval right before forgetting strengthens long-term memory connections.",
+        "explanationVi": "Nỗ lực tự nhớ lại đúng lúc sắp quên giúp củng cố các kết nối ký ức dài hạn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Which subjects or skills in your life would benefit most from ten-minute daily reviews instead of weekend cramming?",
+      "Why do students often feel more confident after cramming even when they forget more later?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many students rely on intense last-minute exam preparation instead of steady year-round study. Why does this habit persist, and how can schools encourage better study routines?",
+      "speakingPart3Questions": [
+        "How has technology changed the way young people organize their study schedules?",
+        "Why is learning a little every day often harder in practice than studying in long bursts?"
+      ],
+      "playbookIdeaKeywords": [
+        "spaced repetition",
+        "active retrieval",
+        "long-term retention",
+        "study habits"
+      ],
+      "playbookSentencePatterns": [
+        "Although cramming creates an illusion of mastery, spaced practice...",
+        "By spreading study sessions over several weeks, learners can..."
+      ]
+    }
+  },
+  {
+    "id": "world-093",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "How do skyscrapers stay steady in strong winds and earthquakes?",
+    "questionHookEn": "Why do supertall towers survive typhoons and tremors without snapping like brittle sticks?",
+    "questionHookVi": "Vì sao những tòa tháp siêu cao có thể đứng vững qua bão lớn và động đất mà không bị gãy gập?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-093",
+    "sections": [
+      {
+        "id": "world-093-s1",
+        "originalEn": "Engineers do not make skyscrapers completely rigid, because a stiff tower would crack under sudden ground shaking or fierce gusts. Instead, steel frames are designed to flex gently, absorbing energy while aerodynamic corners and tapered tops disrupt swirling wind vortices.",
+        "simpleEn": "Tall buildings are actually built to bend slightly instead of staying stiff. Flexible steel frames absorb shaking, and rounded or stepped shapes reduce strong wind pushes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "flex gently, absorbing energy",
+            "roleOrMeaningVi": "uốn dẻo nhẹ nhàng để hấp thụ năng lượng rung lắc",
+            "simpleNoteEn": "Controlled bending prevents brittle breaking."
+          },
+          {
+            "chunkEn": "disrupt swirling wind vortices",
+            "roleOrMeaningVi": "phá vỡ các xoáy gió cuộn quanh tòa nhà",
+            "simpleNoteEn": "Prevents rhythmic side-to-side pushing by wind."
+          }
+        ],
+        "viMeaning": "Các kỹ sư không làm nhà chọc trời cứng tuyệt đối, vì một tòa tháp quá cứng sẽ nứt gãy khi mặt đất rung lắc đột ngột hoặc gặp gió giật mạnh. Thay vào đó, khung thép được thiết kế để uốn nhẹ nhằm hấp thụ năng lượng, còn các góc vát khí động học và phần đỉnh thu nhỏ giúp phá vỡ các xoáy gió.",
+        "vocabNotes": [
+          {
+            "termEn": "completely rigid",
+            "meaningInContextVi": "cứng nhắc hoàn toàn, không có độ đàn hồi",
+            "simpleEn": "stiff and unable to bend at all",
+            "collocationEn": "remain completely rigid",
+            "commonMistakeVi": "Rigid thường mang nghĩa cứng đến mức dễ nứt gãy trong kỹ thuật."
+          }
+        ]
+      },
+      {
+        "id": "world-093-s2",
+        "originalEn": "Some landmark towers, such as Taipei 101, also hang a giant steel sphere called a tuned mass damper near the top. When wind pushes the building one way, the heavy pendulum lags slightly behind and swings the opposite direction, canceling much of the sway.",
+        "simpleEn": "Certain tall towers hang a huge heavy ball near the roof. As the tower leans in the wind, the heavy ball swings the other way and calms the motion down.",
+        "meaningChunks": [
+          {
+            "chunkEn": "lags slightly behind",
+            "roleOrMeaningVi": "chậm nhịp lại một chút so với chuyển động của tòa nhà",
+            "simpleNoteEn": "Inertia keeps the ball moving opposite to the tower."
+          },
+          {
+            "chunkEn": "canceling much of the sway",
+            "roleOrMeaningVi": "triệt tiêu phần lớn dao động lắc ngang",
+            "simpleNoteEn": "Reduces uncomfortable sideways motion."
+          }
+        ],
+        "viMeaning": "Một số tòa tháp nổi tiếng như Taipei 101 còn treo một quả cầu thép khổng lồ gọi là bộ giảm chấn khối lượng điều hưởng ở gần đỉnh. Khi gió đẩy tòa nhà nghiêng về một phía, con lắc nặng trễ nhịp một chút rồi vung ngược lại, triệt tiêu phần lớn độ rung lắc.",
+        "vocabNotes": [
+          {
+            "termEn": "tuned mass damper",
+            "meaningInContextVi": "bộ giảm chấn khối lượng điều hưởng",
+            "simpleEn": "a giant suspended weight tuned to counteract building sway",
+            "collocationEn": "install a tuned mass damper"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Structural engineering practice uses ductile steel frames, aerodynamic shaping, and tuned mass dampers (such as the 660-metric-ton pendulum in Taipei 101) to limit wind and seismic oscillation.",
+    "sources": [
+      {
+        "title": "Skyscraper wind and seismic damping systems",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích cách khung đàn hồi và bộ giảm chấn giữ ổn định cho nhà siêu cao tầng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-093-q1",
+        "type": "cause_effect",
+        "promptEn": "How does a tuned mass damper reduce a skyscraper's swaying?",
+        "promptVi": "Bộ giảm chấn khối lượng làm giảm độ lắc của nhà cao tầng bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It freezes the steel frame so the building cannot move at all."
+          },
+          {
+            "id": "b",
+            "textEn": "It swings opposite to the building's lean and absorbs motion energy."
+          },
+          {
+            "id": "c",
+            "textEn": "It blows warm air out of the windows to push wind away."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "The suspended weight lags behind and counteracts the tower's sideways sway.",
+        "explanationVi": "Quả nặng treo lơ lửng vung ngược hướng nghiêng của tòa tháp để triệt tiêu dao động."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "As cities grow upward, what challenges make high-rise living appealing or stressful?",
+      "How does mimicking flexibility in nature, like bamboo bending in wind, help engineers?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "With urban populations rising, some planners favor building taller high-rise cities while others prefer expanding horizontally. Discuss both views and give your opinion.",
+      "speakingPart3Questions": [
+        "Why do many major cities treat skyscrapers as symbols of economic progress?",
+        "What safety concerns should governments enforce before approving ultra-tall buildings?"
+      ],
+      "playbookIdeaKeywords": [
+        "seismic resilience",
+        "aerodynamic design",
+        "high-density housing",
+        "structural flexibility"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than resisting force through sheer stiffness, modern towers...",
+        "Vertical expansion helps conserve surrounding land, provided that..."
+      ]
+    }
+  },
+  {
+    "id": "world-094",
+    "kind": "discover_world",
+    "domain": "everyday_science",
+    "title": "Why do onions make our eyes water when we slice them?",
+    "questionHookEn": "How can a quiet vegetable on a cutting board trigger tears from across the kitchen?",
+    "questionHookVi": "Làm thế nào một củ hành nằm yên trên thớt lại có thể khiến bạn chảy nước mắt chỉ sau vài nhát dao?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-094",
+    "sections": [
+      {
+        "id": "world-094-s1",
+        "originalEn": "As an onion grows underground, it absorbs sulfur from the soil and stores chemical compounds inside separate compartments of its cells. While the onion stays whole, those chemicals remain apart and completely harmless.",
+        "simpleEn": "Onions take in sulfur from soil and keep different chemicals separated inside tiny cells. As long as the onion is uncut, nothing reacts.",
+        "meaningChunks": [
+          {
+            "chunkEn": "inside separate compartments of its cells",
+            "roleOrMeaningVi": "bên trong các ngăn tách biệt của tế bào",
+            "simpleNoteEn": "Two ingredients kept in different rooms until cut."
+          },
+          {
+            "chunkEn": "remain apart and completely harmless",
+            "roleOrMeaningVi": "vẫn tách rời nhau và hoàn toàn vô hại",
+            "simpleNoteEn": "No irritating gas exists before slicing."
+          }
+        ],
+        "viMeaning": "Khi củ hành lớn lên dưới lòng đất, nó hấp thụ lưu huỳnh từ đất và cất giữ các hợp chất hóa học trong những ngăn riêng biệt bên trong tế bào. Chừng nào củ hành còn nguyên vẹn, các chất này vẫn tách rời và hoàn toàn vô hại.",
+        "vocabNotes": [
+          {
+            "termEn": "chemical compounds",
+            "meaningInContextVi": "các hợp chất hóa học",
+            "simpleEn": "substances formed from two or more elements",
+            "collocationEn": "store chemical compounds"
+          }
+        ]
+      },
+      {
+        "id": "world-094-s2",
+        "originalEn": "Slicing the onion breaks those cell walls, letting enzymes mix with sulfur compounds to release a light gas called syn-propanethial-S-oxide. When this gas reaches the moist surface of your eyes, it forms a mild acid that nerves detect, prompting tear glands to flush it away.",
+        "simpleEn": "A knife breaks the cells so the chemicals mix and make an irritating gas. When that gas touches the water on your eyes, your tear glands produce tears to wash it off.",
+        "meaningChunks": [
+          {
+            "chunkEn": "breaks those cell walls",
+            "roleOrMeaningVi": "làm vỡ các vách tế bào đó",
+            "simpleNoteEn": "The blade opens the compartments."
+          },
+          {
+            "chunkEn": "prompting tear glands to flush it away",
+            "roleOrMeaningVi": "kích thích tuyến lệ tiết nước mắt để rửa trôi",
+            "simpleNoteEn": "A protective reflex to clear the eye surface."
+          }
+        ],
+        "viMeaning": "Việc thái hành làm vỡ các vách tế bào, giúp enzyme trộn với hợp chất lưu huỳnh để giải phóng một loại khí nhẹ gọi là syn-propanethial-S-oxide. Khi khí này chạm vào lớp ẩm trên mắt, nó tạo ra một lượng axit nhẹ khiến dây thần kinh phát tín hiệu, kích thích tuyến lệ tiết nước mắt để rửa trôi.",
+        "vocabNotes": [
+          {
+            "termEn": "flush it away",
+            "meaningInContextVi": "rửa trôi nó đi",
+            "simpleEn": "wash something out quickly with liquid",
+            "collocationEn": "flush away irritants",
+            "commonMistakeVi": "Chú ý dùng flush away hoặc rinse away cho chất kích ứng trên mắt, không dùng wash out theo nghĩa giặt giũ."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Biochemistry confirms that cutting Allium cepa disrupts cell compartments, allowing alliinase and lachrymatory factor synthase to generate volatile syn-propanethial-S-oxide.",
+    "sources": [
+      {
+        "title": "Why do onions make you cry?",
+        "publisher": "Library of Congress Science Reference",
+        "scopeNoteVi": "Giải thích phản ứng enzyme tạo khí gây cay mắt khi cắt hành tây."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-094-q1",
+        "type": "inference",
+        "promptEn": "Why does chilling an onion or using a very sharp knife reduce tears?",
+        "promptVi": "Vì sao làm lạnh củ hành hoặc dùng dao thật sắc lại giúp giảm cay mắt?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Cold slows the reaction and a sharp blade crushes fewer cell walls."
+          },
+          {
+            "id": "b",
+            "textEn": "Cold turns all sulfur inside the onion into harmless sugar."
+          },
+          {
+            "id": "c",
+            "textEn": "A sharp knife blocks light from reaching your eyes."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Fewer broken cells and slower reactions release less gas into the air.",
+        "explanationVi": "Ít tế bào bị nghiền nát hơn và phản ứng chậm lại khiến lượng khí bay lên ít hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why might plants evolve irritating chemicals like the ones in onions or chili peppers?",
+      "What other simple cooking tricks actually depend on basic chemistry?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some people argue that basic chemistry and nutrition should be taught through practical cooking classes in secondary schools. To what extent do you agree?",
+      "speakingPart3Questions": [
+        "Do young people today learn enough practical kitchen skills at home?",
+        "How can connecting science lessons to everyday habits make students more interested?"
+      ],
+      "playbookIdeaKeywords": [
+        "chemical defense",
+        "protective reflex",
+        "enzyme reaction",
+        "practical science"
+      ],
+      "playbookSentencePatterns": [
+        "Once the barrier between ... is broken, a rapid reaction...",
+        "Connecting abstract chemistry to everyday tasks helps learners..."
+      ]
+    }
+  },
+  {
+    "id": "world-095",
+    "kind": "discover_world",
+    "domain": "philosophy",
+    "title": "What is Occam's razor and how do scientists use it?",
+    "questionHookEn": "When two explanations both fit the facts, why should you usually start by testing the simpler one?",
+    "questionHookVi": "Khi hai lời giải thích đều khớp với dữ kiện, vì sao bạn thường nên kiểm chứng lời giải thích đơn giản hơn trước?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-095",
+    "sections": [
+      {
+        "id": "world-095-s1",
+        "originalEn": "Named after fourteenth-century thinker William of Ockham, Occam's razor is a rule of thumb advising us not to multiply unnecessary assumptions. If two theories explain the exact same evidence equally well, the explanation that relies on fewer unproven claims is usually the better place to start.",
+        "simpleEn": "Occam's razor says that when two explanations fit the same facts, you should prefer the one that needs fewer extra guesses.",
+        "meaningChunks": [
+          {
+            "chunkEn": "not to multiply unnecessary assumptions",
+            "roleOrMeaningVi": "không thêm thắt những giả định không cần thiết",
+            "simpleNoteEn": "Avoid inventing extra hidden causes without evidence."
+          },
+          {
+            "chunkEn": "relies on fewer unproven claims",
+            "roleOrMeaningVi": "dựa trên ít giả thuyết chưa được kiểm chứng hơn",
+            "simpleNoteEn": "Needs less guesswork to hold together."
+          }
+        ],
+        "viMeaning": "Được đặt theo tên nhà tư tưởng thế kỷ mười bốn William xứ Ockham, dao cạo Occam là một nguyên tắc kinh nghiệm khuyên chúng ta không nên nhân rộng các giả định thừa thãi. Nếu hai lý thuyết giải thích cùng một tập bằng chứng tốt ngang nhau, lời giải thích dựa trên ít khẳng định chưa kiểm chứng hơn thường là điểm khởi đầu hợp lý hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "rule of thumb",
+            "meaningInContextVi": "nguyên tắc kinh nghiệm hữu ích trong thực tế",
+            "simpleEn": "a practical guideline rather than an unbreakable law",
+            "collocationEn": "useful rule of thumb"
+          },
+          {
+            "termEn": "unproven claims",
+            "meaningInContextVi": "những nhận định chưa có bằng chứng xác thực",
+            "simpleEn": "statements not yet supported by evidence",
+            "collocationEn": "rely on unproven claims"
+          }
+        ]
+      },
+      {
+        "id": "world-095-s2",
+        "originalEn": "Crucially, Occam's razor does not guarantee that the simplest idea is always right, because nature can be genuinely complex. Rather, it works as a disciplined filter: if hoofbeats echo outside a city park, suspect horses before zebras unless direct evidence points to a zebra.",
+        "simpleEn": "Simplicity does not prove an idea is true, because real life can be complicated. Still, it saves time by pushing us to check ordinary, well-supported causes first.",
+        "meaningChunks": [
+          {
+            "chunkEn": "does not guarantee that the simplest idea is always right",
+            "roleOrMeaningVi": "không bảo đảm ý tưởng đơn giản nhất luôn đúng tuyệt đối",
+            "simpleNoteEn": "It is a starting tool, not proof."
+          },
+          {
+            "chunkEn": "works as a disciplined filter",
+            "roleOrMeaningVi": "đóng vai trò như một bộ lọc tư duy có kỷ luật",
+            "simpleNoteEn": "Helps prioritize testable hypotheses."
+          }
+        ],
+        "viMeaning": "Điều quan trọng là dao cạo Occam không bảo đảm ý tưởng đơn giản nhất lúc nào cũng đúng, bởi tự nhiên đôi khi thực sự phức tạp. Thay vào đó, nó hoạt động như một bộ lọc có kỷ luật: nếu nghe tiếng vó ngựa ngoài công viên thành phố, hãy nghĩ tới ngựa trước khi nghĩ tới ngựa vằn trừ phi có bằng chứng trực tiếp.",
+        "vocabNotes": [
+          {
+            "termEn": "disciplined filter",
+            "meaningInContextVi": "bộ lọc tư duy chặt chẽ, có kỷ luật",
+            "simpleEn": "a careful method for sorting ideas",
+            "collocationEn": "apply a disciplined filter",
+            "commonMistakeVi": "Không hiểu nhầm Occam's razor là bác bỏ mọi lý thuyết phức tạp; nó chỉ yêu cầu chứng minh khi thêm giả định."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "In philosophy of science, parsimony (Occam's razor) serves as a methodological heuristic favoring theories with fewer ad hoc hypotheses when empirical fit is equal, not as deductive proof.",
+    "sources": [
+      {
+        "title": "Simplicity in the philosophy of science",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "scopeNoteVi": "Phân tích vai trò và giới hạn của nguyên lý tiết kiệm giả định Occam."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-095-q1",
+        "type": "paraphrase_match",
+        "promptEn": "What is a common misunderstanding about Occam's razor?",
+        "promptVi": "Đâu là một hiểu nhầm phổ biến về dao cạo Occam?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Believing it proves the shortest explanation is automatically true"
+          },
+          {
+            "id": "b",
+            "textEn": "Using it to compare two competing hypotheses"
+          },
+          {
+            "id": "c",
+            "textEn": "Asking for direct evidence before accepting extra claims"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Occam's razor is only a guide for where to start testing, not automatic proof.",
+        "explanationVi": "Dao cạo Occam chỉ là kim chỉ nam để ưu tiên kiểm chứng, không tự động chứng minh điều gì đúng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "When might a more complex explanation turn out to be true despite sounding less tidy?",
+      "How could applying Occam's razor help someone avoid believing online rumors?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Critical thinking skills are just as important as technical knowledge in modern workplaces. Do you agree or disagree with this statement?",
+      "speakingPart3Questions": [
+        "Why do people sometimes prefer dramatic explanations over ordinary ones?",
+        "How can schools teach students to evaluate competing claims objectively?"
+      ],
+      "playbookIdeaKeywords": [
+        "parsimony principle",
+        "unnecessary assumptions",
+        "evidence-based reasoning",
+        "critical evaluation"
+      ],
+      "playbookSentencePatterns": [
+        "When two explanations account for the same facts, it is prudent to...",
+        "Far from guaranteeing truth, simplicity merely helps us..."
+      ]
+    }
+  },
+  {
+    "id": "world-096",
+    "kind": "discover_world",
+    "domain": "life_skills",
+    "title": "How does active listening prevent misunderstandings in arguments?",
+    "questionHookEn": "Why do two reasonable people often walk away from a debate feeling unheard?",
+    "questionHookVi": "Vì sao hai người hoàn toàn biết lý lẽ vẫn thường bước ra khỏi một cuộc tranh luận với cảm giác không được lắng nghe?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-096",
+    "sections": [
+      {
+        "id": "world-096-s1",
+        "originalEn": "During a disagreement, most people listen only long enough to spot a flaw and prepare their counterargument. Because their attention turns inward toward crafting a reply, they miss the speaker's core concern and respond to a simplified version of what was actually said.",
+        "simpleEn": "In an argument, people often spend their mental energy planning what to say next instead of fully hearing the other person. As a result, they argue against the wrong point.",
+        "meaningChunks": [
+          {
+            "chunkEn": "listen only long enough to spot a flaw",
+            "roleOrMeaningVi": "chỉ nghe vừa đủ lâu để tìm sơ hở phản bác",
+            "simpleNoteEn": "Waiting to attack rather than trying to understand."
+          },
+          {
+            "chunkEn": "miss the speaker's core concern",
+            "roleOrMeaningVi": "bỏ lỡ mối bận tâm cốt lõi của người nói",
+            "simpleNoteEn": "Overlooking what truly matters to them."
+          }
+        ],
+        "viMeaning": "Trong một cuộc bất đồng, phần lớn mọi người chỉ nghe vừa đủ để tìm sơ hở và chuẩn bị lý lẽ phản bác. Vì sự chú ý quay vào bên trong để soạn câu trả lời, họ bỏ lỡ mối quan tâm cốt lõi của người nói và chỉ phản hồi một phiên bản bị đơn giản hóa của điều đối phương thực sự nói.",
+        "vocabNotes": [
+          {
+            "termEn": "counterargument",
+            "meaningInContextVi": "lập luận phản bác lại ý kiến đối phương",
+            "simpleEn": "a reason given to oppose someone else's claim",
+            "collocationEn": "prepare a counterargument"
+          }
+        ]
+      },
+      {
+        "id": "world-096-s2",
+        "originalEn": "Active listening reverses this habit through two simple moves: summarizing the other person's point in your own words and asking a genuine clarifying question before disagreeing. Hearing their view stated accurately lowers defensiveness and often reveals that both sides already share common ground.",
+        "simpleEn": "Active listening means restating what you heard in plain words and checking if you understood correctly before replying. When people feel understood, tension drops quickly.",
+        "meaningChunks": [
+          {
+            "chunkEn": "summarizing the other person's point in your own words",
+            "roleOrMeaningVi": "tóm tắt lại ý của đối phương bằng ngôn từ của mình",
+            "simpleNoteEn": "Paraphrasing to prove accurate understanding."
+          },
+          {
+            "chunkEn": "lowers defensiveness",
+            "roleOrMeaningVi": "làm giảm tâm lý phòng thủ và căng thẳng",
+            "simpleNoteEn": "Helps people stop feeling attacked."
+          }
+        ],
+        "viMeaning": "Lắng nghe chủ động đảo ngược thói quen này bằng hai bước đơn giản: tóm tắt lại quan điểm của người kia bằng lời của chính bạn và đặt một câu hỏi làm rõ chân thành trước khi nêu bất đồng. Khi nghe lại ý kiến của mình được diễn đạt chính xác, người nói sẽ giảm tâm lý phòng thủ và hai bên thường nhận ra họ vốn có điểm chung.",
+        "vocabNotes": [
+          {
+            "termEn": "common ground",
+            "meaningInContextVi": "điểm chung giữa các bên có quan điểm khác nhau",
+            "simpleEn": "shared goals or ideas that both sides agree on",
+            "collocationEn": "find common ground",
+            "commonMistakeVi": "Common ground là danh từ không đếm được, không thêm s thành common grounds."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Communication psychology studies consistently find that paraphrasing and reflective listening reduce interpersonal conflict escalation and improve mutual accuracy in workplace and family negotiations.",
+    "sources": [
+      {
+        "title": "Reflective listening and conflict resolution",
+        "publisher": "American Psychological Association",
+        "scopeNoteVi": "Giải thích tác dụng của lắng nghe phản hồi trong việc giảm xung đột giao tiếp."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-096-q1",
+        "type": "cause_effect",
+        "promptEn": "What happens first when someone summarizes your point accurately before disagreeing?",
+        "promptVi": "Điều gì thường xảy ra trước tiên khi ai đó tóm tắt chính xác ý bạn trước lúc phản biện?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "You feel forced to abandon every opinion you hold."
+          },
+          {
+            "id": "b",
+            "textEn": "The conversation ends immediately without a conclusion."
+          },
+          {
+            "id": "c",
+            "textEn": "Defensiveness drops because you know your concern was understood."
+          }
+        ],
+        "correctOptionId": "c",
+        "explanationSimpleEn": "People become calmer and more open when they know the listener truly grasped their message.",
+        "explanationVi": "Người nói trở nên bình tĩnh và cởi mở hơn khi biết đối phương thực sự hiểu điều họ muốn truyền đạt."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is paraphrasing someone else's opinion harder when emotions are running high?",
+      "Have you ever noticed a heated argument calm down simply because someone asked a clarifying question?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Effective communication skills are often valued more by employers than technical qualifications alone. Why do interpersonal abilities matter so much in modern teams?",
+      "speakingPart3Questions": [
+        "What makes someone a genuinely good listener in professional settings?",
+        "Does texting make misunderstandings more common than face-to-face conversation?"
+      ],
+      "playbookIdeaKeywords": [
+        "active listening",
+        "mutual understanding",
+        "conflict resolution",
+        "clarifying questions"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than rushing to formulate a rebuttal, effective communicators...",
+        "By verifying understanding early, teams can prevent..."
+      ]
+    }
+  },
+  {
+    "id": "world-097",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "Why are airplane windows rounded instead of square?",
+    "questionHookEn": "Why would sharp square corners on a passenger jet window become dangerous high in the sky?",
+    "questionHookVi": "Vì sao những góc vuông sắc cạnh trên cửa sổ máy bay chở khách lại trở nên nguy hiểm khi bay trên cao?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-097",
+    "sections": [
+      {
+        "id": "world-097-s1",
+        "originalEn": "At cruising altitude, outside air is too thin to breathe comfortably, so an airliner's cabin is pressurized like a balloon on every single flight. As the metal fuselage expands slightly during ascent and relaxes during landing, stress flows continuously through the aluminum skin.",
+        "simpleEn": "High above the ground, airplanes pump air into the cabin so passengers can breathe easily. Each flight inflates and relaxes the plane's metal body slightly, putting stress on the outer skin.",
+        "meaningChunks": [
+          {
+            "chunkEn": "pressurized like a balloon on every single flight",
+            "roleOrMeaningVi": "được nén áp suất như một quả bóng bay trong mỗi chuyến bay",
+            "simpleNoteEn": "Higher air pressure inside pushes outward against the walls."
+          },
+          {
+            "chunkEn": "expands slightly during ascent",
+            "roleOrMeaningVi": "giãn nở nhẹ trong quá trình máy bay lấy độ cao",
+            "simpleNoteEn": "Cabin pressure stretches the fuselage a tiny bit."
+          }
+        ],
+        "viMeaning": "Ở độ cao hành trình, không khí bên ngoài quá loãng để hít thở thoải mái, nên khoang máy bay chở khách được điều áp như một quả bóng bay trong mọi chuyến bay. Khi thân kim loại giãn nhẹ lúc bay lên và co lại lúc hạ cánh, ứng suất truyền liên tục dọc theo lớp vỏ nhôm.",
+        "vocabNotes": [
+          {
+            "termEn": "fuselage",
+            "meaningInContextVi": "phần thân chính của máy bay",
+            "simpleEn": "the central body of an aircraft",
+            "collocationEn": "pressurized metal fuselage"
+          },
+          {
+            "termEn": "ascent",
+            "meaningInContextVi": "quá trình bay lên độ cao",
+            "simpleEn": "climbing upward into the sky",
+            "collocationEn": "during ascent and landing",
+            "commonMistakeVi": "Chú ý chính tả ascent (bay lên) khác với accent (giọng nói/trọng âm)."
+          }
+        ]
+      },
+      {
+        "id": "world-097-s2",
+        "originalEn": "In the early 1950s, tragic accidents involving the de Havilland Comet revealed that square-cornered openings act like bottlenecks that concentrate mechanical stress. Rounding the corners lets force flow smoothly around the frame, preventing microscopic fatigue cracks from growing.",
+        "simpleEn": "Early jets with square windows suffered dangerous cracks starting right at the sharp corners. Rounded corners spread the force evenly around the window frame so cracks are far less likely to form.",
+        "meaningChunks": [
+          {
+            "chunkEn": "act like bottlenecks that concentrate mechanical stress",
+            "roleOrMeaningVi": "đóng vai trò như điểm thắt nút làm dồn tụ ứng suất cơ học",
+            "simpleNoteEn": "Sharp angles trap much higher force in one tiny spot."
+          },
+          {
+            "chunkEn": "preventing microscopic fatigue cracks from growing",
+            "roleOrMeaningVi": "ngăn các vết nứt mỏi kim loại siêu nhỏ lan rộng",
+            "simpleNoteEn": "Stops tiny weak spots from expanding over repeated flights."
+          }
+        ],
+        "viMeaning": "Vào đầu thập niên 1950, các tai nạn thương tâm của dòng máy bay de Havilland Comet cho thấy những ô cửa góc vuông hoạt động như điểm nút làm dồn tụ ứng suất cơ học. Việc bo tròn các góc giúp lực phân tán mượt mà quanh khung cửa, ngăn các vết nứt mỏi kim loại li ti phát triển.",
+        "vocabNotes": [
+          {
+            "termEn": "fatigue cracks",
+            "meaningInContextVi": "các vết nứt do mỏi vật liệu sau nhiều chu kỳ chịu lực",
+            "simpleEn": "tiny cracks caused by repeated stretching and relaxing",
+            "collocationEn": "prevent fatigue cracks"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Materials engineering established after the 1954 de Havilland Comet investigations that sharp cutouts cause high stress concentration factors, whereas circular or rounded corners reduce peak stress and delay metal fatigue.",
+    "sources": [
+      {
+        "title": "Stress concentration and aircraft window design",
+        "publisher": "Royal Aeronautical Society",
+        "scopeNoteVi": "Giải thích bài học kỹ thuật hàng không về tập trung ứng suất và mỏi kim loại."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-097-q1",
+        "type": "cause_effect",
+        "promptEn": "What caused early jets with square windows to crack more easily?",
+        "promptVi": "Điều gì khiến các máy bay phản lực đời đầu dùng cửa sổ vuông dễ bị nứt hơn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Sharp corners concentrated repeated pressurization stress in one small area."
+          },
+          {
+            "id": "b",
+            "textEn": "Square glass panels were heavier than aluminum wings."
+          },
+          {
+            "id": "c",
+            "textEn": "Cabin air escaped faster through curved window seals."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Sharp angles focus stress at one point, leading to metal fatigue cracks.",
+        "explanationVi": "Các góc nhọn làm tập trung ứng suất tại một điểm, dẫn đến nứt mỏi kim loại."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How have engineering failures in history made modern travel much safer?",
+      "Where else in everyday objects do you notice rounded corners used to reduce breaking?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Learning from past engineering failures has shaped modern safety standards across transport and construction. Why is transparent investigation of accidents essential for technological progress?",
+      "speakingPart3Questions": [
+        "Why do people often feel safer flying today than decades ago?",
+        "Should safety regulations always take priority over cutting design costs?"
+      ],
+      "playbookIdeaKeywords": [
+        "stress concentration",
+        "metal fatigue",
+        "safety standards",
+        "design iteration"
+      ],
+      "playbookSentencePatterns": [
+        "By examining historical failures objectively, engineers identified...",
+        "Even a seemingly minor geometric detail can determine whether..."
+      ]
+    }
+  },
+  {
+    "id": "world-098",
+    "kind": "discover_world",
+    "domain": "everyday_science",
+    "title": "Why does metal feel colder than wood at the same temperature?",
+    "questionHookEn": "If a metal spoon and a wooden spoon sit in the same room all day, why does the metal one feel icy to your fingers?",
+    "questionHookVi": "Nếu một chiếc thìa kim loại và một chiếc thìa gỗ nằm trong cùng một căn phòng cả ngày, vì sao thìa kim loại lại cho cảm giác lạnh buốt khi chạm vào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-098",
+    "sections": [
+      {
+        "id": "world-098-s1",
+        "originalEn": "Both spoons have reached the exact same room temperature, usually around twenty-two degrees Celsius. What your skin actually senses is not an object's true temperature, but how quickly heat flows out of your warm fingertips into whatever you touch.",
+        "simpleEn": "Both spoons actually have the same temperature as the room. Your fingers do not measure exact temperature directly; instead, they feel how fast heat leaves your skin.",
+        "meaningChunks": [
+          {
+            "chunkEn": "exact same room temperature",
+            "roleOrMeaningVi": "cùng chính xác một mức nhiệt độ phòng",
+            "simpleNoteEn": "A thermometer shows identical readings for both."
+          },
+          {
+            "chunkEn": "how quickly heat flows out of your warm fingertips",
+            "roleOrMeaningVi": "tốc độ nhiệt thoát ra khỏi đầu ngón tay ấm của bạn",
+            "simpleNoteEn": "Nerves detect heat transfer rate, not absolute degrees."
+          }
+        ],
+        "viMeaning": "Cả hai chiếc thìa đều đã đạt cùng chính xác một mức nhiệt độ phòng, thường khoảng hai mươi hai độ C. Điều làn da bạn thực sự cảm nhận không phải là nhiệt độ thật của vật, mà là tốc độ nhiệt truyền từ đầu ngón tay ấm sang vật bạn chạm vào.",
+        "vocabNotes": [
+          {
+            "termEn": "heat flows out",
+            "meaningInContextVi": "nhiệt lượng truyền thoát ra ngoài",
+            "simpleEn": "warmth moves away from your body",
+            "collocationEn": "rate at which heat flows"
+          }
+        ]
+      },
+      {
+        "id": "world-098-s2",
+        "originalEn": "Because metal has high thermal conductivity, free electrons inside it carry heat away from your skin rapidly, cooling your touch receptors and creating a cold sensation. Wood traps tiny air pockets and conducts heat slowly, so your fingers stay warm and perceive it as comfortable.",
+        "simpleEn": "Metal moves heat away very fast, so your fingertips drop in temperature right away and feel cold. Wood blocks heat flow much better, keeping your skin warm.",
+        "meaningChunks": [
+          {
+            "chunkEn": "high thermal conductivity",
+            "roleOrMeaningVi": "độ dẫn nhiệt cao",
+            "simpleNoteEn": "Material lets heat travel rapidly through it."
+          },
+          {
+            "chunkEn": "traps tiny air pockets",
+            "roleOrMeaningVi": "giữ lại các túi khí siêu nhỏ bên trong",
+            "simpleNoteEn": "Air slows heat transfer, acting as insulation."
+          }
+        ],
+        "viMeaning": "Do kim loại có độ dẫn nhiệt cao, các electron tự do bên trong mang nhiệt ra khỏi da bạn rất nhanh, làm mát các thụ thể xúc giác và tạo cảm giác lạnh. Gỗ giữ các túi khí nhỏ và dẫn nhiệt chậm, nên ngón tay vẫn giữ ấm và cảm thấy dễ chịu.",
+        "vocabNotes": [
+          {
+            "termEn": "thermal conductivity",
+            "meaningInContextVi": "tính dẫn nhiệt của vật liệu",
+            "simpleEn": "how easily heat passes through a material",
+            "collocationEn": "high thermal conductivity",
+            "commonMistakeVi": "Tránh nhầm thermal (thuộc về nhiệt) với electrical (thuộc về điện) dù kim loại thường dẫn tốt cả hai."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Thermodynamics and sensory physiology confirm that human thermoreceptors respond to skin temperature change driven by thermal conductivity and effusivity rather than object temperature alone.",
+    "sources": [
+      {
+        "title": "Thermal conductivity and human temperature sensation",
+        "publisher": "Cambridge Science",
+        "scopeNoteVi": "Giải thích sự khác biệt giữa nhiệt độ vật thể và tốc độ truyền nhiệt lên cảm giác da."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-098-q1",
+        "type": "inference",
+        "promptEn": "If both spoons were placed in a very hot oven at sixty degrees Celsius, which would feel hotter first when touched?",
+        "promptVi": "Nếu đặt cả hai chiếc thìa trong lò ấm sáu mươi độ C, chiếc nào sẽ cho cảm giác nóng nhanh hơn khi chạm vào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The wooden spoon, because wood holds extra moisture."
+          },
+          {
+            "id": "b",
+            "textEn": "The metal spoon, because it transfers heat into your skin much faster."
+          },
+          {
+            "id": "c",
+            "textEn": "Neither would feel warm, because human skin only detects cold."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "High thermal conductivity moves heat rapidly in either direction, making hot metal burn faster too.",
+        "explanationVi": "Độ dẫn nhiệt cao truyền nhiệt nhanh theo cả hai chiều, nên kim loại nóng cũng truyền nhiệt vào tay nhanh hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do cooking pans often combine a metal base with a wooden or plastic handle?",
+      "Why do winter clothes rely on fluffy layers that trap air rather than heavy solid materials?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Energy-efficient building materials such as good insulation can reduce household electricity demand dramatically. Should governments subsidize insulation upgrades for older homes?",
+      "speakingPart3Questions": [
+        "How does house design differ between very hot climates and cold climates?",
+        "Why do people often trust personal sensory impressions even when measurements disagree?"
+      ],
+      "playbookIdeaKeywords": [
+        "thermal conductivity",
+        "heat transfer",
+        "insulating material",
+        "energy efficiency"
+      ],
+      "playbookSentencePatterns": [
+        "Although two materials share the same temperature, ... conducts heat far more rapidly...",
+        "Incorporating insulating layers into residential design reduces..."
+      ]
+    }
+  },
+  {
+    "id": "world-099",
+    "kind": "discover_world",
+    "domain": "philosophy",
+    "title": "Why does Karl Popper say scientific theories must be falsifiable?",
+    "questionHookEn": "Why is an idea that can explain absolutely everything actually useless to science?",
+    "questionHookVi": "Vì sao một ý tưởng nghe có vẻ giải thích được mọi thứ lại thực chất vô ích đối với khoa học?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 5,
+    "visualId": "vis-world-099",
+    "sections": [
+      {
+        "id": "world-099-s1",
+        "originalEn": "Philosopher of science Karl Popper noticed a sharp contrast between physics and claims that twist every outcome into proof. If a theory is worded so loosely that no possible observation could ever contradict it, then gathering evidence becomes meaningless because the theory takes no real risk.",
+        "simpleEn": "Karl Popper argued that a real scientific idea must make risky predictions. If an idea can explain away any result no matter what happens, it cannot truly be tested.",
+        "meaningChunks": [
+          {
+            "chunkEn": "twist every outcome into proof",
+            "roleOrMeaningVi": "bẻ lái mọi kết quả thành bằng chứng ủng hộ",
+            "simpleNoteEn": "Changing excuses so the claim never loses."
+          },
+          {
+            "chunkEn": "takes no real risk",
+            "roleOrMeaningVi": "không dám đặt ra dự đoán có thể bị bác bỏ",
+            "simpleNoteEn": "Refuses to specify what result would prove it wrong."
+          }
+        ],
+        "viMeaning": "Triết gia khoa học Karl Popper nhận thấy sự tương phản rõ rệt giữa vật lý học và những luận điểm luôn bẻ mọi kết quả thành bằng chứng cho mình. Nếu một lý thuyết được diễn đạt lỏng lẻo đến mức không có quan sát nào có thể mâu thuẫn với nó, thì việc thu thập dữ liệu trở nên vô nghĩa vì lý thuyết đó không chấp nhận rủi ro kiểm chứng.",
+        "vocabNotes": [
+          {
+            "termEn": "contradict",
+            "meaningInContextVi": "mâu thuẫn, bác bỏ được khẳng định",
+            "simpleEn": "show that a statement cannot be true",
+            "collocationEn": "contradict an established theory"
+          }
+        ]
+      },
+      {
+        "id": "world-099-s2",
+        "originalEn": "Popper proposed falsifiability as the boundary line: a scientific theory must state clearly what observations would prove it false. For example, Einstein's relativity risked failure when astronomers measured starlight bending near the Sun in 1919, and surviving such strict tests earns scientific trust.",
+        "simpleEn": "Falsifiability means stating clearly what test could prove an idea wrong. Einstein's gravity theory predicted light would bend by an exact angle near the Sun, and passing that risky test gave people strong confidence in it.",
+        "meaningChunks": [
+          {
+            "chunkEn": "as the boundary line",
+            "roleOrMeaningVi": "như đường ranh giới phân định",
+            "simpleNoteEn": "Separates testable science from untestable claims."
+          },
+          {
+            "chunkEn": "surviving such strict tests earns scientific trust",
+            "roleOrMeaningVi": "vượt qua những phép thử khắt khe như vậy tạo nên độ tin cậy khoa học",
+            "simpleNoteEn": "Repeatedly passing risky checks builds credibility."
+          }
+        ],
+        "viMeaning": "Popper đề xuất tính có thể bác bỏ làm ranh giới phân định: một lý thuyết khoa học phải nêu rõ những quan sát nào sẽ chứng minh nó sai. Ví dụ, thuyết tương đối của Einstein chấp nhận rủi ro thất bại khi các nhà thiên văn đo độ lệch ánh sao gần Mặt Trời năm 1919, và việc vượt qua những phép thử khắt khe như vậy mới tạo dựng được niềm tin khoa học.",
+        "vocabNotes": [
+          {
+            "termEn": "falsifiability",
+            "meaningInContextVi": "tính có thể bị bác bỏ bằng thực nghiệm",
+            "simpleEn": "the quality of being testable and potentially disproven",
+            "collocationEn": "criterion of falsifiability",
+            "commonMistakeVi": "Falsifiable không có nghĩa là 'sai rồi', mà nghĩa là 'có khả năng kiểm chứng xem đúng hay sai'."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Karl Popper's Logic of Scientific Discovery defines falsifiability as a demarcation criterion distinguishing empirical scientific theories from unfalsifiable claims.",
+    "sources": [
+      {
+        "title": "Karl Popper and the problem of demarcation",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "scopeNoteVi": "Trình bày tiêu chí có thể kiểm chứng và bác bỏ của Karl Popper trong triết học khoa học."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-099-q1",
+        "type": "paraphrase_match",
+        "promptEn": "What does it mean for a statement to be falsifiable?",
+        "promptVi": "Một nhận định có tính 'falsifiable' nghĩa là gì?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Scientists have already proven the statement completely false."
+          },
+          {
+            "id": "b",
+            "textEn": "Someone can describe a concrete test that could show it is wrong."
+          },
+          {
+            "id": "c",
+            "textEn": "The statement changes its meaning depending on who reads it."
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Falsifiable means open to disproof by clear observation or experiment.",
+        "explanationVi": "Tính có thể bác bỏ nghĩa là có thể chỉ ra phép thử hoặc quan sát cụ thể có khả năng chứng minh nhận định đó sai."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How does asking 'What evidence would change my mind?' improve everyday debates?",
+      "Why do advertisements sometimes use vague promises that are impossible to disprove?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "In an era of abundant online claims, teaching citizens how scientific evidence works is vital for public decision-making. To what extent do you agree?",
+      "speakingPart3Questions": [
+        "How can ordinary readers tell the difference between solid research and misleading claims?",
+        "Why is admitting that a theory could be wrong actually a strength of science?"
+      ],
+      "playbookIdeaKeywords": [
+        "falsifiable hypothesis",
+        "empirical testing",
+        "scientific credibility",
+        "evidence-based debate"
+      ],
+      "playbookSentencePatterns": [
+        "A claim gains credibility precisely because it exposes itself to...",
+        "Without clear criteria for disproof, any debate risks becoming..."
+      ]
+    }
+  },
+  {
+    "id": "world-100",
+    "kind": "discover_world",
+    "domain": "life_skills",
+    "title": "Why does breaking a big goal into tiny steps reduce procrastination?",
+    "questionHookEn": "Why does a huge important project feel impossible to start, yet shrink quickly once you work for five minutes?",
+    "questionHookVi": "Vì sao một dự án lớn quan trọng thường tạo cảm giác bất khả thi khi bắt đầu, nhưng lại bớt đáng sợ ngay khi bạn làm được năm phút?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-100",
+    "sections": [
+      {
+        "id": "world-100-s1",
+        "originalEn": "Procrastination is rarely pure laziness; psychologists view it largely as an emotional response to task aversiveness. When a goal sounds vague and massive, such as 'write my thesis', the brain perceives uncertainty and threat of failure, prompting you to seek quick relief through distractions.",
+        "simpleEn": "Putting tasks off is usually about avoiding uncomfortable feelings like fear or confusion, not laziness. Big, unclear tasks make the brain want an easy escape.",
+        "meaningChunks": [
+          {
+            "chunkEn": "emotional response to task aversiveness",
+            "roleOrMeaningVi": "phản ứng cảm xúc trước cảm giác khó chịu của nhiệm vụ",
+            "simpleNoteEn": "Avoiding frustration, boredom, or fear of doing poorly."
+          },
+          {
+            "chunkEn": "seek quick relief through distractions",
+            "roleOrMeaningVi": "tìm sự nhẹ nhõm tức thời qua các thú vui gây xao nhãng",
+            "simpleNoteEn": "Checking a phone to escape discomfort for a moment."
+          }
+        ],
+        "viMeaning": "Trì hoãn hiếm khi đơn thuần là lười biếng; các nhà tâm lý học xem nó phần lớn là phản ứng cảm xúc trước những việc gây cảm giác nặng nề. Khi một mục tiêu nghe mơ hồ và quá lớn như 'viết xong luận văn', não bộ cảm nhận sự bất định và nỗi lo thất bại, thúc đẩy bạn tìm sự nhẹ nhõm nhanh chóng qua những thứ gây xao nhãng.",
+        "vocabNotes": [
+          {
+            "termEn": "task aversiveness",
+            "meaningInContextVi": "mức độ gây khó chịu hoặc ngại bắt tay vào của một nhiệm vụ",
+            "simpleEn": "how unpleasant or frustrating a task feels",
+            "collocationEn": "reduce task aversiveness"
+          }
+        ]
+      },
+      {
+        "id": "world-100-s2",
+        "originalEn": "Defining a concrete micro-step, such as 'open the document and draft three bullet points', lowers the emotional barrier to entry. Once you finish that small action, clear progress replaces vague dread, making it far easier to keep working smoothly.",
+        "simpleEn": "Picking one tiny, clear first action removes the fear of starting. After a small win, your mood improves and continuing becomes much easier.",
+        "meaningChunks": [
+          {
+            "chunkEn": "lowers the emotional barrier to entry",
+            "roleOrMeaningVi": "hạ thấp rào cản tâm lý khi bắt đầu",
+            "simpleNoteEn": "Makes starting feel safe and manageable."
+          },
+          {
+            "chunkEn": "clear progress replaces vague dread",
+            "roleOrMeaningVi": "tiến triển rõ ràng thay thế nỗi lo âu mơ hồ",
+            "simpleNoteEn": "Seeing real output calms anxiety."
+          }
+        ],
+        "viMeaning": "Việc xác định một bước nhỏ cụ thể như 'mở tài liệu và phác thảo ba gạch đầu dòng' sẽ hạ thấp rào cản cảm xúc lúc bắt đầu. Một khi hoàn thành hành động nhỏ đó, cảm giác tiến bộ rõ rệt sẽ thay thế nỗi lo mơ hồ, giúp bạn tiếp tục làm việc trôi chảy hơn nhiều.",
+        "vocabNotes": [
+          {
+            "termEn": "barrier to entry",
+            "meaningInContextVi": "rào cản khiến người ta khó bắt đầu",
+            "simpleEn": "an obstacle that stops you from starting",
+            "collocationEn": "lower the barrier to entry",
+            "commonMistakeVi": "Trong kinh tế cụm này chỉ rào cản gia nhập thị trường, còn trong tâm lý chỉ ngưỡng ngại bắt đầu."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Psychological research on procrastination links delay to short-term mood regulation and high perceived task aversiveness, which concrete implementation intentions help overcome.",
+    "sources": [
+      {
+        "title": "Why procrastination is about emotion regulation",
+        "publisher": "American Psychological Association",
+        "scopeNoteVi": "Phân tích mối liên hệ giữa trì hoãn, cảm xúc lo âu và cách chia nhỏ hành động."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-100-q1",
+        "type": "inference",
+        "promptEn": "Which to-do list item is best designed to defeat procrastination?",
+        "promptVi": "Mục việc cần làm nào được thiết kế tốt nhất để vượt qua sự trì hoãn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Become fluent in English before next year"
+          },
+          {
+            "id": "b",
+            "textEn": "Read one paragraph and highlight two useful phrases"
+          },
+          {
+            "id": "c",
+            "textEn": "Fix my entire life schedule this weekend"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "It is specific, small, and has a low emotional barrier to starting.",
+        "explanationVi": "Nó cụ thể, đủ nhỏ và có rào cản tâm lý thấp nên rất dễ bắt tay vào làm ngay."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What kinds of tasks do you tend to put off most often, and what makes them feel uncomfortable?",
+      "How does working alongside a study partner or in a quiet library change your urge to check your phone?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many people struggle to balance long-term goals with constant digital distractions. What are the main causes of this problem, and what practical solutions can help?",
+      "speakingPart3Questions": [
+        "Why do people delay important tasks even when they know delaying will cause more stress later?",
+        "Do rigid time-management apps actually help everyone, or can they create extra pressure?"
+      ],
+      "playbookIdeaKeywords": [
+        "emotion regulation",
+        "micro-goals",
+        "digital distraction",
+        "momentum building"
+      ],
+      "playbookSentencePatterns": [
+        "What appears on the surface to be laziness is often...",
+        "Breaking ambitious targets into concrete first steps allows individuals to..."
+      ]
+    }
+  },
+  {
+    "id": "world-101",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "How do noise-canceling headphones create quiet using sound?",
+    "questionHookEn": "How can adding more sound waves inside your headphones actually make an airplane cabin go quiet?",
+    "questionHookVi": "Làm thế nào việc phát thêm sóng âm bên trong tai nghe lại khiến khoang máy bay trở nên yên tĩnh?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-101",
+    "sections": [
+      {
+        "id": "world-101-s1",
+        "originalEn": "Sound travels through air as alternating regions of higher and lower pressure, often pictured as peaks and troughs on a wave. Foam ear cushions already block sharp high-pitched noises passively, yet low-frequency engine rumble passes easily through solid padding.",
+        "simpleEn": "Sound moves through air as waves with high peaks and low valleys. Soft ear pads block sharp high sounds naturally, but deep low rumbles still get inside.",
+        "meaningChunks": [
+          {
+            "chunkEn": "alternating regions of higher and lower pressure",
+            "roleOrMeaningVi": "những vùng áp suất cao và thấp nối tiếp nhau",
+            "simpleNoteEn": "How vibrations push air molecules back and forth."
+          },
+          {
+            "chunkEn": "low-frequency engine rumble passes easily",
+            "roleOrMeaningVi": "tiếng ù động cơ tần số thấp dễ dàng xuyên qua",
+            "simpleNoteEn": "Long bass waves travel through ear cushions."
+          }
+        ],
+        "viMeaning": "Âm thanh truyền qua không khí dưới dạng những vùng áp suất cao và thấp xen kẽ nhau, thường được hình dung như các đỉnh và hõm sóng. Đệm tai bằng mút đã chặn được phần lớn âm cao một cách thụ động, nhưng tiếng ù động cơ tần số thấp vẫn dễ dàng xuyên qua lớp đệm dày.",
+        "vocabNotes": [
+          {
+            "termEn": "low-frequency",
+            "meaningInContextVi": "có tần số thấp, âm trầm kéo dài",
+            "simpleEn": "deep, slow-vibrating sound waves",
+            "collocationEn": "low-frequency background noise"
+          }
+        ]
+      },
+      {
+        "id": "world-101-s2",
+        "originalEn": "Active noise control solves this with tiny microphones that sample the incoming rumble thousands of times per second. A processor immediately generates an inverted wave whose peaks align with the noise's troughs, so the two waves cancel through destructive interference before reaching your eardrum.",
+        "simpleEn": "Tiny microphones listen to the steady rumble and a chip makes an exact opposite wave. Where the engine wave pushes up, the headphone wave pulls down, canceling the pressure change.",
+        "meaningChunks": [
+          {
+            "chunkEn": "generates an inverted wave",
+            "roleOrMeaningVi": "tạo ra một sóng âm đảo pha ngược lại",
+            "simpleNoteEn": "Flipping peaks into troughs."
+          },
+          {
+            "chunkEn": "cancel through destructive interference",
+            "roleOrMeaningVi": "triệt tiêu lẫn nhau nhờ giao thoa triệt tiêu",
+            "simpleNoteEn": "Opposite waves add up to near zero."
+          }
+        ],
+        "viMeaning": "Công nghệ chống ồn chủ động giải quyết điều này nhờ các micro siêu nhỏ thu mẫu tiếng ồn đi vào hàng nghìn lần mỗi giây. Bộ xử lý lập tức phát ra một sóng đảo pha có đỉnh trùng với hõm của tiếng ồn, khiến hai sóng tự triệt tiêu qua hiện tượng giao thoa triệt tiêu trước khi tới màng nhĩ.",
+        "vocabNotes": [
+          {
+            "termEn": "destructive interference",
+            "meaningInContextVi": "hiện tượng giao thoa triệt tiêu sóng",
+            "simpleEn": "two opposite waves canceling each other out",
+            "collocationEn": "cancel via destructive interference",
+            "commonMistakeVi": "Trong vật lý sóng, destructive không mang nghĩa phá hoại mà nghĩa là triệt tiêu biên độ."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Acoustic physics confirms active noise control uses phase-inverted sound waves to produce destructive interference, working best for predictable low-frequency noise below roughly 1 kHz.",
+    "sources": [
+      {
+        "title": "Active noise control and wave interference",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý giao thoa sóng ngược pha trong thiết bị chống ồn chủ động."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-101-q1",
+        "type": "inference",
+        "promptEn": "Why do noise-canceling headphones struggle more with sudden human speech than steady airplane hum?",
+        "promptVi": "Vì sao tai nghe chống ồn khó triệt tiêu giọng nói đột ngột hơn tiếng ù đều đặn của máy bay?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Sudden, rapidly changing higher frequencies are much harder to predict and invert in real time."
+          },
+          {
+            "id": "b",
+            "textEn": "Human voices do not travel as pressure waves in air."
+          },
+          {
+            "id": "c",
+            "textEn": "Microphones automatically turn off whenever someone speaks nearby."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Steady low hums are predictable, whereas sharp, changing speech happens too fast for perfect inversion.",
+        "explanationVi": "Tiếng ù tần số thấp ổn định dễ dự đoán, còn giọng nói thay đổi nhanh ở tần số cao khó đảo pha kịp thời."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How does working in quiet environments affect concentration and stress in crowded cities?",
+      "Are there situations where blocking out all street noise with headphones could be unsafe?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Noise pollution in large cities is an underestimated threat to public health. What causes urban noise, and how can technology and planning reduce it?",
+      "speakingPart3Questions": [
+        "Why are open-plan offices sometimes difficult for deep focus despite encouraging teamwork?",
+        "Do wearable audio devices make city life more isolated or more peaceful?"
+      ],
+      "playbookIdeaKeywords": [
+        "active noise control",
+        "urban noise pollution",
+        "acoustic comfort",
+        "phase inversion"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than merely blocking sound with thicker barriers, engineers...",
+        "Reducing chronic background noise plays a vital role in..."
+      ]
+    }
+  },
+  {
+    "id": "world-102",
+    "kind": "discover_world",
+    "domain": "everyday_science",
+    "title": "Why do pressure cookers cook tough food much faster?",
+    "questionHookEn": "How can sealing a metal lid turn hours of simmering beef stew into a thirty-minute meal?",
+    "questionHookVi": "Làm thế nào việc đậy kín một chiếc nắp kim loại lại rút ngắn món thịt hầm từ nhiều giờ xuống chỉ còn ba mươi phút?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-102",
+    "sections": [
+      {
+        "id": "world-102-s1",
+        "originalEn": "In an open pot at sea level, water cannot get hotter than one hundred degrees Celsius, because any extra stove heat simply turns liquid water into escaping steam. Even if you turn the burner higher, the broth boils more violently without rising in temperature.",
+        "simpleEn": "In an open pot, boiling water stays at one hundred degrees Celsius. Turning the heat up only makes steam escape faster without making the water hotter.",
+        "meaningChunks": [
+          {
+            "chunkEn": "turns liquid water into escaping steam",
+            "roleOrMeaningVi": "biến nước lỏng thành hơi nước thoát ra ngoài",
+            "simpleNoteEn": "Extra heat goes into evaporation instead of warming."
+          },
+          {
+            "chunkEn": "boils more violently without rising in temperature",
+            "roleOrMeaningVi": "sôi mạnh hơn nhưng nhiệt độ không tăng thêm",
+            "simpleNoteEn": "Temperature stays pinned at the boiling point."
+          }
+        ],
+        "viMeaning": "Trong một chiếc nồi mở nắp ở mực nước biển, nước không thể nóng quá một trăm độ C, vì lượng nhiệt thừa từ bếp chỉ làm nước lỏng hóa thành hơi bay đi. Ngay cả khi bạn vặn lửa to hơn, nước dùng chỉ sôi sùng sục mạnh hơn chứ nhiệt độ không tăng lên.",
+        "vocabNotes": [
+          {
+            "termEn": "at sea level",
+            "meaningInContextVi": "ở mực nước biển với áp suất khí quyển chuẩn",
+            "simpleEn": "at standard air pressure near the ocean",
+            "collocationEn": "boil at sea level"
+          }
+        ]
+      },
+      {
+        "id": "world-102-s2",
+        "originalEn": "A pressure cooker locks steam inside a sealed pot, raising internal pressure well above normal atmospheric levels. Higher pressure makes it harder for water molecules to escape into vapor, pushing the boiling point up near one hundred twenty degrees Celsius and accelerating the chemical breakdown of tough fibers.",
+        "simpleEn": "A sealed lid traps steam and pushes pressure up. Under higher pressure, water boils hotter, around one hundred twenty degrees Celsius, so heat softens tough food much faster.",
+        "meaningChunks": [
+          {
+            "chunkEn": "raising internal pressure well above normal",
+            "roleOrMeaningVi": "làm áp suất bên trong tăng cao hơn hẳn bình thường",
+            "simpleNoteEn": "Trapped steam pushes against the pot walls."
+          },
+          {
+            "chunkEn": "accelerating the chemical breakdown of tough fibers",
+            "roleOrMeaningVi": "đẩy nhanh quá trình phân rã hóa học của các thớ xơ dai",
+            "simpleNoteEn": "Higher temperature softens collagen and beans faster."
+          }
+        ],
+        "viMeaning": "Nồi áp suất giữ kín hơi nước bên trong, làm áp suất nội tại tăng cao hơn hẳn áp suất khí quyển thông thường. Áp suất cao khiến các phân tử nước khó thoát thành hơi hơn, đẩy điểm sôi lên gần một trăm hai mươi độ C và đẩy nhanh quá trình làm mềm các thớ xơ dai.",
+        "vocabNotes": [
+          {
+            "termEn": "boiling point",
+            "meaningInContextVi": "nhiệt độ sôi của chất lỏng",
+            "simpleEn": "the temperature where liquid turns into gas",
+            "collocationEn": "elevate the boiling point",
+            "commonMistakeVi": "Điểm sôi thay đổi theo áp suất môi trường, không phải lúc nào cũng cố định ở 100 độ C."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Phase thermodynamics (Clausius-Clapeyron relation) establishes that increasing vapor pressure elevates water's boiling point from 100 C at 1 atm to roughly 121 C at 2 atm, speeding cooking kinetics.",
+    "sources": [
+      {
+        "title": "Pressure, boiling point, and pressure cooking",
+        "publisher": "Cambridge Science",
+        "scopeNoteVi": "Giải thích mối quan hệ giữa áp suất hơi và nhiệt độ sôi trong nồi áp suất."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-102-q1",
+        "type": "inference",
+        "promptEn": "Based on the same physics, why does pasta take longer to cook at the top of a high mountain?",
+        "promptVi": "Dựa trên cùng nguyên lý vật lý đó, vì sao luộc mì trên đỉnh núi cao lại mất nhiều thời gian hơn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Lower air pressure makes water boil at a cooler temperature below 100 C."
+          },
+          {
+            "id": "b",
+            "textEn": "Mountain air adds extra pressure that keeps water frozen longer."
+          },
+          {
+            "id": "c",
+            "textEn": "Cold wind turns boiling water directly into solid ice crystals."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Less air pressure on mountains lets water boil at a lower temperature, so food cooks more slowly.",
+        "explanationVi": "Áp suất không khí thấp trên núi cao khiến nước sôi ở nhiệt độ thấp hơn 100 độ C, nên thức ăn chín chậm hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do kitchen appliances like pressure cookers change household energy use and daily routines?",
+      "Why do high-altitude cities sometimes need adjusted baking and cooking instructions?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern kitchen appliances save time, yet some people worry that convenience reduces traditional cooking knowledge. Do the benefits of time-saving technology outweigh the drawbacks?",
+      "speakingPart3Questions": [
+        "How have modern appliances changed family meal preparation over the past fifty years?",
+        "Why do slow traditional cooking methods still remain popular for special occasions?"
+      ],
+      "playbookIdeaKeywords": [
+        "elevated boiling point",
+        "energy conservation",
+        "time-saving appliance",
+        "culinary efficiency"
+      ],
+      "playbookSentencePatterns": [
+        "By altering a single physical variable such as pressure, engineers...",
+        "While traditional methods remain prized for flavor, modern tools..."
+      ]
+    }
+  },
+  {
+    "id": "world-103",
+    "kind": "discover_world",
+    "domain": "philosophy",
+    "title": "What did Aristotle mean by the golden mean in daily ethics?",
+    "questionHookEn": "Why did an ancient philosopher believe good character sits between two opposite mistakes rather than at an extreme?",
+    "questionHookVi": "Vì sao một triết gia cổ đại cho rằng phẩm chất tốt nằm ở điểm cân bằng giữa hai thái cực sai lầm chứ không nằm ở cực đoan?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-103",
+    "sections": [
+      {
+        "id": "world-103-s1",
+        "originalEn": "In his Nicomachean Ethics, Aristotle argued that good habits usually sit between having too little of a quality and having too much. For example, true courage lies between cowardice, which runs from every risk, and recklessness, which ignores real danger without thinking.",
+        "simpleEn": "Aristotle taught that good character avoids both extremes. For instance, real bravery sits halfway between hiding from every problem and rushing blindly into danger.",
+        "meaningChunks": [
+          {
+            "chunkEn": "between having too little of a quality and having too much",
+            "roleOrMeaningVi": "giữa việc thiếu hụt và việc thái quá của một tính cách",
+            "simpleNoteEn": "Balance between deficiency and excess."
+          },
+          {
+            "chunkEn": "ignores real danger without thinking",
+            "roleOrMeaningVi": "phớt lờ nguy hiểm thực sự một cách thiếu suy nghĩ",
+            "simpleNoteEn": "Describes reckless behavior."
+          }
+        ],
+        "viMeaning": "Trong tác phẩm Đạo đức học Nicomachean, Aristotle lập luận rằng những thói quen tốt đẹp thường nằm ở khoảng giữa việc có quá ít và việc có quá nhiều một phẩm chất nào đó. Chẳng hạn, lòng dũng cảm thực sự nằm giữa sự hèn nhát vốn trốn tránh mọi rủi ro và sự liều lĩnh vốn phớt lờ nguy hiểm có thật.",
+        "vocabNotes": [
+          {
+            "termEn": "recklessness",
+            "meaningInContextVi": "sự liều lĩnh bất chấp hậu quả",
+            "simpleEn": "acting without caring about clear danger",
+            "collocationEn": "border on recklessness"
+          }
+        ]
+      },
+      {
+        "id": "world-103-s2",
+        "originalEn": "Aristotle stressed that this golden mean is not a rigid math average, because the right response depends on the situation. Speaking honestly is a virtue, yet blurting out cruel remarks is harshness while hiding necessary truth is dishonesty; practical wisdom helps a person judge the right balance.",
+        "simpleEn": "This middle path is not a fixed formula because every situation is different. Using good judgment helps you find the right balance in words, spending, and daily choices.",
+        "meaningChunks": [
+          {
+            "chunkEn": "not a rigid math average",
+            "roleOrMeaningVi": "không phải phép chia trung bình toán học cứng nhắc",
+            "simpleNoteEn": "Balance shifts with context and person."
+          },
+          {
+            "chunkEn": "judge the right balance",
+            "roleOrMeaningVi": "cân nhắc được mức độ cân bằng phù hợp",
+            "simpleNoteEn": "Choosing the wise degree of action."
+          }
+        ],
+        "viMeaning": "Aristotle nhấn mạnh rằng trung dung không phải phép tính trung bình cứng nhắc, vì cách ứng xử đúng còn phụ thuộc vào hoàn cảnh. Nói thật là đức tính tốt, nhưng buột miệng nói lời tàn nhẫn là sự thô lỗ còn giấu giếm sự thật cần thiết là thiếu trung thực; sự khôn ngoan thực tiễn giúp con người nhận ra điểm cân bằng đúng đắn.",
+        "vocabNotes": [
+          {
+            "termEn": "practical wisdom",
+            "meaningInContextVi": "sự sáng suốt thực tiễn trong đời sống",
+            "simpleEn": "good judgment gained from experience",
+            "collocationEn": "exercise practical wisdom",
+            "commonMistakeVi": "Golden mean trong đạo đức học chỉ sự điều độ hợp lý, không có nghĩa là trung bình tầm thường."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "In Aristotelian virtue ethics (Nicomachean Ethics), moral virtue is a mean relative to us between excess and deficiency, discerned through phronesis (practical wisdom).",
+    "sources": [
+      {
+        "title": "Aristotle's ethics and the doctrine of the mean",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "scopeNoteVi": "Giới thiệu học thuyết trung dung và sự khôn ngoan thực tiễn của Aristotle."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-103-q1",
+        "type": "paraphrase_match",
+        "promptEn": "Why is Aristotle's golden mean different from a simple mathematical middle?",
+        "promptVi": "Vì sao trung dung theo Aristotle khác với điểm giữa toán học đơn thuần?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The right balance changes depending on context and requires wise judgment."
+          },
+          {
+            "id": "b",
+            "textEn": "Aristotle believed people should always choose the most extreme action."
+          },
+          {
+            "id": "c",
+            "textEn": "The golden mean applies only to counting money in markets."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "What counts as balanced depends on the people, timing, and situation.",
+        "explanationVi": "Mức độ cân bằng phù hợp còn tùy thuộc vào con người, thời điểm và hoàn cảnh cụ thể."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Can you think of a modern habit, like using social media or working hard, where finding a middle balance is better than either extreme?",
+      "How do people develop good judgment about when to speak up and when to stay quiet?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern work culture often celebrates extreme dedication, even when it harms personal health. Why is achieving balance important for both workers and employers?",
+      "speakingPart3Questions": [
+        "Is moderation still valued in a society that often rewards extreme success?",
+        "How can young adults learn balanced habits with spending and leisure?"
+      ],
+      "playbookIdeaKeywords": [
+        "balanced moderation",
+        "practical judgment",
+        "avoiding extremes",
+        "sustainable habits"
+      ],
+      "playbookSentencePatterns": [
+        "Excess in either direction can undermine..., whereas a measured approach...",
+        "Applying sound judgment to specific situations allows people to..."
+      ]
+    }
+  },
+  {
+    "id": "world-104",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "Why do stone arches stay standing for centuries without glue?",
+    "questionHookEn": "How can curved stones stay locked high above a river for two thousand years with no cement holding them up?",
+    "questionHookVi": "Làm thế nào những khối đá xếp thành vòm cong phía trên dòng sông có thể đứng vững hai nghìn năm mà không cần xi măng kết dính?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-104",
+    "sections": [
+      {
+        "id": "world-104-s1",
+        "originalEn": "A flat stone beam breaks easily across a wide gap because its bottom edge gets stretched while gravity pulls the middle down. By curving stone blocks into an arch, builders turn that dangerous downward pull into compression, squeezing the stones tightly against one another.",
+        "simpleEn": "A long flat stone snaps if it stretches over an empty space. Curving the stones into an arch makes gravity press them tightly together instead of pulling them apart.",
+        "meaningChunks": [
+          {
+            "chunkEn": "bottom edge gets stretched",
+            "roleOrMeaningVi": "mép dưới bị kéo căng ra",
+            "simpleNoteEn": "Stone cracks easily under tension."
+          },
+          {
+            "chunkEn": "squeezing the stones tightly against one another",
+            "roleOrMeaningVi": "ép chặt các khối đá khít vào nhau",
+            "simpleNoteEn": "Stone handles squeezing force extremely well."
+          }
+        ],
+        "viMeaning": "Một thanh đá phẳng bắc qua khoảng trống rộng rất dễ gãy vì mép dưới bị kéo giãn khi trọng lực kéo phần giữa xuống. Bằng cách xếp các khối đá cong thành hình vòm, thợ xây chuyển lực kéo nguy hiểm đó thành lực nén, ép chặt các viên đá vào nhau.",
+        "vocabNotes": [
+          {
+            "termEn": "compression",
+            "meaningInContextVi": "lực nén ép",
+            "simpleEn": "a pushing force that squeezes material together",
+            "collocationEn": "stay under compression"
+          }
+        ]
+      },
+      {
+        "id": "world-104-s2",
+        "originalEn": "Each wedge-shaped block is wider at the top than at the bottom, and the central keystone drops into the peak last to lock the curve. As traffic crosses above, the weight pushes outward along the arch curve into heavy stone walls called abutments, so extra load actually wedges the stones even tighter.",
+        "simpleEn": "The stones are cut like wedges, with a final center stone locking the top. Heavy weight on top pushes the stones tightly together and sends the force outward into solid side walls.",
+        "meaningChunks": [
+          {
+            "chunkEn": "locks the curve",
+            "roleOrMeaningVi": "khóa chặt toàn bộ đường cong của vòm",
+            "simpleNoteEn": "Completes the arch so it supports itself."
+          },
+          {
+            "chunkEn": "wedges the stones even tighter",
+            "roleOrMeaningVi": "chèn ép các khối đá khít chặt hơn nữa",
+            "simpleNoteEn": "Weight strengthens the grip between blocks."
+          }
+        ],
+        "viMeaning": "Mỗi khối đá hình nêm có phần trên rộng hơn phần dưới, và viên đá khóa đỉnh ở chính giữa được đặt vào sau cùng để khóa chặt vòm. Khi xe cộ đi qua phía trên, trọng lượng đẩy dọc theo đường cong vòm sang hai bức tường đá vững chắc ở hai bên gọi là mố cầu, nên tải trọng càng lớn các viên đá càng chèn khít vào nhau.",
+        "vocabNotes": [
+          {
+            "termEn": "keystone",
+            "meaningInContextVi": "viên đá khóa đỉnh nằm ở chính giữa vòm",
+            "simpleEn": "the central wedge stone that locks an arch together",
+            "collocationEn": "place the final keystone",
+            "commonMistakeVi": "Keystone vừa là thuật ngữ kiến trúc vừa được dùng ẩn dụ cho nhân tố then chốt."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Classical masonry statics demonstrates that semicircular and catenary arches transfer vertical loads along compressive thrust lines into rigid abutments, allowing dry-stone Roman bridges to endure.",
+    "sources": [
+      {
+        "title": "Arch mechanics and masonry bridges",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích cách vòm đá chuyển tải trọng thành lực nén qua viên đá khóa đỉnh và mố cầu."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-104-q1",
+        "type": "cause_effect",
+        "promptEn": "Why does weight on top of a stone arch help keep the blocks together instead of collapsing?",
+        "promptVi": "Vì sao trọng lượng phía trên vòm đá lại giúp các khối đá giữ chặt nhau thay vì sụp đổ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The wedge shape channels downward weight into tight compression between stones."
+          },
+          {
+            "id": "b",
+            "textEn": "The middle stone melts slightly in sunlight and glues the blocks."
+          },
+          {
+            "id": "c",
+            "textEn": "Stone becomes lighter whenever traffic moves across it."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Wedge-shaped stones squeeze together under weight and pass force into side supports.",
+        "explanationVi": "Hình nêm khiến các viên đá càng có tải nặng càng ép khít vào nhau và truyền lực sang hai mố bên."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do Roman aqueducts and stone bridges still inspire engineers today?",
+      "What makes stone great for arches, while steel is needed for modern suspension bridges?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Ancient architectural structures often last far longer than modern buildings. Should durability be prioritized over low cost in public construction?",
+      "speakingPart3Questions": [
+        "Why do people admire historical stone bridges and monuments so deeply?",
+        "What modern materials allow architects to build shapes that ancient builders could not?"
+      ],
+      "playbookIdeaKeywords": [
+        "compressive strength",
+        "architectural durability",
+        "load transfer",
+        "historic engineering"
+      ],
+      "playbookSentencePatterns": [
+        "By converting destructive tension into harmless compression, builders achieved...",
+        "Prioritizing durable design over short-term savings pays dividends across..."
+      ]
+    }
+  },
+  {
+    "id": "world-105",
+    "kind": "discover_world",
+    "domain": "philosophy",
+    "title": "How does John Rawls' veil of ignorance test whether a rule is fair?",
+    "questionHookEn": "How would you design society's laws if you did not know whether you would be born rich, poor, healthy, or struggling?",
+    "questionHookVi": "Bạn sẽ thiết kế luật lệ xã hội như thế nào nếu hoàn toàn không biết mình sẽ sinh ra giàu hay nghèo, khỏe mạnh hay gặp khó khăn?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-105",
+    "sections": [
+      {
+        "id": "world-105-s1",
+        "originalEn": "When people write rules knowing their own advantages, they often bend the system in their favor without realizing it. To strip away personal bias, philosopher John Rawls asked us to imagine choosing society's basic laws from behind a veil of ignorance.",
+        "simpleEn": "People often design rules that help their own group. John Rawls suggested imagining that you must pick fair laws before knowing anything about your own life or status.",
+        "meaningChunks": [
+          {
+            "chunkEn": "bend the system in their favor",
+            "roleOrMeaningVi": "lái luật chơi theo hướng có lợi cho bản thân",
+            "simpleNoteEn": "Designing rules that protect one's own perks."
+          },
+          {
+            "chunkEn": "strip away personal bias",
+            "roleOrMeaningVi": "gạt bỏ thiên kiến cá nhân",
+            "simpleNoteEn": "Removing selfish blind spots from decisions."
+          }
+        ],
+        "viMeaning": "Khi con người đặt ra quy tắc trong lúc biết rõ lợi thế của mình, họ thường vô thức uốn hệ thống theo hướng có lợi cho bản thân. Để gạt bỏ thiên kiến cá nhân, triết gia John Rawls đề nghị chúng ta tưởng tượng việc chọn luật nền tảng của xã hội từ phía sau một bức màn vô tri.",
+        "vocabNotes": [
+          {
+            "termEn": "personal bias",
+            "meaningInContextVi": "thiên kiến cá nhân",
+            "simpleEn": "unfair preference shaped by your own situation",
+            "collocationEn": "strip away personal bias"
+          }
+        ]
+      },
+      {
+        "id": "world-105-s2",
+        "originalEn": "Behind this imaginary veil, you do not know your wealth, family background, health, or natural talents. Because you might end up in the hardest position once the veil lifts, rational fairness encourages building strong equal liberties and safety nets that protect the least advantaged members of society.",
+        "simpleEn": "If you might wake up in any role, including the poorest or sickest person, you will naturally protect basic freedoms and make sure struggling people receive fair support.",
+        "meaningChunks": [
+          {
+            "chunkEn": "end up in the hardest position",
+            "roleOrMeaningVi": "rơi vào hoàn cảnh khó khăn nhất",
+            "simpleNoteEn": "Landing in the toughest life circumstances."
+          },
+          {
+            "chunkEn": "protect the least advantaged members",
+            "roleOrMeaningVi": "bảo vệ những người yếu thế nhất",
+            "simpleNoteEn": "Ensuring everyone has a decent safety floor."
+          }
+        ],
+        "viMeaning": "Phía sau bức màn tưởng tượng này, bạn không biết tài sản, gia cảnh, sức khỏe hay tài năng bẩm sinh của mình. Vì bạn hoàn toàn có thể rơi vào vị thế khó khăn nhất khi bức màn được vén lên, sự công bằng lý trí sẽ thúc đẩy bạn xây dựng các quyền tự do bình đẳng và mạng lưới an sinh bảo vệ những thành viên yếu thế nhất.",
+        "vocabNotes": [
+          {
+            "termEn": "safety nets",
+            "meaningInContextVi": "hệ thống an sinh xã hội nâng đỡ lúc khó khăn",
+            "simpleEn": "public support systems that help people in crisis",
+            "collocationEn": "build social safety nets",
+            "commonMistakeVi": "Safety net dùng ở số nhiều hoặc kèm social khi nói về chính sách hỗ trợ y tế, thất nghiệp."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "In A Theory of Justice (1971), John Rawls formulated the original position and veil of ignorance to derive principles of equal basic liberties and fair treatment of the least advantaged.",
+    "sources": [
+      {
+        "title": "John Rawls and the original position",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "scopeNoteVi": "Giới thiệu thí nghiệm tư duy bức màn vô tri về công bằng xã hội của John Rawls."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-105-q1",
+        "type": "inference",
+        "promptEn": "How could a teacher apply a simple version of Rawls' idea to group grading rules?",
+        "promptVi": "Một giáo viên có thể áp dụng phiên bản đơn giản của ý tưởng Rawls vào quy tắc chấm điểm nhóm như thế nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Ask students to agree on clear fairness rules before knowing which role or teammates they will get."
+          },
+          {
+            "id": "b",
+            "textEn": "Let the student with the highest previous grade write all the rules alone."
+          },
+          {
+            "id": "c",
+            "textEn": "Hide all test scores until the final week of the school year."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Setting rules before roles are assigned helps everyone design fairer standards.",
+        "explanationVi": "Thống nhất quy tắc trước khi chia vai trò giúp mọi người đặt ra tiêu chuẩn công bằng hơn cho tất cả."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Would public policies on schools and healthcare look different if lawmakers used the veil of ignorance test?",
+      "Is it easy or hard for people to imagine life from someone else's starting point?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "A fair society should guarantee equal access to education and healthcare even if taxes must rise to fund them. To what extent do you agree or disagree?",
+      "speakingPart3Questions": [
+        "What makes a rule or law feel genuinely fair to most citizens?",
+        "Why is empathy important when leaders make decisions affecting diverse communities?"
+      ],
+      "playbookIdeaKeywords": [
+        "impartial fairness",
+        "social safety net",
+        "equal opportunity",
+        "bias reduction"
+      ],
+      "playbookSentencePatterns": [
+        "When decision-makers evaluate rules without knowing who will benefit most, ...",
+        "Ensuring a baseline of support for vulnerable groups strengthens..."
+      ]
+    }
+  },
+  {
+    "id": "world-106",
+    "kind": "discover_world",
+    "domain": "everyday_science",
+    "title": "Why does soap remove grease while plain water cannot?",
+    "questionHookEn": "Why does oily dirt cling stubbornly to your hands under plain tap water, yet vanish instantly with one drop of soap?",
+    "questionHookVi": "Vì sao vết dầu mỡ bám chặt trên tay dưới vòi nước lã, nhưng lại biến mất nhanh chóng chỉ với một giọt xà phòng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-106",
+    "sections": [
+      {
+        "id": "world-106-s1",
+        "originalEn": "Water molecules carry slight electric charges that attract one another strongly, whereas cooking oil and skin grease are nonpolar molecules that carry no such charge. Because water prefers bonding with other water molecules, it slides right past grease droplets rather than dissolving them.",
+        "simpleEn": "Water molecules stick tightly to other water molecules, while oil does not mix with water. That is why plain water rolls over oily stains without lifting them away.",
+        "meaningChunks": [
+          {
+            "chunkEn": "carry slight electric charges",
+            "roleOrMeaningVi": "mang điện tích nhỏ trái dấu nhẹ ở hai đầu",
+            "simpleNoteEn": "Makes water molecules polar like tiny magnets."
+          },
+          {
+            "chunkEn": "slides right past grease droplets",
+            "roleOrMeaningVi": "trượt qua các giọt dầu mỡ mà không hòa tan được",
+            "simpleNoteEn": "Oil and water refuse to blend."
+          }
+        ],
+        "viMeaning": "Các phân tử nước mang điện tích nhẹ nên hút lẫn nhau rất mạnh, trong khi dầu ăn và chất nhờn trên da là phân tử không phân cực. Vì nước ưu tiên liên kết với các phân tử nước khác, nó trượt qua các giọt dầu mỡ thay vì hòa tan chúng.",
+        "vocabNotes": [
+          {
+            "termEn": "nonpolar molecules",
+            "meaningInContextVi": "các phân tử không phân cực điện",
+            "simpleEn": "molecules without separate positive and negative ends",
+            "collocationEn": "nonpolar oil molecules"
+          }
+        ]
+      },
+      {
+        "id": "world-106-s2",
+        "originalEn": "Soap molecules act as molecular bridges because each has a water-loving head and a grease-loving tail. In soapy water, the tails dive into tiny oil droplets while the heads face outward toward water, forming spherical shells called micelles that rinse cleanly down the drain.",
+        "simpleEn": "Each soap molecule has one end that likes oil and one end that likes water. Soap wraps around tiny oil specks, allowing flowing water to pull the whole bundle away.",
+        "meaningChunks": [
+          {
+            "chunkEn": "act as molecular bridges",
+            "roleOrMeaningVi": "đóng vai trò như những cây cầu ở cấp độ phân tử",
+            "simpleNoteEn": "Connects oil to water."
+          },
+          {
+            "chunkEn": "rinse cleanly down the drain",
+            "roleOrMeaningVi": "bị rửa trôi sạch sẽ xuống ống thoát nước",
+            "simpleNoteEn": "Water carries the trapped oil away."
+          }
+        ],
+        "viMeaning": "Phân tử xà phòng đóng vai trò cầu nối phân tử vì mỗi phân tử có một đầu ưa nước và một đuôi ưa dầu. Trong nước xà phòng, phần đuôi cắm vào các giọt dầu nhỏ còn phần đầu hướng ra phía nước, tạo thành các vỏ cầu gọi là hạt mixen để dòng nước cuốn trôi sạch xuống cống.",
+        "vocabNotes": [
+          {
+            "termEn": "micelles",
+            "meaningInContextVi": "các cấu trúc cầu nhỏ bọc giọt dầu trong nước xà phòng",
+            "simpleEn": "tiny spherical clusters of soap wrapping oil",
+            "collocationEn": "form spherical micelles",
+            "commonMistakeVi": "Chú ý xà phòng không tiêu diệt hết vi khuẩn theo kiểu thuốc tẩy, mà chủ yếu bóc tách dầu và vi sinh vật để nước cuốn đi."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Surfactant chemistry confirms that amphiphilic soap molecules lower surface tension and self-assemble into micelles around hydrophobic oils, enabling aqueous rinsing and disrupting lipid-enveloped microbes.",
+    "sources": [
+      {
+        "title": "How soap works against grease and microbes",
+        "publisher": "WHO",
+        "scopeNoteVi": "Giải thích cơ chế phân tử lưỡng cực của xà phòng giúp rửa trôi dầu mỡ và bụi bẩn."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-106-q1",
+        "type": "cause_effect",
+        "promptEn": "What allows micelles formed by soap to be washed away by tap water?",
+        "promptVi": "Điều gì giúp các hạt mixen do xà phòng tạo thành có thể bị nước máy rửa trôi?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The water-loving heads point outward, letting water grab the wrapped oil bundle."
+          },
+          {
+            "id": "b",
+            "textEn": "Soap turns liquid oil into heavy metal powder."
+          },
+          {
+            "id": "c",
+            "textEn": "Soap heats tap water above its normal boiling point."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because the outside of each micelle attracts water, the trapped grease washes off easily.",
+        "explanationVi": "Do mặt ngoài của mỗi hạt mixen hướng phần đầu ưa nước ra ngoài nên dòng nước dễ dàng cuốn cả giọt dầu đi."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do public health campaigns emphasize washing hands with soap for twenty seconds rather than quick rinsing?",
+      "How can understanding simple chemistry help people choose safer, less wasteful cleaning products?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Public hygiene campaigns, such as handwashing education, often prevent disease more cheaply than hospital treatment. Should governments invest more in preventive health education?",
+      "speakingPart3Questions": [
+        "Why did basic handwashing become a global health habit so slowly in history?",
+        "How do everyday household chemicals affect rivers and lakes if overused?"
+      ],
+      "playbookIdeaKeywords": [
+        "preventive hygiene",
+        "molecular surfactant",
+        "public health",
+        "environmental runoff"
+      ],
+      "playbookSentencePatterns": [
+        "Because these dual-natured molecules link ... with ..., ordinary water can...",
+        "Simple preventive habits often deliver greater health returns than..."
+      ]
+    }
+  },
+  {
+    "id": "world-107",
+    "kind": "discover_world",
+    "domain": "life_skills",
+    "title": "How does the 50-30-20 rule help beginners budget monthly income?",
+    "questionHookEn": "Why does dividing your paycheck into three simple buckets stop small daily expenses from swallowing your savings?",
+    "questionHookVi": "Vì sao việc chia tiền lương thành ba phần đơn giản lại ngăn các khoản chi nhỏ hằng ngày nuốt chửng tiền tiết kiệm của bạn?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-107",
+    "sections": [
+      {
+        "id": "world-107-s1",
+        "originalEn": "Many people abandon strict budgets after two weeks because tracking dozens of tiny spending categories feels exhausting. The 50-30-20 guideline offers an easier starting map: roughly half of take-home pay covers essential needs like housing, groceries, and transport.",
+        "simpleEn": "Complicated spreadsheets are hard to follow every day. The 50-30-20 rule keeps budgeting simple by putting about half of your monthly pay toward true needs like rent and basic food.",
+        "meaningChunks": [
+          {
+            "chunkEn": "abandon strict budgets after two weeks",
+            "roleOrMeaningVi": "bỏ cuộc khỏi bảng chi tiêu khắt khe chỉ sau hai tuần",
+            "simpleNoteEn": "Overly detailed plans are hard to sustain."
+          },
+          {
+            "chunkEn": "take-home pay covers essential needs",
+            "roleOrMeaningVi": "tiền lương thực nhận dùng cho các nhu cầu thiết yếu",
+            "simpleNoteEn": "Income after taxes goes first to must-have bills."
+          }
+        ],
+        "viMeaning": "Nhiều người bỏ dở các kế hoạch chi tiêu khắt khe chỉ sau hai tuần vì việc theo dõi hàng chục mục nhỏ rất mệt mỏi. Quy tắc 50-30-20 đưa ra bản đồ khởi đầu nhẹ nhàng hơn: khoảng một nửa thu nhập thực nhận dành cho các nhu cầu thiết yếu như nhà ở, thực phẩm và đi lại.",
+        "vocabNotes": [
+          {
+            "termEn": "take-home pay",
+            "meaningInContextVi": "tiền lương thực nhận sau thuế và các khoản khấu trừ",
+            "simpleEn": "money you actually receive after taxes",
+            "collocationEn": "budget your take-home pay"
+          }
+        ]
+      },
+      {
+        "id": "world-107-s2",
+        "originalEn": "Of the remaining income, up to thirty percent goes toward flexible wants such as dining out or hobbies, while twenty percent moves straight into savings or paying down debt. Moving that twenty percent first turns saving into an automatic habit rather than whatever happens to be left over.",
+        "simpleEn": "Thirty percent is for fun and lifestyle choices, and twenty percent goes to savings or debt. Setting aside savings as soon as you get paid helps your emergency fund grow steadily.",
+        "meaningChunks": [
+          {
+            "chunkEn": "flexible wants such as dining out",
+            "roleOrMeaningVi": "các mong muốn linh hoạt như ăn ngoài hay giải trí",
+            "simpleNoteEn": "Enjoyable spending you can adjust if needed."
+          },
+          {
+            "chunkEn": "rather than whatever happens to be left over",
+            "roleOrMeaningVi": "thay vì chỉ cất phần tiền tình cờ còn sót lại cuối tháng",
+            "simpleNoteEn": "Paying your future self first."
+          }
+        ],
+        "viMeaning": "Trong phần thu nhập còn lại, tối đa ba mươi phần trăm dành cho các mong muốn linh hoạt như ăn ngoài hoặc sở thích cá nhân, còn hai mươi phần trăm đi thẳng vào tiết kiệm hoặc trả nợ. Chuyển hai mươi phần trăm đó ngay từ đầu biến việc tiết kiệm thành thói quen tự động thay vì chờ xem cuối tháng còn dư bao nhiêu.",
+        "vocabNotes": [
+          {
+            "termEn": "paying down debt",
+            "meaningInContextVi": "trả dần các khoản nợ",
+            "simpleEn": "reducing money you owe over time",
+            "collocationEn": "focus on paying down debt",
+            "commonMistakeVi": "Trong thành phố đắt đỏ, tỷ lệ nhu cầu có thể vượt 50 phần trăm, nên đây là khung tham chiếu linh hoạt chứ không bắt buộc cứng nhắc."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Personal finance education widely uses the 50-30-20 framework (popularized by Elizabeth Warren and Amelia Warren Tyagi) as a baseline allocation guideline adaptable to local living costs.",
+    "sources": [
+      {
+        "title": "Budgeting basics and proportional income allocation",
+        "publisher": "Consumer Financial Protection Bureau",
+        "scopeNoteVi": "Giới thiệu phương pháp chia tỷ lệ thu nhập để cân bằng chi tiêu và tiết kiệm."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-107-q1",
+        "type": "paraphrase_match",
+        "promptEn": "Why does the article advise moving the 20 percent savings portion right away?",
+        "promptVi": "Vì sao bài viết khuyên nên trích phần tiết kiệm 20 phần trăm ngay từ đầu tháng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "So savings happen consistently before optional spending uses up the cash"
+          },
+          {
+            "id": "b",
+            "textEn": "Because banks close savings accounts if deposits arrive late in the month"
+          },
+          {
+            "id": "c",
+            "textEn": "To make sure people never spend any money on hobbies or meals out"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Saving first prevents everyday wants from accidentally consuming all your extra money.",
+        "explanationVi": "Cất tiết kiệm trước giúp các khoản chi tiêu tùy hứng không vô tình tiêu hết phần tiền dự phòng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "When rent in big cities takes more than half of a beginner's salary, how can the 50-30-20 rule be adjusted?",
+      "Why is distinguishing between a need and a want sometimes tricky in modern life?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many young adults leave school without knowing how to manage personal finances or debt. Should money management be a mandatory school subject?",
+      "speakingPart3Questions": [
+        "Why do cashless payments sometimes make it harder for people to control daily spending?",
+        "How do cultural attitudes toward saving differ across generations?"
+      ],
+      "playbookIdeaKeywords": [
+        "financial literacy",
+        "income allocation",
+        "emergency savings",
+        "needs versus wants"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than tracking every minor purchase, a broad framework helps...",
+        "Equipping young people with practical budgeting habits reduces..."
+      ]
+    }
+  },
+  {
+    "id": "world-108",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "How do crumple zones protect passengers during a car crash?",
+    "questionHookEn": "Why are modern cars designed to fold up dramatically in front, whereas older steel cars stayed rigid?",
+    "questionHookVi": "Vì sao ô tô hiện đại được thiết kế để phần đầu bẹp rúm nhanh khi va chạm, trong khi xe thép cổ điển lại giữ nguyên khung cứng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-108",
+    "sections": [
+      {
+        "id": "world-108-s1",
+        "originalEn": "Many people assume a tougher car that barely dents after a crash must be safer, yet rigid metal sends the entire shock straight into the passengers inside. If a car stops abruptly in a fraction of a second, occupants experience dangerously high forces even if the bumper looks undamaged.",
+        "simpleEn": "Older cars with very stiff frames did not bend much, but that meant the people inside took the full sudden jolt. Stopping instantly puts severe force on the human body.",
+        "meaningChunks": [
+          {
+            "chunkEn": "barely dents after a crash",
+            "roleOrMeaningVi": "hầu như không bị móp méo sau va chạm",
+            "simpleNoteEn": "Outer metal looks intact, hiding internal danger."
+          },
+          {
+            "chunkEn": "stops abruptly in a fraction of a second",
+            "roleOrMeaningVi": "dừng khựng lại chỉ trong một phần nhỏ của giây",
+            "simpleNoteEn": "Extremely short stopping time causes huge force."
+          }
+        ],
+        "viMeaning": "Nhiều người cho rằng một chiếc xe cứng cáp hầu như không móp sau tai nạn sẽ an toàn hơn, nhưng kim loại quá cứng lại truyền toàn bộ chấn động thẳng vào hành khách bên trong. Nếu chiếc xe dừng đột ngột chỉ trong tích tắc, người ngồi trong xe sẽ chịu lực giật cực lớn ngay cả khi cản xe trông như nguyên vẹn.",
+        "vocabNotes": [
+          {
+            "termEn": "abruptly",
+            "meaningInContextVi": "một cách đột ngột, tức thì",
+            "simpleEn": "suddenly and without slowing gradually",
+            "collocationEn": "stop abruptly"
+          }
+        ]
+      },
+      {
+        "id": "world-108-s2",
+        "originalEn": "Crumple zones are engineered to collapse in a controlled sequence at the front and rear, adding crucial milliseconds to the stopping time. By lengthening deceleration and absorbing kinetic energy through bending steel, crumple zones cut peak forces sharply while a rigid safety cage keeps the passenger cabin intact.",
+        "simpleEn": "Front crumple zones fold softly on purpose to slow the stop by tiny fractions of a second. That extra time reduces the force hitting riders, while a strong inner cage protects the seating area.",
+        "meaningChunks": [
+          {
+            "chunkEn": "collapse in a controlled sequence",
+            "roleOrMeaningVi": "bẹp gập theo trình tự đã được tính toán trước",
+            "simpleNoteEn": "Engineered folding rather than random breaking."
+          },
+          {
+            "chunkEn": "keeps the passenger cabin intact",
+            "roleOrMeaningVi": "giữ cho khoang hành khách bên trong nguyên vẹn",
+            "simpleNoteEn": "Rigid inner frame shields riders."
+          }
+        ],
+        "viMeaning": "Vùng biến dạng được chế tạo để sụp gập có kiểm soát ở phần đầu và đuôi xe, kéo dài thêm những mili giây quý giá cho quá trình dừng lại. Nhờ kéo dài thời gian giảm tốc và hấp thụ động năng qua việc uốn cong thép, vùng biến dạng làm giảm mạnh lực cực đại trong khi khung an toàn cứng giữ khoang hành khách nguyên vẹn.",
+        "vocabNotes": [
+          {
+            "termEn": "kinetic energy",
+            "meaningInContextVi": "động năng của vật đang chuyển động",
+            "simpleEn": "energy an object has because it is moving",
+            "collocationEn": "absorb kinetic energy",
+            "commonMistakeVi": "Chú ý chỉ phần đầu và đuôi xe mềm có kiểm soát; khoang cabin ở giữa vẫn phải rất cứng."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Impulse-momentum mechanics (F * delta_t = delta_p) confirms that extending collision duration through controlled front-end deformation reduces average deceleration forces on restrained occupants.",
+    "sources": [
+      {
+        "title": "Crashworthiness and vehicle crumple zones",
+        "publisher": "Insurance Institute for Highway Safety",
+        "scopeNoteVi": "Giải thích nguyên lý vùng hấp thụ xung lực và khung bảo vệ khoang lái."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-108-q1",
+        "type": "cause_effect",
+        "promptEn": "How does a crumple zone reduce injury during a frontal impact?",
+        "promptVi": "Vùng biến dạng giúp giảm chấn thương khi va chạm trực diện bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It stretches out stopping time and absorbs kinetic energy as the front folds."
+          },
+          {
+            "id": "b",
+            "textEn": "It bounces the car backward at the exact same speed."
+          },
+          {
+            "id": "c",
+            "textEn": "It lets the passenger cabin fold inward around the seats."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Adding even milliseconds to the crash lowers the peak force felt by people inside.",
+        "explanationVi": "Chỉ cần kéo dài thời gian va chạm thêm vài mili giây cũng giúp giảm mạnh lực cực đại tác động lên người ngồi trong xe."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do people sometimes misjudge safety based on how damaged a car looks after a minor crash?",
+      "How do seatbelts, airbags, and crumple zones work together as one safety system?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Road deaths remain high worldwide despite safer vehicles. Should governments focus more on stricter driver penalties or better vehicle and road engineering?",
+      "speakingPart3Questions": [
+        "How has car safety technology changed over your parents' lifetime?",
+        "Why do some drivers take bigger risks when they feel their vehicle is very safe?"
+      ],
+      "playbookIdeaKeywords": [
+        "controlled deformation",
+        "impact absorption",
+        "road safety engineering",
+        "passenger protection"
+      ],
+      "playbookSentencePatterns": [
+        "By sacrificing outer material in a controlled manner, engineers protect...",
+        "Technological safety features are most effective when paired with..."
+      ]
+    }
+  },
+  {
+    "id": "world-109",
+    "kind": "discover_world",
+    "domain": "everyday_science",
+    "title": "Why do microwave ovens sometimes leave food hot outside and cold inside?",
+    "questionHookEn": "Why can a bowl of soup come out of the microwave steaming at the rim while the center stays lukewarm?",
+    "questionHookVi": "Vì sao một bát súp lấy ra từ lò vi sóng có thể bốc khói nghi ngút ở viền bát nhưng phần giữa vẫn âm ấm?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-109",
+    "sections": [
+      {
+        "id": "world-109-s1",
+        "originalEn": "Contrary to a popular myth, microwave ovens do not cook food purely from the inside out. Invisible radio waves penetrate roughly two to four centimeters into wet food, causing polar water molecules to twist back and forth rapidly and generate heat through friction.",
+        "simpleEn": "Microwaves actually warm the outer few centimeters of food first, not the very center. The waves make water molecules inside the food wiggle rapidly and warm up.",
+        "meaningChunks": [
+          {
+            "chunkEn": "Contrary to a popular myth",
+            "roleOrMeaningVi": "Trái với một lầm tưởng phổ biến",
+            "simpleNoteEn": "Corrects a widespread mistaken belief."
+          },
+          {
+            "chunkEn": "twist back and forth rapidly",
+            "roleOrMeaningVi": "xoay lắc qua lại liên tục với tốc độ cao",
+            "simpleNoteEn": "Water molecules vibrate in changing electric fields."
+          }
+        ],
+        "viMeaning": "Trái với một lầm tưởng phổ biến, lò vi sóng không hề làm chín thức ăn từ bên trong ra ngoài hoàn toàn. Sóng vô tuyến vô hình chỉ xuyên sâu khoảng hai đến bốn centimet vào thực phẩm ẩm, khiến các phân tử nước phân cực xoay lắc qua lại nhanh chóng và sinh nhiệt nhờ ma sát.",
+        "vocabNotes": [
+          {
+            "termEn": "penetrate",
+            "meaningInContextVi": "xuyên thấu vào bên trong",
+            "simpleEn": "enter or pass into a material",
+            "collocationEn": "penetrate a few centimeters"
+          }
+        ]
+      },
+      {
+        "id": "world-109-s2",
+        "originalEn": "Deep inside a thick dish, waves weaken before reaching the middle, so the core relies on slow heat conduction from the outer layer. Meanwhile, waves bouncing off the metal oven walls create standing hot spots and cold spots, which is why rotating turntables and stirring halfway help heat evenly.",
+        "simpleEn": "Waves lose strength before reaching the center of thick meals, and bouncing waves leave uneven hot and cool zones. Spinning plates and stirring help spread the warmth.",
+        "meaningChunks": [
+          {
+            "chunkEn": "rely on slow heat conduction from the outer layer",
+            "roleOrMeaningVi": "phụ thuộc vào sự truyền nhiệt chậm từ lớp bên ngoài vào",
+            "simpleNoteEn": "Center warms only as outer heat spreads inward."
+          },
+          {
+            "chunkEn": "create standing hot spots and cold spots",
+            "roleOrMeaningVi": "tạo ra những điểm nóng và điểm nguội cố định trong khoang lò",
+            "simpleNoteEn": "Wave patterns warm some spots much more than others."
+          }
+        ],
+        "viMeaning": "Ở sâu bên trong một món ăn dày, sóng yếu dần trước khi chạm tới tâm, nên phần lõi phải chờ nhiệt truyền chậm từ lớp ngoài vào. Trong khi đó, sóng phản xạ từ thành lò kim loại tạo ra các điểm nóng và điểm nguội cố định, đó là lý do đĩa xoay và việc đảo thức ăn giữa chừng giúp nóng đều hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "turntables",
+            "meaningInContextVi": "mâm xoay bên trong lò vi sóng",
+            "simpleEn": "rotating trays that turn food through wave zones",
+            "collocationEn": "rotate on a turntable",
+            "commonMistakeVi": "Chú ý lò vi sóng không làm thức ăn nhiễm phóng xạ; sóng vi ba chỉ là sóng điện từ không ion hóa."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Electromagnetic heating physics establishes that 2.45 GHz microwaves attenuate within a few centimeters of moist food via dielectric heating and form standing wave interference patterns inside the cavity.",
+    "sources": [
+      {
+        "title": "Microwave ovens and dielectric heating",
+        "publisher": "WHO",
+        "scopeNoteVi": "Giải thích cơ chế làm nóng phân tử nước bằng vi sóng và lý do phân bố nhiệt không đều."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-109-q1",
+        "type": "inference",
+        "promptEn": "Why do microwave food boxes often instruct you to let the meal stand for one minute after heating?",
+        "promptVi": "Vì sao hướng dẫn đồ ăn vi sóng thường dặn chờ một phút sau khi lò tắt rồi mới ăn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "To give heat time to conduct from hot outer spots into the cooler center"
+          },
+          {
+            "id": "b",
+            "textEn": "To wait for leftover radio waves inside the soup to vanish slowly"
+          },
+          {
+            "id": "c",
+            "textEn": "Because water molecules freeze again right after the turntable stops"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Standing time lets uneven heat balance out smoothly across the dish.",
+        "explanationVi": "Thời gian chờ giúp nhiệt từ các vùng nóng phía ngoài truyền đều hơn vào phần lõi còn nguội."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do myths about everyday appliances spread so easily even when simple tests show otherwise?",
+      "What are the pros and cons of relying on quick reheated meals in busy city lifestyles?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Fast-paced urban life has increased reliance on processed and microwaved meals. How does this trend affect family health and social habits?",
+      "speakingPart3Questions": [
+        "Why do many busy workers choose convenience foods even when they enjoy home cooking?",
+        "How can people eat healthier meals without spending hours in the kitchen daily?"
+      ],
+      "playbookIdeaKeywords": [
+        "dielectric heating",
+        "standing wave",
+        "convenience culture",
+        "nutritional habits"
+      ],
+      "playbookSentencePatterns": [
+        "Contrary to widespread belief, the mechanism actually operates by...",
+        "While convenient appliances save considerable time, excessive reliance on..."
+      ]
+    }
+  },
+  {
+    "id": "world-110",
+    "kind": "discover_world",
+    "domain": "life_skills",
+    "title": "How does cognitive reframing help manage stressful setbacks?",
+    "questionHookEn": "Why can two people face the exact same setback, yet one feels crushed while the other adapts calmly?",
+    "questionHookVi": "Vì sao hai người gặp cùng một biến cố giống hệt nhau, nhưng một người sụp đổ còn người kia lại thích nghi bình tĩnh?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-110",
+    "sections": [
+      {
+        "id": "world-110-s1",
+        "originalEn": "Emotional stress rarely comes from an event alone; it grows from the automatic story our mind tells about what that event means. After one poor presentation, an internal habit of all-or-nothing thinking may jump straight to 'I am terrible at speaking', turning a fixable slip into lasting dread.",
+        "simpleEn": "Our feelings depend heavily on how we interpret what happened. Seeing one mistake as total personal failure creates far more stress than viewing it as one isolated problem.",
+        "meaningChunks": [
+          {
+            "chunkEn": "the automatic story our mind tells",
+            "roleOrMeaningVi": "câu chuyện diễn giải tự động mà tâm trí tự vẽ ra",
+            "simpleNoteEn": "Quick mental interpretation right after an event."
+          },
+          {
+            "chunkEn": "turning a fixable slip into lasting dread",
+            "roleOrMeaningVi": "biến một sơ suất có thể sửa thành nỗi sợ kéo dài",
+            "simpleNoteEn": "Overgeneralizing one mistake."
+          }
+        ],
+        "viMeaning": "Căng thẳng cảm xúc hiếm khi chỉ xuất phát từ bản thân sự kiện; nó nảy sinh từ câu chuyện tự động mà tâm trí kể về ý nghĩa của sự kiện đó. Sau một buổi thuyết trình chưa tốt, thói quen suy nghĩ cực đoan kiểu được ăn cả ngã về không có thể nhảy vọt ngay tới kết luận 'mình nói dở tệ', biến một sơ suất sửa được thành nỗi ám ảnh kéo dài.",
+        "vocabNotes": [
+          {
+            "termEn": "all-or-nothing thinking",
+            "meaningInContextVi": "lối suy nghĩ cực đoan trắng đen, không thấy mức trung gian",
+            "simpleEn": "seeing results as either complete success or total failure",
+            "collocationEn": "avoid all-or-nothing thinking"
+          }
+        ]
+      },
+      {
+        "id": "world-110-s2",
+        "originalEn": "Cognitive reframing does not mean pretending a painful problem is wonderful. Instead, it asks you to examine the automatic thought like a fair scientist, check missing evidence, and form a realistic alternative appraisal, such as 'My pacing was too fast on slide three, which I can practice before next week.'",
+        "simpleEn": "Reframing is not fake positivity. It means testing harsh thoughts against real facts so you reach a calmer, accurate view focused on what you can actually improve.",
+        "meaningChunks": [
+          {
+            "chunkEn": "examine the automatic thought like a fair scientist",
+            "roleOrMeaningVi": "xem xét suy nghĩ tự động đó như một nhà khoa học công tâm",
+            "simpleNoteEn": "Looking calmly for supporting and opposing facts."
+          },
+          {
+            "chunkEn": "form a realistic alternative appraisal",
+            "roleOrMeaningVi": "xây dựng một cách đánh giá thay thế thực tế hơn",
+            "simpleNoteEn": "A balanced explanation grounded in evidence."
+          }
+        ],
+        "viMeaning": "Tái khung nhận thức không có nghĩa là giả vờ coi một rắc rối đau đầu là điều tuyệt vời. Thay vào đó, kỹ năng này mời bạn kiểm tra lại suy nghĩ tự động như một nhà khoa học công tâm, xem xét các bằng chứng bị bỏ sót và hình thành cách đánh giá thay thế thực tế hơn, chẳng hạn như 'nhịp nói ở trang chiếu thứ ba hơi nhanh, điều này mình có thể tập chỉnh trước tuần tới.'",
+        "vocabNotes": [
+          {
+            "termEn": "alternative appraisal",
+            "meaningInContextVi": "cách nhìn nhận, đánh giá thay thế hợp lý hơn",
+            "simpleEn": "a different, evidence-based way to interpret a situation",
+            "collocationEn": "develop an alternative appraisal",
+            "commonMistakeVi": "Reframing khác với toxic positivity (tích cực độc hại); nó thừa nhận khó khăn thật nhưng tìm góc nhìn chính xác hơn."
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Cognitive behavioral research consistently validates cognitive reappraisal as an effective emotion-regulation strategy that reduces maladaptive distress while preserving realistic problem-solving.",
+    "sources": [
+      {
+        "title": "Cognitive reappraisal and stress resilience",
+        "publisher": "NIH",
+        "scopeNoteVi": "Tổng hợp nghiên cứu tâm lý về hiệu quả của tái đánh giá nhận thức trong quản lý căng thẳng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "world-110-q1",
+        "type": "paraphrase_match",
+        "promptEn": "How does cognitive reframing differ from forced positive thinking?",
+        "promptVi": "Tái khung nhận thức khác gì với sự lạc quan gượng ép?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It relies on realistic evidence and specific next steps rather than denying problems."
+          },
+          {
+            "id": "b",
+            "textEn": "It tells people to ignore every negative emotion they ever feel."
+          },
+          {
+            "id": "c",
+            "textEn": "It focuses only on blaming external luck for poor results."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Reframing tests harsh claims against facts to find an accurate, constructive view.",
+        "explanationVi": "Tái khung nhận thức đối chiếu suy nghĩ khắt khe với thực tế để tìm góc nhìn chính xác và mang tính xây dựng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is it often much easier to give balanced, kind advice to a stressed friend than to apply it to ourselves?",
+      "How might learning stress-management skills at school help students handle exam pressure?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Academic and workplace pressure contributes to rising stress among young people. What practical life skills should schools teach to build resilience?",
+      "speakingPart3Questions": [
+        "Why do some people recover quickly from failure while others lose confidence for months?",
+        "How can workplaces create healthier attitudes toward honest mistakes?"
+      ],
+      "playbookIdeaKeywords": [
+        "cognitive reappraisal",
+        "emotional resilience",
+        "constructive feedback",
+        "stress management"
+      ],
+      "playbookSentencePatterns": [
+        "By distinguishing an isolated setback from permanent failure, individuals...",
+        "Teaching evidence-based coping strategies equips young adults to..."
+      ]
+    }
+  }
+]

@@ -1,0 +1,1316 @@
+[
+  {
+    "id": "pb-wt1-013",
+    "groupKey": "static_charts",
+    "title": "Biểu đồ tròn về cơ cấu tiêu thụ điện hộ gia đình theo thiết bị tại hai thành phố năm 2024",
+    "topic": "household-electricity-breakdown",
+    "difficulty": "6.0",
+    "isDynamic": false,
+    "promptEn": "The pie charts below compare the proportion of household electricity consumed by five categories of appliances in Northport and Sunvale in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Các biểu đồ tròn dưới đây so sánh tỷ trọng điện năng hộ gia đình được tiêu thụ bởi năm nhóm thiết bị tại Northport và Sunvale trong năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "pie",
+      "title": "Household Electricity Consumption by Appliance (2024)",
+      "unit": "%",
+      "panels": [
+        {
+          "label": "Northport",
+          "slices": [
+            { "name": "Heating & Cooling", "value": 38 },
+            { "name": "Water Heating", "value": 24 },
+            { "name": "Kitchen Appliances", "value": 18 },
+            { "name": "Lighting", "value": 12 },
+            { "name": "Electronics", "value": 8 }
+          ]
+        },
+        {
+          "label": "Sunvale",
+          "slices": [
+            { "name": "Heating & Cooling", "value": 46 },
+            { "name": "Water Heating", "value": 19 },
+            { "name": "Kitchen Appliances", "value": 15 },
+            { "name": "Lighting", "value": 9 },
+            { "name": "Electronics", "value": 11 }
+          ]
+        }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Ở cả hai thành phố, thiết bị sưởi và làm mát chiếm tỷ trọng điện năng lớn nhất, bỏ xa các nhóm thiết bị còn lại.",
+      "Sunvale phụ thuộc nhiều hơn vào sưởi và làm mát (46%) cùng thiết bị điện tử (11%), trong khi Northport có tỷ trọng đun nước nóng, nhà bếp và chiếu sáng nhỉnh hơn."
+    ],
+    "groupingNoteVi": "Chia hai đoạn thân bài theo nhóm tỷ trọng lớn và nhỏ: Body 1 phân tích hai hạng mục tiêu thụ điện hàng đầu (sưởi/làm mát và đun nước nóng), Body 2 gộp ba hạng mục còn lại (thiết bị bếp, chiếu sáng, điện tử) để so sánh đối chiếu giữa hai thành phố.",
+    "essayEn": "The two pie charts break down the percentage of domestic electricity used by five appliance categories in Northport and Sunvale in 2024. Overall, heating and cooling systems accounted for the largest share of household power in both cities, while lighting and electronic devices made up the smallest portions. Furthermore, households in Sunvale allocated a noticeably higher proportion to climate control than those in Northport. In 2024, heating and cooling represented nearly half of total electricity use in Sunvale, at 46%, compared with 38% in Northport. By contrast, water heating comprised 24% of domestic consumption in Northport, standing five percentage points above the corresponding figure of 19% for Sunvale. Together, these two thermal categories constituted more than three-fifths of residential electricity demand in both locations. Regarding the remaining appliances, kitchen equipment accounted for 18% of usage in Northport and 15% in Sunvale. Lighting occupied a relatively modest share in both cities, at 12% and 9% respectively. Electronics was the only smaller category where Sunvale recorded a higher proportion, at 11% versus 8% in Northport.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (biểu đồ tròn tĩnh một năm)",
+        "en": "The two pie charts break down the percentage of domestic electricity used by five appliance categories in Northport and Sunvale in 2024.",
+        "vi": "Hai biểu đồ tròn phân tách tỷ lệ phần trăm điện sinh hoạt được sử dụng bởi năm nhóm thiết bị tại Northport và Sunvale trong năm 2024."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát hạng mục lớn nhất và nhỏ nhất ở cả hai nơi",
+        "en": "Overall, heating and cooling systems accounted for the largest share of household power in both cities, while lighting and electronic devices made up the smallest portions.",
+        "vi": "Nhìn chung, hệ thống sưởi và làm mát chiếm tỷ trọng điện hộ gia đình lớn nhất ở cả hai thành phố, trong khi chiếu sáng và thiết bị điện tử chiếm các phần nhỏ nhất."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Nêu điểm khác biệt chính giữa hai thành phố",
+        "en": "Furthermore, households in Sunvale allocated a noticeably higher proportion to climate control than those in Northport.",
+        "vi": "Hơn nữa, các hộ gia đình ở Sunvale phân bổ tỷ trọng cho việc điều hòa nhiệt độ cao hơn đáng kể so với ở Northport."
+      },
+      {
+        "section": "body1",
+        "roleVi": "So sánh hạng mục đứng đầu (sưởi và làm mát)",
+        "en": "In 2024, heating and cooling represented nearly half of total electricity use in Sunvale, at 46%, compared with 38% in Northport.",
+        "vi": "Trong năm 2024, sưởi và làm mát chiếm gần một nửa tổng lượng điện sử dụng tại Sunvale ở mức 46%, so với 38% tại Northport."
+      },
+      {
+        "section": "body1",
+        "roleVi": "So sánh hạng mục thứ hai (đun nước nóng) theo hướng ngược lại",
+        "en": "By contrast, water heating comprised 24% of domestic consumption in Northport, standing five percentage points above the corresponding figure of 19% for Sunvale.",
+        "vi": "Ngược lại, việc đun nước nóng chiếm 24% mức tiêu thụ sinh hoạt tại Northport, cao hơn năm điểm phần trăm so với con số tương ứng 19% của Sunvale."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Tổng hợp tỷ trọng của hai hạng mục nhiệt",
+        "en": "Together, these two thermal categories constituted more than three-fifths of residential electricity demand in both locations.",
+        "vi": "Gộp lại, hai nhóm liên quan đến nhiệt này chiếm hơn ba phần năm nhu cầu điện dân dụng ở cả hai địa phương."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Báo cáo số liệu hạng mục thiết bị nhà bếp",
+        "en": "Regarding the remaining appliances, kitchen equipment accounted for 18% of usage in Northport and 15% in Sunvale.",
+        "vi": "Về các thiết bị còn lại, thiết bị nhà bếp chiếm 18% lượng điện sử dụng ở Northport và 15% ở Sunvale."
+      },
+      {
+        "section": "body2",
+        "roleVi": "So sánh tỷ trọng chiếu sáng",
+        "en": "Lighting occupied a relatively modest share in both cities, at 12% and 9% respectively.",
+        "vi": "Chiếu sáng chiếm tỷ trọng khá khiêm tốn ở cả hai thành phố, lần lượt ở mức 12% và 9%."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Nêu điểm ngoại lệ ở nhóm thiết bị điện tử",
+        "en": "Electronics was the only smaller category where Sunvale recorded a higher proportion, at 11% versus 8% in Northport.",
+        "vi": "Thiết bị điện tử là nhóm nhỏ duy nhất mà Sunvale ghi nhận tỷ trọng cao hơn, ở mức 11% so với 8% tại Northport."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-014",
+    "groupKey": "static_charts",
+    "title": "Biểu đồ cột về số giờ trung bình mỗi tuần dành cho năm hoạt động giải trí theo nhóm tuổi năm 2023",
+    "topic": "leisure-hours-by-age",
+    "difficulty": "6.5",
+    "isDynamic": false,
+    "promptEn": "The bar chart below shows the average number of hours per week spent on five leisure activities by two age groups in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Biểu đồ cột dưới đây cho thấy số giờ trung bình mỗi tuần dành cho năm hoạt động giải trí của hai nhóm tuổi trong năm 2023. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "bar",
+      "title": "Average Weekly Hours on Leisure Activities by Age Group (2023)",
+      "orientation": "vertical",
+      "stacked": false,
+      "xLabel": "Leisure Activity",
+      "yLabel": "Hours per Week",
+      "unit": "hours",
+      "categories": ["Reading", "Streaming", "Outdoor Sport", "Gaming", "Socialising"],
+      "series": [
+        { "name": "Adults 18-34", "values": [2.5, 11.0, 4.5, 8.0, 7.5] },
+        { "name": "Adults 55+", "values": [7.5, 6.0, 3.0, 1.5, 5.5] }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Nhóm người trưởng thành 18-34 tuổi dành nhiều thời gian nhất cho xem video trực tuyến (11 giờ), chơi game (8 giờ) và giao lưu xã hội (7,5 giờ).",
+      "Nhóm từ 55 tuổi trở lên ưu tiên đọc sách (7,5 giờ), cao gấp ba lần nhóm trẻ, nhưng chỉ dành rất ít thời gian cho chơi game (1,5 giờ)."
+    ],
+    "groupingNoteVi": "Chia thân bài theo sự đối lập về hoạt động ưa thích: Body 1 phân tích ba hoạt động thiên về màn hình và giao lưu có mức cao ở nhóm trẻ (Streaming, Gaming, Socialising), Body 2 so sánh hai hoạt động còn lại (Reading, Outdoor Sport) cùng nhận xét về khoảng cách chênh lệch lớn nhất.",
+    "essayEn": "The bar chart compares how many weekly hours adults aged 18-34 and those aged 55 and over devoted to five recreational pastimes in 2023. Overall, younger adults dedicated substantially more time to screen-based entertainment and socialising than older citizens, whereas the over-55 group favoured reading above all other activities. Among the 18-34 age bracket, streaming video was the dominant pastime at 11.0 hours per week, almost double the 6.0 hours recorded for adults aged 55 and older. A much wider gap appeared in gaming, where younger respondents spent 8.0 hours weekly compared with just 1.5 hours among older adults, making it the least popular pursuit for the senior group. Socialising also attracted higher engagement from the 18-34 group, averaging 7.5 hours versus 5.5 hours for older participants. In stark contrast, reading was the leading leisure activity among people aged 55 and over, who spent 7.5 hours per week on books and print media, exactly three times the 2.5 hours noted for younger adults. Finally, outdoor sport showed a smaller disparity, with figures of 4.5 hours for the younger cohort and 3.0 hours for the older group.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (biểu đồ cột tĩnh một năm)",
+        "en": "The bar chart compares how many weekly hours adults aged 18-34 and those aged 55 and over devoted to five recreational pastimes in 2023.",
+        "vi": "Biểu đồ cột so sánh số giờ mỗi tuần mà người trưởng thành từ 18 đến 34 tuổi và nhóm từ 55 tuổi trở lên dành cho năm hoạt động giải trí trong năm 2023."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát xu hướng phân hóa giữa hai nhóm tuổi",
+        "en": "Overall, younger adults dedicated substantially more time to screen-based entertainment and socialising than older citizens, whereas the over-55 group favoured reading above all other activities.",
+        "vi": "Nhìn chung, người trẻ tuổi dành nhiều thời gian hơn hẳn cho giải trí qua màn hình và giao lưu xã hội so với người lớn tuổi, trong khi nhóm trên 55 tuổi lại ưa chuộng việc đọc sách hơn tất cả các hoạt động khác."
+      },
+      {
+        "section": "body1",
+        "roleVi": "So sánh hoạt động phổ biến nhất của nhóm trẻ (Streaming)",
+        "en": "Among the 18-34 age bracket, streaming video was the dominant pastime at 11.0 hours per week, almost double the 6.0 hours recorded for adults aged 55 and older.",
+        "vi": "Trong nhóm tuổi 18-34, xem video trực tuyến là hoạt động giải trí chiếm ưu thế ở mức 11,0 giờ mỗi tuần, gần gấp đôi mức 6,0 giờ ghi nhận ở nhóm từ 55 tuổi trở lên."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Nêu khoảng cách lớn nhất ở hoạt động chơi game",
+        "en": "A much wider gap appeared in gaming, where younger respondents spent 8.0 hours weekly compared with just 1.5 hours among older adults, making it the least popular pursuit for the senior group.",
+        "vi": "Khoảng cách lớn hơn nhiều xuất hiện ở hoạt động chơi game, khi người trẻ dành 8,0 giờ mỗi tuần so với chỉ 1,5 giờ ở người lớn tuổi, khiến đây trở thành hoạt động ít phổ biến nhất với nhóm cao tuổi."
+      },
+      {
+        "section": "body1",
+        "roleVi": "So sánh thời gian giao lưu xã hội giữa hai nhóm",
+        "en": "Socialising also attracted higher engagement from the 18-34 group, averaging 7.5 hours versus 5.5 hours for older participants.",
+        "vi": "Giao lưu xã hội cũng thu hút mức tham gia cao hơn từ nhóm 18-34 tuổi, đạt trung bình 7,5 giờ so với 5,5 giờ ở nhóm lớn tuổi hơn."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Nêu điểm đối lập mạnh mẽ ở hoạt động đọc sách",
+        "en": "In stark contrast, reading was the leading leisure activity among people aged 55 and over, who spent 7.5 hours per week on books and print media, exactly three times the 2.5 hours noted for younger adults.",
+        "vi": "Trái ngược hoàn toàn, đọc sách là hoạt động giải trí đứng đầu ở nhóm từ 55 tuổi trở lên với 7,5 giờ mỗi tuần cho sách và báo in, đúng bằng ba lần mức 2,5 giờ của người trẻ."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Hoàn tất phần so sánh với hoạt động thể thao ngoài trời",
+        "en": "Finally, outdoor sport showed a smaller disparity, with figures of 4.5 hours for the younger cohort and 3.0 hours for the older group.",
+        "vi": "Cuối cùng, thể thao ngoài trời cho thấy mức chênh lệch nhỏ hơn, với số liệu là 4,5 giờ đối với nhóm trẻ và 3,0 giờ đối với nhóm lớn tuổi."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-015",
+    "groupKey": "process_diagram",
+    "title": "Sơ đồ nguyên lý hoạt động của hệ thống bơm nhiệt địa nhiệt gia đình",
+    "topic": "geothermal-heat-pump",
+    "difficulty": "6.5",
+    "isDynamic": false,
+    "promptEn": "The diagram below shows how a domestic ground-source heat pump system operates to heat a house. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Sơ đồ dưới đây cho thấy cách một hệ thống bơm nhiệt nguồn đất gia đình vận hành để sưởi ấm ngôi nhà. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Domestic Ground-Source Heat Pump System",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Ground Loop",
+          "detail": "Fluid absorbs underground heat",
+          "x": 15,
+          "y": 24
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Heat Exchanger",
+          "detail": "Transfers warmth to refrigerant",
+          "x": 50,
+          "y": 24
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Compressor",
+          "detail": "Pressurises and heats gas",
+          "x": 85,
+          "y": 24
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Indoor Condenser",
+          "detail": "Releases warmth into room air",
+          "x": 85,
+          "y": 76
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Expansion Valve",
+          "detail": "Drops refrigerant pressure",
+          "x": 50,
+          "y": 76
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Return Loop",
+          "detail": "Cooled fluid flows back underground",
+          "x": 15,
+          "y": 76
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Reheated" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Hệ thống vận hành theo một chu trình khép kín gồm sáu bước, liên kết mạch ống ngầm dưới đất với thiết bị trao đổi nhiệt bên trong nhà.",
+      "Nhiệt lượng được thu từ lòng đất, nâng nhiệt độ nhờ máy nén, tỏa ra không khí trong phòng rồi hoàn nguyên để lặp lại vòng tuần hoàn."
+    ],
+    "groupingNoteVi": "Chia thành hai giai đoạn hợp lý: Body 1 mô tả quá trình thu nhiệt từ đất và nâng nhiệt độ chất làm lạnh (bước 1 đến 3), Body 2 mô tả quá trình tỏa nhiệt vào nhà và hạ áp để quay vòng lại lòng đất (bước 4 đến 6).",
+    "essayEn": "The diagram illustrates the working mechanism of a domestic ground-source heat pump used for home heating. Overall, this is a continuous, six-stage closed cycle that transfers low-temperature warmth from underground pipes into indoor living spaces before returning cooled fluid to the soil. In the first half of the cycle, water-based fluid circulates through buried ground-loop pipes, where it absorbs natural thermal energy from the surrounding earth. This warmed liquid then enters a heat exchanger and passes its heat to a separate liquid refrigerant, causing the refrigerant to evaporate into a low-pressure gas. Next, an electrically powered compressor squeezes this gas, raising both its pressure and temperature significantly. During the second phase, the hot, pressurised gas moves into an indoor condenser unit, where it releases warmth into the room air and cools back into a liquid state. Subsequently, the liquid refrigerant passes through an expansion valve, which drops its pressure and lowers its temperature further. Finally, the cooled fluid returns through the underground loop to absorb fresh geothermal heat, allowing the heating cycle to repeat continuously.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (sơ đồ nguyên lý vận hành)",
+        "en": "The diagram illustrates the working mechanism of a domestic ground-source heat pump used for home heating.",
+        "vi": "Sơ đồ minh họa cơ chế vận hành của một máy bơm nhiệt nguồn đất gia đình được dùng để sưởi ấm nhà ở."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát tính chất chu trình khép kín và mục đích chính",
+        "en": "Overall, this is a continuous, six-stage closed cycle that transfers low-temperature warmth from underground pipes into indoor living spaces before returning cooled fluid to the soil.",
+        "vi": "Nhìn chung, đây là một chu trình khép kín liên tục gồm sáu giai đoạn giúp truyền hơi ấm nhiệt độ thấp từ đường ống ngầm vào không gian sống trong nhà trước khi đưa dung dịch đã nguội trở lại lòng đất."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 1: thu nhiệt từ vòng ống ngầm dưới đất",
+        "en": "In the first half of the cycle, water-based fluid circulates through buried ground-loop pipes, where it absorbs natural thermal energy from the surrounding earth.",
+        "vi": "Trong nửa đầu chu trình, dung dịch gốc nước tuần hoàn qua các đường ống vòng chôn ngầm, nơi nó hấp thụ nhiệt năng tự nhiên từ lớp đất xung quanh."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 2: truyền nhiệt sang chất làm lạnh",
+        "en": "This warmed liquid then enters a heat exchanger and passes its heat to a separate liquid refrigerant, causing the refrigerant to evaporate into a low-pressure gas.",
+        "vi": "Chất lỏng đã được làm ấm này sau đó đi vào bộ trao đổi nhiệt và truyền nhiệt cho một chất làm lạnh dạng lỏng riêng biệt, khiến chất làm lạnh bay hơi thành khí áp suất thấp."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 3: nén khí để tăng nhiệt độ",
+        "en": "Next, an electrically powered compressor squeezes this gas, raising both its pressure and temperature significantly.",
+        "vi": "Tiếp theo, một máy nén chạy điện nén loại khí này lại, làm tăng đáng kể cả áp suất lẫn nhiệt độ của nó."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 4: tỏa nhiệt trong nhà qua dàn ngưng",
+        "en": "During the second phase, the hot, pressurised gas moves into an indoor condenser unit, where it releases warmth into the room air and cools back into a liquid state.",
+        "vi": "Trong giai đoạn thứ hai, luồng khí nóng áp suất cao di chuyển vào dàn ngưng trong nhà, nơi nó tỏa hơi ấm ra không khí trong phòng và nguội dần trở lại trạng thái lỏng."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 5: giảm áp suất qua van tiết lưu",
+        "en": "Subsequently, the liquid refrigerant passes through an expansion valve, which drops its pressure and lowers its temperature further.",
+        "vi": "Sau đó, chất làm lạnh dạng lỏng đi qua van tiết lưu, giúp giảm áp suất và hạ nhiệt độ của nó xuống sâu hơn."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 6: quay lại lòng đất để khép kín vòng lặp",
+        "en": "Finally, the cooled fluid returns through the underground loop to absorb fresh geothermal heat, allowing the heating cycle to repeat continuously.",
+        "vi": "Cuối cùng, dung dịch đã làm mát quay trở lại vòng ống ngầm để hấp thụ nguồn địa nhiệt mới, giúp chu trình sưởi ấm lặp lại liên tục."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-016",
+    "groupKey": "process_diagram",
+    "title": "Sơ đồ quy trình khử mặn nước biển bằng công nghệ thẩm thấu ngược",
+    "topic": "seawater-desalination",
+    "difficulty": "7.0",
+    "isDynamic": false,
+    "promptEn": "The diagram below illustrates how seawater is converted into drinking water using a reverse osmosis desalination plant. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Sơ đồ dưới đây minh họa cách nước biển được chuyển hóa thành nước uống thông qua nhà máy khử mặn thẩm thấu ngược. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Seawater desalination via reverse osmosis",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Intake Screen",
+          "detail": "Draws raw seawater from ocean",
+          "x": 14,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Pre-treatment",
+          "detail": "Removes sand, silt, and algae",
+          "x": 42,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "High-Pressure Pump",
+          "detail": "Pressurises water to 60 bar",
+          "x": 70,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "RO Membrane",
+          "detail": "Filters dissolved salt ions",
+          "x": 86,
+          "y": 50
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Brine Discharge",
+          "detail": "Returns salty waste offshore",
+          "x": 70,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Mineralisation",
+          "detail": "Adds calcium and adjusts pH",
+          "x": 42,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Storage Tank",
+          "detail": "Distributes potable water",
+          "x": 14,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5", "label": "Brine" },
+        { "from": "s4", "to": "s6", "label": "Freshwater" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình tuyến tính gồm bảy giai đoạn chính, bắt đầu từ việc hút nước biển thô và kết thúc bằng phân phối nước sạch hoặc xả nước muối cô đặc.",
+      "Điểm tách nhánh quan trọng nằm ở màng thẩm thấu ngược (RO Membrane): dòng nước ngọt đi tiếp qua bước bổ sung khoáng, còn dòng nước muối dư được đưa trở lại biển."
+    ],
+    "groupingNoteVi": "Phân đoạn theo điểm tách nhánh ở màng lọc RO: Body 1 trình bày từ khâu hút nước biển, tiền xử lý, tăng áp đến bước tách muối tại màng lọc RO; Body 2 trình bày hai nhánh đầu ra (xả nước muối cô đặc ra khơi và bù khoáng, lưu trữ nước uống).",
+    "essayEn": "The diagram outlines the sequential stages through which a reverse osmosis plant transforms raw seawater into potable drinking water. Overall, the linear process comprises seven main steps that span initial intake and physical filtration, high-pressure salt separation, and final mineral adjustment, while also returning concentrated brine back to the sea. At the beginning of the operation, ocean water is drawn through a submerged intake screen that blocks large debris. The water then moves into pre-treatment tanks, where sand, silt, and microscopic algae are filtered out to protect delicate equipment downstream. Once clarified, the water passes through a high-pressure pump that raises its force to around 60 bar before pushing it against semi-permeable reverse osmosis membranes. At this crucial membrane stage, the stream divides into two outputs. Concentrated salty brine cannot pass through the tiny pores and is piped safely offshore for discharge. Meanwhile, pure freshwater passes through the membrane and enters a mineralisation chamber, where calcium is added and pH levels are balanced before the treated water is stored in tanks for municipal distribution.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (quy trình kỹ thuật tuyến tính)",
+        "en": "The diagram outlines the sequential stages through which a reverse osmosis plant transforms raw seawater into potable drinking water.",
+        "vi": "Sơ đồ phác thảo các giai đoạn nối tiếp nhau mà qua đó một nhà máy thẩm thấu ngược biến đổi nước biển thô thành nước uống được."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát số bước và ba pha chính cùng dòng phụ phẩm",
+        "en": "Overall, the linear process comprises seven main steps that span initial intake and physical filtration, high-pressure salt separation, and final mineral adjustment, while also returning concentrated brine back to the sea.",
+        "vi": "Nhìn chung, quy trình tuyến tính này gồm bảy bước chính trải dài từ khâu lấy nước và lọc thô ban đầu, tách muối dưới áp suất cao, đến cân chỉnh khoáng chất cuối cùng, đồng thời đưa dòng nước muối cô đặc trở lại biển."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 1: hút nước qua lưới chắn",
+        "en": "At the beginning of the operation, ocean water is drawn through a submerged intake screen that blocks large debris.",
+        "vi": "Ở phần đầu quy trình, nước biển được hút qua một lưới chắn đặt chìm nhằm giữ lại các mảnh vụn lớn."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 2: tiền xử lý loại bỏ cặn và tảo",
+        "en": "The water then moves into pre-treatment tanks, where sand, silt, and microscopic algae are filtered out to protect delicate equipment downstream.",
+        "vi": "Sau đó nước đi vào các bể tiền xử lý, nơi cát, phù sa và vi tảo được lọc bỏ để bảo vệ thiết bị nhạy cảm ở phía sau."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 3: bơm cao áp đưa nước vào màng lọc",
+        "en": "Once clarified, the water passes through a high-pressure pump that raises its force to around 60 bar before pushing it against semi-permeable reverse osmosis membranes.",
+        "vi": "Sau khi được làm trong, nước đi qua máy bơm cao áp để tăng áp lực lên khoảng 60 bar trước khi được đẩy qua các màng bán thấm thẩm thấu ngược."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Giới thiệu điểm phân nhánh tại màng RO",
+        "en": "At this crucial membrane stage, the stream divides into two outputs.",
+        "vi": "Tại bước màng lọc then chốt này, dòng nước tách thành hai đầu ra."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả nhánh 1: xả nước muối cô đặc",
+        "en": "Concentrated salty brine cannot pass through the tiny pores and is piped safely offshore for discharge.",
+        "vi": "Dòng nước muối cô đặc không thể đi qua các lỗ siêu nhỏ và được dẫn ống ra ngoài khơi để xả thải an toàn."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả nhánh 2: bù khoáng, cân bằng pH và tích trữ nước sạch",
+        "en": "Meanwhile, pure freshwater passes through the membrane and enters a mineralisation chamber, where calcium is added and pH levels are balanced before the treated water is stored in tanks for municipal distribution.",
+        "vi": "Trong khi đó, nước ngọt tinh khiết xuyên qua màng và đi vào buồng bù khoáng, nơi canxi được bổ sung và độ pH được cân bằng trước khi nước đã xử lý được tích trữ trong các bồn chứa để phân phối cho đô thị."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-017",
+    "groupKey": "natural_process",
+    "title": "Sơ đồ vòng đời tự nhiên của loài chuồn chuồn",
+    "topic": "dragonfly-life-cycle",
+    "difficulty": "6.0",
+    "isDynamic": false,
+    "promptEn": "The diagram below illustrates the natural life cycle of a dragonfly. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Sơ đồ dưới đây minh họa vòng đời tự nhiên của loài chuồn chuồn. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Natural Life Cycle of the Dragonfly",
+      "cycleType": "cyclic",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Egg Laying",
+          "detail": "Female lays eggs on water plants",
+          "x": 16,
+          "y": 24
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Hatching",
+          "detail": "Aquatic nymphs emerge from eggs",
+          "x": 50,
+          "y": 24
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Nymph Growth",
+          "detail": "Nymphs hunt and molt underwater",
+          "x": 84,
+          "y": 24
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Emergence",
+          "detail": "Mature nymph climbs reed stem",
+          "x": 84,
+          "y": 76
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Final Molt",
+          "detail": "Adult splits casing and spreads wings",
+          "x": 50,
+          "y": 76
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Adult Stage",
+          "detail": "Dragonfly flies, feeds, and mates",
+          "x": 16,
+          "y": 76
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s1", "label": "Reproduction" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Vòng đời của chuồn chuồn gồm sáu giai đoạn khép kín, chuyển từ môi trường dưới nước sang môi trường trên không.",
+      "Ấu trùng sống và lột xác nhiều lần dưới nước trước khi bò lên thân cây thủy sinh để hóa thành chuồn chuồn trưởng thành."
+    ],
+    "groupingNoteVi": "Chia theo môi trường sống: Body 1 mô tả ba giai đoạn dưới nước (đẻ trứng trên thực vật thủy sinh, nở thành ấu trùng, săn mồi và lột xác dưới nước), Body 2 mô tả ba giai đoạn chuyển lên cạn và bay lượn (bò lên thân lau sậy, lột xác lần cuối, trưởng thành và sinh sản). Dùng hoàn toàn thể chủ động.",
+    "essayEn": "The diagram shows the six-stage biological life cycle of a dragonfly from egg to adulthood. Overall, the insect undergoes a continuous cyclic development that shifts between two distinct habitats: an early aquatic phase underwater and a final airborne phase on land and in the air. The cycle begins when an adult female dragonfly deposits eggs onto submerged stems of freshwater plants. Soon afterwards, tiny wingless nymphs hatch from the eggs and begin living beneath the water surface. Throughout this prolonged aquatic stage, each nymph actively hunts small pond organisms and sheds its outer skin several times as its body grows larger. Once the nymph reaches full maturity, it leaves the water by climbing up a vertical reed stem into the open air. There, its rigid outer casing splits along the back, and the adult dragonfly slowly pulls itself free. After pumping fluid into its crumpled wings and letting them dry in the sun, the adult flies away to hunt flying insects and find a mate, restarting the natural cycle.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (vòng đời sinh học tự nhiên)",
+        "en": "The diagram shows the six-stage biological life cycle of a dragonfly from egg to adulthood.",
+        "vi": "Sơ đồ cho thấy vòng đời sinh học gồm sáu giai đoạn của loài chuồn chuồn từ trứng đến khi trưởng thành."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát hai môi trường sống chuyển tiếp trong chu trình",
+        "en": "Overall, the insect undergoes a continuous cyclic development that shifts between two distinct habitats: an early aquatic phase underwater and a final airborne phase on land and in the air.",
+        "vi": "Nhìn chung, loài côn trùng này trải qua quá trình phát triển tuần hoàn liên tục chuyển tiếp giữa hai môi trường sống rõ rệt: giai đoạn đầu sống dưới nước và giai đoạn cuối sống trên cạn và bay trên không."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả giai đoạn 1: đẻ trứng (dùng động từ chủ động)",
+        "en": "The cycle begins when an adult female dragonfly deposits eggs onto submerged stems of freshwater plants.",
+        "vi": "Chu trình bắt đầu khi một con chuồn chuồn cái trưởng thành đẻ trứng lên các thân cây ngập nước của thực vật nước ngọt."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả giai đoạn 2: trứng nở thành ấu trùng",
+        "en": "Soon afterwards, tiny wingless nymphs hatch from the eggs and begin living beneath the water surface.",
+        "vi": "Ngay sau đó, các ấu trùng nhỏ không cánh nở ra từ trứng và bắt đầu sinh sống bên dưới mặt nước."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả giai đoạn 3: ấu trùng săn mồi và lột xác dưới nước",
+        "en": "Throughout this prolonged aquatic stage, each nymph actively hunts small pond organisms and sheds its outer skin several times as its body grows larger.",
+        "vi": "Trong suốt giai đoạn thủy sinh kéo dài này, mỗi ấu trùng chủ động săn các sinh vật ao hồ nhỏ và thay lớp vỏ ngoài nhiều lần khi cơ thể lớn lên."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả giai đoạn 4: ấu trùng bò lên thân lau sậy",
+        "en": "Once the nymph reaches full maturity, it leaves the water by climbing up a vertical reed stem into the open air.",
+        "vi": "Khi ấu trùng phát triển hoàn chỉnh, nó rời khỏi mặt nước bằng cách leo lên một thân lau sậy thẳng đứng để ra ngoài không khí."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả giai đoạn 5: lột xác lần cuối để thoát vỏ",
+        "en": "There, its rigid outer casing splits along the back, and the adult dragonfly slowly pulls itself free.",
+        "vi": "Tại đó, lớp vỏ cứng bên ngoài nứt dọc theo sống lưng và con chuồn chuồn trưởng thành từ từ chui ra ngoài."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả giai đoạn 6: hong khô cánh, bay đi và sinh sản lại",
+        "en": "After pumping fluid into its crumpled wings and letting them dry in the sun, the adult flies away to hunt flying insects and find a mate, restarting the natural cycle.",
+        "vi": "Sau khi bơm dịch vào đôi cánh nhăn nheo và để chúng khô dưới nắng, cá thể trưởng thành bay đi săn côn trùng bay và tìm bạn tình, khởi động lại chu trình tự nhiên."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-018",
+    "groupKey": "natural_process",
+    "title": "Sơ đồ quá trình hình thành đảo san hô vòng tự nhiên",
+    "topic": "coral-atoll-formation",
+    "difficulty": "7.0",
+    "isDynamic": false,
+    "promptEn": "The diagram below shows the natural geological process by which a coral atoll forms around a volcanic island. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Sơ đồ dưới đây cho thấy quá trình địa chất tự nhiên mà qua đó một đảo san hô vòng hình thành quanh một hòn đảo núi lửa. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Natural Formation of a Coral Atoll",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Volcanic Island",
+          "detail": "Volcano rises above ocean surface",
+          "x": 12,
+          "y": 30
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Fringing Reef",
+          "detail": "Corals colonise shallow coastal edge",
+          "x": 32,
+          "y": 65
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Island Subsidence",
+          "detail": "Volcanic cone slowly sinks",
+          "x": 52,
+          "y": 30
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Barrier Reef",
+          "detail": "Lagoon widens around sunken peak",
+          "x": 72,
+          "y": 65
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Coral Atoll",
+          "detail": "Ring reef surrounds open lagoon",
+          "x": 90,
+          "y": 30
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Đảo san hô vòng hình thành qua năm giai đoạn tuyến tính kéo dài, kết hợp giữa sự sụt lún của núi lửa và sự phát triển hướng lên trên của san hô.",
+      "Rạn san hô ban đầu bám sát bờ đảo (fringing reef), sau đó tách xa dần tạo thành rạn chắn (barrier reef) trước khi đảo chìm hẳn để lại một đầm phá ở giữa."
+    ],
+    "groupingNoteVi": "Chia theo tiến trình chuyển đổi hình thái: Body 1 mô tả từ lúc núi lửa nhô lên mặt biển đến khi hình thành rạn san hô viền bờ và bắt đầu sụt lún (bước 1 đến 3), Body 2 mô tả giai đoạn rạn chắn mở rộng đầm phá và hình thành đảo san hô vòng hoàn chỉnh (bước 4 và 5). Dùng hoàn toàn thể chủ động.",
+    "essayEn": "The diagram depicts the long-term natural formation of a coral atoll around a subsiding ocean volcano. Overall, this linear geological process unfolds across five progressive stages, during which coral colonies grow steadily upward toward sunlight while the central volcanic island gradually sinks beneath the sea. Initially, underwater volcanic activity builds a steep island cone that breaks through the ocean surface. Before long, free-swimming coral larvae settle along the warm, shallow coastline and develop into a fringing reef hugging the shore. Over vast stretches of time, the extinct volcano cools and begins to sink slowly into the seabed, pulling the shoreline inward. Despite this subsidence, the living corals continue growing upward at a matching pace, so the outer reef stays near the sunlit surface. Consequently, a deep lagoon opens between the shrinking island and the outer rim, turning the structure into a barrier reef. Eventually, the volcanic peak disappears completely below water, leaving a circular coral atoll that encloses a calm central lagoon.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (quá trình địa chất tự nhiên)",
+        "en": "The diagram depicts the long-term natural formation of a coral atoll around a subsiding ocean volcano.",
+        "vi": "Sơ đồ mô tả quá trình hình thành tự nhiên kéo dài của một đảo san hô vòng xung quanh một ngọn núi lửa đại dương đang lún xuống."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát sự kết hợp giữa sụt lún của đảo và mọc lên của san hô",
+        "en": "Overall, this linear geological process unfolds across five progressive stages, during which coral colonies grow steadily upward toward sunlight while the central volcanic island gradually sinks beneath the sea.",
+        "vi": "Nhìn chung, quá trình địa chất tuyến tính này diễn ra qua năm giai đoạn nối tiếp, trong đó các quần thể san hô liên tục phát triển hướng lên phía ánh sáng mặt trời còn đảo núi lửa ở trung tâm dần chìm xuống dưới mặt biển."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 1: hình thành đảo núi lửa ban đầu (chủ động)",
+        "en": "Initially, underwater volcanic activity builds a steep island cone that breaks through the ocean surface.",
+        "vi": "Ban đầu, hoạt động núi lửa dưới đáy biển tạo nên một chóp đảo dốc nhô lên xuyên qua mặt đại dương."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 2: san hô định cư tạo rạn viền bờ",
+        "en": "Before long, free-swimming coral larvae settle along the warm, shallow coastline and develop into a fringing reef hugging the shore.",
+        "vi": "Chẳng bao lâu sau, ấu trùng san hô bơi tự do bám dọc theo đường bờ biển nông ấm và phát triển thành rạn viền ôm sát bờ đảo."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 3: đảo núi lửa nguội và bắt đầu lún xuống",
+        "en": "Over vast stretches of time, the extinct volcano cools and begins to sink slowly into the seabed, pulling the shoreline inward.",
+        "vi": "Qua những khoảng thời gian rất dài, ngọn núi lửa đã tắt nguội dần và bắt đầu lún chậm xuống đáy biển, kéo đường bờ thu hẹp vào trong."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Giải thích cơ chế san hô mọc hướng lên giữ vị trí gần mặt nước",
+        "en": "Despite this subsidence, the living corals continue growing upward at a matching pace, so the outer reef stays near the sunlit surface.",
+        "vi": "Bất chấp sự sụt lún này, các rạn san hô sống vẫn tiếp tục phát triển hướng lên với tốc độ tương ứng, nên rìa rạn ngoài vẫn duy trì gần bề mặt có ánh nắng."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 4: hình thành đầm phá và rạn chắn",
+        "en": "Consequently, a deep lagoon opens between the shrinking island and the outer rim, turning the structure into a barrier reef.",
+        "vi": "Hệ quả là một đầm phá sâu mở rộng giữa hòn đảo đang thu nhỏ và vành ngoài, biến cấu trúc này thành một rạn san hô chắn."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 5: đảo chìm hoàn toàn tạo nên đảo san hô vòng",
+        "en": "Eventually, the volcanic peak disappears completely below water, leaving a circular coral atoll that encloses a calm central lagoon.",
+        "vi": "Cuối cùng, đỉnh núi lửa biến mất hoàn toàn dưới mặt nước, để lại một đảo san hô vòng hình tròn bao bọc lấy đầm phá yên ả ở giữa."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-019",
+    "groupKey": "manufacturing_process",
+    "title": "Sơ đồ quy trình sản xuất đường mía tinh luyện công nghiệp",
+    "topic": "cane-sugar-production",
+    "difficulty": "6.0",
+    "isDynamic": false,
+    "promptEn": "The diagram below illustrates the industrial process by which sugar is manufactured from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Sơ đồ dưới đây minh họa quy trình công nghiệp sản xuất đường từ cây mía. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Industrial Production of Cane Sugar",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Harvesting",
+          "detail": "Mature sugar cane is cut",
+          "x": 14,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Crushing",
+          "detail": "Stalks are pressed for juice",
+          "x": 40,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Purification",
+          "detail": "Juice is filtered with limestone",
+          "x": 66,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Evaporation",
+          "detail": "Liquid is boiled into syrup",
+          "x": 88,
+          "y": 50
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Centrifuging",
+          "detail": "Sugar crystals are spun apart",
+          "x": 66,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Drying & Cooling",
+          "detail": "Crystals are dried by warm air",
+          "x": 40,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Packaging",
+          "detail": "Refined sugar is bagged",
+          "x": 14,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình sản xuất đường mía gồm bảy bước tuyến tính liên hoàn, từ thu hoạch ngoài đồng đến đóng bao thành phẩm.",
+      "Quá trình chuyển hóa trải qua hai pha chính: chiết xuất và làm sạch nước mía (bước 1 đến 3), rồi cô đặc, tách tinh thể và sấy đóng gói (bước 4 đến 7)."
+    ],
+    "groupingNoteVi": "Chia đôi quy trình theo hai pha: Body 1 mô tả giai đoạn thu hoạch, ép lấy nước và lọc sạch bằng đá vôi (bước 1 đến 3); Body 2 mô tả giai đoạn đun cô đặc, ly tâm tách đường, sấy làm nguội và đóng gói (bước 4 đến 7). Sử dụng chuẩn xác thì hiện tại đơn thể bị động.",
+    "essayEn": "The diagram details the seven-stage industrial manufacturing process used to produce refined sugar from sugar cane. Overall, the linear procedure begins with agricultural harvesting and progresses through mechanical crushing, chemical purification, thermal evaporation, and crystal separation before finished sugar is packaged for distribution. At the initial stage, mature sugar cane stalks are harvested in the fields. The cut canes are transported to a factory and crushed between heavy rollers so that raw juice is extracted from the fibrous stalks. Next, the raw liquid is directed through a limestone filter, where natural impurities are removed to yield a cleaner juice. In the subsequent phase, the purified juice is transferred into an evaporator and heated until excess water boils away, turning the liquid into thick syrup. This concentrated syrup is then spun inside a high-speed centrifuge so that solid sugar crystals are separated from residual molasses. Afterward, the damp crystals are dried and cooled inside rotating drums using warm airflow. At the final step, the dry refined sugar is weighed and packed into bags ready for shipment.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (quy trình sản xuất công nghiệp)",
+        "en": "The diagram details the seven-stage industrial manufacturing process used to produce refined sugar from sugar cane.",
+        "vi": "Sơ đồ trình bày chi tiết quy trình sản xuất công nghiệp gồm bảy giai đoạn dùng để tạo ra đường tinh luyện từ cây mía."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát toàn bộ chuỗi sản xuất tuyến tính",
+        "en": "Overall, the linear procedure begins with agricultural harvesting and progresses through mechanical crushing, chemical purification, thermal evaporation, and crystal separation before finished sugar is packaged for distribution.",
+        "vi": "Nhìn chung, quy trình tuyến tính này bắt đầu bằng việc thu hoạch nông nghiệp và đi qua các bước ép cơ học, tinh sạch hóa học, cô đặc bằng nhiệt và tách tinh thể trước khi đường thành phẩm được đóng gói để phân phối."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 1: thu hoạch mía (thể bị động)",
+        "en": "At the initial stage, mature sugar cane stalks are harvested in the fields.",
+        "vi": "Ở giai đoạn ban đầu, những thân cây mía trưởng thành được thu hoạch ngoài đồng."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 2: nghiền ép lấy nước mía",
+        "en": "The cut canes are transported to a factory and crushed between heavy rollers so that raw juice is extracted from the fibrous stalks.",
+        "vi": "Mía đã chặt được vận chuyển tới nhà máy và nghiền ép giữa các trục lăn nặng để chiết xuất nước mía thô khỏi phần thân xơ."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 3: lọc tạp chất bằng đá vôi",
+        "en": "Next, the raw liquid is directed through a limestone filter, where natural impurities are removed to yield a cleaner juice.",
+        "vi": "Tiếp theo, dung dịch thô được dẫn qua bộ lọc đá vôi, nơi các tạp chất tự nhiên được loại bỏ để thu lấy phần nước mía sạch hơn."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 4: đun bay hơi thành si-rô đặc",
+        "en": "In the subsequent phase, the purified juice is transferred into an evaporator and heated until excess water boils away, turning the liquid into thick syrup.",
+        "vi": "Trong giai đoạn kế tiếp, nước mía đã lọc được chuyển vào thiết bị cô đặc và đun nóng cho đến khi lượng nước dư bốc hơi hết, biến chất lỏng thành si-rô sánh."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 5: ly tâm tách tinh thể đường",
+        "en": "This concentrated syrup is then spun inside a high-speed centrifuge so that solid sugar crystals are separated from residual molasses.",
+        "vi": "Lượng si-rô cô đặc này sau đó được quay trong máy ly tâm tốc độ cao để các tinh thể đường rắn được tách khỏi mật rỉ còn sót lại."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 6: sấy khô và làm nguội tinh thể",
+        "en": "Afterward, the damp crystals are dried and cooled inside rotating drums using warm airflow.",
+        "vi": "Sau đó, các tinh thể ẩm được sấy khô và làm nguội bên trong các trống quay nhờ luồng khí ấm."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 7: cân và đóng bao thành phẩm",
+        "en": "At the final step, the dry refined sugar is weighed and packed into bags ready for shipment.",
+        "vi": "Ở bước cuối cùng, đường tinh luyện khô được cân và đóng vào bao sẵn sàng cho việc vận chuyển."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-020",
+    "groupKey": "manufacturing_process",
+    "title": "Sơ đồ quy trình sản xuất nước cam cô đặc đông lạnh",
+    "topic": "frozen-orange-juice-production",
+    "difficulty": "6.5",
+    "isDynamic": false,
+    "promptEn": "The diagram below shows how frozen concentrated orange juice is manufactured for retail sale. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Sơ đồ dưới đây cho thấy cách nước cam cô đặc đông lạnh được sản xuất để bán lẻ. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "process",
+      "title": "Manufacture of Frozen Concentrated Orange Juice",
+      "cycleType": "linear",
+      "steps": [
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "Delivery & Washing",
+          "detail": "Oranges are unloaded and cleaned",
+          "x": 14,
+          "y": 22
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Juice Extraction",
+          "detail": "Juice is pressed and strained",
+          "x": 40,
+          "y": 22
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Pasteurisation",
+          "detail": "Liquid is heated against bacteria",
+          "x": 66,
+          "y": 22
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Evaporation",
+          "detail": "Water is removed under vacuum",
+          "x": 88,
+          "y": 50
+        },
+        {
+          "id": "s5",
+          "stepNumber": 5,
+          "label": "Freezing",
+          "detail": "Concentrate is chilled below zero",
+          "x": 66,
+          "y": 78
+        },
+        {
+          "id": "s6",
+          "stepNumber": 6,
+          "label": "Canning",
+          "detail": "Frozen paste is sealed in tins",
+          "x": 40,
+          "y": 78
+        },
+        {
+          "id": "s7",
+          "stepNumber": 7,
+          "label": "Cold Distribution",
+          "detail": "Boxes are shipped in freezer trucks",
+          "x": 14,
+          "y": 78
+        }
+      ],
+      "edges": [
+        { "from": "s1", "to": "s2" },
+        { "from": "s2", "to": "s3" },
+        { "from": "s3", "to": "s4" },
+        { "from": "s4", "to": "s5" },
+        { "from": "s5", "to": "s6" },
+        { "from": "s6", "to": "s7" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Quy trình tuyến tính gồm bảy giai đoạn, chuyển đổi trái cam tươi thành sản phẩm cô đặc đông lạnh đóng hộp.",
+      "Điểm đặc trưng của quy trình là sự thay đổi nhiệt độ đối lập: đầu tiên gia nhiệt để thanh trùng và cô đặc (bước 3 và 4), sau đó làm lạnh sâu và vận chuyển bảo quản lạnh (bước 5 đến 7)."
+    ],
+    "groupingNoteVi": "Phân chia theo hai nửa xử lý nhiệt và bảo quản lạnh: Body 1 từ khâu tiếp nhận, rửa, ép nước đến thanh trùng (bước 1 đến 3); Body 2 từ khâu tách nước cô đặc, cấp đông, đóng lon đến vận chuyển lạnh ra thị trường (bước 4 đến 7). Giữ nhất quán thì hiện tại đơn bị động.",
+    "essayEn": "The diagram illustrates the seven-step industrial process by which fresh oranges are turned into frozen concentrated juice for retail markets. Overall, the linear manufacturing line relies on contrasting temperature stages: fresh juice is first extracted and heated to eliminate bacteria and water before the resulting concentrate is frozen, canned, and transported under chilled conditions. In the first part of production, ripe oranges are delivered to the plant, unloaded from trucks, and thoroughly washed with clean water. The cleaned fruit is then fed into mechanical extractors, where fresh juice is pressed out and strained to remove seeds and coarse pulp. Subsequently, the raw juice is pasteurised by brief heating so that harmful bacteria are destroyed. During the second half of the process, the pasteurised liquid is piped into a vacuum evaporator, where most of its water content is drawn off to form a thick concentrate. Once thickened, this concentrate is rapidly chilled below freezing point in industrial freezers. Finally, the frozen paste is poured into sealed cans, packed into cartons, and dispatched to supermarkets in refrigerated lorries.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (quy trình chế biến thực phẩm)",
+        "en": "The diagram illustrates the seven-step industrial process by which fresh oranges are turned into frozen concentrated juice for retail markets.",
+        "vi": "Sơ đồ minh họa quy trình công nghiệp gồm bảy bước mà qua đó cam tươi được chế biến thành nước ép cô đặc đông lạnh cho thị trường bán lẻ."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát chuỗi tuyến tính và hai pha nhiệt độ trái ngược",
+        "en": "Overall, the linear manufacturing line relies on contrasting temperature stages: fresh juice is first extracted and heated to eliminate bacteria and water before the resulting concentrate is frozen, canned, and transported under chilled conditions.",
+        "vi": "Nhìn chung, dây chuyền sản xuất tuyến tính này dựa trên các giai đoạn nhiệt độ trái ngược nhau: nước ép tươi trước hết được vắt và gia nhiệt để loại bỏ vi khuẩn cùng lượng nước trước khi phần cô đặc thu được được cấp đông, đóng lon và vận chuyển trong điều kiện lạnh."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 1: tiếp nhận và rửa sạch cam (thể bị động)",
+        "en": "In the first part of production, ripe oranges are delivered to the plant, unloaded from trucks, and thoroughly washed with clean water.",
+        "vi": "Ở phần đầu quá trình sản xuất, cam chín được chuyển tới nhà máy, dỡ khỏi xe tải và rửa kỹ bằng nước sạch."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 2: ép nước và lọc bỏ hạt, bã thô",
+        "en": "The cleaned fruit is then fed into mechanical extractors, where fresh juice is pressed out and strained to remove seeds and coarse pulp.",
+        "vi": "Trái cây đã rửa sạch sau đó được đưa vào máy ép cơ học, nơi nước ép tươi được vắt ra và lọc để loại bỏ hạt cùng phần bã thô."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bước 3: thanh trùng diệt khuẩn",
+        "en": "Subsequently, the raw juice is pasteurised by brief heating so that harmful bacteria are destroyed.",
+        "vi": "Kế tiếp, nước ép thô được thanh trùng bằng cách gia nhiệt ngắn nhằm tiêu diệt các vi khuẩn có hại."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 4: bốc hơi chân không để cô đặc",
+        "en": "During the second half of the process, the pasteurised liquid is piped into a vacuum evaporator, where most of its water content is drawn off to form a thick concentrate.",
+        "vi": "Trong nửa sau của quy trình, dung dịch đã thanh trùng được dẫn qua ống vào thiết bị cô đặc chân không, nơi phần lớn lượng nước được rút bỏ để tạo thành hỗn hợp cô đặc sánh."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 5: cấp đông nhanh dưới 0 độ",
+        "en": "Once thickened, this concentrate is rapidly chilled below freezing point in industrial freezers.",
+        "vi": "Khi đã cô đặc, hỗn hợp này được làm lạnh nhanh xuống dưới điểm đóng băng trong các tủ cấp đông công nghiệp."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả bước 6 và 7: đóng lon và vận chuyển bằng xe lạnh",
+        "en": "Finally, the frozen paste is poured into sealed cans, packed into cartons, and dispatched to supermarkets in refrigerated lorries.",
+        "vi": "Cuối cùng, phần cốt đông lạnh được rót vào lon kín, đóng vào thùng các-tông và vận chuyển tới các siêu thị bằng xe tải đông lạnh."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-021",
+    "groupKey": "map_layout",
+    "title": "Bản đồ so sánh hai vị trí đề xuất cho trung tâm thể thao mới tại Maplewood",
+    "topic": "proposed-sports-centre-sites",
+    "difficulty": "6.5",
+    "isDynamic": false,
+    "promptEn": "The map below shows two proposed sites (Site A and Site B) for a new regional sports centre in the town of Maplewood. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Bản đồ dưới đây cho thấy hai vị trí được đề xuất (Vị trí A và Vị trí B) cho một trung tâm thể thao khu vực mới tại thị trấn Maplewood. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Maplewood Proposed Sports Centre: Site A vs Site B",
+      "compassDirection": "N",
+      "beforeLabel": "Option 1: Site A",
+      "afterLabel": "Option 2: Site B",
+      "beforeNodes": [
+        { "id": "a-highway", "label": "Northern Highway", "x": 5, "y": 6, "w": 90, "h": 10, "category": "road" },
+        { "id": "a-farmland", "label": "Open Farmland", "x": 5, "y": 20, "w": 36, "h": 34, "category": "green" },
+        { "id": "a-site", "label": "Proposed Site A", "x": 45, "y": 20, "w": 26, "h": 34, "category": "facility" },
+        { "id": "a-woods", "label": "Oak Woods", "x": 75, "y": 20, "w": 20, "h": 34, "category": "green" },
+        { "id": "a-rail", "label": "Railway Line", "x": 5, "y": 58, "w": 90, "h": 8, "category": "road" },
+        { "id": "a-housing", "label": "Housing Estate", "x": 5, "y": 70, "w": 52, "h": 24, "category": "building" },
+        { "id": "a-town", "label": "Town Centre", "x": 62, "y": 70, "w": 33, "h": 24, "category": "landmark" }
+      ],
+      "afterNodes": [
+        { "id": "b-highway", "label": "Northern Highway", "x": 5, "y": 6, "w": 90, "h": 10, "category": "road" },
+        { "id": "b-farmland", "label": "Open Farmland", "x": 5, "y": 20, "w": 52, "h": 34, "category": "green" },
+        { "id": "b-woods", "label": "Oak Woods", "x": 62, "y": 20, "w": 33, "h": 34, "category": "green" },
+        { "id": "b-rail", "label": "Railway Line", "x": 5, "y": 58, "w": 90, "h": 8, "category": "road" },
+        { "id": "b-housing", "label": "Housing Estate", "x": 5, "y": 70, "w": 34, "h": 24, "category": "building" },
+        { "id": "b-site", "label": "Proposed Site B", "x": 42, "y": 70, "w": 24, "h": 24, "category": "facility" },
+        { "id": "b-station", "label": "Train Station", "x": 70, "y": 70, "w": 25, "h": 24, "category": "landmark" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Tuyến đường sắt chạy ngang giữa bản đồ chia Maplewood thành nửa phía bắc ít dân cư và nửa phía nam tập trung khu ở cùng trung tâm thị trấn.",
+      "Vị trí A nằm ở phía bắc gần đường cao tốc và đất nông nghiệp, thuận tiện cho ô tô, còn Vị trí B nằm ở phía nam kề khu dân cư và ga tàu."
+    ],
+    "groupingNoteVi": "Chia theo hai phương án vị trí: Body 1 mô tả vị trí và môi trường xung quanh của Site A ở phía bắc tuyến đường sắt, Body 2 mô tả Site B ở phía nam tuyến đường sắt và đối chiếu ưu thế tiếp cận giao thông của hai phương án. Dùng thì hiện tại đơn và cấu trúc giả định nhẹ (would).",
+    "essayEn": "The maps compare two potential locations, Site A and Site B, for constructing a new regional sports centre in Maplewood. Overall, the east-west railway line divides the town into two contrasting zones: Site A sits in the rural northern half near the highway, whereas Site B lies within the built-up southern district beside housing and rail transport. Under the first option, Site A is positioned in the north-central area, immediately south of the Northern Highway and north of the railway line. It is bordered by open farmland to the west and Oak Woods to the east. Although this rural placement offers ample surrounding space and direct road links for drivers arriving from outside town, it remains separated from residential areas by the tracks. By contrast, Site B is located in the south-central zone directly below the railway line. It sits adjacent to the existing housing estate on its western side and the train station immediately to the east, making this option far more accessible for local residents and rail commuters despite having less room for future expansion.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (so sánh hai phương án vị trí)",
+        "en": "The maps compare two potential locations, Site A and Site B, for constructing a new regional sports centre in Maplewood.",
+        "vi": "Các bản đồ so sánh hai địa điểm tiềm năng, Vị trí A và Vị trí B, để xây dựng một trung tâm thể thao khu vực mới tại Maplewood."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát ranh giới đường sắt và sự khác biệt giữa hai vùng",
+        "en": "Overall, the east-west railway line divides the town into two contrasting zones: Site A sits in the rural northern half near the highway, whereas Site B lies within the built-up southern district beside housing and rail transport.",
+        "vi": "Nhìn chung, tuyến đường sắt chạy hướng đông-tây chia thị trấn thành hai khu vực tương phản: Vị trí A nằm ở nửa phía bắc mang tính nông thôn gần đường cao tốc, trong khi Vị trí B nằm trong khu vực đã đô thị hóa ở phía nam cạnh khu dân cư và đường sắt."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả tọa độ cụ thể của Site A",
+        "en": "Under the first option, Site A is positioned in the north-central area, immediately south of the Northern Highway and north of the railway line.",
+        "vi": "Theo phương án thứ nhất, Vị trí A được đặt tại khu vực trung tâm phía bắc, ngay phía nam Đường cao tốc phía Bắc và phía bắc tuyến đường sắt."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Nêu các khu vực tiếp giáp phía tây và phía đông của Site A",
+        "en": "It is bordered by open farmland to the west and Oak Woods to the east.",
+        "vi": "Khu đất này tiếp giáp với đất nông nghiệp trống ở phía tây và Rừng Sồi ở phía đông."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Nhận xét khả năng kết nối và hạn chế của Site A",
+        "en": "Although this rural placement offers ample surrounding space and direct road links for drivers arriving from outside town, it remains separated from residential areas by the tracks.",
+        "vi": "Mặc dù vị trí ngoại ô này mang lại không gian xung quanh rộng rãi và kết nối đường bộ trực tiếp cho người lái xe từ ngoài thị trấn tới, nó vẫn bị ngăn cách khỏi khu dân cư bởi đường ray."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả tọa độ của Site B ở nửa phía nam",
+        "en": "By contrast, Site B is located in the south-central zone directly below the railway line.",
+        "vi": "Ngược lại, Vị trí B nằm ở khu vực trung tâm phía nam ngay bên dưới tuyến đường sắt."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Nêu các công trình lân cận và lợi thế giao thông của Site B",
+        "en": "It sits adjacent to the existing housing estate on its western side and the train station immediately to the east, making this option far more accessible for local residents and rail commuters despite having less room for future expansion.",
+        "vi": "Địa điểm này nằm kề khu nhà ở hiện hữu ở phía tây và nhà ga xe lửa ngay phía đông, khiến phương án này dễ tiếp cận hơn nhiều đối với cư dân địa phương và hành khách đi tàu dù có ít dư địa mở rộng về sau."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-022",
+    "groupKey": "map_layout",
+    "title": "Bản đồ mặt bằng tầng trệt trung tâm nghệ thuật cộng đồng hiện tại và kế hoạch cải tạo",
+    "topic": "arts-centre-floorplan",
+    "difficulty": "7.0",
+    "isDynamic": false,
+    "promptEn": "The two floor plans below show the current ground floor layout of a community arts centre and proposed renovations for the future. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Hai bản đồ mặt bằng dưới đây cho thấy bố cục tầng trệt hiện tại của một trung tâm nghệ thuật cộng đồng và các phương án cải tạo đề xuất trong tương lai. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Community Arts Centre Ground Floor: Present vs Proposed",
+      "compassDirection": "N",
+      "beforeLabel": "Present",
+      "afterLabel": "Proposed Plan",
+      "beforeNodes": [
+        { "id": "p-theatre", "label": "Small Theatre", "x": 5, "y": 6, "w": 32, "h": 36, "category": "building" },
+        { "id": "p-gallery", "label": "Exhibition Room", "x": 41, "y": 6, "w": 28, "h": 36, "category": "building" },
+        { "id": "p-office", "label": "Admin Office", "x": 73, "y": 6, "w": 22, "h": 36, "category": "facility" },
+        { "id": "p-foyer", "label": "Central Foyer", "x": 5, "y": 46, "w": 90, "h": 14, "category": "road" },
+        { "id": "p-storage", "label": "Storage Room", "x": 5, "y": 64, "w": 28, "h": 30, "category": "facility" },
+        { "id": "p-ticket", "label": "Ticket Desk", "x": 37, "y": 64, "w": 26, "h": 30, "category": "landmark" },
+        { "id": "p-patio", "label": "Open Courtyard", "x": 67, "y": 64, "w": 28, "h": 30, "category": "green" }
+      ],
+      "afterNodes": [
+        { "id": "f-theatre", "label": "Expanded Theatre", "x": 5, "y": 6, "w": 42, "h": 36, "category": "building" },
+        { "id": "f-gallery", "label": "Digital Gallery", "x": 51, "y": 6, "w": 44, "h": 36, "category": "building" },
+        { "id": "f-foyer", "label": "Central Foyer", "x": 5, "y": 46, "w": 90, "h": 14, "category": "road" },
+        { "id": "f-workshop", "label": "Art Workshop", "x": 5, "y": 64, "w": 28, "h": 30, "category": "facility" },
+        { "id": "f-ticket", "label": "Ticket Desk", "x": 37, "y": 64, "w": 26, "h": 30, "category": "landmark" },
+        { "id": "f-cafe", "label": "Garden Cafe", "x": 67, "y": 64, "w": 28, "h": 18, "category": "facility" },
+        { "id": "f-garden", "label": "Sculpture Lawn", "x": 67, "y": 84, "w": 28, "h": 10, "category": "green" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Hành lang trung tâm (Central Foyer) và quầy vé (Ticket Desk) ở chính giữa phía nam được giữ nguyên vị trí sau cải tạo.",
+      "Khu văn phòng và nhà kho cũ được loại bỏ để mở rộng nhà hát, xây phòng trưng bày kỹ thuật số, xưởng nghệ thuật và quán cà phê sân vườn."
+    ],
+    "groupingNoteVi": "Chia mặt bằng theo hành lang trung tâm chạy ngang giữa tầng trệt: Body 1 mô tả dãy phòng phía bắc hành lang (mở rộng nhà hát và ghép phòng trưng bày với văn phòng thành phòng trưng bày kỹ thuật số), Body 2 mô tả dãy phía nam hành lang (giữ nguyên quầy vé, chuyển nhà kho thành xưởng nghệ thuật và chia sân trong thành quán cà phê cùng bãi cỏ điêu khắc).",
+    "essayEn": "The two floor plans compare the present ground-floor arrangement of a community arts centre with its proposed future redesign. Overall, the renovation will enlarge performance and exhibition areas by removing back-office and storage rooms, while adding creative workshop and cafe facilities around an unchanged central foyer and ticket desk. Along the northern side of the central foyer, the existing small theatre in the northwest corner is set to be expanded eastward into part of the current exhibition space. Meanwhile, the administrative office in the northeast corner will be removed so that the remaining gallery space can be extended across the entire northeastern section as a modern digital gallery. Running across the middle of the building, the central foyer will remain intact as the main circulation corridor. South of this foyer, the centrally located ticket desk will keep its original position. However, the storage room in the southwest corner is planned to be converted into an art workshop for visitors. Finally, the open courtyard in the southeast will be subdivided to accommodate a garden cafe alongside a smaller sculpture lawn.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (mặt bằng hiện tại và kế hoạch tương lai)",
+        "en": "The two floor plans compare the present ground-floor arrangement of a community arts centre with its proposed future redesign.",
+        "vi": "Hai bản đồ mặt bằng so sánh cách bố trí tầng trệt hiện tại của một trung tâm nghệ thuật cộng đồng với thiết kế cải tạo dự kiến trong tương lai."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát hướng cải tạo và các hạng mục giữ nguyên",
+        "en": "Overall, the renovation will enlarge performance and exhibition areas by removing back-office and storage rooms, while adding creative workshop and cafe facilities around an unchanged central foyer and ticket desk.",
+        "vi": "Nhìn chung, đợt cải tạo sẽ mở rộng khu biểu diễn và triển lãm bằng cách bỏ các phòng văn phòng hậu cần và nhà kho, đồng thời bổ sung xưởng sáng tạo và quán cà phê xung quanh khu tiền sảnh trung tâm và quầy vé không đổi."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả việc mở rộng nhà hát ở góc tây bắc",
+        "en": "Along the northern side of the central foyer, the existing small theatre in the northwest corner is set to be expanded eastward into part of the current exhibition space.",
+        "vi": "Dọc phía bắc của tiền sảnh trung tâm, nhà hát nhỏ hiện có ở góc tây bắc dự kiến được mở rộng sang phía đông lấn vào một phần không gian triển lãm hiện tại."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả việc xóa bỏ văn phòng để lập phòng trưng bày kỹ thuật số",
+        "en": "Meanwhile, the administrative office in the northeast corner will be removed so that the remaining gallery space can be extended across the entire northeastern section as a modern digital gallery.",
+        "vi": "Trong khi đó, văn phòng hành chính ở góc đông bắc sẽ được dỡ bỏ để phần phòng trưng bày còn lại có thể mở rộng ra toàn bộ khu đông bắc thành một phòng trưng bày kỹ thuật số hiện đại."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Xác nhận trục hành lang trung tâm không thay đổi",
+        "en": "Running across the middle of the building, the central foyer will remain intact as the main circulation corridor.",
+        "vi": "Chạy ngang qua giữa tòa nhà, tiền sảnh trung tâm sẽ giữ nguyên vai trò là hành lang di chuyển chính."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Nêu chi tiết quầy vé ở phía nam được giữ lại",
+        "en": "South of this foyer, the centrally located ticket desk will keep its original position.",
+        "vi": "Ở phía nam tiền sảnh này, quầy vé nằm ở chính giữa sẽ giữ nguyên vị trí ban đầu."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả việc chuyển đổi nhà kho góc tây nam thành xưởng nghệ thuật",
+        "en": "However, the storage room in the southwest corner is planned to be converted into an art workshop for visitors.",
+        "vi": "Tuy nhiên, phòng kho ở góc tây nam được lên kế hoạch cải tạo thành xưởng nghệ thuật dành cho khách tham quan."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả việc chia nhỏ sân trong góc đông nam",
+        "en": "Finally, the open courtyard in the southeast will be subdivided to accommodate a garden cafe alongside a smaller sculpture lawn.",
+        "vi": "Cuối cùng, khoảng sân mở ở góc đông nam sẽ được chia lại để bố trí một quán cà phê sân vườn cùng một bãi cỏ trưng bày điêu khắc nhỏ hơn."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-023",
+    "groupKey": "multiple_maps",
+    "title": "Bản đồ sự phát triển của khu bảo tồn thiên nhiên Lakeside từ năm 1995 đến năm 2024",
+    "topic": "lakeside-nature-reserve",
+    "difficulty": "6.5",
+    "isDynamic": true,
+    "promptEn": "The two maps below show the Lakeside Nature Reserve in 1995 and the changes that had occurred by 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Hai bản đồ dưới đây cho thấy Khu bảo tồn Thiên nhiên Lakeside vào năm 1995 và những thay đổi đã diễn ra tính đến năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Lakeside Nature Reserve (1995 vs 2024)",
+      "compassDirection": "N",
+      "beforeLabel": "1995",
+      "afterLabel": "2024",
+      "beforeNodes": [
+        { "id": "l1-marsh", "label": "North Marshland", "x": 5, "y": 6, "w": 42, "h": 28, "category": "green" },
+        { "id": "l1-farm", "label": "Dairy Farm", "x": 53, "y": 6, "w": 42, "h": 28, "category": "building" },
+        { "id": "l1-lake", "label": "Silver Lake", "x": 18, "y": 38, "w": 64, "h": 26, "category": "water" },
+        { "id": "l1-trail", "label": "Dirt Track", "x": 5, "y": 68, "w": 90, "h": 8, "category": "road" },
+        { "id": "l1-woods", "label": "Pine Forest", "x": 5, "y": 80, "w": 40, "h": 15, "category": "green" },
+        { "id": "l1-shed", "label": "Boat Shed", "x": 49, "y": 80, "w": 22, "h": 15, "category": "facility" },
+        { "id": "l1-gate", "label": "Entry Gate", "x": 75, "y": 80, "w": 20, "h": 15, "category": "landmark" }
+      ],
+      "afterNodes": [
+        { "id": "l2-boardwalk", "label": "Wetland Boardwalk", "x": 5, "y": 6, "w": 42, "h": 28, "category": "green" },
+        { "id": "l2-centre", "label": "Visitor Centre", "x": 53, "y": 6, "w": 24, "h": 28, "category": "building" },
+        { "id": "l2-carpark", "label": "Eco Car Park", "x": 80, "y": 6, "w": 15, "h": 28, "category": "facility" },
+        { "id": "l2-lake", "label": "Silver Lake", "x": 18, "y": 38, "w": 64, "h": 26, "category": "water" },
+        { "id": "l2-cycle", "label": "Cycle Path", "x": 5, "y": 68, "w": 90, "h": 8, "category": "road" },
+        { "id": "l2-woods", "label": "Pine Forest", "x": 5, "y": 80, "w": 40, "h": 15, "category": "green" },
+        { "id": "l2-hide", "label": "Bird Hide", "x": 49, "y": 80, "w": 22, "h": 15, "category": "landmark" },
+        { "id": "l2-gate", "label": "Entry Gate", "x": 75, "y": 80, "w": 20, "h": 15, "category": "landmark" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Khu vực chuyển mình từ vùng đất nông trại và lối mòn thô sơ sang khu du lịch sinh thái có trung tâm đón khách, lối đi ván gỗ và đường đạp xe.",
+      "Các yếu tố tự nhiên cốt lõi gồm hồ Silver Lake ở trung tâm, rừng thông phía tây nam và cổng vào phía đông nam đều được bảo tồn nguyên vẹn."
+    ],
+    "groupingNoteVi": "Chia theo ranh giới hồ Silver Lake ở giữa: Body 1 tập trung vào phần phía bắc của hồ (đầm lầy gắn thêm lối đi gỗ và trang trại bò sữa chuyển thành trung tâm du khách cùng bãi đỗ xe sinh thái), Body 2 mô tả chính lòng hồ và khu vực phía nam (đường mòn nâng cấp thành đường đạp xe, nhà thuyền đổi thành chòi ngắm chim, còn rừng thông và cổng vào giữ nguyên).",
+    "essayEn": "The two maps illustrate the transformation of the Lakeside Nature Reserve between 1995 and 2024. Overall, the reserve was upgraded from a largely agricultural and rustic site into an accessible ecotourism area equipped with visitor facilities, while Silver Lake, the pine forest, and the entry gate remained untouched. In the northern part of the reserve, the original marshland in the northwest corner was preserved and enhanced with a raised wetland boardwalk by 2024. Adjacent to it in the northeast, the former dairy farm was demolished to make way for a new visitor centre alongside a compact eco car park along the eastern boundary. At the centre of the map, Silver Lake retained its exact shape and size over the 29-year period. Immediately south of the water, the unpaved dirt track running east to west was upgraded into a dedicated cycle path. Further south, the pine forest in the southwest and the entry gate in the southeast stayed unchanged, whereas the old boat shed between them was replaced by a bird hide.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (hai bản đồ quá khứ)",
+        "en": "The two maps illustrate the transformation of the Lakeside Nature Reserve between 1995 and 2024.",
+        "vi": "Hai bản đồ minh họa sự biến đổi của Khu bảo tồn Thiên nhiên Lakeside trong giai đoạn từ năm 1995 đến năm 2024."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát xu hướng phát triển du lịch sinh thái và các phần giữ nguyên",
+        "en": "Overall, the reserve was upgraded from a largely agricultural and rustic site into an accessible ecotourism area equipped with visitor facilities, while Silver Lake, the pine forest, and the entry gate remained untouched.",
+        "vi": "Nhìn chung, khu bảo tồn đã được nâng cấp từ một khu vực phần lớn mang tính nông nghiệp và hoang sơ thành một khu du lịch sinh thái dễ tiếp cận có đầy đủ tiện ích đón khách, trong khi hồ Silver Lake, rừng thông và cổng vào vẫn được giữ nguyên."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả thay đổi ở vùng đầm lầy góc tây bắc",
+        "en": "In the northern part of the reserve, the original marshland in the northwest corner was preserved and enhanced with a raised wetland boardwalk by 2024.",
+        "vi": "Ở phần phía bắc của khu bảo tồn, vùng đầm lầy nguyên bản ở góc tây bắc đã được bảo tồn và bổ sung lối đi bộ bằng ván gỗ trên mặt nước vào năm 2024."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả việc phá bỏ trang trại bò sữa ở góc đông bắc",
+        "en": "Adjacent to it in the northeast, the former dairy farm was demolished to make way for a new visitor centre alongside a compact eco car park along the eastern boundary.",
+        "vi": "Nằm kế bên ở phía đông bắc, trang trại bò sữa trước đây đã bị phá bỏ để nhường chỗ cho một trung tâm đón khách mới cùng một bãi đỗ xe sinh thái nhỏ gọn dọc ranh giới phía đông."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Nêu chi tiết hồ trung tâm giữ nguyên kích thước",
+        "en": "At the centre of the map, Silver Lake retained its exact shape and size over the 29-year period.",
+        "vi": "Tại trung tâm bản đồ, hồ Silver Lake giữ nguyên hình dạng và kích thước ban đầu trong suốt giai đoạn 29 năm."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả việc nâng cấp tuyến đường phía nam hồ",
+        "en": "Immediately south of the water, the unpaved dirt track running east to west was upgraded into a dedicated cycle path.",
+        "vi": "Ngay phía nam mặt hồ, lối đường đất chạy theo hướng đông-tây đã được nâng cấp thành tuyến đường dành riêng cho xe đạp."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả các công trình ở rìa nam (giữ nguyên và thay thế)",
+        "en": "Further south, the pine forest in the southwest and the entry gate in the southeast stayed unchanged, whereas the old boat shed between them was replaced by a bird hide.",
+        "vi": "Xa hơn về phía nam, rừng thông ở góc tây nam và cổng vào ở góc đông nam giữ nguyên trạng thái, trong khi nhà thuyền cũ nằm giữa hai khu vực này được thay thế bằng một chòi ngắm chim."
+      }
+    ]
+  },
+  {
+    "id": "pb-wt1-024",
+    "groupKey": "multiple_maps",
+    "title": "Bản đồ chuyển đổi cảng đường sắt cũ Oakridge từ năm 1985 đến hiện tại",
+    "topic": "oakridge-rail-yard",
+    "difficulty": "7.5",
+    "isDynamic": true,
+    "promptEn": "The maps below show the redevelopment of Oakridge Rail Yard between 1985 and the present day. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptVi": "Các bản đồ dưới đây cho thấy quá trình tái quy hoạch khu ga hàng hóa Oakridge từ năm 1985 đến ngày nay. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời đưa ra so sánh khi phù hợp.",
+    "visualSpec": {
+      "kind": "map",
+      "title": "Oakridge Rail Yard Redevelopment (1985 vs Present)",
+      "compassDirection": "N",
+      "beforeLabel": "1985",
+      "afterLabel": "Present",
+      "beforeNodes": [
+        { "id": "r1-depot", "label": "Freight Depot", "x": 5, "y": 6, "w": 36, "h": 30, "category": "building" },
+        { "id": "r1-coal", "label": "Coal Yard", "x": 45, "y": 6, "w": 26, "h": 30, "category": "facility" },
+        { "id": "r1-shed", "label": "Engine Shed", "x": 75, "y": 6, "w": 20, "h": 30, "category": "building" },
+        { "id": "r1-tracks", "label": "Freight Tracks", "x": 5, "y": 42, "w": 90, "h": 12, "category": "road" },
+        { "id": "r1-wasteland", "label": "Wasteland", "x": 5, "y": 60, "w": 42, "h": 34, "category": "green" },
+        { "id": "r1-repair", "label": "Repair Workshop", "x": 51, "y": 60, "w": 24, "h": 34, "category": "building" },
+        { "id": "r1-bridge", "label": "Iron Bridge", "x": 79, "y": 60, "w": 16, "h": 34, "category": "landmark" }
+      ],
+      "afterNodes": [
+        { "id": "r2-market", "label": "Food Hall", "x": 5, "y": 6, "w": 36, "h": 30, "category": "building" },
+        { "id": "r2-apartments", "label": "Apartments", "x": 45, "y": 6, "w": 26, "h": 30, "category": "building" },
+        { "id": "r2-museum", "label": "Rail Museum", "x": 75, "y": 6, "w": 20, "h": 30, "category": "landmark" },
+        { "id": "r2-tram", "label": "Light Rail Line", "x": 5, "y": 42, "w": 90, "h": 12, "category": "road" },
+        { "id": "r2-park", "label": "Linear Park", "x": 5, "y": 60, "w": 42, "h": 34, "category": "green" },
+        { "id": "r2-library", "label": "Public Library", "x": 51, "y": 60, "w": 24, "h": 34, "category": "facility" },
+        { "id": "r2-bridge", "label": "Pedestrian Bridge", "x": 79, "y": 60, "w": 16, "h": 34, "category": "landmark" }
+      ]
+    },
+    "keyFeaturesVi": [
+      "Toàn bộ khu vực ga hàng hóa công nghiệp nặng năm 1985 đã được chuyển hóa thành khu dân cư, thương mại, văn hóa và công viên xanh ngày nay.",
+      "Hai tòa nhà và cây cầu cũ được tái sử dụng công năng (kho hàng thành khu ẩm thực, nhà đầu máy thành bảo tàng, cầu sắt thành cầu đi bộ), còn bãi than và xưởng sửa chữa bị thay thế hoàn toàn."
+    ],
+    "groupingNoteVi": "Chia theo tuyến đường ray chạy ngang ở giữa: Body 1 phân tích dãy phía bắc tuyến ray (kho hàng thành khu ẩm thực, bãi than thành chung cư, nhà đầu máy thành bảo tàng đường sắt), Body 2 mô tả chính tuyến ray chuyển thành đường sắt nhẹ cùng dãy phía nam (đất hoang thành công viên dài, xưởng sửa chữa thành thư viện công cộng và cầu sắt thành cầu đi bộ). Chú ý dùng thì quá khứ đơn bị động hoặc hiện tại hoàn thành bị động chuẩn xác.",
+    "essayEn": "The two maps depict how Oakridge Rail Yard has been redeveloped from 1985 to the present day. Overall, the former heavy-freight complex has been completely transformed into a mixed-use residential, cultural, and green neighbourhood, with several historic structures repurposed rather than demolished. North of the central railway corridor, the large freight depot in the northwest corner was retained and converted into an indoor food hall. Immediately to its east, the open coal yard was cleared to make room for modern apartment blocks, while the neighbouring engine shed in the northeast corner became a rail museum celebrating the area's heritage. Cutting horizontally across the middle of the site, the old freight tracks have been modernised into a passenger light rail line. In the southern half, the vacant wasteland occupying the southwest section was landscaped into a linear park. Next to this green space, the former repair workshop was replaced by a public library, and the iron bridge on the southeastern edge was adapted into a pedestrian bridge.",
+    "annotatedSentences": [
+      {
+        "section": "intro",
+        "roleVi": "Paraphrase đề bài (tái quy hoạch từ quá khứ đến hiện tại)",
+        "en": "The two maps depict how Oakridge Rail Yard has been redeveloped from 1985 to the present day.",
+        "vi": "Hai bản đồ mô tả cách khu ga hàng hóa Oakridge đã được tái quy hoạch từ năm 1985 cho đến ngày nay."
+      },
+      {
+        "section": "overview",
+        "roleVi": "Khái quát sự chuyển đổi công năng tổng thể và bảo tồn di sản",
+        "en": "Overall, the former heavy-freight complex has been completely transformed into a mixed-use residential, cultural, and green neighbourhood, with several historic structures repurposed rather than demolished.",
+        "vi": "Nhìn chung, tổ hợp vận tải hàng hóa nặng trước đây đã được chuyển đổi hoàn toàn thành một khu dân cư, văn hóa và không gian xanh đa chức năng, trong đó nhiều công trình lịch sử được tái sử dụng thay vì phá bỏ."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả chuyển đổi kho hàng phía tây bắc thành khu ẩm thực",
+        "en": "North of the central railway corridor, the large freight depot in the northwest corner was retained and converted into an indoor food hall.",
+        "vi": "Ở phía bắc hành lang đường sắt trung tâm, kho hàng lớn tại góc tây bắc được giữ lại và cải tạo thành một khu ẩm thực trong nhà."
+      },
+      {
+        "section": "body1",
+        "roleVi": "Mô tả bãi than thành chung cư và nhà đầu máy thành bảo tàng",
+        "en": "Immediately to its east, the open coal yard was cleared to make room for modern apartment blocks, while the neighbouring engine shed in the northeast corner became a rail museum celebrating the area's heritage.",
+        "vi": "Ngay phía đông khu này, bãi than ngoài trời đã được dọn sạch để nhường chỗ cho các khối căn hộ hiện đại, trong khi nhà chứa đầu máy kế cận ở góc đông bắc trở thành bảo tàng đường sắt tôn vinh di sản của khu vực."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả nâng cấp tuyến đường ray trung tâm thành đường sắt nhẹ",
+        "en": "Cutting horizontally across the middle of the site, the old freight tracks have been modernised into a passenger light rail line.",
+        "vi": "Chạy ngang qua chính giữa khu đất, tuyến đường ray chở hàng cũ đã được hiện đại hóa thành tuyến đường sắt nhẹ chở khách."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả cải tạo bãi đất hoang góc tây nam thành công viên",
+        "en": "In the southern half, the vacant wasteland occupying the southwest section was landscaped into a linear park.",
+        "vi": "Ở nửa phía nam, bãi đất hoang chiếm phần tây nam đã được cải tạo cảnh quan thành một công viên dải."
+      },
+      {
+        "section": "body2",
+        "roleVi": "Mô tả thay thế xưởng sửa chữa và chuyển đổi cầu sắt góc đông nam",
+        "en": "Next to this green space, the former repair workshop was replaced by a public library, and the iron bridge on the southeastern edge was adapted into a pedestrian bridge.",
+        "vi": "Bên cạnh không gian xanh này, xưởng sửa chữa cũ được thay thế bằng một thư viện công cộng, còn cây cầu sắt ở rìa đông nam được chuyển đổi thành cầu đi bộ."
+      }
+    ]
+  }
+]

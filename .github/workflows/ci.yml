@@ -34,6 +34,12 @@ jobs:
       - name: Validate bilingual translations coverage and anti-slop rules
         run: npm run validate:translations
 
+      - name: Validate My IELTS Playbook schema, visuals and anti-slop rules
+        run: npm run validate:playbook
+
+      - name: Validate English Discovery schemas, visuals and anti-slop rules
+        run: npm run validate:discovery
+
       - name: Typecheck TypeScript
         run: npm run typecheck
 

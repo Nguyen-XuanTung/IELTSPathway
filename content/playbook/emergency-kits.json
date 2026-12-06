@@ -1,0 +1,519 @@
+{
+  "speakingKit": [
+    {
+      "id": "ek-sp-01",
+      "situationKey": "thinking_time",
+      "titleVi": "Khi cần thêm thời gian suy nghĩ ý",
+      "examinerRuleVi": "Bạn có thể dừng khoảng 1 đến 2 giây với một câu chuyển tự nhiên để sắp xếp ý, nhưng không nên lặp lại một câu đệm ở mọi câu hỏi.",
+      "whenNotToOveruseVi": "Chỉ dùng ở câu hỏi khó hoặc trừu tượng ở Part 3, không dùng trước các câu hỏi đơn giản về quê quán hay sở thích ở Part 1.",
+      "phrases": [
+        {
+          "en": "Let me think for a moment about how to put this clearly.",
+          "vi": "Để tôi nghĩ một lát xem diễn đạt ý này thế nào cho rõ.",
+          "contextVi": "Phù hợp khi gặp câu hỏi Part 3 cần cân nhắc hai chiều.",
+          "exampleEn": "Let me think for a moment about how to put this clearly. I guess online courses help adults save commuting time.",
+          "exampleVi": "Để tôi nghĩ một lát xem diễn đạt ý này thế nào cho rõ. Tôi đoán các khóa học trực tuyến giúp người lớn tiết kiệm thời gian đi lại."
+        },
+        {
+          "en": "That is a good question. Looking at it from a practical angle...",
+          "vi": "Đó là một câu hỏi hay. Nhìn từ góc độ thực tế thì...",
+          "contextVi": "Dùng một lần trong phần thi khi cần 2 giây định hình góc nhìn.",
+          "exampleEn": "That is a good question. Looking at it from a practical angle, smaller cities often have lower living costs.",
+          "exampleVi": "Đó là một câu hỏi hay. Nhìn từ góc độ thực tế thì các thành phố nhỏ thường có chi phí sinh hoạt thấp hơn."
+        },
+        {
+          "en": "I have never really compared those two before, so let me see...",
+          "vi": "Trước đây tôi chưa thực sự so sánh hai điều đó, để tôi xem...",
+          "contextVi": "Tự nhiên khi gặp câu hỏi so sánh bất ngờ ở Part 3.",
+          "exampleEn": "I have never really compared those two before, so let me see. Probably public libraries feel quieter than cafes.",
+          "exampleVi": "Trước đây tôi chưa thực sự so sánh hai điều đó, để tôi xem. Có lẽ thư viện công cộng yên tĩnh hơn quán cà phê."
+        },
+        {
+          "en": "Off the top of my head, the main reason would be...",
+          "vi": "Nghĩ nhanh ngay lúc này thì lý do chính có lẽ là...",
+          "contextVi": "Mở đầu nhanh khi cần nêu ngay một nguyên nhân đầu tiên nảy ra.",
+          "exampleEn": "Off the top of my head, the main reason would be convenience during busy weekdays.",
+          "exampleVi": "Nghĩ nhanh ngay lúc này thì lý do chính có lẽ là sự tiện lợi vào những ngày trong tuần bận rộn."
+        },
+        {
+          "en": "How should I explain this... basically...",
+          "vi": "Tôi nên giải thích thế nào nhỉ... về cơ bản là...",
+          "contextVi": "Khẩu ngữ tự nhiên khi đang sắp xếp lại ý bằng từ dễ hơn.",
+          "exampleEn": "How should I explain this, basically people want clear prices before buying anything.",
+          "exampleVi": "Tôi nên giải thích thế nào nhỉ, về cơ bản mọi người muốn biết giá rõ ràng trước khi mua gì đó."
+        }
+      ]
+    },
+    {
+      "id": "ek-sp-02",
+      "situationKey": "clarification",
+      "titleVi": "Khi không nghe rõ hoặc chưa hiểu câu hỏi",
+      "examinerRuleVi": "Ở Part 1 và Part 3, bạn có thể xin giám khảo nhắc lại hoặc hỏi nghĩa một từ khóa ngắn. Ở Part 2, giám khảo phát cue card bằng văn bản và không giải thích lại toàn bộ đề bài.",
+      "whenNotToOveruseVi": "Không hỏi lại quá 1 hoặc 2 lần trong cả buổi thi, và không nhờ giám khảo diễn giải toàn bộ đề bài dài.",
+      "phrases": [
+        {
+          "en": "Could you repeat the question, please?",
+          "vi": "Thầy/cô có thể nhắc lại câu hỏi giúp tôi được không ạ?",
+          "contextVi": "Dùng khi nghe chưa rõ hoặc âm thanh bị lướt ở Part 1 và Part 3.",
+          "exampleEn": "Sorry, could you repeat the question, please? I missed the last few words.",
+          "exampleVi": "Xin lỗi, thầy/cô có thể nhắc lại câu hỏi giúp tôi được không ạ? Tôi bị lỡ mấy từ cuối."
+        },
+        {
+          "en": "Could you clarify what you mean by [word]?",
+          "vi": "Thầy/cô có thể nói rõ hơn ý của từ [word] được không ạ?",
+          "contextVi": "Chỉ dùng ở Part 3 khi một khái niệm trừu tượng khiến bạn không chắc hướng hỏi.",
+          "exampleEn": "Could you clarify what you mean by traditional values in this question?",
+          "exampleVi": "Thầy/cô có thể nói rõ hơn ý của cụm giá trị truyền thống trong câu hỏi này được không ạ?"
+        },
+        {
+          "en": "Just to make sure I understood correctly, are you asking about [topic]?",
+          "vi": "Để chắc chắn tôi hiểu đúng, có phải thầy/cô đang hỏi về [chủ đề] không ạ?",
+          "contextVi": "Xác nhận ngắn trước khi trả lời câu hỏi Part 3 dài.",
+          "exampleEn": "Just to make sure I understood correctly, are you asking about government funding for museums?",
+          "exampleVi": "Để chắc chắn tôi hiểu đúng, có phải thầy/cô đang hỏi về ngân sách nhà nước cho bảo tàng không ạ?"
+        },
+        {
+          "en": "Sorry, I did not catch the first part of the question.",
+          "vi": "Xin lỗi, tôi chưa nghe rõ phần đầu của câu hỏi.",
+          "contextVi": "Lịch sự và ngắn gọn ở Part 1 hoặc Part 3.",
+          "exampleEn": "Sorry, I did not catch the first part of the question. Did you ask about weekends or weekdays?",
+          "exampleVi": "Xin lỗi, tôi chưa nghe rõ phần đầu của câu hỏi. Thầy/cô hỏi về cuối tuần hay ngày thường ạ?"
+        },
+        {
+          "en": "By [term], do you mean [simpler idea]?",
+          "vi": "Với từ [term], ý của thầy/cô có phải là [ý đơn giản hơn] không?",
+          "contextVi": "Kiểm tra nhanh nghĩa một thuật ngữ trong Part 3.",
+          "exampleEn": "By urban sprawl, do you mean cities expanding outward into nearby countryside?",
+          "exampleVi": "Với cụm đô thị mở rộng tự phát, ý của thầy/cô có phải là thành phố lan ra vùng nông thôn lân cận không?"
+        }
+      ]
+    },
+    {
+      "id": "ek-sp-03",
+      "situationKey": "missing_word",
+      "titleVi": "Khi quên một từ vựng cụ thể (nói vòng tự nhiên)",
+      "examinerRuleVi": "Giám khảo đánh giá cao khả năng diễn đạt vòng (paraphrasing) thay vì im lặng quá lâu để tìm một từ đơn lẻ.",
+      "whenNotToOveruseVi": "Mô tả chức năng hoặc loại đồ vật trong tối đa một mệnh đề ngắn rồi đi tiếp câu chuyện.",
+      "phrases": [
+        {
+          "en": "It is a kind of [category] that [function].",
+          "vi": "Nó là một loại [nhóm] dùng để [chức năng].",
+          "contextVi": "Cứu nguy ngay khi quên danh từ đồ vật hoặc công cụ.",
+          "exampleEn": "It is a kind of small kitchen tool that heats water in two minutes.",
+          "exampleVi": "Nó là một loại dụng cụ bếp nhỏ đun nóng nước trong hai phút."
+        },
+        {
+          "en": "It is something people use to [action].",
+          "vi": "Đó là thứ mọi người dùng để [hành động].",
+          "contextVi": "Dùng cho đồ dùng hằng ngày hoặc phần mềm.",
+          "exampleEn": "It is something students use to track daily tasks and deadlines.",
+          "exampleVi": "Đó là thứ sinh viên dùng để theo dõi công việc hằng ngày và hạn nộp."
+        },
+        {
+          "en": "I cannot remember the exact word, but it means [explanation].",
+          "vi": "Tôi không nhớ chính xác từ đó, nhưng nó có nghĩa là [giải thích].",
+          "contextVi": "Xử lý bình tĩnh khi quên tính từ hoặc danh từ chuyên môn.",
+          "exampleEn": "I cannot remember the exact word, but it is the person who fixes water pipes at home.",
+          "exampleVi": "Tôi không nhớ chính xác từ đó, nhưng đó là người sửa ống nước ở nhà."
+        },
+        {
+          "en": "In other words, it helps you [simple outcome].",
+          "vi": "Nói cách khác, nó giúp bạn [kết quả đơn giản].",
+          "contextVi": "Chốt lại nghĩa sau khi mô tả vòng để câu nói trôi chảy.",
+          "exampleEn": "In other words, it helps you save space in a small apartment.",
+          "exampleVi": "Nói cách khác, nó giúp bạn tiết kiệm diện tích trong một căn hộ nhỏ."
+        },
+        {
+          "en": "It looks a bit like [familiar object], except it is used for [purpose].",
+          "vi": "Nó trông hơi giống [vật quen thuộc], chỉ khác là dùng cho [mục đích].",
+          "contextVi": "So sánh với vật quen khi miêu tả đồ vật ở Part 2.",
+          "exampleEn": "It looks a bit like a thick notebook, except it has digital ink on the screen.",
+          "exampleVi": "Nó trông hơi giống một cuốn sổ dày, chỉ khác là có mực điện tử trên màn hình."
+        }
+      ]
+    },
+    {
+      "id": "ek-sp-04",
+      "situationKey": "no_experience",
+      "titleVi": "Khi chưa từng có trải nghiệm trực tiếp",
+      "examinerRuleVi": "Bạn không bắt buộc phải có trải nghiệm thật với mọi chủ đề Part 1 hoặc Part 3; nói thật là chưa trải qua rồi suy luận hợp lý sẽ tự nhiên hơn bịa chuyện gượng gạo.",
+      "whenNotToOveruseVi": "Ở Part 2, hãy xoay đề về một câu chuyện cá nhân quen thuộc thay vì nói mình hoàn toàn không biết gì.",
+      "phrases": [
+        {
+          "en": "I have not experienced this myself, but I think...",
+          "vi": "Tôi chưa tự mình trải qua chuyện này, nhưng tôi nghĩ...",
+          "contextVi": "Mở hướng suy luận tự nhiên khi gặp câu hỏi xa trải nghiệm cá nhân.",
+          "exampleEn": "I have not worked remotely in a full-time job myself, but I think it saves travel time.",
+          "exampleVi": "Tôi chưa tự mình làm việc từ xa toàn thời gian, nhưng tôi nghĩ cách đó tiết kiệm thời gian đi lại."
+        },
+        {
+          "en": "I do not know much about it, although from what I have seen...",
+          "vi": "Tôi không biết nhiều về việc này, dù qua những gì tôi từng thấy...",
+          "contextVi": "Giữ độ trung thực và vẫn trả lời được 2 đến 3 câu có ý.",
+          "exampleEn": "I do not know much about luxury fashion, although from what I have seen, young people care more about comfort.",
+          "exampleVi": "Tôi không biết nhiều về thời trang cao cấp, dù qua những gì tôi thấy thì người trẻ quan tâm tới sự thoải mái hơn."
+        },
+        {
+          "en": "I have never actually tried it, mainly because...",
+          "vi": "Thực ra tôi chưa bao giờ thử việc đó, chủ yếu vì...",
+          "contextVi": "Rất hợp cho câu hỏi Part 1 về sở thích hoặc hoạt động lạ.",
+          "exampleEn": "I have never actually tried camping, mainly because heavy rain is quite common where I live.",
+          "exampleVi": "Thực ra tôi chưa bao giờ thử cắm trại, chủ yếu vì chỗ tôi sống hay có mưa lớn."
+        },
+        {
+          "en": "While I have not been in that situation, I can imagine that...",
+          "vi": "Dù chưa ở trong tình huống đó, tôi có thể hình dung rằng...",
+          "contextVi": "Chuyển sang góc nhìn đồng cảm hoặc giả định rõ ràng.",
+          "exampleEn": "While I have not managed a team yet, I can imagine that clear communication prevents confusion.",
+          "exampleVi": "Dù chưa từng quản lý nhóm, tôi có thể hình dung rằng giao tiếp rõ ràng giúp tránh nhầm lẫn."
+        },
+        {
+          "en": "I am not really into [topic], so I usually...",
+          "vi": "Tôi không quá hứng thú với [chủ đề], nên tôi thường...",
+          "contextVi": "Trả lời thẳng và chuyển về thói quen thật của bản thân.",
+          "exampleEn": "I am not really into competitive sports, so I usually just go for a quiet walk after class.",
+          "exampleVi": "Tôi không quá mê thể thao thi đấu, nên tôi thường chỉ đi bộ nhẹ sau giờ học."
+        }
+      ]
+    },
+    {
+      "id": "ek-sp-05",
+      "situationKey": "no_strong_opinion",
+      "titleVi": "Khi chưa có quan điểm mạnh hoặc thấy cả hai mặt",
+      "examinerRuleVi": "Việc giữ quan điểm cân bằng (depends on the context) hoàn toàn hợp lệ trong IELTS Speaking miễn là bạn giải thích được điều kiện cụ thể.",
+      "whenNotToOveruseVi": "Không chỉ nói 'It depends' rồi dừng lại; phải nói rõ phụ thuộc vào yếu tố nào.",
+      "phrases": [
+        {
+          "en": "I have not really thought about it before, but I would probably say that...",
+          "vi": "Trước đây tôi chưa nghĩ kỹ về điều này, nhưng có lẽ tôi sẽ nói rằng...",
+          "contextVi": "Mở lời chân thật trước câu hỏi xã hội mới lạ ở Part 3.",
+          "exampleEn": "I have not really thought about it before, but I would probably say that public parks matter more than shopping malls.",
+          "exampleVi": "Trước đây tôi chưa nghĩ kỹ về điều này, nhưng có lẽ tôi sẽ nói rằng công viên công cộng quan trọng hơn trung tâm thương mại."
+        },
+        {
+          "en": "I would probably say that it depends largely on [factor].",
+          "vi": "Có lẽ tôi cho rằng điều đó phụ thuộc phần lớn vào [yếu tố].",
+          "contextVi": "Khung trả lời cân bằng có điều kiện rõ ràng.",
+          "exampleEn": "I would probably say that it depends largely on a student's self-discipline.",
+          "exampleVi": "Có lẽ tôi cho rằng điều đó phụ thuộc phần lớn vào tính tự giác của sinh viên."
+        },
+        {
+          "en": "I can see valid points on both sides, though on balance...",
+          "vi": "Tôi thấy cả hai phía đều có lý, dù cân nhắc chung thì...",
+          "contextVi": "Dùng khi câu hỏi hỏi trực diện xem điều gì tốt hơn.",
+          "exampleEn": "I can see valid points on both sides, though on balance, face-to-face lessons keep students more focused.",
+          "exampleVi": "Tôi thấy cả hai phía đều có lý, dù cân nhắc chung thì học trực tiếp giúp học sinh tập trung hơn."
+        },
+        {
+          "en": "I do not have a strong preference, as both options work well when...",
+          "vi": "Tôi không thiên hẳn về bên nào, vì cả hai lựa chọn đều ổn khi...",
+          "contextVi": "Hữu ích khi gặp câu hỏi lựa chọn ở Part 1 hoặc Part 3.",
+          "exampleEn": "I do not have a strong preference, as both reading on paper and on a tablet work well when the text is clear.",
+          "exampleVi": "Tôi không thiên hẳn về bên nào, vì đọc trên giấy hay máy tính bảng đều ổn khi chữ rõ ràng."
+        },
+        {
+          "en": "From what I observe, there is no single answer because...",
+          "vi": "Theo quan sát của tôi, không có một đáp án chung duy nhất vì...",
+          "contextVi": "Giải thích lý do bối cảnh khác nhau dẫn tới lựa chọn khác nhau.",
+          "exampleEn": "From what I observe, there is no single answer because rural towns and large cities face different transport issues.",
+          "exampleVi": "Theo quan sát của tôi, không có đáp án chung duy nhất vì thị trấn nhỏ và thành phố lớn gặp vấn đề giao thông khác nhau."
+        }
+      ]
+    },
+    {
+      "id": "ek-sp-06",
+      "situationKey": "self_correction",
+      "titleVi": "Khi phát hiện mình vừa nói sai và muốn tự sửa mượt",
+      "examinerRuleVi": "Tự sửa lỗi ngắn gọn cho thấy bạn nhận thức được ngữ pháp và từ vựng của mình, nhưng đừng quay lại sửa từng từ nhỏ liên tục làm gãy mạch nói.",
+      "whenNotToOveruseVi": "Chỉ tự sửa khi lỗi làm sai nghĩa hoặc sai thì rõ rệt; lỗi nhỏ không gây hiểu nhầm thì tiếp tục nói trôi chảy.",
+      "phrases": [
+        {
+          "en": "What I mean is...",
+          "vi": "Ý tôi muốn nói là...",
+          "contextVi": "Làm rõ lại ý ngay khi cảm thấy câu vừa nói hơi lủng củng.",
+          "exampleEn": "Online tools help students study faster. What I mean is, they help you look up examples quickly.",
+          "exampleVi": "Công cụ trực tuyến giúp sinh viên học nhanh hơn. Ý tôi là chúng giúp tra ví dụ rất nhanh."
+        },
+        {
+          "en": "Sorry, I meant [corrected word or tense].",
+          "vi": "Xin lỗi, ý tôi là [từ hoặc thì đúng].",
+          "contextVi": "Sửa nhanh một từ sai thì hoặc sai ngôi.",
+          "exampleEn": "Last year I go... sorry, I meant I went to a quiet library near my campus.",
+          "exampleVi": "Năm ngoái tôi đi... xin lỗi, ý tôi là tôi đã đến một thư viện yên tĩnh gần trường."
+        },
+        {
+          "en": "Or rather, [more accurate phrase].",
+          "vi": "Hay đúng hơn là [cụm chính xác hơn].",
+          "contextVi": "Tinh chỉnh từ vựng nhẹ nhàng mà không tạo cảm giác ngập ngừng nặng nề.",
+          "exampleEn": "The project was very hard, or rather, it took longer to debug than I expected.",
+          "exampleVi": "Dự án đó rất khó, hay đúng hơn là mất nhiều thời gian sửa lỗi hơn tôi dự tính."
+        },
+        {
+          "en": "Let me phrase that more simply: [clear sentence].",
+          "vi": "Để tôi nói lại câu đó đơn giản hơn: [câu rõ ràng].",
+          "contextVi": "Cắt bỏ câu dài bị rối để quay lại một câu đơn chính xác.",
+          "exampleEn": "Let me phrase that more simply: good sleep helps me focus better in morning classes.",
+          "exampleVi": "Để tôi nói lại câu đó đơn giản hơn: ngủ đủ giấc giúp tôi tập trung tốt hơn vào buổi sáng."
+        },
+        {
+          "en": "Actually, to be more accurate, [detail].",
+          "vi": "Thực ra, để chính xác hơn thì [chi tiết].",
+          "contextVi": "Điều chỉnh nhẹ số lượng hoặc thời điểm khi kể chuyện Part 2.",
+          "exampleEn": "We practiced for two months, actually, to be more accurate, about six weeks before the deadline.",
+          "exampleVi": "Chúng tôi luyện trong hai tháng, thực ra để chính xác hơn là khoảng sáu tuần trước hạn nộp."
+        }
+      ]
+    }
+  ],
+  "writingKit": {
+    "tacticalGuides": [
+      {
+        "id": "ek-wr-01",
+        "titleVi": "1. Cách nhận diện đúng dạng đề trong 30 giây",
+        "summaryVi": "Đọc kỹ câu hỏi cuối cùng của đề Task 2 hoặc loại biểu đồ và mốc thời gian ở Task 1 trước khi chọn khung.",
+        "stepsVi": [
+          "Gạch chân cụm từ hỏi chính (To what extent, Discuss both views, Do advantages outweigh disadvantages, Why + Solutions).",
+          "Đếm số yêu cầu bắt buộc: nếu có 2 câu hỏi riêng hoặc vừa hỏi nguyên nhân vừa hỏi ý kiến thì không dùng khung 1 câu hỏi.",
+          "Ở Task 1, kiểm tra ngay có nhiều mốc thời gian (động) hay chỉ một năm hoặc không có năm (tĩnh)."
+        ],
+        "quickExampleEn": "Prompt: 'Why is this happening, and is it positive or negative?' -> Two distinct parts: causes (Body 1) + evaluation (Body 2).",
+        "quickExampleVi": "Đề: 'Vì sao điều này xảy ra, và nó tích cực hay tiêu cực?' -> Gồm 2 yêu cầu riêng: nguyên nhân (Body 1) và đánh giá (Body 2)."
+      },
+      {
+        "id": "ek-wr-02",
+        "titleVi": "2. Cách chọn lập trường an toàn và nhất quán",
+        "summaryVi": "Chọn lập trường mà bạn dễ tìm ví dụ thực tế nhất, không cần chọn phía nghe có vẻ thông minh hơn nếu khó chứng minh.",
+        "stepsVi": [
+          "Với Agree/Disagree: nếu bạn có 2 lý do mạnh cho 1 phía, chọn đồng ý hoặc không đồng ý hoàn toàn để tránh mâu thuẫn.",
+          "Nếu chọn đồng ý một phần, ghi rõ điều kiện hoặc phạm vi ngay trong Thesis Statement.",
+          "Kiểm tra lại mở bài và kết bài: hai đoạn này phải khẳng định cùng một lập trường."
+        ],
+        "quickExampleEn": "Scoped partial agreement: 'While remote work reduces commuting stress, I believe full-time office attendance remains necessary for junior training.'",
+        "quickExampleVi": "Đồng ý một phần có phạm vi: 'Dù làm việc từ xa giảm áp lực đi lại, tôi cho rằng đi làm tại văn phòng toàn thời gian vẫn cần thiết cho việc đào tạo nhân viên mới.'"
+      },
+      {
+        "id": "ek-wr-03",
+        "titleVi": "3. Cách tìm hai luận điểm nhanh khi đầu óc trống rỗng",
+        "summaryVi": "Áp dụng bộ lọc 5 góc nhìn quen thuộc: Thời gian, Chi phí, Sức khỏe, Hiệu quả công việc và Quan hệ xã hội.",
+        "stepsVi": [
+          "Thử đặt câu hỏi: chính sách này ảnh hưởng thế nào đến túi tiền hoặc thời gian của một người bình thường?",
+          "Thử chuyển sang góc nhìn dài hạn: 5 năm nữa hậu quả hoặc lợi ích sẽ ra sao cho cá nhân và xã hội?",
+          "Chọn 2 ý khác góc nhìn (ví dụ: 1 ý về chi phí cá nhân, 1 ý về chất lượng cộng đồng) để không bị trùng ý."
+        ],
+        "quickExampleEn": "Topic: Public transport -> Angle 1 (Cost/Time): saves fuel and commute hours; Angle 2 (Environment): cuts urban exhaust.",
+        "quickExampleVi": "Chủ đề giao thông công cộng -> Góc 1 (Chi phí/Thời gian): tiết kiệm xăng và giờ đi lại; Góc 2 (Môi trường): giảm khí thải đô thị."
+      },
+      {
+        "id": "ek-wr-04",
+        "titleVi": "4. Cách phát triển một luận điểm không bị cụt ý",
+        "summaryVi": "Không dừng ở việc nhắc lại câu chủ đề bằng từ khác; hãy trả lời tiếp câu hỏi 'Cơ chế nào dẫn tới kết quả đó?'",
+        "stepsVi": [
+          "Câu 1: Nêu rõ luận điểm của đoạn (ai làm gì, tạo tác động gì).",
+          "Câu 2: Giải thích bước trung gian (vì sao A lại dẫn tới B).",
+          "Câu 3: Nêu hệ quả cụ thể hoặc ví dụ giả định hợp lý cho thấy cơ chế đó hoạt động."
+        ],
+        "quickExampleEn": "Working from home saves commuting time (Point). Workers can use that extra hour for sleep or focused tasks (Mechanism), which reduces daily burnout (Result).",
+        "quickExampleVi": "Làm việc tại nhà tiết kiệm thời gian đi lại (Luận điểm). Nhân viên có thể dùng thêm giờ đó để ngủ hoặc làm việc tập trung (Cơ chế), giúp giảm kiệt sức hằng ngày (Kết quả)."
+      },
+      {
+        "id": "ek-wr-05",
+        "titleVi": "5. Cách đưa ví dụ hợp lý mà không bịa số liệu giả",
+        "summaryVi": "IELTS không chấm kiến thức thống kê; một ví dụ giả định rõ ràng hoặc quan sát đời thường hợp lý giá trị hơn hẳn con số bịa.",
+        "stepsVi": [
+          "Không bao giờ viết tên trường đại học hay tỷ lệ phần trăm tự nghĩ ra kiểu 'According to a 2024 survey, 80%...'.",
+          "Dùng dấu hiệu giả định rõ như 'For instance, an employee who commutes an hour each way can...'.",
+          "Nếu dùng ví dụ thực tế phổ biến (xe buýt điện, thư viện công cộng), giữ mô tả ở mức chung xác thực."
+        ],
+        "quickExampleEn": "For example, if a city adds dedicated bus lanes, office workers may switch from motorbikes to buses to arrive on time.",
+        "quickExampleVi": "Ví dụ, nếu thành phố bổ sung làn riêng cho xe buýt, nhân viên văn phòng có thể chuyển từ xe máy sang xe buýt để đến đúng giờ."
+      },
+      {
+        "id": "ek-wr-06",
+        "titleVi": "6. Cách viết Overview Task 1 nhanh và trúng trọng tâm",
+        "summaryVi": "Overview không chứa số liệu chi tiết; chỉ tóm tắt 2 đặc điểm lớn nhất theo đúng tính chất động, tĩnh, quy trình hoặc bản đồ.",
+        "stepsVi": [
+          "Biểu đồ động: tìm nhóm tăng, nhóm giảm và đối tượng dẫn đầu.",
+          "Biểu đồ tĩnh: tìm hạng mục chiếm tỷ lệ cao nhất, thấp nhất và khoảng cách nổi bật.",
+          "Quy trình / Bản đồ: nêu tổng số bước, điểm đầu và điểm cuối; hoặc sự chuyển đổi chức năng lớn nhất của khu vực."
+        ],
+        "quickExampleEn": "Overall, renewable energy rose sharply over the period, whereas coal usage declined and became the smallest share by 2020.",
+        "quickExampleVi": "Nhìn chung, năng lượng tái tạo tăng mạnh trong giai đoạn này, trong khi sử dụng than giảm và trở thành tỷ trọng nhỏ nhất vào năm 2020."
+      },
+      {
+        "id": "ek-wr-07",
+        "titleVi": "7. Cách so sánh số liệu Task 1 gọn và chính xác",
+        "summaryVi": "Thay vì liệt kê từng năm như bảng tính, hãy ghép các đối tượng vào câu so sánh bằng while, whereas, compared with hoặc gấp đôi.",
+        "stepsVi": [
+          "Luôn giữ đúng đơn vị đo của trục tung hoặc tiêu đề bảng (triệu người, %, giờ mỗi tuần).",
+          "Phân biệt rõ 'increased by 10%' (tăng thêm) và 'increased to 50%' (tăng lên mức).",
+          "Dùng số làm tròn tự nhiên với 'roughly / around' khi đọc điểm trên biểu đồ đường."
+        ],
+        "quickExampleEn": "City A spent 42% of its budget on transport, compared with only 18% in City B.",
+        "quickExampleVi": "Thành phố A chi 42% ngân sách cho giao thông, so với chỉ 18% ở Thành phố B."
+      },
+      {
+        "id": "ek-wr-08",
+        "titleVi": "8. Cách diễn đạt khi không biết từ đồng nghĩa",
+        "summaryVi": "Không cố ép từ đồng nghĩa lạ làm sai nghĩa đề; hãy đổi cấu trúc câu (chủ động sang bị động, động từ sang danh từ) hoặc giữ nguyên thuật ngữ kỹ thuật.",
+        "stepsVi": [
+          "Các từ như 'internet', 'solar power', 'public transport', 'university tuition' không cần biến tấu gượng gạo.",
+          "Đổi dạng câu: thay 'the percentage of people who used cars' bằng 'car usage rates' hoặc 'the share of car commuters'.",
+          "Ở Task 2, có thể dùng đại từ quy chiếu như 'this approach', 'such policies' để tránh lặp từ."
+        ],
+        "quickExampleEn": "Prompt: 'government spending on railways' -> Paraphrase: 'public funding allocated to rail networks'.",
+        "quickExampleVi": "Đề bài: 'chi tiêu chính phủ cho đường sắt' -> Viết lại: 'nguồn ngân sách công phân bổ cho mạng lưới đường sắt'."
+      },
+      {
+        "id": "ek-wr-09",
+        "titleVi": "9. Cách viết câu đơn giản nhưng đúng ngữ pháp",
+        "summaryVi": "Một câu đơn hoặc câu phức 1 mệnh đề phụ viết đúng chia động từ và mạo từ luôn tốt hơn câu 40 từ sai ngữ pháp.",
+        "stepsVi": [
+          "Ưu tiên mẫu câu 12 đến 22 từ: Chủ ngữ rõ + Động từ chia đúng thì + Tân ngữ + 1 cụm lý do hoặc kết quả.",
+          "Rà lại chủ ngữ danh từ số ít, số nhiều và không đếm được (homework, information, equipment không có s).",
+          "Dùng 1 liên từ cho mỗi cặp mệnh đề (chọn Although HOẶC but, không dùng cả hai)."
+        ],
+        "quickExampleEn": "Although public libraries require funding, they offer free learning spaces for low-income residents.",
+        "quickExampleVi": "Mặc dù thư viện công cộng cần kinh phí, chúng mang lại không gian học tập miễn phí cho người dân thu nhập thấp."
+      },
+      {
+        "id": "ek-wr-10",
+        "titleVi": "10. Cách xử lý khi chỉ còn 5 đến 7 phút cuối giờ",
+        "summaryVi": "Ưu tiên hoàn thành đủ các yêu cầu đề bài và sửa lỗi ngữ pháp nặng thay vì cố viết thêm câu văn hoa mỹ.",
+        "stepsVi": [
+          "Nếu chưa có Conclusion (Task 2) hoặc Overview (Task 1), viết ngay 2 câu rõ ràng để không mất điểm cấu trúc.",
+          "Kiểm tra nhanh câu hỏi có 2 vế xem đã trả lời đủ cả 2 vế chưa.",
+          "Dành 2 phút cuối rà lại chia thì, hòa hợp chủ vị, mạo từ và số liệu Task 1."
+        ],
+        "quickExampleEn": "Emergency conclusion: 'In conclusion, while online study offers flexibility, structured classroom feedback remains essential for consistent progress.'",
+        "quickExampleVi": "Kết bài khẩn cấp: 'Tóm lại, dù học trực tuyến mang lại sự linh hoạt, phản hồi có hệ thống trên lớp vẫn thiết yếu cho tiến bộ ổn định.'"
+      }
+    ],
+    "timeStrategies": [
+      {
+        "id": "ts-t1-standard",
+        "task": "writing_task_1",
+        "titleVi": "Chiến lược 20 phút chuẩn cho Task 1 (tối thiểu 150 từ)",
+        "totalMinutes": 20,
+        "minWords": 150,
+        "phases": [
+          {
+            "minuteRange": "0 đến 3 phút",
+            "focusVi": "Đọc đề, đơn vị, thì động từ và chọn 2 nhóm số liệu",
+            "priorityChecklistVi": "Xác định động hay tĩnh; ghi nháp 2 ý cho Overview."
+          },
+          {
+            "minuteRange": "3 đến 7 phút",
+            "focusVi": "Viết Introduction (1 câu) và Overview (2 câu)",
+            "priorityChecklistVi": "Paraphrase không đổi nghĩa; tuyệt đối không ghi số liệu chi tiết trong Overview."
+          },
+          {
+            "minuteRange": "7 đến 17 phút",
+            "focusVi": "Viết Body 1 và Body 2 kèm số liệu chọn lọc",
+            "priorityChecklistVi": "Mỗi đoạn 3 đến 4 câu, có so sánh đối chiếu và đơn vị chính xác."
+          },
+          {
+            "minuteRange": "17 đến 20 phút",
+            "focusVi": "Kiểm tra số liệu, thì quá khứ và lỗi người Việt",
+            "priorityChecklistVi": "Đảm bảo đủ 150+ từ, không nhầm by/to, %/percentage points, number/amount."
+          }
+        ],
+        "lowTimeTriageVi": "Nếu chỉ còn 10 phút cho Task 1: viết 1 câu Intro + 2 câu Overview rõ ý + mỗi Body chọn 2 đến 3 con số lớn nhất hoặc mốc đầu cuối, giữ câu ngắn đúng ngữ pháp."
+      },
+      {
+        "id": "ts-t1-panic",
+        "task": "writing_task_1",
+        "titleVi": "Chiến lược rút gọn 15 phút khi mất thời gian đọc biểu đồ khó",
+        "totalMinutes": 15,
+        "minWords": 150,
+        "phases": [
+          {
+            "minuteRange": "0 đến 2 phút",
+            "focusVi": "Khoanh tròn điểm đầu, điểm cuối, đỉnh và đáy",
+            "priorityChecklistVi": "Chia đôi danh sách đối tượng thành 2 đoạn Body."
+          },
+          {
+            "minuteRange": "2 đến 6 phút",
+            "focusVi": "Hoàn thành Intro và Overview bằng Khung Cấp 1 dễ nhớ",
+            "priorityChecklistVi": "Giữ cấu trúc đơn giản, đúng thì."
+          },
+          {
+            "minuteRange": "6 đến 13 phút",
+            "focusVi": "Viết Body 1 và Body 2 theo đúng thứ tự đã chia",
+            "priorityChecklistVi": "Mỗi đối tượng nêu mốc đầu, biến động chính, mốc cuối."
+          },
+          {
+            "minuteRange": "13 đến 15 phút",
+            "focusVi": "Đếm từ và kiểm tra con số đối chiếu biểu đồ",
+            "priorityChecklistVi": "Sửa các lỗi chia động từ và đơn vị."
+          }
+        ],
+        "lowTimeTriageVi": "Không cố viết câu phức dài khi thời gian ngắn; giữ câu rõ ràng để bảo toàn Task Achievement và Grammatical Accuracy."
+      },
+      {
+        "id": "ts-t2-standard",
+        "task": "writing_task_2",
+        "titleVi": "Chiến lược 40 phút chuẩn cho Task 2 (tối thiểu 250 từ)",
+        "totalMinutes": 40,
+        "minWords": 250,
+        "phases": [
+          {
+            "minuteRange": "0 đến 5 phút",
+            "focusVi": "Phân tích đề, chọn lập trường và lập dàn ý 2 thân bài",
+            "priorityChecklistVi": "Ghi 1 dòng Thesis + 2 luận điểm chính + 2 ví dụ hoặc cơ chế."
+          },
+          {
+            "minuteRange": "5 đến 10 phút",
+            "focusVi": "Viết Introduction (2 câu)",
+            "priorityChecklistVi": "Paraphrase vấn đề và trả lời thẳng câu hỏi của đề."
+          },
+          {
+            "minuteRange": "10 đến 30 phút",
+            "focusVi": "Viết Body 1 (10 phút) và Body 2 (10 phút)",
+            "priorityChecklistVi": "Mỗi đoạn tập trung 1 hoặc 2 ý được giải thích đầy đủ cơ chế và ví dụ."
+          },
+          {
+            "minuteRange": "30 đến 35 phút",
+            "focusVi": "Viết Conclusion (2 câu)",
+            "priorityChecklistVi": "Tóm lại lập trường nhất quán với mở bài, không mở ý mới."
+          },
+          {
+            "minuteRange": "35 đến 40 phút",
+            "focusVi": "Soát lỗi lặp ý, thiếu vế đề bài và lỗi ngữ pháp",
+            "priorityChecklistVi": "Kiểm tra số từ (250+ từ), mạo từ, chia động từ, liên từ."
+          }
+        ],
+        "lowTimeTriageVi": "Nếu gần hết giờ mà chưa viết xong Body 2: rút ngắn Body 2 còn 1 luận điểm rõ ràng có giải thích, rồi dành 2 phút viết Conclusion ngay để bài đủ 4 phần hoàn chỉnh."
+      },
+      {
+        "id": "ts-t2-rescue",
+        "task": "writing_task_2",
+        "titleVi": "Chiến lược 30 phút cứu nguy khi gặp đề Task 2 khó",
+        "totalMinutes": 30,
+        "minWords": 250,
+        "phases": [
+          {
+            "minuteRange": "0 đến 6 phút",
+            "focusVi": "Dùng 5 góc nhìn thực tế (Thời gian, Chi phí, Sức khỏe, Hiệu quả, Xã hội) tìm ý",
+            "priorityChecklistVi": "Chọn Khung Cấp 1 dễ nhớ để giảm tải suy nghĩ cấu trúc."
+          },
+          {
+            "minuteRange": "6 đến 10 phút",
+            "focusVi": "Viết Introduction ngắn gọn 2 câu",
+            "priorityChecklistVi": "Tránh dẫn nhập vòng vo, bám đúng từ khóa đề."
+          },
+          {
+            "minuteRange": "10 đến 24 phút",
+            "focusVi": "Viết Body 1 và Body 2 mỗi đoạn 4 đến 5 câu rõ cơ chế",
+            "priorityChecklistVi": "Ưu tiên giải thích vì sao thay vì dùng từ vựng hiếm."
+          },
+          {
+            "minuteRange": "24 đến 30 phút",
+            "focusVi": "Viết Conclusion và rà soát lỗi chính tả, ngữ pháp",
+            "priorityChecklistVi": "Đảm bảo câu hỏi nào của đề cũng có câu trả lời trực tiếp."
+          }
+        ],
+        "lowTimeTriageVi": "Không học thuộc đoạn văn mẫu dài để chép cho đủ 250 từ vì phần nội dung không khớp đề sẽ bị trừ điểm nặng ở Task Response."
+      }
+    ]
+  }
+}

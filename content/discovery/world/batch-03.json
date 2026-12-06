@@ -1,0 +1,2731 @@
+[
+  {
+    "id": "world-045",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "Why do mangrove forests protect coastal towns from storms?",
+    "questionHookEn": "How can a muddy belt of coastal trees absorb the force of ocean storm waves better than many concrete walls?",
+    "questionHookVi": "Vì sao một dải rừng ngập mặn ven biển có thể giảm lực sóng bão tốt hơn nhiều bức tường bê tông?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-056",
+    "sections": [
+      {
+        "id": "seg-world-045-1",
+        "originalEn": "Mangrove trees grow in salty coastal mud where most land plants cannot survive. Their thick, tangled prop roots rise above the water like a natural wooden fence. When a storm surge pushes waves toward the shore, water must weave through thousands of stems and roots, losing energy through friction before reaching houses.",
+        "simpleEn": "Mangroves live in salty mud near the sea. Their thick roots stand above the water like a strong fence. Storm waves hit these many roots and slow down before they reach coastal homes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "like a natural wooden fence",
+            "roleOrMeaningVi": "so sánh hình ảnh giúp hình dung cấu trúc rễ dày đặc chắn sóng",
+            "simpleNoteEn": "a visual comparison for the dense roots"
+          },
+          {
+            "chunkEn": "losing energy through friction",
+            "roleOrMeaningVi": "chỉ cơ chế sóng bị giảm động năng khi va chạm và ma sát với thân rễ",
+            "simpleNoteEn": "waves slow down as water rubs against roots"
+          }
+        ],
+        "viMeaning": "Cây đước và rừng ngập mặn mọc trên bãi bùn mặn ven biển, nơi hầu hết cây trên cạn không sống nổi. Bộ rễ chống dày đặc nhô lên khỏi mặt nước như một hàng rào gỗ tự nhiên. Khi nước dâng do bão đẩy sóng vào bờ, dòng nước phải len qua hàng nghìn thân và rễ cây, mất dần năng lượng vì ma sát trước khi chạm tới khu dân cư.",
+        "vocabNotes": [
+          {
+            "termEn": "storm surge",
+            "meaningInContextVi": "nước biển dâng cao bất thường do bão",
+            "simpleEn": "a sudden rise of seawater pushed onto land by strong storm winds",
+            "collocationEn": "absorb a storm surge",
+            "commonMistakeVi": "Không nhầm với sóng thần (tsunami) do động đất dưới đáy biển gây ra."
+          },
+          {
+            "termEn": "friction",
+            "meaningInContextVi": "lực ma sát làm chậm chuyển động",
+            "simpleEn": "resistance created when water or objects rub against a surface",
+            "collocationEn": "reduce wave energy through friction"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-045-2",
+        "originalEn": "Field measurements show that healthy mangrove belts spanning several hundred meters can cut wave height dramatically. Unlike rigid seawalls, which can crack under repeated impacts or wash away underneath, living mangrove roots trap sediment and rebuild the shoreline after storms pass.",
+        "simpleEn": "Studies show that wide mangrove forests make storm waves much smaller. Concrete walls can break or sink over time, while living mangrove roots hold mud in place and repair the coast naturally.",
+        "meaningChunks": [
+          {
+            "chunkEn": "spanning several hundred meters",
+            "roleOrMeaningVi": "mô tả độ rộng không gian cần thiết để dải rừng phát huy tác dụng chắn sóng",
+            "simpleNoteEn": "stretching across a wide coastal strip"
+          },
+          {
+            "chunkEn": "trap sediment and rebuild the shoreline",
+            "roleOrMeaningVi": "nêu lợi ích kép: giữ phù sa và tự phục hồi đường bờ sau bão",
+            "simpleNoteEn": "catch mud and sand to restore the coast"
+          }
+        ],
+        "viMeaning": "Các đo đạc thực địa cho thấy dải rừng ngập mặn khỏe mạnh rộng vài trăm mét có thể làm giảm đáng kể chiều cao con sóng. Khác với đê bê tông cứng dễ nứt vỡ hoặc bị xói lở phần chân khi va đập liên tục, hệ rễ sống giữ lại phù sa và giúp tái tạo đường bờ sau khi bão đi qua.",
+        "vocabNotes": [
+          {
+            "termEn": "sediment",
+            "meaningInContextVi": "trầm tích, bùn cát lắng đọng",
+            "simpleEn": "small particles of soil, sand, and mud carried and settled by water",
+            "collocationEn": "trap coastal sediment"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Coastal hydrology studies confirm that dense mangrove root networks dissipate wave energy through drag and stabilize intertidal sediment.",
+    "sources": [
+      {
+        "title": "Mangroves for coastal defence",
+        "publisher": "Cambridge Science / The Nature Conservancy",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-045-1",
+        "type": "cause_effect",
+        "promptEn": "How do mangrove roots weaken incoming storm waves?",
+        "promptVi": "Rễ cây ngập mặn làm suy yếu sóng bão bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They freeze the top layer of seawater near the beach"
+          },
+          {
+            "id": "b",
+            "textEn": "They force water to pass through dense stems, creating friction that drains wave energy"
+          },
+          {
+            "id": "c",
+            "textEn": "They reflect all storm winds straight back into the sky"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Waves lose energy because water rubs against thousands of mangrove stems and roots as it moves toward shore.",
+        "explanationVi": "Sóng mất năng lượng vì dòng nước phải đi xuyên qua hàng nghìn thân và rễ cây, tạo ra lực cản và ma sát lớn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Should coastal cities invest more in restoring natural ecosystems like mangroves alongside engineered flood barriers?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some governments prefer building concrete seawalls to protect coastal cities, while others support restoring natural habitats such as mangroves. Discuss both views and give your opinion.",
+      "speakingPart3Questions": [
+        "Why are natural solutions sometimes more sustainable than concrete structures in the long run?"
+      ],
+      "playbookIdeaKeywords": [
+        "nature-based solutions",
+        "coastal resilience",
+        "wave attenuation",
+        "ecosystem restoration"
+      ],
+      "playbookSentencePatterns": [
+        "Unlike rigid infrastructure that degrades over time, coastal ecosystems can adapt and trap sediment naturally."
+      ]
+    }
+  },
+  {
+    "id": "world-046",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "Why did ancient Roman concrete survive for two thousand years in seawater?",
+    "questionHookEn": "Why are modern concrete piers often damaged by saltwater within decades, while ancient Roman harbors still stand after two millennia?",
+    "questionHookVi": "Vì sao cầu cảng bê tông hiện đại thường hư hỏng chỉ sau vài chục năm ngâm nước biển, còn bến cảng La Mã cổ đại vẫn đứng vững sau hai nghìn năm?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-057",
+    "sections": [
+      {
+        "id": "seg-world-046-1",
+        "originalEn": "Ancient Roman builders mixed lime with volcanic ash called pozzolana instead of relying on modern Portland cement. When seawater seeped into Roman harbor concrete, it did not simply corrode the structure. Instead, it triggered a slow chemical reaction with the volcanic ash that grew interlocking mineral crystals inside tiny pores.",
+        "simpleEn": "Roman engineers mixed lime with volcanic ash. When ocean water entered the concrete, it reacted with the ash and formed strong new crystals that filled tiny holes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "instead of relying on modern Portland cement",
+            "roleOrMeaningVi": "đối chiếu vật liệu cổ đại với xi măng công nghiệp ngày nay",
+            "simpleNoteEn": "contrasting Roman mixtures with modern cement"
+          },
+          {
+            "chunkEn": "grew interlocking mineral crystals",
+            "roleOrMeaningVi": "mô tả các tinh thể khoáng đan xen vào nhau giúp khối bê tông đặc chắc hơn",
+            "simpleNoteEn": "formed tightly locked crystals inside the concrete"
+          }
+        ],
+        "viMeaning": "Thợ xây La Mã cổ đại trộn vôi với tro núi lửa gọi là pozzolana thay vì dùng xi măng Portland như hiện nay. Khi nước biển thấm vào bê tông cảng biển La Mã, nó không chỉ phá hủy kết cấu mà kích hoạt phản ứng hóa học chậm với tro núi lửa, tạo ra các tinh thể khoáng đan xen lấp đầy những lỗ rỗng nhỏ.",
+        "vocabNotes": [
+          {
+            "termEn": "seep into",
+            "meaningInContextVi": "thấm từ từ qua các khe nhỏ vào bên trong",
+            "simpleEn": "to flow slowly through tiny cracks or pores",
+            "collocationEn": "seep into concrete pores"
+          },
+          {
+            "termEn": "corrode",
+            "meaningInContextVi": "ăn mòn và làm suy yếu vật liệu theo thời gian",
+            "simpleEn": "to slowly damage metal or stone through chemical action",
+            "collocationEn": "corrode coastal structures"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-046-2",
+        "originalEn": "Recent materials research also found small white lime fragments, called lime clasts, preserved inside Roman walls. Engineers think hot-mixing quicklime left behind reactive pockets that could dissolve and recrystallize when cracks formed. In effect, Roman concrete possessed a built-in self-healing mechanism that sealed water paths before major fractures spread.",
+        "simpleEn": "Scientists also discovered small white pieces of lime inside Roman concrete. When tiny cracks appeared and water entered, those lime pieces helped seal the cracks automatically.",
+        "meaningChunks": [
+          {
+            "chunkEn": "left behind reactive pockets",
+            "roleOrMeaningVi": "chỉ những hạt vôi còn khả năng phản ứng khi gặp nước sau này",
+            "simpleNoteEn": "kept active mineral spots ready to react later"
+          },
+          {
+            "chunkEn": "a built-in self-healing mechanism",
+            "roleOrMeaningVi": "khả năng tự hàn gắn vết nứt nhỏ có sẵn trong vật liệu",
+            "simpleNoteEn": "an automatic way to repair small cracks"
+          }
+        ],
+        "viMeaning": "Nghiên cứu vật liệu gần đây cũng phát hiện những mảnh vôi trắng nhỏ gọi là lime clast nằm trong tường La Mã. Các nhà khoa học cho rằng kỹ thuật trộn nóng với vôi sống đã để lại những điểm giàu phản ứng, có thể hòa tan và kết tinh lại khi vết nứt xuất hiện. Nhờ vậy, bê tông La Mã có cơ chế tự hàn gắn giúp bịt kín đường thấm nước trước khi nứt lớn lan rộng.",
+        "vocabNotes": [
+          {
+            "termEn": "self-healing",
+            "meaningInContextVi": "tự phục hồi hoặc tự bịt kín hư hại nhỏ",
+            "simpleEn": "able to repair small cracks or damage without outside help",
+            "collocationEn": "self-healing building materials"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Mineralogical analyses of Roman maritime concrete confirm aluminum-tobermorite crystal growth and reactive hot-mixed lime clasts.",
+    "sources": [
+      {
+        "title": "Hot mixing: Mechanistic insights into the durability of ancient Roman concrete",
+        "publisher": "Science Advances / MIT",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-046-1",
+        "type": "inference",
+        "promptEn": "What role did lime clasts play when tiny cracks formed in Roman concrete?",
+        "promptVi": "Những mảnh vôi trắng nhỏ đóng vai trò gì khi vết nứt nhỏ xuất hiện trong bê tông La Mã?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They dissolved in water and recrystallized to seal the cracks"
+          },
+          {
+            "id": "b",
+            "textEn": "They melted under sunlight to soften the harbor walls"
+          },
+          {
+            "id": "c",
+            "textEn": "They prevented ships from docking near the piers"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "When water entered cracks, reactive lime clasts dissolved and formed new crystals that sealed the gaps.",
+        "explanationVi": "Khi nước lọt vào vết nứt, các hạt vôi giàu phản ứng hòa tan và kết tinh lại để bịt kín khe hở."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What can modern engineers learn from studying ancient construction techniques?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern construction often prioritizes speed and low cost over long-term durability. Why does this happen, and how can cities encourage longer-lasting infrastructure?",
+      "speakingPart3Questions": [
+        "Why do some historical buildings last much longer than newer structures?"
+      ],
+      "playbookIdeaKeywords": [
+        "ancient engineering",
+        "material durability",
+        "self-healing concrete",
+        "sustainable architecture"
+      ],
+      "playbookSentencePatterns": [
+        "Studying ancient materials can inspire lower-carbon designs that last far longer in harsh environments."
+      ]
+    }
+  },
+  {
+    "id": "world-047",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "Why are most of the world's largest deserts located near 30 degrees latitude?",
+    "questionHookEn": "Why do the Sahara, Arabian, and Australian deserts sit in almost the same bands north and south of the equator?",
+    "questionHookVi": "Vì sao sa mạc Sahara, Ả Rập và Úc lại nằm gần như cùng một dải vĩ độ ở hai bên đường xích đạo?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-058",
+    "sections": [
+      {
+        "id": "seg-world-047-1",
+        "originalEn": "Near the equator, intense sunlight warms moist air, making it rise high into the atmosphere. As that air rises and cools, its water vapor condenses into heavy tropical rainstorms that feed lush rainforests. After dropping most of its moisture near the equator, the dry air spreads poleward high above the ground.",
+        "simpleEn": "Strong sunlight near the equator heats wet air so it rises. As it cools high in the sky, it drops heavy rain on tropical forests. Then the dry air moves north and south.",
+        "meaningChunks": [
+          {
+            "chunkEn": "condenses into heavy tropical rainstorms",
+            "roleOrMeaningVi": "chỉ quá trình hơi nước ngưng tụ tạo mưa lớn ở vùng xích đạo",
+            "simpleNoteEn": "water vapor cools into rain clouds"
+          },
+          {
+            "chunkEn": "spreads poleward high above the ground",
+            "roleOrMeaningVi": "mô tả luồng khí khô di chuyển trên tầng cao hướng về phía hai cực",
+            "simpleNoteEn": "dry air travels toward higher latitudes in the upper sky"
+          }
+        ],
+        "viMeaning": "Gần đường xích đạo, ánh nắng gay gắt làm không khí ẩm nóng lên và bốc cao vào khí quyển. Khi khối khí này lên cao và lạnh đi, hơi nước ngưng tụ thành những cơn mưa nhiệt đới dày đặc nuôi sống rừng mưa xanh tốt. Sau khi trút gần hết hơi ẩm ở vùng xích đạo, luồng khí khô tiếp tục tỏa về phía hai cực trên tầng cao.",
+        "vocabNotes": [
+          {
+            "termEn": "condense",
+            "meaningInContextVi": "ngưng tụ từ dạng hơi sang giọt nước",
+            "simpleEn": "when gas or water vapor cools down and turns into liquid drops",
+            "collocationEn": "condense into clouds"
+          },
+          {
+            "termEn": "moisture",
+            "meaningInContextVi": "lượng hơi ẩm có trong không khí",
+            "simpleEn": "tiny amounts of water in the air or soil",
+            "collocationEn": "drop most of its moisture"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-047-2",
+        "originalEn": "Around 30 degrees north and south latitude, that dry upper air cools enough to sink back toward Earth's surface in a circulation loop called a Hadley cell. Sinking air compresses and warms up, which prevents clouds from forming. Because descending dry air brings clear skies and high evaporation year-round, great subtropical desert belts form along those latitudes.",
+        "simpleEn": "Around 30 degrees latitude, the dry air sinks back down toward the ground. As it sinks, it warms up and stops rain clouds from forming, creating large dry deserts.",
+        "meaningChunks": [
+          {
+            "chunkEn": "compresses and warms up",
+            "roleOrMeaningVi": "giải thích hiện tượng khí chìm xuống bị nén lại nên ấm lên và giữ ẩm thay vì tạo mây",
+            "simpleNoteEn": "sinking air gets squeezed and warmer"
+          },
+          {
+            "chunkEn": "high evaporation year-round",
+            "roleOrMeaningVi": "mô tả tốc độ bốc hơi nước rất cao quanh năm ở vùng cận nhiệt đới",
+            "simpleNoteEn": "surface water dries up quickly in every season"
+          }
+        ],
+        "viMeaning": "Ở khoảng 30 độ vĩ Bắc và vĩ Nam, luồng khí khô trên cao nguội dần và giáng xuống bề mặt Trái Đất theo vòng tuần hoàn gọi là hoàn lưu Hadley. Khí giáng xuống bị nén lại và ấm lên, ngăn cản sự hình thành mây mưa. Vì không khí khô đi xuống mang theo bầu trời quang mây và tốc độ bốc hơi cao quanh năm, các vành đai sa mạc cận nhiệt đới rộng lớn đã hình thành dọc theo dải vĩ độ này.",
+        "vocabNotes": [
+          {
+            "termEn": "evaporation",
+            "meaningInContextVi": "sự bay hơi nước từ mặt đất hoặc đại dương",
+            "simpleEn": "the process of liquid water turning into invisible vapor",
+            "collocationEn": "high evaporation rates"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Atmospheric physics confirms that descending branches of the Hadley circulation create subtropical high-pressure belts near 30 degrees latitude.",
+    "sources": [
+      {
+        "title": "Hadley cell and subtropical deserts",
+        "publisher": "NOAA / Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-047-1",
+        "type": "cause_effect",
+        "promptEn": "Why do clouds struggle to form around 30 degrees latitude?",
+        "promptVi": "Vì sao mây khó hình thành ở khu vực quanh 30 độ vĩ tuyến?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "There is no sunlight reaching 30 degrees latitude"
+          },
+          {
+            "id": "b",
+            "textEn": "Ocean currents block all air movement near deserts"
+          },
+          {
+            "id": "c",
+            "textEn": "Dry air sinks, compresses, and warms, which stops condensation"
+          }
+        ],
+        "correctOptionId": "c",
+        "explanationSimpleEn": "Air from the equator loses its rain first, then sinks near 30 degrees and warms up, preventing cloud formation.",
+        "explanationVi": "Không khí từ xích đạo đã trút hết mưa trước đó, rồi giáng xuống quanh 30 độ và ấm lên nên không tạo được mây."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do large-scale wind and climate patterns affect where human settlements and farms can thrive?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Climate change is expanding dry regions in many parts of the world. What problems does desertification cause for local communities, and what solutions can help?",
+      "speakingPart3Questions": [
+        "How does living in a very dry climate shape daily life and architecture?"
+      ],
+      "playbookIdeaKeywords": [
+        "atmospheric circulation",
+        "subtropical dry belt",
+        "desertification",
+        "water scarcity"
+      ],
+      "playbookSentencePatterns": [
+        "Large-scale air circulation explains why rainfall is unevenly distributed across different latitudes."
+      ]
+    }
+  },
+  {
+    "id": "world-048",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "Why do different cultures count weeks in seven days?",
+    "questionHookEn": "A year follows the sun and a month follows the moon, so where did the seven-day week come from?",
+    "questionHookVi": "Một năm theo Mặt Trời và một tháng theo Mặt Trăng, vậy tuần lễ bảy ngày có nguồn gốc từ đâu?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-059",
+    "sections": [
+      {
+        "id": "seg-world-048-1",
+        "originalEn": "Unlike days, lunar months, or solar years, a seven-day week does not match an exact natural cycle on Earth. Historians trace one key origin to ancient Babylon, where sky watchers honored seven visible celestial objects: the Sun, the Moon, and the five planets visible without a telescope. A lunar month of roughly 29.5 days also divides neatly into four quarters of about seven days each.",
+        "simpleEn": "A seven-day week is not an exact sky cycle like a year. Ancient Babylonians tracked seven bright objects in the sky, and one moon cycle also splits roughly into four seven-day parts.",
+        "meaningChunks": [
+          {
+            "chunkEn": "does not match an exact natural cycle",
+            "roleOrMeaningVi": "nhấn mạnh tuần bảy ngày là quy ước xã hội hơn là chu kỳ thiên văn chuẩn xác",
+            "simpleNoteEn": "is not strictly tied to one astronomy cycle"
+          },
+          {
+            "chunkEn": "visible without a telescope",
+            "roleOrMeaningVi": "chỉ năm hành tinh có thể quan sát trực tiếp bằng mắt thường từ thời cổ đại",
+            "simpleNoteEn": "seen directly by the naked eye"
+          }
+        ],
+        "viMeaning": "Khác với ngày, tháng âm lịch hay năm dương lịch, tuần lễ bảy ngày không khớp với một chu kỳ tự nhiên chính xác nào trên Trái Đất. Các nhà sử học lần dấu một nguồn gốc quan trọng từ người Babylon cổ đại, những người tôn vinh bảy thiên thể nhìn thấy được: Mặt Trời cùng Mặt Trăng và năm hành tinh quan sát bằng mắt thường. Ngoài ra, một tháng trăng dài khoảng 29,5 ngày cũng chia khá gọn thành bốn pha, mỗi pha khoảng bảy ngày.",
+        "vocabNotes": [
+          {
+            "termEn": "celestial",
+            "meaningInContextVi": "thuộc về bầu trời hoặc vũ trụ",
+            "simpleEn": "relating to the sky, stars, planets, or outer space",
+            "collocationEn": "celestial objects"
+          },
+          {
+            "termEn": "trace an origin to",
+            "meaningInContextVi": "truy tìm nguồn gốc lịch sử bắt đầu từ đâu",
+            "simpleEn": "to discover where a custom or idea began in history",
+            "collocationEn": "trace the tradition to ancient Babylon"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-048-2",
+        "originalEn": "Other ancient societies tried different market schedules, such as eight-day weeks in early Rome or ten-day weeks in ancient Egypt. However, the seven-day rhythm spread widely through Jewish, Christian, and Islamic traditions, and Roman Emperor Constantine made it official across the empire in 321 CE. Trade and global calendars later turned that seven-day cycle into a worldwide standard.",
+        "simpleEn": "Some ancient cultures used eight-day or ten-day weeks for markets. Later, major religions and Roman law made the seven-day week official, and global trade spread it everywhere.",
+        "meaningChunks": [
+          {
+            "chunkEn": "tried different market schedules",
+            "roleOrMeaningVi": "cho thấy các nền văn hóa từng sắp xếp nhịp họp chợ theo số ngày khác nhau",
+            "simpleNoteEn": "used other day counts for trade days"
+          },
+          {
+            "chunkEn": "turned that seven-day cycle into a worldwide standard",
+            "roleOrMeaningVi": "diễn đạt quá trình chuẩn hóa trên phạm vi toàn cầu",
+            "simpleNoteEn": "made seven days the shared global system"
+          }
+        ],
+        "viMeaning": "Nhiều xã hội cổ đại từng thử các nhịp chợ khác nhau, chẳng hạn tuần tám ngày ở La Mã sơ khai hoặc tuần mười ngày ở Ai Cập cổ đại. Tuy nhiên, nhịp bảy ngày lan rộng qua truyền thống Do Thái giáo, Cơ Đốc giáo và Hồi giáo, rồi được Hoàng đế La Mã Constantine chính thức hóa trên toàn đế chế vào năm 321 sau Công nguyên. Thương mại và lịch hiện đại sau đó biến chu kỳ bảy ngày thành chuẩn mực toàn cầu.",
+        "vocabNotes": [
+          {
+            "termEn": "standard",
+            "meaningInContextVi": "quy chuẩn chung được nhiều nơi áp dụng",
+            "simpleEn": "an accepted rule or model used across many places",
+            "collocationEn": "a worldwide standard"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Historical chronology confirms Mesopotamian planetary heptads, early alternative market weeks, and Constantine's 321 CE decree establishing the seven-day civil week.",
+    "sources": [
+      {
+        "title": "History of the seven-day week",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-048-1",
+        "type": "paraphrase_match",
+        "promptEn": "What does the article show about how ancient cultures organized weeks?",
+        "promptVi": "Bài viết cho thấy điều gì về cách các nền văn hóa cổ đại sắp xếp tuần lễ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Early societies used different week lengths before religious traditions and law standardized seven days"
+          },
+          {
+            "id": "b",
+            "textEn": "Every ancient civilization invented the seven-day week at the exact same moment"
+          },
+          {
+            "id": "c",
+            "textEn": "People chose seven days solely because Earth takes seven days to orbit the moon"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Ancient Rome and Egypt used eight-day or ten-day cycles before the seven-day week became official and global.",
+        "explanationVi": "La Mã sơ khai và Ai Cập từng dùng chu kỳ 8 hoặc 10 ngày trước khi tuần 7 ngày được luật hóa và phổ biến toàn cầu."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How does sharing the same weekly calendar help modern international work and communication?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Global work schedules are becoming increasingly uniform across cultures. Is this standardization mostly positive or negative for local traditions?",
+      "speakingPart3Questions": [
+        "Why do cultural habits around time and rest differ from one country to another?"
+      ],
+      "playbookIdeaKeywords": [
+        "cultural standardization",
+        "historical calendars",
+        "shared global rhythm",
+        "social conventions"
+      ],
+      "playbookSentencePatterns": [
+        "Many routines that feel completely natural today actually began as historical conventions shared through trade and law."
+      ]
+    }
+  },
+  {
+    "id": "world-049",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "How do urban heat islands make cities noticeably hotter than nearby countryside?",
+    "questionHookEn": "Why can walking from a shaded rural park into a busy city center feel like stepping into an oven on a summer evening?",
+    "questionHookVi": "Vì sao khi đi từ vùng quê rợp bóng cây vào trung tâm thành phố đông đúc vào buổi tối mùa hè, ta lại thấy nóng hơn hẳn?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-056",
+    "sections": [
+      {
+        "id": "seg-world-049-1",
+        "originalEn": "Cities replace damp soil and leafy trees with dark asphalt roads, concrete pavements, and stone facades. Dark surfaces absorb a high share of incoming solar radiation throughout the afternoon and store that thermal energy inside dense building materials. Meanwhile, with fewer plants releasing water vapor through leaves, urban air misses out on natural evaporative cooling.",
+        "simpleEn": "Cities cover green land with dark roads and concrete buildings. These hard surfaces soak up heat during the day, and because there are fewer trees to cool the air with moisture, the city stays warmer.",
+        "meaningChunks": [
+          {
+            "chunkEn": "absorb a high share of incoming solar radiation",
+            "roleOrMeaningVi": "chỉ bề mặt tối màu hấp thụ phần lớn bức xạ nhiệt từ ánh nắng",
+            "simpleNoteEn": "take in a large amount of heat from sunlight"
+          },
+          {
+            "chunkEn": "misses out on natural evaporative cooling",
+            "roleOrMeaningVi": "nêu sự thiếu hụt cơ chế làm mát tự nhiên do cây xanh bốc hơi nước",
+            "simpleNoteEn": "loses the cooling effect of water evaporating from plants"
+          }
+        ],
+        "viMeaning": "Các đô thị thay thế đất ẩm và tán cây xanh bằng mặt đường nhựa sẫm màu, vỉa hè bê tông và mặt tiền bằng đá. Những bề mặt tối màu hấp thụ phần lớn bức xạ Mặt Trời suốt buổi chiều và tích giữ nhiệt lượng đó trong vật liệu xây dựng đặc chắc. Đồng thời, do có ít cây cối nhả hơi nước qua lá, không khí thành phố bị mất đi cơ chế làm mát tự nhiên nhờ bay hơi.",
+        "vocabNotes": [
+          {
+            "termEn": "solar radiation",
+            "meaningInContextVi": "năng lượng ánh sáng và nhiệt từ Mặt Trời chiếu xuống",
+            "simpleEn": "energy traveling from the sun as light and heat",
+            "collocationEn": "absorb solar radiation"
+          },
+          {
+            "termEn": "thermal energy",
+            "meaningInContextVi": "nhiệt năng tích tụ trong vật thể",
+            "simpleEn": "heat energy stored inside an object or material",
+            "collocationEn": "store thermal energy"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-049-2",
+        "originalEn": "The gap becomes sharpest after sunset. Tall buildings arranged in narrow street canyons trap outgoing infrared heat and block cooling breezes, while air conditioners and vehicles release extra waste heat directly into street level. As a result, dense urban districts can stay several degrees warmer at night than surrounding farmland, raising both energy demand and heat-stress risks.",
+        "simpleEn": "The temperature difference is biggest at night. Tall buildings trap heat and block wind, while cars and air conditioners pump out extra warmth, keeping city centers several degrees hotter than rural areas.",
+        "meaningChunks": [
+          {
+            "chunkEn": "arranged in narrow street canyons",
+            "roleOrMeaningVi": "hình ảnh ví dãy nhà cao tầng hai bên đường giống hẻm núi giữ nhiệt",
+            "simpleNoteEn": "tall buildings lining tight streets like a canyon"
+          },
+          {
+            "chunkEn": "release extra waste heat",
+            "roleOrMeaningVi": "chỉ lượng nhiệt thải trực tiếp từ điều hòa và động cơ xe cộ",
+            "simpleNoteEn": "push leftover heat from machines into the street"
+          }
+        ],
+        "viMeaning": "Sự chênh lệch nhiệt độ trở nên rõ rệt nhất sau khi Mặt Trời lặn. Những tòa nhà cao tầng xếp dọc các con phố hẹp giữ lại nhiệt hồng ngoại tỏa ra và chắn mất gió mát, trong khi máy điều hòa và xe cộ xả thêm nhiệt thải trực tiếp xuống mặt đường. Hệ quả là khu đô thị dày đặc có thể ấm hơn vùng nông thôn lân cận vài độ vào ban đêm, làm tăng nhu cầu điện và nguy cơ sốc nhiệt.",
+        "vocabNotes": [
+          {
+            "termEn": "waste heat",
+            "meaningInContextVi": "nhiệt lượng thừa thải ra môi trường từ máy móc",
+            "simpleEn": "extra heat produced as a byproduct by engines or cooling units",
+            "collocationEn": "emit waste heat"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Urban climatology confirms that low-albedo surfaces, reduced evapotranspiration, canyon geometry, and anthropogenic heat drive the urban heat island effect.",
+    "sources": [
+      {
+        "title": "Urban heat island effect",
+        "publisher": "NASA Earth Observatory / US EPA",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-049-1",
+        "type": "cause_effect",
+        "promptEn": "Why is the urban heat island effect often strongest after sunset?",
+        "promptVi": "Vì sao hiệu ứng đảo nhiệt đô thị thường thể hiện rõ nhất sau khi Mặt Trời lặn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Rural areas turn on outdoor cooling fans every evening"
+          },
+          {
+            "id": "b",
+            "textEn": "Buildings and roads release stored daytime heat slowly while narrow streets block cooling breezes"
+          },
+          {
+            "id": "c",
+            "textEn": "Asphalt becomes reflective only during nighttime hours"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Dense materials slowly release heat absorbed during the day, and tall buildings prevent winds from carrying that warmth away.",
+        "explanationVi": "Vật liệu đặc chắc nhả dần nhiệt đã tích ban ngày, trong khi nhà cao tầng chắn gió nên hơi nóng khó thoát đi."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What practical changes like tree corridors or lighter-colored roofs could cool your own neighborhood?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Rapid urbanization is making many major cities dangerously hot during summer months. What are the main causes of rising urban temperatures, and what measures should city planners take?",
+      "speakingPart3Questions": [
+        "How important are public parks and green spaces in densely populated cities?"
+      ],
+      "playbookIdeaKeywords": [
+        "urban heat island",
+        "green infrastructure",
+        "reflective surfaces",
+        "microclimate cooling"
+      ],
+      "playbookSentencePatterns": [
+        "Replacing heat-absorbing pavement with shaded tree canopies can lower neighborhood temperatures noticeably at night."
+      ]
+    }
+  },
+  {
+    "id": "world-050",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "How did the Columbian Exchange reshape global diets after 1492?",
+    "questionHookEn": "Can you imagine Italian cooking without tomatoes or Irish history without potatoes? Before 1492, neither existed in Europe.",
+    "questionHookVi": "Bạn có hình dung được ẩm thực Ý thiếu cà chua hay lịch sử Ireland thiếu khoai tây không? Trước năm 1492, cả hai đều chưa từng có mặt ở châu Âu.",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-057",
+    "sections": [
+      {
+        "id": "seg-world-050-1",
+        "originalEn": "After transoceanic voyages linked the Americas with Afro-Eurasia in the late fifteenth century, crops, animals, and microbes began crossing oceans on an unprecedented scale. Historians call this biological transfer the Columbian Exchange. Maize, potatoes, cassava, tomatoes, cacao, and chili peppers traveled outward from the Americas, while wheat, sugarcane, coffee, cattle, and horses moved in the opposite direction.",
+        "simpleEn": "After ships connected the Americas with Europe, Africa, and Asia in 1492, plants and animals moved across the oceans. Foods like corn, potatoes, and tomatoes left the Americas, while wheat, coffee, and cattle arrived there.",
+        "meaningChunks": [
+          {
+            "chunkEn": "on an unprecedented scale",
+            "roleOrMeaningVi": "nhấn mạnh quy mô trao đổi chưa từng có tiền lệ trong lịch sử nhân loại",
+            "simpleNoteEn": "at a size never seen before"
+          },
+          {
+            "chunkEn": "moved in the opposite direction",
+            "roleOrMeaningVi": "chỉ dòng chuyển dịch hai chiều giữa hai bán cầu",
+            "simpleNoteEn": "traveled the other way across the Atlantic"
+          }
+        ],
+        "viMeaning": "Sau khi các chuyến vượt đại dương nối liền châu Mỹ với châu Phi, châu Âu và châu Á vào cuối thế kỷ XV, cây trồng, vật nuôi và vi sinh vật bắt đầu vượt biển ở quy mô chưa từng có. Các nhà sử học gọi cuộc trao đổi sinh học này là Trao đổi Columbia. Ngô, khoai tây, sắn, cà chua, ca cao và ớt từ châu Mỹ lan ra thế giới, trong khi lúa mì, mía, cà phê, gia súc và ngựa đi theo chiều ngược lại.",
+        "vocabNotes": [
+          {
+            "termEn": "unprecedented",
+            "meaningInContextVi": "chưa từng xảy ra trước đó ở mức độ này",
+            "simpleEn": "never having happened or existed before",
+            "collocationEn": "on an unprecedented scale"
+          },
+          {
+            "termEn": "staple crop",
+            "meaningInContextVi": "cây lương thực chủ lực nuôi sống dân số",
+            "simpleEn": "a main food plant that a large population eats every day",
+            "collocationEn": "become a vital staple crop"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-050-2",
+        "originalEn": "Calorie-dense American crops transformed agriculture across the Old World. Potatoes thrived in cool, rocky European soils where wheat struggled, while cassava and maize supported rapid population growth across parts of Africa and Asia. Yet the same exchange carried devastating consequences: Afro-Eurasian infectious diseases decimated Indigenous populations in the Americas, and plantation demand for sugar and cotton fueled the brutal transatlantic slave trade.",
+        "simpleEn": "American crops like potatoes and corn produced more food per acre and helped populations grow in Europe, Africa, and Asia. At the same time, Old World diseases killed millions of Indigenous Americans, and plantation crops drove the slave trade.",
+        "meaningChunks": [
+          {
+            "chunkEn": "Calorie-dense American crops",
+            "roleOrMeaningVi": "chỉ các giống cây trồng giàu năng lượng giúp cung cấp nhiều lương thực trên cùng diện tích đất",
+            "simpleNoteEn": "food plants packed with energy per acre"
+          },
+          {
+            "chunkEn": "carried devastating consequences",
+            "roleOrMeaningVi": "chuyển ý sang mặt bi kịch về dịch bệnh và nô lệ đi kèm cuộc trao đổi",
+            "simpleNoteEn": "brought severe and tragic results alongside food"
+          }
+        ],
+        "viMeaning": "Những cây trồng giàu năng lượng từ châu Mỹ đã làm thay đổi nền nông nghiệp Cựu Thế giới. Khoai tây phát triển tốt trên đất lạnh nhiều đá ở châu Âu nơi lúa mì khó sống, còn sắn và ngô góp phần thúc đẩy tăng trưởng dân số nhanh ở nhiều vùng châu Phi và châu Á. Tuy vậy, chính cuộc trao đổi đó cũng kéo theo hậu quả tàn khốc: dịch bệnh truyền nhiễm từ Cựu Thế giới tàn phá cộng đồng bản địa châu Mỹ, và nhu cầu trồng mía, bông đã thúc đẩy nạn buôn bán nô lệ vượt Đại Tây Dương.",
+        "vocabNotes": [
+          {
+            "termEn": "decimate",
+            "meaningInContextVi": "làm suy giảm nghiêm trọng hoặc tàn phá phần lớn",
+            "simpleEn": "to kill or destroy a huge proportion of a population",
+            "collocationEn": "decimate local populations"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Historical demography and archaeobotany confirm the post-1492 global dispersal of New World and Old World species along with severe epidemiological impacts.",
+    "sources": [
+      {
+        "title": "The Columbian Exchange",
+        "publisher": "Britannica / National Humanities Center",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-050-1",
+        "type": "inference",
+        "promptEn": "Why did potatoes have such a strong impact on European agriculture?",
+        "promptVi": "Vì sao cây khoai tây tạo ra tác động mạnh mẽ đến nông nghiệp châu Âu?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They grew well in cool, rocky soils where wheat produced less food"
+          },
+          {
+            "id": "b",
+            "textEn": "They could grow directly in saltwater along Atlantic beaches"
+          },
+          {
+            "id": "c",
+            "textEn": "They were already native to northern Europe before 1492"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Potatoes produced high calories on cool and rocky land that was less suitable for wheat.",
+        "explanationVi": "Khoai tây cho nhiều năng lượng ngay cả trên vùng đất lạnh và nhiều đá vốn kém thuận lợi cho lúa mì."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Which dishes that feel deeply traditional in your country actually rely on ingredients from other continents?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Global trade has changed what people eat around the world. Do the benefits of sharing ingredients and food traditions across borders outweigh the loss of purely local diets?",
+      "speakingPart3Questions": [
+        "How does food reflect the history of migration and trade in a country?"
+      ],
+      "playbookIdeaKeywords": [
+        "agricultural exchange",
+        "food globalization",
+        "staple crops",
+        "unintended historical impact"
+      ],
+      "playbookSentencePatterns": [
+        "What appears to be a purely local cuisine is often the result of centuries of cross-continental exchange."
+      ]
+    }
+  },
+  {
+    "id": "world-051",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "Why do rivers rarely flow in straight lines and instead form winding meanders?",
+    "questionHookEn": "Even across completely flat valleys, rivers bend into dramatic S-shaped loops. Why does flowing water refuse to take the shortest path?",
+    "questionHookVi": "Ngay cả trên những thung lũng bằng phẳng, các dòng sông vẫn uốn khúc thành hình chữ S. Vì sao nước chảy lại không đi theo đường thẳng ngắn nhất?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-058",
+    "sections": [
+      {
+        "id": "seg-world-051-1",
+        "originalEn": "A perfectly straight river channel is unstable in nature. Any tiny obstacle, such as a fallen log, a firmer patch of clay, or an uneven riverbank, nudges the fastest current slightly toward one side. Once water strikes that outer bank harder, it erodes soil faster there while the slower water on the opposite inner bank drops sand and silt.",
+        "simpleEn": "No natural river stays straight for long. A small rock or bend pushes fast water against one bank, wearing it away, while slower water on the other side leaves sand behind.",
+        "meaningChunks": [
+          {
+            "chunkEn": "nudges the fastest current slightly toward one side",
+            "roleOrMeaningVi": "chỉ một lệch hướng nhỏ ban đầu làm dòng chảy mạnh dạt sang một bên bờ",
+            "simpleNoteEn": "pushes the main flow gently toward one edge"
+          },
+          {
+            "chunkEn": "drops sand and silt",
+            "roleOrMeaningVi": "nêu hiện tượng lắng đọng phù sa ở phía dòng chảy chậm",
+            "simpleNoteEn": "leaves sediment along the calm inner curve"
+          }
+        ],
+        "viMeaning": "Một lòng sông thẳng tắp rất khó duy trì ổn định trong tự nhiên. Bất kỳ vật cản nhỏ nào như khúc gỗ đổ, mảng đất sét cứng hơn hay bờ sông không đều đều đẩy dòng nước chảy xiết nhất hơi lệch sang một phía. Khi nước đập mạnh hơn vào bờ ngoài đó, nó xói mòn đất nhanh hơn, còn dòng chảy chậm ở bờ trong đối diện lại lắng đọng cát và bùn mịn.",
+        "vocabNotes": [
+          {
+            "termEn": "erode",
+            "meaningInContextVi": "bào mòn và cuốn trôi đất đá theo dòng chảy",
+            "simpleEn": "to gradually wear away rock or soil by water or wind",
+            "collocationEn": "erode the outer riverbank"
+          },
+          {
+            "termEn": "silt",
+            "meaningInContextVi": "phù sa hạt mịn lơ lửng trong nước sông",
+            "simpleEn": "fine sand and mud carried by flowing water",
+            "collocationEn": "deposit sand and silt"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-051-2",
+        "originalEn": "Over decades and centuries, this paired process of outer-bank erosion and inner-bank deposition exaggerates every curve into wide bends called meanders. Eventually, a loop can bend so tightly that floodwaters cut straight across its narrow neck, leaving behind a crescent-shaped oxbow lake separated from the main river.",
+        "simpleEn": "Over many years, erosion on the outside and sand buildup on the inside make curves bigger. Sometimes a loop gets so tight that the river cuts across it and leaves behind an oxbow lake.",
+        "meaningChunks": [
+          {
+            "chunkEn": "this paired process",
+            "roleOrMeaningVi": "tổng hợp hai cơ chế đi đôi: xói lở bờ ngoài và bồi tụ bờ trong",
+            "simpleNoteEn": "the combined action of erosion and buildup"
+          },
+          {
+            "chunkEn": "cut straight across its narrow neck",
+            "roleOrMeaningVi": "mô tả dòng lũ cắt ngang phần cổ hẹp của khúc uốn để tạo hồ móng ngựa",
+            "simpleNoteEn": "break directly through the tight base of a loop"
+          }
+        ],
+        "viMeaning": "Qua nhiều thập kỷ và thế kỷ, quá trình song hành giữa xói lở ở bờ ngoài và bồi tụ ở bờ trong khuếch đại từng chỗ uốn nhỏ thành những khúc quanh rộng gọi là khúc uốn sông. Cuối cùng, một vòng uốn có thể cong khép kín đến mức nước lũ xé thẳng qua phần cổ hẹp, để lại một hồ móng ngựa hình trăng khuyết tách khỏi dòng chính.",
+        "vocabNotes": [
+          {
+            "termEn": "deposition",
+            "meaningInContextVi": "sự bồi đắp, lắng tụ vật liệu do nước mang tới",
+            "simpleEn": "the natural dropping of sand, mud, or rocks carried by water",
+            "collocationEn": "erosion and deposition"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Fluvial geomorphology confirms helicoidal flow drives outer-bank cutbank erosion, inner-bank point-bar deposition, and oxbow cutoff formation.",
+    "sources": [
+      {
+        "title": "River meanders and oxbow lakes",
+        "publisher": "USGS / Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-051-1",
+        "type": "cause_effect",
+        "promptEn": "What happens on the inside curve of a river bend?",
+        "promptVi": "Điều gì xảy ra ở bờ trong của một khúc uốn sông?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Water moves more slowly and deposits sand and silt"
+          },
+          {
+            "id": "b",
+            "textEn": "Water speeds up and carves deep cliffs into solid rock"
+          },
+          {
+            "id": "c",
+            "textEn": "The river completely dries up during floods"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because water flows slower along the inner bend, it drops sand and silt while the faster outer edge erodes.",
+        "explanationVi": "Do nước ở bờ trong chảy chậm hơn nên cát và phù sa lắng xuống, trong khi bờ ngoài chảy nhanh bị xói mòn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why can building permanent homes or factories right next to a winding river be risky over long periods?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Human attempts to force rivers into straight concrete channels often create unexpected flood risks downstream. Why do people alter rivers, and should more space be given back to natural floodplains?",
+      "speakingPart3Questions": [
+        "How do major rivers shape where cities grow and how people travel?"
+      ],
+      "playbookIdeaKeywords": [
+        "river morphology",
+        "erosion and deposition",
+        "floodplain management",
+        "natural water dynamics"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than fighting natural water movement, modern flood planning often leaves room for rivers to shift and overflow safely."
+      ]
+    }
+  },
+  {
+    "id": "world-052",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "Why do some languages read from right to left while others read from left to right?",
+    "questionHookEn": "Why does English flow left to right, Arabic flow right to left, and traditional Chinese flow vertically?",
+    "questionHookVi": "Vì sao tiếng Anh viết từ trái sang phải, tiếng Ả Rập từ phải sang trái, còn chữ Hán cổ lại viết theo cột dọc?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-059",
+    "sections": [
+      {
+        "id": "seg-world-052-1",
+        "originalEn": "Early writing direction depended heavily on the tools and surfaces people used, along with the fact that most writers are right-handed. When ancient Phoenician and Aramaic scribes carved symbols onto stone with a hammer and chisel, holding the chisel in the left hand and striking with the right made moving from right to left comfortable and clear to read while carving.",
+        "simpleEn": "How people wrote depended on their tools and materials. When most right-handed carvers held a chisel in their left hand and hit it with a hammer in their right, carving from right to left was easier.",
+        "meaningChunks": [
+          {
+            "chunkEn": "depended heavily on the tools and surfaces",
+            "roleOrMeaningVi": "chỉ sự phụ thuộc vào bút, đục và chất liệu viết thời xưa",
+            "simpleNoteEn": "was shaped by what people wrote with and on"
+          },
+          {
+            "chunkEn": "made moving from right to left comfortable",
+            "roleOrMeaningVi": "giải thích thao tác tay tự nhiên giúp thợ khắc nhìn rõ chữ vừa chạm",
+            "simpleNoteEn": "matched how a right-handed carver holds tools"
+          }
+        ],
+        "viMeaning": "Chiều viết chữ thời sơ khai phụ thuộc nhiều vào dụng cụ và chất liệu, cùng với thực tế là phần lớn người viết thuận tay phải. Khi các thư lại Phoenicia và Aramaic cổ đại đục ký tự lên đá bằng búa và đục, việc cầm đục bằng tay trái và gõ búa bằng tay phải khiến thao tác từ phải sang trái thoải mái hơn và không bị che mất nét vừa khắc.",
+        "vocabNotes": [
+          {
+            "termEn": "scribe",
+            "meaningInContextVi": "người chép sách hoặc thư lại thời cổ đại",
+            "simpleEn": "a person in ancient times whose job was writing and copying records",
+            "collocationEn": "ancient scribes"
+          },
+          {
+            "termEn": "carve",
+            "meaningInContextVi": "chạm khắc chữ hoặc hình lên đá, gỗ",
+            "simpleEn": "to cut letters or shapes into stone or wood",
+            "collocationEn": "carve symbols onto stone"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-052-2",
+        "originalEn": "When writing shifted to ink on papyrus, parchment, and paper, right-to-left strokes could smudge under a right-handed writer's palm. Ancient Greek writers experimented with alternating lines before settling on left to right, which Latin and modern European scripts inherited. Meanwhile, Arabic and Hebrew kept the older Semitic right-to-left path, while narrow bamboo strips in early China encouraged vertical columns read from top to bottom.",
+        "simpleEn": "Later, when people wrote with ink on paper, moving left to right stopped their right hand from smearing wet ink. Greek and Latin adopted left to right, Arabic and Hebrew kept right to left, and Chinese bamboo strips favored top-to-bottom columns.",
+        "meaningChunks": [
+          {
+            "chunkEn": "could smudge under a right-handed writer's palm",
+            "roleOrMeaningVi": "giải thích nhược điểm lem mực khi dùng bút lông hoặc bút mực trên giấy",
+            "simpleNoteEn": "wet ink would smear under the hand"
+          },
+          {
+            "chunkEn": "encouraged vertical columns",
+            "roleOrMeaningVi": "nêu mối liên hệ giữa thẻ tre hẹp thời cổ với kiểu viết dọc từ trên xuống",
+            "simpleNoteEn": "made top-to-bottom lines practical on thin bamboo"
+          }
+        ],
+        "viMeaning": "Khi việc viết chuyển sang dùng mực trên giấy cói, da thuộc và giấy, nét viết từ phải sang trái dễ bị lòng bàn tay phải quệt làm lem mực. Người Hy Lạp cổ từng thử viết luân phiên hai chiều trước khi cố định chiều từ trái sang phải, rồi chữ Latinh và các chữ viết châu Âu kế thừa thói quen này. Trong khi đó, tiếng Ả Rập và Do Thái giữ truyền thống Semitic từ phải sang trái, còn các thẻ tre hẹp ở Trung Hoa xưa lại khuyến khích viết thành cột dọc từ trên xuống dưới.",
+        "vocabNotes": [
+          {
+            "termEn": "smudge",
+            "meaningInContextVi": "làm nhòe, làm lem vết mực ướt",
+            "simpleEn": "to blur or smear wet ink by touching it",
+            "collocationEn": "smudge wet ink"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Epigraphy and paleography confirm that Semitic scripts ran right-to-left, early Greek transitioned from boustrophedon to left-to-right, and early Chinese bamboo slips shaped vertical layout.",
+    "sources": [
+      {
+        "title": "History of writing direction and scripts",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-052-1",
+        "type": "cause_effect",
+        "promptEn": "Why did writing with ink on paper favor moving from left to right for right-handed people?",
+        "promptVi": "Vì sao viết bằng mực trên giấy lại thuận tiện hơn theo chiều từ trái sang phải đối với người thuận tay phải?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It prevented the writer's hand from dragging over wet ink and smudging it"
+          },
+          {
+            "id": "b",
+            "textEn": "Paper sheets could only be folded from left to right"
+          },
+          {
+            "id": "c",
+            "textEn": "Ink dried instantly whenever it touched European parchment"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Moving left to right keeps a right hand ahead of the fresh ink instead of brushing across wet words.",
+        "explanationVi": "Viết từ trái sang phải giúp bàn tay phải di chuyển ra vùng giấy trống, không đè lên phần chữ vừa viết còn ướt mực."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do digital screens and international software design handle both left-to-right and right-to-left scripts today?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Digital communication often favors a few global languages and writing systems. Should governments actively fund the preservation of diverse scripts and minority languages?",
+      "speakingPart3Questions": [
+        "In what ways does a society's writing system reflect its history and culture?"
+      ],
+      "playbookIdeaKeywords": [
+        "writing systems",
+        "material culture",
+        "linguistic diversity",
+        "historical adaptation"
+      ],
+      "playbookSentencePatterns": [
+        "Even small details of everyday culture, such as how we read a page, are rooted in practical tools from the past."
+      ]
+    }
+  },
+  {
+    "id": "world-053",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "Why does thawing Arctic permafrost create a feedback loop for global warming?",
+    "questionHookEn": "Locked inside frozen northern soil lies more carbon than humans have burned since the Industrial Revolution. What happens when that ground begins to thaw?",
+    "questionHookVi": "Bên trong lớp đất đóng băng vĩnh cửu ở phương Bắc chứa lượng carbon lớn hơn cả lượng con người đã đốt từ thời Cách mạng Công nghiệp. Điều gì xảy ra khi lớp đất này tan ra?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-056",
+    "sections": [
+      {
+        "id": "seg-world-053-1",
+        "originalEn": "Permafrost is ground, including soil, rock, and buried organic remains, that stays continuously frozen for at least two consecutive years across northern regions such as Siberia, Alaska, and northern Canada. Over tens of thousands of years, dead roots, mosses, and ancient animals froze before microbes could fully decompose them. Today, Arctic permafrost holds roughly twice as much carbon as the entire atmosphere.",
+        "simpleEn": "Permafrost is ground that stays frozen for two years or longer in cold northern areas. Dead plants and animals froze before rotting, locking roughly twice as much carbon underground as is currently in the air.",
+        "meaningChunks": [
+          {
+            "chunkEn": "stays continuously frozen for at least two consecutive years",
+            "roleOrMeaningVi": "định nghĩa chuẩn về mặt khoa học của đất đóng băng vĩnh cửu",
+            "simpleNoteEn": "remains below freezing through at least two full years"
+          },
+          {
+            "chunkEn": "before microbes could fully decompose them",
+            "roleOrMeaningVi": "giải thích lý do xác thực vật và động vật được bảo tồn chứa lượng lớn carbon",
+            "simpleNoteEn": "cold stopped bacteria from breaking down the remains"
+          }
+        ],
+        "viMeaning": "Đất đóng băng vĩnh cửu là lớp đất, đá và tàn tích hữu cơ duy trì trạng thái đóng băng liên tục ít nhất hai năm liền ở các vùng phía bắc như Siberia, Alaska và bắc Canada. Qua hàng chục nghìn năm, rễ cây, rêu và xác động vật cổ bị đóng băng trước khi vi sinh vật kịp phân hủy hoàn toàn. Hiện nay, tầng đất đóng băng Bắc Cực giữ lượng carbon nhiều gấp khoảng hai lần toàn bộ khí quyển.",
+        "vocabNotes": [
+          {
+            "termEn": "decompose",
+            "meaningInContextVi": "phân hủy chất hữu cơ thành các chất đơn giản hơn",
+            "simpleEn": "to rot and break down naturally through bacteria or fungi",
+            "collocationEn": "decompose organic matter"
+          },
+          {
+            "termEn": "consecutive",
+            "meaningInContextVi": "liên tiếp không bị ngắt quãng",
+            "simpleEn": "following one right after another without a break",
+            "collocationEn": "two consecutive years"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-053-2",
+        "originalEn": "Because the Arctic is warming several times faster than the global average, deep permafrost layers are thawing. As frozen organic matter wakes up microbes in wet, oxygen-poor soils, decomposition releases both carbon dioxide and methane, a potent heat-trapping gas. Those added emissions accelerate atmospheric warming, which in turn thaws even more permafrost in a self-reinforcing climate feedback loop.",
+        "simpleEn": "As the Arctic warms quickly, permafrost melts and microbes begin breaking down old plant matter. This releases carbon dioxide and methane into the sky, which warms the planet more and melts even more frozen ground.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a potent heat-trapping gas",
+            "roleOrMeaningVi": "chỉ khí methane có khả năng giữ nhiệt mạnh trong bầu khí quyển",
+            "simpleNoteEn": "a strong greenhouse gas that holds heat"
+          },
+          {
+            "chunkEn": "a self-reinforcing climate feedback loop",
+            "roleOrMeaningVi": "vòng lặp tự khuếch đại: nóng lên làm tan băng, tan băng lại gây nóng thêm",
+            "simpleNoteEn": "a cycle where warming causes changes that create further warming"
+          }
+        ],
+        "viMeaning": "Do Bắc Cực đang ấm lên nhanh gấp nhiều lần mức trung bình toàn cầu, các lớp đất đóng băng sâu bắt đầu tan chảy. Khi chất hữu cơ rã đông đánh thức vi sinh vật trong đất ẩm thiếu oxy, quá trình phân hủy giải phóng cả khí carbon dioxide lẫn methane, một loại khí giữ nhiệt rất mạnh. Lượng khí thải tăng thêm này đẩy nhanh tốc độ nóng lên toàn cầu, và đến lượt nó lại làm tan nhiều đất đóng băng hơn theo một vòng phản hồi tự khuếch đại.",
+        "vocabNotes": [
+          {
+            "termEn": "feedback loop",
+            "meaningInContextVi": "vòng phản hồi khiến một xu hướng tự củng cố thêm",
+            "simpleEn": "a cycle in which a result feeds back to strengthen its own cause",
+            "collocationEn": "self-reinforcing feedback loop"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "IPCC and Arctic monitoring assessments confirm permafrost stores roughly 1,400 to 1,600 gigatons of organic carbon and emits CO2 and CH4 upon thaw.",
+    "sources": [
+      {
+        "title": "Permafrost and the global carbon cycle",
+        "publisher": "NOAA / IPCC",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-053-1",
+        "type": "cause_effect",
+        "promptEn": "Why does thawing permafrost amplify global warming?",
+        "promptVi": "Vì sao sự tan chảy của đất đóng băng vĩnh cửu lại khuếch đại hiện tượng nóng lên toàn cầu?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Thawed soil stops all northern plants from performing photosynthesis"
+          },
+          {
+            "id": "b",
+            "textEn": "Microbes break down newly thawed organic matter, releasing carbon dioxide and methane that trap more heat"
+          },
+          {
+            "id": "c",
+            "textEn": "Melting ice immediately turns Arctic seawater into solid rock"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Once frozen remains thaw, microbes decompose them and release greenhouse gases, causing extra warming.",
+        "explanationVi": "Khi lớp đất chứa tàn tích hữu cơ rã đông, vi sinh vật phân hủy chúng và giải phóng khí nhà kính làm Trái Đất nóng thêm."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do distant changes in the Arctic matter to people living in tropical or temperate countries?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some people argue that protecting polar ecosystems is less urgent than solving city pollution. To what extent do you agree or disagree?",
+      "speakingPart3Questions": [
+        "How can international cooperation address climate tipping points that lie outside single national borders?"
+      ],
+      "playbookIdeaKeywords": [
+        "permafrost thaw",
+        "climate feedback loop",
+        "methane emissions",
+        "Arctic amplification"
+      ],
+      "playbookSentencePatterns": [
+        "Cutting human emissions early is vital because natural carbon stores can turn into additional warming sources once triggered."
+      ]
+    }
+  },
+  {
+    "id": "world-054",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "Why was salt once valuable enough to shape trade routes and city locations?",
+    "questionHookEn": "Today a bag of table salt costs almost nothing. Why did ancient armies, kings, and camel caravans cross deserts just to control it?",
+    "questionHookVi": "Ngày nay một túi muối ăn có giá rất rẻ. Vì sao các đội quân, nhà vua và đoàn lạc đà thời xưa lại vượt sa mạc chỉ để kiểm soát nguồn muối?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-057",
+    "sections": [
+      {
+        "id": "seg-world-054-1",
+        "originalEn": "Before refrigerators existed, fresh meat, fish, and vegetables spoiled quickly in warm weather. Salt solved that crisis by drawing moisture out of food and stopping bacteria from multiplying. Because preserved food kept armies fed on long marches and sailors alive on ocean voyages, controlling salt mines or coastal salt pans meant holding real political power.",
+        "simpleEn": "Before fridges were invented, food went bad fast. Salt pulled water out of meat and fish so bacteria could not grow, helping armies and sailors carry food on long trips.",
+        "meaningChunks": [
+          {
+            "chunkEn": "drawing moisture out of food",
+            "roleOrMeaningVi": "chỉ cơ chế muối hút ẩm khiến vi khuẩn không thể sinh sôi",
+            "simpleNoteEn": "pulling water out so food stays safe"
+          },
+          {
+            "chunkEn": "holding real political power",
+            "roleOrMeaningVi": "nhấn mạnh giá trị chiến lược của nguồn muối đối với nhà nước cổ đại",
+            "simpleNoteEn": "gaining strong economic and military control"
+          }
+        ],
+        "viMeaning": "Trước khi tủ lạnh ra đời, thịt, cá và rau củ tươi rất nhanh hỏng trong thời tiết ấm. Muối giải quyết bài toán này bằng cách hút hơi ẩm khỏi thực phẩm và ngăn vi khuẩn sinh sôi. Nhờ thực phẩm ướp muối giúp nuôi quân trên những cuộc hành quân dài và giữ thủy thủ sống sót qua hành trình vượt biển, việc kiểm soát mỏ muối hay ruộng muối ven biển đồng nghĩa với nắm giữ quyền lực chính trị thực sự.",
+        "vocabNotes": [
+          {
+            "termEn": "spoil",
+            "meaningInContextVi": "bị ôi thiu, hư hỏng không còn ăn được",
+            "simpleEn": "when food decays and becomes unsafe to eat",
+            "collocationEn": "prevent food from spoiling"
+          },
+          {
+            "termEn": "preserve",
+            "meaningInContextVi": "bảo quản giữ thực phẩm dùng được lâu",
+            "simpleEn": "to treat food so it stays fresh and safe for months",
+            "collocationEn": "preserve meat with salt"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-054-2",
+        "originalEn": "Inland regions far from the sea had to trade gold, grain, or cloth for heavy slabs of rock salt. Ancient routes like Rome's Via Salaria, literally the Salt Road, and trans-Saharan camel caravans through Timbuktu grew around this trade. Even the English word 'salary' traces back to the Latin word 'salarium', linked to salt allowances or pay in Roman times.",
+        "simpleEn": "Inland towns traded valuable goods for salt blocks. Famous roads in Italy and desert camel routes in Africa grew from salt trading, and the word 'salary' comes from the Latin word for salt.",
+        "meaningChunks": [
+          {
+            "chunkEn": "heavy slabs of rock salt",
+            "roleOrMeaningVi": "mô tả các tảng muối mỏ được cắt thành khối vuông để vận chuyển bằng lạc đà",
+            "simpleNoteEn": "large solid blocks of mined salt"
+          },
+          {
+            "chunkEn": "traces back to the Latin word",
+            "roleOrMeaningVi": "nêu nguồn gốc từ vựng lịch sử của từ 'salary'",
+            "simpleNoteEn": "has its linguistic roots in ancient Latin"
+          }
+        ],
+        "viMeaning": "Những vùng sâu trong lục địa xa biển phải đổi vàng, ngũ cốc hoặc vải vóc lấy từng tảng muối mỏ nặng nề. Các tuyến đường cổ như Via Salaria ở La Mã, nghĩa đen là Con đường Muối, hay các đoàn lạc đà xuyên Sahara qua Timbuktu đã phát triển quanh hoạt động buôn muối. Thậm chí từ tiếng Anh 'salary' (tiền lương) cũng bắt nguồn từ từ Latinh 'salarium', gắn với khoản phụ cấp hoặc tiền công liên quan đến muối thời La Mã.",
+        "vocabNotes": [
+          {
+            "termEn": "caravan",
+            "meaningInContextVi": "đoàn thương nhân cùng lạc đà hoặc ngựa thồ đi qua sa mạc",
+            "simpleEn": "a group of traders traveling together across a desert with animals",
+            "collocationEn": "trans-Saharan camel caravans"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Economic history and etymology confirm salt's osmotic preservation role, Roman Via Salaria and trans-Saharan salt routes, and the Latin root salarium.",
+    "sources": [
+      {
+        "title": "Salt in history and trade",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-054-1",
+        "type": "paraphrase_match",
+        "promptEn": "Why was salt so critical to ancient armies and sailors?",
+        "promptVi": "Vì sao muối từng đóng vai trò thiết yếu đối với quân đội và thủy thủ thời cổ đại?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It kept meat and fish edible for long journeys without refrigeration"
+          },
+          {
+            "id": "b",
+            "textEn": "It was used as fuel to power ancient steam ships"
+          },
+          {
+            "id": "c",
+            "textEn": "It turned seawater directly into fresh drinking water"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Salt removed moisture from food so bacteria could not spoil supplies during long travels.",
+        "explanationVi": "Muối hút ẩm giúp ngăn vi khuẩn phát triển, giữ lương thực không bị hỏng trong những chuyến đi dài."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What modern everyday resource is so essential that countries compete for reliable access to it?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Throughout history, access to essential natural resources has shaped where cities develop and how nations trade. How has modern technology changed the importance of geography in trade?",
+      "speakingPart3Questions": [
+        "Why do people often overlook everyday essentials until a supply shortage happens?"
+      ],
+      "playbookIdeaKeywords": [
+        "ancient trade routes",
+        "food preservation",
+        "strategic resources",
+        "historical commerce"
+      ],
+      "playbookSentencePatterns": [
+        "Before modern preservation technology, a simple mineral could shape entire trade networks and state budgets."
+      ]
+    }
+  },
+  {
+    "id": "world-055",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "How can two cities at the same latitude have completely different climates?",
+    "questionHookEn": "London sits farther north than snowy Montreal, yet London's winters are mild and rainy. Why does latitude alone not decide a city's weather?",
+    "questionHookVi": "London nằm xa về phía bắc hơn cả thành phố Montreal đầy tuyết, nhưng mùa đông ở London lại ôn hòa và nhiều mưa. Vì sao vĩ độ không tự quyết định khí hậu?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-058",
+    "sections": [
+      {
+        "id": "seg-world-055-1",
+        "originalEn": "Latitude determines how strongly sunlight hits a region, but oceans and winds move huge amounts of heat across the map. Water heats up and cools down much more slowly than solid rock or soil. Because coastal cities sit beside vast heat reservoirs, oceans soften extreme summer heat and winter cold, whereas cities deep inside continents face sharper seasonal swings.",
+        "simpleEn": "Sunlight depends on latitude, yet oceans also move heat around Earth. Water warms and cools slowly, so coastal cities stay milder than inland cities far from the sea.",
+        "meaningChunks": [
+          {
+            "chunkEn": "vast heat reservoirs",
+            "roleOrMeaningVi": "ví đại dương như kho dự trữ nhiệt khổng lồ giúp điều hòa nhiệt độ",
+            "simpleNoteEn": "huge oceans that store and release warmth slowly"
+          },
+          {
+            "chunkEn": "face sharper seasonal swings",
+            "roleOrMeaningVi": "nêu đặc trưng biên độ nhiệt mùa đông và mùa hè chênh lệch lớn ở vùng sâu trong lục địa",
+            "simpleNoteEn": "experience much hotter summers and colder winters"
+          }
+        ],
+        "viMeaning": "Vĩ độ quyết định cường độ ánh nắng chiếu tới một vùng, nhưng đại dương và gió lại vận chuyển lượng nhiệt khổng lồ trên bản đồ. Nước nóng lên và nguội đi chậm hơn nhiều so với đất đá. Vì các thành phố ven biển nằm cạnh những kho dự trữ nhiệt mênh mông, đại dương làm dịu cái nóng mùa hè lẫn cái lạnh mùa đông, trong khi các thành phố sâu trong lục địa chịu biên độ nhiệt theo mùa khắc nghiệt hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "reservoir",
+            "meaningInContextVi": "bể chứa hoặc nguồn dự trữ lớn (nước hoặc nhiệt)",
+            "simpleEn": "a large natural or artificial store of water or energy",
+            "collocationEn": "heat reservoir"
+          },
+          {
+            "termEn": "seasonal swings",
+            "meaningInContextVi": "sự dao động nhiệt độ mạnh giữa các mùa",
+            "simpleEn": "big changes in temperature between summer and winter",
+            "collocationEn": "sharp seasonal swings"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-055-2",
+        "originalEn": "Prevailing winds and ocean currents add a second major difference. Warm surface currents flowing northward in the Atlantic bring mild air across Western Europe via westerly winds, keeping ports ice-free much farther north than eastern Canada. Meanwhile, elevation and nearby mountains also reshape local weather, showing why climate depends on a combination of latitude, ocean currents, altitude, and distance from the sea.",
+        "simpleEn": "Winds and ocean currents also carry warmth. Warm Atlantic currents and west winds keep Western Europe mild in winter, while eastern Canada at the same latitude freezes. Height above sea level also makes places cooler.",
+        "meaningChunks": [
+          {
+            "chunkEn": "Prevailing winds and ocean currents",
+            "roleOrMeaningVi": "chỉ hai yếu tố khí tượng hải dương chủ đạo thổi và dẫn nhiệt theo hướng ổn định",
+            "simpleNoteEn": "steady global winds and moving sea currents"
+          },
+          {
+            "chunkEn": "depends on a combination of",
+            "roleOrMeaningVi": "tổng kết nhiều nhân tố địa lý cùng chi phối khí hậu địa phương",
+            "simpleNoteEn": "is shaped by several factors working together"
+          }
+        ],
+        "viMeaning": "Gió thịnh hành và hải lưu tạo thêm sự khác biệt lớn thứ hai. Các dòng hải lưu ấm chảy lên phía bắc Đại Tây Dương mang không khí ôn hòa tới Tây Âu theo đới gió tây, giúp nhiều cảng biển không bị đóng băng dù ở vĩ độ cao hơn miền đông Canada. Bên cạnh đó, độ cao địa hình và các dãy núi lân cận cũng định hình thời tiết địa phương, cho thấy khí hậu phụ thuộc vào sự kết hợp giữa vĩ độ, hải lưu, độ cao và khoảng cách tới biển.",
+        "vocabNotes": [
+          {
+            "termEn": "ocean current",
+            "meaningInContextVi": "dòng hải lưu chảy liên tục trong đại dương",
+            "simpleEn": "a continuous, directed stream of seawater moving across an ocean",
+            "collocationEn": "warm ocean currents"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Climatology confirms maritime thermal inertia, North Atlantic heat transport with westerly winds, and continentality create large temperature contrasts at equal latitudes.",
+    "sources": [
+      {
+        "title": "Controls of climate: Latitude, ocean currents, and continentality",
+        "publisher": "NOAA / Met Office",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-055-1",
+        "type": "inference",
+        "promptEn": "Why do coastal cities generally have smaller temperature differences between summer and winter than inland cities?",
+        "promptVi": "Vì sao thành phố ven biển thường ít chênh lệch nhiệt độ giữa mùa hè và mùa đông hơn thành phố sâu trong lục địa?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Oceans warm up and cool down much more slowly than land, moderating air temperatures"
+          },
+          {
+            "id": "b",
+            "textEn": "Coastal cities receive fewer hours of winter darkness than inland cities"
+          },
+          {
+            "id": "c",
+            "textEn": "Land surfaces store heat longer than deep seawater"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because water changes temperature slowly, nearby seas keep summers cooler and winters warmer along coasts.",
+        "explanationVi": "Do nước biển nóng lên và nguội đi chậm hơn đất liền nên vùng ven biển mát hơn vào mùa hè và ấm hơn vào mùa đông."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "If ocean currents shifted noticeably over future decades, how might coastal cities have to adapt?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Extreme weather events are affecting regions that used to have predictable, mild climates. Should governments focus more on adapting local infrastructure or reducing global emissions?",
+      "speakingPart3Questions": [
+        "How does local climate influence the lifestyle and clothing habits of people in your country?"
+      ],
+      "playbookIdeaKeywords": [
+        "maritime climate",
+        "ocean currents",
+        "continentality",
+        "geographical factors"
+      ],
+      "playbookSentencePatterns": [
+        "Although two cities share the same latitude, ocean currents and distance from the coast can give them completely different winters."
+      ]
+    }
+  },
+  {
+    "id": "world-056",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "Why do traditional spicy cuisines appear most often in warmer climates?",
+    "questionHookEn": "Why are cuisines from Thailand, Mexico, and southern India rich in chili, garlic, and spices, while northern European traditional dishes are much milder?",
+    "questionHookVi": "Vì sao ẩm thực truyền thống của Thái Lan, Mexico hay miền nam Ấn Độ lại đậm vị ớt, tỏi và gia vị, trong khi món cổ truyền Bắc Âu thường nhẹ vị hơn?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-059",
+    "sections": [
+      {
+        "id": "seg-world-056-1",
+        "originalEn": "Before modern refrigeration, bacteria multiplied rapidly in meat and cooked dishes in hot tropical climates. Biologists who analyzed thousands of traditional recipes from dozens of countries noticed a clear pattern: dishes from hotter regions contain more spices, especially antimicrobial ingredients such as garlic, onion, chili pepper, and turmeric. Compounds in these plants evolved partly to defend the plants themselves against fungi and microbes.",
+        "simpleEn": "In hot climates, food spoils fast because bacteria grow quickly. Studies of thousands of old recipes found that warmer countries use more spices like garlic and chili, which contain natural chemicals that slow down bacteria.",
+        "meaningChunks": [
+          {
+            "chunkEn": "noticed a clear pattern",
+            "roleOrMeaningVi": "chỉ xu hướng thống kê rõ rệt khi so sánh công thức nấu ăn giữa các vùng khí hậu",
+            "simpleNoteEn": "found a consistent trend across many recipes"
+          },
+          {
+            "chunkEn": "defend the plants themselves against fungi and microbes",
+            "roleOrMeaningVi": "giải thích nguồn gốc sinh học của hợp chất cay nồng như cơ chế tự vệ của cây",
+            "simpleNoteEn": "protect wild plants from mold and germs"
+          }
+        ],
+        "viMeaning": "Trước thời đại tủ lạnh, vi khuẩn sinh sôi rất nhanh trong thịt và thức ăn nấu chín ở vùng khí hậu nhiệt đới nóng bức. Khi phân tích hàng nghìn công thức món ăn truyền thống từ hàng chục quốc gia, các nhà sinh học nhận thấy một quy luật rõ rệt: món ăn ở vùng nóng hơn dùng nhiều gia vị hơn, đặc biệt là những nguyên liệu kháng khuẩn như tỏi, hành, ớt và nghệ. Các hợp chất trong những loài cây này vốn tiến hóa một phần để tự bảo vệ cây trước nấm mốc và vi khuẩn.",
+        "vocabNotes": [
+          {
+            "termEn": "antimicrobial",
+            "meaningInContextVi": "có tác dụng ức chế hoặc tiêu diệt vi sinh vật gây hại",
+            "simpleEn": "able to kill or slow down tiny germs like bacteria",
+            "collocationEn": "antimicrobial compounds"
+          },
+          {
+            "termEn": "compound",
+            "meaningInContextVi": "hợp chất hóa học tự nhiên có trong thực vật",
+            "simpleEn": "a chemical substance formed from two or more elements",
+            "collocationEn": "active plant compounds"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-056-2",
+        "originalEn": "Of course, food safety is only part of the story. Tropical ecosystems naturally grow a wider variety of aromatic herbs and spice plants, making them cheaper and fresher locally. Spicy food can also trigger sweating, which cools the skin slightly in warm air, while culinary traditions turn practical survival habits into proud cultural identity passed down across generations.",
+        "simpleEn": "Warm regions also grow more spice plants naturally, so people had easy access to them. Eating spicy dishes can make people sweat and cool down slightly, and over time those cooking habits became part of local culture.",
+        "meaningChunks": [
+          {
+            "chunkEn": "only part of the story",
+            "roleOrMeaningVi": "cụm chuyển ý khéo léo cho thấy còn nhiều yếu tố bổ sung ngoài việc bảo quản thực phẩm",
+            "simpleNoteEn": "one reason among several others"
+          },
+          {
+            "chunkEn": "turn practical survival habits into proud cultural identity",
+            "roleOrMeaningVi": "diễn đạt quá trình thói quen sinh tồn thực dụng trở thành bản sắc ẩm thực tự hào",
+            "simpleNoteEn": "transform useful daily habits into cherished traditions"
+          }
+        ],
+        "viMeaning": "Tất nhiên, an toàn thực phẩm chỉ là một phần của câu chuyện. Hệ sinh thái nhiệt đới vốn trồng được nhiều loại thảo mộc và cây gia vị đa dạng hơn, khiến chúng rẻ và tươi ngon ngay tại địa phương. Món cay cũng có thể kích thích đổ mồ hôi giúp làm mát da nhẹ trong không khí nóng, còn truyền thống ẩm thực đã biến những thói quen sinh tồn thực tế thành bản sắc văn hóa đáng tự hào qua nhiều thế hệ.",
+        "vocabNotes": [
+          {
+            "termEn": "aromatic",
+            "meaningInContextVi": "có mùi thơm nồng dễ nhận biết (thảo mộc, gia vị)",
+            "simpleEn": "having a pleasant, strong, distinctive smell",
+            "collocationEn": "aromatic herbs and spices"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Comparative food-science research confirms higher spice diversity and antimicrobial plant use in warmer climates alongside local botanical availability.",
+    "sources": [
+      {
+        "title": "Darwinian gastronomy: Why we use spices",
+        "publisher": "Cornell University / Royal Society",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-056-1",
+        "type": "inference",
+        "promptEn": "According to the article, why do both climate and local ecosystems explain spicy cuisines?",
+        "promptVi": "Theo bài viết, vì sao cả khí hậu lẫn hệ sinh thái địa phương đều góp phần giải thích ẩm thực cay?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Warm regions have both faster food spoilage and more locally growing spice plants"
+          },
+          {
+            "id": "b",
+            "textEn": "Spices only grow above snow lines and must be imported to warm cities"
+          },
+          {
+            "id": "c",
+            "textEn": "Cold countries outlawed garlic and chili peppers for centuries"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Hot regions needed antimicrobial ingredients to slow spoilage, and warm climates also grow more spice plants naturally.",
+        "explanationVi": "Vùng nóng cần gia vị giúp hạn chế vi khuẩn làm hỏng thức ăn, đồng thời khí hậu ấm cũng sẵn nhiều cây gia vị bản địa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do local climate and geography still influence everyday eating habits in your region?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Traditional cooking methods are changing rapidly as processed foods and global chains spread. Why is preserving local culinary traditions important for a society?",
+      "speakingPart3Questions": [
+        "Why do people often feel strongly attached to the traditional flavors of their childhood?"
+      ],
+      "playbookIdeaKeywords": [
+        "culinary geography",
+        "food preservation",
+        "cultural identity",
+        "environmental adaptation"
+      ],
+      "playbookSentencePatterns": [
+        "Many beloved regional recipes originally emerged as practical responses to local weather and available crops."
+      ]
+    }
+  },
+  {
+    "id": "world-057",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "How do peatlands store more carbon than all the world's forests combined?",
+    "questionHookEn": "Wetlands called peatlands cover only about three percent of Earth's land, yet they hold more carbon than every forest on the planet. How is that possible?",
+    "questionHookVi": "Đất than bùn chỉ chiếm khoảng ba phần trăm diện tích đất liền Trái Đất, nhưng lại lưu giữ nhiều carbon hơn toàn bộ rừng trên hành tinh. Vì sao lại như vậy?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-056",
+    "sections": [
+      {
+        "id": "seg-world-057-1",
+        "originalEn": "In a normal forest, fallen leaves and dead branches decay quickly because soil bacteria and fungi have plenty of oxygen to break them down, returning carbon to the air. In peatlands, however, the ground stays saturated with water year-round. Water fills the spaces between soil particles and blocks oxygen, slowing decomposition to a crawl.",
+        "simpleEn": "In dry forests, dead leaves rot fast and send carbon back into the air. In peatlands, the ground is always soaked with water, which blocks oxygen and keeps dead plants from rotting completely.",
+        "meaningChunks": [
+          {
+            "chunkEn": "stays saturated with water year-round",
+            "roleOrMeaningVi": "mô tả trạng thái ngập nước bão hòa quanh năm tạo môi trường thiếu oxy",
+            "simpleNoteEn": "remains completely soaked throughout every season"
+          },
+          {
+            "chunkEn": "slowing decomposition to a crawl",
+            "roleOrMeaningVi": "diễn đạt hình ảnh tốc độ phân hủy bị kìm hãm cực chậm",
+            "simpleNoteEn": "making decay happen extremely slowly"
+          }
+        ],
+        "viMeaning": "Trong một khu rừng bình thường, lá rụng và cành khô phân hủy nhanh vì vi khuẩn và nấm đất có đủ oxy để phân giải chúng, trả carbon trở lại không khí. Tuy nhiên, tại các vùng đất than bùn, nền đất luôn ngập nước bão hòa quanh năm. Nước lấp kín các khe hở giữa hạt đất và ngăn oxy xâm nhập, làm quá trình phân hủy chậm lại gần như đứng yên.",
+        "vocabNotes": [
+          {
+            "termEn": "saturated",
+            "meaningInContextVi": "ngậm nước hoàn toàn, bão hòa độ ẩm",
+            "simpleEn": "holding as much water as possible",
+            "collocationEn": "water-saturated soil"
+          },
+          {
+            "termEn": "peat",
+            "meaningInContextVi": "lớp thực vật phân hủy dở dang tích tụ lâu năm trong đầm lầy",
+            "simpleEn": "thick brown soil made of partly decayed plants in wet areas",
+            "collocationEn": "deep layers of peat"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-057-2",
+        "originalEn": "As mosses and wetland plants grow and die layer by layer over thousands of years, they build up meters-deep deposits of dark, carbon-rich peat. Although peatlands cover just three percent of Earth's land surface, scientists estimate they store roughly twice as much carbon as all forest biomass worldwide. When peatlands are drained for farming or fuel, oxygen rushes in and turns them from carbon sinks into major emission sources.",
+        "simpleEn": "Over thousands of years, dead wetland plants stack up into deep layers of carbon-rich peat. Draining these wetlands lets oxygen back in, causing the stored carbon to escape into the sky.",
+        "meaningChunks": [
+          {
+            "chunkEn": "build up meters-deep deposits",
+            "roleOrMeaningVi": "chỉ sự tích tụ theo chiều sâu qua hàng nghìn năm khiến lượng carbon trên mỗi mét vuông rất lớn",
+            "simpleNoteEn": "stack up thick layers underground over millennia"
+          },
+          {
+            "chunkEn": "turns them from carbon sinks into major emission sources",
+            "roleOrMeaningVi": "chỉ sự đảo ngược vai trò môi trường khi con người tháo cạn nước đầm lầy",
+            "simpleNoteEn": "switches wetlands from storing carbon to releasing it"
+          }
+        ],
+        "viMeaning": "Khi rêu và thực vật đầm lầy mọc lên rồi chết đi hết lớp này đến lớp khác qua hàng nghìn năm, chúng tạo thành những tầng than bùn sẫm màu giàu carbon dày hàng mét. Dù chỉ phủ ba phần trăm diện tích đất liền, các nhà khoa học ước tính đất than bùn giữ lượng carbon gấp khoảng hai lần toàn bộ sinh khối rừng thế giới. Khi con người rút nước đầm lầy để làm nông nghiệp hoặc khai thác nhiên liệu, oxy ùa vào khiến chúng chuyển từ bể chứa carbon thành nguồn phát thải lớn.",
+        "vocabNotes": [
+          {
+            "termEn": "carbon sink",
+            "meaningInContextVi": "hệ sinh thái hấp thụ và lưu giữ nhiều carbon hơn lượng thải ra",
+            "simpleEn": "a natural environment such as a forest or wetland that absorbs and holds carbon",
+            "collocationEn": "act as a vital carbon sink"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "UN Environment Programme and IUCN assessments confirm peatlands cover ~3% of land and store around 500-600 gigatons of carbon, exceeding global forest biomass.",
+    "sources": [
+      {
+        "title": "Peatlands and climate change",
+        "publisher": "IUCN / UNEP",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-057-1",
+        "type": "cause_effect",
+        "promptEn": "What happens when humans drain a peatland?",
+        "promptVi": "Điều gì xảy ra khi con người tháo cạn nước một vùng đất than bùn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The soil freezes permanently and traps even more carbon"
+          },
+          {
+            "id": "b",
+            "textEn": "Oxygen enters the dried peat, speeding up decay and releasing stored carbon"
+          },
+          {
+            "id": "c",
+            "textEn": "Mosses grow ten times faster without any water"
+          }
+        ],
+        "correctOptionId": "b",
+        "explanationSimpleEn": "Removing water lets oxygen back into the peat, so microbes decompose it and release large amounts of carbon.",
+        "explanationVi": "Khi nước rút đi, oxy tràn vào lớp than bùn khiến vi sinh vật phân hủy nhanh và giải phóng lượng lớn carbon ra không khí."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do wetlands often receive less public attention than rainforests, even though they protect climate and water quality?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Protecting less famous ecosystems such as wetlands is just as important as saving tropical rainforests. To what extent do you agree?",
+      "speakingPart3Questions": [
+        "Should governments compensate farmers who leave wetlands uncultivated to protect the climate?"
+      ],
+      "playbookIdeaKeywords": [
+        "peatland conservation",
+        "carbon sink",
+        "wetland restoration",
+        "anaerobic soil"
+      ],
+      "playbookSentencePatterns": [
+        "Conservation policies should protect not only visible forests above ground, but also ancient carbon stores locked beneath wetlands."
+      ]
+    }
+  },
+  {
+    "id": "world-058",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "How did movable type printing in East Asia and Europe change public knowledge?",
+    "questionHookEn": "Before printing presses, copying a single book by hand could take months. How did movable type reshape literacy, science, and daily ideas?",
+    "questionHookVi": "Trước khi có máy in, chép tay một cuốn sách có thể mất nhiều tháng. Công nghệ chữ in rời đã thay đổi khả năng đọc viết, khoa học và tri thức công chúng như thế nào?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-057",
+    "sections": [
+      {
+        "id": "seg-world-058-1",
+        "originalEn": "Movable type was invented first in China by Bi Sheng around 1040 CE using baked clay blocks, and later advanced in Korea with durable metal type by the thirteenth century. Because Chinese and Korean writing used thousands of distinct characters, sorting and storing individual pieces required massive workshops, so woodblock printing often remained practical for large runs.",
+        "simpleEn": "Movable type first appeared in China around 1040 using clay blocks, and Korea created metal movable type in the 1200s. Because East Asian scripts used thousands of characters, managing all those pieces took huge effort.",
+        "meaningChunks": [
+          {
+            "chunkEn": "durable metal type",
+            "roleOrMeaningVi": "chỉ các con chữ bằng kim loại bền chắc, sử dụng lại được nhiều lần",
+            "simpleNoteEn": "long-lasting metal letters and characters"
+          },
+          {
+            "chunkEn": "required massive workshops",
+            "roleOrMeaningVi": "nêu thách thức kỹ thuật khi phải phân loại hàng nghìn ký tự khác nhau",
+            "simpleNoteEn": "needed large rooms to organize thousands of pieces"
+          }
+        ],
+        "viMeaning": "Chữ in rời xuất hiện lần đầu tại Trung Quốc do Tất Thăng sáng chế vào khoảng năm 1040 bằng đất sét nung, rồi phát triển tiếp tại Triều Tiên với chữ đúc kim loại bền chắc vào thế kỷ XIII. Vì hệ chữ Hán có hàng nghìn ký tự riêng biệt, việc sắp xếp và lưu trữ từng con chữ đòi hỏi xưởng rất lớn, nên in ván khắc vẫn thường tiện lợi hơn cho nhiều bản in lớn.",
+        "vocabNotes": [
+          {
+            "termEn": "movable type",
+            "meaningInContextVi": "kỹ thuật in bằng các con chữ rời có thể ghép và tái sử dụng",
+            "simpleEn": "a printing system using separate reusable letter or character blocks",
+            "collocationEn": "metal movable type"
+          },
+          {
+            "termEn": "durable",
+            "meaningInContextVi": "bền bỉ, chịu được mài mòn qua nhiều lần sử dụng",
+            "simpleEn": "strong enough to last a long time without breaking",
+            "collocationEn": "durable metal blocks"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-058-2",
+        "originalEn": "In the 1440s, Johannes Gutenberg combined cast metal movable type with an oil-based ink and a screw press in Europe. Because the Latin alphabet needed only a few dozen letter shapes, printers could assemble pages rapidly and lower book prices dramatically. Cheaper, identical copies allowed scholars to verify data, spread scientific diagrams accurately, and fuel rising public literacy across Europe.",
+        "simpleEn": "In the 1440s, Gutenberg built a printing press using a small set of Latin metal letters and oil-based ink. Books became much cheaper and more accurate, helping scientists compare ideas and helping ordinary people learn to read.",
+        "meaningChunks": [
+          {
+            "chunkEn": "needed only a few dozen letter shapes",
+            "roleOrMeaningVi": "chỉ lợi thế số lượng chữ cái ít của bảng chữ cái Latinh khi xếp bản in",
+            "simpleNoteEn": "used a small alphabet that was quick to arrange"
+          },
+          {
+            "chunkEn": "allowed scholars to verify data",
+            "roleOrMeaningVi": "nhấn mạnh các bản in giống hệt nhau giúp giới học giả đối chiếu và kiểm chứng số liệu",
+            "simpleNoteEn": "let researchers check the exact same pages and numbers"
+          }
+        ],
+        "viMeaning": "Vào thập niên 1440, Johannes Gutenberg kết hợp chữ rời kim loại đúc với mực gốc dầu và máy ép trục vít tại châu Âu. Vì bảng chữ cái Latinh chỉ cần vài chục mặt chữ, thợ in có thể sắp trang nhanh chóng và giảm mạnh giá sách. Những bản in rẻ và đồng nhất giúp học giả kiểm chứng số liệu, lan truyền chính xác các sơ đồ khoa học và thúc đẩy tỷ lệ biết chữ rộng rãi khắp châu Âu.",
+        "vocabNotes": [
+          {
+            "termEn": "literacy",
+            "meaningInContextVi": "khả năng đọc và viết trong cộng đồng",
+            "simpleEn": "the ability of people to read and write",
+            "collocationEn": "rising public literacy"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "History of technology confirms Bi Sheng's ceramic movable type (c. 1040), Goryeo metal type (13th-14th c., Jikji 1377), and Gutenberg's mechanical press (c. 1440s).",
+    "sources": [
+      {
+        "title": "History of printing and movable type",
+        "publisher": "Britannica / UNESCO",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-058-1",
+        "type": "inference",
+        "promptEn": "Why did movable type spread especially fast in Europe after Gutenberg?",
+        "promptVi": "Vì sao kỹ thuật chữ in rời lan rộng đặc biệt nhanh tại châu Âu sau Gutenberg?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The Latin alphabet had far fewer characters, making type assembly fast and affordable"
+          },
+          {
+            "id": "b",
+            "textEn": "Europe had already banned all handwritten letters before 1400"
+          },
+          {
+            "id": "c",
+            "textEn": "East Asian printers refused to use ink on paper"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "With only a small set of Latin letters, printers could set pages quickly and produce cheap books in large numbers.",
+        "explanationVi": "Chỉ với vài chục ký tự chữ cái Latinh, thợ in sắp chữ rất nhanh và hạ giá thành sách hàng loạt."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How does the shift from handwritten books to printed books compare with the modern shift from paper to the internet?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Digital media has made information cheaper and faster to share than ever before, yet misinformation also spreads quickly. Compare the benefits and drawbacks of easy access to information.",
+      "speakingPart3Questions": [
+        "Do you think printed books still hold advantages over digital screens for deep reading?"
+      ],
+      "playbookIdeaKeywords": [
+        "printing revolution",
+        "information democratization",
+        "public literacy",
+        "technological leap"
+      ],
+      "playbookSentencePatterns": [
+        "Whenever a new communication tool lowers the cost of sharing ideas, education and scientific debate expand rapidly."
+      ]
+    }
+  },
+  {
+    "id": "world-059",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "Why do mountain ranges create lush green slopes on one side and dry rain shadows on the other?",
+    "questionHookEn": "In places like the Andes or the Himalayas, one side of the mountains is drenched in rain while the far side turns into a desert. Why?",
+    "questionHookVi": "Ở những dãy núi như Andes hay Himalaya, một sườn núi hứng mưa xối xả còn sườn bên kia lại khô cằn như sa mạc. Vì sao vậy?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-058",
+    "sections": [
+      {
+        "id": "seg-world-059-1",
+        "originalEn": "When moist ocean winds encounter a tall mountain range, the air has nowhere to go except upward along the windward slope. As air rises to higher altitudes where atmospheric pressure is lower, it expands and cools adiabatically. Because cooler air holds far less water vapor than warm air, clouds thicken and release heavy rain or snow on the facing mountainside.",
+        "simpleEn": "When wet wind from the sea hits a tall mountain, it is forced upward. Higher up, the air expands and cools down, turning its water vapor into heavy rain or snow on the wind-facing side.",
+        "meaningChunks": [
+          {
+            "chunkEn": "along the windward slope",
+            "roleOrMeaningVi": "chỉ sườn núi đón gió ẩm thổi trực tiếp từ biển vào",
+            "simpleNoteEn": "up the side of the mountain facing the wind"
+          },
+          {
+            "chunkEn": "expands and cools adiabatically",
+            "roleOrMeaningVi": "giải thích hiện tượng khí giãn nở và tự hạ nhiệt khi lên vùng áp suất thấp",
+            "simpleNoteEn": "spreads out and loses temperature as pressure drops"
+          }
+        ],
+        "viMeaning": "Khi gió ẩm từ đại dương gặp một dãy núi cao, khối khí không còn lối nào khác ngoài việc trượt lên dọc theo sườn đón gió. Khi lên cao nơi áp suất khí quyển thấp hơn, không khí giãn nở và lạnh đi theo quá trình đoạn nhiệt. Vì không khí lạnh giữ được ít hơi nước hơn nhiều so với khí ấm, mây dày lên và trút mưa lớn hoặc tuyết xuống sườn núi phía trước.",
+        "vocabNotes": [
+          {
+            "termEn": "windward",
+            "meaningInContextVi": "phía hướng ra đón luồng gió thổi tới",
+            "simpleEn": "the side facing the direction from which wind blows",
+            "collocationEn": "windward slope"
+          },
+          {
+            "termEn": "altitude",
+            "meaningInContextVi": "độ cao so với mực nước biển",
+            "simpleEn": "height above sea level",
+            "collocationEn": "rise to higher altitudes"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-059-2",
+        "originalEn": "After crossing the ridge, the stripped air descends down the leeward side. As it sinks into denser lower air, compression warms it back up, increasing its capacity to hold moisture and evaporating any remaining cloud droplets. This dry, warming descent creates a stark rain shadow, explaining why lush coastal forests in Washington State or southern Chile sit only a short drive from arid inland plateaus.",
+        "simpleEn": "Once the dry air passes the mountain top and flows down the other side, it compresses and warms up again. This warm, dry air stops rain from falling, leaving a dry desert zone called a rain shadow.",
+        "meaningChunks": [
+          {
+            "chunkEn": "down the leeward side",
+            "roleOrMeaningVi": "chỉ sườn khuất gió phía sau đỉnh núi",
+            "simpleNoteEn": "down the sheltered back side of the mountain"
+          },
+          {
+            "chunkEn": "creates a stark rain shadow",
+            "roleOrMeaningVi": "nêu hiệu ứng bóng mưa làm khô hạn rõ rệt vùng đất phía sau dãy núi",
+            "simpleNoteEn": "produces a very dry region behind the peaks"
+          }
+        ],
+        "viMeaning": "Sau khi vượt qua sống núi, khối khí đã cạn ẩm đổ xuống sườn khuất gió. Khi đi xuống vùng không khí đặc hơn bên dưới, áp suất nén làm nó nóng trở lại, tăng khả năng giữ hơi ẩm và làm bay hơi những giọt mây còn sót. Luồng khí khô nóng đi xuống này tạo ra vùng bóng mưa rõ rệt, giải thích vì sao những cánh rừng ẩm ướt ven biển ở bang Washington hay miền nam Chile chỉ cách các cao nguyên khô cằn bên trong một quãng đường ngắn.",
+        "vocabNotes": [
+          {
+            "termEn": "rain shadow",
+            "meaningInContextVi": "vùng khô hạn nằm khuất sau dãy núi chắn gió ẩm",
+            "simpleEn": "a dry area on the sheltered side of a mountain range that receives little rain",
+            "collocationEn": "lie in a rain shadow"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Meteorology confirms orographic lifting, adiabatic cooling, condensation on windward slopes, and compressional warming on leeward slopes.",
+    "sources": [
+      {
+        "title": "Orographic precipitation and rain shadows",
+        "publisher": "National Geographic / NOAA",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-059-1",
+        "type": "cause_effect",
+        "promptEn": "Why does air become dry and warm as it flows down the leeward side of a mountain?",
+        "promptVi": "Vì sao không khí trở nên khô và ấm khi đổ xuống sườn khuất gió của dãy núi?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It already dropped its moisture on the windward side, and sinking air warms under higher pressure"
+          },
+          {
+            "id": "b",
+            "textEn": "Mountain rocks heat the air directly like desert sand"
+          },
+          {
+            "id": "c",
+            "textEn": "Snow on the peak removes all oxygen from passing clouds"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The air loses rain while climbing up, then compresses and warms as it descends, preventing clouds from forming.",
+        "explanationVi": "Không khí đã trút mưa khi leo dốc đón gió, sau đó bị nén và ấm lên khi đi xuống nên không tạo thành mây mưa nữa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do mountain barriers shape farming, water supply, and border regions across neighboring areas?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Geography often creates sharp inequalities in fresh water availability between nearby regions. Should water-rich regions share water supplies through large pipelines, or should dry regions focus on local conservation?",
+      "speakingPart3Questions": [
+        "How do landscapes such as mountains or coastlines affect where people choose to live?"
+      ],
+      "playbookIdeaKeywords": [
+        "orographic rainfall",
+        "rain shadow effect",
+        "topographic barrier",
+        "regional water disparity"
+      ],
+      "playbookSentencePatterns": [
+        "A single mountain range can divide neighboring valleys into vastly different ecosystems within just a few dozen kilometers."
+      ]
+    }
+  },
+  {
+    "id": "world-060",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "Why do polite expressions in many languages use indirect grammar and past tense forms?",
+    "questionHookEn": "When you say 'Could you pass the salt?' or 'I wanted to ask you a question,' why do you use past tense for something happening right now?",
+    "questionHookVi": "Khi bạn nói 'Could you pass the salt?' hay 'I wanted to ask you a question', vì sao lại dùng thì quá khứ cho chuyện đang diễn ra ngay lúc nói?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-059",
+    "sections": [
+      {
+        "id": "seg-world-060-1",
+        "originalEn": "Across English, French, Japanese, and Vietnamese, direct commands can feel abrupt when speaking to strangers, elders, or colleagues. Linguists explain that politeness often relies on creating psychological distance rather than literally referring to past time. Using 'could' instead of 'can', or 'I was wondering' instead of 'I want', softens a request by framing it as tentative and open to refusal.",
+        "simpleEn": "In many languages, direct orders sound too sharp. Speakers often use past forms like 'could' or 'I was wondering' not to talk about yesterday, but to create gentle distance so the listener feels free to say no.",
+        "meaningChunks": [
+          {
+            "chunkEn": "creating psychological distance",
+            "roleOrMeaningVi": "chỉ cách ngữ pháp tạo khoảng lùi tâm lý để người nghe không bị áp đặt",
+            "simpleNoteEn": "making a request feel less pushy or urgent"
+          },
+          {
+            "chunkEn": "framing it as tentative and open to refusal",
+            "roleOrMeaningVi": "mô tả cách đặt câu hỏi dè dặt để chừa đường lui lịch sự cho người nghe",
+            "simpleNoteEn": "showing that the request is optional"
+          }
+        ],
+        "viMeaning": "Trong tiếng Anh, tiếng Pháp, tiếng Nhật hay tiếng Việt, mệnh lệnh trực tiếp có thể gây cảm giác cộc lốc khi nói với người lạ, người lớn tuổi hoặc đồng nghiệp. Các nhà ngôn ngữ học giải thích rằng sự lịch sự thường dựa vào việc tạo khoảng cách tâm lý thay vì thực sự nhắc đến thời gian quá khứ. Dùng 'could' thay cho 'can', hay 'I was wondering' thay cho 'I want', làm dịu lời đề nghị bằng cách diễn đạt ngập ngừng và tôn trọng quyền từ chối.",
+        "vocabNotes": [
+          {
+            "termEn": "abrupt",
+            "meaningInContextVi": "đột ngột, cộc lốc thiếu sự mềm mại trong giao tiếp",
+            "simpleEn": "sudden and sounding slightly rude or too direct",
+            "collocationEn": "feel abrupt"
+          },
+          {
+            "termEn": "tentative",
+            "meaningInContextVi": "dè dặt, thăm dò, không áp đặt",
+            "simpleEn": "careful and not completely certain or demanding",
+            "collocationEn": "a tentative request"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-060-2",
+        "originalEn": "Politeness theorists Penelope Brown and Stephen Levinson described this strategy as protecting the listener's autonomy, or 'negative face'. By shifting a present request into a past or hypothetical frame, the speaker signals that the listener's time and space are respected. Understanding this link between grammar and social distance helps language learners sound considerate without memorizing stiff, unnatural phrases.",
+        "simpleEn": "Language researchers call this protecting the listener's freedom of choice. By using past or conditional grammar, speakers show respect for the other person's time, which helps learners sound polite naturally.",
+        "meaningChunks": [
+          {
+            "chunkEn": "protecting the listener's autonomy",
+            "roleOrMeaningVi": "tôn trọng quyền tự chủ và không gian lựa chọn của người đối diện",
+            "simpleNoteEn": "respecting the other person's freedom to choose"
+          },
+          {
+            "chunkEn": "sound considerate without memorizing stiff, unnatural phrases",
+            "roleOrMeaningVi": "nêu lợi ích thực tế cho người học ngôn ngữ khi nắm được logic lịch sự",
+            "simpleNoteEn": "speak politely in a natural way"
+          }
+        ],
+        "viMeaning": "Hai nhà nghiên cứu lịch sự Penelope Brown và Stephen Levinson mô tả chiến lược này là bảo vệ quyền tự chủ của người nghe, hay còn gọi là 'thể diện âm tính'. Bằng cách chuyển yêu cầu hiện tại sang khung quá khứ hoặc giả định, người nói phát tín hiệu tôn trọng thời gian và không gian của người nghe. Hiểu mối liên hệ giữa ngữ pháp và khoảng cách xã hội giúp người học ngoại ngữ nói năng tế nhị mà không cần học vẹt các câu khuôn mẫu cứng nhắc.",
+        "vocabNotes": [
+          {
+            "termEn": "autonomy",
+            "meaningInContextVi": "quyền tự quyết và tự do lựa chọn cá nhân",
+            "simpleEn": "the freedom to make your own choices without pressure",
+            "collocationEn": "respect someone's autonomy"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Pragmatics and Brown-Levinson politeness theory confirm cross-linguistic use of tense distancing and modal hedging to mitigate face-threatening acts.",
+    "sources": [
+      {
+        "title": "Politeness theory and grammatical distancing",
+        "publisher": "Cambridge University Press",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-060-1",
+        "type": "paraphrase_match",
+        "promptEn": "Why do speakers say 'I wanted to ask' instead of 'I want to ask' when being polite?",
+        "promptVi": "Vì sao người nói dùng 'I wanted to ask' thay cho 'I want to ask' để tỏ ra lịch sự?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The past form creates gentle distance so the request feels less demanding"
+          },
+          {
+            "id": "b",
+            "textEn": "English grammar forbids using present tense in questions"
+          },
+          {
+            "id": "c",
+            "textEn": "They no longer want to ask the question anymore"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Using past tense adds polite distance, showing the listener they are not being pressured.",
+        "explanationVi": "Dùng thì quá khứ tạo khoảng lùi lịch sự, cho thấy người nghe không bị thúc ép phải đồng ý ngay."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What polite phrases in Vietnamese soften requests in a similar indirect way?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some people believe indirect politeness wastes time in professional workplaces, while others see it as essential for smooth teamwork. Discuss both views and give your opinion.",
+      "speakingPart3Questions": [
+        "Why can misunderstandings occur when people from different cultures use different levels of directness?"
+      ],
+      "playbookIdeaKeywords": [
+        "pragmatic politeness",
+        "grammatical distancing",
+        "cross-cultural communication",
+        "social rapport"
+      ],
+      "playbookSentencePatterns": [
+        "What sounds like simple grammar on paper often carries subtle social signals about respect and personal space."
+      ]
+    }
+  },
+  {
+    "id": "world-061",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "Why does planting a single tree species not restore a damaged forest ecosystem?",
+    "questionHookEn": "If a hillside is cleared, why is planting rows of identical fast-growing trees very different from bringing back a real forest?",
+    "questionHookVi": "Khi một sườn đồi bị chặt phá, vì sao trồng hàng loạt một giống cây mọc nhanh lại rất khác với việc phục hồi một khu rừng thực thụ?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-056",
+    "sections": [
+      {
+        "id": "seg-world-061-1",
+        "originalEn": "A natural forest is a complex web of canopy trees, understory shrubs, fungi, insects, birds, and diverse soil microbes. By contrast, a monoculture plantation, where only one commercial species such as eucalyptus or pine is planted in neat rows, offers limited food and shelter. Many native birds and pollinators cannot survive where only one kind of leaf, seed, or flower exists.",
+        "simpleEn": "A real forest has many kinds of plants, fungi, insects, and birds working together. A tree farm with only one type of tree gives very few food choices or hiding places for local wildlife.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a complex web of canopy trees",
+            "roleOrMeaningVi": "ví hệ sinh thái rừng tự nhiên như mạng lưới nhiều tầng lớp đan xen",
+            "simpleNoteEn": "a connected community of many forest layers"
+          },
+          {
+            "chunkEn": "offers limited food and shelter",
+            "roleOrMeaningVi": "chỉ hạn chế lớn của rừng độc canh đối với động vật bản địa",
+            "simpleNoteEn": "provides very few habitats for local animals"
+          }
+        ],
+        "viMeaning": "Một khu rừng tự nhiên là mạng lưới phức tạp gồm cây tầng tán, cây bụi tầng dưới, nấm, côn trùng, chim chóc và hệ vi sinh vật đất đa dạng. Ngược lại, rừng trồng độc canh chỉ có một loài cây thương mại như bạch đàn hoặc thông trồng thành hàng ngay ngắn chỉ cung cấp nguồn thức ăn và nơi trú ẩn rất hạn chế. Nhiều loài chim và côn trùng thụ phấn bản địa không thể tồn tại ở nơi chỉ có duy nhất một loại lá, hạt hay hoa.",
+        "vocabNotes": [
+          {
+            "termEn": "monoculture",
+            "meaningInContextVi": "mô hình trồng độc nhất một loài cây trên diện tích lớn",
+            "simpleEn": "the practice of growing only one type of plant or tree over a wide area",
+            "collocationEn": "monoculture tree plantation"
+          },
+          {
+            "termEn": "pollinator",
+            "meaningInContextVi": "sinh vật giúp thụ phấn cho hoa như ong, bướm, chim",
+            "simpleEn": "an insect or animal that moves pollen from flower to flower",
+            "collocationEn": "native pollinators"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-061-2",
+        "originalEn": "Single-species plantations are also more fragile. A specialized pest, fungus, or drought that hits that one species can wipe out an entire hillside at once, releasing stored carbon quickly. Ecologists emphasize that mixed native restoration holds soil better, stores carbon more reliably over decades, and rebuilds resilient wildlife corridors.",
+        "simpleEn": "Forests with only one tree species are also easy to damage because one disease or dry season can kill all the trees together. Planting a mix of native species keeps soil steady and resists pests much better.",
+        "meaningChunks": [
+          {
+            "chunkEn": "wipe out an entire hillside at once",
+            "roleOrMeaningVi": "nhấn mạnh rủi ro mất trắng hàng loạt khi thiếu đa dạng sinh học",
+            "simpleNoteEn": "destroy all the trees on a slope together"
+          },
+          {
+            "chunkEn": "rebuilds resilient wildlife corridors",
+            "roleOrMeaningVi": "chỉ vai trò kết nối các dải sinh cảnh giúp động vật di chuyển và thích nghi",
+            "simpleNoteEn": "reconnects safe pathways for animals"
+          }
+        ],
+        "viMeaning": "Các khu rừng trồng một loài cũng mong manh hơn. Một loại sâu bệnh chuyên biệt, nấm hại hoặc đợt hạn hán tấn công đúng loài cây đó có thể xóa sổ cả sườn đồi cùng lúc, giải phóng nhanh lượng carbon tích trữ. Các nhà sinh thái học nhấn mạnh rằng phục hồi hỗn hợp cây bản địa giữ đất tốt hơn, lưu trữ carbon ổn định hơn qua nhiều thập kỷ và tái tạo các hành lang sinh thái bền vững cho động vật hoang dã.",
+        "vocabNotes": [
+          {
+            "termEn": "resilient",
+            "meaningInContextVi": "có sức chống chịu và phục hồi tốt trước biến động",
+            "simpleEn": "able to recover quickly from disease, drought, or damage",
+            "collocationEn": "resilient ecosystem"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Restoration ecology studies show mixed native forests outperform monocultures in biodiversity support, pest resilience, and long-term carbon permanence.",
+    "sources": [
+      {
+        "title": "Why monocultures are not true forest restoration",
+        "publisher": "FAO / Royal Society",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-061-1",
+        "type": "inference",
+        "promptEn": "Why are monoculture plantations more vulnerable to disease than natural mixed forests?",
+        "promptVi": "Vì sao rừng trồng độc canh dễ tổn thương trước dịch bệnh hơn rừng hỗn hợp tự nhiên?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "If a pest targets that single tree species, every tree in the area can be affected at once"
+          },
+          {
+            "id": "b",
+            "textEn": "Plantation trees do not have roots that reach underground water"
+          },
+          {
+            "id": "c",
+            "textEn": "Natural forests contain no fungi or insects at all"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "When all trees are the same species, one pest or fungus can spread through the entire plantation without barriers.",
+        "explanationVi": "Khi toàn bộ khu rừng chỉ có một loài cây, một loại sâu bệnh phù hợp có thể lây lan khắp cả vùng mà không gặp rào cản tự nhiên."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "When companies advertise 'one million trees planted', what questions should the public ask about how those trees are chosen and cared for?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many tree-planting campaigns focus on hitting huge numbers quickly rather than restoring native biodiversity. Why is quality as important as quantity in environmental restoration?",
+      "speakingPart3Questions": [
+        "How can local communities be encouraged to protect natural forests rather than replace them with cash crops?"
+      ],
+      "playbookIdeaKeywords": [
+        "biodiversity restoration",
+        "monoculture risks",
+        "native species",
+        "ecological resilience"
+      ],
+      "playbookSentencePatterns": [
+        "Counting planted saplings tells only part of the story; true recovery depends on rebuilding diverse native habitats."
+      ]
+    }
+  },
+  {
+    "id": "world-062",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "Why did early human civilizations develop along river valleys rather than open plains?",
+    "questionHookEn": "Mesopotamia, ancient Egypt, the Indus Valley, and early China all began beside great rivers. Why did cities take root beside seasonal floods?",
+    "questionHookVi": "Các nền văn minh ở Lưỡng Hà hay Ai Cập cổ đại, thung lũng sông Ấn và Trung Hoa sơ khai đều khởi nguồn bên những dòng sông lớn. Vì sao các đô thị đầu tiên lại mọc lên cạnh vùng lũ theo mùa?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-057",
+    "sections": [
+      {
+        "id": "seg-world-062-1",
+        "originalEn": "Early farming communities needed reliable fresh water and fertile soil that would not wear out after a few harvests. Rivers such as the Nile, Tigris, Euphrates, and Yellow River flooded seasonally, spreading layers of mineral-rich silt across flat valley floors. This natural renewal let farmers grow grain surpluses year after year in the same permanent villages.",
+        "simpleEn": "Early farmers needed fresh water and rich soil. Great rivers flooded every year and left fresh fertile mud behind, allowing people to grow extra food in one permanent place.",
+        "meaningChunks": [
+          {
+            "chunkEn": "wear out after a few harvests",
+            "roleOrMeaningVi": "chỉ tình trạng đất bạc màu sau vài vụ canh tác nếu không được bồi đắp",
+            "simpleNoteEn": "lose nutrients after growing crops a few times"
+          },
+          {
+            "chunkEn": "grow grain surpluses",
+            "roleOrMeaningVi": "tạo ra lượng lương thực dư thừa giúp nuôi tầng lớp thợ thủ công và bộ máy quản lý",
+            "simpleNoteEn": "produce more food than farmers need for themselves"
+          }
+        ],
+        "viMeaning": "Các cộng đồng nông nghiệp sơ khai cần nguồn nước ngọt ổn định và đất màu mỡ không bị bạc màu chỉ sau vài vụ mùa. Những dòng sông như sông Nile, Tigris, Euphrates và Hoàng Hà có lũ theo mùa, trải đều các lớp phù sa giàu khoáng chất lên thung lũng bằng phẳng. Nhờ sự bồi đắp tự nhiên này, nông dân có thể tạo ra lượng ngũ cốc dư thừa năm này qua năm khác tại cùng một ngôi làng định cư.",
+        "vocabNotes": [
+          {
+            "termEn": "fertile",
+            "meaningInContextVi": "màu mỡ, giàu dinh dưỡng cho cây trồng",
+            "simpleEn": "rich in nutrients so plants grow strongly",
+            "collocationEn": "fertile river valley"
+          },
+          {
+            "termEn": "surplus",
+            "meaningInContextVi": "phần sản lượng dôi dư vượt nhu cầu tự cung tự cấp",
+            "simpleEn": "an extra amount beyond what is immediately needed",
+            "collocationEn": "agricultural surplus"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-062-2",
+        "originalEn": "Managing rivers also pushed communities to organize at a larger scale. Building irrigation canals and flood dikes required coordinated labor, shared rules, and record-keeping. Because boats could carry heavy grain, timber, and stone much more easily than carts on rough land, riverways doubled as highways that connected growing towns into early states.",
+        "simpleEn": "Controlling river water also taught people to work together to dig canals and build flood banks. Boats carried heavy goods easily along rivers, turning river valleys into busy trade networks and early cities.",
+        "meaningChunks": [
+          {
+            "chunkEn": "required coordinated labor",
+            "roleOrMeaningVi": "nhấn mạnh nhu cầu huy động sức người có tổ chức để đào kênh và đắp đê",
+            "simpleNoteEn": "needed many people working under one plan"
+          },
+          {
+            "chunkEn": "doubled as highways",
+            "roleOrMeaningVi": "chỉ vai trò kép của dòng sông vừa cung cấp nước vừa làm tuyến giao thông",
+            "simpleNoteEn": "served as easy transport routes as well"
+          }
+        ],
+        "viMeaning": "Việc trị thủy cũng thúc đẩy các cộng đồng tổ chức ở quy mô lớn hơn. Đào kênh tưới tiêu và đắp đê chắn lũ đòi hỏi lao động phối hợp, luật lệ chung và ghi chép sổ sách. Vì thuyền bè có thể chở ngũ cốc, gỗ và đá nặng dễ dàng hơn nhiều so với xe kéo trên đường đất gồ ghề, các tuyến sông kiêm luôn vai trò đại lộ giao thông kết nối những thị trấn đang lớn mạnh thành các nhà nước sơ khai.",
+        "vocabNotes": [
+          {
+            "termEn": "irrigation",
+            "meaningInContextVi": "hệ thống dẫn nước tưới cho đồng ruộng",
+            "simpleEn": "supplying water to crops through channels or pipes",
+            "collocationEn": "irrigation canals"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Archaeology and ancient history confirm alluvial silt renewal, irrigation coordination, and river transport enabled Bronze Age urban civilizations.",
+    "sources": [
+      {
+        "title": "River valley civilizations",
+        "publisher": "Britannica / Smithsonian",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-062-1",
+        "type": "paraphrase_match",
+        "promptEn": "How did rivers help early settlements grow into organized states?",
+        "promptVi": "Những dòng sông đã giúp các điểm định cư sơ khai phát triển thành nhà nước có tổ chức như thế nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They refreshed soil fertility, carried heavy cargo by boat, and encouraged shared canal management"
+          },
+          {
+            "id": "b",
+            "textEn": "They prevented neighboring towns from trading with one another"
+          },
+          {
+            "id": "c",
+            "textEn": "They stopped floods automatically without any human effort"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Rivers gave fertile mud for extra crops, easy boat transport, and a reason for towns to cooperate on canals.",
+        "explanationVi": "Sông mang lại phù sa nuôi trồng lương thực dư thừa, giao thông đường thủy thuận tiện và thúc đẩy hợp tác làm thủy lợi."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do most major modern cities still sit along rivers or coastlines even in the age of highways and airplanes?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Access to clean river water remains critical for agriculture and industry, yet many major rivers are heavily polluted. What are the main causes of river pollution, and how can governments address them?",
+      "speakingPart3Questions": [
+        "What benefits and challenges do people face when living in a river delta or flood-prone valley?"
+      ],
+      "playbookIdeaKeywords": [
+        "alluvial fertility",
+        "waterways and trade",
+        "collective organization",
+        "early urbanization"
+      ],
+      "playbookSentencePatterns": [
+        "Shared reliance on seasonal water systems pushed early agricultural villages toward formal laws and public infrastructure."
+      ]
+    }
+  },
+  {
+    "id": "world-063",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "Why does the Pacific Ocean hold the Ring of Fire where most earthquakes occur?",
+    "questionHookEn": "From Japan and Indonesia to Chile and Alaska, why do roughly three-quarters of Earth's active volcanoes and most huge earthquakes circle one ocean?",
+    "questionHookVi": "Tại những khu vực như Nhật Bản và Indonesia cho tới Chile hay Alaska, vì sao khoảng ba phần tư số núi lửa hoạt động và phần lớn các trận động đất cực mạnh lại nằm thành vành đai quanh Thái Bình Dương?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-058",
+    "sections": [
+      {
+        "id": "seg-world-063-1",
+        "originalEn": "Earth's outer rocky shell is broken into huge moving slabs called tectonic plates that drift a few centimeters every year. Around the rim of the Pacific Ocean, heavy oceanic plates collide with lighter continental plates and sink beneath them in a process called subduction. This giant horseshoe-shaped boundary stretches roughly 40,000 kilometers from New Zealand around Asia to the Americas.",
+        "simpleEn": "Earth's surface is made of giant moving plates of rock. Around the Pacific Ocean, heavy ocean plates push under land plates in a zone that forms a huge 40,000-kilometer horseshoe.",
+        "meaningChunks": [
+          {
+            "chunkEn": "sink beneath them in a process called subduction",
+            "roleOrMeaningVi": "chỉ hiện tượng mảng đại dương nặng chìm xuống dưới mảng lục địa (hút chìm)",
+            "simpleNoteEn": "slide downward under another plate"
+          },
+          {
+            "chunkEn": "giant horseshoe-shaped boundary",
+            "roleOrMeaningVi": "mô tả hình dáng vòng cung chữ U bao quanh lòng chảo Thái Bình Dương",
+            "simpleNoteEn": "a huge U-shaped edge around the ocean"
+          }
+        ],
+        "viMeaning": "Lớp vỏ đá ngoài cùng của Trái Đất được chia thành những mảng khổng lồ gọi là mảng kiến tạo, dịch chuyển vài centimet mỗi năm. Xung quanh rìa Thái Bình Dương, các mảng đại dương nặng hơn va chạm với mảng lục địa nhẹ hơn và chìm xuống bên dưới chúng theo quá trình gọi là hút chìm. Ranh giới hình móng ngựa khổng lồ này kéo dài khoảng 40.000 km từ New Zealand vòng qua châu Á sang châu Mỹ.",
+        "vocabNotes": [
+          {
+            "termEn": "tectonic plate",
+            "meaningInContextVi": "mảng kiến tạo lớn thuộc lớp vỏ Trái Đất",
+            "simpleEn": "one of the huge rock slabs making up Earth's outer shell",
+            "collocationEn": "colliding tectonic plates"
+          },
+          {
+            "termEn": "subduction",
+            "meaningInContextVi": "hiện tượng một mảng kiến tạo trượt chìm xuống dưới mảng khác",
+            "simpleEn": "when one tectonic plate slides underneath another into the Earth",
+            "collocationEn": "subduction zone"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-063-2",
+        "originalEn": "When a sinking plate grinds against the plate above it, friction locks the rocks together until sudden breaks release immense seismic waves, causing powerful earthquakes and tsunamis. At the same time, water carried down with the oceanic crust helps melt hot rock deep underground, sending magma upward to feed chains of coastal and island volcanoes.",
+        "simpleEn": "When sinking rock gets stuck and suddenly snaps, it causes strong earthquakes. Water trapped inside the sinking plate also helps melt underground rock, creating magma that rises up as volcanoes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "grinds against the plate above it",
+            "roleOrMeaningVi": "mô tả ma sát khổng lồ giữa hai mảng đá cọ xát nhau trước khi đứt gãy",
+            "simpleNoteEn": "rubs tightly against the upper rock slab"
+          },
+          {
+            "chunkEn": "helps melt hot rock deep underground",
+            "roleOrMeaningVi": "giải thích nước đi cùng mảng chìm làm hạ nhiệt độ nóng chảy của đá tạo magma",
+            "simpleNoteEn": "causes deep rock to turn into liquid magma"
+          }
+        ],
+        "viMeaning": "Khi mảng chìm cọ xát với mảng nằm phía trên, ma sát khóa chặt khối đá lại cho đến khi đứt gãy đột ngột giải phóng sóng địa chấn cực mạnh, gây ra động đất và sóng thần lớn. Đồng thời, lượng nước bị cuốn theo lớp vỏ đại dương giúp làm nóng chảy đá sâu trong lòng đất, đẩy magma trồi lên nuôi dưỡng các chuỗi núi lửa ven biển và hải đảo.",
+        "vocabNotes": [
+          {
+            "termEn": "magma",
+            "meaningInContextVi": "đá nóng chảy nằm sâu dưới vỏ Trái Đất",
+            "simpleEn": "extremely hot melted rock beneath Earth's surface",
+            "collocationEn": "rising magma"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Plate tectonics and USGS seismic records confirm the Circum-Pacific belt hosts ~75% of active volcanoes and ~80-90% of earthquakes due to subduction zones.",
+    "sources": [
+      {
+        "title": "Plate tectonics and the Ring of Fire",
+        "publisher": "USGS / National Geographic",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-063-1",
+        "type": "cause_effect",
+        "promptEn": "Why do both earthquakes and volcanoes cluster along the Pacific Ring of Fire?",
+        "promptVi": "Vì sao cả động đất lẫn núi lửa đều tập trung dọc vành đai lửa Thái Bình Dương?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Oceanic plates collide with and sink beneath neighboring plates, building friction and melting deep rock"
+          },
+          {
+            "id": "b",
+            "textEn": "Pacific tides push seawater straight down to Earth's core"
+          },
+          {
+            "id": "c",
+            "textEn": "The Pacific Ocean floor is older and colder than Earth's inner iron core"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Subduction creates stuck rock that snaps in earthquakes and carries water down to melt rock into magma.",
+        "explanationVi": "Quá trình hút chìm vừa gây dồn nén ma sát tạo động đất, vừa đưa nước xuống làm nóng chảy đá thành magma nuôi núi lửa."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How have countries like Japan or Chile adapted their building codes and warning systems to live safely beside tectonic boundaries?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some countries spend huge sums on earthquake-resistant buildings and early warning systems, even when major disasters happen rarely. Why is long-term disaster preparation essential?",
+      "speakingPart3Questions": [
+        "How can schools teach children to respond calmly during natural emergencies?"
+      ],
+      "playbookIdeaKeywords": [
+        "plate tectonics",
+        "subduction zone",
+        "seismic resilience",
+        "disaster preparedness"
+      ],
+      "playbookSentencePatterns": [
+        "Although tectonic forces cannot be stopped, smart engineering and early warnings can dramatically reduce loss of life."
+      ]
+    }
+  },
+  {
+    "id": "world-064",
+    "kind": "discover_world",
+    "domain": "culture",
+    "title": "How did maritime trade routes spread coffee and tea habits across continents?",
+    "questionHookEn": "Today millions of people start the morning with coffee or tea, yet both plants originally grew in small regions. How did they become everyday global drinks?",
+    "questionHookVi": "Ngày nay hàng triệu người bắt đầu buổi sáng bằng cà phê hoặc trà, dù ban đầu cả hai loài cây chỉ mọc ở những vùng nhỏ. Chúng đã trở thành thức uống toàn cầu ra sao?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-059",
+    "sections": [
+      {
+        "id": "seg-world-064-1",
+        "originalEn": "Tea originated in southwestern China, where people brewed leaves for medicine and daily refreshment for centuries before exporting dried bricks along caravan roads and ocean ships. Coffee, by contrast, came from wild shrubs in the Ethiopian highlands, crossed the Red Sea into Yemen by the fifteenth century, and flourished in bustling coffeehouses across the Ottoman Empire.",
+        "simpleEn": "Tea began in southwest China and traveled along land and sea trade roads. Coffee started in Ethiopia, moved to Yemen, and became hugely popular in Middle Eastern coffeehouses.",
+        "meaningChunks": [
+          {
+            "chunkEn": "for medicine and daily refreshment",
+            "roleOrMeaningVi": "nêu hai mục đích sử dụng ban đầu của trà từ dược liệu đến đồ uống thường nhật",
+            "simpleNoteEn": "first for health and then for everyday drinking"
+          },
+          {
+            "chunkEn": "flourished in bustling coffeehouses",
+            "roleOrMeaningVi": "chỉ sự phát triển sôi động của không gian quán cà phê như điểm gặp gỡ xã hội",
+            "simpleNoteEn": "grew rapidly in lively public cafes"
+          }
+        ],
+        "viMeaning": "Trà có nguồn gốc từ vùng tây nam Trung Quốc, nơi người dân hãm lá làm thuốc và thức uống hằng ngày suốt nhiều thế kỷ trước khi xuất khẩu bánh trà khô theo đường bộ và đường biển. Ngược lại, cà phê xuất phát từ cây bụi mọc hoang ở vùng cao nguyên Ethiopia, vượt Biển Đỏ sang Yemen vào thế kỷ XV và phát triển rực rỡ trong những quán cà phê nhộn nhịp khắp Đế chế Ottoman.",
+        "vocabNotes": [
+          {
+            "termEn": "brew",
+            "meaningInContextVi": "pha hoặc hãm trà, cà phê bằng nước nóng",
+            "simpleEn": "to make tea or coffee by pouring hot water over leaves or ground beans",
+            "collocationEn": "brew tea leaves"
+          },
+          {
+            "termEn": "bustling",
+            "meaningInContextVi": "đông đúc, nhộn nhịp người qua lại trò chuyện",
+            "simpleEn": "full of lively activity and people",
+            "collocationEn": "bustling coffeehouses"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-064-2",
+        "originalEn": "During the seventeenth and eighteenth centuries, European maritime trading companies carried tea from China and planted coffee seedlings across tropical colonies in Asia and the Americas. Cafes and teahouses turned into lively centers where merchants, writers, and citizens debated news while sipping mild stimulants. Each country then adapted the drinks locally, from British milk tea and Italian espresso to Vietnamese iced coffee with condensed milk.",
+        "simpleEn": "Later, sea traders brought tea to Europe and planted coffee trees in tropical regions around the world. Coffeehouses became places for news and debate, and each culture created its own favorite style.",
+        "meaningChunks": [
+          {
+            "chunkEn": "debated news while sipping mild stimulants",
+            "roleOrMeaningVi": "chỉ vai trò của trà và cà phê giúp tỉnh táo và thúc đẩy giao lưu tri thức công cộng",
+            "simpleNoteEn": "discussed public events over warm caffeinated drinks"
+          },
+          {
+            "chunkEn": "adapted the drinks locally",
+            "roleOrMeaningVi": "nêu sự sáng tạo bản địa khi mỗi nền văn hóa biến tấu cách pha riêng",
+            "simpleNoteEn": "invented distinct local recipes"
+          }
+        ],
+        "viMeaning": "Trong thế kỷ XVII và XVIII, các công ty thương mại hàng hải châu Âu đưa trà từ Trung Quốc về và mang cây giống cà phê đi trồng ở các thuộc địa nhiệt đới tại châu Á và châu Mỹ. Quán cà phê và quán trà trở thành trung tâm sôi động nơi thương nhân, nhà văn và thị dân tranh luận tin tức bên những tách đồ uống giúp tỉnh táo nhẹ nhàng. Sau đó, mỗi quốc gia biến tấu theo khẩu vị riêng, từ trà sữa Anh, espresso Ý đến cà phê sữa đá Việt Nam.",
+        "vocabNotes": [
+          {
+            "termEn": "stimulant",
+            "meaningInContextVi": "chất kích thích nhẹ giúp đầu óc tỉnh táo hơn",
+            "simpleEn": "a substance like caffeine that briefly increases alertness",
+            "collocationEn": "a mild natural stimulant"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Botanical and historical trade records confirm Camellia sinensis origin in SW China, Coffea arabica origin in Ethiopia/Yemen, and early modern maritime diffusion.",
+    "sources": [
+      {
+        "title": "Global history of coffee and tea",
+        "publisher": "Britannica / Kew Gardens",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-064-1",
+        "type": "inference",
+        "promptEn": "What social role did early coffeehouses play besides serving drinks?",
+        "promptVi": "Ngoài việc phục vụ đồ uống, các quán cà phê thời kỳ đầu còn đóng vai trò xã hội nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "They served as public meeting spaces for merchants and citizens to share news and ideas"
+          },
+          {
+            "id": "b",
+            "textEn": "They banned conversation so customers could sleep quietly"
+          },
+          {
+            "id": "c",
+            "textEn": "They replaced all farms and grain markets in Europe"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Coffeehouses became lively gathering places where people talked, shared news, and debated ideas.",
+        "explanationVi": "Quán cà phê trở thành không gian tụ họp sôi nổi nơi mọi người trao đổi tin tức và bàn luận ý tưởng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do cafes and teahouses remain popular places for studying, working, and socializing today?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "International cafe chains are opening in cities everywhere, sometimes replacing small local shops. How does this trend affect local social life and urban culture?",
+      "speakingPart3Questions": [
+        "What kinds of drinks or snacks bring people together socially in your country?"
+      ],
+      "playbookIdeaKeywords": [
+        "maritime trade",
+        "cultural adaptation",
+        "public gathering spaces",
+        "global commodities"
+      ],
+      "playbookSentencePatterns": [
+        "Even an everyday morning habit connects modern consumers to centuries of sea trade and cultural creativity."
+      ]
+    }
+  },
+  {
+    "id": "world-065",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "Why do coral reefs turn completely white when ocean temperatures stay too warm?",
+    "questionHookEn": "Healthy coral reefs burst with bright oranges, purples, and greens. What causes a living reef to turn ghost-white in just a few weeks?",
+    "questionHookVi": "Những rạn san hô khỏe mạnh thường rực rỡ sắc cam, tím và xanh lục. Điều gì khiến một rạn san hô sống biến thành màu trắng bệch chỉ sau vài tuần?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-056",
+    "sections": [
+      {
+        "id": "seg-world-065-1",
+        "originalEn": "Coral looks like colorful rock, yet it is actually a partnership between tiny animals called polyps and microscopic algae living inside their clear tissues. Through sunlight, the algae make sugars that provide up to ninety percent of the coral's daily energy, while giving the reef its vivid colors. In return, the coral offers the algae a safe home and essential nutrients.",
+        "simpleEn": "Coral is made of tiny animals that share their bodies with tiny colorful algae. The algae use sunlight to make food for the coral and give reefs their bright colors.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a partnership between tiny animals",
+            "roleOrMeaningVi": "chỉ mối quan hệ cộng sinh đôi bên cùng có lợi giữa san hô và tảo",
+            "simpleNoteEn": "two living organisms helping each other survive"
+          },
+          {
+            "chunkEn": "giving the reef its vivid colors",
+            "roleOrMeaningVi": "giải thích nguồn gốc sắc màu sặc sỡ đến từ lớp tảo cộng sinh bên trong mô san hô",
+            "simpleNoteEn": "making the coral look bright and colorful"
+          }
+        ],
+        "viMeaning": "San hô trông giống đá nhiều màu, nhưng thực chất là sự hợp tác giữa những động vật tí hon gọi là polyp và loài tảo hiển vi sống bên trong lớp mô trong suốt của chúng. Nhờ ánh nắng, tảo tạo ra đường cung cấp tới chín mươi phần trăm năng lượng hằng ngày cho san hô, đồng thời tạo nên màu sắc rực rỡ cho rạn san hô. Đổi lại, san hô mang đến cho tảo ngôi nhà an toàn và dưỡng chất cần thiết.",
+        "vocabNotes": [
+          {
+            "termEn": "microscopic",
+            "meaningInContextVi": "nhỏ bé đến mức phải dùng kính hiển vi mới thấy",
+            "simpleEn": "too small to see without a microscope",
+            "collocationEn": "microscopic algae"
+          },
+          {
+            "termEn": "nutrient",
+            "meaningInContextVi": "chất dinh dưỡng giúp sinh vật phát triển",
+            "simpleEn": "a substance that living things need in order to grow and stay healthy",
+            "collocationEn": "essential nutrients"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-065-2",
+        "originalEn": "When sea temperatures stay just one or two degrees Celsius above normal summer highs for weeks, the stressed algae begin producing harmful molecules. To protect itself, the coral expels the algae, leaving behind only its transparent tissue over a white limestone skeleton. A bleached coral is not dead immediately, so if waters cool down quickly, algae can return; however, prolonged marine heatwaves starve the reef.",
+        "simpleEn": "When ocean water stays too warm for weeks, the stressed algae make harmful chemicals, so the coral pushes them out. Without the algae, the white skeleton shows through, and if the water stays hot for too long, the coral starves.",
+        "meaningChunks": [
+          {
+            "chunkEn": "expels the algae",
+            "roleOrMeaningVi": "chỉ phản ứng san hô đẩy tảo cộng sinh ra ngoài khi bị sốc nhiệt",
+            "simpleNoteEn": "pushes the tiny algae out of its body"
+          },
+          {
+            "chunkEn": "prolonged marine heatwaves starve the reef",
+            "roleOrMeaningVi": "nêu hậu quả nếu nắng nóng biển kéo dài khiến san hô mất nguồn thức ăn chính",
+            "simpleNoteEn": "long periods of hot water leave coral without food"
+          }
+        ],
+        "viMeaning": "Khi nhiệt độ nước biển duy trì cao hơn mức đỉnh mùa hè bình thường chỉ một hoặc hai độ C suốt nhiều tuần, tảo bị căng thẳng và tạo ra các phân tử gây hại. Để tự vệ, san hô đẩy tảo ra ngoài, chỉ còn lại lớp mô trong suốt phủ trên bộ xương đá vôi trắng. San hô bị tẩy trắng chưa chết ngay lập tức, nên nếu nước nguội nhanh, tảo có thể quay lại; tuy nhiên, các đợt nắng nóng biển kéo dài sẽ làm rạn san hô chết đói.",
+        "vocabNotes": [
+          {
+            "termEn": "bleached",
+            "meaningInContextVi": "bị mất màu và chuyển sang trắng bệch",
+            "simpleEn": "turned pale or white after losing natural color",
+            "collocationEn": "coral bleaching"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Marine biology confirms coral bleaching occurs when thermal stress disrupts Symbiodiniaceae photosynthesis and corals expel their symbionts.",
+    "sources": [
+      {
+        "title": "What is coral bleaching?",
+        "publisher": "NOAA / Australian Institute of Marine Science",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-065-1",
+        "type": "cause_effect",
+        "promptEn": "Why does a bleached coral reef look white?",
+        "promptVi": "Vì sao một rạn san hô bị tẩy trắng lại trông có màu trắng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The coral expelled its colorful algae, revealing its white skeleton underneath clear tissue"
+          },
+          {
+            "id": "b",
+            "textEn": "Warm ocean water covers the coral in thick white sea salt"
+          },
+          {
+            "id": "c",
+            "textEn": "Fish eat all the colored stones from the sea floor"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "The coral's bright color came from its algae; once those algae are pushed out, the white skeleton shows through.",
+        "explanationVi": "Màu sắc rực rỡ vốn đến từ tảo cộng sinh; khi san hô đẩy tảo ra ngoài, bộ xương đá vôi trắng bên dưới lộ rõ qua lớp mô trong suốt."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do coral reefs matter to coastal communities and fishing industries, even far from tourist beaches?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Marine ecosystems such as coral reefs face severe threats from warming oceans and coastal pollution. What steps can governments and individuals take to protect marine life?",
+      "speakingPart3Questions": [
+        "How can coastal tourism be managed so it supports rather than harms underwater habitats?"
+      ],
+      "playbookIdeaKeywords": [
+        "coral bleaching",
+        "marine symbiosis",
+        "ocean warming",
+        "reef biodiversity"
+      ],
+      "playbookSentencePatterns": [
+        "Even a small rise in sea temperature can break delicate partnerships that sustain entire marine food webs."
+      ]
+    }
+  },
+  {
+    "id": "world-066",
+    "kind": "discover_world",
+    "domain": "history",
+    "title": "Why did the invention of standardized time zones become necessary in the nineteenth century?",
+    "questionHookEn": "Until the 1800s, every town set its own noon by the sun. What forced the world to divide the clock into twenty-four standard zones?",
+    "questionHookVi": "Cho đến thế kỷ XIX, mỗi thị trấn đều tự đặt giờ trưa theo Mặt Trời. Điều gì đã buộc thế giới phải chia đồng hồ thành hai mươi bốn múi giờ chuẩn?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-057",
+    "sections": [
+      {
+        "id": "seg-world-066-1",
+        "originalEn": "For most of human history, local solar time worked fine. Noon occurred whenever the sun stood highest overhead, which meant a town a few dozen kilometers west had noon several minutes later than its eastern neighbor. When people traveled by horse or sailing ship, a difference of five or ten minutes mattered very little.",
+        "simpleEn": "Long ago, each town set its clocks by the sun above it, so towns just a short distance apart had slightly different times. Since horses and ships moved slowly, those small differences caused no problems.",
+        "meaningChunks": [
+          {
+            "chunkEn": "stood highest overhead",
+            "roleOrMeaningVi": "chỉ thời điểm Mặt Trời lên cao nhất giữa trưa tại địa phương",
+            "simpleNoteEn": "reached its peak point in the local sky"
+          },
+          {
+            "chunkEn": "mattered very little",
+            "roleOrMeaningVi": "nhấn mạnh độ lệch vài phút không đáng kể khi tốc độ di chuyển còn chậm",
+            "simpleNoteEn": "made almost no practical difference"
+          }
+        ],
+        "viMeaning": "Trong phần lớn lịch sử nhân loại, giờ mặt trời địa phương vận hành hoàn toàn ổn thỏa. Giữa trưa rơi vào lúc Mặt Trời đứng cao nhất trên đỉnh đầu, nghĩa là một thị trấn cách vài chục kilômét về phía tây có giờ trưa muộn hơn hàng xóm phía đông vài phút. Khi con người còn đi lại bằng ngựa hoặc thuyền buồm, sự chênh lệch năm hay mười phút hầu như chẳng gây trở ngại nào.",
+        "vocabNotes": [
+          {
+            "termEn": "solar time",
+            "meaningInContextVi": "cách tính giờ dựa theo vị trí Mặt Trời tại từng địa điểm",
+            "simpleEn": "clock time set directly by the sun's position in the local sky",
+            "collocationEn": "local solar time"
+          },
+          {
+            "termEn": "overhead",
+            "meaningInContextVi": "ngay phía trên đỉnh đầu trên bầu trời",
+            "simpleEn": "directly above one's head in the sky",
+            "collocationEn": "high overhead"
+          }
+        ]
+      },
+      {
+        "id": "seg-world-066-2",
+        "originalEn": "Steam railways and electric telegraphs shattered that local world. In the United States and Britain, a single railway line could cross dozens of separate town clocks, turning train timetables into a confusing puzzle and raising the risk of head-on collisions on shared tracks. Railways first created unified company times, and in 1884 an international conference in Washington established Greenwich as the Prime Meridian, laying the framework for global time zones.",
+        "simpleEn": "Fast trains and telegraphs made dozens of different town clocks dangerous and confusing for schedules. Railroads pushed for shared clocks, and in 1884 an international meeting chose Greenwich as the starting line for world time zones.",
+        "meaningChunks": [
+          {
+            "chunkEn": "turning train timetables into a confusing puzzle",
+            "roleOrMeaningVi": "ví bảng giờ tàu trở nên rối rắm khi mỗi ga chạy một giờ riêng",
+            "simpleNoteEn": "making train schedules very hard to match"
+          },
+          {
+            "chunkEn": "laying the framework for global time zones",
+            "roleOrMeaningVi": "chỉ hội nghị năm 1884 đặt nền móng cho hệ thống múi giờ quốc tế",
+            "simpleNoteEn": "creating the basic plan for worldwide time zones"
+          }
+        ],
+        "viMeaning": "Đường sắt chạy hơi nước và điện báo đã phá vỡ trật tự địa phương đó. Tại Mỹ và Anh, một tuyến tàu có thể đi qua hàng chục đồng hồ thị trấn khác nhau, biến bảng giờ tàu thành một bài toán rối rắm và làm tăng nguy cơ tàu đâm trực diện trên đường ray dùng chung. Các hãng đường sắt đầu tiên tự đặt giờ thống nhất, và năm 1884 một hội nghị quốc tế tại Washington đã chọn Greenwich làm Kinh tuyến Gốc, đặt nền móng cho hệ thống múi giờ toàn cầu.",
+        "vocabNotes": [
+          {
+            "termEn": "timetable",
+            "meaningInContextVi": "bảng giờ chạy tàu xe hoặc lịch trình cố định",
+            "simpleEn": "a chart showing exact arrival and departure times for trains or buses",
+            "collocationEn": "train timetable"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Historical transport records confirm railway scheduling safety in the 1840s-1883 and the 1884 International Meridian Conference drove global time-zone standardization.",
+    "sources": [
+      {
+        "title": "History of standard time zones",
+        "publisher": "Royal Museums Greenwich / Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mc-world-066-1",
+        "type": "cause_effect",
+        "promptEn": "What nineteenth-century change made local solar clocks impractical and unsafe?",
+        "promptVi": "Thay đổi nào trong thế kỷ XIX khiến đồng hồ theo giờ mặt trời từng thị trấn trở nên bất tiện và nguy hiểm?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "High-speed railways needed synchronized schedules across many towns to avoid confusion and crashes"
+          },
+          {
+            "id": "b",
+            "textEn": "The sun stopped rising at regular times in Europe and North America"
+          },
+          {
+            "id": "c",
+            "textEn": "Mechanical watches had not been invented anywhere yet"
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Fast trains crossing many local clocks risked scheduling errors and collisions without one shared time system.",
+        "explanationVi": "Tàu hỏa chạy nhanh qua nhiều địa phương có giờ riêng dễ gây nhầm lịch trình và va chạm nếu không có giờ chuẩn chung."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do synchronized global clocks and UTC time affect online meetings, flights, and financial markets today?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Modern transportation and digital networks increasingly connect people across different time zones. What challenges does working across time zones create for workers and families?",
+      "speakingPart3Questions": [
+        "Why do people today feel more rushed by strict clock schedules than earlier generations?"
+      ],
+      "playbookIdeaKeywords": [
+        "time standardization",
+        "railway synchronization",
+        "global coordination",
+        "technological disruption"
+      ],
+      "playbookSentencePatterns": [
+        "Fast travel and instant communication often force societies to replace local habits with shared international standards."
+      ]
+    }
+  }
+]

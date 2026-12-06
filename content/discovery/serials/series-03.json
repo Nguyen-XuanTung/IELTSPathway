@@ -1,0 +1,1123 @@
+[
+  {
+    "id": "serial-ser-03",
+    "seriesId": "ser-03",
+    "title": "The Last Message from Earth",
+    "genre": "science_fiction",
+    "primaryLevel": "independent",
+    "premiseEn": "An orbital relay technician picks up one final unscheduled voice file from a quiet earthside observatory.",
+    "premiseVi": "Một kỹ thuật viên trạm chuyển tiếp quỹ đạo thu được tệp ghi âm giọng nói ngoài lịch trình cuối cùng từ một đài quan sát yên tĩnh trên Trái Đất.",
+    "coverVisualId": "vis-story-025",
+    "storyBible": {
+      "characters": [
+        {
+          "name": "Owen Park",
+          "roleEn": "Night-shift orbital relay technician aboard Station Meridian-4",
+          "traitsEn": "Methodical, observant, and reluctant to discard unexplained data without checking its source"
+        },
+        {
+          "name": "Linh Nguyen",
+          "roleEn": "Acoustic astronomer at the Atacama Quiet Observatory",
+          "traitsEn": "Calm under pressure, resourceful with old radio hardware, and deeply committed to protecting orbital crews"
+        },
+        {
+          "name": "Mateo Silva",
+          "roleEn": "Flight director of Station Meridian-4",
+          "traitsEn": "Pragmatic, bound by strict safety schedules, yet willing to listen when solid evidence is presented"
+        }
+      ],
+      "relationshipsEn": [
+        "Owen Park reports directly to Flight Director Mateo Silva during the final rotation maneuver of Station Meridian-4.",
+        "Linh Nguyen has never met Owen Park in person, though she recognizes Meridian-4 as the last active relay before Earth-facing bands close."
+      ],
+      "settingEn": "High Earth orbit aboard Relay Station Meridian-4 and the silent Atacama Quiet Observatory in northern Chile, three days before the station turns its antennas toward Jupiter.",
+      "timelineSummaryEn": "Over one final four-hour orbital window, an unscheduled voice transmission leads to the discovery of hidden sky coordinates, an urgent debris warning, and a narrow rescue signal back to Earth.",
+      "coreConflictEn": "Owen Park must decide whether to obey standard protocol by wiping an unverified Earth signal or risk disciplinary action to decode Linh Nguyen's hidden warning before the station pivots permanently away from Earth.",
+      "targetVocabulary": [
+        "unscheduled",
+        "frequency",
+        "buffer",
+        "spectrum",
+        "diagnostic",
+        "trajectory",
+        "confirmation",
+        "horizon"
+      ],
+      "chapterLevels": [
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent",
+        "independent"
+      ]
+    },
+    "chapters": [
+      {
+        "id": "ser-03-ch1",
+        "chapterNumber": 1,
+        "title": "An Unscheduled Ping",
+        "level": "independent",
+        "wordCount": 146,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Opening chapter of the series.",
+        "previousRecapVi": "Chương mở đầu giới thiệu bối cảnh và nhân vật.",
+        "paragraphs": [
+          {
+            "id": "ser03-ch1-p1",
+            "contextEn": "Owen finishes routine checks during the quiet night shift on Station Meridian-4.",
+            "contextVi": "Owen hoàn tất các bước kiểm tra thường kỳ trong ca trực đêm yên tĩnh trên trạm Meridian-4.",
+            "originalEn": "At 02:14 station time, Owen Park leaned over the main console while blue Earth rotated slowly beneath the observation window. Within three days, Meridian-4 would turn its giant dish toward Jupiter and shut down its earthward receivers for good. Suddenly, a soft chime interrupted the steady hum of the cooling vents.",
+            "simpleEn": "Late at night on the space station, Owen watched Earth below and heard an unexpected sound from his control screen just days before the Earth receivers closed.",
+            "meaningChunks": [
+              {
+                "chunkEn": "leaned over the main console",
+                "roleOrMeaningVi": "cụm động từ miêu tả tư thế cúi người sát bảng điều khiển chính để quan sát màn hình"
+              },
+              {
+                "chunkEn": "shut down its earthward receivers for good",
+                "roleOrMeaningVi": "diễn tả việc tắt vĩnh viễn các bộ thu hướng về Trái Đất chứ không bật lại nữa"
+              },
+              {
+                "chunkEn": "interrupted the steady hum",
+                "roleOrMeaningVi": "làm gián đoạn âm thanh rì rầm đều đặn vốn có của hệ thống làm mát"
+              }
+            ],
+            "viMeaning": "Lúc 02 giờ 14 theo giờ trạm, Owen Park cúi người bên bảng điều khiển chính khi Trái Đất xanh thẫm xoay chầm chậm bên dưới khung cửa sổ quan sát. Chỉ còn ba ngày nữa, trạm Meridian-4 sẽ xoay chiếc chảo khổng lồ hướng về phía Sao Mộc và tắt vĩnh viễn các bộ thu hướng về Trái Đất. Bỗng nhiên, một tiếng chuông nhẹ cắt ngang tiếng rì rầm đều đặn của các khe thông gió làm mát.",
+            "vocabNotes": [
+              {
+                "termEn": "for good",
+                "meaningInContextVi": "mãi mãi, vĩnh viễn",
+                "simpleEn": "permanently, with no plan to change back",
+                "collocationEn": "close down for good",
+                "commonMistakeVi": "Nhiều người nhầm cụm này với nghĩa 'vì điều tốt đẹp', nhưng ở cuối câu nó có nghĩa là 'dứt điểm, vĩnh viễn'."
+              },
+              {
+                "termEn": "steady hum",
+                "meaningInContextVi": "tiếng vo ve, rì rầm liên tục",
+                "simpleEn": "a continuous, low, quiet sound from a machine",
+                "collocationEn": "the steady hum of an engine",
+                "commonMistakeVi": "Tránh dịch 'hum' là 'ngâm nga' khi chủ thể là máy móc; trong ngữ cảnh kỹ thuật nên dịch là tiếng máy chạy rì rầm."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch1-p2",
+            "contextEn": "An unexpected audio file arrives on an old emergency channel.",
+            "contextVi": "Một tệp âm thanh ngoài dự kiến xuất hiện trên kênh khẩn cấp cũ.",
+            "originalEn": "On the narrow monitor, an unscheduled voice packet appeared on a retired emergency frequency from northern Chile. Owen tapped the playback key, expecting an automated weather loop or a stray calibration test. Instead, a clear female voice breathed out before speaking slowly into a close microphone.",
+            "simpleEn": "Owen saw an unexpected audio file from Chile on an old emergency channel, and when he played it, he heard a real woman's voice instead of an automatic test.",
+            "meaningChunks": [
+              {
+                "chunkEn": "appeared on a retired emergency frequency",
+                "roleOrMeaningVi": "cho biết tín hiệu xuất hiện trên một tần số khẩn cấp đã ngừng sử dụng"
+              },
+              {
+                "chunkEn": "expecting an automated weather loop",
+                "roleOrMeaningVi": "diễn tả suy đoán ban đầu rằng đó chỉ là bản tin thời tiết phát lặp tự động"
+              },
+              {
+                "chunkEn": "speaking slowly into a close microphone",
+                "roleOrMeaningVi": "gợi hình ảnh người nói ghé sát micrô và phát âm từng chữ thận trọng"
+              }
+            ],
+            "viMeaning": "Trên màn hình hẹp, một gói dữ liệu giọng nói ngoài lịch trình hiện lên ở tần số khẩn cấp đã ngừng dùng từ miền bắc Chile. Owen chạm vào phím phát lại, đinh ninh đó chỉ là bản tin thời tiết lặp tự động hoặc tín hiệu thử nghiệm hiệu chỉnh lạc nhịp. Thay vào đó, một giọng nữ trong trẻo khẽ thở ra rồi cất lời chậm rãi vào chiếc micrô đặt sát miệng.",
+            "vocabNotes": [
+              {
+                "termEn": "unscheduled",
+                "meaningInContextVi": "ngoài lịch trình, không được hẹn trước",
+                "simpleEn": "not planned on the normal timetable",
+                "collocationEn": "an unscheduled transmission",
+                "commonMistakeVi": "Phân biệt với 'cancelled' (bị hủy); 'unscheduled' là phát sinh bất ngờ ngoài kế hoạch."
+              },
+              {
+                "termEn": "stray",
+                "meaningInContextVi": "đi lạc, phát sinh ngoài luồng",
+                "simpleEn": "appearing by accident away from its usual place",
+                "collocationEn": "a stray radio signal",
+                "commonMistakeVi": "Không chỉ dùng cho động vật đi lạc, tính từ 'stray' rất phổ biến khi nói về tín hiệu hoặc viên đạn lạc hướng."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch1-p3",
+            "contextEn": "The speaker introduces herself and makes a brief request.",
+            "contextVi": "Người nói tự giới thiệu bản thân và đưa ra một yêu cầu ngắn gọn.",
+            "originalEn": "\"This is Linh Nguyen at the Atacama Quiet Observatory,\" the message began. \"If anyone on Meridian-4 still monitors this band, please hold the incoming buffer for one hour before clearing your memory.\" Forty-two seconds later, the recording ended in a sharp click, leaving the room unusually silent.",
+            "simpleEn": "Linh Nguyen from the observatory in Chile asked anyone on the station to keep the message data for one hour before deleting it, and then the file stopped.",
+            "meaningChunks": [
+              {
+                "chunkEn": "still monitors this band",
+                "roleOrMeaningVi": "hỏi xem liệu còn nhân viên nào theo dõi dải tần số này không"
+              },
+              {
+                "chunkEn": "hold the incoming buffer",
+                "roleOrMeaningVi": "yêu cầu giữ nguyên vùng nhớ đệm chứa dữ liệu vừa nhận"
+              },
+              {
+                "chunkEn": "leaving the room unusually silent",
+                "roleOrMeaningVi": "nhấn mạnh cảm giác tĩnh lặng khác thường ngay sau khi đoạn ghi âm ngắt"
+              }
+            ],
+            "viMeaning": "\"Tôi là Linh Nguyen tại Đài quan sát Yên tĩnh Atacama,\" bản tin mở đầu. \"Nếu còn ai trên Meridian-4 vẫn theo dõi dải tần này, xin hãy giữ lại bộ nhớ đệm vừa nhận trong một giờ trước khi xóa trắng dữ liệu.\" Bốn mươi hai giây sau, bản ghi âm kết thúc bằng một tiếng tách dứt khoát, khiến căn phòng bỗng chìm vào sự im ắng lạ thường.",
+            "vocabNotes": [
+              {
+                "termEn": "monitor",
+                "meaningInContextVi": "theo dõi, giám sát liên tục",
+                "simpleEn": "watch or listen to a system carefully over time",
+                "collocationEn": "monitor a frequency",
+                "commonMistakeVi": "Ở dạng danh từ 'monitor' là màn hình, còn ở dạng động từ trong câu này nghĩa là giám sát tín hiệu."
+              },
+              {
+                "termEn": "buffer",
+                "meaningInContextVi": "vùng nhớ đệm tạm thời",
+                "simpleEn": "a temporary storage area for incoming data",
+                "collocationEn": "clear the data buffer",
+                "commonMistakeVi": "Trong tin học và viễn thông, 'buffer' là bộ nhớ đệm chứa dữ liệu chờ xử lý, không phải 'vật cản'."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser03-ch1-q1",
+            "type": "inference",
+            "promptEn": "Why was Owen surprised when he played the incoming packet from Chile?",
+            "promptVi": "Vì sao Owen ngạc nhiên khi phát lại gói dữ liệu gửi đến từ Chile?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "He thought it would be an automated test, but it was a personal request from Linh Nguyen."
+              },
+              {
+                "id": "b",
+                "textEn": "The station antennas had already been turned completely toward Jupiter."
+              },
+              {
+                "id": "c",
+                "textEn": "The cooling system stopped working right before the voice began."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Owen expected an automatic weather loop or test signal, so hearing Linh Nguyen's real voice surprised him.",
+            "explanationVi": "Owen tưởng đó chỉ là bản tin lặp tự động hoặc tín hiệu thử nghiệm, nên khi nghe thấy giọng nói thật của Linh Nguyen, anh đã rất bất ngờ."
+          }
+        ],
+        "retellingPromptEn": "Retell how Owen Park received the unscheduled 42-second voice file during his night shift."
+      },
+      {
+        "id": "ser-03-ch2",
+        "chapterNumber": 2,
+        "title": "The Sealed Archive",
+        "level": "independent",
+        "wordCount": 146,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Owen Park received an unscheduled voice message from Linh Nguyen asking him not to clear the station buffer.",
+        "previousRecapVi": "Owen Park nhận được bản ghi âm ngoài lịch trình từ Linh Nguyen đề nghị anh chưa vội xóa bộ nhớ đệm của trạm.",
+        "paragraphs": [
+          {
+            "id": "ser03-ch2-p1",
+            "contextEn": "Owen checks the official registry to find out why the observatory sounded empty.",
+            "contextVi": "Owen tra cứu sổ đăng ký chính thức để biết lý do đài quan sát có vẻ vắng lặng.",
+            "originalEn": "Curious, Owen opened the public ground-station registry and typed in the observatory code. According to the official log, the Atacama site had sealed its main doors two days earlier for a six-month quiet period. Every staff member was supposed to have left the high plateau before midnight on Tuesday.",
+            "simpleEn": "Owen checked the official records and saw that the observatory in Atacama had officially closed two days ago, and all staff were meant to be gone.",
+            "meaningChunks": [
+              {
+                "chunkEn": "typed in the observatory code",
+                "roleOrMeaningVi": "thao tác nhập mã định danh của đài quan sát vào hệ thống tra cứu"
+              },
+              {
+                "chunkEn": "sealed its main doors",
+                "roleOrMeaningVi": "đóng niêm phong các cửa chính để bước vào giai đoạn ngừng hoạt động"
+              },
+              {
+                "chunkEn": "was supposed to have left",
+                "roleOrMeaningVi": "diễn tả quy định đáng lẽ mọi nhân viên đều phải rời đi trước thời điểm đó"
+              }
+            ],
+            "viMeaning": "Tò mò, Owen mở danh bạ trạm mặt đất công khai và nhập mã của đài quan sát. Theo nhật ký chính thức, cơ sở Atacama đã niêm phong các cửa chính từ hai ngày trước để bắt đầu giai đoạn tĩnh lặng kéo dài sáu tháng. Toàn bộ nhân viên đáng lẽ phải rời khỏi vùng cao nguyên trước nửa đêm thứ Ba.",
+            "vocabNotes": [
+              {
+                "termEn": "registry",
+                "meaningInContextVi": "sổ đăng ký, danh bạ hệ thống chính thức",
+                "simpleEn": "an official list of records kept by an organization",
+                "collocationEn": "check the official registry",
+                "commonMistakeVi": "Tránh nhầm 'registry' (danh bạ hồ sơ) với 'register' ở dạng động từ hoặc máy tính tiền."
+              },
+              {
+                "termEn": "plateau",
+                "meaningInContextVi": "cao nguyên",
+                "simpleEn": "a large flat area of land high above sea level",
+                "collocationEn": "a high desert plateau",
+                "commonMistakeVi": "Chú ý phát âm /plæˈtəʊ/ hoặc /ˈplæt.oʊ/, phần đuôi '-eau' đọc thành âm /oʊ/ chứ không đọc theo từng chữ cái."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch2-p2",
+            "contextEn": "Owen reports the strange transmission to Flight Director Mateo Silva.",
+            "contextVi": "Owen báo cáo tín hiệu kỳ lạ này lên Giám đốc bay Mateo Silva.",
+            "originalEn": "Twenty minutes later, Owen walked down the narrow corridor to brief Flight Director Mateo Silva. Mateo glanced at the timestamp, frowned, and tapped his pen against the metal desk. \"Standard procedure is clear, Owen: any unverified earthside packet gets wiped before we swing the dish toward Jupiter.\"",
+            "simpleEn": "Owen told Flight Director Mateo Silva about the file, but Mateo reminded him that the rules require deleting unverified Earth files before the station turns.",
+            "meaningChunks": [
+              {
+                "chunkEn": "walked down the narrow corridor",
+                "roleOrMeaningVi": "di chuyển dọc theo hành lang hẹp trên trạm quỹ đạo"
+              },
+              {
+                "chunkEn": "brief Flight Director Mateo Silva",
+                "roleOrMeaningVi": "báo cáo ngắn gọn tình hình cho Giám đốc bay Mateo Silva nắm bắt"
+              },
+              {
+                "chunkEn": "gets wiped before we swing the dish",
+                "roleOrMeaningVi": "bị xóa sạch khỏi bộ nhớ trước khi xoay ăng-ten chảo"
+              }
+            ],
+            "viMeaning": "Hai mươi phút sau, Owen đi dọc hành lang hẹp để báo cáo ngắn với Giám đốc bay Mateo Silva. Mateo liếc nhìn dấu thời gian, cau mày rồi gõ nhẹ cây bút lên mặt bàn kim loại. \"Quy trình chuẩn đã ghi rất rõ, Owen ạ: mọi gói tin từ mặt đất chưa được xác minh đều phải xóa bỏ trước khi ta xoay chảo thu về phía Sao Mộc.\"",
+            "vocabNotes": [
+              {
+                "termEn": "brief",
+                "meaningInContextVi": "báo cáo tóm tắt nhanh",
+                "simpleEn": "give someone essential facts in a short meeting",
+                "collocationEn": "brief a director on an issue",
+                "commonMistakeVi": "Khi là động từ, 'brief' có nghĩa là phổ biến hoặc báo cáo nhanh, khác với tính từ 'ngắn gọn'."
+              },
+              {
+                "termEn": "procedure",
+                "meaningInContextVi": "quy trình, thủ tục quy định",
+                "simpleEn": "an established, official way of doing something",
+                "collocationEn": "follow standard procedure",
+                "commonMistakeVi": "Người học hay nhầm 'procedure' (các bước thực hiện chính thức) với 'process' (quá trình diễn biến chung)."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch2-p3",
+            "contextEn": "Owen decides to preserve a copy before running the purge command.",
+            "contextVi": "Owen quyết định lưu lại một bản sao trước khi chạy lệnh xóa.",
+            "originalEn": "Owen nodded politely and returned to his console without arguing. Still, Linh Nguyen sounded far too calm to be sending a careless test file from a locked building. Before running the scheduled purge, Owen copied the raw audio onto his personal diagnostic drive.",
+            "simpleEn": "Owen did not argue with Mateo, but he trusted his instinct about Linh's calm voice and saved a copy of the audio on his own drive before clearing the system.",
+            "meaningChunks": [
+              {
+                "chunkEn": "returned to his console without arguing",
+                "roleOrMeaningVi": "quay về bàn làm việc mà không tranh cãi thêm với cấp trên"
+              },
+              {
+                "chunkEn": "far too calm to be sending",
+                "roleOrMeaningVi": "nhấn mạnh giọng điệu quá điềm tĩnh, không giống người gửi nhầm tín hiệu"
+              },
+              {
+                "chunkEn": "copied the raw audio onto his personal diagnostic drive",
+                "roleOrMeaningVi": "sao chép dữ liệu âm thanh gốc sang ổ đĩa chẩn đoán cá nhân để giữ lại"
+              }
+            ],
+            "viMeaning": "Owen gật đầu lịch sự rồi quay lại bảng điều khiển mà không tranh cãi thêm. Dù vậy, giọng Linh Nguyen nghe quá đỗi điềm tĩnh nên khó có thể là một tệp thử nghiệm gửi nhầm từ tòa nhà đã khóa cửa. Trước khi chạy lệnh xóa theo lịch, Owen đã chép tệp âm thanh thô sang ổ đĩa chẩn đoán cá nhân của mình.",
+            "vocabNotes": [
+              {
+                "termEn": "purge",
+                "meaningInContextVi": "lệnh xóa sạch hoàn toàn dữ liệu",
+                "simpleEn": "remove unwanted files or data completely from a system",
+                "collocationEn": "run a scheduled purge",
+                "commonMistakeVi": "Trong ngữ cảnh kỹ thuật, 'purge' mạnh hơn 'delete' thông thường vì nó dọn sạch toàn bộ bộ đệm để giải phóng hệ thống."
+              },
+              {
+                "termEn": "raw audio",
+                "meaningInContextVi": "âm thanh thô chưa qua xử lý hay nén lại",
+                "simpleEn": "original sound data that has not been edited or filtered",
+                "collocationEn": "save the raw audio file",
+                "commonMistakeVi": "Từ 'raw' ở đây chỉ dữ liệu nguyên bản chưa lọc nhiễu, không mang nghĩa 'sống/chưa nấu'."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser03-ch2-q1",
+            "type": "cause_effect",
+            "promptEn": "Why did Owen copy the voice file onto his diagnostic drive instead of simply deleting it?",
+            "promptVi": "Tại sao Owen lại chép tệp giọng nói sang ổ đĩa chẩn đoán thay vì xóa luôn theo quy trình?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Mateo Silva asked him to hide the file from ground control."
+              },
+              {
+                "id": "b",
+                "textEn": "Linh's calm tone made him suspect the message was deliberate, even though the observatory was officially closed."
+              },
+              {
+                "id": "c",
+                "textEn": "His main console broke down before the purge command could start."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "The observatory was listed as sealed, yet Linh sounded calm and serious, so Owen wanted to check the file closely.",
+            "explanationVi": "Đài quan sát được ghi là đã đóng cửa, nhưng giọng Linh rất bình tĩnh và nghiêm túc nên Owen muốn giữ bản sao để kiểm tra kỹ."
+          }
+        ],
+        "retellingPromptEn": "Explain what Owen discovered in the station registry and how Mateo Silva reacted to the message."
+      },
+      {
+        "id": "ser-03-ch3",
+        "chapterNumber": 3,
+        "title": "Noise Beneath the Voice",
+        "level": "independent",
+        "wordCount": 146,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Owen learned the Atacama observatory was officially closed, so he quietly saved a copy of Linh Nguyen's file before clearing the main buffer.",
+        "previousRecapVi": "Owen biết đài quan sát Atacama đã chính thức đóng cửa, nên anh âm thầm lưu một bản sao tệp của Linh Nguyen trước khi dọn bộ nhớ chính.",
+        "paragraphs": [
+          {
+            "id": "ser03-ch3-p1",
+            "contextEn": "Owen analyzes the saved recording with a visual spectrum tool.",
+            "contextVi": "Owen phân tích bản ghi âm đã lưu bằng công cụ hiển thị phổ tần số.",
+            "originalEn": "Back in the quiet maintenance bay, Owen loaded the raw file into an acoustic spectrum analyzer. On the screen, Linh Nguyen's voice formed bright green peaks across the middle band. Beneath her words, however, a steady gray bar pulsed near the bottom edge of human hearing.",
+            "simpleEn": "In the maintenance room, Owen opened the sound file in an analyzer and noticed a low gray pulse hidden underneath Linh's voice.",
+            "meaningChunks": [
+              {
+                "chunkEn": "loaded the raw file into an acoustic spectrum analyzer",
+                "roleOrMeaningVi": "nạp tệp âm thanh gốc vào phần mềm phân tích dải tần số"
+              },
+              {
+                "chunkEn": "formed bright green peaks",
+                "roleOrMeaningVi": "hiển thị thành các đỉnh sóng màu xanh sáng trên biểu đồ âm thanh"
+              },
+              {
+                "chunkEn": "near the bottom edge of human hearing",
+                "roleOrMeaningVi": "ở ngưỡng tần số rất thấp, sát ranh giới tai người có thể nghe thấy"
+              }
+            ],
+            "viMeaning": "Trở lại khoang bảo trì yên tĩnh, Owen nạp tệp âm thanh thô vào bộ phân tích phổ âm. Trên màn hình, giọng nói của Linh Nguyen tạo thành những đỉnh sóng màu xanh lục sáng rực ở dải tần trung. Tuy nhiên, bên dưới lời nói của cô lại có một dải màu xám đập nhịp đều đặn gần ngưỡng nghe thấp nhất của tai người.",
+            "vocabNotes": [
+              {
+                "termEn": "spectrum",
+                "meaningInContextVi": "phổ tần số, dải sóng phân tách",
+                "simpleEn": "a range of sound or light frequencies shown in order",
+                "collocationEn": "an acoustic spectrum analyzer",
+                "commonMistakeVi": "Trong âm thanh và vật lý, 'spectrum' chỉ dải phân bố tần số, không chỉ riêng dải màu cầu vồng."
+              },
+              {
+                "termEn": "pulse",
+                "meaningInContextVi": "phát xung nhịp đều đặn",
+                "simpleEn": "beat or send out energy in regular short waves",
+                "collocationEn": "pulse at a low frequency",
+                "commonMistakeVi": "Ngoài nghĩa 'mạch đập' của cơ thể, động từ 'pulse' rất hay dùng cho tín hiệu điện tử hoặc ánh sáng nhấp nháy theo nhịp."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch3-p2",
+            "contextEn": "He recognizes the background hum as a deliberate carrier wave.",
+            "contextVi": "Anh nhận ra tiếng rì nền chính là một sóng mang có chủ đích.",
+            "originalEn": "At first, Owen thought the low hum came from a faulty wall fan inside the desert building. When he stripped away Linh's voice with a narrow filter, the gray line snapped into crisp, deliberate dots and pauses. She had hidden digital pulses inside the mechanical noise of the shield vault.",
+            "simpleEn": "Owen first assumed the low sound was just a broken fan, but removing Linh's voice revealed clean digital dots hidden inside the machine noise.",
+            "meaningChunks": [
+              {
+                "chunkEn": "stripped away Linh's voice with a narrow filter",
+                "roleOrMeaningVi": "dùng bộ lọc hẹp tách bỏ hoàn toàn phần giọng nói của Linh để nghe âm nền"
+              },
+              {
+                "chunkEn": "snapped into crisp, deliberate dots and pauses",
+                "roleOrMeaningVi": "hiện rõ thành các chấm tín hiệu và khoảng nghỉ sắc nét, có chủ ý"
+              },
+              {
+                "chunkEn": "hidden digital pulses inside the mechanical noise",
+                "roleOrMeaningVi": "giấu các xung dữ liệu số vào trong tiếng ồn máy móc"
+              }
+            ],
+            "viMeaning": "Ban đầu, Owen tưởng tiếng ù trầm đó phát ra từ chiếc quạt tường bị hỏng bên trong tòa nhà giữa sa mạc. Khi anh dùng bộ lọc dải hẹp tách bỏ giọng nói của Linh, đường màu xám lập tức hiện rõ thành các chấm tín hiệu và khoảng nghỉ sắc nét, có chủ đích. Cô đã giấu các xung dữ liệu số vào bên trong tiếng ồn cơ học của hầm chắn nhiễu.",
+            "vocabNotes": [
+              {
+                "termEn": "strip away",
+                "meaningInContextVi": "tách bỏ, lọc bớt lớp ngoài",
+                "simpleEn": "remove one layer so you can examine what lies underneath",
+                "collocationEn": "strip away background noise",
+                "commonMistakeVi": "Trong xử lý âm thanh, 'strip away' mang nghĩa bóc tách một lớp tín hiệu cụ thể để lộ lớp khác."
+              },
+              {
+                "termEn": "crisp",
+                "meaningInContextVi": "rõ nét, sắc sảo (âm thanh hoặc hình ảnh)",
+                "simpleEn": "very clear, sharp, and easy to distinguish",
+                "collocationEn": "a crisp audio signal",
+                "commonMistakeVi": "Không chỉ miêu tả đồ ăn giòn, 'crisp' còn miêu tả âm thanh hoặc đường nét cực kỳ rõ ràng, không bị nhòe."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch3-p3",
+            "contextEn": "Owen realizes why Linh asked him to hold the buffer for an hour.",
+            "contextVi": "Owen hiểu ra lý do Linh xin anh giữ bộ nhớ đệm trong một giờ.",
+            "originalEn": "Owen leaned back in his chair as the pattern made sense. Linh knew automated ground relays would discard a strange data attachment, yet a human operator might play a plain voice message. By asking for one hour, she was giving him time to look beneath the surface.",
+            "simpleEn": "Owen understood that automated filters would reject raw data, so Linh used a voice recording to reach a human listener and hide her real signal underneath.",
+            "meaningChunks": [
+              {
+                "chunkEn": "as the pattern made sense",
+                "roleOrMeaningVi": "khi quy luật đằng sau tín hiệu bắt đầu trở nên sáng tỏ"
+              },
+              {
+                "chunkEn": "automated ground relays would discard",
+                "roleOrMeaningVi": "các trạm chuyển tiếp tự động dưới mặt đất sẽ tự động loại bỏ"
+              },
+              {
+                "chunkEn": "look beneath the surface",
+                "roleOrMeaningVi": "xem xét kỹ hơn những gì ẩn giấu bên dưới lớp vỏ bề ngoài"
+              }
+            ],
+            "viMeaning": "Owen ngả người ra sau ghế khi mọi chi tiết bắt đầu khớp lại với nhau. Linh biết rằng các trạm chuyển tiếp tự động trên mặt đất sẽ tự loại bỏ tệp dữ liệu đính kèm lạ, nhưng một kỹ thuật viên trực ca vẫn có thể bấm nghe một tin nhắn thoại thông thường. Khi xin giữ dữ liệu một giờ, cô đang cho anh thời gian để nhìn thấu lớp vỏ bề ngoài đó.",
+            "vocabNotes": [
+              {
+                "termEn": "discard",
+                "meaningInContextVi": "loại bỏ, vứt bỏ vì không cần thiết",
+                "simpleEn": "throw away or delete something that seems useless",
+                "collocationEn": "automatically discard unknown packets",
+                "commonMistakeVi": "Tránh nhầm 'discard' (bỏ đi) với 'disallow' (cấm); hệ thống tự 'discard' tức là tự xóa bỏ gói tin."
+              },
+              {
+                "termEn": "attachment",
+                "meaningInContextVi": "tệp đính kèm",
+                "simpleEn": "an extra file sent together with a message",
+                "collocationEn": "a data attachment",
+                "commonMistakeVi": "Chú ý ngữ cảnh: ngoài nghĩa 'sự gắn bó tình cảm', trong công nghệ 'attachment' chỉ tệp tin gửi kèm."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser03-ch3-q1",
+            "type": "cause_effect",
+            "promptEn": "Why did Linh Nguyen hide digital pulses underneath a spoken message instead of sending a plain data file?",
+            "promptVi": "Vì sao Linh Nguyen giấu các xung dữ liệu số bên dưới bản ghi âm giọng nói thay vì gửi thẳng tệp dữ liệu thông thường?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "Her microphone could only record low fan noise inside the vault."
+              },
+              {
+                "id": "b",
+                "textEn": "Automated relays would block an unusual data file, whereas a human might listen to a voice message."
+              },
+              {
+                "id": "c",
+                "textEn": "Station Meridian-4 could not receive any written numbers on its screens."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Automated relays delete strange data attachments, so Linh hid her signal inside a voice message that a human operator would check.",
+            "explanationVi": "Các trạm tự động sẽ loại bỏ tệp dữ liệu lạ, nên Linh giấu tín hiệu trong tin nhắn thoại để người trực trạm mở nghe và phát hiện ra."
+          }
+        ],
+        "retellingPromptEn": "Describe how Owen uncovered the hidden digital pulses beneath Linh Nguyen's voice."
+      },
+      {
+        "id": "ser-03-ch4",
+        "chapterNumber": 4,
+        "title": "Coordinates in the Static",
+        "level": "independent",
+        "wordCount": 144,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Owen used a spectrum filter to separate Linh Nguyen's voice from a low-frequency pulse and found hidden digital dots underneath.",
+        "previousRecapVi": "Owen dùng bộ lọc phổ để tách giọng nói của Linh Nguyen khỏi xung tần số thấp và phát hiện các chấm tín hiệu số ẩn bên dưới.",
+        "paragraphs": [
+          {
+            "id": "ser03-ch4-p1",
+            "contextEn": "Owen translates the low-frequency pulses into readable coordinates.",
+            "contextVi": "Owen chuyển đổi các xung tần số thấp thành tọa độ đọc được.",
+            "originalEn": "Working quickly, Owen fed the isolated pulses into a legacy Morse decoder built for emergency beacons. Twenty lines of clean numbers scrolled across his screen: a five-digit sky coordinate, an altitude range, and a timestamp twelve hours before Atacama's evacuation. Someone had logged an object crossing the quiet zone after the ground radar shut down.",
+            "simpleEn": "Owen decoded the pulses into sky coordinates, a height range, and a time showing that something flew across the sky after ground radar turned off.",
+            "meaningChunks": [
+              {
+                "chunkEn": "fed the isolated pulses into a legacy Morse decoder",
+                "roleOrMeaningVi": "đưa các xung đã tách riêng vào bộ giải mã Morse kiểu cũ"
+              },
+              {
+                "chunkEn": "scrolled across his screen",
+                "roleOrMeaningVi": "chạy nối tiếp từng dòng trên màn hình hiển thị"
+              },
+              {
+                "chunkEn": "after the ground radar shut down",
+                "roleOrMeaningVi": "sau thời điểm hệ thống ra-đa mặt đất đã ngừng quét"
+              }
+            ],
+            "viMeaning": "Thao tác nhanh chóng, Owen đưa các xung đã tách lọc vào bộ giải mã Morse đời cũ vốn dùng cho đèn hiệu khẩn cấp. Hai mươi dòng số rõ ràng chạy qua màn hình: một tọa độ bầu trời gồm năm chữ số, một dải độ cao và mốc thời gian mười hai giờ trước cuộc sơ tán ở Atacama. Ai đó đã ghi nhận một vật thể bay ngang vùng tĩnh lặng sau khi ra-đa mặt đất tắt máy.",
+            "vocabNotes": [
+              {
+                "termEn": "legacy",
+                "meaningInContextVi": "thuộc thế hệ cũ nhưng vẫn còn lưu lại dùng",
+                "simpleEn": "older software or hardware that is still kept for backup",
+                "collocationEn": "a legacy decoding system",
+                "commonMistakeVi": "Trong đời sống 'legacy' là di sản, nhưng trong kỹ thuật tính từ 'legacy' chỉ thiết bị hoặc phần mềm đời cũ."
+              },
+              {
+                "termEn": "evacuation",
+                "meaningInContextVi": "cuộc rút lui, sơ tán toàn bộ người ra khỏi khu vực",
+                "simpleEn": "the organized movement of people out of a site or danger zone",
+                "collocationEn": "complete an evacuation on schedule",
+                "commonMistakeVi": "Lưu ý trọng âm rơi vào âm tiết thứ tư (/ɪˌvæk.juˈeɪ.ʃən/)."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch4-p2",
+            "contextEn": "Mateo Silva discovers Owen running unauthorized checks on the primary array.",
+            "contextVi": "Mateo Silva bắt gặp Owen đang chạy kiểm tra trái phép trên cụm ăng-ten chính.",
+            "originalEn": "Just then, the bay door slid open and Mateo Silva stepped inside, holding a printed schedule sheet. \"Owen, the power meter shows you routed the secondary dish back toward the southern hemisphere,\" Mateo said tightly. \"You are thirty minutes past the cutoff for Earth diagnostics.\"",
+            "simpleEn": "Mateo Silva walked in and saw that Owen was still aiming a secondary dish at Earth thirty minutes after the official deadline.",
+            "meaningChunks": [
+              {
+                "chunkEn": "routed the secondary dish back toward",
+                "roleOrMeaningVi": "điều hướng cụm chảo thu phụ quay trở lại phía"
+              },
+              {
+                "chunkEn": "said tightly",
+                "roleOrMeaningVi": "nói với giọng căng thẳng, kiềm chế sự bực bội"
+              },
+              {
+                "chunkEn": "thirty minutes past the cutoff",
+                "roleOrMeaningVi": "đã quá hạn chót cho phép ba mươi phút"
+              }
+            ],
+            "viMeaning": "Đúng lúc đó, cánh cửa khoang trượt mở và Mateo Silva bước vào, tay cầm tờ lịch trình in sẵn. \"Owen, đồng hồ công suất báo cậu vừa điều hướng chảo thu phụ quay lại bán cầu nam,\" Mateo nói giọng căng thẳng. \"Cậu đã quá hạn chót ba mươi phút cho phần chẩn đoán hướng Trái Đất rồi đấy.\"",
+            "vocabNotes": [
+              {
+                "termEn": "cutoff",
+                "meaningInContextVi": "mốc thời gian giới hạn, hạn chót",
+                "simpleEn": "the exact time limit when an activity must stop",
+                "collocationEn": "miss the cutoff time",
+                "commonMistakeVi": "Tránh nhầm danh từ 'cutoff' (mốc dừng/giới hạn) với cụm động từ 'cut off' (cắt đứt liên lạc hoặc nguồn điện)."
+              },
+              {
+                "termEn": "hemisphere",
+                "meaningInContextVi": "bán cầu (Bắc hoặc Nam)",
+                "simpleEn": "half of the Earth, either north or south of the equator",
+                "collocationEn": "the southern hemisphere",
+                "commonMistakeVi": "Gốc 'hemi-' nghĩa là một nửa, nên 'hemisphere' luôn chỉ nửa quả địa cầu hoặc nửa não bộ."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch4-p3",
+            "contextEn": "Owen shows Mateo the hidden coordinates before the meeting turns hostile.",
+            "contextVi": "Owen cho Mateo xem tọa độ ẩn trước khi cuộc trao đổi trở nên căng thẳng.",
+            "originalEn": "Instead of apologizing, Owen turned the screen so Mateo could read the decoded coordinates. \"Linh Nguyen did not send an idle message, Director,\" Owen explained. \"Her acoustic array caught a silent metal fragment drifting toward our civilian relay ring, and she cannot reach ground control from a sealed site.\"",
+            "simpleEn": "Owen showed Mateo the numbers and explained that Linh's sound sensors had detected a silent piece of space debris heading toward the civilian satellites.",
+            "meaningChunks": [
+              {
+                "chunkEn": "did not send an idle message",
+                "roleOrMeaningVi": "không hề gửi một tin nhắn vu vơ hay vô nghĩa"
+              },
+              {
+                "chunkEn": "caught a silent metal fragment",
+                "roleOrMeaningVi": "bắt được dấu vết một mảnh kim loại không phát tín hiệu"
+              },
+              {
+                "chunkEn": "drifting toward our civilian relay ring",
+                "roleOrMeaningVi": "đang trôi dạt thẳng về phía vành đai vệ tinh chuyển tiếp dân sự"
+              }
+            ],
+            "viMeaning": "Thay vì xin lỗi, Owen xoay màn hình để Mateo đọc dãy tọa độ vừa giải mã. \"Linh Nguyen không hề gửi một tin nhắn vu vơ đâu, thưa Giám đốc,\" Owen giải thích. \"Mảng cảm biến âm thanh của cô ấy đã bắt được một mảnh kim loại câm lặng đang trôi về phía vành đai chuyển tiếp dân sự của chúng ta, và cô ấy không thể liên lạc với trung tâm mặt đất từ khu vực đã niêm phong.\"",
+            "vocabNotes": [
+              {
+                "termEn": "idle",
+                "meaningInContextVi": "vu vơ, không có mục đích thực tế",
+                "simpleEn": "having no serious purpose or real value",
+                "collocationEn": "an idle remark",
+                "commonMistakeVi": "Ở trạng thái máy móc, 'idle' là chạy không tải; khi ghép với lời nói/tin nhắn, nó mang nghĩa vu vơ, thiếu mục đích."
+              },
+              {
+                "termEn": "fragment",
+                "meaningInContextVi": "mảnh vỡ, mảnh kim loại tách rời",
+                "simpleEn": "a small broken piece separated from a larger object",
+                "collocationEn": "an orbital debris fragment",
+                "commonMistakeVi": "Phân biệt 'fragment' (mảnh vỡ rời rạc) với 'part' (bộ phận hoàn chỉnh của máy)."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser03-ch4-q1",
+            "type": "event_order",
+            "promptEn": "What did Owen discover immediately before Mateo Silva entered the maintenance bay?",
+            "promptVi": "Owen đã phát hiện ra điều gì ngay trước khi Mateo Silva bước vào khoang bảo trì?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "He decoded the hidden pulses into sky coordinates and a timestamp."
+              },
+              {
+                "id": "b",
+                "textEn": "He received a direct video call from ground control in Chile."
+              },
+              {
+                "id": "c",
+                "textEn": "He shut down the secondary dish ahead of schedule."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Owen ran the pulses through a Morse decoder and got coordinates, an altitude range, and a timestamp right before Mateo walked in.",
+            "explanationVi": "Owen vừa chạy các xung qua bộ giải mã Morse để lấy tọa độ bầu trời, độ cao và dấu thời gian thì Mateo bước vào."
+          }
+        ],
+        "retellingPromptEn": "Summarize what the decoded pulses revealed and how Owen defended his actions to Mateo Silva."
+      },
+      {
+        "id": "ser-03-ch5",
+        "chapterNumber": 5,
+        "title": "A Narrow Window",
+        "level": "independent",
+        "wordCount": 144,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Owen decoded Linh Nguyen's hidden coordinates and showed Mateo Silva that an uncatalogued metal fragment was drifting toward civilian satellites.",
+        "previousRecapVi": "Owen giải mã tọa độ ẩn của Linh Nguyen và chỉ cho Mateo Silva thấy một mảnh kim loại chưa được ghi danh đang trôi về phía cụm vệ tinh dân sự.",
+        "paragraphs": [
+          {
+            "id": "ser03-ch5-p1",
+            "contextEn": "Mateo verifies the decoded numbers against the station's optical tracking table.",
+            "contextVi": "Mateo đối chiếu các con số giải mã với bảng theo dõi quang học của trạm.",
+            "originalEn": "Mateo Silva stared at the figures in silence before stepping over to the orbital tracking terminal. He entered Linh Nguyen's five-digit coordinates and ran a quick optical sweep along the upper atmosphere. Within seconds, a faint gray dot blinked onto the trajectory map, matching no registered satellite.",
+            "simpleEn": "Mateo typed Linh's coordinates into the main tracking computer and confirmed that a small, unlisted object was moving along that exact path.",
+            "meaningChunks": [
+              {
+                "chunkEn": "ran a quick optical sweep",
+                "roleOrMeaningVi": "thực hiện một lượt quét quang học nhanh để rà soát vùng không gian đó"
+              },
+              {
+                "chunkEn": "blinked onto the trajectory map",
+                "roleOrMeaningVi": "nhấp nháy xuất hiện trên bản đồ quỹ đạo bay"
+              },
+              {
+                "chunkEn": "matching no registered satellite",
+                "roleOrMeaningVi": "không trùng khớp với bất kỳ vệ tinh nào đã đăng ký trong danh mục"
+              }
+            ],
+            "viMeaning": "Mateo Silva nhìn chằm chằm vào những con số trong im lặng rồi bước sang thiết bị đầu cuối theo dõi quỹ đạo. Ông nhập tọa độ năm chữ số của Linh Nguyen và chạy một lượt quét quang học nhanh dọc tầng khí quyển trên. Chỉ vài giây sau, một chấm xám mờ nhấp nháy hiện lên trên bản đồ quỹ đạo, không trùng khớp với bất kỳ vệ tinh nào đã đăng ký.",
+            "vocabNotes": [
+              {
+                "termEn": "trajectory",
+                "meaningInContextVi": "quỹ đạo, đường bay của vật thể",
+                "simpleEn": "the curved path an object follows through air or space",
+                "collocationEn": "calculate a debris trajectory",
+                "commonMistakeVi": "Chú ý 'trajectory' nhấn mạnh đường đi thực tế của vật thể bay hoặc rơi, thường dùng trong vật lý và hàng không."
+              },
+              {
+                "termEn": "sweep",
+                "meaningInContextVi": "lượt quét rà soát diện rộng",
+                "simpleEn": "a fast, thorough search across a wide area",
+                "collocationEn": "perform a radar sweep",
+                "commonMistakeVi": "Trong kỹ thuật không gian, 'sweep' không phải 'quét nhà' mà là rà quét bằng cảm biến hoặc ra-đa."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch5-p2",
+            "contextEn": "The crew faces a strict time constraint before the main pivot.",
+            "contextVi": "Tổ trực đối mặt với giới hạn thời gian eo hẹp trước khi trạm xoay hướng chính.",
+            "originalEn": "Calculations showed the dark metal fragment would cross three weather relays within six hours unless ground control adjusted their orbits. Unfortunately, Meridian-4 only had forty minutes left before its main gyroscopes locked the antennas toward Jupiter. \"If we miss this window, nobody on the ground will spot that piece in time,\" Owen warned.",
+            "simpleEn": "The fragment would hit three weather satellites in six hours, and the station only had forty minutes left before its antennas turned permanently away from Earth.",
+            "meaningChunks": [
+              {
+                "chunkEn": "unless ground control adjusted their orbits",
+                "roleOrMeaningVi": "trừ phi trung tâm mặt đất kịp điều chỉnh lại quỹ đạo của các vệ tinh"
+              },
+              {
+                "chunkEn": "locked the antennas toward Jupiter",
+                "roleOrMeaningVi": "khóa cứng hướng ăng-ten về phía Sao Mộc theo lịch trình"
+              },
+              {
+                "chunkEn": "spot that piece in time",
+                "roleOrMeaningVi": "phát hiện ra mảnh vỡ đó kịp lúc trước khi xảy ra va chạm"
+              }
+            ],
+            "viMeaning": "Các phép tính cho thấy mảnh kim loại tối màu sẽ cắt ngang đường bay của ba vệ tinh thời tiết trong vòng sáu giờ tới nếu trung tâm mặt đất không kịp chỉnh lại quỹ đạo. Tiếc rằng Meridian-4 chỉ còn đúng bốn mươi phút trước khi các con quay hồi chuyển chính khóa chặt ăng-ten về hướng Sao Mộc. \"Nếu bỏ lỡ khung thời gian này, sẽ chẳng ai dưới mặt đất phát hiện kịp mảnh vỡ đó đâu,\" Owen cảnh báo.",
+            "vocabNotes": [
+              {
+                "termEn": "adjust",
+                "meaningInContextVi": "điều chỉnh nhẹ cho đúng vị trí",
+                "simpleEn": "change a position or setting slightly so it becomes safe or accurate",
+                "collocationEn": "adjust an orbit",
+                "commonMistakeVi": "Dùng 'adjust' cho sự thay đổi nhỏ có tính toán; không nên thay bằng 'turn' khi nói về quỹ đạo vệ tinh."
+              },
+              {
+                "termEn": "window",
+                "meaningInContextVi": "khoảng thời gian trống thuận lợi",
+                "simpleEn": "a short period of time when an action is still possible",
+                "collocationEn": "a narrow launch window",
+                "commonMistakeVi": "Trong hàng không vũ trụ, 'window' thường chỉ khoảng thời gian vàng để truyền tin hoặc phóng tàu, không phải cửa sổ kính."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch5-p3",
+            "contextEn": "Mateo authorizes one focused transmission back to Atacama.",
+            "contextVi": "Mateo phê duyệt một lượt phát sóng tập trung gửi ngược về Atacama.",
+            "originalEn": "Mateo rubbed his forehead, weighing the safety risk against a violation of the quiet-zone treaty. \"We cannot broadcast across open civilian bands, or we will blind our own relays,\" he decided. \"Open a single tight-beam burst to Atacama's perimeter beacon and attach our confirmed trajectory data.\"",
+            "simpleEn": "Mateo weighed the rules against the danger and allowed Owen to send one narrow, focused signal with the confirmed debris path back to Atacama's outer beacon.",
+            "meaningChunks": [
+              {
+                "chunkEn": "weighing the safety risk against a violation",
+                "roleOrMeaningVi": "cân nhắc giữa rủi ro mất an toàn và việc vi phạm hiệp ước vùng tĩnh lặng"
+              },
+              {
+                "chunkEn": "blind our own relays",
+                "roleOrMeaningVi": "làm nhiễu mù các trạm chuyển tiếp của chính mình do phát sóng diện rộng"
+              },
+              {
+                "chunkEn": "a single tight-beam burst",
+                "roleOrMeaningVi": "một xung truyền dẫn chùm hẹp duy nhất nhắm đúng mục tiêu"
+              }
+            ],
+            "viMeaning": "Mateo xoa trán, cân nhắc giữa nguy cơ mất an toàn với việc vi phạm hiệp ước vùng tĩnh lặng. \"Chúng ta không thể phát sóng rộng trên các dải tần dân sự mở, nếu không sẽ làm lóa mù chính các trạm chuyển tiếp của mình,\" ông quyết định. \"Hãy mở một xung chùm hẹp duy nhất gửi tới đèn hiệu vành đai của Atacama và đính kèm dữ liệu quỹ đạo đã xác nhận của chúng ta.\"",
+            "vocabNotes": [
+              {
+                "termEn": "weigh",
+                "meaningInContextVi": "cân nhắc, đắn đo hai mặt vấn đề",
+                "simpleEn": "consider two choices carefully before deciding",
+                "collocationEn": "weigh the risk against the benefit",
+                "commonMistakeVi": "Ở nghĩa bóng, 'weigh A against B' nghĩa là đặt hai yếu tố lên bàn cân để chọn phương án tốt nhất."
+              },
+              {
+                "termEn": "perimeter",
+                "meaningInContextVi": "vành đai ngoài, chu vi ranh giới",
+                "simpleEn": "the outer boundary around an area or facility",
+                "collocationEn": "the observatory perimeter",
+                "commonMistakeVi": "Chú ý trọng âm rơi vào âm tiết thứ hai (/pəˈrɪm.ɪ.tər/)."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser03-ch5-q1",
+            "type": "paraphrase_match",
+            "promptEn": "Why did Mateo Silva choose a tight-beam burst instead of a wide broadcast?",
+            "promptVi": "Vì sao Mateo Silva chọn phát xung chùm hẹp thay vì phát sóng trên diện rộng?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "A wide signal across civilian bands would interfere with their own relays."
+              },
+              {
+                "id": "b",
+                "textEn": "The station lacked enough power to send any message toward Earth."
+              },
+              {
+                "id": "c",
+                "textEn": "He wanted to hide the trajectory data from Owen Park."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "Mateo warned that broadcasting across open civilian bands would blind their own relays, so a tight beam was safer.",
+            "explanationVi": "Mateo lo ngại việc phát sóng rộng trên băng tần dân sự sẽ gây nhiễu cho chính các trạm chuyển tiếp của họ, nên dùng chùm hẹp là an toàn hơn."
+          }
+        ],
+        "retellingPromptEn": "Retell how Mateo Silva verified the debris threat and what kind of return signal he approved."
+      },
+      {
+        "id": "ser-03-ch6",
+        "chapterNumber": 6,
+        "title": "Echo from the Desert",
+        "level": "independent",
+        "wordCount": 149,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "After confirming the uncatalogued fragment on radar, Mateo Silva approved one tight-beam signal back to Atacama's perimeter beacon.",
+        "previousRecapVi": "Sau khi xác nhận mảnh vỡ chưa ghi danh trên hệ thống, Mateo Silva cho phép gửi một xung chùm hẹp duy nhất về đèn hiệu vành đai của Atacama.",
+        "paragraphs": [
+          {
+            "id": "ser03-ch6-p1",
+            "contextEn": "Owen sends the warning burst and waits anxiously for a reply.",
+            "contextVi": "Owen phát xung cảnh báo và hồi hộp chờ tín hiệu phản hồi.",
+            "originalEn": "Owen aligned the transmitter and fired the tight-beam burst toward the dark ridge of northern Chile. On the countdown clock, only twelve minutes remained before Meridian-4 began its slow rotation away from Earth. Both Owen Park and Mateo Silva stood silently beside the monitor, watching an empty green line.",
+            "simpleEn": "Owen aimed the tight-beam signal at Chile with twelve minutes left before the station turned, and he and Mateo watched the screen for any reply.",
+            "meaningChunks": [
+              {
+                "chunkEn": "aligned the transmitter",
+                "roleOrMeaningVi": "căn chỉnh bộ phát sóng cho thẳng hàng với tọa độ đích"
+              },
+              {
+                "chunkEn": "began its slow rotation away from Earth",
+                "roleOrMeaningVi": "bắt đầu xoay chuyển chậm rãi rời khỏi hướng Trái Đất"
+              },
+              {
+                "chunkEn": "watching an empty green line",
+                "roleOrMeaningVi": "dán mắt nhìn đường tín hiệu màu xanh vẫn phẳng lặng chưa có hồi đáp"
+              }
+            ],
+            "viMeaning": "Owen căn chỉnh bộ phát và bắn xung chùm hẹp hướng về dải núi tối ở miền bắc Chile. Trên đồng hồ đếm ngược, chỉ còn mười hai phút nữa là trạm Meridian-4 bắt đầu xoay chậm rời khỏi hướng Trái Đất. Cả Owen Park lẫn Mateo Silva đều đứng lặng cạnh màn hình, dán mắt vào đường tín hiệu xanh vẫn trống trơn.",
+            "vocabNotes": [
+              {
+                "termEn": "align",
+                "meaningInContextVi": "căn chỉnh cho thẳng hàng, đúng hướng",
+                "simpleEn": "put parts or antennas into the exact straight position needed",
+                "collocationEn": "align the dish with a target",
+                "commonMistakeVi": "Chữ 'g' trong 'align' (/əˈlaɪn/) là âm câm, không phát âm."
+              },
+              {
+                "termEn": "countdown",
+                "meaningInContextVi": "đồng hồ đếm ngược",
+                "simpleEn": "counting numbers backward toward zero before a major event",
+                "collocationEn": "watch the countdown clock",
+                "commonMistakeVi": "Khi là danh từ ghép, 'countdown' viết liền thành một từ."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch6-p2",
+            "contextEn": "A faint response arrives just before the antenna rotation locks in.",
+            "contextVi": "Một phản hồi yếu ớt vang lên ngay trước khi ăng-ten khóa hướng xoay.",
+            "originalEn": "Six minutes passed with nothing but background static from the Pacific Ocean. Then, three minutes before cutoff, the speaker let out two short confirmation chirps followed by a brief text tag. Linh Nguyen had camped outside the desert fence with a portable rig, waiting to relay their confirmed data through a landline.",
+            "simpleEn": "After six quiet minutes, two short confirmation tones arrived from Linh's portable field radio outside the observatory fence, showing she could pass the warning to ground control.",
+            "meaningChunks": [
+              {
+                "chunkEn": "nothing but background static",
+                "roleOrMeaningVi": "không có gì ngoài tiếng nhiễu sóng nền lạo xạo"
+              },
+              {
+                "chunkEn": "let out two short confirmation chirps",
+                "roleOrMeaningVi": "phát ra hai tiếng bíp ngắn xác nhận đã nhận đủ dữ liệu"
+              },
+              {
+                "chunkEn": "camped outside the desert fence with a portable rig",
+                "roleOrMeaningVi": "cắm trại bên ngoài hàng rào sa mạc cùng bộ thu phát di động"
+              }
+            ],
+            "viMeaning": "Sáu phút trôi qua chỉ toàn tiếng nhiễu nền từ phía Thái Bình Dương. Rồi đúng ba phút trước hạn chót, chiếc loa phát ra hai tiếng bíp xác nhận ngắn gọn kèm theo một thẻ văn bản súc tích. Linh Nguyen đã cắm trại ngay bên ngoài hàng rào sa mạc cùng bộ thu phát di động, chờ sẵn để chuyển tiếp dữ liệu đã xác nhận của họ qua đường dây cố định.",
+            "vocabNotes": [
+              {
+                "termEn": "static",
+                "meaningInContextVi": "tiếng nhiễu rè trên sóng vô tuyến",
+                "simpleEn": "crackling noise heard on a radio when signals are weak",
+                "collocationEn": "cut through the static",
+                "commonMistakeVi": "Ngoài nghĩa 'tĩnh tại, đứng yên', danh từ 'static' trong vô tuyến học chỉ tiếng rè nhiễu sóng."
+              },
+              {
+                "termEn": "portable",
+                "meaningInContextVi": "gọn nhẹ, có thể mang theo di chuyển",
+                "simpleEn": "light and small enough to be carried easily",
+                "collocationEn": "a portable radio rig",
+                "commonMistakeVi": "Tránh nhầm 'portable' (mang đi được) với 'mobile' (thường chỉ thiết bị di động gắn sim hoặc có bánh xe)."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch6-p3",
+            "contextEn": "The observatory's outer beacon goes dark as the station begins turning.",
+            "contextVi": "Đèn hiệu ngoài của đài quan sát tắt hẳn khi trạm bắt đầu chuyển hướng.",
+            "originalEn": "At the bottom of Linh's tag sat four simple words: \"Received. Ground alert active.\" Seconds later, Meridian-4's hydraulic motors engaged, gently swinging the huge dish away from the blue desert coastline. Owen exhaled for the first time in half an hour and logged the completed handoff.",
+            "simpleEn": "Linh's short tag confirmed the ground alert was active right before Meridian-4's motors turned the main dish away from Earth, letting Owen finally relax.",
+            "meaningChunks": [
+              {
+                "chunkEn": "hydraulic motors engaged",
+                "roleOrMeaningVi": "các động cơ thủy lực bắt đầu kích hoạt vận hành"
+              },
+              {
+                "chunkEn": "gently swinging the huge dish away",
+                "roleOrMeaningVi": "xoay nhẹ chiếc chảo khổng lồ rời khỏi hướng cũ"
+              },
+              {
+                "chunkEn": "logged the completed handoff",
+                "roleOrMeaningVi": "ghi nhật ký hoàn tất bàn giao thông tin cảnh báo"
+              }
+            ],
+            "viMeaning": "Ở cuối thẻ tin của Linh là bốn chữ ngắn gọn: \"Đã nhận. Cảnh báo mặt đất đã bật.\" Vài giây sau, các động cơ thủy lực của trạm Meridian-4 khởi động, nhẹ nhàng xoay chiếc chảo khổng lồ rời khỏi đường bờ biển sa mạc xanh thẳm. Owen thở phào lần đầu tiên sau nửa giờ căng thẳng rồi ghi nhật ký hoàn tất việc chuyển giao tín hiệu.",
+            "vocabNotes": [
+              {
+                "termEn": "engage",
+                "meaningInContextVi": "bắt đầu vận hành, vào khớp hoạt động",
+                "simpleEn": "start working or lock into motion",
+                "collocationEn": "the drive motors engaged",
+                "commonMistakeVi": "Với máy móc hoặc bánh răng, 'engage' có nghĩa là đóng khớp để bắt đầu chạy, không chỉ dùng cho việc đính hôn hay tham gia."
+              },
+              {
+                "termEn": "handoff",
+                "meaningInContextVi": "sự chuyển giao nhiệm vụ hoặc dữ liệu",
+                "simpleEn": "the act of passing responsibility or data to another system",
+                "collocationEn": "log a clean handoff",
+                "commonMistakeVi": "Tránh dịch tách rời từng chữ 'hand off'; đây là thuật ngữ chỉ bước bàn giao liền mạch."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser03-ch6-q1",
+            "type": "inference",
+            "promptEn": "How was Linh Nguyen able to receive Meridian-4's reply when the observatory was sealed?",
+            "promptVi": "Làm thế nào Linh Nguyen nhận được hồi đáp từ Meridian-4 khi đài quan sát đã bị niêm phong?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "She broke back into the main vault after midnight."
+              },
+              {
+                "id": "b",
+                "textEn": "She waited outside the perimeter fence with portable radio gear."
+              },
+              {
+                "id": "c",
+                "textEn": "Mateo Silva sent a helicopter crew to meet her in the desert."
+              }
+            ],
+            "correctOptionId": "b",
+            "explanationSimpleEn": "Linh camped outside the fence with a portable rig so she could catch the return signal and forward it via landline.",
+            "explanationVi": "Linh đã cắm trại bên ngoài hàng rào cùng bộ thu phát di động để đón tín hiệu trả lời và chuyển tiếp qua đường dây cố định."
+          }
+        ],
+        "retellingPromptEn": "Describe the final twelve minutes before the dish rotated and how Linh Nguyen received the warning."
+      },
+      {
+        "id": "ser-03-ch7",
+        "chapterNumber": 7,
+        "title": "Turning Toward Jupiter",
+        "level": "independent",
+        "wordCount": 144,
+        "estimatedMinutes": 2,
+        "previousRecapSimpleEn": "Linh Nguyen received the confirmed debris coordinates from outside the observatory fence and activated the ground alert just before Meridian-4 pivoted.",
+        "previousRecapVi": "Linh Nguyen đã nhận tọa độ mảnh vỡ xác nhận từ bên ngoài hàng rào đài quan sát và kích hoạt cảnh báo mặt đất ngay trước khi trạm Meridian-4 xoay hướng.",
+        "paragraphs": [
+          {
+            "id": "ser03-ch7-p1",
+            "contextEn": "Deep-space navigation begins as the Earth horizon slips out of view.",
+            "contextVi": "Hành trình điều hướng không gian sâu bắt đầu khi đường chân trời Trái Đất khuất dần.",
+            "originalEn": "By 06:00 station time, Earth's curved blue horizon had slipped completely past the edge of the observation window. Station Meridian-4 now faced the cold starfields of the outer solar system, locked onto its six-month Jupiter mission. Only a faint navigation beacon pulsed back from the inner planets.",
+            "simpleEn": "By morning, Earth was out of sight and Station Meridian-4 was fully aimed toward Jupiter for its six-month deep-space duty.",
+            "meaningChunks": [
+              {
+                "chunkEn": "curved blue horizon",
+                "roleOrMeaningVi": "đường chân trời uốn cong màu xanh thẫm nhìn từ quỹ đạo"
+              },
+              {
+                "chunkEn": "cold starfields of the outer solar system",
+                "roleOrMeaningVi": "những khoảng trời đầy sao lạnh lẽo ở rìa ngoài hệ Mặt Trời"
+              },
+              {
+                "chunkEn": "locked onto its six-month Jupiter mission",
+                "roleOrMeaningVi": "đã khóa hướng ổn định cho nhiệm vụ sáu tháng hướng về Sao Mộc"
+              }
+            ],
+            "viMeaning": "Đến 06 giờ 00 theo giờ trạm, đường chân trời xanh uốn cong của Trái Đất đã trượt khuất hoàn toàn khỏi mép cửa sổ quan sát. Trạm Meridian-4 giờ đây hướng thẳng vào những vùng sao lạnh lẽo ở vòng ngoài hệ Mặt Trời, khóa chặt lộ trình cho sứ mệnh Sao Mộc kéo dài sáu tháng. Chỉ còn một đèn hiệu dẫn đường mờ nhạt nhấp nháy vọng lại từ các hành tinh vòng trong.",
+            "vocabNotes": [
+              {
+                "termEn": "horizon",
+                "meaningInContextVi": "đường chân trời",
+                "simpleEn": "the line where the planet's surface seems to meet space or sky",
+                "collocationEn": "slip past the horizon",
+                "commonMistakeVi": "Chú ý trọng âm rơi vào âm tiết thứ hai (/həˈraɪ.zən/), không đọc nhấn âm đầu."
+              },
+              {
+                "termEn": "lock onto",
+                "meaningInContextVi": "khóa cố định vào một mục tiêu hoặc hướng đi",
+                "simpleEn": "fix sensors or direction steadily on a specific target",
+                "collocationEn": "lock onto a distant signal",
+                "commonMistakeVi": "Cụm động từ 'lock onto' mang tính chủ động nhắm chuẩn vào đích, khác với 'lock up' (khóa cửa hoặc treo máy)."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch7-p2",
+            "contextEn": "A final text summary arrives via the narrow navigation channel.",
+            "contextVi": "Một bản tin tóm tắt cuối cùng gửi tới qua kênh dẫn đường hẹp.",
+            "originalEn": "Before Owen Park ended his shift, one compressed bulletin arrived over the low-speed navigation link. Ground control reported that three weather satellites had fired minor thrusters in time to clear the debris path without losing service. Beside the official report, Mateo Silva left a brief signed note thanking Owen for checking the buffer.",
+            "simpleEn": "Before Owen finished work, a short notice confirmed that three weather satellites moved safely out of the debris path, and Mateo left a note thanking Owen.",
+            "meaningChunks": [
+              {
+                "chunkEn": "fired minor thrusters in time",
+                "roleOrMeaningVi": "kích hoạt các động cơ đẩy phụ kịp lúc để đổi hướng nhẹ"
+              },
+              {
+                "chunkEn": "to clear the debris path without losing service",
+                "roleOrMeaningVi": "tránh khỏi đường bay của mảnh vỡ mà không làm gián đoạn dịch vụ"
+              },
+              {
+                "chunkEn": "left a brief signed note thanking Owen",
+                "roleOrMeaningVi": "để lại lời nhắn có chữ ký cảm ơn sự cẩn trọng của Owen"
+              }
+            ],
+            "viMeaning": "Trước khi Owen Park kết thúc ca trực, một bản tin nén được gửi tới qua đường liên kết dẫn đường tốc độ thấp. Trung tâm mặt đất báo cáo rằng ba vệ tinh thời tiết đã kịp kích hoạt động cơ đẩy phụ để né khỏi đường bay mảnh vỡ mà không bị gián đoạn dịch vụ. Bên cạnh báo cáo chính thức, Mateo Silva để lại một dòng ghi chú ngắn có chữ ký cảm ơn Owen đã kiểm tra kỹ bộ nhớ đệm.",
+            "vocabNotes": [
+              {
+                "termEn": "bulletin",
+                "meaningInContextVi": "bản tin thông báo ngắn chính thức",
+                "simpleEn": "a short official news report or status update",
+                "collocationEn": "receive a compressed bulletin",
+                "commonMistakeVi": "Trong phát âm chuẩn, 'bulletin' đọc gần như /ˈbʊl.ə.tɪn/, âm đầu giống 'book' chứ không phải 'ball'."
+              },
+              {
+                "termEn": "thruster",
+                "meaningInContextVi": "động cơ đẩy phụ (dùng chỉnh hướng vệ tinh)",
+                "simpleEn": "a small rocket engine used to steer a spacecraft",
+                "collocationEn": "fire adjustment thrusters",
+                "commonMistakeVi": "Tránh nhầm 'thruster' (động cơ điều hướng nhỏ) với 'main engine' (động cơ đẩy chính)."
+              }
+            ]
+          },
+          {
+            "id": "ser03-ch7-p3",
+            "contextEn": "Owen archives Linh's recording in the permanent flight log.",
+            "contextVi": "Owen lưu trữ bản ghi âm của Linh vào nhật ký bay vĩnh viễn.",
+            "originalEn": "Owen smiled quietly and opened his personal diagnostic drive one last time. Instead of deleting Linh Nguyen's forty-two-second file, he transferred it into the permanent mission archive under verified safety logs. Even across empty space, one careful listener had proved enough to keep the sky safe.",
+            "simpleEn": "Owen moved Linh's voice recording into the permanent station archive instead of deleting it, knowing that listening carefully had protected the satellites.",
+            "meaningChunks": [
+              {
+                "chunkEn": "opened his personal diagnostic drive one last time",
+                "roleOrMeaningVi": "mở ổ đĩa chẩn đoán cá nhân thêm một lần cuối cùng"
+              },
+              {
+                "chunkEn": "under verified safety logs",
+                "roleOrMeaningVi": "lưu vào thư mục nhật ký an toàn đã được kiểm chứng"
+              },
+              {
+                "chunkEn": "proved enough to keep the sky safe",
+                "roleOrMeaningVi": "chứng tỏ chỉ cần một người biết lắng nghe cẩn thận cũng đủ giữ an toàn cho bầu trời"
+              }
+            ],
+            "viMeaning": "Owen khẽ mỉm cười rồi mở ổ đĩa chẩn đoán cá nhân lần cuối. Thay vì xóa tệp âm thanh dài bốn mươi hai giây của Linh Nguyen, anh chuyển nó vào kho lưu trữ nhiệm vụ vĩnh viễn trong mục nhật ký an toàn đã xác minh. Ngay cả giữa khoảng không gian trống trải, chỉ một người chịu lắng nghe cẩn thận cũng đã đủ để giữ cho bầu trời được an toàn.",
+            "vocabNotes": [
+              {
+                "termEn": "archive",
+                "meaningInContextVi": "kho lưu trữ lâu dài",
+                "simpleEn": "a secure collection of historical or official records",
+                "collocationEn": "the permanent mission archive",
+                "commonMistakeVi": "Chú ý chữ 'ch' trong 'archive' (/ˈɑːr.kaɪv/) phát âm thành /k/, không đọc là /tʃ/."
+              },
+              {
+                "termEn": "verify",
+                "meaningInContextVi": "xác minh, kiểm chứng tính chính xác",
+                "simpleEn": "check carefully to prove that something is true",
+                "collocationEn": "verified safety logs",
+                "commonMistakeVi": "Khi thành tính từ 'verified', nghĩa là đã qua kiểm chứng thực tế, khác với 'valid' (hợp lệ về mặt giấy tờ)."
+              }
+            ]
+          }
+        ],
+        "comprehensionQuestions": [
+          {
+            "id": "ser03-ch7-q1",
+            "type": "cause_effect",
+            "promptEn": "What happened to the three weather satellites after the ground alert was triggered?",
+            "promptVi": "Điều gì đã xảy ra với ba vệ tinh thời tiết sau khi cảnh báo mặt đất được kích hoạt?",
+            "options": [
+              {
+                "id": "a",
+                "textEn": "They fired small thrusters in time to move safely out of the debris path."
+              },
+              {
+                "id": "b",
+                "textEn": "They lost all communication until Meridian-4 returned from Jupiter."
+              },
+              {
+                "id": "c",
+                "textEn": "They were shut down permanently by Atacama's perimeter beacon."
+              }
+            ],
+            "correctOptionId": "a",
+            "explanationSimpleEn": "The satellites fired minor thrusters in time to clear the debris path without losing service.",
+            "explanationVi": "Các vệ tinh đã kịp kích hoạt động cơ đẩy phụ để né khỏi đường bay của mảnh vỡ mà không bị mất kết nối."
+          }
+        ],
+        "retellingPromptEn": "Summarize how the mission ended and why Owen decided to preserve Linh Nguyen's voice file in the permanent archive."
+      }
+    ]
+  }
+]

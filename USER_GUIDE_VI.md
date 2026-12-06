@@ -26,11 +26,12 @@ Tài liệu này hướng dẫn cách sử dụng phiên bản hướng luyện 
   - Trên màn hình luôn có gợi ý ý ngắn và cụm từ hữu ích; bấm **Đổi câu hỏi khác** để rèn phản xạ liên tục.
   - Hệ thống đánh giá độ dài và mạch mở rộng trên transcript, tuyệt đối không chấm điểm Pronunciation giả từ chữ viết. Bản thu âm micro lưu trong IndexedDB trên thiết bị hiện tại, còn transcript và nhận xét đồng bộ lên tài khoản của bạn.
 
-## 3. Gỡ lỗi đúng trọng tâm và Band Booster
+## 3. Gỡ lỗi đúng trọng tâm, Band Booster và My Playbook
 
 - **Ôn lỗi sai (`/errors`)**: Mặc định hiển thị 3 lỗi ưu tiên kèm phần giải thích ngắn ngay dưới câu sai và bài luyện sửa câu tương tự trước khi dẫn sang bài lý thuyết đầy đủ.
 - **Band Booster (`/band-booster`)**: Tổng hợp các chiến thuật xử lý lỗi kéo band phổ biến từ 5.5 lên 7.5 theo tiêu chí chấm điểm thật, kèm ví dụ trước/sau và câu hỏi kiểm tra nhanh tại chỗ.
 - **Khu vực tra cứu bổ trợ**: Toàn bộ 60 bài Grammar 10 bước, Vocabulary Academy, Flashcards FSRS, Speaking Part 1/2/3, Pronunciation Lab và Topic Encyclopedia vẫn được giữ nguyên trong phần **Tra cứu và công cụ bổ trợ** ở menu chính.
+- **My IELTS Playbook (`/playbook`)**: Bộ khung Writing/Speaking 3 cấp độ (ưu tiên Cấp 2 mặc định cá nhân), Idea Finder theo đề, 32 câu chuyện cá nhân tùy chỉnh vị trí điền ghép 310 Cue Cards, Memory Mode FSRS 5/10/15 phút, Emergency Kit, Quick Review xuất PDF và trợ lý ngay trong Writing/Speaking Studio (tự khóa khi chọn chế độ thi thử).
 
 ## 4. Học trên điện thoại và đồng bộ dữ liệu
 

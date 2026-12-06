@@ -28,6 +28,7 @@ import {
   BilingualTextBlock,
   TopErrorList,
 } from "../components/bilingual/BilingualEngine";
+import { PlaybookSpeakingAssistant } from "../components/playbook/PlaybookSpeakingAssistant";
 
 interface StoryItem {
   id: string;
@@ -107,9 +108,14 @@ export function SpeakingPart1Page() {
             {groups.length} nhóm chủ đề giao tiếp tự nhiên: trả lời trực diện, thêm lý do hoặc ví dụ ngắn mà không học vẹt.
           </p>
         </div>
-        <Link to="/speaking/studio" className="px-3 py-1.5 rounded bg-[var(--accent-primary)] text-white text-sm">
-          Mở Speaking Studio
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Link to="/playbook/speaking" className="px-3 py-1.5 rounded border border-[var(--accent-primary)] text-[var(--accent-primary)] text-sm">
+            Khung Speaking
+          </Link>
+          <Link to="/speaking/studio" className="px-3 py-1.5 rounded bg-[var(--accent-primary)] text-white text-sm">
+            Mở Speaking Studio
+          </Link>
+        </div>
       </div>
 
       <Speaking8StepGuideBar />
@@ -239,9 +245,14 @@ export function SpeakingPart2Page() {
             {cards.length} cue cards luyện kỹ năng ghi chú 1 phút, kể chuyện mạch lạc và tái sử dụng trải nghiệm thật linh hoạt.
           </p>
         </div>
-        <Link to="/speaking/studio" className="px-3 py-1.5 rounded bg-[var(--accent-primary)] text-white text-sm">
-          Thu âm tại Speaking Studio
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Link to="/playbook/stories" className="px-3 py-1.5 rounded border border-[var(--accent-primary)] text-[var(--accent-primary)] text-sm">
+            Story Bank & Cue Mapper
+          </Link>
+          <Link to="/speaking/studio" className="px-3 py-1.5 rounded bg-[var(--accent-primary)] text-white text-sm">
+            Thu âm tại Speaking Studio
+          </Link>
+        </div>
       </div>
 
       <Speaking8StepGuideBar />
@@ -385,16 +396,21 @@ export function SpeakingPart3Page() {
           </p>
         </div>
 
-        <Tabs
-          tabs={[
-            { id: "all", label: "Tất cả cấp độ" },
-            { id: "concrete", label: "Cụ thể" },
-            { id: "analytical", label: "Phân tích" },
-            { id: "abstract", label: "Trừu tượng" },
-          ]}
-          active={level}
-          onChange={setLevel}
-        />
+        <div className="flex flex-wrap items-center gap-2">
+          <Link to="/playbook/speaking" className="px-2.5 py-1 rounded border border-[var(--accent-primary)] text-[var(--accent-primary)] text-xs font-medium">
+            Khung Part 3
+          </Link>
+          <Tabs
+            tabs={[
+              { id: "all", label: "Tất cả cấp độ" },
+              { id: "concrete", label: "Cụ thể" },
+              { id: "analytical", label: "Phân tích" },
+              { id: "abstract", label: "Trừu tượng" },
+            ]}
+            active={level}
+            onChange={setLevel}
+          />
+        </div>
       </div>
 
       <Speaking8StepGuideBar />
@@ -1101,6 +1117,18 @@ export function SpeakingStudioPage() {
           </Card>
 
           <Speaking8StepGuideBar />
+
+          <PlaybookSpeakingAssistant
+            part={part}
+            promptId={promptId}
+            questionEn={questionEn}
+            mode={mode}
+            isSubmitted={Boolean(review)}
+            onInsertKeywordsToNotes={(txt) => {
+              setPart("part_2");
+              setNotes(txt);
+            }}
+          />
 
           {review && (
             <Card className="space-y-3 text-sm">

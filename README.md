@@ -18,6 +18,7 @@ Nền tảng web học IELTS Academic dành cho người học Việt Nam từ t
 - **Topic Encyclopedia (52 chương và 150 sơ đồ chủ đề) & Practice Bank (3.000 bài tập + xuất PDF A4)**: Sơ đồ tư duy, nguyên nhân hệ quả và so sánh góc nhìn cho từng chủ đề cùng tính năng xem trước và xuất phiếu bài tập giấy A4 dạng file PDF thật qua Chromium headless.
 - **Ôn tập chuyển hóa lỗi sai (`/errors`) và Trung tâm thi thử (`/mock-tests`)**: Ưu tiên hiển thị tối đa 3 lỗi trọng tâm kèm lý thuyết ngắn đúng chỗ sai và bài luyện lại ngay tại chỗ, hỗ trợ chuyển hóa sang ngữ cảnh mới qua Smart Review FSRS và nhập điểm Listening tự học để theo dõi Overall Band.
 - **Khu vực tra cứu bổ trợ**: Giữ nguyên toàn bộ kho bài học Grammar 10 bước, Vocabulary FSRS 4.5, Pronunciation Lab, Topic Encyclopedia và xuất phiếu bài tập giấy A4 trong mục tra cứu để không làm rối màn hình luyện thi hàng ngày.
+- **My IELTS Playbook | Bộ khung của tôi (`/playbook`)**: Hệ thống bộ khung cá nhân 3 cấp độ (69 khung Writing 23 dạng, 51 khung Speaking 17 dạng), 840 luận điểm theo 42 chủ đề kèm công cụ Idea Finder, 608 mẫu câu tách rõ văn phong Writing học thuật và Speaking tự nhiên, 32 Personal Story blueprints linh hoạt ghép 310 Cue Cards, 5 mô hình đoạn văn, trình kiểm tra dùng nhầm khung ngoại tuyến, 1.500 bài ôn nhớ FSRS 4.5, Emergency Kit, Quick Review xuất PDF cá nhân và trợ lý gắn trong Writing/Speaking Studio (tự động khóa trong chế độ thi thử).
 
 ## 2. Giao diện thực tế
 

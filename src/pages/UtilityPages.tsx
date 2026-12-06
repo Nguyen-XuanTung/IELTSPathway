@@ -191,7 +191,7 @@ export function SearchPage() {
   const [params] = useSearchParams();
   const [query, setQuery] = useState(params.get("q") ?? "");
   const [skill, setSkill] = useState("all");
-  const [results, setResults] = useState<{ id: string; skill: string; topic: string; difficulty: string; title: string; snippet: string }[]>([]);
+  const [results, setResults] = useState<{ id: string; skill: string; topic: string; difficulty: string; title: string; snippet: string; route?: string }[]>([]);
 
   const runSearch = useCallback(async (qStr: string, sk: string) => {
     if (!qStr.trim()) {
@@ -212,7 +212,7 @@ export function SearchPage() {
     }
   }, [params, runSearch, skill]);
 
-  function resolveRoute(item: { id: string; skill: string }): string {
+  function resolveRoute(item: { id: string; skill: string; route?: string }): string {
     switch (item.skill) {
       case "grammar":
         return `/grammar/${item.id}`;
@@ -226,8 +226,24 @@ export function SearchPage() {
         return `/topics/${item.id}`;
       case "vocabulary":
         return "/vocabulary";
+      case "playbook":
+        return "/playbook";
+      case "video":
+        return `/discover/video/${item.id}`;
+      case "story":
+        return `/discover/story/${item.id}`;
+      case "serial":
+        return `/discover/serial/${item.id}/1`;
+      case "discover_world":
+        return `/discover/world/${item.id}`;
+      case "what_if":
+        return `/discover/what-if/${item.id}`;
+      case "phrase":
+        return "/discover/phrases";
+      case "collection":
+        return "/discover/collections";
       default:
-        return "/";
+        return item.route || "/";
     }
   }
 
@@ -263,9 +279,41 @@ export function SearchPage() {
           <option value="writing_task_2">Writing Task 2</option>
           <option value="reading">Reading</option>
           <option value="topics">Topic Encyclopedia</option>
+          <option value="playbook">My IELTS Playbook</option>
+          <option value="video">Video giáo dục</option>
+          <option value="story">Truyện ngắn tiếng Anh</option>
+          <option value="serial">Truyện nhiều chương</option>
+          <option value="discover_world">Discover the World</option>
+          <option value="what_if">What If? English Edition</option>
+          <option value="phrase">Cụm từ theo ngữ cảnh</option>
+          <option value="saved">Đã lưu của tôi</option>
         </select>
         <Button type="submit">Tìm kiếm</Button>
       </form>
+
+      <div className="flex flex-wrap gap-1.5 text-xs">
+        {[
+          "học viết mở bài",
+          "agree disagree",
+          "truyện bí ẩn dễ đọc",
+          "video khoa học",
+          "câu chuyện về lập trình",
+          "cụm từ chỉ nguyên nhân",
+          "bài chưa đọc",
+        ].map((chip) => (
+          <button
+            key={chip}
+            type="button"
+            onClick={() => {
+              setQuery(chip);
+              runSearch(chip, skill);
+            }}
+            className="px-2.5 py-1 rounded border border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--accent-primary)] cursor-pointer"
+          >
+            {chip}
+          </button>
+        ))}
+      </div>
 
       <div className="space-y-2.5 text-sm">
         {results.map((r) => (

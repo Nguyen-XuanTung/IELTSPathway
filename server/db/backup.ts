@@ -22,6 +22,16 @@ export const BACKUP_TABLES = [
   "smart_review_items",
   "sentence_lab_attempts",
   "vocab_memory_dimensions",
+  "playbook_user_templates",
+  "playbook_template_versions",
+  "playbook_item_states",
+  "playbook_personal_stories",
+  "playbook_practice_attempts",
+  "discovery_item_states",
+  "discovery_highlights_notes",
+  "discovery_collections",
+  "discovery_profile",
+  "discovery_context_cards",
   "meta",
 ] as const;
 

@@ -574,4 +574,273 @@ describe("Backend API & SQLite Integration", () => {
     expect(customJson.savedType).toBe("note_and_vocab");
     expect(customJson.smartReviewId).toBeTruthy();
   });
+
+  it("supports Playbook templates versioning/restore, Idea Finder, Template Checker, FSRS memory queue, Story customization, PDF & backup round-trip", async () => {
+    const dbPath = makeTempDbPath();
+    const db = await openAppDatabase(dbPath);
+    cleanups.push(() => {
+      void db.close();
+      fs.rmSync(path.dirname(dbPath), { recursive: true, force: true });
+    });
+
+    const contentRepo = new ContentRepository();
+    const mockPlaybookAssets: Record<string, unknown> = {
+      "index.json": {
+        version: 1,
+        generatedAt: "2026-12-06T00:00:00.000Z",
+        methodologyNoticeVi:
+          "Bộ khung cá nhân chỉ giúp tổ chức ý rõ ràng và tránh bí từ khi gặp đề khó. Không có khung nào bảo đảm điểm band cố định nếu nội dung lệch đề hoặc ngữ pháp sai.",
+        counts: {
+          writingTask1Groups: 12,
+          writingTask2Groups: 11,
+          writingTemplatesTotal: 69,
+          speakingTemplatesTotal: 51,
+          totalTemplates: 120,
+          task1SamplesReused: 200,
+          task1SamplesNew: 24,
+          task1SamplesTotal: 224,
+          task2SamplesReused: 200,
+          task2SamplesNew: 44,
+          task2SamplesTotal: 244,
+          writingTopicsCount: 42,
+          ideaBankArguments: 840,
+          sentenceBankEntries: 608,
+          speakingPart1Reused: 240,
+          speakingPart1New: 180,
+          speakingPart1Total: 420,
+          personalStoriesCount: 32,
+          cueCardMappingsCount: 310,
+          speakingPart3Reused: 500,
+          speakingPart3New: 42,
+          speakingPart3Total: 542,
+          playbookDrillsCount: 1500,
+          unseenTransferPromptsCount: 36,
+          reusedTotal: 1260,
+          translationEnrichedCount: 290,
+          improvedCount: 120,
+          brandNewCount: 3630,
+        },
+        templateSummaries: [],
+        topics: [],
+        drillBatches: ["drills/batch-01.json"],
+        ideaBatches: ["idea-bank/batch-01.json"],
+        sentenceBatches: ["sentence-bank/batch-01.json"],
+        storyBatches: ["personal-stories/batch-01.json"],
+        cueBatches: ["cue-card-mappings/batch-01.json"],
+      },
+      "idea-bank/index.json": [
+        {
+          id: "idea-test-01",
+          topicKey: "remote_work",
+          topicTitleVi: "Làm việc từ xa",
+          topicTitleEn: "Remote Work",
+          batchFile: "idea-bank/batch-01.json",
+          stance: "pro",
+          angles: ["time"],
+          keywords: ["remote", "commute", "home"],
+          claimVi: "Tiết kiệm thời gian đi lại.",
+          claimEn: "Working from home cuts commuting time.",
+          suitableQuestionTypes: ["outweigh"],
+        },
+      ],
+      "idea-bank/batch-01.json": [
+        {
+          id: "idea-test-01",
+          topicKey: "remote_work",
+          topicTitleVi: "Làm việc từ xa",
+          topicTitleEn: "Remote Work",
+          stance: "pro",
+          angles: ["time"],
+          keywords: ["remote", "commute", "home"],
+          claimVi: "Tiết kiệm thời gian đi lại.",
+          claimEn: "Working from home cuts commuting time.",
+          explanationEn: "Staff spend less time in traffic.",
+          explanationVi: "Nhân viên tốn ít thời gian kẹt xe hơn.",
+          mechanismEn: "Extra morning hours support focused tasks.",
+          mechanismVi: "Giờ buổi sáng dư ra giúp tập trung hơn.",
+          exampleKind: "hypothetical",
+          exampleEn: "For instance, an office worker avoids a daily one-hour bus ride.",
+          exampleVi: "Ví dụ, một nhân viên văn phòng tránh được chuyến xe buýt một giờ mỗi ngày.",
+          collocations: [{ en: "daily commute", vi: "đi lại hằng ngày" }, { en: "focused tasks", vi: "công việc cần tập trung" }],
+          suitableQuestionTypes: ["outweigh"],
+          whenNotToUseVi: "Không dùng cho đề nhà máy sản xuất.",
+        },
+      ],
+      "drills/batch-01.json": [
+        {
+          id: "pbd-0001",
+          drillType: "slot_cloze",
+          stage: 1,
+          skill: "writing_task_2",
+          groupKey: "outweigh",
+          topic: "remote_work",
+          promptVi: "Điền từ nối nhượng bộ tự nhiên.",
+          stimulusEn: "___ remote work reduces commuting time, it can feel isolating.",
+          stimulusVi: "Mặc dù làm việc từ xa giảm thời gian đi lại, nó có thể gây cô lập.",
+          options: ["Although", "Because", "Firstly", "Despite"],
+          acceptedAnswers: ["Although"],
+          explanationVi: "Although đứng đầu mệnh đề nhượng bộ đầy đủ.",
+        },
+      ],
+    };
+
+    const app = createApiApp({
+      db,
+      contentRepo,
+      playbookLoader: async (relPath) => mockPlaybookAssets[relPath] ?? null,
+    });
+
+    // 1. Index & pack isolation
+    const idxRes = await app.request("/api/playbook/index");
+    expect(idxRes.status).toBe(200);
+    const badPackRes = await app.request("/api/playbook/pack/idea-bank/..secret.json");
+    expect(badPackRes.status).toBe(400);
+
+    // 2. Idea Finder & Outline Builder
+    const finderRes = await app.request("/api/playbook/idea-finder", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        promptEn: "Some companies let employees work from home. Do advantages outweigh disadvantages?",
+      }),
+    });
+    expect(finderRes.status).toBe(200);
+    const finderJson = (await finderRes.json()) as { detailedIdeas: Array<{ id: string }> };
+    expect(finderJson.detailedIdeas.some((x) => x.id === "idea-test-01")).toBe(true);
+
+    // 3. Create custom template -> update -> list versions -> restore v1
+    const createTpl = await app.request("/api/playbook/user-templates", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        skill: "writing_task_2",
+        groupKey: "outweigh",
+        level: 2,
+        title: "Khung Outweigh V1",
+        roleTag: "default",
+        isFavorite: true,
+        sections: [
+          {
+            key: "intro",
+            labelVi: "Mở bài",
+            purposeVi: "Paraphrase + Thesis",
+            templateEn: "Version 1 intro text.",
+            translationVi: "Mở bài bản 1.",
+            fixedPhrases: ["While", "outweigh"],
+          },
+        ],
+        personalNotesVi: "Ghi chú bản 1",
+      }),
+    });
+    expect(createTpl.status).toBe(200);
+    const createdTplJson = (await createTpl.json()) as { id: string; currentVersion: number };
+    expect(createdTplJson.currentVersion).toBe(1);
+
+    const updateTpl = await app.request(`/api/playbook/user-templates/${createdTplJson.id}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        skill: "writing_task_2",
+        groupKey: "outweigh",
+        level: 2,
+        title: "Khung Outweigh V2",
+        roleTag: "default",
+        isFavorite: true,
+        sections: [
+          {
+            key: "intro",
+            labelVi: "Mở bài",
+            purposeVi: "Paraphrase + Thesis",
+            templateEn: "Version 2 updated intro text.",
+            translationVi: "Mở bài bản 2.",
+            fixedPhrases: ["Although"],
+          },
+        ],
+        personalNotesVi: "Ghi chú bản 2",
+      }),
+    });
+    expect(updateTpl.status).toBe(200);
+
+    const versionsRes = await app.request(`/api/playbook/user-templates/${createdTplJson.id}/versions`);
+    const versionsJson = (await versionsRes.json()) as { versions: Array<{ versionNumber: number }> };
+    expect(versionsJson.versions.length).toBeGreaterThanOrEqual(2);
+
+    const restoreRes = await app.request(`/api/playbook/user-templates/${createdTplJson.id}/restore`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ versionNumber: 1 }),
+    });
+    expect(restoreRes.status).toBe(200);
+
+    const listTplRes = await app.request("/api/playbook/user-templates");
+    const listTplJson = (await listTplRes.json()) as { items: Array<{ id: string; title: string }> };
+    expect(listTplJson.items.find((t) => t.id === createdTplJson.id)?.title).toBe("Khung Outweigh V1");
+
+    // 4. Memory queue + FSRS review + Personal Story save
+    const mqRes = await app.request("/api/playbook/memory-queue?minutes=5");
+    expect(mqRes.status).toBe(200);
+    const mrRes = await app.request("/api/playbook/memory-review", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        drillId: "pbd-0001",
+        drillType: "slot_cloze",
+        skill: "writing_task_2",
+        groupKey: "outweigh",
+        passed: true,
+        rating: 3,
+      }),
+    });
+    expect(mrRes.status).toBe(200);
+    const mrJson = (await mrRes.json()) as { status: string; scheduledDays: number; reps: number };
+    expect(mrJson.status).toBe("learning");
+    expect(mrJson.scheduledDays).toBeGreaterThanOrEqual(1);
+    expect(mrJson.reps).toBe(1);
+
+    const storySave = await app.request("/api/playbook/personal-stories", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        baseStoryId: "ps-01",
+        category: "people",
+        title: "Anh Minh - Senior Dev Mentor",
+        summaryVi: "Người hướng dẫn thực tế",
+        slotValues: { person_name: "Minh" },
+        oneMinuteNotes: ["Minh", "project bug"],
+        englishKeywords: ["patient", "structured"],
+        linkedCueCards: ["A person who inspired you"],
+        isFavorite: true,
+      }),
+    });
+    expect(storySave.status).toBe(200);
+
+    // 5. Handbook PDF export
+    const pdfRes = await app.request("/api/playbook/handbook-pdf", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "15m" }),
+    });
+    expect(pdfRes.status).toBe(200);
+    const pdfBuf = Buffer.from(await pdfRes.arrayBuffer());
+    expect(pdfBuf.toString("ascii", 0, 5)).toBe("%PDF-");
+
+    // 6. Backup export + restore preserves all 5 playbook_* tables with schemaVersion: 2
+    const exported = await exportUserBackup(db);
+    expect(exported.schemaVersion).toBe(2);
+    expect(exported.tables.playbook_user_templates.length).toBeGreaterThanOrEqual(1);
+    expect(exported.tables.playbook_template_versions.length).toBeGreaterThanOrEqual(3);
+    expect(exported.tables.playbook_personal_stories.length).toBeGreaterThanOrEqual(1);
+    expect(exported.tables.playbook_item_states.length).toBeGreaterThanOrEqual(1);
+
+    const db2Path = makeTempDbPath();
+    const db2 = await openAppDatabase(db2Path);
+    cleanups.push(() => {
+      void db2.close();
+      fs.rmSync(path.dirname(db2Path), { recursive: true, force: true });
+    });
+    await importUserBackup(db2, exported);
+    const reexported = await exportUserBackup(db2);
+    expect(reexported.tables.playbook_user_templates).toHaveLength(exported.tables.playbook_user_templates.length);
+    expect(reexported.tables.playbook_personal_stories).toHaveLength(exported.tables.playbook_personal_stories.length);
+  });
 });

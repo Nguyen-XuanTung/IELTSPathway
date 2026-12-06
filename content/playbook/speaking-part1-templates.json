@@ -1,0 +1,2416 @@
+[
+  {
+    "id": "tpl-sp1-likes_dislikes-l1",
+    "skill": "speaking_part_1",
+    "groupKey": "likes_dislikes",
+    "groupTitleVi": "Sở thích và điều không thích (Likes & Dislikes)",
+    "groupTitleEn": "Likes and Dislikes",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn trả lời câu hỏi thích hay không thích trong Speaking Part 1 theo 3 bước gọn gàng: trả lời thẳng cảm nhận cá nhân, nêu một lý do thực tế dễ nói và thêm một chi tiết nhỏ hằng ngày để câu trả lời tự nhiên mà không bị quá ngắn.",
+    "sections": [
+      {
+        "key": "direct_answer",
+        "labelVi": "Trả lời trực tiếp",
+        "purposeVi": "Nêu rõ mức độ thích hoặc không thích ngay câu đầu bằng ngữ điệu trò chuyện tự nhiên.",
+        "templateEn": "Honestly, I really enjoy [activity_or_thing].",
+        "translationVi": "Thật ra tôi rất thích [hoạt động hoặc sự vật].",
+        "fixedPhrases": [
+          "Honestly, I really enjoy"
+        ]
+      },
+      {
+        "key": "simple_reason",
+        "labelVi": "Lý do ngắn gọn",
+        "purposeVi": "Giải thích nhanh vì sao bạn thích hoặc không thích bằng một cảm giác quen thuộc.",
+        "templateEn": "I guess the main reason is that it helps me [personal_benefit].",
+        "translationVi": "Tôi nghĩ lý do chính là vì nó giúp tôi [lợi ích cá nhân].",
+        "fixedPhrases": [
+          "I guess the main reason is that"
+        ]
+      },
+      {
+        "key": "quick_detail",
+        "labelVi": "Chi tiết đời thường",
+        "purposeVi": "Chốt lại bằng một thói quen hoặc ví dụ ngắn để tránh cảm giác học thuộc lòng.",
+        "templateEn": "For instance, whenever I have free time, I usually [concrete_habit].",
+        "translationVi": "Ví dụ, mỗi khi có thời gian rảnh, tôi thường [thói quen cụ thể].",
+        "fixedPhrases": [
+          "For instance, whenever I have free time,"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Honestly, I really enjoy [activity_or_thing]. I guess the main reason is that it helps me [personal_benefit]. For instance, whenever I have free time, I usually [concrete_habit].",
+    "fullTranslationVi": "Thật ra tôi rất thích [hoạt động hoặc sự vật]. Tôi nghĩ lý do chính là vì nó giúp tôi [lợi ích cá nhân]. Ví dụ, mỗi khi có thời gian rảnh, tôi thường [thói quen cụ thể].",
+    "variableSlots": [
+      {
+        "slot": "[activity_or_thing]",
+        "meaningVi": "Hoạt động, món ăn hoặc chủ đề được hỏi trong đề",
+        "sampleFillEn": "reading short mystery novels before bed",
+        "sampleFillVi": "đọc tiểu thuyết trinh thám ngắn trước khi ngủ"
+      },
+      {
+        "slot": "[personal_benefit]",
+        "meaningVi": "Lợi ích trực tiếp hoặc cảm giác tích cực mang lại",
+        "sampleFillEn": "switch off after a busy day staring at screens",
+        "sampleFillVi": "thư giãn đầu óc sau một ngày dài nhìn màn hình"
+      },
+      {
+        "slot": "[concrete_habit]",
+        "meaningVi": "Thói quen nhỏ gắn với chủ đề đang nói",
+        "sampleFillEn": "make a cup of warm tea and read two chapters on my sofa",
+        "sampleFillVi": "pha một tách trà ấm và đọc hai chương trên ghế sofa"
+      }
+    ],
+    "whenToUseVi": "Dùng khi giám khảo hỏi các câu như 'Do you like...?', 'Do you enjoy...?' hoặc 'What do you like most about...?' và bạn muốn trả lời trôi chảy, rõ ý chỉ trong 20 giây.",
+    "whenNotToUseVi": "Không dùng khi câu hỏi yêu cầu chọn giữa hai phương án ('Do you prefer A or B?') hoặc hỏi về tần suất làm việc gì đó ('How often...?').",
+    "appliedExample": {
+      "promptEn": "Do you enjoy reading books in your free time?",
+      "promptVi": "Bạn có thích đọc sách vào thời gian rảnh không?",
+      "filledOutputEn": "Honestly, I really enjoy reading short mystery novels before bed. I guess the main reason is that it helps me switch off after a busy day staring at screens. For instance, whenever I have free time, I usually make a cup of warm tea and read two chapters on my sofa.",
+      "filledSentences": [
+        {
+          "en": "Honestly, I really enjoy reading short mystery novels before bed.",
+          "vi": "Thật ra tôi rất thích đọc tiểu thuyết trinh thám ngắn trước khi đi ngủ."
+        },
+        {
+          "en": "I guess the main reason is that it helps me switch off after a busy day staring at screens.",
+          "vi": "Tôi nghĩ lý do chính là vì nó giúp tôi thư giãn đầu óc sau một ngày bận rộn nhìn màn hình."
+        },
+        {
+          "en": "For instance, whenever I have free time, I usually make a cup of warm tea and read two chapters on my sofa.",
+          "vi": "Ví dụ, mỗi khi có thời gian rảnh, tôi thường pha một tách trà ấm và đọc hai chương trên ghế sofa."
+        }
+      ],
+      "analysisVi": "Câu trả lời đi thẳng vào sở thích cụ thể (tiểu thuyết trinh thám ngắn) thay vì chỉ nói 'Yes, I like books', rồi nối mượt sang lý do và một hình ảnh sinh hoạt buổi tối rất tự nhiên."
+    },
+    "commonMistakesVi": [
+      "Chỉ trả lời 'Yes, I like it very much' rồi im lặng khiến giám khảo phải hỏi thêm.",
+      "Dùng các từ nối viết luận cứng nhắc như 'Furthermore' hay 'In conclusion' trong câu trả lời ngắn."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 để trả lời câu hỏi về thể loại phim bạn thích xem nhất.",
+      "newPromptEn": "What kinds of films do you enjoy watching most?",
+      "newPromptVi": "Bạn thích xem thể loại phim nào nhất?",
+      "slotHintsVi": [
+        "Chọn 1 thể loại phim quen thuộc (hài nhẹ, tài liệu, phiêu lưu) để dễ nêu lý do.",
+        "Gắn lý do với cảm xúc khi xem (cười thoải mái, học điều mới, giải trí cuối tuần).",
+        "Thêm thói quen xem cùng ai hoặc vào lúc nào."
+      ],
+      "sampleAdaptedEn": "Honestly, I really enjoy watching light-hearted comedy films. I guess the main reason is that they help me laugh and forget about work stress. For instance, whenever I have free time on Friday nights, I usually watch one with my younger sister.",
+      "sampleAdaptedVi": "Thật ra tôi rất thích xem các bộ phim hài nhẹ nhàng. Tôi nghĩ lý do chính là vì chúng giúp tôi cười thoải mái và quên đi áp lực công việc. Ví dụ, mỗi khi rảnh vào tối thứ Sáu, tôi thường xem một phim cùng em gái."
+    },
+    "testedPromptIds": [
+      "sp1-01-q2",
+      "sp1-12-q2",
+      "sp1-18-q1",
+      "sp1-20-q1",
+      "sp1-26-q1"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "How often do you buy drinks from a coffee shop?",
+      "promptVi": "Bạn có thường xuyên mua đồ uống ở quán cà phê không?",
+      "whyUnsuitableVi": "Câu hỏi này hỏi về mức độ thường xuyên ('How often'), không hỏi bạn thích hay ghét đồ uống ở quán cà phê.",
+      "recommendedAlternativeGroupKey": "frequency"
+    }
+  },
+  {
+    "id": "tpl-sp1-likes_dislikes-l2",
+    "skill": "speaking_part_1",
+    "groupKey": "likes_dislikes",
+    "groupTitleVi": "Sở thích và điều không thích (Likes & Dislikes)",
+    "groupTitleEn": "Likes and Dislikes",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định linh hoạt cho câu hỏi thích hay không thích: ngoài việc nêu cảm nhận chính, bạn thêm một điều kiện thực tế ('it depends') hoặc ngoại lệ nhỏ, giúp câu trả lời nghe giống cuộc trò chuyện thật và dễ xử lý cả những chủ đề bạn chỉ thích vừa phải.",
+    "sections": [
+      {
+        "key": "nuanced_stance",
+        "labelVi": "Lập trường có sắc thái",
+        "purposeVi": "Mở đầu bằng cảm nhận thật, có thể nghiêng về thích hoặc nói rõ mức độ tùy tình huống.",
+        "templateEn": "To be honest, I'm pretty fond of [topic_item], though it really depends on [condition].",
+        "translationVi": "Thành thật mà nói, tôi khá thích [chủ đề được hỏi], dù điều đó còn tùy thuộc vào [điều kiện].",
+        "fixedPhrases": [
+          "To be honest, I'm pretty fond of",
+          "though it really depends on"
+        ]
+      },
+      {
+        "key": "reason_with_context",
+        "labelVi": "Giải thích theo bối cảnh",
+        "purposeVi": "Nêu rõ khi nào bạn thích và điều gì khiến bạn thấy không thoải mái.",
+        "templateEn": "When [positive_context], I love it because [reason_positive], whereas if [negative_context], it just feels [mild_drawback].",
+        "translationVi": "Khi [bối cảnh tích cực], tôi rất thích vì [lý do thích], còn nếu [bối cảnh ngược lại], nó lại hơi [điểm trừ nhẹ].",
+        "fixedPhrases": [
+          "whereas if",
+          "it just feels"
+        ]
+      },
+      {
+        "key": "natural_wrap",
+        "labelVi": "Chốt ý gần gũi",
+        "purposeVi": "Khép lại câu trả lời bằng thói quen thực tế của bản thân.",
+        "templateEn": "So overall, I'd say I enjoy it most when [personal_preference].",
+        "translationVi": "Nên nhìn chung, tôi thấy thích nhất là khi [ưu tiên cá nhân].",
+        "fixedPhrases": [
+          "So overall, I'd say I enjoy it most when"
+        ]
+      }
+    ],
+    "fullTemplateEn": "To be honest, I'm pretty fond of [topic_item], though it really depends on [condition]. When [positive_context], I love it because [reason_positive], whereas if [negative_context], it just feels [mild_drawback]. So overall, I'd say I enjoy it most when [personal_preference].",
+    "fullTranslationVi": "Thành thật mà nói, tôi khá thích [chủ đề được hỏi], dù điều đó còn tùy thuộc vào [điều kiện]. Khi [bối cảnh tích cực], tôi rất thích vì [lý do thích], còn nếu [bối cảnh ngược lại], nó lại hơi [điểm trừ nhẹ]. Nên nhìn chung, tôi thấy thích nhất là khi [ưu tiên cá nhân].",
+    "variableSlots": [
+      {
+        "slot": "[topic_item]",
+        "meaningVi": "Chủ đề hoặc hoạt động trong câu hỏi",
+        "sampleFillEn": "spending time out in the sun",
+        "sampleFillVi": "ra ngoài trời nắng"
+      },
+      {
+        "slot": "[condition]",
+        "meaningVi": "Yếu tố quyết định mức độ thích (thời tiết, thời điểm, địa điểm)",
+        "sampleFillEn": "the time of day and the heat",
+        "sampleFillVi": "khung giờ trong ngày và mức độ nóng"
+      },
+      {
+        "slot": "[positive_context]",
+        "meaningVi": "Tình huống khiến bạn thấy dễ chịu",
+        "sampleFillEn": "it's early in the morning or late afternoon",
+        "sampleFillVi": "trời vào sáng sớm hoặc chiều muộn"
+      },
+      {
+        "slot": "[reason_positive]",
+        "meaningVi": "Lý do thấy thích ở tình huống đó",
+        "sampleFillEn": "the light feels warm and it immediately lifts my mood",
+        "sampleFillVi": "ánh nắng ấm áp và giúp tinh thần tôi phấn chấn ngay"
+      },
+      {
+        "slot": "[negative_context]",
+        "meaningVi": "Tình huống bạn không thích",
+        "sampleFillEn": "I'm stuck outside around midday in summer",
+        "sampleFillVi": "tôi phải ở ngoài đường vào giữa trưa mùa hè"
+      },
+      {
+        "slot": "[mild_drawback]",
+        "meaningVi": "Cảm giác bất tiện nhẹ",
+        "sampleFillEn": "exhausting and way too humid",
+        "sampleFillVi": "khá mệt và oi bức quá mức"
+      },
+      {
+        "slot": "[personal_preference]",
+        "meaningVi": "Cách bạn chọn trải nghiệm phù hợp",
+        "sampleFillEn": "I can take a short walk in gentle sunlight",
+        "sampleFillVi": "tôi có thể đi dạo ngắn dưới nắng nhẹ"
+      }
+    ],
+    "whenToUseVi": "Dùng làm khung mặc định cho hầu hết câu hỏi về sở thích, đặc biệt khi bạn không hoàn toàn thích hay ghét tuyệt đối mà có sự phân biệt theo thời điểm hoặc hoàn cảnh.",
+    "whenNotToUseVi": "Không dùng khi câu hỏi hỏi thẳng về quá khứ ('Did you like... when you were a child?') mà không nhắc tới hiện tại.",
+    "appliedExample": {
+      "promptEn": "Do you enjoy spending time in the sun?",
+      "promptVi": "Bạn có thích ra ngoài trời nắng không?",
+      "filledOutputEn": "To be honest, I'm pretty fond of spending time out in the sun, though it really depends on the time of day and the heat. When it's early in the morning or late afternoon, I love it because the light feels warm and it immediately lifts my mood, whereas if I'm stuck outside around midday in summer, it just feels exhausting and way too humid. So overall, I'd say I enjoy it most when I can take a short walk in gentle sunlight.",
+      "filledSentences": [
+        {
+          "en": "To be honest, I'm pretty fond of spending time out in the sun, though it really depends on the time of day and the heat.",
+          "vi": "Thành thật mà nói, tôi khá thích ra ngoài trời nắng, dù điều đó còn tùy thuộc vào khung giờ trong ngày và độ nóng."
+        },
+        {
+          "en": "When it's early in the morning or late afternoon, I love it because the light feels warm and it immediately lifts my mood, whereas if I'm stuck outside around midday in summer, it just feels exhausting and way too humid.",
+          "vi": "Khi trời còn sáng sớm hoặc chiều muộn, tôi rất thích vì ánh nắng ấm áp và giúp tinh thần tôi phấn chấn ngay, còn nếu phải ở ngoài vào giữa trưa mùa hè thì thấy khá mệt và oi bức."
+        },
+        {
+          "en": "So overall, I'd say I enjoy it most when I can take a short walk in gentle sunlight.",
+          "vi": "Nên nhìn chung, tôi thấy thích nhất là khi được đi dạo ngắn dưới nắng nhẹ."
+        }
+      ],
+      "analysisVi": "Cách trả lời tách rõ nắng sáng nhẹ và nắng trưa gắt giúp bạn vừa trả lời đúng trọng tâm, vừa dùng được câu ghép tự nhiên với 'whereas' mà không hề gượng gạo."
+    },
+    "commonMistakesVi": [
+      "Nói 'it depends' nhưng lại không giải thích cụ thể phụ thuộc vào điều gì.",
+      "Kể lan man sang chuyện thời tiết nói chung mà quên quay lại cảm nhận cá nhân."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho câu hỏi về sở thích đi du lịch tới những nơi mới.",
+      "newPromptEn": "Do you enjoy travelling to new places during your holidays?",
+      "newPromptVi": "Bạn có thích đi du lịch đến những địa điểm mới trong kỳ nghỉ không?",
+      "slotHintsVi": [
+        "Nêu điều kiện phụ thuộc vào thời gian nghỉ dài hay ngắn.",
+        "So sánh chuyến đi dài ngày thư thả với chuyến đi ngắn bị vội vã.",
+        "Chốt lại kiểu du lịch bạn thích nhất."
+      ],
+      "sampleAdaptedEn": "To be honest, I'm pretty fond of travelling to new places, though it really depends on how long the holiday is. When I have at least four or five days, I love it because I can explore local food and wander without rushing, whereas if it's just a two-day break, it just feels tiring with all the packing and traffic. So overall, I'd say I enjoy it most when I have enough time to slow down.",
+      "sampleAdaptedVi": "Thành thật mà nói, tôi khá thích đi du lịch tới những nơi mới, dù điều đó tùy thuộc vào kỳ nghỉ dài bao lâu. Khi có ít nhất bốn hoặc năm ngày, tôi rất thích vì có thể khám phá đồ ăn địa phương và đi dạo thong thả, còn nếu chỉ nghỉ hai ngày thì lại thấy khá mệt vì thu dọn hành lý và kẹt xe. Nên nhìn chung, tôi thấy thích nhất là khi có đủ thời gian để đi chậm lại."
+    },
+    "testedPromptIds": [
+      "sp1-01-q2",
+      "sp1-20-q1",
+      "sp1-24-q1",
+      "sp1-30-q1",
+      "sp1-31-q1"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Have your clothing preferences changed since you were younger?",
+      "promptVi": "Gu ăn mặc của bạn có thay đổi so với hồi bạn còn nhỏ không?",
+      "whyUnsuitableVi": "Câu hỏi này yêu cầu đối chiếu quá khứ và hiện tại ('changed since you were younger'), không chỉ hỏi hiện tại bạn thích gì.",
+      "recommendedAlternativeGroupKey": "past_vs_present"
+    }
+  },
+  {
+    "id": "tpl-sp1-likes_dislikes-l3",
+    "skill": "speaking_part_1",
+    "groupKey": "likes_dislikes",
+    "groupTitleVi": "Sở thích và điều không thích (Likes & Dislikes)",
+    "groupTitleEn": "Likes and Dislikes",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 dành cho người muốn diễn đạt sắc nét và tự nhiên như giao tiếp đời thật: dùng cụm từ chỉ sự thu hút tinh tế, phân biệt giữa mặt bề ngoài và giá trị thật sự, đồng thời lồng một chi tiết cụ thể giàu hình ảnh.",
+    "sections": [
+      {
+        "key": "engaging_opener",
+        "labelVi": "Mở ý tự nhiên giàu sắc thái",
+        "purposeVi": "Tránh câu trả lời 'I like' đơn điệu bằng cách nói điều gì thu hút hoặc khiến bạn dè chừng.",
+        "templateEn": "What really draws me to [topic_focus] is [core_appeal], even though I wouldn't call myself [extreme_label].",
+        "translationVi": "Điều thực sự thu hút tôi ở [trọng tâm chủ đề] là [điểm hấp dẫn cốt lõi], dù tôi không nhận mình là [nhãn cực đoan].",
+        "fixedPhrases": [
+          "What really draws me to",
+          "even though I wouldn't call myself"
+        ]
+      },
+      {
+        "key": "vivid_explanation",
+        "labelVi": "Giải thích kèm hình ảnh cụ thể",
+        "purposeVi": "Mô tả trải nghiệm thực tế khiến bạn thích hoặc không thích bằng từ ngữ gợi cảm giác.",
+        "templateEn": "I think it's because [deeper_reason] - like when [specific_moment], it instantly [emotional_effect].",
+        "translationVi": "Tôi nghĩ là vì [lý do sâu hơn], chẳng hạn như khi [khoảnh khắc cụ thể], điều đó lập tức [tác động cảm xúc].",
+        "fixedPhrases": [
+          "I think it's because",
+          "like when"
+        ]
+      },
+      {
+        "key": "balanced_closing",
+        "labelVi": "Chốt ý tinh tế",
+        "purposeVi": "Thêm một góc nhìn nhỏ hoặc giới hạn tự nhiên để khép lại gọn gàng.",
+        "templateEn": "The only thing I'm not too keen on is [minor_exception], so I usually stick to [preferred_approach].",
+        "translationVi": "Điểm duy nhất tôi không mấy hào hứng là [ngoại lệ nhỏ], nên tôi thường chọn [cách tiếp cận ưa thích].",
+        "fixedPhrases": [
+          "The only thing I'm not too keen on is"
+        ]
+      }
+    ],
+    "fullTemplateEn": "What really draws me to [topic_focus] is [core_appeal], even though I wouldn't call myself [extreme_label]. I think it's because [deeper_reason] - like when [specific_moment], it instantly [emotional_effect]. The only thing I'm not too keen on is [minor_exception], so I usually stick to [preferred_approach].",
+    "fullTranslationVi": "Điều thực sự thu hút tôi ở [trọng tâm chủ đề] là [điểm hấp dẫn cốt lõi], dù tôi không nhận mình là [nhãn cực đoan]. Tôi nghĩ là vì [lý do sâu hơn], chẳng hạn như khi [khoảnh khắc cụ thể], điều đó lập tức [tác động cảm xúc]. Điểm duy nhất tôi không mấy hào hứng là [ngoại lệ nhỏ], nên tôi thường chọn [cách tiếp cận ưa thích].",
+    "variableSlots": [
+      {
+        "slot": "[topic_focus]",
+        "meaningVi": "Chủ đề được hỏi (nghệ thuật, nhiếp ảnh, ẩm thực)",
+        "sampleFillEn": "visiting small art exhibitions",
+        "sampleFillVi": "đi xem các triển lãm nghệ thuật nhỏ"
+      },
+      {
+        "slot": "[core_appeal]",
+        "meaningVi": "Điểm cuốn hút nhất của chủ đề",
+        "sampleFillEn": "seeing how ordinary scenes can tell a quiet story",
+        "sampleFillVi": "việc nhìn những khung cảnh bình thường kể được một câu chuyện lặng lẽ"
+      },
+      {
+        "slot": "[extreme_label]",
+        "meaningVi": "Nhãn gắn quá mức (như chuyên gia hay người cuồng)",
+        "sampleFillEn": "an art expert by any means",
+        "sampleFillVi": "một chuyên gia về nghệ thuật"
+      },
+      {
+        "slot": "[deeper_reason]",
+        "meaningVi": "Lý do sâu hơn về mặt trải nghiệm hoặc tinh thần",
+        "sampleFillEn": "it slows down your pace of noticing details",
+        "sampleFillVi": "nó làm chậm lại nhịp quan sát chi tiết của mình"
+      },
+      {
+        "slot": "[specific_moment]",
+        "meaningVi": "Một khoảnh khắc cụ thể dễ hình dung",
+        "sampleFillEn": "you stand in front of a watercolour street painting",
+        "sampleFillVi": "bạn đứng trước một bức tranh màu nước vẽ góc phố"
+      },
+      {
+        "slot": "[emotional_effect]",
+        "meaningVi": "Cảm giác hoặc tác động tức thì",
+        "sampleFillEn": "brings back memories you didn't realise you had",
+        "sampleFillVi": "gợi lại những ký ức mà bạn không ngờ mình vẫn nhớ"
+      },
+      {
+        "slot": "[minor_exception]",
+        "meaningVi": "Điểm nhỏ bạn không thích lắm",
+        "sampleFillEn": "overly crowded galleries where you can barely step back",
+        "sampleFillVi": "những phòng tranh quá đông khiến bạn khó đứng lùi lại ngắm"
+      },
+      {
+        "slot": "[preferred_approach]",
+        "meaningVi": "Cách bạn tận hưởng điều đó",
+        "sampleFillEn": "weekday afternoons when it's peaceful",
+        "sampleFillVi": "các buổi chiều ngày thường lúc không gian yên tĩnh"
+      }
+    ],
+    "whenToUseVi": "Dùng khi bạn muốn thể hiện vốn từ tự nhiên, có khả năng phân biệt sắc thái ('I wouldn't call myself...', 'not too keen on') cho các câu hỏi về sở thích văn hóa, giải trí hoặc thói quen cá nhân.",
+    "whenNotToUseVi": "Không dùng cho câu hỏi thông tin thực tế đơn thuần như 'Where is your hometown?' hay 'How many people are there in your family?'.",
+    "appliedExample": {
+      "promptEn": "Are you interested in art?",
+      "promptVi": "Bạn có quan tâm đến nghệ thuật không?",
+      "filledOutputEn": "What really draws me to visiting small art exhibitions is seeing how ordinary scenes can tell a quiet story, even though I wouldn't call myself an art expert by any means. I think it's because it slows down your pace of noticing details - like when you stand in front of a watercolour street painting, it instantly brings back memories you didn't realise you had. The only thing I'm not too keen on is overly crowded galleries where you can barely step back, so I usually stick to weekday afternoons when it's peaceful.",
+      "filledSentences": [
+        {
+          "en": "What really draws me to visiting small art exhibitions is seeing how ordinary scenes can tell a quiet story, even though I wouldn't call myself an art expert by any means.",
+          "vi": "Điều thực sự thu hút tôi khi ghé các triển lãm nghệ thuật nhỏ là nhìn thấy những khung cảnh bình thường kể được một câu chuyện lặng lẽ, dù tôi không nhận mình là chuyên gia nghệ thuật chút nào."
+        },
+        {
+          "en": "I think it's because it slows down your pace of noticing details - like when you stand in front of a watercolour street painting, it instantly brings back memories you didn't realise you had.",
+          "vi": "Tôi nghĩ là vì nó làm chậm lại nhịp quan sát chi tiết của mình - chẳng hạn khi bạn đứng trước một bức tranh màu nước vẽ góc phố, nó lập tức gợi lại những ký ức mà bạn không ngờ mình vẫn nhớ."
+        },
+        {
+          "en": "The only thing I'm not too keen on is overly crowded galleries where you can barely step back, so I usually stick to weekday afternoons when it's peaceful.",
+          "vi": "Điểm duy nhất tôi không mấy hào hứng là những phòng tranh quá đông đến mức khó lùi lại ngắm, nên tôi thường chọn các buổi chiều ngày thường khi không gian yên tĩnh."
+        }
+      ],
+      "analysisVi": "Câu trả lời vừa tự nhiên như lời nói chuyện thật, vừa cho thấy cách dùng mệnh đề 'What really draws me to...' và cụm giảm nhẹ 'wouldn't call myself... by any means' rất khéo."
+    },
+    "commonMistakesVi": [
+      "Nhồi quá nhiều từ vựng hoa mỹ khiến câu nói mất đi sự tự nhiên của hội thoại.",
+      "Chọn 'minor_exception' mâu thuẫn hoàn toàn với điều vừa khen ở câu đầu."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 để trả lời câu hỏi về món ăn bạn thích khi đi ăn ngoài.",
+      "newPromptEn": "What kind of food do you like to eat when you go out?",
+      "newPromptVi": "Bạn thích ăn món gì khi đi ăn ở ngoài?",
+      "slotHintsVi": [
+        "Chọn một nhóm món cụ thể như bún, phở hoặc đồ nướng đường phố.",
+        "Nêu chi tiết giác quan (nước dùng nóng, mùi thơm gia vị) thay vì nói chung chung 'delicious'.",
+        "Thêm ngoại lệ nhỏ (quá nhiều dầu mỡ hoặc chờ bàn quá lâu)."
+      ],
+      "sampleAdaptedEn": "What really draws me to local noodle dishes when I eat out is the fresh herbs and rich broth, even though I wouldn't call myself a picky foodie. I think it's because a hot bowl of noodle soup feels comforting - like when it's raining outside, it instantly warms you up. The only thing I'm not too keen on is waiting in long queues at trendy spots, so I usually stick to small family-run stalls.",
+      "sampleAdaptedVi": "Điều thực sự thu hút tôi ở các món bún phở địa phương khi đi ăn ngoài là rau thơm tươi và nước dùng đậm vị, dù tôi không nhận mình là người sành ăn khó tính. Tôi nghĩ là vì một tô nước nóng mang lại cảm giác dễ chịu - chẳng hạn lúc ngoài trời đang mưa, nó làm mình ấm người ngay. Điểm duy nhất tôi không mấy hào hứng là phải xếp hàng dài ở các quán đang nổi, nên tôi thường chọn những quán nhỏ do gia đình tự nấu."
+    },
+    "testedPromptIds": [
+      "sp1-12-q2",
+      "sp1-26-q1",
+      "sp1-30-q1",
+      "sp1-31-q1",
+      "sp1-32-q1"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "What is the first thing you usually do after waking up?",
+      "promptVi": "Việc đầu tiên bạn thường làm sau khi thức dậy là gì?",
+      "whyUnsuitableVi": "Câu hỏi này hỏi về chuỗi thói quen hằng ngày, không hỏi lý do bạn bị thu hút bởi một sở thích hay ngoại lệ nào.",
+      "recommendedAlternativeGroupKey": "habits_routines"
+    }
+  },
+  {
+    "id": "tpl-sp1-habits_routines-l1",
+    "skill": "speaking_part_1",
+    "groupKey": "habits_routines",
+    "groupTitleVi": "Thói quen và nhịp sống hằng ngày (Habits & Routines)",
+    "groupTitleEn": "Habits and Routines",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn mô tả công việc, việc học hoặc thói quen hằng ngày một cách rõ ràng, đúng thì hiện tại đơn: nêu bức tranh chung, kể một việc bạn làm đều đặn và giải thích ngắn vì sao thói quen đó có ích.",
+    "sections": [
+      {
+        "key": "general_picture",
+        "labelVi": "Nêu nhịp chính",
+        "purposeVi": "Tóm tắt hoạt động hoặc thói quen chính trong một câu gọn gàng.",
+        "templateEn": "Normally, my [routine_or_role] revolves around [main_activity].",
+        "translationVi": "Thông thường, [thói quen hoặc công việc] của tôi xoay quanh [hoạt động chính].",
+        "fixedPhrases": [
+          "Normally, my",
+          "revolves around"
+        ]
+      },
+      {
+        "key": "concrete_step",
+        "labelVi": "Bước cụ thể",
+        "purposeVi": "Thêm một hành động cụ thể thường diễn ra trong ngày hoặc trong tuần.",
+        "templateEn": "Most days, I start by [first_action] and then move on to [second_action].",
+        "translationVi": "Phần lớn các ngày, tôi bắt đầu bằng [hành động 1] rồi chuyển sang [hành động 2].",
+        "fixedPhrases": [
+          "Most days, I start by",
+          "and then move on to"
+        ]
+      },
+      {
+        "key": "practical_reason",
+        "labelVi": "Ý nghĩa thực tế",
+        "purposeVi": "Giải thích ngắn gọn thói quen đó giúp bạn duy trì điều gì.",
+        "templateEn": "It keeps me [positive_state], which makes the rest of the day much smoother.",
+        "translationVi": "Nó giúp tôi giữ được [trạng thái tích cực], nhờ vậy phần còn lại của ngày trôi chảy hơn nhiều.",
+        "fixedPhrases": [
+          "It keeps me",
+          "which makes the rest of the day"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Normally, my [routine_or_role] revolves around [main_activity]. Most days, I start by [first_action] and then move on to [second_action]. It keeps me [positive_state], which makes the rest of the day much smoother.",
+    "fullTranslationVi": "Thông thường, [thói quen hoặc công việc] của tôi xoay quanh [hoạt động chính]. Phần lớn các ngày, tôi bắt đầu bằng [hành động 1] rồi chuyển sang [hành động 2]. Nó giúp tôi giữ được [trạng thái tích cực], nhờ vậy phần còn lại của ngày trôi chảy hơn nhiều.",
+    "variableSlots": [
+      {
+        "slot": "[routine_or_role]",
+        "meaningVi": "Nhịp sinh hoạt, công việc hoặc buổi học",
+        "sampleFillEn": "weekday morning routine",
+        "sampleFillVi": "thói quen buổi sáng ngày thường"
+      },
+      {
+        "slot": "[main_activity]",
+        "meaningVi": "Trọng tâm chính của ngày hoặc công việc",
+        "sampleFillEn": "getting organised before work starts",
+        "sampleFillVi": "sắp xếp đầu việc trước khi bắt đầu làm việc"
+      },
+      {
+        "slot": "[first_action]",
+        "meaningVi": "Việc đầu tiên bạn làm (dạng V-ing)",
+        "sampleFillEn": "drinking a big glass of water and stretching for five minutes",
+        "sampleFillVi": "uống một cốc nước lớn và giãn cơ năm phút"
+      },
+      {
+        "slot": "[second_action]",
+        "meaningVi": "Việc tiếp theo trong chuỗi",
+        "sampleFillEn": "checking my to-do list over a quick breakfast",
+        "sampleFillVi": "xem danh sách việc cần làm trong lúc ăn sáng nhanh"
+      },
+      {
+        "slot": "[positive_state]",
+        "meaningVi": "Trạng thái tinh thần hoặc thể chất",
+        "sampleFillEn": "focused and calm",
+        "sampleFillVi": "tập trung và bình tĩnh"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các câu hỏi về công việc hằng ngày, lịch trình học tập hoặc lợi ích của một thói quen quen thuộc.",
+    "whenNotToUseVi": "Không dùng cho câu hỏi về dự định tương lai ('Would you like to change...') hoặc ký ức tuổi thơ.",
+    "appliedExample": {
+      "promptEn": "Do you think having a morning routine is important?",
+      "promptVi": "Bạn có nghĩ có một thói quen buổi sáng là quan trọng không?",
+      "filledOutputEn": "Normally, my weekday morning routine revolves around getting organised before work starts. Most days, I start by drinking a big glass of water and stretching for five minutes, and then move on to checking my to-do list over a quick breakfast. It keeps me focused and calm, which makes the rest of the day much smoother.",
+      "filledSentences": [
+        {
+          "en": "Normally, my weekday morning routine revolves around getting organised before work starts.",
+          "vi": "Thông thường, thói quen buổi sáng ngày thường của tôi xoay quanh việc sắp xếp đầu việc trước giờ làm."
+        },
+        {
+          "en": "Most days, I start by drinking a big glass of water and stretching for five minutes, and then move on to checking my to-do list over a quick breakfast.",
+          "vi": "Phần lớn các ngày, tôi bắt đầu bằng việc uống một cốc nước lớn và giãn cơ năm phút, rồi xem danh sách việc cần làm trong lúc ăn sáng nhanh."
+        },
+        {
+          "en": "It keeps me focused and calm, which makes the rest of the day much smoother.",
+          "vi": "Nó giúp tôi giữ được sự tập trung và bình tĩnh, nhờ vậy phần còn lại của ngày trôi chảy hơn nhiều."
+        }
+      ],
+      "analysisVi": "Mẫu câu trình bày mạch lạc theo trình tự sáng sớm, dùng thì hiện tại đơn chuẩn xác và không bị liệt kê giờ giấc khô khan kiểu 'I wake up at 6, brush my teeth at 6:05'."
+    },
+    "commonMistakesVi": [
+      "Kể giờ giấc từng phút từ sáng tới tối khiến câu trả lời dài dòng và thiếu trọng tâm.",
+      "Quên chia động từ V-ing sau 'start by' hoặc 'move on to'."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho câu hỏi về công việc bạn đang làm.",
+      "newPromptEn": "What kind of work do you do?",
+      "newPromptVi": "Bạn đang làm công việc gì?",
+      "slotHintsVi": [
+        "Nêu vai trò công việc ngắn gọn bằng cụm dễ hiểu.",
+        "Kể 2 đầu việc thường xuyên nhất trong ngày.",
+        "Chốt bằng cảm giác công việc mang lại."
+      ],
+      "sampleAdaptedEn": "Normally, my work as a customer support coordinator revolves around solving client questions. Most days, I start by replying to urgent emails and then move on to updating order details with our warehouse team. It keeps me sharp, which makes the rest of the day much smoother.",
+      "sampleAdaptedVi": "Thông thường, công việc điều phối hỗ trợ khách hàng của tôi xoay quanh việc giải đáp thắc mắc của khách. Phần lớn các ngày, tôi bắt đầu bằng việc trả lời email gấp rồi chuyển sang cập nhật thông tin đơn hàng với đội kho. Việc đó giúp tôi giữ đầu óc linh hoạt, nhờ vậy cả ngày làm việc trôi chảy hơn nhiều."
+    },
+    "testedPromptIds": [
+      "sp1-03-q1",
+      "sp1-03-q3",
+      "sp1-04-q1",
+      "sp1-06-q4",
+      "sp1-10-q1"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Do you prefer studying in the morning or at night?",
+      "promptVi": "Bạn thích học vào buổi sáng hay buổi tối hơn?",
+      "whyUnsuitableVi": "Câu hỏi này yêu cầu so sánh hai lựa chọn ('morning' hay 'night') và giải thích lý do chọn một bên.",
+      "recommendedAlternativeGroupKey": "preferences_choices"
+    }
+  },
+  {
+    "id": "tpl-sp1-habits_routines-l2",
+    "skill": "speaking_part_1",
+    "groupKey": "habits_routines",
+    "groupTitleVi": "Thói quen và nhịp sống hằng ngày (Habits & Routines)",
+    "groupTitleEn": "Habits and Routines",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định giúp bạn nói về thói quen, nghề nghiệp hoặc mối quan hệ hằng ngày một cách tự nhiên hơn nhờ tách phần 'nhịp chung' với 'điểm ngoại lệ hoặc thử thách nhỏ', tránh cảm giác mọi ngày đều giống hệt nhau.",
+    "sections": [
+      {
+        "key": "core_habit",
+        "labelVi": "Nêu nếp quen cốt lõi",
+        "purposeVi": "Giới thiệu bối cảnh hiện tại hoặc thói quen chính bằng ngôn ngữ đời thường.",
+        "templateEn": "Right now, I'm [current_situation], so I tend to [core_habit].",
+        "translationVi": "Hiện tại tôi đang [tình huống hiện tại], nên tôi có xu hướng [thói quen cốt lõi].",
+        "fixedPhrases": [
+          "Right now, I'm",
+          "so I tend to"
+        ]
+      },
+      {
+        "key": "details_and_variation",
+        "labelVi": "Chi tiết và biến tấu nhỏ",
+        "purposeVi": "Bổ sung lý do hoặc một tình huống thực tế cho thấy thói quen đó vận hành ra sao.",
+        "templateEn": "Usually that works well because [practical_reason], though [small_variation] whenever [trigger].",
+        "translationVi": "Thường thì cách đó khá ổn vì [lý do thực tế], dù đôi lúc [biến tấu nhỏ] mỗi khi [tình huống phát sinh].",
+        "fixedPhrases": [
+          "Usually that works well because",
+          "though",
+          "whenever"
+        ]
+      },
+      {
+        "key": "personal_takeaway",
+        "labelVi": "Nhận xét cá nhân",
+        "purposeVi": "Kết thúc bằng một đánh giá ngắn về ý nghĩa của thói quen hay vai trò đó.",
+        "templateEn": "At the end of the day, it's just part of how I [overall_goal].",
+        "translationVi": "Sau cùng thì đó đơn giản là cách tôi [mục tiêu chung].",
+        "fixedPhrases": [
+          "At the end of the day, it's just part of how I"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Right now, I'm [current_situation], so I tend to [core_habit]. Usually that works well because [practical_reason], though [small_variation] whenever [trigger]. At the end of the day, it's just part of how I [overall_goal].",
+    "fullTranslationVi": "Hiện tại tôi đang [tình huống hiện tại], nên tôi có xu hướng [thói quen cốt lõi]. Thường thì cách đó khá ổn vì [lý do thực tế], dù đôi lúc [biến tấu nhỏ] mỗi khi [tình huống phát sinh]. Sau cùng thì đó đơn giản là cách tôi [mục tiêu chung].",
+    "variableSlots": [
+      {
+        "slot": "[current_situation]",
+        "meaningVi": "Tình huống học tập, làm việc hoặc sống hiện tại",
+        "sampleFillEn": "majoring in graphic design at university",
+        "sampleFillVi": "học chuyên ngành thiết kế đồ họa ở đại học"
+      },
+      {
+        "slot": "[core_habit]",
+        "meaningVi": "Nếp làm việc hoặc sinh hoạt chính",
+        "sampleFillEn": "spend a lot of my week sketching ideas and refining layouts on my laptop",
+        "sampleFillVi": "dành phần lớn tuần để phác thảo ý tưởng và chỉnh bố cục trên laptop"
+      },
+      {
+        "slot": "[practical_reason]",
+        "meaningVi": "Lý do thói quen đó phù hợp",
+        "sampleFillEn": "my deadlines are spaced out nicely",
+        "sampleFillVi": "các hạn nộp bài của tôi được chia giãn khá hợp lý"
+      },
+      {
+        "slot": "[small_variation]",
+        "meaningVi": "Sự thay đổi hoặc ngoại lệ nhỏ",
+        "sampleFillEn": "I end up staying at the studio a bit later",
+        "sampleFillVi": "tôi lại ở phòng thực hành muộn hơn một chút"
+      },
+      {
+        "slot": "[trigger]",
+        "meaningVi": "Tình huống khiến nhịp sinh hoạt thay đổi",
+        "sampleFillEn": "we have a group critique coming up",
+        "sampleFillVi": "sắp tới buổi nhận xét bài theo nhóm"
+      },
+      {
+        "slot": "[overall_goal]",
+        "meaningVi": "Điều bạn muốn giữ được qua thói quen đó",
+        "sampleFillEn": "stay on top of my projects without burning out",
+        "sampleFillVi": "theo kịp các dự án mà không bị kiệt sức"
+      }
+    ],
+    "whenToUseVi": "Dùng cho hầu hết câu hỏi về học tập, công việc, mối quan hệ gia đình - hàng xóm hoặc thói quen sinh hoạt hiện tại.",
+    "whenNotToUseVi": "Không dùng khi câu hỏi yêu cầu nêu dự đoán tương lai cho xã hội ('Do you think people will... in the future?').",
+    "appliedExample": {
+      "promptEn": "What are you studying at the moment?",
+      "promptVi": "Hiện tại bạn đang học ngành gì?",
+      "filledOutputEn": "Right now, I'm majoring in graphic design at university, so I tend to spend a lot of my week sketching ideas and refining layouts on my laptop. Usually that works well because my deadlines are spaced out nicely, though I end up staying at the studio a bit later whenever we have a group critique coming up. At the end of the day, it's just part of how I stay on top of my projects without burning out.",
+      "filledSentences": [
+        {
+          "en": "Right now, I'm majoring in graphic design at university, so I tend to spend a lot of my week sketching ideas and refining layouts on my laptop.",
+          "vi": "Hiện tại tôi đang học chuyên ngành thiết kế đồ họa ở đại học, nên phần lớn tuần tôi hay phác thảo ý tưởng và chỉnh bố cục trên laptop."
+        },
+        {
+          "en": "Usually that works well because my deadlines are spaced out nicely, though I end up staying at the studio a bit later whenever we have a group critique coming up.",
+          "vi": "Thường thì nhịp đó khá ổn vì các hạn nộp bài được chia giãn hợp lý, dù tôi hay ở lại phòng thực hành muộn hơn một chút mỗi khi sắp có buổi nhận xét nhóm."
+        },
+        {
+          "en": "At the end of the day, it's just part of how I stay on top of my projects without burning out.",
+          "vi": "Sau cùng thì đó đơn giản là cách tôi theo kịp các dự án mà không bị kiệt sức."
+        }
+      ],
+      "analysisVi": "Cụm 'tend to', 'end up' và 'At the end of the day' mang đúng nhịp nói tự nhiên, giúp mở rộng câu hỏi tưởng rất ngắn ('Bạn học ngành gì?') thành 3 câu giàu thông tin."
+    },
+    "commonMistakesVi": [
+      "Trả lời tên ngành học chỉ trong một cụm danh từ rồi dừng lại.",
+      "Dùng sai thì hiện tại hoàn thành cho thói quen đang diễn ra đều đặn ở hiện tại."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho câu hỏi về mối quan hệ với hàng xóm.",
+      "newPromptEn": "Do you know the people who live next door to you?",
+      "newPromptVi": "Bạn có biết những người sống cạnh nhà mình không?",
+      "slotHintsVi": [
+        "Nêu hoàn cảnh sống (sống ở khu chung cư hoặc con hẻm nhỏ).",
+        "Nói thói quen chào hỏi ngắn mỗi khi gặp ngoài hành lang hay cổng.",
+        "Thêm ngoại lệ vui hoặc thiết thực (nhận giúp gói hàng, hỏi thăm khi mưa bão)."
+      ],
+      "sampleAdaptedEn": "Right now, I'm living in a small apartment building, so I tend to bump into my next-door neighbours in the lift and say a quick hello. Usually that stays quite casual because everyone has busy schedules, though we chat a bit longer whenever someone needs help taking in a delivery. At the end of the day, it's just part of how I keep things friendly on our floor.",
+      "sampleAdaptedVi": "Hiện tại tôi đang sống trong một chung cư nhỏ, nên tôi hay gặp hàng xóm cạnh nhà trong thang máy và chào hỏi nhanh. Thường thì chỉ xã giao nhẹ nhàng vì ai cũng bận, nhưng chúng tôi lại trò chuyện lâu hơn một chút mỗi khi có người cần nhờ nhận hộ đơn hàng. Sau cùng thì đó đơn giản là cách tôi giữ không khí thân thiện ở tầng mình."
+    },
+    "testedPromptIds": [
+      "sp1-03-q1",
+      "sp1-04-q1",
+      "sp1-08-q2",
+      "sp1-10-q1",
+      "sp1-10-q4"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Did you walk more when you were at school than you do now?",
+      "promptVi": "Hồi còn đi học bạn có đi bộ nhiều hơn bây giờ không?",
+      "whyUnsuitableVi": "Đề bài hỏi trực tiếp sự thay đổi giữa quá khứ khi đi học và hiện tại, cần cấu trúc so sánh hai mốc thời gian.",
+      "recommendedAlternativeGroupKey": "past_vs_present"
+    }
+  },
+  {
+    "id": "tpl-sp1-habits_routines-l3",
+    "skill": "speaking_part_1",
+    "groupKey": "habits_routines",
+    "groupTitleVi": "Thói quen và nhịp sống hằng ngày (Habits & Routines)",
+    "groupTitleEn": "Habits and Routines",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 mở rộng câu trả lời về thói quen hoặc công việc sang tầng phản tư nhẹ: bạn không chỉ kể mình làm gì, mà còn chỉ ra nguyên tắc cá nhân đằng sau thói quen đó và cách bạn tự điều chỉnh khi lịch trình bị xáo trộn.",
+    "sections": [
+      {
+        "key": "anchor_statement",
+        "labelVi": "Mở đầu bằng nhịp đặc trưng",
+        "purposeVi": "Mô tả nếp sinh hoạt hoặc động lực công việc bằng cách diễn đạt tự nhiên, tránh sáo rỗng.",
+        "templateEn": "For the most part, I try to [core_principle], especially when it comes to [life_area].",
+        "translationVi": "Phần lớn thời gian, tôi cố gắng [nguyên tắc cốt lõi], nhất là khi nói đến [lĩnh vực đời sống].",
+        "fixedPhrases": [
+          "For the most part, I try to",
+          "especially when it comes to"
+        ]
+      },
+      {
+        "key": "real_world_mechanism",
+        "labelVi": "Cơ chế thực tế và điều chỉnh",
+        "purposeVi": "Kể cụ thể việc bạn làm và cách xử lý khi mọi thứ không đi đúng kế hoạch.",
+        "templateEn": "In practice, that means [concrete_practice], and if [disruption], I'll usually [adjustment] rather than [unhelpful_habit].",
+        "translationVi": "Trên thực tế, điều đó nghĩa là [cách làm cụ thể], còn nếu [tình huống xáo trộn], tôi thường [cách điều chỉnh] thay vì [thói quen kém hiệu quả].",
+        "fixedPhrases": [
+          "In practice, that means",
+          "rather than"
+        ]
+      },
+      {
+        "key": "reflective_closing",
+        "labelVi": "Đúc kết nhẹ nhàng",
+        "purposeVi": "Chốt lại lợi ích dài hạn mà không lên giọng thuyết giảng.",
+        "templateEn": "It's a small habit, really, but it stops [negative_outcome].",
+        "translationVi": "Thật ra đó chỉ là một thói quen nhỏ, nhưng nó giúp tránh [hệ quả không mong muốn].",
+        "fixedPhrases": [
+          "It's a small habit, really, but it stops"
+        ]
+      }
+    ],
+    "fullTemplateEn": "For the most part, I try to [core_principle], especially when it comes to [life_area]. In practice, that means [concrete_practice], and if [disruption], I'll usually [adjustment] rather than [unhelpful_habit]. It's a small habit, really, but it stops [negative_outcome].",
+    "fullTranslationVi": "Phần lớn thời gian, tôi cố gắng [nguyên tắc cốt lõi], nhất là khi nói đến [lĩnh vực đời sống]. Trên thực tế, điều đó nghĩa là [cách làm cụ thể], còn nếu [tình huống xáo trộn], tôi thường [cách điều chỉnh] thay vì [thói quen kém hiệu quả]. Thật ra đó chỉ là một thói quen nhỏ, nhưng nó giúp tránh [hệ quả không mong muốn].",
+    "variableSlots": [
+      {
+        "slot": "[core_principle]",
+        "meaningVi": "Nguyên tắc nhỏ giúp giữ nhịp sống hay công việc",
+        "sampleFillEn": "keep a clear boundary between work and downtime",
+        "sampleFillVi": "giữ ranh giới rõ giữa công việc và thời gian nghỉ"
+      },
+      {
+        "slot": "[life_area]",
+        "meaningVi": "Khía cạnh được hỏi (công việc, bạn bè, gia đình)",
+        "sampleFillEn": "managing heavy project weeks",
+        "sampleFillVi": "xoay xở những tuần nhiều dự án"
+      },
+      {
+        "slot": "[concrete_practice]",
+        "meaningVi": "Hành động cụ thể bạn duy trì",
+        "sampleFillEn": "closing my work laptop by seven and going for a brisk walk",
+        "sampleFillVi": "đóng laptop làm việc trước bảy giờ tối và đi bộ nhanh một vòng"
+      },
+      {
+        "slot": "[disruption]",
+        "meaningVi": "Tình huống làm lệch nhịp quen thuộc",
+        "sampleFillEn": "an unexpected task pops up late in the day",
+        "sampleFillVi": "có một đầu việc bất ngờ xuất hiện cuối ngày"
+      },
+      {
+        "slot": "[adjustment]",
+        "meaningVi": "Cách ứng phó linh hoạt",
+        "sampleFillEn": "note down the first step for the next morning",
+        "sampleFillVi": "ghi lại bước đầu tiên cho sáng hôm sau"
+      },
+      {
+        "slot": "[unhelpful_habit]",
+        "meaningVi": "Phản ứng vội vã dễ gây mệt mỏi",
+        "sampleFillEn": "staying up until midnight trying to finish everything",
+        "sampleFillVi": "thức đến nửa đêm cố làm cho xong hết"
+      },
+      {
+        "slot": "[negative_outcome]",
+        "meaningVi": "Vấn đề được ngăn chặn",
+        "sampleFillEn": "stress from spilling over into the next day",
+        "sampleFillVi": "căng thẳng bị kéo sang ngày hôm sau"
+      }
+    ],
+    "whenToUseVi": "Dùng khi giám khảo hỏi sâu hơn về lý do chọn nghề, thử thách trong công việc, giá trị của tình bạn hoặc tầm quan trọng của thói quen.",
+    "whenNotToUseVi": "Không dùng cho câu hỏi cực đơn giản chỉ cần 1-2 chi tiết thực tế như 'How many people are there in your family?' nếu việc phân tích quá mức nghe thiếu tự nhiên.",
+    "appliedExample": {
+      "promptEn": "What do you find most challenging about your job?",
+      "promptVi": "Bạn thấy điều gì thử thách nhất trong công việc của mình?",
+      "filledOutputEn": "For the most part, I try to keep a clear boundary between work and downtime, especially when it comes to managing heavy project weeks. In practice, that means closing my work laptop by seven and going for a brisk walk, and if an unexpected task pops up late in the day, I'll usually note down the first step for the next morning rather than staying up until midnight trying to finish everything. It's a small habit, really, but it stops stress from spilling over into the next day.",
+      "filledSentences": [
+        {
+          "en": "For the most part, I try to keep a clear boundary between work and downtime, especially when it comes to managing heavy project weeks.",
+          "vi": "Phần lớn thời gian, tôi cố gắng giữ ranh giới rõ giữa công việc và thời gian nghỉ, nhất là trong những tuần nhiều dự án."
+        },
+        {
+          "en": "In practice, that means closing my work laptop by seven and going for a brisk walk, and if an unexpected task pops up late in the day, I'll usually note down the first step for the next morning rather than staying up until midnight trying to finish everything.",
+          "vi": "Trên thực tế, điều đó nghĩa là đóng laptop trước bảy giờ tối và đi bộ nhanh một vòng, còn nếu có đầu việc bất ngờ vào cuối ngày, tôi thường ghi lại bước đầu cho sáng hôm sau thay vì thức đến nửa đêm làm cho xong hết."
+        },
+        {
+          "en": "It's a small habit, really, but it stops stress from spilling over into the next day.",
+          "vi": "Thật ra đó chỉ là một thói quen nhỏ, nhưng nó giúp tránh việc căng thẳng kéo sang ngày hôm sau."
+        }
+      ],
+      "analysisVi": "Câu trả lời xử lý khéo câu hỏi về thử thách công việc (tuần nhiều dự án và việc phát sinh cuối ngày) bằng thái độ chủ động, dùng cặp tương phản 'rather than' và cụm động từ 'pops up', 'spilling over' rất tự nhiên."
+    },
+    "commonMistakesVi": [
+      "Biến câu trả lời Part 1 thành bài khuyên nhủ dài dòng như Part 3.",
+      "Quên liên kết trở lại đúng trọng tâm câu hỏi (ví dụ hỏi 'most challenging' nhưng chỉ khen công việc)."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 để trả lời câu hỏi về điều làm nên một người hàng xóm tốt.",
+      "newPromptEn": "What makes someone a good neighbour?",
+      "newPromptVi": "Điều gì tạo nên một người hàng xóm tốt?",
+      "slotHintsVi": [
+        "Nêu nguyên tắc cốt lõi là sự tôn trọng không gian chung.",
+        "Đưa hành động cụ thể như giữ yên lặng buổi tối và sẵn sàng hỗ trợ khi cần.",
+        "Chốt lại việc tránh phiền toái không đáng có."
+      ],
+      "sampleAdaptedEn": "For the most part, I try to respect shared spaces, especially when it comes to keeping noise down late at night. In practice, that means greeting people warmly and lending a hand if someone drops their groceries, rather than only interacting when there is a complaint. It's a small habit, really, but it stops minor misunderstandings from turning into awkward tension.",
+      "sampleAdaptedVi": "Phần lớn thời gian, tôi cố gắng tôn trọng không gian chung, nhất là việc giữ yên lặng vào tối muộn. Trên thực tế, điều đó nghĩa là chào hỏi thân thiện và sẵn sàng giúp nếu ai đó làm rơi đồ, chứ không phải chỉ nói chuyện khi có phàn nàn. Thật ra đó chỉ là thói quen nhỏ, nhưng nó giúp tránh những hiểu lầm vặt biến thành sự ngại ngùng."
+    },
+    "testedPromptIds": [
+      "sp1-03-q2",
+      "sp1-03-q3",
+      "sp1-06-q4",
+      "sp1-09-q3",
+      "sp1-10-q3"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "How often do you eat out at restaurants?",
+      "promptVi": "Bạn có thường xuyên đi ăn ở nhà hàng không?",
+      "whyUnsuitableVi": "Câu hỏi này cần con số hoặc nhịp tần suất cụ thể ('a couple of times a month'), không cần phân tích nguyên tắc điều chỉnh thói quen.",
+      "recommendedAlternativeGroupKey": "frequency"
+    }
+  },
+  {
+    "id": "tpl-sp1-past_vs_present-l1",
+    "skill": "speaking_part_1",
+    "groupKey": "past_vs_present",
+    "groupTitleVi": "Quá khứ và hiện tại (Past vs Present)",
+    "groupTitleEn": "Past versus Present",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn xử lý nhanh các câu hỏi so sánh xưa và nay bằng công thức 2 thì rõ ràng: quá khứ dùng 'used to' cho thói quen cũ, rồi chuyển ngay sang hiện tại bằng 'but these days' kèm một lý do đơn giản.",
+    "sections": [
+      {
+        "key": "past_anchor",
+        "labelVi": "Thói quen trong quá khứ",
+        "purposeVi": "Chốt mốc quá khứ bằng cấu trúc 'used to' chính xác và dễ nhớ.",
+        "templateEn": "When I was younger, I used to [past_habit].",
+        "translationVi": "Hồi nhỏ, tôi từng thường [thói quen cũ].",
+        "fixedPhrases": [
+          "When I was younger, I used to"
+        ]
+      },
+      {
+        "key": "present_shift",
+        "labelVi": "Sự thay đổi ở hiện tại",
+        "purposeVi": "Chuyển mạch sang hiện tại để thể hiện rõ sự khác biệt.",
+        "templateEn": "But these days, I mostly [present_habit].",
+        "translationVi": "Nhưng dạo này, tôi chủ yếu [thói quen hiện tại].",
+        "fixedPhrases": [
+          "But these days, I mostly"
+        ]
+      },
+      {
+        "key": "simple_reason",
+        "labelVi": "Lý do thay đổi",
+        "purposeVi": "Giải thích ngắn gọn vì sao có sự dịch chuyển đó.",
+        "templateEn": "I guess that's mainly because [reason_for_change].",
+        "translationVi": "Tôi đoán chủ yếu là vì [lý do thay đổi].",
+        "fixedPhrases": [
+          "I guess that's mainly because"
+        ]
+      }
+    ],
+    "fullTemplateEn": "When I was younger, I used to [past_habit]. But these days, I mostly [present_habit]. I guess that's mainly because [reason_for_change].",
+    "fullTranslationVi": "Hồi nhỏ, tôi từng thường [thói quen cũ]. Nhưng dạo này, tôi chủ yếu [thói quen hiện tại]. Tôi đoán chủ yếu là vì [lý do thay đổi].",
+    "variableSlots": [
+      {
+        "slot": "[past_habit]",
+        "meaningVi": "Hành động hoặc sở thích trong quá khứ (động từ nguyên mẫu)",
+        "sampleFillEn": "read illustrated adventure stories and comic books",
+        "sampleFillVi": "đọc truyện phiêu lưu có tranh minh họa và truyện tranh"
+      },
+      {
+        "slot": "[present_habit]",
+        "meaningVi": "Thói quen hiện nay ở thì hiện tại đơn",
+        "sampleFillEn": "pick non-fiction books about psychology or daily habits",
+        "sampleFillVi": "chọn sách phi hư cấu về tâm lý học hoặc thói quen hằng ngày"
+      },
+      {
+        "slot": "[reason_for_change]",
+        "meaningVi": "Nguyên nhân thực tế khiến gu hoặc thói quen đổi khác",
+        "sampleFillEn": "I want ideas I can actually apply to work and life",
+        "sampleFillVi": "tôi muốn tìm những ý tưởng có thể áp dụng vào công việc và đời sống"
+      }
+    ],
+    "whenToUseVi": "Dùng cho mọi câu hỏi có dấu hiệu quá khứ đối chiếu hiện tại như 'Have your ... changed?', 'Did you ... when you were a child?' hoặc 'Has ... changed over the past ten years?'.",
+    "whenNotToUseVi": "Không dùng nếu câu hỏi chỉ hỏi về một sở thích hiện tại mà không nhắc tới sự thay đổi theo thời gian.",
+    "appliedExample": {
+      "promptEn": "Did you read different kinds of books when you were a child?",
+      "promptVi": "Hồi nhỏ bạn có đọc các loại sách khác bây giờ không?",
+      "filledOutputEn": "When I was younger, I used to read illustrated adventure stories and comic books. But these days, I mostly pick non-fiction books about psychology or daily habits. I guess that's mainly because I want ideas I can actually apply to work and life.",
+      "filledSentences": [
+        {
+          "en": "When I was younger, I used to read illustrated adventure stories and comic books.",
+          "vi": "Hồi còn nhỏ, tôi từng hay đọc truyện phiêu lưu có tranh minh họa và truyện tranh."
+        },
+        {
+          "en": "But these days, I mostly pick non-fiction books about psychology or daily habits.",
+          "vi": "Nhưng dạo này, tôi chủ yếu chọn sách phi hư cấu về tâm lý học hoặc thói quen hằng ngày."
+        },
+        {
+          "en": "I guess that's mainly because I want ideas I can actually apply to work and life.",
+          "vi": "Tôi đoán chủ yếu là vì tôi muốn những ý tưởng có thể áp dụng thực tế vào công việc và đời sống."
+        }
+      ],
+      "analysisVi": "Cấu trúc 'used to' kết hợp 'these days' tách bạch rõ ràng hai mốc thời gian, đảm bảo người nói kiểm soát tốt sự chuyển thì từ quá khứ sang hiện tại."
+    },
+    "commonMistakesVi": [
+      "Quên dùng động từ nguyên mẫu sau 'used to' (ví dụ nói nhầm thành 'used to reading').",
+      "Trả lời cả câu bằng thì hiện tại đơn dù câu hỏi bắt đầu bằng 'Did you...?'."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho câu hỏi về thói quen xem TV ngày trước và hiện nay.",
+      "newPromptEn": "Did you watch more TV as a child than you do now?",
+      "newPromptVi": "Hồi nhỏ bạn có xem TV nhiều hơn bây giờ không?",
+      "slotHintsVi": [
+        "Nhắc chương trình hoạt hình hoặc phim gia đình hồi nhỏ hay xem.",
+        "Nêu thói quen hiện nay (xem video ngắn hoặc ít mở TV hẳn).",
+        "Giải thích ngắn gọn bằng lịch làm việc hoặc thói quen dùng điện thoại."
+      ],
+      "sampleAdaptedEn": "When I was younger, I used to watch cartoons on TV right after getting home from school. But these days, I mostly catch up on short videos on my laptop. I guess that's mainly because I have less free time in the evenings.",
+      "sampleAdaptedVi": "Hồi nhỏ, tôi từng hay xem hoạt hình trên TV ngay sau khi đi học về. Nhưng dạo này, tôi chủ yếu xem video ngắn trên laptop. Tôi đoán chủ yếu là vì buổi tối tôi có ít thời gian rảnh hơn."
+    },
+    "testedPromptIds": [
+      "sp1-16-q3",
+      "sp1-20-q4",
+      "sp1-23-q4",
+      "sp1-26-q4",
+      "sp1-42-q3"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "What kinds of films do you enjoy watching most?",
+      "promptVi": "Bạn thích xem thể loại phim nào nhất?",
+      "whyUnsuitableVi": "Câu hỏi chỉ hỏi sở thích hiện tại của bạn, không yêu cầu kể thói quen hồi nhỏ hay sự thay đổi qua thời gian.",
+      "recommendedAlternativeGroupKey": "likes_dislikes"
+    }
+  },
+  {
+    "id": "tpl-sp1-past_vs_present-l2",
+    "skill": "speaking_part_1",
+    "groupKey": "past_vs_present",
+    "groupTitleVi": "Quá khứ và hiện tại (Past vs Present)",
+    "groupTitleEn": "Past versus Present",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định giúp bạn trả lời tự nhiên và ghi điểm mạch lạc khi đối chiếu xưa và nay: nêu sự thay đổi ngay từ câu đầu, kể ngắn bức tranh cũ, rồi giải thích hiện tại kèm một điểm vẫn còn giữ lại (hoặc sự khác biệt rõ rệt).",
+    "sections": [
+      {
+        "key": "direct_comparison",
+        "labelVi": "Xác nhận mức độ thay đổi",
+        "purposeVi": "Trả lời thẳng câu hỏi Có/Không hoặc mức độ thay đổi bằng ngữ điệu trò chuyện.",
+        "templateEn": "Yeah, quite a lot actually - back when [past_time_frame], [past_situation].",
+        "translationVi": "Có chứ, thay đổi khá nhiều là đằng khác - hồi [mốc thời gian quá khứ], [tình huống quá khứ].",
+        "fixedPhrases": [
+          "Yeah, quite a lot actually",
+          "back when"
+        ]
+      },
+      {
+        "key": "present_contrast",
+        "labelVi": "Đối chiếu bức tranh hiện tại",
+        "purposeVi": "Dùng từ chuyển tự nhiên để đưa người nghe về hiện tại và nêu nguyên nhân.",
+        "templateEn": "Now, though, [present_situation] because [practical_shift].",
+        "translationVi": "Còn bây giờ thì [tình huống hiện tại] vì [sự dịch chuyển thực tế].",
+        "fixedPhrases": [
+          "Now, though,"
+        ]
+      },
+      {
+        "key": "continuity_or_feeling",
+        "labelVi": "Cảm nhận hoặc điểm giữ nguyên",
+        "purposeVi": "Thêm một câu đánh giá nhẹ hoặc điều vẫn giữ nguyên để câu trả lời có chiều sâu.",
+        "templateEn": "Still, I kind of miss [nostalgic_detail], even if [present_advantage] is much more convenient.",
+        "translationVi": "Dù vậy, tôi vẫn hơi nhớ [chi tiết hoài niệm], ngay cả khi [ưu điểm hiện tại] tiện lợi hơn nhiều.",
+        "fixedPhrases": [
+          "Still, I kind of miss",
+          "even if"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Yeah, quite a lot actually - back when [past_time_frame], [past_situation]. Now, though, [present_situation] because [practical_shift]. Still, I kind of miss [nostalgic_detail], even if [present_advantage] is much more convenient.",
+    "fullTranslationVi": "Có chứ, thay đổi khá nhiều là đằng khác - hồi [mốc thời gian quá khứ], [tình huống quá khứ]. Còn bây giờ thì [tình huống hiện tại] vì [sự dịch chuyển thực tế]. Dù vậy, tôi vẫn hơi nhớ [chi tiết hoài niệm], ngay cả khi [ưu điểm hiện tại] tiện lợi hơn nhiều.",
+    "variableSlots": [
+      {
+        "slot": "[past_time_frame]",
+        "meaningVi": "Mốc quá khứ (hồi cấp hai, mười năm trước)",
+        "sampleFillEn": "I was still in high school",
+        "sampleFillVi": "tôi còn học cấp ba"
+      },
+      {
+        "slot": "[past_situation]",
+        "meaningVi": "Bức tranh cũ ở thì quá khứ đơn",
+        "sampleFillEn": "I used to buy loud graphic T-shirts and oversized hoodies all the time",
+        "sampleFillVi": "tôi từng mua rất nhiều áo phông in hình nổi bật và áo hoodie rộng"
+      },
+      {
+        "slot": "[present_situation]",
+        "meaningVi": "Thói quen hay thực tế hiện nay",
+        "sampleFillEn": "my wardrobe is mostly plain shirts and neutral trousers",
+        "sampleFillVi": "tủ đồ của tôi chủ yếu là áo sơ mi trơn và quần màu trung tính"
+      },
+      {
+        "slot": "[practical_shift]",
+        "meaningVi": "Lý do thay đổi gắn với công việc hoặc lối sống",
+        "sampleFillEn": "I need outfits that are easy to mix for work and casual meetups",
+        "sampleFillVi": "tôi cần trang phục dễ phối cho cả lúc đi làm lẫn gặp bạn bè"
+      },
+      {
+        "slot": "[nostalgic_detail]",
+        "meaningVi": "Một nét cũ khiến bạn thấy vui khi nhớ lại",
+        "sampleFillEn": "how carefree it felt picking bright colours",
+        "sampleFillVi": "cảm giác vô tư khi chọn mấy màu sắc rực rỡ"
+      },
+      {
+        "slot": "[present_advantage]",
+        "meaningVi": "Lợi thế của hiện tại",
+        "sampleFillEn": "a simple capsule wardrobe",
+        "sampleFillVi": "tủ đồ tối giản hiện tại"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các câu hỏi về sự thay đổi của quê hương, gu thời trang, gu âm nhạc, thói quen vận động hoặc kỷ niệm trường lớp so với hiện nay.",
+    "whenNotToUseVi": "Không dùng khi câu hỏi chỉ hỏi về một sự cố đơn lẻ trong quá khứ (như 'Have you ever got lost?') mà không có yếu tố so sánh với hiện tại.",
+    "appliedExample": {
+      "promptEn": "Have your clothing preferences changed since you were younger?",
+      "promptVi": "Sở thích ăn mặc của bạn có thay đổi so với hồi còn nhỏ không?",
+      "filledOutputEn": "Yeah, quite a lot actually - back when I was still in high school, I used to buy loud graphic T-shirts and oversized hoodies all the time. Now, though, my wardrobe is mostly plain shirts and neutral trousers because I need outfits that are easy to mix for work and casual meetups. Still, I kind of miss how carefree it felt picking bright colours, even if a simple capsule wardrobe is much more convenient.",
+      "filledSentences": [
+        {
+          "en": "Yeah, quite a lot actually - back when I was still in high school, I used to buy loud graphic T-shirts and oversized hoodies all the time.",
+          "vi": "Có chứ, thay đổi khá nhiều là đằng khác - hồi còn học cấp ba, tôi từng hay mua áo phông in hình nổi bật và áo hoodie rộng thùng thình."
+        },
+        {
+          "en": "Now, though, my wardrobe is mostly plain shirts and neutral trousers because I need outfits that are easy to mix for work and casual meetups.",
+          "vi": "Còn bây giờ thì tủ đồ của tôi chủ yếu là áo sơ mi trơn và quần màu trung tính vì tôi cần đồ dễ phối cho cả đi làm lẫn gặp gỡ bạn bè."
+        },
+        {
+          "en": "Still, I kind of miss how carefree it felt picking bright colours, even if a simple capsule wardrobe is much more convenient.",
+          "vi": "Dù vậy, tôi vẫn hơi nhớ cảm giác vô tư khi chọn những màu sắc rực rỡ, ngay cả khi tủ đồ tối giản hiện tại tiện lợi hơn nhiều."
+        }
+      ],
+      "analysisVi": "Câu trả lời dùng nhịp nói rất tự nhiên ('Yeah, quite a lot actually', 'Now, though,'), đối chiếu rõ hai giai đoạn và thêm chi tiết cảm xúc hoài niệm nhẹ ở câu cuối."
+    },
+    "commonMistakesVi": [
+      "Trộn lẫn thì quá khứ và hiện tại trong cùng một vế câu khiến người nghe khó theo dõi mốc thời gian.",
+      "Trả lời 'No, nothing has changed' rồi không giải thích vì sao mọi thứ giữ nguyên."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho câu hỏi về sự thay đổi ở quê hương trong 10 năm qua.",
+      "newPromptEn": "Has your hometown changed much over the past ten years?",
+      "newPromptVi": "Quê hương bạn có thay đổi nhiều trong mười năm qua không?",
+      "slotHintsVi": [
+        "Mô tả khung cảnh cũ (ít nhà cao tầng, đường nhỏ yên tĩnh).",
+        "Nêu điểm đổi mới hiện nay (nhiều quán xá, cầu đường hoặc khu dân cư mới).",
+        "Giữ lại một cảm nhận vừa hoài niệm vừa thấy tiện lợi."
+      ],
+      "sampleAdaptedEn": "Yeah, quite a lot actually - back when I was growing up, the streets near my house were quiet and lined with small family shops. Now, though, several modern cafes and apartment blocks have popped up because more young families moved into the area. Still, I kind of miss the slower pace, even if having a supermarket nearby is much more convenient.",
+      "sampleAdaptedVi": "Có chứ, thay đổi khá nhiều là đằng khác - hồi tôi còn nhỏ, những con đường gần nhà khá yên tĩnh với toàn tiệm tạp hóa gia đình. Còn bây giờ thì nhiều quán cà phê hiện đại và khu chung cư đã mọc lên vì ngày càng nhiều gia đình trẻ chuyển về đây. Dù vậy, tôi vẫn hơi nhớ nhịp sống chậm rãi trước kia, ngay cả khi có siêu thị gần nhà tiện lợi hơn nhiều."
+    },
+    "testedPromptIds": [
+      "sp1-01-q3",
+      "sp1-16-q3",
+      "sp1-23-q4",
+      "sp1-28-q3",
+      "sp1-33-q2"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Which room in your home do you spend the most time in?",
+      "promptVi": "Bạn dành nhiều thời gian nhất ở căn phòng nào trong nhà?",
+      "whyUnsuitableVi": "Câu hỏi này yêu cầu chọn một không gian ở hiện tại và nêu lý do, không hỏi về quá khứ.",
+      "recommendedAlternativeGroupKey": "preferences_choices"
+    }
+  },
+  {
+    "id": "tpl-sp1-past_vs_present-l3",
+    "skill": "speaking_part_1",
+    "groupKey": "past_vs_present",
+    "groupTitleVi": "Quá khứ và hiện tại (Past vs Present)",
+    "groupTitleEn": "Past versus Present",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 giúp bạn đối chiếu quá khứ và hiện tại bằng cấu trúc nói tinh tế hơn: sử dụng thì hiện tại hoàn thành để diễn đạt quá trình chuyển biến, kết hợp cụm như 'used to' hoặc 'would' cho kỷ niệm, và rút ra góc nhìn cá nhân chững chạc.",
+    "sections": [
+      {
+        "key": "evolution_frame",
+        "labelVi": "Nêu quá trình chuyển biến",
+        "purposeVi": "Dùng hiện tại hoàn thành để tóm tắt sự thay đổi theo thời gian.",
+        "templateEn": "Over the years, [subject] has shifted quite noticeably from [old_state] to [new_state].",
+        "translationVi": "Qua nhiều năm, [chủ thể] đã dịch chuyển khá rõ từ [trạng thái cũ] sang [trạng thái mới].",
+        "fixedPhrases": [
+          "Over the years,",
+          "has shifted quite noticeably from"
+        ]
+      },
+      {
+        "key": "past_snapshot",
+        "labelVi": "Lát cắt ký ức cụ thể",
+        "purposeVi": "Dùng 'would' hoặc 'used to' kể một hình ảnh quen thuộc trong quá khứ để làm rõ sự tương phản.",
+        "templateEn": "I remember how I'd often [vivid_past_action], whereas today [modern_equivalent] feels completely normal.",
+        "translationVi": "Tôi vẫn nhớ hồi đó mình hay [hành động quá khứ sinh động], trong khi ngày nay [điều tương đương hiện đại] lại trở nên quá bình thường.",
+        "fixedPhrases": [
+          "I remember how I'd often",
+          "whereas today"
+        ]
+      },
+      {
+        "key": "balanced_reflection",
+        "labelVi": "Nhìn nhận hai mặt của sự thay đổi",
+        "purposeVi": "Khép lại bằng nhận xét cân bằng giữa cái được và cái mất đi.",
+        "templateEn": "It's a bit bittersweet, because while we've gained [gain], we've lost a bit of [loss].",
+        "translationVi": "Cảm giác cũng hơi đan xen, vì dù mình có thêm [cái được], mình lại bớt đi một chút [cái mất].",
+        "fixedPhrases": [
+          "It's a bit bittersweet, because while we've gained"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Over the years, [subject] has shifted quite noticeably from [old_state] to [new_state]. I remember how I'd often [vivid_past_action], whereas today [modern_equivalent] feels completely normal. It's a bit bittersweet, because while we've gained [gain], we've lost a bit of [loss].",
+    "fullTranslationVi": "Qua nhiều năm, [chủ thể] đã dịch chuyển khá rõ từ [trạng thái cũ] sang [trạng thái mới]. Tôi vẫn nhớ hồi đó mình hay [hành động quá khứ sinh động], trong khi ngày nay [điều tương đương hiện đại] lại trở nên quá bình thường. Cảm giác cũng hơi đan xen, vì dù mình có thêm [cái được], mình lại bớt đi một chút [cái mất].",
+    "variableSlots": [
+      {
+        "slot": "[subject]",
+        "meaningVi": "Chủ thể thay đổi (gu nghe nhạc, lối sống khu phố, cách học)",
+        "sampleFillEn": "the way I listen to music",
+        "sampleFillVi": "cách tôi nghe nhạc"
+      },
+      {
+        "slot": "[old_state]",
+        "meaningVi": "Trạng thái hoặc cách làm cũ",
+        "sampleFillEn": "sticking to one genre on downloaded MP3 files",
+        "sampleFillVi": "chỉ nghe một dòng nhạc qua các tệp MP3 tải sẵn"
+      },
+      {
+        "slot": "[new_state]",
+        "meaningVi": "Trạng thái hiện nay",
+        "sampleFillEn": "exploring random acoustic and indie playlists on streaming apps",
+        "sampleFillVi": "khám phá các danh sách nhạc acoustic và indie ngẫu nhiên trên ứng dụng phát trực tuyến"
+      },
+      {
+        "slot": "[vivid_past_action]",
+        "meaningVi": "Hình ảnh kỷ niệm rõ nét trong quá khứ",
+        "sampleFillEn": "wait all week just to replay one favourite album track by track",
+        "sampleFillVi": "đợi cả tuần chỉ để nghe đi nghe lại từng bài trong một album yêu thích"
+      },
+      {
+        "slot": "[modern_equivalent]",
+        "meaningVi": "Thói quen quen thuộc hiện nay",
+        "sampleFillEn": "skipping through dozens of songs in a single commute",
+        "sampleFillVi": "lướt qua hàng chục bài hát chỉ trong một chuyến đi làm"
+      },
+      {
+        "slot": "[gain]",
+        "meaningVi": "Điều tích cực có thêm ở hiện tại",
+        "sampleFillEn": "endless variety",
+        "sampleFillVi": "sự đa dạng gần như vô tận"
+      },
+      {
+        "slot": "[loss]",
+        "meaningVi": "Nét đẹp cũ dần phai nhạt",
+        "sampleFillEn": "that patience of sitting with a whole record",
+        "sampleFillVi": "sự kiên nhẫn ngồi nghe trọn vẹn một đĩa nhạc"
+      }
+    ],
+    "whenToUseVi": "Dùng khi bạn muốn thể hiện khả năng kết hợp đa dạng thì (hiện tại hoàn thành, quá khứ với 'would', hiện tại đơn) và nhận xét có chiều sâu về sự thay đổi theo thời gian.",
+    "whenNotToUseVi": "Không dùng nếu câu hỏi hỏi về sự thật quá khứ ngắn gọn không mang tính chuyển biến (như 'Did you have singing lessons at school?'), lúc đó nên rút gọn bớt phần đánh giá.",
+    "appliedExample": {
+      "promptEn": "Have your musical tastes changed much over the past few years?",
+      "promptVi": "Gu âm nhạc của bạn có thay đổi nhiều trong vài năm qua không?",
+      "filledOutputEn": "Over the years, the way I listen to music has shifted quite noticeably from sticking to one genre on downloaded MP3 files to exploring random acoustic and indie playlists on streaming apps. I remember how I'd often wait all week just to replay one favourite album track by track, whereas today skipping through dozens of songs in a single commute feels completely normal. It's a bit bittersweet, because while we've gained endless variety, we've lost a bit of that patience of sitting with a whole record.",
+      "filledSentences": [
+        {
+          "en": "Over the years, the way I listen to music has shifted quite noticeably from sticking to one genre on downloaded MP3 files to exploring random acoustic and indie playlists on streaming apps.",
+          "vi": "Qua nhiều năm, cách tôi nghe nhạc đã dịch chuyển khá rõ từ việc chỉ nghe một thể loại qua tệp MP3 tải sẵn sang khám phá danh sách nhạc acoustic và indie trên ứng dụng trực tuyến."
+        },
+        {
+          "en": "I remember how I'd often wait all week just to replay one favourite album track by track, whereas today skipping through dozens of songs in a single commute feels completely normal.",
+          "vi": "Tôi vẫn nhớ hồi đó mình hay đợi cả tuần chỉ để nghe lại từng bài trong một album yêu thích, trong khi ngày nay việc lướt qua hàng chục bài trên đường đi làm lại trở nên quá bình thường."
+        },
+        {
+          "en": "It's a bit bittersweet, because while we've gained endless variety, we've lost a bit of that patience of sitting with a whole record.",
+          "vi": "Cảm giác cũng hơi đan xen, vì dù mình có thêm sự đa dạng gần như vô tận, mình lại mất đi một phần sự kiên nhẫn khi ngồi nghe trọn một album."
+        }
+      ],
+      "analysisVi": "Mạch nói tự nhiên, giàu hình ảnh đời thực (tệp MP3, nghe từng bài album vs lướt danh sách phát) và dùng 'bittersweet' rất hợp ngữ cảnh hoài niệm."
+    },
+    "commonMistakesVi": [
+      "Dùng 'would' cho trạng thái tĩnh trong quá khứ (như 'I would live in Hanoi' là sai, phải dùng 'used to live').",
+      "Nói quá dài như một đoạn viết Task 2 khiến mất nhịp hội thoại Part 1."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 cho câu hỏi về việc đi bộ hồi đi học so với hiện nay.",
+      "newPromptEn": "Did you walk more when you were at school than you do now?",
+      "newPromptVi": "Hồi còn đi học bạn có đi bộ nhiều hơn bây giờ không?",
+      "slotHintsVi": [
+        "Nêu sự chuyển dịch từ đi bộ hằng ngày sang chạy xe hoặc làm việc bàn giấy.",
+        "Kể hình ảnh đi bộ cùng bạn từ cổng trường ra trạm xe buýt hoặc về nhà.",
+        "Chốt lại việc tiện đi lại nhưng thiếu vận động tự nhiên."
+      ],
+      "sampleAdaptedEn": "Over the years, my daily movement has shifted quite noticeably from walking everywhere to relying on a motorbike for work. I remember how I'd often walk twenty minutes home from school chatting with friends, whereas today taking a vehicle even for short errands feels completely normal. It's a bit bittersweet, because while we've gained speed, we've lost a bit of that easy daily exercise.",
+      "sampleAdaptedVi": "Qua nhiều năm, việc di chuyển hằng ngày của tôi đã dịch chuyển khá rõ từ đi bộ khắp nơi sang phụ thuộc vào xe máy khi đi làm. Tôi nhớ hồi đó mình hay đi bộ hai mươi phút từ trường về nhà vừa đi vừa tán gẫu với bạn, trong khi ngày nay đi xe ngay cả cho việc vặt gần nhà lại thành bình thường. Cảm giác cũng hơi đan xen, vì dù mình đi nhanh hơn, mình lại mất bớt thói quen vận động nhẹ mỗi ngày."
+    },
+    "testedPromptIds": [
+      "sp1-01-q3",
+      "sp1-23-q4",
+      "sp1-28-q3",
+      "sp1-32-q3",
+      "sp1-59-q2"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Would you like to hang a painting in your room?",
+      "promptVi": "Bạn có muốn treo một bức tranh trong phòng mình không?",
+      "whyUnsuitableVi": "Câu hỏi hướng tới mong muốn trong tương lai ('Would you like to...?'), không so sánh thay đổi từ quá khứ đến hiện tại.",
+      "recommendedAlternativeGroupKey": "future_intentions"
+    }
+  },
+  {
+    "id": "tpl-sp1-preferences_choices-l1",
+    "skill": "speaking_part_1",
+    "groupKey": "preferences_choices",
+    "groupTitleVi": "Lựa chọn và ưu tiên (Preferences & Choices)",
+    "groupTitleEn": "Preferences and Choices",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn trả lời dứt khoát mọi câu hỏi lựa chọn ('Do you prefer A or B?' hoặc 'Which... do you like best?'): chọn rõ một phía ngay câu đầu, nêu điểm mạnh của lựa chọn đó và chỉ ra một hạn chế nhẹ của phía còn lại.",
+    "sections": [
+      {
+        "key": "clear_pick",
+        "labelVi": "Chọn dứt khoát một phía",
+        "purposeVi": "Trả lời thẳng phương án bạn ưu tiên để không bị vòng vo.",
+        "templateEn": "If I had to choose, I definitely prefer [chosen_option] over [other_option].",
+        "translationVi": "Nếu phải chọn, tôi chắc chắn thích [lựa chọn ưu tiên] hơn [lựa chọn còn lại].",
+        "fixedPhrases": [
+          "If I had to choose, I definitely prefer"
+        ]
+      },
+      {
+        "key": "plus_point",
+        "labelVi": "Lý do chọn phía này",
+        "purposeVi": "Nêu điểm cộng rõ ràng nhất đối với thói quen của bạn.",
+        "templateEn": "I find it much easier to [benefit_of_choice] when [simple_condition].",
+        "translationVi": "Tôi thấy dễ [lợi ích của lựa chọn] hơn nhiều khi [điều kiện đơn giản].",
+        "fixedPhrases": [
+          "I find it much easier to"
+        ]
+      },
+      {
+        "key": "contrast_other",
+        "labelVi": "So sánh nhẹ với phía kia",
+        "purposeVi": "Nhắc ngắn gọn vì sao phương án còn lại kém phù hợp hơn.",
+        "templateEn": "On the other hand, [other_option] usually makes me feel [mild_negative].",
+        "translationVi": "Ngược lại, [lựa chọn còn lại] thường khiến tôi thấy [cảm giác chưa ổn nhẹ].",
+        "fixedPhrases": [
+          "On the other hand,"
+        ]
+      }
+    ],
+    "fullTemplateEn": "If I had to choose, I definitely prefer [chosen_option] over [other_option]. I find it much easier to [benefit_of_choice] when [simple_condition]. On the other hand, [other_option] usually makes me feel [mild_negative].",
+    "fullTranslationVi": "Nếu phải chọn, tôi chắc chắn thích [lựa chọn ưu tiên] hơn [lựa chọn còn lại]. Tôi thấy dễ [lợi ích của lựa chọn] hơn nhiều khi [điều kiện đơn giản]. Ngược lại, [lựa chọn còn lại] thường khiến tôi thấy [cảm giác chưa ổn nhẹ].",
+    "variableSlots": [
+      {
+        "slot": "[chosen_option]",
+        "meaningVi": "Phương án bạn chọn (danh từ hoặc V-ing)",
+        "sampleFillEn": "drinking coffee",
+        "sampleFillVi": "uống cà phê"
+      },
+      {
+        "slot": "[other_option]",
+        "meaningVi": "Phương án còn lại trong câu hỏi",
+        "sampleFillEn": "tea",
+        "sampleFillVi": "trà"
+      },
+      {
+        "slot": "[benefit_of_choice]",
+        "meaningVi": "Lợi ích trực tiếp khi chọn phương án này",
+        "sampleFillEn": "wake up properly and focus",
+        "sampleFillVi": "tỉnh táo hẳn và tập trung"
+      },
+      {
+        "slot": "[simple_condition]",
+        "meaningVi": "Thời điểm hoặc bối cảnh dùng",
+        "sampleFillEn": "I have an early morning class or meeting",
+        "sampleFillVi": "tôi có buổi học hoặc cuộc họp sớm"
+      },
+      {
+        "slot": "[mild_negative]",
+        "meaningVi": "Điểm trừ nhẹ của lựa chọn kia",
+        "sampleFillEn": "a bit too sleepy to get things going",
+        "sampleFillVi": "vẫn hơi buồn ngủ chưa bắt nhịp kịp"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các câu hỏi 'A or B?' hoặc 'Which one do you prefer?' khi bạn có sẵn lựa chọn rõ ràng trong đầu.",
+    "whenNotToUseVi": "Không dùng khi câu hỏi hỏi về mức độ thường xuyên ('How often do you...?') mà không có hai lựa chọn đối chiếu.",
+    "appliedExample": {
+      "promptEn": "Do you prefer drinking tea or coffee?",
+      "promptVi": "Bạn thích uống trà hay cà phê hơn?",
+      "filledOutputEn": "If I had to choose, I definitely prefer drinking coffee over tea. I find it much easier to wake up properly and focus when I have an early morning class or meeting. On the other hand, tea usually makes me feel a bit too sleepy to get things going.",
+      "filledSentences": [
+        {
+          "en": "If I had to choose, I definitely prefer drinking coffee over tea.",
+          "vi": "Nếu phải chọn, tôi chắc chắn thích uống cà phê hơn trà."
+        },
+        {
+          "en": "I find it much easier to wake up properly and focus when I have an early morning class or meeting.",
+          "vi": "Tôi thấy dễ tỉnh táo hẳn và tập trung hơn nhiều khi có buổi học hoặc cuộc họp sớm."
+        },
+        {
+          "en": "On the other hand, tea usually makes me feel a bit too sleepy to get things going.",
+          "vi": "Ngược lại, trà thường khiến tôi vẫn hơi buồn ngủ chưa bắt nhịp kịp."
+        }
+      ],
+      "analysisVi": "Cấu trúc 'prefer X over Y' đúng ngữ pháp, lý do gắn thẳng với hiệu quả buổi sáng và câu cuối đối chiếu tự nhiên với lựa chọn còn lại."
+    },
+    "commonMistakesVi": [
+      "Dùng sai giới từ sau 'prefer' (viết nhầm thành 'prefer A than B' thay vì 'prefer A to B' hoặc 'prefer A over B').",
+      "Chỉ giải thích một bên rồi quên nhắc phương án còn lại dù đề có hai vế."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho câu hỏi chọn học buổi sáng hay buổi tối.",
+      "newPromptEn": "Do you prefer studying in the morning or at night?",
+      "newPromptVi": "Bạn thích học vào buổi sáng hay buổi tối hơn?",
+      "slotHintsVi": [
+        "Chọn 'studying in the morning' hoặc 'studying late at night'.",
+        "Nêu khả năng tập trung hoặc không gian yên tĩnh.",
+        "Nhắc điểm trừ của khung giờ còn lại (dễ buồn ngủ hoặc hay bị làm phiền)."
+      ],
+      "sampleAdaptedEn": "If I had to choose, I definitely prefer studying in the morning over late at night. I find it much easier to remember new material when my head is fresh after breakfast. On the other hand, studying at night usually makes me feel sluggish and distracted.",
+      "sampleAdaptedVi": "Nếu phải chọn, tôi chắc chắn thích học vào buổi sáng hơn buổi tối muộn. Tôi thấy dễ nhớ kiến thức mới hơn nhiều khi đầu óc còn tỉnh táo sau bữa sáng. Ngược lại, học buổi tối thường khiến tôi thấy uể oải và dễ mất tập trung."
+    },
+    "testedPromptIds": [
+      "sp1-02-q1",
+      "sp1-04-q3",
+      "sp1-13-q1",
+      "sp1-14-q3",
+      "sp1-15-q4"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Has your hometown changed much over the past ten years?",
+      "promptVi": "Quê hương bạn có thay đổi nhiều trong mười năm qua không?",
+      "whyUnsuitableVi": "Đây là câu hỏi so sánh quá khứ và hiện tại của một địa điểm, không phải lựa chọn ưu tiên giữa hai phương án.",
+      "recommendedAlternativeGroupKey": "past_vs_present"
+    }
+  },
+  {
+    "id": "tpl-sp1-preferences_choices-l2",
+    "skill": "speaking_part_1",
+    "groupKey": "preferences_choices",
+    "groupTitleVi": "Lựa chọn và ưu tiên (Preferences & Choices)",
+    "groupTitleEn": "Preferences and Choices",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định linh hoạt cho câu hỏi lựa chọn: thay vì ép mình chỉ thích một bên trong mọi hoàn cảnh, bạn có thể nói 'nghiêng về phía nào hơn' kèm tình huống cụ thể khiến lựa chọn đó hợp lý nhất.",
+    "sections": [
+      {
+        "key": "leaning_choice",
+        "labelVi": "Nghiêng về một lựa chọn",
+        "purposeVi": "Mở đầu tự nhiên bằng cụm 'lean towards', vừa rõ lập trường vừa mềm mại.",
+        "templateEn": "A bit of both, though I generally lean towards [preferred_option].",
+        "translationVi": "Cũng tùy lúc, nhưng nhìn chung tôi nghiêng về [lựa chọn ưu tiên] hơn.",
+        "fixedPhrases": [
+          "A bit of both, though I generally lean towards"
+        ]
+      },
+      {
+        "key": "why_it_fits",
+        "labelVi": "Lý do phù hợp thực tế",
+        "purposeVi": "Giải thích ưu điểm của lựa chọn ưu tiên trong sinh hoạt thường ngày.",
+        "templateEn": "That's mostly because [core_reason], especially when [real_context].",
+        "translationVi": "Chủ yếu là vì [lý do cốt lõi], nhất là khi [bối cảnh thực tế].",
+        "fixedPhrases": [
+          "That's mostly because",
+          "especially when"
+        ]
+      },
+      {
+        "key": "when_other_works",
+        "labelVi": "Khi nào chọn phương án kia",
+        "purposeVi": "Thêm một ngoại lệ ngắn cho phương án còn lại để câu trả lời cân bằng và chân thật.",
+        "templateEn": "I only really go for [second_option] if [exception_condition].",
+        "translationVi": "Tôi chỉ thực sự chọn [lựa chọn thứ hai] nếu [điều kiện ngoại lệ].",
+        "fixedPhrases": [
+          "I only really go for"
+        ]
+      }
+    ],
+    "fullTemplateEn": "A bit of both, though I generally lean towards [preferred_option]. That's mostly because [core_reason], especially when [real_context]. I only really go for [second_option] if [exception_condition].",
+    "fullTranslationVi": "Cũng tùy lúc, nhưng nhìn chung tôi nghiêng về [lựa chọn ưu tiên] hơn. Chủ yếu là vì [lý do cốt lõi], nhất là khi [bối cảnh thực tế]. Tôi chỉ thực sự chọn [lựa chọn thứ hai] nếu [điều kiện ngoại lệ].",
+    "variableSlots": [
+      {
+        "slot": "[preferred_option]",
+        "meaningVi": "Phương án bạn thường nghiêng về hơn",
+        "sampleFillEn": "going back to restaurants I already know",
+        "sampleFillVi": "quay lại những quán ăn mình đã biết rõ"
+      },
+      {
+        "slot": "[core_reason]",
+        "meaningVi": "Lý do khiến bạn chuộng phương án đó",
+        "sampleFillEn": "I already trust the quality and don't have to gamble on a disappointing meal",
+        "sampleFillVi": "tôi đã tin tưởng chất lượng và không phải đánh cược vào một bữa ăn dở"
+      },
+      {
+        "slot": "[real_context]",
+        "meaningVi": "Bối cảnh đời thường cụ thể",
+        "sampleFillEn": "I'm tired after work and just want comfort food",
+        "sampleFillVi": "tôi mệt sau giờ làm và chỉ muốn ăn món quen dễ chịu"
+      },
+      {
+        "slot": "[second_option]",
+        "meaningVi": "Phương án còn lại",
+        "sampleFillEn": "trying a brand-new place",
+        "sampleFillVi": "thử một quán mới hoàn toàn"
+      },
+      {
+        "slot": "[exception_condition]",
+        "meaningVi": "Hoàn cảnh bạn vẫn sẵn sàng thử phương án kia",
+        "sampleFillEn": "a close friend recommends it or we're celebrating something",
+        "sampleFillVi": "có bạn thân giới thiệu hoặc cả nhóm đang ăn mừng dịp gì đó"
+      }
+    ],
+    "whenToUseVi": "Dùng làm khung mặc định cho các câu hỏi so sánh sở thích ('A or B?', 'alone or with friends?') vì nó giúp bạn không bị bí khi thực tế bạn thích cả hai tùy lúc.",
+    "whenNotToUseVi": "Không dùng nếu câu hỏi chỉ hỏi sự thật khách quan như 'Do you live in a house or an apartment?' (bạn chỉ sống ở một nơi, không thể nói 'a bit of both').",
+    "appliedExample": {
+      "promptEn": "Do you prefer trying new restaurants or going back to places you already know?",
+      "promptVi": "Bạn thích thử nhà hàng mới hay quay lại những quán mình đã quen hơn?",
+      "filledOutputEn": "A bit of both, though I generally lean towards going back to restaurants I already know. That's mostly because I already trust the quality and don't have to gamble on a disappointing meal, especially when I'm tired after work and just want comfort food. I only really go for trying a brand-new place if a close friend recommends it or we're celebrating something.",
+      "filledSentences": [
+        {
+          "en": "A bit of both, though I generally lean towards going back to restaurants I already know.",
+          "vi": "Cũng tùy lúc, nhưng nhìn chung tôi nghiêng về việc quay lại những quán mình đã biết rõ hơn."
+        },
+        {
+          "en": "That's mostly because I already trust the quality and don't have to gamble on a disappointing meal, especially when I'm tired after work and just want comfort food.",
+          "vi": "Chủ yếu là vì tôi đã tin tưởng chất lượng và không phải đánh cược vào một bữa ăn tệ, nhất là khi mệt sau giờ làm và chỉ muốn ăn món quen."
+        },
+        {
+          "en": "I only really go for trying a brand-new place if a close friend recommends it or we're celebrating something.",
+          "vi": "Tôi chỉ thực sự chọn thử quán mới tinh nếu có bạn thân giới thiệu hoặc cả nhóm đang ăn mừng dịp gì đó."
+        }
+      ],
+      "analysisVi": "Mở đầu bằng 'lean towards' và chốt bằng 'go for' tạo cảm giác tiếng Anh giao tiếp rất mượt, giải quyết được cả hai phương án trong một câu trả lời gọn."
+    },
+    "commonMistakesVi": [
+      "Dùng 'A bit of both' cho câu hỏi mang tính sự thật cố định (như nhà ở hay chung cư).",
+      "Nói nước đôi mà không nêu rõ bạn nghiêng về phía nào hơn."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho câu hỏi thích đi mua sắm một mình hay với bạn bè.",
+      "newPromptEn": "Do you prefer shopping alone or with friends?",
+      "newPromptVi": "Bạn thích đi mua sắm một mình hay đi cùng bạn bè hơn?",
+      "slotHintsVi": [
+        "Nghiêng về đi một mình khi mua đồ cần thiết nhanh gọn.",
+        "Nêu lợi ích tự chủ tốc độ, không ngại làm người khác chờ.",
+        "Thêm ngoại lệ đi cùng bạn khi muốn lấy ý kiến chọn đồ mặc dịp đặc biệt."
+      ],
+      "sampleAdaptedEn": "A bit of both, though I generally lean towards shopping alone. That's mostly because I can move at my own pace and get in and out quickly, especially when I just need everyday basics. I only really go for shopping with friends if I'm looking for an outfit for a special event and want a second opinion.",
+      "sampleAdaptedVi": "Cũng tùy lúc, nhưng nhìn chung tôi nghiêng về đi mua sắm một mình hơn. Chủ yếu là vì tôi có thể tự chủ tốc độ và mua nhanh về sớm, nhất là khi chỉ cần đồ dùng hằng ngày. Tôi chỉ thực sự đi mua sắm cùng bạn bè nếu đang tìm trang phục cho dịp đặc biệt và muốn nghe thêm ý kiến."
+    },
+    "testedPromptIds": [
+      "sp1-04-q3",
+      "sp1-06-q3",
+      "sp1-09-q1",
+      "sp1-12-q3",
+      "sp1-14-q3"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Do you live in a house or an apartment?",
+      "promptVi": "Bạn sống trong nhà riêng hay căn hộ chung cư?",
+      "whyUnsuitableVi": "Đây là câu hỏi thông tin thực tế về nơi ở hiện tại, không thể mở đầu bằng 'A bit of both' như câu hỏi sở thích.",
+      "recommendedAlternativeGroupKey": "habits_routines"
+    }
+  },
+  {
+    "id": "tpl-sp1-preferences_choices-l3",
+    "skill": "speaking_part_1",
+    "groupKey": "preferences_choices",
+    "groupTitleVi": "Lựa chọn và ưu tiên (Preferences & Choices)",
+    "groupTitleEn": "Preferences and Choices",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 nâng cấp cách nêu ưu tiên cá nhân bằng tiêu chí đánh đổi rõ ràng: bạn giải thích không chỉ mình chọn gì mà còn lý giải sự cân bằng giữa hai yếu tố (ví dụ tiện lợi và cảm giác, hoặc chất lượng và thời gian).",
+    "sections": [
+      {
+        "key": "criterion_opener",
+        "labelVi": "Nêu ưu tiên kèm tiêu chí",
+        "purposeVi": "Khẳng định lựa chọn dựa trên một ưu tiên cá nhân cụ thể.",
+        "templateEn": "Given the choice, I'd always opt for [preferred_choice], mainly because I value [deciding_factor].",
+        "translationVi": "Nếu được chọn, tôi luôn ưu tiên [lựa chọn chính], chủ yếu vì tôi coi trọng [yếu tố quyết định].",
+        "fixedPhrases": [
+          "Given the choice, I'd always opt for",
+          "mainly because I value"
+        ]
+      },
+      {
+        "key": "trade_off_explanation",
+        "labelVi": "Phân tích sự đánh đổi",
+        "purposeVi": "So sánh trực tiếp lợi thế của bên được chọn với bất tiện của bên còn lại.",
+        "templateEn": "Even though [other_choice] has its appeal in terms of [minor_merit], it often comes at the cost of [trade_off].",
+        "translationVi": "Dù [lựa chọn kia] cũng có điểm hay về mặt [ưu điểm nhỏ], nó thường phải đánh đổi bằng [điểm đánh đổi].",
+        "fixedPhrases": [
+          "Even though",
+          "has its appeal in terms of",
+          "it often comes at the cost of"
+        ]
+      },
+      {
+        "key": "concrete_example",
+        "labelVi": "Ví dụ ngắn chứng minh",
+        "purposeVi": "Đưa một tình huống thực tế của bản thân để khóa ý.",
+        "templateEn": "With [preferred_choice], for instance, I can simply [real_example].",
+        "translationVi": "Chẳng hạn với [lựa chọn chính], tôi có thể dễ dàng [ví dụ thực tế].",
+        "fixedPhrases": [
+          "for instance, I can simply"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Given the choice, I'd always opt for [preferred_choice], mainly because I value [deciding_factor]. Even though [other_choice] has its appeal in terms of [minor_merit], it often comes at the cost of [trade_off]. With [preferred_choice], for instance, I can simply [real_example].",
+    "fullTranslationVi": "Nếu được chọn, tôi luôn ưu tiên [lựa chọn chính], chủ yếu vì tôi coi trọng [yếu tố quyết định]. Dù [lựa chọn kia] cũng có điểm hay về mặt [ưu điểm nhỏ], nó thường phải đánh đổi bằng [điểm đánh đổi]. Chẳng hạn với [lựa chọn chính], tôi có thể dễ dàng [ví dụ thực tế].",
+    "variableSlots": [
+      {
+        "slot": "[preferred_choice]",
+        "meaningVi": "Phương án ưu tiên (danh từ hoặc V-ing)",
+        "sampleFillEn": "buying shoes and jackets in physical stores",
+        "sampleFillVi": "mua giày dép và áo khoác trực tiếp tại cửa hàng"
+      },
+      {
+        "slot": "[deciding_factor]",
+        "meaningVi": "Tiêu chí quan trọng nhất với bạn",
+        "sampleFillEn": "getting the exact fit right away",
+        "sampleFillVi": "chọn được kích cỡ vừa vặn ngay lập tức"
+      },
+      {
+        "slot": "[other_choice]",
+        "meaningVi": "Phương án còn lại",
+        "sampleFillEn": "ordering them online",
+        "sampleFillVi": "đặt mua chúng trên mạng"
+      },
+      {
+        "slot": "[minor_merit]",
+        "meaningVi": "Ưu điểm không phủ nhận của lựa chọn kia",
+        "sampleFillEn": "discounts and home delivery",
+        "sampleFillVi": "giá ưu đãi và giao tận nhà"
+      },
+      {
+        "slot": "[trade_off]",
+        "meaningVi": "Sự phiền toái hoặc rủi ro phải đổi lại",
+        "sampleFillEn": "dealing with awkward sizing and parcel returns",
+        "sampleFillVi": "cảnh mặc không vừa rồi phải gửi trả hàng rườm rà"
+      },
+      {
+        "slot": "[real_example]",
+        "meaningVi": "Hành động thực tế thể hiện lợi thế",
+        "sampleFillEn": "try two sizes on the spot and walk out knowing they're comfortable",
+        "sampleFillVi": "thử hai cỡ tại chỗ và mang về khi biết chắc chúng thoải mái"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các câu hỏi lựa chọn hoặc ưu tiên cụ thể (mua trực tiếp hay online, ở phòng nào trong nhà, thích phần nào của khóa học) khi bạn muốn lập luận gãy gọn như người bản xứ.",
+    "whenNotToUseVi": "Không dùng khi câu hỏi yêu cầu kể một sự kiện quá khứ hoặc dự định tương lai chưa làm.",
+    "appliedExample": {
+      "promptEn": "Are there any items you prefer not to buy online?",
+      "promptVi": "Có món đồ nào bạn thích không mua qua mạng không?",
+      "filledOutputEn": "Given the choice, I'd always opt for buying shoes and jackets in physical stores, mainly because I value getting the exact fit right away. Even though ordering them online has its appeal in terms of discounts and home delivery, it often comes at the cost of dealing with awkward sizing and parcel returns. With physical stores, for instance, I can simply try two sizes on the spot and walk out knowing they're comfortable.",
+      "filledSentences": [
+        {
+          "en": "Given the choice, I'd always opt for buying shoes and jackets in physical stores, mainly because I value getting the exact fit right away.",
+          "vi": "Nếu được chọn, tôi luôn ưu tiên mua giày dép và áo khoác tại cửa hàng trực tiếp, chủ yếu vì tôi coi trọng việc chọn được kích cỡ vừa vặn ngay lập tức."
+        },
+        {
+          "en": "Even though ordering them online has its appeal in terms of discounts and home delivery, it often comes at the cost of dealing with awkward sizing and parcel returns.",
+          "vi": "Dù đặt hàng trên mạng cũng có điểm hấp dẫn về giảm giá và giao tận nhà, nó thường phải đánh đổi bằng việc lệch cỡ và thủ tục đổi trả hàng rườm rà."
+        },
+        {
+          "en": "With physical stores, for instance, I can simply try two sizes on the spot and walk out knowing they're comfortable.",
+          "vi": "Chẳng hạn với cửa hàng trực tiếp, tôi có thể thử hai cỡ ngay tại chỗ và mang về khi biết chắc chúng thoải mái."
+        }
+      ],
+      "analysisVi": "Cụm 'opt for', 'has its appeal in terms of' và 'comes at the cost of' tạo sắc thái phân tích tự nhiên, không hề mang giọng văn nghị luận cứng."
+    },
+    "commonMistakesVi": [
+      "Lặp lại cùng một từ khóa trong cả ba câu thay vì thay thế gọn bằng cụm tương đương.",
+      "Nêu 'trade_off' không liên quan tới ưu điểm vừa nhắc."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 cho câu hỏi về căn phòng bạn ở nhiều nhất trong nhà.",
+      "newPromptEn": "Which room in your home do you spend the most time in?",
+      "newPromptVi": "Bạn dành nhiều thời gian nhất ở căn phòng nào trong nhà?",
+      "slotHintsVi": [
+        "Chọn phòng ngủ hoặc phòng khách làm trọng tâm.",
+        "Nêu tiêu chí quan trọng (yên tĩnh riêng tư hoặc ánh sáng thoáng).",
+        "So sánh ngắn với không gian còn lại trong nhà."
+      ],
+      "sampleAdaptedEn": "Given the choice, I'd always opt for my own bedroom, mainly because I value quiet space to unwind and read. Even though the living room has its appeal in terms of natural light and a bigger sofa, it often comes at the cost of background noise from the TV. In my bedroom, for instance, I can simply close the door and focus on whatever I'm doing.",
+      "sampleAdaptedVi": "Nếu được chọn, tôi luôn ưu tiên phòng ngủ của mình, chủ yếu vì tôi coi trọng không gian yên tĩnh để nghỉ ngơi và đọc sách. Dù phòng khách cũng có điểm hay về ánh sáng tự nhiên và ghế sofa rộng, nó thường đi kèm tiếng ồn từ TV. Chẳng hạn ở phòng ngủ, tôi có thể đóng cửa lại và tập trung vào việc mình đang làm."
+    },
+    "testedPromptIds": [
+      "sp1-02-q2",
+      "sp1-04-q2",
+      "sp1-05-q2",
+      "sp1-11-q1",
+      "sp1-15-q4"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "How long do you plan to stay where you are living now?",
+      "promptVi": "Bạn dự định sống ở nơi hiện tại trong bao lâu nữa?",
+      "whyUnsuitableVi": "Câu hỏi này hỏi về kế hoạch và mốc thời gian tương lai, không hỏi sự ưu tiên giữa hai phương án.",
+      "recommendedAlternativeGroupKey": "future_intentions"
+    }
+  },
+  {
+    "id": "tpl-sp1-frequency-l1",
+    "skill": "speaking_part_1",
+    "groupKey": "frequency",
+    "groupTitleVi": "Tần suất và thói quen lặp lại (Frequency)",
+    "groupTitleEn": "Frequency and Regularity",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn trả lời chính xác câu hỏi 'How often...?' hoặc 'What do you usually...?': tránh chỉ nói 'sometimes' hay 'often' chung chung mà đưa luôn con số ước lượng dễ hình dung, rồi ghép một bối cảnh và một ngoại lệ nhỏ.",
+    "sections": [
+      {
+        "key": "clear_frequency",
+        "labelVi": "Chốt tần suất cụ thể",
+        "purposeVi": "Dùng cụm tần suất tự nhiên (như vài lần một tuần hoặc một hai lần mỗi tháng) ngay câu đầu.",
+        "templateEn": "I usually [activity] about [frequency_phrase].",
+        "translationVi": "Tôi thường [hoạt động] khoảng [cụm tần suất].",
+        "fixedPhrases": [
+          "I usually",
+          "about"
+        ]
+      },
+      {
+        "key": "typical_occasion",
+        "labelVi": "Dịp diễn ra phổ biến",
+        "purposeVi": "Cho biết hành động đó hay rơi vào thời điểm nào hoặc gắn với ai.",
+        "templateEn": "Most of the time, it happens [time_or_context] because [simple_reason].",
+        "translationVi": "Phần lớn thời gian, việc đó diễn ra [thời điểm hoặc bối cảnh] vì [lý do đơn giản].",
+        "fixedPhrases": [
+          "Most of the time, it happens"
+        ]
+      },
+      {
+        "key": "exception_note",
+        "labelVi": "Ngoại lệ ngắn",
+        "purposeVi": "Thêm trường hợp đặc biệt khiến tần suất tăng hoặc giảm.",
+        "templateEn": "The only exception is when [busy_or_special_time], when I [adjusted_habit].",
+        "translationVi": "Ngoại lệ duy nhất là khi [lúc bận hoặc dịp đặc biệt], lúc đó tôi [thói quen điều chỉnh].",
+        "fixedPhrases": [
+          "The only exception is when"
+        ]
+      }
+    ],
+    "fullTemplateEn": "I usually [activity] about [frequency_phrase]. Most of the time, it happens [time_or_context] because [simple_reason]. The only exception is when [busy_or_special_time], when I [adjusted_habit].",
+    "fullTranslationVi": "Tôi thường [hoạt động] khoảng [cụm tần suất]. Phần lớn thời gian, việc đó diễn ra [thời điểm hoặc bối cảnh] vì [lý do đơn giản]. Ngoại lệ duy nhất là khi [lúc bận hoặc dịp đặc biệt], lúc đó tôi [thói quen điều chỉnh].",
+    "variableSlots": [
+      {
+        "slot": "[activity]",
+        "meaningVi": "Hành động được hỏi trong đề",
+        "sampleFillEn": "buy drinks from a coffee shop",
+        "sampleFillVi": "mua đồ uống ở quán cà phê"
+      },
+      {
+        "slot": "[frequency_phrase]",
+        "meaningVi": "Mức tần suất cụ thể (twice a week, once a month)",
+        "sampleFillEn": "two or three times a week",
+        "sampleFillVi": "hai hoặc ba lần mỗi tuần"
+      },
+      {
+        "slot": "[time_or_context]",
+        "meaningVi": "Khung giờ hoặc hoàn cảnh quen thuộc",
+        "sampleFillEn": "on weekday mornings on my way to work",
+        "sampleFillVi": "vào các buổi sáng ngày thường trên đường đi làm"
+      },
+      {
+        "slot": "[simple_reason]",
+        "meaningVi": "Lý do thực tế",
+        "sampleFillEn": "it saves me time compared with brewing it at home",
+        "sampleFillVi": "tiết kiệm thời gian hơn so với tự pha ở nhà"
+      },
+      {
+        "slot": "[busy_or_special_time]",
+        "meaningVi": "Thời điểm ngoại lệ",
+        "sampleFillEn": "I have a slow Sunday morning",
+        "sampleFillVi": "tôi có buổi sáng Chủ nhật thong thả"
+      },
+      {
+        "slot": "[adjusted_habit]",
+        "meaningVi": "Thói quen thay thế ở dịp ngoại lệ",
+        "sampleFillEn": "sit down at a quiet local cafe with a friend",
+        "sampleFillVi": "ngồi lại một quán nhỏ yên tĩnh cùng bạn"
+      }
+    ],
+    "whenToUseVi": "Dùng cho mọi câu hỏi có 'How often', 'usually', 'normally' về ăn uống, mua sắm, gặp bạn bè hoặc sinh hoạt cuối tuần.",
+    "whenNotToUseVi": "Không dùng khi câu hỏi hỏi về một việc bạn chỉ dự định làm trong tương lai hoặc một trải nghiệm mới xảy ra một lần.",
+    "appliedExample": {
+      "promptEn": "How often do you buy drinks from a coffee shop?",
+      "promptVi": "Bạn có thường xuyên mua đồ uống ở quán cà phê không?",
+      "filledOutputEn": "I usually buy drinks from a coffee shop about two or three times a week. Most of the time, it happens on weekday mornings on my way to work because it saves me time compared with brewing it at home. The only exception is when I have a slow Sunday morning, when I sit down at a quiet local cafe with a friend.",
+      "filledSentences": [
+        {
+          "en": "I usually buy drinks from a coffee shop about two or three times a week.",
+          "vi": "Tôi thường mua đồ uống ở quán cà phê khoảng hai hoặc ba lần mỗi tuần."
+        },
+        {
+          "en": "Most of the time, it happens on weekday mornings on my way to work because it saves me time compared with brewing it at home.",
+          "vi": "Phần lớn thời gian, việc đó diễn ra vào các buổi sáng ngày thường trên đường đi làm vì tiết kiệm thời gian hơn tự pha ở nhà."
+        },
+        {
+          "en": "The only exception is when I have a slow Sunday morning, when I sit down at a quiet local cafe with a friend.",
+          "vi": "Ngoại lệ duy nhất là khi có buổi sáng Chủ nhật thong thả, lúc đó tôi ngồi lại một quán quen yên tĩnh với bạn."
+        }
+      ],
+      "analysisVi": "Mức tần suất 'two or three times a week' cụ thể hơn hẳn 'sometimes', giúp phần giải thích phía sau tự nhiên và có bối cảnh rõ ràng."
+    },
+    "commonMistakesVi": [
+      "Trả lời cụt lủn 'Yes, very often' dù câu hỏi bắt đầu bằng 'How often'.",
+      "Lạm dụng trạng từ 'usually' lặp đi lặp lại trong mọi câu."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho câu hỏi về tần suất đi ăn nhà hàng.",
+      "newPromptEn": "How often do you eat out at restaurants?",
+      "newPromptVi": "Bạn có thường xuyên đi ăn ở nhà hàng không?",
+      "slotHintsVi": [
+        "Đưa tần suất thực tế như một lần mỗi tuần hoặc vài lần mỗi tháng.",
+        "Nêu dịp hay đi (tối cuối tuần với gia đình hoặc đồng nghiệp).",
+        "Thêm ngoại lệ khi có sinh nhật hay liên hoan."
+      ],
+      "sampleAdaptedEn": "I usually eat out at restaurants about once or twice a month. Most of the time, it happens on Saturday evenings with my family because nobody feels like cooking after a long week. The only exception is when a friend has a birthday, when we go out a bit more often.",
+      "sampleAdaptedVi": "Tôi thường đi ăn ở nhà hàng khoảng một hoặc hai lần mỗi tháng. Phần lớn thời gian, việc đó diễn ra vào tối thứ Bảy cùng gia đình vì chẳng ai muốn nấu nướng sau một tuần dài. Ngoại lệ duy nhất là khi có sinh nhật bạn bè, lúc đó chúng tôi đi ăn ngoài nhiều hơn một chút."
+    },
+    "testedPromptIds": [
+      "sp1-09-q2",
+      "sp1-10-q2",
+      "sp1-12-q1",
+      "sp1-13-q2",
+      "sp1-15-q1"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Why did you choose this line of work?",
+      "promptVi": "Vì sao bạn lại chọn ngành nghề này?",
+      "whyUnsuitableVi": "Câu hỏi hỏi lý do chọn nghề trong quá khứ, không phải tần suất lặp lại một hành động.",
+      "recommendedAlternativeGroupKey": "habits_routines"
+    }
+  },
+  {
+    "id": "tpl-sp1-frequency-l2",
+    "skill": "speaking_part_1",
+    "groupKey": "frequency",
+    "groupTitleVi": "Tần suất và thói quen lặp lại (Frequency)",
+    "groupTitleEn": "Frequency and Regularity",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định cho câu hỏi tần suất vì nó phản ánh đúng nhịp sống thật: tần suất ít khi cố định tuyệt đối mà hay thay đổi theo mùa bận rộn hay lúc rảnh, giúp bạn nói tự nhiên và giàu ngữ cảnh hơn.",
+    "sections": [
+      {
+        "key": "realistic_range",
+        "labelVi": "Nêu khoảng tần suất thực tế",
+        "purposeVi": "Dùng khoảng ước lượng mềm ('every couple of weeks', 'from time to time') thay vì con số cứng.",
+        "templateEn": "It varies a bit, honestly, though on average I'd say [frequency_range].",
+        "translationVi": "Thật ra cũng hơi tùy lúc, nhưng tính trung bình chắc khoảng [khoảng tần suất].",
+        "fixedPhrases": [
+          "It varies a bit, honestly, though on average I'd say"
+        ]
+      },
+      {
+        "key": "what_drives_it",
+        "labelVi": "Yếu tố chi phối tần suất",
+        "purposeVi": "Giải thích điều gì làm bạn làm việc đó nhiều hơn hoặc ít đi.",
+        "templateEn": "During [busier_period], I barely [activity] because [constraint], whereas when [lighter_period], it becomes [regular_pattern].",
+        "translationVi": "Vào [giai đoạn bận], tôi hầu như chẳng [hoạt động] vì [ràng buộc], còn khi [lúc rảnh hơn], nó lại thành [nhịp đều đặn].",
+        "fixedPhrases": [
+          "I barely",
+          "whereas when"
+        ]
+      },
+      {
+        "key": "short_wrap",
+        "labelVi": "Chốt lại một câu ngắn",
+        "purposeVi": "Thêm một nhận xét nhanh về cảm giác hoặc cách giữ cân bằng.",
+        "templateEn": "So overall, I try not to overdo it and keep it [balanced_note].",
+        "translationVi": "Nên nhìn chung, tôi cố không làm quá nhiều và giữ mọi thứ [ghi chú cân bằng].",
+        "fixedPhrases": [
+          "So overall, I try not to"
+        ]
+      }
+    ],
+    "fullTemplateEn": "It varies a bit, honestly, though on average I'd say [frequency_range]. During [busier_period], I barely [activity] because [constraint], whereas when [lighter_period], it becomes [regular_pattern]. So overall, I try not to overdo it and keep it [balanced_note].",
+    "fullTranslationVi": "Thật ra cũng hơi tùy lúc, nhưng tính trung bình chắc khoảng [khoảng tần suất]. Vào [giai đoạn bận], tôi hầu như chẳng [hoạt động] vì [ràng buộc], còn khi [lúc rảnh hơn], nó lại thành [nhịp đều đặn]. Nên nhìn chung, tôi cố không làm quá nhiều và giữ mọi thứ [ghi chú cân bằng].",
+    "variableSlots": [
+      {
+        "slot": "[frequency_range]",
+        "meaningVi": "Khoảng tần suất tự nhiên",
+        "sampleFillEn": "every two or three weeks",
+        "sampleFillVi": "hai hoặc ba tuần một lần"
+      },
+      {
+        "slot": "[busier_period]",
+        "meaningVi": "Giai đoạn bận rộn hoặc ít nhu cầu",
+        "sampleFillEn": "quiet months when I'm saving money",
+        "sampleFillVi": "những tháng ít chi tiêu để tiết kiệm"
+      },
+      {
+        "slot": "[activity]",
+        "meaningVi": "Hành động được hỏi",
+        "sampleFillEn": "order anything online",
+        "sampleFillVi": "đặt mua gì trên mạng"
+      },
+      {
+        "slot": "[constraint]",
+        "meaningVi": "Lý do giảm tần suất",
+        "sampleFillEn": "I don't want small impulse purchases to add up",
+        "sampleFillVi": "tôi không muốn các món mua ngẫu hứng cộng dồn lại"
+      },
+      {
+        "slot": "[lighter_period]",
+        "meaningVi": "Giai đoạn tần suất tăng lên",
+        "sampleFillEn": "a big sale or family event comes around",
+        "sampleFillVi": "có đợt giảm giá lớn hoặc dịp gia đình"
+      },
+      {
+        "slot": "[regular_pattern]",
+        "meaningVi": "Nhịp thực tế lúc đó",
+        "sampleFillEn": "almost a weekly delivery at my door",
+        "sampleFillVi": "gần như tuần nào cũng có gói hàng giao tới cửa"
+      },
+      {
+        "slot": "[balanced_note]",
+        "meaningVi": "Cách giữ cân bằng gọn nhẹ",
+        "sampleFillEn": "mostly to things I genuinely need",
+        "sampleFillVi": "chỉ xoay quanh những món thật sự cần"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các câu hỏi tần suất mua sắm, gặp bạn bè, ăn ngoài hoặc hoạt động giải trí không diễn ra đều đặn như đồng hồ.",
+    "whenNotToUseVi": "Không dùng nếu câu hỏi hỏi về việc làm hằng ngày chắc chắn (như 'What is the first thing you do after waking up?').",
+    "appliedExample": {
+      "promptEn": "How often do you buy things online?",
+      "promptVi": "Bạn có thường xuyên mua đồ qua mạng không?",
+      "filledOutputEn": "It varies a bit, honestly, though on average I'd say every two or three weeks. During quiet months when I'm saving money, I barely order anything online because I don't want small impulse purchases to add up, whereas when a big sale or family event comes around, it becomes almost a weekly delivery at my door. So overall, I try not to overdo it and keep it mostly to things I genuinely need.",
+      "filledSentences": [
+        {
+          "en": "It varies a bit, honestly, though on average I'd say every two or three weeks.",
+          "vi": "Thật ra cũng hơi tùy lúc, nhưng tính trung bình chắc khoảng hai hoặc ba tuần một lần."
+        },
+        {
+          "en": "During quiet months when I'm saving money, I barely order anything online because I don't want small impulse purchases to add up, whereas when a big sale or family event comes around, it becomes almost a weekly delivery at my door.",
+          "vi": "Vào những tháng thắt chặt chi tiêu, tôi hầu như chẳng đặt gì trên mạng vì không muốn các món mua ngẫu hứng cộng dồn, còn khi có đợt giảm giá lớn hoặc dịp gia đình thì gần như tuần nào cũng có gói hàng giao tới cửa."
+        },
+        {
+          "en": "So overall, I try not to overdo it and keep it mostly to things I genuinely need.",
+          "vi": "Nên nhìn chung, tôi cố không mua quá đà và chỉ giữ quanh những thứ mình thật sự cần."
+        }
+      ],
+      "analysisVi": "Cách trả lời thể hiện tư duy thực tế (tiết kiệm vs mùa giảm giá), dùng cụm tự nhiên như 'barely', 'impulse purchases', 'add up' rất hợp ngữ điệu nói."
+    },
+    "commonMistakesVi": [
+      "Nói 'It varies' nhưng không chỉ rõ hai trạng thái đối lập nhau là gì.",
+      "Dùng sai cấu trúc thì khi nối 'when' với thói quen lặp lại."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho câu hỏi về tần suất gặp gỡ bạn bè.",
+      "newPromptEn": "How often do you meet up with your friends?",
+      "newPromptVi": "Bạn có thường xuyên gặp gỡ bạn bè không?",
+      "slotHintsVi": [
+        "Nêu khoảng trung bình một hoặc hai lần mỗi tuần.",
+        "So sánh tuần nhiều deadline với tuần thảnh thơi.",
+        "Chốt lại bằng cách giữ liên lạc nhẹ nhàng."
+      ],
+      "sampleAdaptedEn": "It varies a bit, honestly, though on average I'd say once every week or two. During busy project weeks, I barely go out because everyone is working late, whereas when our schedules line up on Sunday, it becomes a regular coffee catch-up. So overall, I try not to let too much time pass without seeing them in person.",
+      "sampleAdaptedVi": "Thật ra cũng hơi tùy lúc, nhưng tính trung bình chắc khoảng một hai tuần một lần. Vào những tuần nhiều dự án bận rộn, tôi hầu như chẳng ra ngoài vì ai cũng làm muộn, còn khi lịch mọi người khớp vào Chủ nhật thì lại thành buổi cà phê trò chuyện đều đặn. Nên nhìn chung, tôi cố không để trôi quá lâu mà không gặp trực tiếp bạn bè."
+    },
+    "testedPromptIds": [
+      "sp1-09-q2",
+      "sp1-10-q2",
+      "sp1-12-q1",
+      "sp1-15-q1",
+      "sp1-17-q2"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Where did you meet your closest friend?",
+      "promptVi": "Bạn đã gặp người bạn thân nhất của mình ở đâu?",
+      "whyUnsuitableVi": "Câu hỏi này hỏi về một sự kiện cụ thể trong quá khứ (nơi gặp gỡ lần đầu), không hỏi tần suất lặp lại.",
+      "recommendedAlternativeGroupKey": "past_vs_present"
+    }
+  },
+  {
+    "id": "tpl-sp1-frequency-l3",
+    "skill": "speaking_part_1",
+    "groupKey": "frequency",
+    "groupTitleVi": "Tần suất và thói quen lặp lại (Frequency)",
+    "groupTitleEn": "Frequency and Regularity",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 nâng tầm câu trả lời tần suất bằng cách ghép tần suất với nhịp văn hóa hoặc nhịp tuần sinh hoạt: dùng cụm tự nhiên như 'more often than not', 'make a point of', rồi đối chiếu nhịp thường ngày với cuối tuần hoặc dịp đặc biệt.",
+    "sections": [
+      {
+        "key": "rhythmic_opener",
+        "labelVi": "Mở đầu theo nhịp thói quen",
+        "purposeVi": "Dùng cụm diễn đạt tần suất tự nhiên ở trình độ cao hơn thay cho 'always/usually'.",
+        "templateEn": "More often than not, I'll [usual_pattern], especially during [typical_period].",
+        "translationVi": "Phần lớn các lần, tôi hay [nhịp quen thuộc], nhất là trong [giai đoạn điển hình].",
+        "fixedPhrases": [
+          "More often than not, I'll",
+          "especially during"
+        ]
+      },
+      {
+        "key": "purposeful_contrast",
+        "labelVi": "Giải thích động lực và đối chiếu",
+        "purposeVi": "Nói rõ lý do bạn chủ động giữ nhịp đó hoặc cách nhịp đó đổi khác ở thời điểm khác.",
+        "templateEn": "I make a point of doing that so [practical_payoff], whereas on [contrasting_occasion], things tend to [shifted_rhythm].",
+        "translationVi": "Tôi chủ ý làm vậy để [lợi ích thiết thực], còn vào [dịp đối lập], mọi thứ có xu hướng [nhịp thay đổi].",
+        "fixedPhrases": [
+          "I make a point of",
+          "whereas on",
+          "things tend to"
+        ]
+      },
+      {
+        "key": "natural_anchor",
+        "labelVi": "Chốt ý tự nhiên",
+        "purposeVi": "Khép lại gọn gàng bằng cảm nhận cân bằng của bản thân.",
+        "templateEn": "That rhythm works nicely for me without feeling repetitive.",
+        "translationVi": "Nhịp độ đó khá hợp với tôi mà không gây cảm giác lặp lại nhàm chán.",
+        "fixedPhrases": [
+          "works nicely for me"
+        ]
+      }
+    ],
+    "fullTemplateEn": "More often than not, I'll [usual_pattern], especially during [typical_period]. I make a point of doing that so [practical_payoff], whereas on [contrasting_occasion], things tend to [shifted_rhythm]. That rhythm works nicely for me without feeling repetitive.",
+    "fullTranslationVi": "Phần lớn các lần, tôi hay [nhịp quen thuộc], nhất là trong [giai đoạn điển hình]. Tôi chủ ý làm vậy để [lợi ích thiết thực], còn vào [dịp đối lập], mọi thứ có xu hướng [nhịp thay đổi]. Nhịp độ đó khá hợp với tôi mà không gây cảm giác lặp lại nhàm chán.",
+    "variableSlots": [
+      {
+        "slot": "[usual_pattern]",
+        "meaningVi": "Thói quen lặp lại điển hình",
+        "sampleFillEn": "keep my weekday mornings pretty structured with a quick home breakfast",
+        "sampleFillVi": "giữ buổi sáng ngày thường khá gọn gàng với bữa sáng nhanh ở nhà"
+      },
+      {
+        "slot": "[typical_period]",
+        "meaningVi": "Thời điểm áp dụng thói quen này",
+        "sampleFillEn": "the working week",
+        "sampleFillVi": "những ngày đi làm trong tuần"
+      },
+      {
+        "slot": "[practical_payoff]",
+        "meaningVi": "Lợi ích thực tế bạn nhận được",
+        "sampleFillEn": "I don't start the morning in a rush",
+        "sampleFillVi": "tôi không bắt đầu buổi sáng trong cảnh vội vàng"
+      },
+      {
+        "slot": "[contrasting_occasion]",
+        "meaningVi": "Dịp đối chiếu (cuối tuần, khi có khách, mùa mưa)",
+        "sampleFillEn": "weekends",
+        "sampleFillVi": "những ngày cuối tuần"
+      },
+      {
+        "slot": "[shifted_rhythm]",
+        "meaningVi": "Nhịp sinh hoạt đổi sang hướng khác",
+        "sampleFillEn": "slow right down with a late brunch out",
+        "sampleFillVi": "chậm hẳn lại với bữa lửng muộn ở ngoài quán"
+      }
+    ],
+    "whenToUseVi": "Dùng cho câu hỏi so sánh nhịp ngày thường với cuối tuần, thói quen buổi sáng, sinh hoạt gia đình hoặc phong tục tiếp khách lặp lại hằng năm.",
+    "whenNotToUseVi": "Không dùng nếu bạn không hề chủ động duy trì thói quen đó (ví dụ câu hỏi về thời tiết quanh năm ở quê hương - hãy đổi cụm 'I make a point of' sang mô tả khách quan).",
+    "appliedExample": {
+      "promptEn": "Is your routine on weekends very different from your weekdays?",
+      "promptVi": "Thói quen cuối tuần của bạn có khác nhiều so với ngày thường không?",
+      "filledOutputEn": "More often than not, I'll keep my weekday mornings pretty structured with a quick home breakfast, especially during busy stretches at work. I make a point of doing that so I don't start the morning in a rush, whereas on weekends, things tend to slow right down with a late brunch out. That rhythm works nicely for me without feeling repetitive.",
+      "filledSentences": [
+        {
+          "en": "More often than not, I'll keep my weekday mornings pretty structured with a quick home breakfast, especially during busy stretches at work.",
+          "vi": "Phần lớn các lần, tôi hay giữ buổi sáng ngày thường khá ngăn nắp với bữa sáng nhanh ở nhà, nhất là vào những đợt công việc bận rộn."
+        },
+        {
+          "en": "I make a point of doing that so I don't start the morning in a rush, whereas on weekends, things tend to slow right down with a late brunch out.",
+          "vi": "Tôi chủ ý làm vậy để không bắt đầu buổi sáng trong cảnh vội vàng, còn vào cuối tuần mọi thứ có xu hướng chậm hẳn lại với bữa lửng muộn ở ngoài."
+        },
+        {
+          "en": "That rhythm works nicely for me without feeling repetitive.",
+          "vi": "Nhịp độ đó khá hợp với tôi mà không gây cảm giác lặp lại nhàm chán."
+        }
+      ],
+      "analysisVi": "Cụm 'More often than not', 'make a point of' và 'slow right down' rất tự nhiên trong lời nói, tạo sự tương phản rõ giữa ngày thường và cuối tuần."
+    },
+    "commonMistakesVi": [
+      "Dùng 'make a point of' cho hành động thụ động không do mình quyết định.",
+      "Quên chia động từ nguyên mẫu sau 'tend to'."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 cho câu hỏi về thói quen tiếp khách ở nhà tại Việt Nam.",
+      "newPromptEn": "When guests visit your home in Vietnam, what do you usually offer them?",
+      "newPromptVi": "Khi có khách đến thăm nhà ở Việt Nam, bạn thường mời họ món gì?",
+      "slotHintsVi": [
+        "Nêu thức uống quen thuộc như trà xanh nóng hoặc trà đá kèm trái cây gọt sẵn.",
+        "Giải thích ý nghĩa tạo cảm giác thoải mái, hiếu khách.",
+        "Đối chiếu nhẹ khi tiếp bạn trẻ (có thể mời cà phê sữa hoặc trà đào)."
+      ],
+      "sampleAdaptedEn": "More often than not, I'll pour a glass of iced tea or hot green tea along with some fresh sliced fruit, especially during casual afternoon visits. I make a point of doing that so guests feel welcomed straight away, whereas on hotter days with younger friends, things tend to shift towards cold coffee or fruit juice. That simple gesture works nicely without feeling overly formal.",
+      "sampleAdaptedVi": "Phần lớn các lần, tôi hay rót một ly trà đá hoặc trà xanh nóng kèm ít trái cây gọt sẵn, nhất là khi có khách ghé chơi buổi chiều. Tôi chủ ý làm vậy để khách cảm thấy được đón tiếp ngay, còn vào những ngày nắng nóng đón bạn trẻ thì mọi người hay chuyển sang cà phê đá hoặc nước ép. Cử chỉ nhỏ đó khá tự nhiên mà không bị quá hình thức."
+    },
+    "testedPromptIds": [
+      "sp1-05-q4",
+      "sp1-06-q2",
+      "sp1-07-q1",
+      "sp1-08-q3",
+      "sp1-13-q3"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Would you like to learn another language in the future?",
+      "promptVi": "Bạn có muốn học thêm một ngôn ngữ khác trong tương lai không?",
+      "whyUnsuitableVi": "Câu hỏi này hướng về dự định hoặc mong muốn tương lai, không hỏi về tần suất một thói quen đang có.",
+      "recommendedAlternativeGroupKey": "future_intentions"
+    }
+  },
+  {
+    "id": "tpl-sp1-future_intentions-l1",
+    "skill": "speaking_part_1",
+    "groupKey": "future_intentions",
+    "groupTitleVi": "Dự định và mong muốn tương lai (Future Intentions)",
+    "groupTitleEn": "Future Intentions and Plans",
+    "level": 1,
+    "levelLabelVi": "Cấp 1: Khung dễ nhớ",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 1 giúp bạn trả lời gọn gàng các câu hỏi về dự định hoặc mong muốn ('Would you like to...?', 'Do you plan to...?', 'Do you think... in the future?'): nêu ý muốn rõ ràng, chỉ ra một lý do thiết thực và thêm bước chuẩn bị nhỏ.",
+    "sections": [
+      {
+        "key": "clear_intention",
+        "labelVi": "Nêu dự định rõ ràng",
+        "purposeVi": "Dùng 'I'd love to' hoặc 'I'm hoping to' để mở câu tự nhiên và đúng thì tương lai.",
+        "templateEn": "Yes, I'd really love to [future_goal] sometime soon.",
+        "translationVi": "Có chứ, tôi rất muốn [mục tiêu tương lai] trong thời gian tới.",
+        "fixedPhrases": [
+          "Yes, I'd really love to",
+          "sometime soon"
+        ]
+      },
+      {
+        "key": "motivation",
+        "labelVi": "Động lực cá nhân",
+        "purposeVi": "Giải thích ngắn vì sao điều đó hấp dẫn hoặc hữu ích với bạn.",
+        "templateEn": "I think it would be great because [expected_benefit].",
+        "translationVi": "Tôi nghĩ điều đó sẽ rất tuyệt vì [lợi ích mong đợi].",
+        "fixedPhrases": [
+          "I think it would be great because"
+        ]
+      },
+      {
+        "key": "realistic_step",
+        "labelVi": "Bước thực tế nhỏ",
+        "purposeVi": "Giữ câu trả lời chân thật bằng một điều kiện hoặc kế hoạch nhỏ.",
+        "templateEn": "As soon as [practical_condition], I plan to [first_step].",
+        "translationVi": "Ngay khi [điều kiện thực tế], tôi dự định sẽ [bước đầu tiên].",
+        "fixedPhrases": [
+          "As soon as",
+          "I plan to"
+        ]
+      }
+    ],
+    "fullTemplateEn": "Yes, I'd really love to [future_goal] sometime soon. I think it would be great because [expected_benefit]. As soon as [practical_condition], I plan to [first_step].",
+    "fullTranslationVi": "Có chứ, tôi rất muốn [mục tiêu tương lai] trong thời gian tới. Tôi nghĩ điều đó sẽ rất tuyệt vì [lợi ích mong đợi]. Ngay khi [điều kiện thực tế], tôi dự định sẽ [bước đầu tiên].",
+    "variableSlots": [
+      {
+        "slot": "[future_goal]",
+        "meaningVi": "Việc bạn muốn làm hoặc trải nghiệm",
+        "sampleFillEn": "pick up conversational Japanese",
+        "sampleFillVi": "học tiếng Nhật giao tiếp"
+      },
+      {
+        "slot": "[expected_benefit]",
+        "meaningVi": "Lợi ích hoặc niềm vui mang lại",
+        "sampleFillEn": "it would make travelling around Japan so much more enjoyable",
+        "sampleFillVi": "nó sẽ giúp chuyến du lịch Nhật Bản của tôi thú vị hơn nhiều"
+      },
+      {
+        "slot": "[practical_condition]",
+        "meaningVi": "Điều kiện thời gian hoặc công việc cho phép",
+        "sampleFillEn": "my current study schedule eases up a bit",
+        "sampleFillVi": "lịch học hiện tại của tôi bớt căng hơn một chút"
+      },
+      {
+        "slot": "[first_step]",
+        "meaningVi": "Hành động khởi đầu cụ thể",
+        "sampleFillEn": "sign up for a beginner evening class",
+        "sampleFillVi": "đăng ký một lớp buổi tối cho người mới bắt đầu"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các câu hỏi 'Would you like to...?', 'Are you planning to...?' về kế hoạch cá nhân, chỗ ở, ngoại ngữ hoặc trải nghiệm muốn thử.",
+    "whenNotToUseVi": "Không dùng nếu câu hỏi hỏi về thói quen hiện tại của bạn ('What do you usually do...?') hoặc chuyện quá khứ.",
+    "appliedExample": {
+      "promptEn": "Would you like to learn another language in the future?",
+      "promptVi": "Bạn có muốn học thêm một ngôn ngữ khác trong tương lai không?",
+      "filledOutputEn": "Yes, I'd really love to pick up conversational Japanese sometime soon. I think it would be great because it would make travelling around Japan so much more enjoyable. As soon as my current study schedule eases up a bit, I plan to sign up for a beginner evening class.",
+      "filledSentences": [
+        {
+          "en": "Yes, I'd really love to pick up conversational Japanese sometime soon.",
+          "vi": "Có chứ, tôi rất muốn học tiếng Nhật giao tiếp trong thời gian tới."
+        },
+        {
+          "en": "I think it would be great because it would make travelling around Japan so much more enjoyable.",
+          "vi": "Tôi nghĩ điều đó sẽ rất tuyệt vì nó giúp việc đi du lịch quanh Nhật Bản thú vị hơn nhiều."
+        },
+        {
+          "en": "As soon as my current study schedule eases up a bit, I plan to sign up for a beginner evening class.",
+          "vi": "Ngay khi lịch học hiện tại bớt căng hơn một chút, tôi dự định sẽ đăng ký một lớp buổi tối cho người mới bắt đầu."
+        }
+      ],
+      "analysisVi": "Câu trả lời rõ ràng từ mong muốn ('I'd really love to') đến điều kiện thực hiện ('As soon as... I plan to'), tránh kiểu trả lời 'Yes, I want to learn Spanish' quá cụt."
+    },
+    "commonMistakesVi": [
+      "Quên dùng 'to V' sau 'would love' hoặc 'plan' (nói nhầm 'plan signing up').",
+      "Dùng thì tương lai 'will' cho cả mệnh đề sau 'As soon as' (sau 'As soon as' dùng thì hiện tại đơn)."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 1 cho câu hỏi về việc sống ở khu phố nhiều cây xanh.",
+      "newPromptEn": "Would you like to live in a neighbourhood with lots of trees?",
+      "newPromptVi": "Bạn có muốn sống ở một khu phố có nhiều cây xanh không?",
+      "slotHintsVi": [
+        "Khẳng định mong muốn chuyển tới khu vực nhiều cây xanh hơn.",
+        "Nêu lợi ích mát mẻ, dễ chịu khi đi bộ buổi chiều.",
+        "Gắn với kế hoạch khi đổi chỗ ở hoặc xong việc học."
+      ],
+      "sampleAdaptedEn": "Yes, I'd really love to move to a neighbourhood with lots of trees sometime soon. I think it would be great because the shade keeps the streets cooler and makes evening walks much nicer. As soon as I finish my current contract, I plan to look for a small apartment near a park.",
+      "sampleAdaptedVi": "Có chứ, tôi rất muốn chuyển tới một khu phố có nhiều cây xanh trong thời gian tới. Tôi nghĩ điều đó sẽ rất tuyệt vì bóng cây giúp đường phố mát hơn và đi bộ buổi tối dễ chịu hơn hẳn. Ngay khi hết hợp đồng thuê nhà hiện tại, tôi dự định sẽ tìm một căn hộ nhỏ gần công viên."
+    },
+    "testedPromptIds": [
+      "sp1-05-q3",
+      "sp1-32-q4",
+      "sp1-36-q4",
+      "sp1-38-q3",
+      "sp1-54-q3"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "What is the weather usually like in your hometown throughout the year?",
+      "promptVi": "Thời tiết ở quê hương bạn quanh năm thường như thế nào?",
+      "whyUnsuitableVi": "Câu hỏi mô tả quy luật thời tiết hiện tại quanh năm, không hỏi về dự định hay kế hoạch tương lai.",
+      "recommendedAlternativeGroupKey": "frequency"
+    }
+  },
+  {
+    "id": "tpl-sp1-future_intentions-l2",
+    "skill": "speaking_part_1",
+    "groupKey": "future_intentions",
+    "groupTitleVi": "Dự định và mong muốn tương lai (Future Intentions)",
+    "groupTitleEn": "Future Intentions and Plans",
+    "level": 2,
+    "levelLabelVi": "Cấp 2: Khung mặc định cá nhân",
+    "isRecommendedDefault": true,
+    "explanationVi": "Khung Cấp 2 là khung mặc định linh hoạt cho cả câu hỏi dự định cá nhân ('How long do you plan to...?') lẫn câu hỏi dự đoán xu hướng gần ('Do you think... in the future?'), nhờ cách diễn đạt có độ mở thực tế ('for the foreseeable future', 'most likely') và lý do cân nhắc rõ ràng.",
+    "sections": [
+      {
+        "key": "flexible_plan",
+        "labelVi": "Nêu kế hoạch có độ mở",
+        "purposeVi": "Trả lời chân thật khi bạn chưa có kế hoạch cố định 100%, hoặc nêu dự đoán thận trọng.",
+        "templateEn": "At the moment, I'm planning to [short_term_plan], at least for [time_horizon].",
+        "translationVi": "Hiện tại, tôi đang dự định [kế hoạch ngắn hạn], ít nhất là trong [khung thời gian].",
+        "fixedPhrases": [
+          "At the moment, I'm planning to",
+          "at least for"
+        ]
+      },
+      {
+        "key": "driving_factor",
+        "labelVi": "Lý do thực tế đằng sau",
+        "purposeVi": "Giải thích yếu tố chính quyết định kế hoạch hoặc dự đoán đó.",
+        "templateEn": "That mainly comes down to [key_factor], which makes [current_choice] the most sensible option right now.",
+        "translationVi": "Điều đó chủ yếu phụ thuộc vào [yếu tố then chốt], khiến [lựa chọn hiện tại] trở thành phương án hợp lý nhất lúc này.",
+        "fixedPhrases": [
+          "That mainly comes down to",
+          "the most sensible option right now"
+        ]
+      },
+      {
+        "key": "future_pivot",
+        "labelVi": "Khả năng thay đổi về sau",
+        "purposeVi": "Mở thêm một khả năng nếu hoàn cảnh thay đổi trong vài năm tới.",
+        "templateEn": "Further down the road, though, I might [possible_change] if [future_trigger].",
+        "translationVi": "Tuy vậy, về sau này tôi có thể sẽ [thay đổi có thể xảy ra] nếu [điều kiện tương lai].",
+        "fixedPhrases": [
+          "Further down the road, though, I might"
+        ]
+      }
+    ],
+    "fullTemplateEn": "At the moment, I'm planning to [short_term_plan], at least for [time_horizon]. That mainly comes down to [key_factor], which makes [current_choice] the most sensible option right now. Further down the road, though, I might [possible_change] if [future_trigger].",
+    "fullTranslationVi": "Hiện tại, tôi đang dự định [kế hoạch ngắn hạn], ít nhất là trong [khung thời gian]. Điều đó chủ yếu phụ thuộc vào [yếu tố then chốt], khiến [lựa chọn hiện tại] trở thành phương án hợp lý nhất lúc này. Tuy vậy, về sau này tôi có thể sẽ [thay đổi có thể xảy ra] nếu [điều kiện tương lai].",
+    "variableSlots": [
+      {
+        "slot": "[short_term_plan]",
+        "meaningVi": "Dự định hoặc hướng đi trước mắt",
+        "sampleFillEn": "stay in my current apartment",
+        "sampleFillVi": "tiếp tục ở lại căn hộ hiện tại"
+      },
+      {
+        "slot": "[time_horizon]",
+        "meaningVi": "Mốc thời gian ước lượng (vài năm tới, năm nay)",
+        "sampleFillEn": "the next couple of years",
+        "sampleFillVi": "vài năm tới"
+      },
+      {
+        "slot": "[key_factor]",
+        "meaningVi": "Yếu tố tài chính, vị trí hoặc công việc",
+        "sampleFillEn": "being ten minutes away from my office and keeping rent manageable",
+        "sampleFillVi": "việc cách chỗ làm mười phút và tiền thuê còn hợp lý"
+      },
+      {
+        "slot": "[current_choice]",
+        "meaningVi": "Phương án bạn đang giữ",
+        "sampleFillEn": "staying put",
+        "sampleFillVi": "ở ổn định tại đây"
+      },
+      {
+        "slot": "[possible_change]",
+        "meaningVi": "Sự thay đổi có thể tính tới sau này",
+        "sampleFillEn": "look for a slightly bigger place",
+        "sampleFillVi": "tìm một chỗ ở rộng hơn một chút"
+      },
+      {
+        "slot": "[future_trigger]",
+        "meaningVi": "Tình huống kích hoạt sự thay đổi",
+        "sampleFillEn": "I switch jobs or start working remotely more often",
+        "sampleFillVi": "tôi chuyển việc hoặc làm việc từ xa nhiều hơn"
+      }
+    ],
+    "whenToUseVi": "Dùng làm khung mặc định cho câu hỏi kế hoạch tương lai cá nhân ('How long do you plan to...?', 'Would you like to change...?'), đặc biệt khi bạn muốn trả lời thực tế mà không cần bịa kế hoạch quá lớn.",
+    "whenNotToUseVi": "Không dùng nguyên xi cấu trúc 'I'm planning to' cho câu hỏi dự đoán xu hướng xã hội như 'Do you think traditional keys will disappear?' (hãy chuyển chủ ngữ sang 'people' hoặc 'it looks like').",
+    "appliedExample": {
+      "promptEn": "How long do you plan to stay where you are living now?",
+      "promptVi": "Bạn dự định ở nơi sống hiện tại trong bao lâu nữa?",
+      "filledOutputEn": "At the moment, I'm planning to stay in my current apartment, at least for the next couple of years. That mainly comes down to being ten minutes away from my office and keeping rent manageable, which makes staying put the most sensible option right now. Further down the road, though, I might look for a slightly bigger place if I switch jobs or start working remotely more often.",
+      "filledSentences": [
+        {
+          "en": "At the moment, I'm planning to stay in my current apartment, at least for the next couple of years.",
+          "vi": "Hiện tại, tôi đang dự định ở lại căn hộ hiện tại, ít nhất là trong vài năm tới."
+        },
+        {
+          "en": "That mainly comes down to being ten minutes away from my office and keeping rent manageable, which makes staying put the most sensible option right now.",
+          "vi": "Điều đó chủ yếu phụ thuộc vào việc nơi này cách chỗ làm mười phút và tiền thuê còn hợp lý, khiến việc ở ổn định là phương án sáng suốt nhất lúc này."
+        },
+        {
+          "en": "Further down the road, though, I might look for a slightly bigger place if I switch jobs or start working remotely more often.",
+          "vi": "Tuy vậy, về sau này tôi có thể sẽ tìm một chỗ ở rộng hơn một chút nếu chuyển việc hoặc làm việc từ xa nhiều hơn."
+        }
+      ],
+      "analysisVi": "Các cụm 'comes down to', 'staying put' và 'Further down the road' mang đậm chất hội thoại tự nhiên, trả lời được cả ngắn hạn lẫn dài hạn chỉ trong 3 câu."
+    },
+    "commonMistakesVi": [
+      "Trả lời mơ hồ 'I don't know, maybe forever' khiến không phát triển được ý.",
+      "Dùng mệnh đề tương lai 'will' sau 'if' trong câu điều kiện loại 1 đơn giản."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 2 cho câu hỏi muốn thay đổi điều gì trong nhịp sinh hoạt hằng ngày.",
+      "newPromptEn": "Would you like to change anything about your daily routine?",
+      "newPromptVi": "Bạn có muốn thay đổi điều gì trong thói quen hằng ngày không?",
+      "slotHintsVi": [
+        "Chọn 1 thói quen nhỏ muốn chỉnh như ngủ sớm hơn hoặc bớt lướt điện thoại tối.",
+        "Nêu lý do gắn với sức khỏe hoặc năng lượng sáng hôm sau.",
+        "Thêm khả năng điều chỉnh thêm trong vài tháng tới."
+      ],
+      "sampleAdaptedEn": "At the moment, I'm planning to go to bed half an hour earlier, at least on weeknights. That mainly comes down to feeling tired in early meetings, which makes cutting down late-night scrolling the most sensible option right now. Further down the road, though, I might also add a short morning jog if my schedule stays steady.",
+      "sampleAdaptedVi": "Hiện tại, tôi đang dự định đi ngủ sớm hơn nửa tiếng, ít nhất là vào các tối trong tuần. Điều đó chủ yếu vì tôi hay thấy mệt trong các cuộc họp sáng, nên việc giảm lướt điện thoại khuya là lựa chọn hợp lý nhất lúc này. Tuy vậy, về sau này tôi có thể sẽ thêm buổi chạy bộ ngắn buổi sáng nếu lịch trình ổn định."
+    },
+    "testedPromptIds": [
+      "sp1-02-q4",
+      "sp1-05-q3",
+      "sp1-32-q4",
+      "sp1-36-q4",
+      "sp1-54-q3"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "Do you prefer spending your weekends alone or with other people?",
+      "promptVi": "Bạn thích dành cuối tuần một mình hay với người khác?",
+      "whyUnsuitableVi": "Câu hỏi yêu cầu chọn ưu tiên hiện tại giữa hai cách sinh hoạt cuối tuần, không hỏi kế hoạch tương lai.",
+      "recommendedAlternativeGroupKey": "preferences_choices"
+    }
+  },
+  {
+    "id": "tpl-sp1-future_intentions-l3",
+    "skill": "speaking_part_1",
+    "groupKey": "future_intentions",
+    "groupTitleVi": "Dự định và mong muốn tương lai (Future Intentions)",
+    "groupTitleEn": "Future Intentions and Plans",
+    "level": 3,
+    "levelLabelVi": "Cấp 3: Khung nâng cao",
+    "isRecommendedDefault": false,
+    "explanationVi": "Khung Cấp 3 đặc biệt hiệu quả cho cả mong muốn cá nhân lẫn các câu dự đoán tương lai ở cuối Part 1 (như xe đạp điện hay chìa khóa cơ): dùng ngôn ngữ phỏng đoán tinh tế ('I'd imagine', 'likely to'), tách rõ điều gì sẽ đổi và điều gì vẫn tồn tại song song.",
+    "sections": [
+      {
+        "key": "tentative_prediction",
+        "labelVi": "Mở ý phỏng đoán hoặc dự định có sắc thái",
+        "purposeVi": "Dùng ngôn ngữ dự đoán mềm dẻo thay vì khẳng định cứng nhắc 'Yes, definitely'.",
+        "templateEn": "I'd imagine [future_subject] will become [likely_direction], at least in [specific_setting].",
+        "translationVi": "Tôi hình dung rằng [chủ thể tương lai] sẽ trở nên [hướng phát triển khả thi], ít nhất là ở [bối cảnh cụ thể].",
+        "fixedPhrases": [
+          "I'd imagine",
+          "at least in"
+        ]
+      },
+      {
+        "key": "practical_driver",
+        "labelVi": "Động lực thúc đẩy sự thay đổi",
+        "purposeVi": "Chỉ ra nguyên nhân đời thực khiến xu hướng hoặc kế hoạch đó dễ xảy ra.",
+        "templateEn": "That's largely because [practical_driver] makes it far easier to [everyday_gain].",
+        "translationVi": "Phần lớn là vì [động lực thực tế] giúp việc [lợi ích đời thường] trở nên dễ dàng hơn nhiều.",
+        "fixedPhrases": [
+          "That's largely because",
+          "makes it far easier to"
+        ]
+      },
+      {
+        "key": "realistic_caveat",
+        "labelVi": "Giới hạn thực tế",
+        "purposeVi": "Giữ góc nhìn cân bằng bằng cách nêu lý do cái cũ chưa biến mất hoàn toàn hoặc kế hoạch cần thời gian.",
+        "templateEn": "Still, I doubt [older_element] will disappear overnight, since [remaining_reason].",
+        "translationVi": "Dù vậy, tôi không nghĩ [yếu tố cũ] sẽ biến mất một sớm một chiều, vì [lý do còn tồn tại].",
+        "fixedPhrases": [
+          "Still, I doubt",
+          "will disappear overnight, since"
+        ]
+      }
+    ],
+    "fullTemplateEn": "I'd imagine [future_subject] will become [likely_direction], at least in [specific_setting]. That's largely because [practical_driver] makes it far easier to [everyday_gain]. Still, I doubt [older_element] will disappear overnight, since [remaining_reason].",
+    "fullTranslationVi": "Tôi hình dung rằng [chủ thể tương lai] sẽ trở nên [hướng phát triển khả thi], ít nhất là ở [bối cảnh cụ thể]. Phần lớn là vì [động lực thực tế] giúp việc [lợi ích đời thường] trở nên dễ dàng hơn nhiều. Dù vậy, tôi không nghĩ [yếu tố cũ] sẽ biến mất một sớm một chiều, vì [lý do còn tồn tại].",
+    "variableSlots": [
+      {
+        "slot": "[future_subject]",
+        "meaningVi": "Đối tượng hoặc xu hướng được hỏi",
+        "sampleFillEn": "electric bikes",
+        "sampleFillVi": "xe đạp điện"
+      },
+      {
+        "slot": "[likely_direction]",
+        "meaningVi": "Xu hướng thay đổi dự kiến",
+        "sampleFillEn": "much more common for short daily commutes",
+        "sampleFillVi": "phổ biến hơn nhiều cho việc đi lại ngắn hằng ngày"
+      },
+      {
+        "slot": "[specific_setting]",
+        "meaningVi": "Phạm vi hoặc khu vực cụ thể",
+        "sampleFillEn": "crowded cities",
+        "sampleFillVi": "các thành phố đông đúc"
+      },
+      {
+        "slot": "[practical_driver]",
+        "meaningVi": "Yếu tố thực tế thúc đẩy",
+        "sampleFillEn": "rising fuel costs and lighter batteries",
+        "sampleFillVi": "giá nhiên liệu tăng và pin xe ngày càng nhẹ"
+      },
+      {
+        "slot": "[everyday_gain]",
+        "meaningVi": "Tiện ích rõ ràng cho người dùng",
+        "sampleFillEn": "get around without getting stuck in traffic or arriving sweaty",
+        "sampleFillVi": "di chuyển mà không bị kẹt xe hay mệt nhọc đổ mồ hôi"
+      },
+      {
+        "slot": "[older_element]",
+        "meaningVi": "Thứ truyền thống hoặc thói quen cũ",
+        "sampleFillEn": "petrol motorbikes or regular bicycles",
+        "sampleFillVi": "xe máy xăng hay xe đạp truyền thống"
+      },
+      {
+        "slot": "[remaining_reason]",
+        "meaningVi": "Lý do thực tế vẫn cần cái cũ",
+        "sampleFillEn": "longer trips and charging stations are still a hurdle for many households",
+        "sampleFillVi": "những chuyến đi xa và chỗ sạc pin vẫn là trở ngại với nhiều gia đình"
+      }
+    ],
+    "whenToUseVi": "Dùng cho các câu hỏi dự đoán xu hướng tương lai ở Part 1 ('Do you think more people will...?', 'Do you think X will disappear in the future?') hoặc khi bạn muốn bàn kế hoạch có cân nhắc trở ngại thực tế.",
+    "whenNotToUseVi": "Không dùng cho câu hỏi cảm nhận cá nhân đơn giản như 'Which wild animal would you like to see in real life?' nếu không điều chỉnh thành dự định cá nhân.",
+    "appliedExample": {
+      "promptEn": "Do you think more people will use bicycles or electric bikes in the future?",
+      "promptVi": "Bạn có nghĩ trong tương lai sẽ có nhiều người dùng xe đạp hoặc xe đạp điện hơn không?",
+      "filledOutputEn": "I'd imagine electric bikes will become much more common for short daily commutes, at least in crowded cities. That's largely because rising fuel costs and lighter batteries make it far easier to get around without getting stuck in traffic or arriving sweaty. Still, I doubt petrol motorbikes or regular bicycles will disappear overnight, since longer trips and charging stations are still a hurdle for many households.",
+      "filledSentences": [
+        {
+          "en": "I'd imagine electric bikes will become much more common for short daily commutes, at least in crowded cities.",
+          "vi": "Tôi hình dung rằng xe đạp điện sẽ trở nên phổ biến hơn nhiều cho những quãng đi làm ngắn hằng ngày, ít nhất là ở các thành phố đông đúc."
+        },
+        {
+          "en": "That's largely because rising fuel costs and lighter batteries make it far easier to get around without getting stuck in traffic or arriving sweaty.",
+          "vi": "Phần lớn là vì chi phí nhiên liệu tăng và pin nhẹ hơn giúp việc đi lại dễ dàng hơn nhiều mà không lo kẹt xe hay mệt nhọc đổ mồ hôi."
+        },
+        {
+          "en": "Still, I doubt petrol motorbikes or regular bicycles will disappear overnight, since longer trips and charging stations are still a hurdle for many households.",
+          "vi": "Dù vậy, tôi không nghĩ xe máy xăng hay xe đạp thường sẽ biến mất một sớm một chiều, vì những chuyến đi xa và chỗ sạc pin vẫn là trở ngại với nhiều gia đình."
+        }
+      ],
+      "analysisVi": "Câu trả lời giữ đúng giọng trò chuyện Part 1 nhờ 'I'd imagine' và 'Still, I doubt', đồng thời tránh khẳng định cực đoan bằng cách tách rõ đi lại ngắn trong phố với đi xa."
+    },
+    "commonMistakesVi": [
+      "Trả lời câu dự đoán Part 1 bằng giọng văn học thuật nặng nề như mở đầu Writing Task 2.",
+      "Khẳng định chắc nịch 100% rằng một công nghệ cũ sẽ biến mất hoàn toàn."
+    ],
+    "adaptationDrill": {
+      "promptVi": "Áp dụng khung Cấp 3 cho câu hỏi về sự biến mất của chìa khóa kim loại truyền thống.",
+      "newPromptEn": "Do you think traditional metal keys will disappear in the future?",
+      "newPromptVi": "Bạn có nghĩ chìa khóa kim loại truyền thống sẽ biến mất trong tương lai không?",
+      "slotHintsVi": [
+        "Dự đoán khóa vân tay và thẻ từ sẽ phổ biến ở chung cư và văn phòng mới.",
+        "Nêu tiện lợi không lo quên hay làm rơi chùm chìa khóa.",
+        "Nêu lý do khóa cơ vẫn tồn tại (phòng khi mất điện, chi phí rẻ ở nhà cũ)."
+      ],
+      "sampleAdaptedEn": "I'd imagine smart locks will become the standard, at least in new apartments and offices. That's largely because fingerprint or phone access makes it far easier to lock up without carrying a heavy bunch of keys. Still, I doubt traditional metal keys will disappear overnight, since plenty of older houses keep them as a cheap, reliable backup when power goes out.",
+      "sampleAdaptedVi": "Tôi hình dung khóa thông minh sẽ trở thành tiêu chuẩn, ít nhất là ở các căn hộ và văn phòng mới. Phần lớn là vì mở cửa bằng vân tay hoặc điện thoại tiện hơn nhiều mà không phải mang cả chùm chìa khóa nặng. Dù vậy, tôi không nghĩ chìa khóa kim loại truyền thống sẽ biến mất ngay lập tức, vì nhiều nhà cũ vẫn giữ chúng làm phương án dự phòng rẻ và chắc chắn khi mất điện."
+    },
+    "testedPromptIds": [
+      "sp1-02-q4",
+      "sp1-22-q4",
+      "sp1-36-q4",
+      "sp1-54-q3",
+      "sp1-58-q4"
+    ],
+    "boundaryPromptTest": {
+      "promptEn": "What do you usually do at the weekend?",
+      "promptVi": "Bạn thường làm gì vào cuối tuần?",
+      "whyUnsuitableVi": "Câu hỏi hỏi thói quen lặp lại hằng tuần ở hiện tại, không hỏi dự đoán hay kế hoạch tương lai.",
+      "recommendedAlternativeGroupKey": "frequency"
+    }
+  }
+]

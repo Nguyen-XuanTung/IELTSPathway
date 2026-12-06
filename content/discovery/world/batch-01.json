@@ -1,0 +1,2660 @@
+[
+  {
+    "id": "world-001",
+    "kind": "discover_world",
+    "domain": "biology",
+    "title": "Why Do We Dream?",
+    "questionHookEn": "Why does your sleeping brain build vivid stories when your body is resting?",
+    "questionHookVi": "Vì sao bộ não đang ngủ lại tự tạo ra những câu chuyện sống động trong khi cơ thể nghỉ ngơi?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-dream-cycles",
+    "sections": [
+      {
+        "id": "w001-s1",
+        "originalEn": "Sleep is not a single quiet state; instead, the brain cycles through light sleep, deep recovery, and rapid eye movement, or REM, sleep roughly every 90 minutes. Most vivid dreams happen during REM sleep, when brain activity rises close to waking levels while muscles stay temporarily relaxed.",
+        "simpleEn": "When you sleep, your brain moves through different stages every 90 minutes. Most clear dreams happen in REM sleep, when the brain becomes active again even though your body stays still.",
+        "meaningChunks": [
+          {
+            "chunkEn": "cycles through light sleep, deep recovery, and REM sleep",
+            "roleOrMeaningVi": "diễn tả chu trình chuyển đổi lặp đi lặp lại giữa các giai đoạn ngủ nông, ngủ sâu và ngủ REM",
+            "simpleNoteEn": "Shows a repeating loop of stages across the night."
+          },
+          {
+            "chunkEn": "while muscles stay temporarily relaxed",
+            "roleOrMeaningVi": "nêu trạng thái đối lập: cơ bắp tạm thời thả lỏng để cơ thể không cử động theo giấc mơ",
+            "simpleNoteEn": "Explains why we do not act out our dreams."
+          }
+        ],
+        "viMeaning": "Giấc ngủ không phải là một trạng thái yên ắng duy nhất; thay vào đó, não bộ luân chuyển qua giấc ngủ nông, giấc ngủ sâu phục hồi và giấc ngủ chuyển động mắt nhanh (REM) khoảng mỗi 90 phút. Hầu hết giấc mơ sống động xuất hiện trong giai đoạn REM, khi hoạt động não tăng gần bằng lúc thức còn cơ bắp tạm thời thư giãn.",
+        "vocabNotes": [
+          {
+            "termEn": "cycle through",
+            "meaningInContextVi": "luân chuyển qua từng giai đoạn theo vòng lặp",
+            "simpleEn": "to move through a repeating sequence of stages",
+            "collocationEn": "cycle through sleep stages"
+          },
+          {
+            "termEn": "temporarily relaxed",
+            "meaningInContextVi": "tạm thời được thả lỏng",
+            "simpleEn": "loose and inactive for a short time",
+            "collocationEn": "remain temporarily relaxed"
+          }
+        ]
+      },
+      {
+        "id": "w001-s2",
+        "originalEn": "Neuroscientists suggest that dreaming helps sort fresh daytime memories, link new experiences to older knowledge, and soften intense emotions. Because the prefrontal cortex, which checks logic, slows down in REM sleep, dreams often blend real worries with strange, creative scenes.",
+        "simpleEn": "Scientists think dreams help organize memories from the day and calm strong feelings. Because the logical part of the brain slows down during REM sleep, dreams often mix real memories with odd images.",
+        "meaningChunks": [
+          {
+            "chunkEn": "helps sort fresh daytime memories",
+            "roleOrMeaningVi": "diễn tả chức năng chọn lọc và sắp xếp lại ký ức mới thu nhận trong ngày",
+            "simpleNoteEn": "Describes memory organization during sleep."
+          },
+          {
+            "chunkEn": "blend real worries with strange, creative scenes",
+            "roleOrMeaningVi": "chỉ sự pha trộn giữa nỗi lo có thật với các hình ảnh kỳ lạ do vùng kiểm soát logic hoạt động yếu đi",
+            "simpleNoteEn": "Explains why dreams feel both familiar and bizarre."
+          }
+        ],
+        "viMeaning": "Các nhà khoa học thần kinh cho rằng giấc mơ giúp phân loại ký ức mới trong ngày, kết nối trải nghiệm mới với kiến thức cũ và làm dịu các cảm xúc mạnh. Vì vỏ não trước trán phụ trách kiểm tra logic hoạt động chậm lại trong giấc ngủ REM, giấc mơ thường trộn lẫn nỗi lo đời thực với những cảnh tượng kỳ lạ, sáng tạo.",
+        "vocabNotes": [
+          {
+            "termEn": "soften intense emotions",
+            "meaningInContextVi": "làm dịu bớt các cảm xúc căng thẳng",
+            "simpleEn": "to make strong feelings feel calmer over time",
+            "collocationEn": "soften emotional responses"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Polysomnography and neuroimaging studies confirm that REM sleep cycles roughly every 90 minutes and supports memory consolidation and emotional processing.",
+    "sources": [
+      {
+        "title": "Brain Basics: Understanding Sleep",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w001-1",
+        "type": "cause_effect",
+        "promptEn": "Why do dreams often feel illogical or surreal during REM sleep?",
+        "promptVi": "Vì sao giấc mơ trong giai đoạn REM thường thiếu logic hoặc siêu thực?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The prefrontal cortex responsible for logical checking slows down during REM sleep."
+          },
+          {
+            "id": "b",
+            "textEn": "The brain stops receiving any stored memories from earlier in the day."
+          },
+          {
+            "id": "c",
+            "textEn": "Deep recovery sleep prevents all visual regions of the brain from firing."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "In REM sleep, logic-checking areas quiet down while memory and emotion areas stay active, creating unusual combinations.",
+        "explanationVi": "Trong giấc ngủ REM, vùng kiểm tra logic hoạt động chậm lại trong khi vùng ký ức và cảm xúc vẫn hoạt động mạnh, tạo nên các kết hợp lạ."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Do you think good sleep habits matter as much as study hours for students?",
+      "Why do people often forget dreams shortly after waking up?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many people sleep fewer hours because of work and screen use. What problems does sleep loss cause, and how can societies encourage healthier rest?",
+      "speakingPart3Questions": [
+        "Why do modern schedules often disrupt natural sleep patterns?",
+        "Should schools start later in the morning to match teenagers' sleep cycles?"
+      ],
+      "playbookIdeaKeywords": [
+        "sleep architecture",
+        "memory consolidation",
+        "cognitive performance"
+      ],
+      "playbookSentencePatterns": [
+        "Because X slows down during Y, people tend to experience Z.",
+        "Rather than being wasted time, sleep serves as an active maintenance period."
+      ]
+    }
+  },
+  {
+    "id": "world-002",
+    "kind": "discover_world",
+    "domain": "animals",
+    "title": "How Do Birds Know Where to Migrate?",
+    "questionHookEn": "How can a young songbird fly thousands of kilometres to a winter home it has never seen?",
+    "questionHookVi": "Làm thế nào một chú chim non có thể bay hàng nghìn kilômét đến vùng trú đông mà nó chưa từng đặt chân tới?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-bird-migration",
+    "sections": [
+      {
+        "id": "w002-s1",
+        "originalEn": "Migratory birds do not rely on a single map; they combine several biological compasses. During the day, many species track the sun's angle alongside their internal circadian clock, while night-flying birds orient themselves using star patterns circling the celestial pole.",
+        "simpleEn": "Birds use more than one tool to find their way. By day they read the position of the sun and their body clock, and at night they follow patterns of stars in the sky.",
+        "meaningChunks": [
+          {
+            "chunkEn": "do not rely on a single map",
+            "roleOrMeaningVi": "nhấn mạnh rằng chim di cư không phụ thuộc vào một công cụ định hướng duy nhất",
+            "simpleNoteEn": "Introduces a multi-cue navigation system."
+          },
+          {
+            "chunkEn": "track the sun's angle alongside their internal circadian clock",
+            "roleOrMeaningVi": "kết hợp góc mặt trời với đồng hồ sinh học bên trong để chỉnh hướng khi mặt trời di chuyển",
+            "simpleNoteEn": "Time-compensated sun compass."
+          }
+        ],
+        "viMeaning": "Chim di cư không dựa vào một bản đồ duy nhất mà kết hợp nhiều la bàn sinh học. Ban ngày, nhiều loài theo dõi góc mặt trời cùng đồng hồ sinh học bên trong, còn vào ban đêm chúng định hướng nhờ các chòm sao xoay quanh cực trời.",
+        "vocabNotes": [
+          {
+            "termEn": "circadian clock",
+            "meaningInContextVi": "đồng hồ sinh học theo chu kỳ ngày đêm",
+            "simpleEn": "the body's built-in 24-hour timing system",
+            "collocationEn": "internal circadian clock"
+          },
+          {
+            "termEn": "orient themselves",
+            "meaningInContextVi": "xác định phương hướng của bản thân",
+            "simpleEn": "to figure out which direction to face or travel",
+            "collocationEn": "orient themselves using stars"
+          }
+        ]
+      },
+      {
+        "id": "w002-s2",
+        "originalEn": "Even under thick clouds, birds sense Earth's magnetic field through specialized proteins called cryptochromes in their eyes and magnetic receptors near the beak. Over repeated journeys, they also memorize coastlines, river valleys, and mountain ridges to refine their route.",
+        "simpleEn": "When clouds hide the sky, birds can still feel Earth's magnetic field through sensors in their eyes and beaks. As they grow older, they also remember rivers, coasts, and mountains.",
+        "meaningChunks": [
+          {
+            "chunkEn": "Even under thick clouds",
+            "roleOrMeaningVi": "nêu điều kiện thời tiết cản trở tầm nhìn để dẫn sang cơ chế dự phòng bằng từ trường",
+            "simpleNoteEn": "Shows why visual cues alone are not enough."
+          },
+          {
+            "chunkEn": "memorize coastlines, river valleys, and mountain ridges",
+            "roleOrMeaningVi": "ghi nhớ các đặc điểm địa hình lớn làm mốc dẫn đường qua nhiều mùa di cư",
+            "simpleNoteEn": "Visual landmarks complement magnetic sensing."
+          }
+        ],
+        "viMeaning": "Ngay cả dưới lớp mây dày, chim vẫn cảm nhận được từ trường Trái Đất nhờ các protein đặc biệt gọi là cryptochrome trong mắt và thụ thể từ tính gần mỏ. Qua nhiều chuyến bay lặp lại, chúng còn ghi nhớ đường bờ biển, thung lũng sông và dãy núi để tinh chỉnh lộ trình.",
+        "vocabNotes": [
+          {
+            "termEn": "refine their route",
+            "meaningInContextVi": "tinh chỉnh cho đường bay chính xác hơn",
+            "simpleEn": "to improve a path step by step",
+            "collocationEn": "refine a migration route"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Controlled planetarium and magnetic-coil experiments demonstrate that migratory birds integrate solar, stellar, geomagnetic, and landmark cues.",
+    "sources": [
+      {
+        "title": "Bird Migration and Navigation",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w002-1",
+        "type": "inference",
+        "promptEn": "Why is having a geomagnetic sense especially valuable for migratory birds?",
+        "promptVi": "Vì sao khả năng cảm nhận từ trường Trái Đất đặc biệt hữu ích với chim di cư?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It lets them keep navigating even when clouds block the sun and stars."
+          },
+          {
+            "id": "b",
+            "textEn": "It replaces the need for wings during long ocean crossings."
+          },
+          {
+            "id": "c",
+            "textEn": "It prevents young birds from ever needing to learn landmarks."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Clouds hide the sun and stars, so sensing Earth's magnetic field provides a reliable backup compass.",
+        "explanationVi": "Mây dày có thể che khuất mặt trời và các vì sao, nên cảm nhận từ trường là công cụ định hướng đáng tin cậy khi tầm nhìn bị hạn chế."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How do artificial city lights and tall glass buildings affect migrating birds?",
+      "What can urban planners do to protect seasonal wildlife corridors?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Urban expansion and bright night lighting disrupt wildlife migration routes. Discuss the causes of this problem and suggest practical solutions.",
+      "speakingPart3Questions": [
+        "Why is protecting migratory species more difficult than protecting animals in one park?",
+        "Should countries cooperate across borders to preserve stopover habitats?"
+      ],
+      "playbookIdeaKeywords": [
+        "habitat connectivity",
+        "light pollution",
+        "cross-border conservation"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than relying on a single cue, migratory species combine X and Y.",
+        "Even when external conditions worsen, built-in mechanisms allow X to continue."
+      ]
+    }
+  },
+  {
+    "id": "world-003",
+    "kind": "discover_world",
+    "domain": "physics",
+    "title": "Why Does the Sky Change Colour at Sunset?",
+    "questionHookEn": "Why does the same sun paint the midday sky blue and the evening horizon fiery orange and red?",
+    "questionHookVi": "Vì sao cùng một Mặt Trời lại khiến bầu trời buổi trưa có màu xanh lam nhưng lúc hoàng hôn lại rực cam và đỏ?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-sunset-scattering",
+    "sections": [
+      {
+        "id": "w003-s1",
+        "originalEn": "Sunlight looks white, yet it contains every colour of the rainbow moving in waves of different lengths. Blue light travels in short, tight waves, whereas red and orange light travel in longer waves that slip past tiny air molecules more easily.",
+        "simpleEn": "White sunlight is actually a mix of all colours. Blue light has short waves that bump into air molecules easily, while red and orange light have longer waves that pass through more smoothly.",
+        "meaningChunks": [
+          {
+            "chunkEn": "moving in waves of different lengths",
+            "roleOrMeaningVi": "mô tả bản chất ánh sáng gồm nhiều bước sóng dài ngắn khác nhau tương ứng từng màu",
+            "simpleNoteEn": "Links colour to wavelength."
+          },
+          {
+            "chunkEn": "slip past tiny air molecules more easily",
+            "roleOrMeaningVi": "diễn tả cách sóng ánh sáng dài ít bị các phân tử khí nhỏ làm lệch hướng",
+            "simpleNoteEn": "Explains why red light travels straighter."
+          }
+        ],
+        "viMeaning": "Ánh sáng Mặt Trời trông có màu trắng nhưng thực chất chứa đủ mọi màu cầu vồng với độ dài bước sóng khác nhau. Ánh sáng xanh lam đi theo sóng ngắn và dồn dập, còn ánh sáng đỏ và cam có bước sóng dài hơn nên dễ lướt qua các phân tử khí nhỏ bé hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "waves of different lengths",
+            "meaningInContextVi": "các bước sóng có độ dài khác nhau",
+            "simpleEn": "light waves that can be short or long",
+            "collocationEn": "short and long wavelengths"
+          }
+        ]
+      },
+      {
+        "id": "w003-s2",
+        "originalEn": "At midday, sunlight enters the atmosphere almost straight down, scattering short blue waves across the sky above us. At sunset, the sun sits low on the horizon, so its rays must pass through a much thicker layer of air; most blue light scatters away before reaching your eyes, leaving warm reds and oranges behind.",
+        "simpleEn": "At noon, sunlight takes a short path through the air and scatters blue light everywhere. At sunset, sunlight travels through much more air, so blue light gets scattered away and mostly red and orange reach our eyes.",
+        "meaningChunks": [
+          {
+            "chunkEn": "pass through a much thicker layer of air",
+            "roleOrMeaningVi": "chỉ quãng đường dài hơn xuyên qua khí quyển khi Mặt Trời xuống thấp ở đường chân trời",
+            "simpleNoteEn": "Key geometric reason for sunset colours."
+          },
+          {
+            "chunkEn": "leaving warm reds and oranges behind",
+            "roleOrMeaningVi": "nêu kết quả sau khi ánh sáng xanh đã bị tán xạ hết trên đường đi",
+            "simpleNoteEn": "What remains reaches the observer."
+          }
+        ],
+        "viMeaning": "Vào buổi trưa, ánh sáng Mặt Trời đi vào khí quyển gần như theo phương thẳng đứng, tán xạ các tia xanh lam ngắn ra khắp bầu trời phía trên. Lúc hoàng hôn, Mặt Trời nằm thấp ở chân trời nên tia sáng phải xuyên qua lớp không khí dày hơn nhiều; phần lớn ánh sáng xanh bị tán xạ đi mất trước khi tới mắt bạn, chỉ còn lại sắc đỏ và cam ấm áp.",
+        "vocabNotes": [
+          {
+            "termEn": "scatter away",
+            "meaningInContextVi": "tán xạ và phân tán ra các hướng khác",
+            "simpleEn": "to bounce in many directions and disappear from the direct beam",
+            "collocationEn": "scatter short wavelengths"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Rayleigh scattering intensity scales inversely with the fourth power of wavelength, so blue light (~450 nm) scatters far more strongly than red light (~650 nm).",
+    "sources": [
+      {
+        "title": "Why Is the Sky Blue?",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w003-1",
+        "type": "cause_effect",
+        "promptEn": "Why do red and orange colours dominate at sunset instead of blue?",
+        "promptVi": "Vì sao màu đỏ và cam chiếm ưu thế lúc hoàng hôn thay vì màu xanh lam?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Sunlight travels through more air, scattering away most short blue waves before they reach us."
+          },
+          {
+            "id": "b",
+            "textEn": "The sun cools down every evening and stops producing blue wavelengths."
+          },
+          {
+            "id": "c",
+            "textEn": "Oceans reflect orange light upward onto the clouds only after 5 p.m."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "A longer path through the atmosphere removes short blue light by scattering, leaving longer red and orange waves.",
+        "explanationVi": "Quãng đường xuyên qua khí quyển dài hơn làm ánh sáng xanh bước sóng ngắn bị tán xạ hết, chỉ còn bước sóng đỏ và cam tới mắt người."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do dusty or smoky skies sometimes make sunsets look even deeper red?",
+      "How does understanding everyday physics change the way you look at nature?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Some people think basic science classes should focus on everyday natural phenomena rather than abstract formulas. To what extent do you agree or disagree?",
+      "speakingPart3Questions": [
+        "Why do people often feel curious about natural events like sunsets or rainbows?",
+        "Is visual explanation more effective than memorizing definitions in science education?"
+      ],
+      "playbookIdeaKeywords": [
+        "everyday phenomena",
+        "visual intuition",
+        "scientific literacy"
+      ],
+      "playbookSentencePatterns": [
+        "At X, the path is short; by contrast, at Y, it must pass through a thicker layer.",
+        "As a result, most of X disappears, leaving Y visible."
+      ]
+    }
+  },
+  {
+    "id": "world-004",
+    "kind": "discover_world",
+    "domain": "technology",
+    "title": "How Does the Internet Work?",
+    "questionHookEn": "When you tap a link, how does a video or webpage cross continents in less than a second?",
+    "questionHookVi": "Khi bạn bấm vào một đường dẫn, làm sao một video hay trang web có thể vượt qua nhiều châu lục chỉ trong chưa đầy một giây?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-internet-packets",
+    "sections": [
+      {
+        "id": "w004-s1",
+        "originalEn": "The internet is a global network of physical cables, undersea fibre-optic lines, Wi-Fi radios, and routers. Before any photo or webpage leaves a server, software breaks it into thousands of tiny numbered pieces called packets, each labelled with its destination address.",
+        "simpleEn": "The internet is made of real cables under the ground and ocean, plus wireless links. Before a file travels, computers chop it into small numbered pieces called packets, each carrying a destination address.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a global network of physical cables, undersea fibre-optic lines, Wi-Fi radios, and routers",
+            "roleOrMeaningVi": "nhấn mạnh internet dựa trên hạ tầng vật lý có thật chứ không chỉ nằm trên đám mây vô hình",
+            "simpleNoteEn": "Grounds the internet in physical hardware."
+          },
+          {
+            "chunkEn": "breaks it into thousands of tiny numbered pieces called packets",
+            "roleOrMeaningVi": "mô tả bước chia nhỏ dữ liệu thành các gói đánh số thứ tự để truyền tải nhanh và an toàn",
+            "simpleNoteEn": "Explains packetization."
+          }
+        ],
+        "viMeaning": "Internet là một mạng lưới toàn cầu gồm dây cáp vật lý, cáp quang dưới đáy biển, sóng Wi-Fi và bộ định tuyến. Trước khi một bức ảnh hay trang web rời khỏi máy chủ, phần mềm sẽ chia nhỏ nó thành hàng nghìn mảnh được đánh số gọi là gói dữ liệu, mỗi gói gắn địa chỉ đích.",
+        "vocabNotes": [
+          {
+            "termEn": "destination address",
+            "meaningInContextVi": "địa chỉ nơi nhận dữ liệu",
+            "simpleEn": "the digital address showing where data must arrive",
+            "collocationEn": "labelled with a destination address"
+          }
+        ]
+      },
+      {
+        "id": "w004-s2",
+        "originalEn": "Routers along the way act like traffic controllers, forwarding each packet along the fastest open path, often as pulses of light inside glass fibres. Even if packets take different routes or arrive out of order, your device checks their numbers and reassembles the complete file smoothly.",
+        "simpleEn": "Routers guide each packet along the quickest open path, mostly as flashes of light in glass cables. Even when packets arrive in different order, your phone puts them back together cleanly.",
+        "meaningChunks": [
+          {
+            "chunkEn": "act like traffic controllers",
+            "roleOrMeaningVi": "so sánh bộ định tuyến với người điều phối giao thông để chỉ rõ vai trò chọn đường tránh tắc nghẽn",
+            "simpleNoteEn": "Analogy for how routers forward traffic."
+          },
+          {
+            "chunkEn": "reassembles the complete file smoothly",
+            "roleOrMeaningVi": "ghép lại toàn bộ tệp hoàn chỉnh theo đúng số thứ tự tại thiết bị người nhận",
+            "simpleNoteEn": "Final step of TCP/IP packet delivery."
+          }
+        ],
+        "viMeaning": "Các bộ định tuyến dọc đường đóng vai trò như người điều phối giao thông, chuyển từng gói dữ liệu theo tuyến đường thông thoáng nhất, thường dưới dạng xung ánh sáng trong sợi thủy tinh. Ngay cả khi các gói đi theo đường khác nhau hoặc tới lệch thứ tự, thiết bị của bạn vẫn kiểm tra số hiệu và ghép lại tệp hoàn chỉnh một cách trơn tru.",
+        "vocabNotes": [
+          {
+            "termEn": "reassemble",
+            "meaningInContextVi": "lắp ghép lại thành dạng hoàn chỉnh",
+            "simpleEn": "to put separated pieces back together",
+            "collocationEn": "reassemble packets in order"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Modern internet communication relies on packet switching (TCP/IP) and high-capacity optical fibre networks carrying light pulses near two-thirds the vacuum speed of light.",
+    "sources": [
+      {
+        "title": "How the Internet Works: Packet Switching and TCP/IP",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w004-1",
+        "type": "paraphrase_match",
+        "promptEn": "What happens if data packets take different routes and arrive out of order?",
+        "promptVi": "Điều gì xảy ra nếu các gói dữ liệu đi theo tuyến đường khác nhau và tới lệch thứ tự?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The receiving device uses packet numbers to put the original file back together."
+          },
+          {
+            "id": "b",
+            "textEn": "The webpage permanently turns into scrambled numbers."
+          },
+          {
+            "id": "c",
+            "textEn": "Undersea cables automatically shut down until the same path is free."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Each packet is numbered, so the receiving computer reorders them into the original file.",
+        "explanationVi": "Mỗi gói đều được đánh số thứ tự nên thiết bị nhận sẽ sắp xếp và ghép lại thành tệp ban đầu."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is reliable undersea cable infrastructure so vital for the global economy?",
+      "What happens to daily life in a city when internet connectivity drops for even a few hours?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Fast internet access is increasingly viewed as a basic public utility like water or electricity. Do you agree or disagree?",
+      "speakingPart3Questions": [
+        "How has instant global communication changed education and remote work?",
+        "Why do rural areas often receive slower internet speeds than large cities?"
+      ],
+      "playbookIdeaKeywords": [
+        "digital infrastructure",
+        "packet switching",
+        "equal connectivity"
+      ],
+      "playbookSentencePatterns": [
+        "Before X reaches the user, the system divides it into smaller units.",
+        "Even if individual paths face delays, overall delivery remains reliable."
+      ]
+    }
+  },
+  {
+    "id": "world-005",
+    "kind": "discover_world",
+    "domain": "astronomy",
+    "title": "Why Do We Always See the Same Side of the Moon?",
+    "questionHookEn": "Does the Moon really not spin, or is there a hidden rhythm keeping one face pointed at Earth?",
+    "questionHookVi": "Phải chăng Mặt Trăng không hề tự quay, hay có một nhịp chuyển động ẩn giấu khiến nó luôn hướng một mặt về phía Trái Đất?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-008",
+    "sections": [
+      {
+        "id": "w005-s1",
+        "originalEn": "It is easy to assume the Moon does not rotate because its familiar craters never seem to turn away. In reality, the Moon spins on its own axis once every 27.3 days, which happens to be the exact same time it takes to complete one orbit around Earth.",
+        "simpleEn": "Many people think the Moon does not spin, because we always see the same face. Actually, the Moon turns around once every 27.3 days, the exact same time it takes to go around Earth.",
+        "meaningChunks": [
+          {
+            "chunkEn": "It is easy to assume",
+            "roleOrMeaningVi": "mở đầu bằng một ngộ nhận phổ biến trước khi đưa ra sự thật khoa học",
+            "simpleNoteEn": "Contrasts common illusion with reality."
+          },
+          {
+            "chunkEn": "the exact same time it takes to complete one orbit",
+            "roleOrMeaningVi": "chỉ sự trùng khớp giữa chu kỳ tự quay và chu kỳ quay quanh Trái Đất",
+            "simpleNoteEn": "Defines synchronous rotation."
+          }
+        ],
+        "viMeaning": "Người ta dễ lầm tưởng rằng Mặt Trăng không tự quay vì những hố thiên thạch quen thuộc dường như chẳng bao giờ quay đi chỗ khác. Thực tế, Mặt Trăng tự quay quanh trục của nó đúng một vòng sau mỗi 27,3 ngày, trùng khớp với thời gian nó hoàn thành một vòng quỹ đạo quanh Trái Đất.",
+        "vocabNotes": [
+          {
+            "termEn": "complete one orbit",
+            "meaningInContextVi": "hoàn thành một vòng quay quanh thiên thể khác",
+            "simpleEn": "to travel all the way around a planet or star once",
+            "collocationEn": "complete one orbit around Earth"
+          }
+        ]
+      },
+      {
+        "id": "w005-s2",
+        "originalEn": "This synchronized motion is called tidal locking. Billions of years ago, Earth's gravity stretched the young Moon slightly into a faint egg shape and pulled on that bulge until the Moon's spin slowed down to match its orbital pace.",
+        "simpleEn": "Scientists call this tidal locking. Long ago, Earth's gravity pulled on a slight bulge on the Moon and slowed its spin until one side always faced us.",
+        "meaningChunks": [
+          {
+            "chunkEn": "is called tidal locking",
+            "roleOrMeaningVi": "gọi tên hiện tượng khóa thủy triều khiến hai chu kỳ tự quay và quỹ đạo bằng nhau",
+            "simpleNoteEn": "Introduces the key astronomical term."
+          },
+          {
+            "chunkEn": "slowed down to match its orbital pace",
+            "roleOrMeaningVi": "diễn tả quá trình lực hấp dẫn làm chậm tốc độ tự quay cho tới khi khớp với tốc độ quay quanh Trái Đất",
+            "simpleNoteEn": "Cause-and-effect over billions of years."
+          }
+        ],
+        "viMeaning": "Chuyển động đồng bộ này được gọi là khóa thủy triều. Hàng tỷ năm trước, lực hấp dẫn của Trái Đất đã kéo giãn Mặt Trăng còn non trẻ thành hình hơi thuôn nhẹ và liên tục kéo vào phần phình đó cho đến khi tốc độ tự quay của Mặt Trăng chậm lại để khớp với nhịp quỹ đạo.",
+        "vocabNotes": [
+          {
+            "termEn": "tidal locking",
+            "meaningInContextVi": "hiện tượng khóa thủy triều",
+            "simpleEn": "when gravity makes a moon spin at the same rate it orbits",
+            "collocationEn": "reach tidal locking"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "The Moon's sidereal rotation period and orbital period both equal about 27.32 days due to tidal dissipation over geological time.",
+    "sources": [
+      {
+        "title": "Why Do We Only See One Side of the Moon?",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w005-1",
+        "type": "inference",
+        "promptEn": "If the Moon stopped spinning on its own axis while still orbiting Earth, what would observers on Earth see?",
+        "promptVi": "Nếu Mặt Trăng ngừng tự quay quanh trục nhưng vẫn bay quanh Trái Đất, người trên Trái Đất sẽ thấy gì?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "All sides of the Moon over the course of a month."
+          },
+          {
+            "id": "b",
+            "textEn": "Only the same craters permanently locked toward Earth."
+          },
+          {
+            "id": "c",
+            "textEn": "The Moon leaving its orbit around Earth immediately."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Without spinning once per orbit, different sides of the Moon would face Earth as it moves around the circle.",
+        "explanationVi": "Nếu không tự quay mỗi vòng một lần, khi Mặt Trăng đi quanh Trái Đất, các mặt khác nhau của nó sẽ lần lượt hướng về phía chúng ta."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do people still casually call the far side of the Moon the dark side even though it receives sunlight?",
+      "Should governments invest heavily in lunar bases, or focus first on Earth's climate?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Space agencies spend billions exploring the Moon and Mars. Some argue this money should be spent on problems on Earth instead. Discuss both views.",
+      "speakingPart3Questions": [
+        "Why have humans always felt fascinated by the Moon and night sky?",
+        "Can space exploration produce practical technologies for daily life?"
+      ],
+      "playbookIdeaKeywords": [
+        "space exploration",
+        "scientific curiosity",
+        "spin-off technology"
+      ],
+      "playbookSentencePatterns": [
+        "Although it appears stationary, X actually rotates at the same pace as Y.",
+        "Over long periods, gravitational forces gradually synchronize two movements."
+      ]
+    }
+  },
+  {
+    "id": "world-006",
+    "kind": "discover_world",
+    "domain": "physics",
+    "title": "Why Do Ice Cubes Float on Water?",
+    "questionHookEn": "Almost every solid sinks in its own liquid, so why does frozen water float to the top of your glass?",
+    "questionHookVi": "Hầu hết chất rắn đều chìm trong chất lỏng của chính nó, vậy vì sao nước đóng băng lại nổi lên trên mặt cốc?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-009",
+    "sections": [
+      {
+        "id": "w006-s1",
+        "originalEn": "When most liquids cool and freeze, their molecules pack tighter together, making the solid denser and heavier per unit volume. Water behaves differently because of hydrogen bonds, which pull water molecules into an open, six-sided crystal cage as temperatures drop below zero degrees Celsius.",
+        "simpleEn": "Most substances shrink and get heavier when they freeze. Water is unusual because its molecules form tiny open rings with empty space inside when it turns into ice.",
+        "meaningChunks": [
+          {
+            "chunkEn": "pack tighter together",
+            "roleOrMeaningVi": "diễn tả trạng thái thông thường khi các phân tử xít lại gần nhau lúc đông đặc",
+            "simpleNoteEn": "Describes normal freezing behaviour."
+          },
+          {
+            "chunkEn": "an open, six-sided crystal cage",
+            "roleOrMeaningVi": "hình dung cấu trúc tinh thể lục giác có nhiều khoảng trống khiến băng kém đặc hơn nước lỏng",
+            "simpleNoteEn": "Explains why ice expands."
+          }
+        ],
+        "viMeaning": "Khi phần lớn chất lỏng nguội đi và đóng băng, các phân tử xếp khít vào nhau hơn khiến chất rắn đặc và nặng hơn trên cùng một đơn vị thể tích. Nước lại cư xử khác biệt nhờ liên kết hydro kéo các phân tử nước thành mạng tinh thể sáu cạnh có nhiều khoảng trống khi nhiệt độ xuống dưới 0 độ C.",
+        "vocabNotes": [
+          {
+            "termEn": "denser",
+            "meaningInContextVi": "có khối lượng riêng lớn hơn, đặc hơn",
+            "simpleEn": "having more mass packed into the same space",
+            "collocationEn": "become denser when cooled"
+          }
+        ]
+      },
+      {
+        "id": "w006-s2",
+        "originalEn": "Because that crystal lattice holds extra empty space, ice is roughly nine percent less dense than liquid water, so buoyancy pushes it upward. On a planetary scale, floating surface ice insulates lakes and polar seas, letting fish and aquatic life survive underneath during harsh winters.",
+        "simpleEn": "Because ice has empty space inside its crystals, it is about nine percent lighter than liquid water and floats. That floating ice acts like a blanket over lakes in winter, keeping fish alive below.",
+        "meaningChunks": [
+          {
+            "chunkEn": "roughly nine percent less dense than liquid water",
+            "roleOrMeaningVi": "đưa ra con số chênh lệch khối lượng riêng giúp giải thích lực đẩy nổi của băng",
+            "simpleNoteEn": "Quantifies why ice floats."
+          },
+          {
+            "chunkEn": "insulates lakes and polar seas",
+            "roleOrMeaningVi": "chỉ tác dụng giữ nhiệt của lớp băng nổi giúp sinh vật dưới nước sống qua mùa đông",
+            "simpleNoteEn": "Ecological significance of floating ice."
+          }
+        ],
+        "viMeaning": "Nhờ mạng tinh thể đó chứa thêm khoảng trống, băng có khối lượng riêng nhỏ hơn nước lỏng khoảng 9%, nên lực đẩy Ác-si-mét đẩy băng nổi lên. Ở quy mô hành tinh, lớp băng nổi trên mặt nước giúp cách nhiệt cho ao hồ và vùng biển cực, cho phép cá và sinh vật thủy sinh sống sót bên dưới suốt mùa đông khắc nghiệt.",
+        "vocabNotes": [
+          {
+            "termEn": "insulate",
+            "meaningInContextVi": "cách nhiệt, giữ ấm cho môi trường bên dưới",
+            "simpleEn": "to block heat from escaping too quickly",
+            "collocationEn": "insulate water underneath"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "At 0 degrees Celsius, ice has a density of ~0.917 g/cm3 compared with ~0.9998 g/cm3 for liquid water, explaining why ~91% of an iceberg sits submerged and ~9% floats above.",
+    "sources": [
+      {
+        "title": "Water Density and Ice Formation",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w006-1",
+        "type": "cause_effect",
+        "promptEn": "What causes ice to have a lower density than liquid water?",
+        "promptVi": "Nguyên nhân nào khiến băng có khối lượng riêng nhỏ hơn nước lỏng?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Hydrogen bonds lock water molecules into an open crystal lattice with extra space."
+          },
+          {
+            "id": "b",
+            "textEn": "Water molecules lose half of their atoms when they freeze."
+          },
+          {
+            "id": "c",
+            "textEn": "Cold temperatures push warm air bubbles down to the bottom of lakes."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Hydrogen bonding creates an open crystal structure with gaps between molecules, lowering density.",
+        "explanationVi": "Liên kết hydro tạo mạng tinh thể mở có khoảng trống giữa các phân tử, làm giảm khối lượng riêng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What would happen to freshwater ecosystems if ice sank to the bottom of lakes instead of floating?",
+      "Why does melting sea ice not raise sea levels the same way melting land glaciers do?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Rising global temperatures are shrinking polar ice caps faster than expected. What are the main consequences for coastal cities and marine life?",
+      "speakingPart3Questions": [
+        "Why is freshwater conservation becoming urgent in many regions?",
+        "How can schools make chemistry and physics feel more connected to real life?"
+      ],
+      "playbookIdeaKeywords": [
+        "molecular structure",
+        "aquatic survival",
+        "climate feedback"
+      ],
+      "playbookSentencePatterns": [
+        "Whereas most X shrink when cooled, Y expands because of Z.",
+        "At a larger scale, this small property protects entire ecosystems."
+      ]
+    }
+  },
+  {
+    "id": "world-007",
+    "kind": "discover_world",
+    "domain": "biology",
+    "title": "How Do Plants Turn Sunlight Into Sugar?",
+    "questionHookEn": "Without eating food, how does a tall oak tree build its trunk from sunlight, air, and water?",
+    "questionHookVi": "Không hề ăn thức ăn, làm sao một cây sồi cao lớn có thể dựng nên thân gỗ chỉ từ ánh sáng, không khí và nước?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-010",
+    "sections": [
+      {
+        "id": "w007-s1",
+        "originalEn": "Inside green leaves, microscopic structures called chloroplasts capture light energy using a pigment named chlorophyll. That light energy splits water molecules pulled up from the roots, releasing oxygen gas into the air as a valuable byproduct.",
+        "simpleEn": "Green leaves hold tiny solar factories called chloroplasts. Using a green pigment, they catch sunlight and split water from the roots, sending fresh oxygen out into the air.",
+        "meaningChunks": [
+          {
+            "chunkEn": "capture light energy using a pigment named chlorophyll",
+            "roleOrMeaningVi": "chỉ cách chất diệp lục hấp thụ năng lượng ánh sáng để khởi động phản ứng tạo đường",
+            "simpleNoteEn": "Explains why leaves look green and collect light."
+          },
+          {
+            "chunkEn": "releasing oxygen gas into the air as a valuable byproduct",
+            "roleOrMeaningVi": "nhấn mạnh oxy thoát ra chỉ là sản phẩm phụ của cây nhưng lại sống còn với động vật",
+            "simpleNoteEn": "Links plant chemistry to breathable air."
+          }
+        ],
+        "viMeaning": "Bên trong lá xanh, các cấu trúc siêu nhỏ gọi là lục lạp thu giữ năng lượng ánh sáng nhờ sắc tố diệp lục. Nguồn năng lượng này tách các phân tử nước được rễ hút lên, giải phóng khí oxy vào không khí như một sản phẩm phụ quý giá.",
+        "vocabNotes": [
+          {
+            "termEn": "byproduct",
+            "meaningInContextVi": "sản phẩm phụ sinh ra kèm theo quá trình chính",
+            "simpleEn": "something extra produced while making something else",
+            "collocationEn": "a valuable byproduct"
+          }
+        ]
+      },
+      {
+        "id": "w007-s2",
+        "originalEn": "In the second stage, plants draw carbon dioxide through tiny leaf pores called stomata and combine it with hydrogen from water to assemble glucose sugar. Surprisingly, most of a tree's solid wood comes not from soil minerals, but from carbon pulled straight out of the air.",
+        "simpleEn": "Next, leaves take in carbon dioxide from the air and join it with hydrogen to build glucose sugar. Most of a tree's solid body is actually built from carbon in the air, not dirt.",
+        "meaningChunks": [
+          {
+            "chunkEn": "draw carbon dioxide through tiny leaf pores",
+            "roleOrMeaningVi": "mô tả đường đi của khí CO2 qua khí khổng trên bề mặt lá",
+            "simpleNoteEn": "Explains how carbon enters the leaf."
+          },
+          {
+            "chunkEn": "comes not from soil minerals, but from carbon pulled straight out of the air",
+            "roleOrMeaningVi": "sửa lại hiểu lầm phổ biến rằng thân cây được tạo nên chủ yếu từ đất",
+            "simpleNoteEn": "Highlights the surprising source of plant biomass."
+          }
+        ],
+        "viMeaning": "Ở giai đoạn thứ hai, thực vật hút khí carbon dioxide qua các lỗ khí nhỏ trên lá gọi là khí khổng và kết hợp với hydro từ nước để tạo ra đường glucose. Đáng ngạc nhiên là phần lớn khối gỗ đặc của cây không đến từ khoáng chất trong đất, mà từ lượng carbon lấy trực tiếp từ không khí.",
+        "vocabNotes": [
+          {
+            "termEn": "assemble glucose sugar",
+            "meaningInContextVi": "tổng hợp nên phân tử đường glucose",
+            "simpleEn": "to build sugar molecules from smaller parts",
+            "collocationEn": "assemble organic molecules"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Photosynthesis follows the established overall reaction 6 CO2 + 6 H2O + light -> C6H12O6 + 6 O2 across vascular plants and algae.",
+    "sources": [
+      {
+        "title": "Photosynthesis: Light and Carbon Reactions",
+        "publisher": "Cambridge Science",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w007-1",
+        "type": "inference",
+        "promptEn": "Where does most of a large tree's solid mass actually come from?",
+        "promptVi": "Phần lớn khối lượng vật chất rắn của một cái cây lớn thực sự đến từ đâu?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "From carbon dioxide gas absorbed out of the air during photosynthesis."
+          },
+          {
+            "id": "b",
+            "textEn": "From eating large amounts of soil through the roots."
+          },
+          {
+            "id": "c",
+            "textEn": "From pure oxygen trapped inside tree bark at night."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Trees turn carbon dioxide from the air into sugars and cellulose that build trunks and branches.",
+        "explanationVi": "Cây chuyển hóa CO2 từ không khí thành đường và xenlulozơ để cấu tạo nên thân và cành."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why are tropical forests and ocean algae both critical for stabilizing Earth's carbon cycle?",
+      "Could artificial photosynthesis ever replace fossil fuels for clean energy storage?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Deforestation continues in many parts of the world despite warnings about climate change. Why are forests cleared, and how can governments protect them effectively?",
+      "speakingPart3Questions": [
+        "Why do urban parks and street trees improve life in crowded cities?",
+        "Should farming subsidies reward landowners who restore native forests?"
+      ],
+      "playbookIdeaKeywords": [
+        "carbon sink",
+        "photosynthetic energy",
+        "forest restoration"
+      ],
+      "playbookSentencePatterns": [
+        "Surprisingly, most of X originates not from A, but from B.",
+        "In the first stage, energy is captured; in the next, raw materials are converted into fuel."
+      ]
+    }
+  },
+  {
+    "id": "world-008",
+    "kind": "discover_world",
+    "domain": "human_body",
+    "title": "Why Does Your Heart Beat Faster When You Run?",
+    "questionHookEn": "Within seconds of starting a sprint, how does your heart know your legs suddenly need more oxygen?",
+    "questionHookVi": "Chỉ vài giây sau khi bắt đầu chạy nước rút, làm sao tim bạn biết đôi chân đột ngột cần thêm oxy?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-011",
+    "sections": [
+      {
+        "id": "w008-s1",
+        "originalEn": "Active muscles burn fuel much faster than resting ones, so they quickly use up oxygen and release extra carbon dioxide into the bloodstream. Special chemical sensors in major arteries detect that rise in carbon dioxide and send urgent signals straight to the brainstem.",
+        "simpleEn": "Working muscles burn energy fast, using oxygen and making extra carbon dioxide. Sensors in your blood vessels notice this change and warn your brain right away.",
+        "meaningChunks": [
+          {
+            "chunkEn": "burn fuel much faster than resting ones",
+            "roleOrMeaningVi": "so sánh nhu cầu năng lượng tăng vọt của cơ đang vận động so với lúc nghỉ ngơi",
+            "simpleNoteEn": "Explains why demand jumps during exercise."
+          },
+          {
+            "chunkEn": "send urgent signals straight to the brainstem",
+            "roleOrMeaningVi": "mô tả tín hiệu phản xạ khẩn cấp truyền về thân não để điều chỉnh nhịp tim tự động",
+            "simpleNoteEn": "Automatic nervous system response."
+          }
+        ],
+        "viMeaning": "Cơ bắp đang hoạt động đốt nhiên liệu nhanh hơn nhiều so với lúc nghỉ, nên chúng tiêu thụ nhanh lượng oxy và thải thêm khí carbon dioxide vào dòng máu. Các cảm biến hóa học đặc biệt trong động mạch lớn phát hiện sự gia tăng này và gửi tín hiệu khẩn cấp thẳng tới thân não.",
+        "vocabNotes": [
+          {
+            "termEn": "bloodstream",
+            "meaningInContextVi": "dòng máu lưu thông trong cơ thể",
+            "simpleEn": "the flowing blood inside your vessels",
+            "collocationEn": "enter the bloodstream"
+          }
+        ]
+      },
+      {
+        "id": "w008-s2",
+        "originalEn": "In response, the autonomic nervous system speeds up the heart's natural pacemaker and widens blood vessels leading to your legs. Faster beats pump oxygen-rich blood rapidly to muscles while carrying away heat and waste before fatigue sets in.",
+        "simpleEn": "Your nervous system then tells the heart to beat faster and opens wider blood paths to your legs. This brings fresh oxygen quickly and clears out heat and waste.",
+        "meaningChunks": [
+          {
+            "chunkEn": "speeds up the heart's natural pacemaker",
+            "roleOrMeaningVi": "tăng nhịp phát xung tự nhiên của tim để bơm máu nhiều hơn mỗi phút",
+            "simpleNoteEn": "Refers to the sinoatrial node."
+          },
+          {
+            "chunkEn": "before fatigue sets in",
+            "roleOrMeaningVi": "trước khi cảm giác mệt mỏi ập đến do thiếu oxy hoặc tích tụ chất thải",
+            "simpleNoteEn": "Time clause showing protective purpose."
+          }
+        ],
+        "viMeaning": "Đáp lại, hệ thần kinh tự chủ thúc đẩy máy tạo nhịp tự nhiên của tim đập nhanh hơn và làm giãn các mạch máu dẫn tới đôi chân. Nhịp đập nhanh giúp bơm máu giàu oxy tới cơ bắp kịp thời, đồng thời mang đi nhiệt lượng và chất thải trước khi sự mệt mỏi ập tới.",
+        "vocabNotes": [
+          {
+            "termEn": "set in",
+            "meaningInContextVi": "bắt đầu xuất hiện và kéo dài (như mệt mỏi)",
+            "simpleEn": "to begin and become noticeable",
+            "collocationEn": "before fatigue sets in"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Resting heart rate averages 60-100 beats per minute and rises during aerobic exercise via chemoreceptor feedback and sympathetic activation.",
+    "sources": [
+      {
+        "title": "How the Heart Works and Responds to Exercise",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w008-1",
+        "type": "cause_effect",
+        "promptEn": "What triggers the brainstem to tell the heart to beat faster during a run?",
+        "promptVi": "Yếu tố nào kích hoạt thân não ra lệnh cho tim đập nhanh hơn khi chạy bộ?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Sensors detect rising carbon dioxide levels from hard-working muscles."
+          },
+          {
+            "id": "b",
+            "textEn": "The lungs shrink temporarily to hold less air."
+          },
+          {
+            "id": "c",
+            "textEn": "Leg bones stop needing blood flow once movement starts."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Working muscles release extra carbon dioxide, which artery sensors detect and report to the brainstem.",
+        "explanationVi": "Cơ bắp hoạt động thải thêm CO2, được các cảm biến trong động mạch phát hiện và báo về thân não."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why does regular aerobic exercise lower a person's resting heart rate over time?",
+      "How can busy office workers add short bursts of movement into their daily routine?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Sedentary office work and car travel have reduced daily physical activity in many cities. What are the health risks, and what measures can encourage active lifestyles?",
+      "speakingPart3Questions": [
+        "Why do some adults stop exercising after finishing school?",
+        "Are wearable fitness trackers genuinely helpful for building healthy habits?"
+      ],
+      "playbookIdeaKeywords": [
+        "cardiovascular fitness",
+        "sedentary lifestyle",
+        "preventive health"
+      ],
+      "playbookSentencePatterns": [
+        "When demand rises sharply, sensors detect the shift and trigger an automatic adjustment.",
+        "Regular movement strengthens X, allowing Y to work with less strain."
+      ]
+    }
+  },
+  {
+    "id": "world-009",
+    "kind": "discover_world",
+    "domain": "astronomy",
+    "title": "How Do Stars Shine for Billions of Years?",
+    "questionHookEn": "No campfire could burn for ten billion years, so what powers a star like our Sun without running out overnight?",
+    "questionHookVi": "Không có ngọn lửa nào cháy nổi suốt mười tỷ năm, vậy nguồn năng lượng nào nuôi sống một ngôi sao như Mặt Trời mà không tắt lịm nhanh chóng?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-028",
+    "sections": [
+      {
+        "id": "w009-s1",
+        "originalEn": "Stars do not burn wood or chemical fuel; instead, they run on nuclear fusion deep inside their cores. Immense gravity crushes hydrogen atoms together at roughly 15 million degrees Celsius, forcing hydrogen nuclei to fuse into helium and release a tiny fraction of their mass as pure energy.",
+        "simpleEn": "Stars do not burn like normal fire. Extreme gravity heats and squeezes hydrogen atoms together inside the core until they join into helium, turning a tiny bit of mass into huge energy.",
+        "meaningChunks": [
+          {
+            "chunkEn": "do not burn wood or chemical fuel; instead, they run on nuclear fusion",
+            "roleOrMeaningVi": "phân biệt rõ sự cháy hóa học thông thường với phản ứng nhiệt hạch ở lõi sao",
+            "simpleNoteEn": "Clarifies why chemical combustion cannot explain stellar lifetimes."
+          },
+          {
+            "chunkEn": "release a tiny fraction of their mass as pure energy",
+            "roleOrMeaningVi": "chỉ sự chuyển hóa một phần rất nhỏ khối lượng thành năng lượng khổng lồ theo công thức khối lượng - năng lượng của Einstein",
+            "simpleNoteEn": "Explains mass-energy conversion."
+          }
+        ],
+        "viMeaning": "Các ngôi sao không đốt gỗ hay nhiên liệu hóa học; thay vào đó, chúng vận hành bằng phản ứng tổng hợp hạt nhân sâu trong lõi. Lực hấp dẫn khổng lồ ép các nguyên tử hydro lại với nhau ở khoảng 15 triệu độ C, buộc hạt nhân hydro hợp nhất thành heli và giải phóng một phần rất nhỏ khối lượng thành năng lượng thuần túy.",
+        "vocabNotes": [
+          {
+            "termEn": "nuclear fusion",
+            "meaningInContextVi": "phản ứng tổng hợp hạt nhân",
+            "simpleEn": "joining light atomic nuclei together to release energy",
+            "collocationEn": "powered by nuclear fusion"
+          }
+        ]
+      },
+      {
+        "id": "w009-s2",
+        "originalEn": "A star remains stable for billions of years because two opposing forces balance each other: inward gravity tries to collapse the gas, while outward radiation pressure from fusion pushes back. Only when core hydrogen runs low does that balance break, causing the star to swell into a red giant.",
+        "simpleEn": "A star stays steady for billions of years because inward gravity and outward fusion heat push equally against each other. When hydrogen fuel runs low, the balance breaks and the star expands.",
+        "meaningChunks": [
+          {
+            "chunkEn": "two opposing forces balance each other",
+            "roleOrMeaningVi": "nêu trạng thái cân bằng thủy tĩnh giữ ngôi sao không nổ tung cũng không sụp đổ",
+            "simpleNoteEn": "Hydrostatic equilibrium explained simply."
+          },
+          {
+            "chunkEn": "Only when core hydrogen runs low does that balance break",
+            "roleOrMeaningVi": "cấu trúc đảo ngữ nhấn mạnh thời điểm duy nhất phá vỡ thế cân bằng kéo dài hàng tỷ năm",
+            "simpleNoteEn": "Highlights the turning point in stellar evolution."
+          }
+        ],
+        "viMeaning": "Một ngôi sao giữ được trạng thái ổn định suốt hàng tỷ năm vì hai lực đối lập cân bằng lẫn nhau: lực hấp dẫn hướng vào trong tìm cách làm khối khí sụp xuống, còn áp suất bức xạ từ phản ứng nhiệt hạch đẩy ngược ra ngoài. Chỉ khi lượng hydro ở lõi cạn dần, thế cân bằng mới vỡ, khiến ngôi sao phình thành sao khổng lồ đỏ.",
+        "vocabNotes": [
+          {
+            "termEn": "opposing forces",
+            "meaningInContextVi": "hai lực tác động ngược chiều nhau",
+            "simpleEn": "forces pushing in opposite directions",
+            "collocationEn": "balance two opposing forces"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "The Sun fuses roughly 600 million metric tons of hydrogen into helium every second, sustaining hydrostatic equilibrium for an expected ~10-billion-year main-sequence lifetime.",
+    "sources": [
+      {
+        "title": "Stars and Nuclear Fusion",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w009-1",
+        "type": "paraphrase_match",
+        "promptEn": "What keeps a main-sequence star from collapsing under its own enormous gravity?",
+        "promptVi": "Điều gì ngăn một ngôi sao trong giai đoạn ổn định không bị sụp đổ dưới lực hấp dẫn khổng lồ của chính nó?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Outward pressure created by nuclear fusion energy in the core."
+          },
+          {
+            "id": "b",
+            "textEn": "A solid iron shell surrounding the star's outer atmosphere."
+          },
+          {
+            "id": "c",
+            "textEn": "Gravity switching off once the star reaches a stable temperature."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Outward radiation pressure from core fusion pushes back against inward gravity.",
+        "explanationVi": "Áp suất bức xạ đẩy ra ngoài từ phản ứng nhiệt hạch ở lõi cân bằng lại lực hấp dẫn kéo vào trong."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why are researchers on Earth trying to build controlled fusion reactors inspired by stars?",
+      "How does learning about cosmic timescales affect how people think about human history?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Developing clean fusion and renewable energy takes decades of expensive research. Should governments fund long-term scientific projects with uncertain timelines?",
+      "speakingPart3Questions": [
+        "Why is international teamwork necessary for huge physics experiments?",
+        "Should basic astronomy be taught to all secondary school students?"
+      ],
+      "playbookIdeaKeywords": [
+        "long-term research",
+        "clean energy",
+        "equilibrium"
+      ],
+      "playbookSentencePatterns": [
+        "Stability lasts only as long as two opposing forces remain in balance.",
+        "Unlike traditional combustion, X transforms mass directly into energy."
+      ]
+    }
+  },
+  {
+    "id": "world-010",
+    "kind": "discover_world",
+    "domain": "physics",
+    "title": "Why Does Sound Travel Faster Underwater Than in Air?",
+    "questionHookEn": "Water feels thick when you try to swim through it, yet sound races through the ocean more than four times faster than in air. Why?",
+    "questionHookVi": "Nước có vẻ đặc và cản bước khi ta bơi, thế nhưng âm thanh lại truyền trong đại dương nhanh hơn trong không khí hơn bốn lần. Vì sao vậy?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-029",
+    "sections": [
+      {
+        "id": "w010-s1",
+        "originalEn": "Sound is not a travelling object; it is a chain reaction of vibrations passing from one molecule to its neighbour. In air, gas molecules sit relatively far apart, so each collision takes longer to hand off the vibration to the next particle.",
+        "simpleEn": "Sound moves when molecules bump into each other and pass vibrations along. Because gas molecules in air are spread far apart, passing a bump takes more time.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a chain reaction of vibrations passing from one molecule to its neighbour",
+            "roleOrMeaningVi": "định nghĩa bản chất âm thanh là sự truyền rung động nối tiếp chứ không phải vật thể bay đi",
+            "simpleNoteEn": "Core mechanical wave concept."
+          },
+          {
+            "chunkEn": "hand off the vibration to the next particle",
+            "roleOrMeaningVi": "ví von sinh động việc va chạm truyền dao động giữa các phân tử kế tiếp",
+            "simpleNoteEn": "Explains the role of molecular spacing."
+          }
+        ],
+        "viMeaning": "Âm thanh không phải là một vật thể tự di chuyển; đó là phản ứng dây chuyền của các rung động truyền từ phân tử này sang phân tử bên cạnh. Trong không khí, các phân tử khí nằm khá xa nhau nên mỗi lần va chạm mất nhiều thời gian hơn để truyền rung động sang hạt tiếp theo.",
+        "vocabNotes": [
+          {
+            "termEn": "chain reaction",
+            "meaningInContextVi": "phản ứng dây chuyền nối tiếp nhau",
+            "simpleEn": "a series of events where each step triggers the next",
+            "collocationEn": "trigger a chain reaction"
+          }
+        ]
+      },
+      {
+        "id": "w010-s2",
+        "originalEn": "Water molecules are packed tightly together and resist compression strongly, which makes liquid water far stiffer than air. Because vibrations transfer almost instantly between closely packed neighbours, sound speeds up to around 1,480 metres per second in seawater, allowing whales to communicate across vast ocean basins.",
+        "simpleEn": "Water molecules are packed close together and are hard to squeeze, so vibrations jump from one to the next very fast. That lets sound travel nearly 1,500 metres per second, helping whales call over huge distances.",
+        "meaningChunks": [
+          {
+            "chunkEn": "resist compression strongly",
+            "roleOrMeaningVi": "giải thích độ cứng đàn hồi cao của nước giúp sóng áp suất truyền nhanh hơn",
+            "simpleNoteEn": "Higher bulk modulus increases wave speed."
+          },
+          {
+            "chunkEn": "communicate across vast ocean basins",
+            "roleOrMeaningVi": "nêu ứng dụng sinh học thực tế của âm thanh dưới biển đối với cá voi",
+            "simpleNoteEn": "Connects physics to marine biology."
+          }
+        ],
+        "viMeaning": "Các phân tử nước xếp sát nhau và chống chịu lực nén rất mạnh, khiến nước lỏng có độ cứng đàn hồi lớn hơn nhiều so với không khí. Nhờ rung động truyền gần như tức thì giữa các phân tử kề cận, âm thanh đạt tốc độ khoảng 1.480 mét mỗi giây trong nước biển, giúp cá voi liên lạc qua những lưu vực đại dương rộng lớn.",
+        "vocabNotes": [
+          {
+            "termEn": "resist compression",
+            "meaningInContextVi": "chống lại sự bị ép nén",
+            "simpleEn": "to push back strongly when squeezed",
+            "collocationEn": "liquids resist compression"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Sound speed equals roughly 343 m/s in air at 20 degrees Celsius versus ~1,480-1,500 m/s in seawater because liquids have a far higher bulk modulus.",
+    "sources": [
+      {
+        "title": "Speed of Sound in Air, Water, and Solids",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w010-1",
+        "type": "cause_effect",
+        "promptEn": "Why does water feel slow to swim through yet carry sound much faster than air?",
+        "promptVi": "Vì sao nước cản chuyển động của người bơi nhưng lại truyền âm thanh nhanh hơn không khí rất nhiều?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Closely packed, hard-to-compress molecules pass mechanical vibrations between neighbours rapidly."
+          },
+          {
+            "id": "b",
+            "textEn": "Water molecules are lighter and spread further apart than gas molecules."
+          },
+          {
+            "id": "c",
+            "textEn": "Sound travels underwater as light waves rather than vibrations."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Tightly packed water molecules resist squeezing and pass vibrations quickly from one molecule to the next.",
+        "explanationVi": "Các phân tử nước xếp sát nhau và khó bị nén nên truyền rung động cơ học sang phân tử kế tiếp rất nhanh."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How does noise from cargo ships and sonar affect whales that rely on underwater sound?",
+      "Where else do engineers use underwater sound, such as mapping the seafloor?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Human ocean noise from shipping and drilling threatens marine animals. What measures can governments and shipping companies take to reduce underwater noise pollution?",
+      "speakingPart3Questions": [
+        "Why do people pay less attention to ocean pollution than air pollution?",
+        "How can technology help reduce environmental damage from global trade?"
+      ],
+      "playbookIdeaKeywords": [
+        "acoustic pollution",
+        "marine communication",
+        "shipping regulations"
+      ],
+      "playbookSentencePatterns": [
+        "Although X feels resistant to human movement, its structure accelerates Y.",
+        "Because particles sit closer together, energy transfers almost immediately."
+      ]
+    }
+  },
+  {
+    "id": "world-011",
+    "kind": "discover_world",
+    "domain": "biology",
+    "title": "How Do Vaccines Train the Immune System?",
+    "questionHookEn": "How can a tiny harmless injection prepare your body to defeat a dangerous virus years later?",
+    "questionHookVi": "Làm thế nào một mũi tiêm nhỏ vô hại lại có thể huấn luyện cơ thể đánh bại một loại virus nguy hiểm nhiều năm sau đó?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-030",
+    "sections": [
+      {
+        "id": "w011-s1",
+        "originalEn": "When a real virus invades for the first time, the immune system needs several days to identify the intruder and build tailored weapons against it. During that delay, the infection can multiply rapidly and cause severe illness.",
+        "simpleEn": "The first time a real germ enters your body, your immune system needs days to learn how to fight it. In that time, the germ can grow fast and make you very sick.",
+        "meaningChunks": [
+          {
+            "chunkEn": "build tailored weapons against it",
+            "roleOrMeaningVi": "diễn tả việc hệ miễn dịch chế tạo kháng thể và tế bào chuyên biệt khớp riêng với từng mầm bệnh",
+            "simpleNoteEn": "Metaphor for specific antibodies and T cells."
+          },
+          {
+            "chunkEn": "During that delay, the infection can multiply rapidly",
+            "roleOrMeaningVi": "chỉ khoảng thời gian nguy hiểm khi cơ thể chưa kịp phản ứng đặc hiệu",
+            "simpleNoteEn": "Explains why first infections are risky."
+          }
+        ],
+        "viMeaning": "Khi một loại virus thật xâm nhập lần đầu, hệ miễn dịch cần vài ngày để nhận diện kẻ lạ mặt và tạo ra vũ khí chuyên biệt chống lại nó. Trong khoảng thời gian trễ đó, tác nhân gây bệnh có thể nhân lên nhanh chóng và gây bệnh nặng.",
+        "vocabNotes": [
+          {
+            "termEn": "tailored weapons",
+            "meaningInContextVi": "vũ khí đặc hiệu được thiết kế riêng cho từng mục tiêu",
+            "simpleEn": "specialized defenses matched to one target",
+            "collocationEn": "tailored immune response"
+          }
+        ]
+      },
+      {
+        "id": "w011-s2",
+        "originalEn": "A vaccine acts like a safe training drill by showing the immune system a weakened germ, a harmless protein fragment, or genetic instructions for making that fragment. Immune cells practice recognizing the target and leave behind long-lived memory cells, so any future encounter triggers a swift defense before symptoms take hold.",
+        "simpleEn": "A vaccine gives your body safe practice using a harmless piece or weakened form of a germ. Your immune system stores memory cells, so if the real germ ever arrives, it stops the threat fast.",
+        "meaningChunks": [
+          {
+            "chunkEn": "acts like a safe training drill",
+            "roleOrMeaningVi": "ví vắc-xin như buổi diễn tập an toàn giúp cơ thể làm quen trước khi gặp mối nguy thật",
+            "simpleNoteEn": "Clear analogy for immunization."
+          },
+          {
+            "chunkEn": "leave behind long-lived memory cells",
+            "roleOrMeaningVi": "chỉ tế bào trí nhớ tồn tại lâu dài để nhận diện ngay lập tức nếu mầm bệnh quay lại",
+            "simpleNoteEn": "Core basis of lasting immunity."
+          }
+        ],
+        "viMeaning": "Vắc-xin đóng vai trò như một buổi diễn tập an toàn khi đưa cho hệ miễn dịch làm quen với mầm bệnh đã làm yếu, một mảnh protein vô hại hoặc hướng dẫn di truyền để tạo mảnh đó. Các tế bào miễn dịch tập nhận diện mục tiêu và để lại tế bào trí nhớ sống lâu, nhờ vậy lần chạm trán thật sau này sẽ kích hoạt phản ứng phòng thủ tức thì trước khi triệu chứng kịp bùng phát.",
+        "vocabNotes": [
+          {
+            "termEn": "memory cells",
+            "meaningInContextVi": "tế bào ghi nhớ miễn dịch",
+            "simpleEn": "immune cells that remember a past germ for years",
+            "collocationEn": "long-lived memory cells"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Vaccines stimulate adaptive B-cell and T-cell immunological memory without causing full-blown disease, dramatically reducing infection severity and mortality.",
+    "sources": [
+      {
+        "title": "How Vaccines Work",
+        "publisher": "WHO",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w011-1",
+        "type": "inference",
+        "promptEn": "Why do people rarely fall severely ill from a disease after effective vaccination?",
+        "promptVi": "Vì sao người đã tiêm vắc-xin hiệu quả hiếm khi mắc bệnh nặng khi gặp mầm bệnh thật?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Memory cells already know the target and launch a rapid immune response immediately."
+          },
+          {
+            "id": "b",
+            "textEn": "Vaccines coat the outside of the skin so viruses bounce off."
+          },
+          {
+            "id": "c",
+            "textEn": "Vaccines replace blood cells permanently with synthetic medicine."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Immune memory cells remember the harmless training target and react fast before a real virus can multiply.",
+        "explanationVi": "Tế bào trí nhớ đã nhận diện sẵn mục tiêu từ lần tập dượt nên phản ứng rất nhanh trước khi virus thật kịp nhân lên."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why is public trust and clear science communication essential for national vaccination programs?",
+      "How does high community immunity protect people who cannot receive certain vaccines for medical reasons?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Preventive healthcare such as vaccination and regular screening often receives less media attention than emergency hospital treatment. Should governments prioritize prevention?",
+      "speakingPart3Questions": [
+        "Why is preventing disease usually cheaper for society than treating advanced illness?",
+        "How can health authorities address misinformation online effectively?"
+      ],
+      "playbookIdeaKeywords": [
+        "immunological memory",
+        "preventive medicine",
+        "public health trust"
+      ],
+      "playbookSentencePatterns": [
+        "By simulating a threat safely in advance, X prepares the system for real challenges.",
+        "Rather than waiting for damage to spread, preventive measures shorten response time."
+      ]
+    }
+  },
+  {
+    "id": "world-012",
+    "kind": "discover_world",
+    "domain": "human_body",
+    "title": "Why Do We Yawn, and Why Is It Contagious?",
+    "questionHookEn": "Why does simply reading about a yawn or seeing a stranger yawn across a train make you want to yawn too?",
+    "questionHookVi": "Vì sao chỉ cần đọc về cái ngáp hay thấy một người lạ ngáp ở phía bên kia toa tàu cũng khiến bạn muốn ngáp theo?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-031",
+    "sections": [
+      {
+        "id": "w012-s1",
+        "originalEn": "Yawning used to be explained purely as a way to take in extra oxygen, yet experiments show that breathing pure oxygen does not stop people from yawning. Modern research points instead to brain cooling and state transitions: a deep stretch of the jaw and cool air intake help regulate brain temperature when we feel drowsy or bored.",
+        "simpleEn": "People once thought yawning only brought in extra oxygen, but tests proved that wrong. Scientists now think yawning helps cool the brain slightly and wake it up when we get sleepy or bored.",
+        "meaningChunks": [
+          {
+            "chunkEn": "used to be explained purely as",
+            "roleOrMeaningVi": "nêu giả thuyết cũ trước khi trình bày bằng chứng khoa học cập nhật hơn",
+            "simpleNoteEn": "Contrasts past myth with current findings."
+          },
+          {
+            "chunkEn": "regulate brain temperature when we feel drowsy or bored",
+            "roleOrMeaningVi": "chỉ cơ chế điều hòa nhiệt độ não và chuyển trạng thái tỉnh táo",
+            "simpleNoteEn": "Leading thermoregulation hypothesis."
+          }
+        ],
+        "viMeaning": "Ngáp từng được giải thích đơn thuần là cách hít thêm oxy, nhưng các thí nghiệm cho thấy hít thở oxy tinh khiết cũng không làm người ta ngừng ngáp. Nghiên cứu hiện đại hướng tới cơ chế làm mát não và chuyển đổi trạng thái: cử động há rộng hàm kết hợp luồng khí mát giúp điều hòa nhiệt độ não khi chúng ta buồn ngủ hoặc chán nản.",
+        "vocabNotes": [
+          {
+            "termEn": "regulate",
+            "meaningInContextVi": "điều hòa, giữ ở mức ổn định",
+            "simpleEn": "to control and keep something balanced",
+            "collocationEn": "regulate brain temperature"
+          }
+        ]
+      },
+      {
+        "id": "w012-s2",
+        "originalEn": "Contagious yawning appears linked to social empathy and mirror networks in the brain, a trait also seen in chimpanzees and domestic dogs. When we see someone yawn, our brain automatically mirrors the action, which may once have helped early human groups synchronize alertness together.",
+        "simpleEn": "Catching a yawn from someone else seems connected to social empathy. When we see another person yawn, our brain copies it automatically, which may have helped early groups stay alert at the same time.",
+        "meaningChunks": [
+          {
+            "chunkEn": "linked to social empathy and mirror networks",
+            "roleOrMeaningVi": "kết nối hiện tượng ngáp lây với khả năng đồng cảm và phản chiếu hành vi xã hội",
+            "simpleNoteEn": "Explains why yawning spreads between individuals."
+          },
+          {
+            "chunkEn": "synchronize alertness together",
+            "roleOrMeaningVi": "giả thuyết tiến hóa cho rằng ngáp tập thể giúp cả nhóm đồng bộ mức độ tỉnh táo",
+            "simpleNoteEn": "Evolutionary social benefit."
+          }
+        ],
+        "viMeaning": "Hiện tượng ngáp lây dường như gắn với sự đồng cảm xã hội và các mạng lưới phản chiếu trong não, một đặc điểm cũng thấy ở tinh tinh và chó nhà. Khi ta nhìn ai đó ngáp, não tự động bắt chước hành động này, điều từng giúp các nhóm người cổ đại đồng bộ sự tỉnh táo cùng nhau.",
+        "vocabNotes": [
+          {
+            "termEn": "contagious",
+            "meaningInContextVi": "có tính lan truyền từ người này sang người khác",
+            "simpleEn": "spreading easily from one person to another",
+            "collocationEn": "contagious yawning"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Controlled studies refute the low-oxygen hypothesis and support brain thermoregulation for spontaneous yawning alongside empathy-linked neural mirroring for contagious yawning.",
+    "sources": [
+      {
+        "title": "Why Do We Yawn? Physiology and Contagion",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w012-1",
+        "type": "paraphrase_match",
+        "promptEn": "Why did scientists reject the idea that yawning is mainly caused by low oxygen?",
+        "promptVi": "Vì sao các nhà khoa học bác bỏ ý kiến cho rằng ngáp chủ yếu do thiếu oxy?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Experiments showed that breathing pure oxygen does not reduce yawning."
+          },
+          {
+            "id": "b",
+            "textEn": "Humans do not use their lungs when they yawn."
+          },
+          {
+            "id": "c",
+            "textEn": "Only animals that live underwater ever yawn."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Testing people with pure oxygen did not stop yawning, showing another mechanism is involved.",
+        "explanationVi": "Thử nghiệm cho người tham gia thở oxy tinh khiết không làm giảm ngáp, chứng tỏ nguyên nhân nằm ở cơ chế khác."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do people often feel embarrassed when they yawn during a meeting or lecture?",
+      "What other human habits spread unconsciously in a group?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "People spend hours in warm, poorly ventilated classrooms and offices, reducing concentration. How does physical environment affect mental performance?",
+      "speakingPart3Questions": [
+        "Why do human beings often copy body language from people around them?",
+        "What small changes in a study space help learners stay focused?"
+      ],
+      "playbookIdeaKeywords": [
+        "social mirroring",
+        "mental alertness",
+        "indoor environment"
+      ],
+      "playbookSentencePatterns": [
+        "X used to be explained as A, yet controlled tests point instead to B.",
+        "This automatic response may once have helped groups coordinate Y."
+      ]
+    }
+  },
+  {
+    "id": "world-013",
+    "kind": "discover_world",
+    "domain": "neuroscience",
+    "title": "Why Do We Remember Embarrassing Moments So Clearly?",
+    "questionHookEn": "You forget what you ate last Tuesday, yet one awkward mistake from five years ago still replays in vivid detail. Why?",
+    "questionHookVi": "Bạn quên mất thứ Ba tuần trước mình đã ăn gì, nhưng một sự cố ngượng ngùng từ năm năm trước vẫn hiện lên rõ mồn một. Vì sao?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-013",
+    "sections": [
+      {
+        "id": "w013-s1",
+        "originalEn": "Your brain cannot afford to store every ordinary lunch or bus ride in sharp detail, so routine events fade quickly. However, when something triggers sudden embarrassment, shock, or fear, the amygdala, an almond-shaped emotional hub, fires stress chemicals that flag the moment as high priority.",
+        "simpleEn": "Your brain drops boring daily details to save space. When you feel sudden shock or embarrassment, an emotional centre called the amygdala sends stress signals that mark the event as important.",
+        "meaningChunks": [
+          {
+            "chunkEn": "cannot afford to store every ordinary lunch or bus ride",
+            "roleOrMeaningVi": "diễn tả giới hạn chọn lọc của trí nhớ: não phải bỏ qua chi tiết thường nhật để tiết kiệm tài nguyên",
+            "simpleNoteEn": "Explains adaptive forgetting."
+          },
+          {
+            "chunkEn": "flag the moment as high priority",
+            "roleOrMeaningVi": "ví von cách hạch hạnh nhân đánh dấu sự kiện giàu cảm xúc để ưu tiên lưu giữ lâu dài",
+            "simpleNoteEn": "Emotional tagging mechanism."
+          }
+        ],
+        "viMeaning": "Bộ não không thể lưu giữ mọi bữa trưa hay chuyến xe bình thường ở độ sắc nét cao, nên các sự kiện lặp lại mờ dần rất nhanh. Tuy nhiên, khi một tình huống gây ngượng ngùng, sốc hoặc sợ hãi đột ngột, hạch hạnh nhân (trung tâm cảm xúc hình quả hạnh) tiết ra các chất hóa học căng thẳng đánh dấu khoảnh khắc đó ở mức ưu tiên cao.",
+        "vocabNotes": [
+          {
+            "termEn": "high priority",
+            "meaningInContextVi": "mức độ ưu tiên cao",
+            "simpleEn": "something treated as very important",
+            "collocationEn": "flag as high priority"
+          }
+        ]
+      },
+      {
+        "id": "w013-s2",
+        "originalEn": "That chemical signal instructs the hippocampus to encode the scene more deeply, preserving voices, faces, and awkward words. From an evolutionary standpoint, remembering social blunders helped early humans avoid repeating mistakes that could damage group trust.",
+        "simpleEn": "Those signals tell the memory centre to save the scene clearly. In human history, remembering social mistakes helped people avoid losing the trust of their group.",
+        "meaningChunks": [
+          {
+            "chunkEn": "instructs the hippocampus to encode the scene more deeply",
+            "roleOrMeaningVi": "chỉ sự phối hợp giữa trung tâm cảm xúc và vùng hồi hải mã trong việc khắc sâu ký ức",
+            "simpleNoteEn": "Amygdala-hippocampus interaction."
+          },
+          {
+            "chunkEn": "avoid repeating mistakes that could damage group trust",
+            "roleOrMeaningVi": "nêu ý nghĩa sinh tồn xã hội: tránh lặp lại lỗi giao tiếp có thể làm rạn nứt quan hệ cộng đồng",
+            "simpleNoteEn": "Evolutionary reason for social memory bias."
+          }
+        ],
+        "viMeaning": "Tín hiệu hóa học đó lệnh cho vùng hồi hải mã mã hóa khung cảnh sâu hơn, lưu giữ cả giọng nói, khuôn mặt lẫn những câu nói lỡ lời. Xét theo góc độ tiến hóa, việc nhớ kỹ các lỗi lầm xã hội giúp người xưa tránh lặp lại sai sót có thể làm tổn hại lòng tin trong cộng đồng.",
+        "vocabNotes": [
+          {
+            "termEn": "social blunder",
+            "meaningInContextVi": "lỗi ứng xử vụng về trong giao tiếp",
+            "simpleEn": "an embarrassing mistake made in front of others",
+            "collocationEn": "remember a social blunder"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Neuroscience research confirms that amygdala arousal modulates hippocampal memory consolidation via noradrenaline and stress hormones.",
+    "sources": [
+      {
+        "title": "Emotion and Memory Consolidation",
+        "publisher": "NIH",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w013-1",
+        "type": "cause_effect",
+        "promptEn": "Why does an awkward social event stay clearer in memory than an ordinary lunch?",
+        "promptVi": "Vì sao một sự cố xã hội ngượng ngùng lại lưu lại trong trí nhớ rõ hơn một bữa trưa bình thường?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Emotional arousal from the amygdala prompts the hippocampus to encode the event more strongly."
+          },
+          {
+            "id": "b",
+            "textEn": "Routine lunches are stored outside the brain in muscle tissue."
+          },
+          {
+            "id": "c",
+            "textEn": "The hippocampus erases positive memories whenever we feel embarrassed."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Strong emotion activates the amygdala, which strengthens memory encoding in the hippocampus.",
+        "explanationVi": "Cảm xúc mạnh kích hoạt hạch hạnh nhân, từ đó thúc đẩy vùng hồi hải mã mã hóa ký ức sâu và bền hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Knowing why the brain replays awkward moments, how can people judge themselves more kindly?",
+      "Why do stories with strong emotion help language learners remember new phrases better?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Fear of making mistakes often stops students from speaking a foreign language in public. What causes this anxiety, and how can teachers reduce it?",
+      "speakingPart3Questions": [
+        "Why do people remember emotional experiences longer than neutral facts?",
+        "How can classrooms become safer places for learners to make errors?"
+      ],
+      "playbookIdeaKeywords": [
+        "emotional salience",
+        "fear of embarrassment",
+        "supportive feedback"
+      ],
+      "playbookSentencePatterns": [
+        "While routine events fade quickly, emotionally charged moments are marked as priority.",
+        "From an evolutionary perspective, remembering X helped humans protect Y."
+      ]
+    }
+  },
+  {
+    "id": "world-014",
+    "kind": "discover_world",
+    "domain": "psychology",
+    "title": "Why Does Time Seem to Slow Down in New Places?",
+    "questionHookEn": "Why does a four-day trip to an unfamiliar city feel huge in your memory, while four ordinary workweeks vanish in a blink?",
+    "questionHookVi": "Vì sao một chuyến đi bốn ngày tới thành phố xa lạ lại tạo cảm giác dài lâu trong ký ức, còn bốn tuần đi làm bình thường lại trôi qua trong chớp mắt?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-012",
+    "sections": [
+      {
+        "id": "w014-s1",
+        "originalEn": "Psychologists distinguish between how quickly time feels while it is passing and how long a period looks afterward in memory. During a routine week, your brain runs largely on autopilot, compressing repetitive commutes and familiar desks into very few distinct memories.",
+        "simpleEn": "Your mind judges time differently in the moment versus looking back later. During a normal routine week, your brain works on autopilot and saves very few separate memories.",
+        "meaningChunks": [
+          {
+            "chunkEn": "distinguish between how quickly time feels while it is passing and how long a period looks afterward",
+            "roleOrMeaningVi": "phân biệt hai chiều cảm nhận thời gian: lúc đang trải qua và khi hồi tưởng lại",
+            "simpleNoteEn": "Prospective vs retrospective time perception."
+          },
+          {
+            "chunkEn": "compressing repetitive commutes and familiar desks",
+            "roleOrMeaningVi": "chỉ cơ chế nén các hoạt động lặp đi lặp lại khiến tuần lễ trôi đi không dấu ấn",
+            "simpleNoteEn": "Explains why routine feels short in hindsight."
+          }
+        ],
+        "viMeaning": "Các nhà tâm lý học phân biệt giữa cảm giác thời gian trôi nhanh thế nào ngay lúc đang diễn ra và quãng thời gian ấy trông dài ra sao khi nhìn lại trong ký ức. Trong một tuần làm việc quen thuộc, não bộ vận hành gần như tự động, nén gọn những quãng đường đi làm lặp lại và bàn làm việc thân quen thành rất ít ký ức tách biệt.",
+        "vocabNotes": [
+          {
+            "termEn": "run on autopilot",
+            "meaningInContextVi": "hoạt động theo thói quen máy móc mà không cần chú ý cao",
+            "simpleEn": "to do familiar tasks without conscious effort",
+            "collocationEn": "operate on autopilot"
+          }
+        ]
+      },
+      {
+        "id": "w014-s2",
+        "originalEn": "In an unfamiliar city, every street sign, smell, and conversation demands active attention, creating a dense trail of fresh episodic memories. When you later glance back at that rich shelf of snapshots, your brain estimates that a longer stretch of time must have passed, explaining why childhood summers also felt endless.",
+        "simpleEn": "In a new place, you pay close attention to new sights and sounds, so your brain saves lots of detailed memories. Later, seeing so many stored moments tricks your mind into feeling the trip lasted much longer.",
+        "meaningChunks": [
+          {
+            "chunkEn": "creating a dense trail of fresh episodic memories",
+            "roleOrMeaningVi": "tạo ra chuỗi dày đặc các ký ức sự kiện mới mẻ do sự chú ý cao độ",
+            "simpleNoteEn": "High novelty produces high memory density."
+          },
+          {
+            "chunkEn": "estimates that a longer stretch of time must have passed",
+            "roleOrMeaningVi": "giải thích cách não suy luận độ dài thời gian dựa trên số lượng ký ức được lưu",
+            "simpleNoteEn": "Retrospective duration judgment."
+          }
+        ],
+        "viMeaning": "Ở một thành phố xa lạ, từng biển chỉ đường, mùi hương và cuộc trò chuyện đều đòi hỏi sự chú ý chủ động, tạo nên một chuỗi dày đặc các ký ức sự kiện mới mẻ. Khi sau này ngoái nhìn lại kho ảnh ký ức phong phú đó, não bộ ước lượng rằng hẳn một khoảng thời gian dài đã trôi qua, điều này cũng lý giải vì sao những mùa hè tuổi thơ từng dài bất tận.",
+        "vocabNotes": [
+          {
+            "termEn": "episodic memory",
+            "meaningInContextVi": "ký ức về các sự kiện và trải nghiệm cá nhân",
+            "simpleEn": "memories of specific events you personally lived through",
+            "collocationEn": "fresh episodic memories"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Cognitive psychology studies on the oddball effect and retrospective duration show that perceived past duration correlates strongly with memory density and novelty.",
+    "sources": [
+      {
+        "title": "Time Perception and Memory Density",
+        "publisher": "Cambridge Science",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w014-1",
+        "type": "inference",
+        "promptEn": "According to the passage, how can an adult make their year feel fuller in hindsight?",
+        "promptVi": "Theo bài đọc, làm thế nào một người trưởng thành có thể khiến năm tháng của mình có cảm giác đầy đặn hơn khi nhìn lại?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "By regularly seeking new experiences that break routines and form distinct memories."
+          },
+          {
+            "id": "b",
+            "textEn": "By repeating the exact same daily schedule without any variation."
+          },
+          {
+            "id": "c",
+            "textEn": "By removing all clocks and calendars from their home."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Novelty builds denser memories, which makes past periods feel richer and longer when recalled.",
+        "explanationVi": "Trải nghiệm mới tạo ra mật độ ký ức dày hơn, giúp quãng thời gian đã qua trở nên phong phú và dài lâu hơn khi hồi tưởng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do people often feel that years pass faster as they get older?",
+      "Can learning a new skill at home create a similar memory boost to travelling?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Many workers feel trapped in repetitive daily routines that reduce happiness and creativity. Why does routine have this effect, and how can individuals and employers keep work engaging?",
+      "speakingPart3Questions": [
+        "Why do childhood experiences often seem more vivid than adult ones?",
+        "Is travel the best way to gain new perspectives, or can local exploration achieve the same thing?"
+      ],
+      "playbookIdeaKeywords": [
+        "cognitive novelty",
+        "memory density",
+        "work-life balance"
+      ],
+      "playbookSentencePatterns": [
+        "Psychologists distinguish between X in the moment and Y in retrospect.",
+        "When every detail demands attention, the brain records a far denser timeline."
+      ]
+    }
+  },
+  {
+    "id": "world-015",
+    "kind": "discover_world",
+    "domain": "nature",
+    "title": "How Do Trees Share Nutrients Underground?",
+    "questionHookEn": "Below a quiet forest floor, how do towering trees trade water and sugars with their neighbours?",
+    "questionHookVi": "Bên dưới nền rừng tĩnh lặng, làm sao những cây cổ thụ có thể trao đổi nước và đường với các cây lân cận?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-014",
+    "sections": [
+      {
+        "id": "w015-s1",
+        "originalEn": "Most forest trees do not absorb soil nutrients alone; their roots partner with thread-like fungi called mycorrhizae. The fungi weave a microscopic web through the soil, collecting phosphorus, nitrogen, and water far beyond the reach of bare tree roots.",
+        "simpleEn": "Tree roots rarely work alone. They team up with tiny underground fungi that spread like fine threads through the soil, bringing back water and minerals the roots cannot reach on their own.",
+        "meaningChunks": [
+          {
+            "chunkEn": "partner with thread-like fungi called mycorrhizae",
+            "roleOrMeaningVi": "mô tả mối quan hệ cộng sinh giữa rễ cây và nấm sợi trong đất",
+            "simpleNoteEn": "Introduces mycorrhizal symbiosis."
+          },
+          {
+            "chunkEn": "far beyond the reach of bare tree roots",
+            "roleOrMeaningVi": "nhấn mạnh mạng nấm mở rộng phạm vi hút dinh dưỡng vượt xa rễ trần của cây",
+            "simpleNoteEn": "Explains why the partnership helps trees."
+          }
+        ],
+        "viMeaning": "Phần lớn cây rừng không tự hấp thụ dinh dưỡng trong đất một mình; rễ của chúng hợp tác với các loài nấm dạng sợi gọi là nấm rễ. Nấm đan thành mạng lưới siêu nhỏ trong đất, thu gom phốt pho, nitơ và nước ở những nơi vượt xa tầm với của rễ cây trần.",
+        "vocabNotes": [
+          {
+            "termEn": "microscopic web",
+            "meaningInContextVi": "mạng lưới siêu nhỏ nhìn bằng kính hiển vi",
+            "simpleEn": "a net of tiny threads too small to see clearly without magnification",
+            "collocationEn": "weave a microscopic web"
+          }
+        ]
+      },
+      {
+        "id": "w015-s2",
+        "originalEn": "In return, sunlit canopy trees feed these fungi carbon-rich sugars made by photosynthesis. Because one fungal network often connects multiple trees, carbon and chemical warning signals can flow from well-lit trees toward shaded seedlings, though scientists note that fungal survival needs also shape where resources go.",
+        "simpleEn": "In exchange, tall trees share sugars from their leaves with the fungi. Since the same fungal threads link different trees, nutrients and chemical warnings can sometimes move to shaded young trees, shaped by both tree and fungal needs.",
+        "meaningChunks": [
+          {
+            "chunkEn": "In return, sunlit canopy trees feed these fungi",
+            "roleOrMeaningVi": "chỉ sự trao đổi hai chiều: cây cung cấp đường để đổi lấy khoáng chất và nước",
+            "simpleNoteEn": "Mutualistic exchange."
+          },
+          {
+            "chunkEn": "though scientists note that fungal survival needs also shape where resources go",
+            "roleOrMeaningVi": "mệnh đề nhượng bộ giữ tính chính xác khoa học, tránh nhân hóa quá mức mạng lưới rừng",
+            "simpleNoteEn": "Reflects nuanced current ecology research."
+          }
+        ],
+        "viMeaning": "Đổi lại, các cây tầng tán đón nắng cung cấp cho nấm nguồn đường giàu carbon tạo ra từ quang hợp. Vì một mạng lưới nấm thường nối nhiều cây với nhau, carbon và tín hiệu cảnh báo hóa học có thể luân chuyển từ cây đủ sáng sang cây non dưới tán râm, dù các nhà khoa học lưu ý nhu cầu sinh tồn của chính nấm cũng chi phối dòng tài nguyên này.",
+        "vocabNotes": [
+          {
+            "termEn": "shaded seedlings",
+            "meaningInContextVi": "những cây non mọc dưới bóng râm",
+            "simpleEn": "young plants growing under larger trees in low light",
+            "collocationEn": "support shaded seedlings"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Isotope-tracing studies confirm bidirectional carbon and nutrient exchange between trees and mycorrhizal fungi, with active scientific debate over the extent of direct tree-to-tree altruism versus fungal-driven allocation.",
+    "sources": [
+      {
+        "title": "Mycorrhizal Networks in Forest Ecosystems",
+        "publisher": "Royal Society",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w015-1",
+        "type": "paraphrase_match",
+        "promptEn": "What do trees give to mycorrhizal fungi in exchange for water and soil minerals?",
+        "promptVi": "Cây cối cung cấp gì cho nấm rễ để đổi lấy nước và khoáng chất từ đất?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Carbon-rich sugars produced through photosynthesis in sunlit leaves."
+          },
+          {
+            "id": "b",
+            "textEn": "Fallen stones and coarse sand pulled up by the bark."
+          },
+          {
+            "id": "c",
+            "textEn": "Direct sunlight beams guided down hollow wooden pipes."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Trees produce sugars from sunlight and share some of that carbon with underground fungi.",
+        "explanationVi": "Cây tạo ra đường nhờ quang hợp và chia sẻ nguồn carbon đó cho nấm sống dưới đất."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do monoculture tree plantations often grow less resilient than diverse natural forests?",
+      "What can human communities learn from balanced biological partnerships?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Replacing natural old-growth forests with single-species commercial plantations harms biodiversity. To what extent do you agree?",
+      "speakingPart3Questions": [
+        "Why is protecting soil health just as important as planting trees above ground?",
+        "How should countries balance timber production with ecosystem conservation?"
+      ],
+      "playbookIdeaKeywords": [
+        "soil biodiversity",
+        "symbiotic networks",
+        "ecosystem resilience"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than competing purely in isolation, X and Y form a two-way exchange.",
+        "While popular metaphors highlight cooperation, researchers emphasize that biological trade-offs remain."
+      ]
+    }
+  },
+  {
+    "id": "world-016",
+    "kind": "discover_world",
+    "domain": "environment",
+    "title": "Why Do Coral Reefs Turn White When Oceans Warm?",
+    "questionHookEn": "Why does a rise of just one or two degrees in sea temperature turn a colourful coral reef ghostly white?",
+    "questionHookVi": "Vì sao nhiệt độ nước biển chỉ tăng thêm một hoặc hai độ lại đủ biến rạn san hô rực rỡ thành màu trắng bệch?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "independent",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-016",
+    "sections": [
+      {
+        "id": "w016-s1",
+        "originalEn": "A reef-building coral is actually a partnership between tiny marine animals called polyps and microscopic algae living inside their clear tissues. Those algae give corals their vivid browns, greens, and golds, and provide up to 90 percent of the coral's daily energy through photosynthesis.",
+        "simpleEn": "Corals get their bright colours and most of their food from tiny algae living inside them. The coral animals give the algae a safe home, and the algae share sugars made from sunlight.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a partnership between tiny marine animals called polyps and microscopic algae",
+            "roleOrMeaningVi": "giải thích san hô thực chất là liên minh sinh học giữa động vật polyp và tảo vi mô",
+            "simpleNoteEn": "Coral-zooxanthellae symbiosis."
+          },
+          {
+            "chunkEn": "provide up to 90 percent of the coral's daily energy",
+            "roleOrMeaningVi": "cho thấy mức độ phụ thuộc rất lớn của san hô vào nguồn năng lượng do tảo tạo ra",
+            "simpleNoteEn": "Explains why losing algae threatens survival."
+          }
+        ],
+        "viMeaning": "San hô tạo rạn thực chất là sự hợp tác giữa các sinh vật biển nhỏ bé gọi là polyp và những loài tảo vi mô sống bên trong mô trong suốt của chúng. Chính các loài tảo này mang lại màu nâu, xanh lục và vàng rực rỡ cho san hô, đồng thời cung cấp tới 90% năng lượng hằng ngày cho san hô nhờ quang hợp.",
+        "vocabNotes": [
+          {
+            "termEn": "clear tissues",
+            "meaningInContextVi": "lớp mô cơ thể trong suốt",
+            "simpleEn": "see-through body layers of the coral animal",
+            "collocationEn": "live inside clear tissues"
+          }
+        ]
+      },
+      {
+        "id": "w016-s2",
+        "originalEn": "When ocean heatwaves persist, stressed algae begin releasing harmful reactive oxygen molecules inside the host. To protect itself, the coral expels the algae, exposing the pale limestone skeleton beneath; if cooler water returns quickly, corals can recover, yet prolonged heat causes starvation and reef collapse.",
+        "simpleEn": "When seawater stays too warm, the stressed algae make harmful chemicals, so the coral pushes them out. Without the colourful algae, the white skeleton shows through, and the coral starves unless the water cools down soon.",
+        "meaningChunks": [
+          {
+            "chunkEn": "expels the algae, exposing the pale limestone skeleton beneath",
+            "roleOrMeaningVi": "mô tả cơ chế tẩy trắng: san hô đẩy tảo ra làm lộ bộ khung đá vôi trắng bên dưới",
+            "simpleNoteEn": "Defines coral bleaching physically."
+          },
+          {
+            "chunkEn": "if cooler water returns quickly, corals can recover",
+            "roleOrMeaningVi": "nhấn mạnh tẩy trắng chưa đồng nghĩa với chết ngay, vẫn có cơ hội phục hồi nếu nhiệt độ giảm kịp",
+            "simpleNoteEn": "Important scientific distinction."
+          }
+        ],
+        "viMeaning": "Khi các đợt nắng nóng đại dương kéo dài, tảo bị căng thẳng bắt đầu giải phóng các phân tử oxy phản ứng gây hại bên trong vật chủ. Để tự vệ, san hô đẩy tảo ra ngoài, để lộ bộ khung đá vôi nhợt nhạt bên dưới; nếu nước mát quay lại nhanh, san hô có thể hồi phục, nhưng nhiệt độ cao kéo dài sẽ khiến chúng chết đói và làm sụp đổ rạn san hô.",
+        "vocabNotes": [
+          {
+            "termEn": "expel",
+            "meaningInContextVi": "đẩy ra ngoài, tống xuất",
+            "simpleEn": "to force something out from inside",
+            "collocationEn": "expel symbiotic algae"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Mass coral bleaching typically triggers when sea surface temperatures exceed local summer maximums by ~1 degree Celsius for several consecutive weeks.",
+    "sources": [
+      {
+        "title": "What Is Coral Bleaching?",
+        "publisher": "NOAA",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w016-1",
+        "type": "inference",
+        "promptEn": "Is a bleached coral immediately dead?",
+        "promptVi": "Một rạn san hô bị tẩy trắng có lập tức chết ngay không?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Not immediately; it can recover its algae if ocean temperatures drop soon enough."
+          },
+          {
+            "id": "b",
+            "textEn": "Yes, turning white means the limestone skeleton dissolved completely."
+          },
+          {
+            "id": "c",
+            "textEn": "No, bleaching makes corals grow faster without needing any energy."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Bleached corals are alive but stressed and starving; quick cooling allows algae to return.",
+        "explanationVi": "San hô bị tẩy trắng vẫn còn sống nhưng đang thiếu dinh dưỡng; nếu nước dịu mát kịp thời, tảo có thể quay trở lại."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why do healthy coral reefs matter for coastal communities and fisheries far inland?",
+      "What combination of global climate action and local marine protection can give reefs a better chance?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Marine ecosystems such as coral reefs face severe damage from warming seas and coastal runoff. Who holds the main responsibility for protecting the oceans?",
+      "speakingPart3Questions": [
+        "Why do people often underestimate the economic value of marine biodiversity?",
+        "Can eco-tourism help protect reefs, or does it create extra pressure?"
+      ],
+      "playbookIdeaKeywords": [
+        "marine heatwaves",
+        "coral bleaching",
+        "coastal protection"
+      ],
+      "playbookSentencePatterns": [
+        "Although X appears resilient, a modest rise of one or two degrees can disrupt Y.",
+        "Recovery remains possible in the short term, provided that external stress eases."
+      ]
+    }
+  },
+  {
+    "id": "world-017",
+    "kind": "discover_world",
+    "domain": "geography",
+    "title": "Why Do Most Earthquakes Happen Along Narrow Belts?",
+    "questionHookEn": "Why do countries like Japan and Chile feel tremors so often while other regions remain quiet for centuries?",
+    "questionHookVi": "Vì sao những quốc gia như Nhật Bản hay Chile thường xuyên rung chuyển bởi động đất trong khi nhiều vùng khác lại yên bình suốt hàng thế kỷ?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-018",
+    "sections": [
+      {
+        "id": "w017-s1",
+        "originalEn": "Earth's rigid outer shell is not one unbroken piece; it is divided into roughly a dozen major tectonic plates floating slowly atop hotter, softer rock below. Driven by deep internal heat, these plates creep only a few centimetres per year, about as fast as your fingernails grow.",
+        "simpleEn": "Earth's rocky surface is broken into huge puzzle pieces called tectonic plates. Heat deep underground moves these plates slowly every year, at roughly the speed fingernails grow.",
+        "meaningChunks": [
+          {
+            "chunkEn": "not one unbroken piece; it is divided into roughly a dozen major tectonic plates",
+            "roleOrMeaningVi": "phác họa cấu trúc vỏ Trái Đất gồm nhiều mảng kiến tạo rời nhau thay vì một khối liền",
+            "simpleNoteEn": "Core plate tectonics picture."
+          },
+          {
+            "chunkEn": "about as fast as your fingernails grow",
+            "roleOrMeaningVi": "so sánh gần gũi giúp người đọc hình dung tốc độ dịch chuyển vài centimet mỗi năm",
+            "simpleNoteEn": "Everyday scale comparison."
+          }
+        ],
+        "viMeaning": "Lớp vỏ cứng bên ngoài Trái Đất không phải một khối liền mạch; nó được chia thành khoảng hơn mười mảng kiến tạo lớn trôi chậm rãi trên lớp đá nóng, mềm hơn bên dưới. Dưới tác động của nhiệt lượng sâu trong lòng đất, các mảng này nhích đi chỉ vài centimet mỗi năm, xấp xỉ tốc độ mọc móng tay của bạn.",
+        "vocabNotes": [
+          {
+            "termEn": "tectonic plates",
+            "meaningInContextVi": "các mảng kiến tạo tạo nên vỏ Trái Đất",
+            "simpleEn": "massive moving slabs of Earth's outer crust",
+            "collocationEn": "boundaries between tectonic plates"
+          }
+        ]
+      },
+      {
+        "id": "w017-s2",
+        "originalEn": "Along the narrow edges where plates collide, pull apart, or slide past each other, jagged rock edges lock together under immense friction. Stress builds quietly for decades until the rock suddenly snaps and slips, sending seismic waves racing outward as an earthquake.",
+        "simpleEn": "Where plate edges meet, rough rock gets stuck and builds pressure for years. When the rock finally breaks and slips, energy shoots outward and shakes the ground.",
+        "meaningChunks": [
+          {
+            "chunkEn": "lock together under immense friction",
+            "roleOrMeaningVi": "mô tả nguyên nhân năng lượng bị tích tụ tại ranh giới các mảng do ma sát giữ chặt bờ đá",
+            "simpleNoteEn": "Elastic rebound setup."
+          },
+          {
+            "chunkEn": "suddenly snaps and slips, sending seismic waves racing outward",
+            "roleOrMeaningVi": "diễn tả khoảnh khắc giải phóng năng lượng đột ngột tạo thành sóng địa chấn",
+            "simpleNoteEn": "Cause of ground shaking."
+          }
+        ],
+        "viMeaning": "Dọc theo các đường rìa hẹp nơi các mảng va chạm, tách rời hoặc trượt ngang qua nhau, những mép đá lởm chởm bị khóa chặt dưới lực ma sát khổng lồ. Ứng suất âm thầm tích tụ suốt nhiều thập kỷ cho đến khi khối đá đột ngột gãy trượt, phóng ra sóng địa chấn lan nhanh ra xung quanh tạo thành động đất.",
+        "vocabNotes": [
+          {
+            "termEn": "seismic waves",
+            "meaningInContextVi": "sóng địa chấn lan truyền qua lòng đất",
+            "simpleEn": "vibrations that travel through Earth after rock slips",
+            "collocationEn": "release seismic waves"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Global seismic catalogs confirm that over 90 percent of major earthquakes cluster along tectonic plate boundaries, especially around the Pacific Ring of Fire.",
+    "sources": [
+      {
+        "title": "Plate Tectonics and Earthquake Belts",
+        "publisher": "USGS",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w017-1",
+        "type": "cause_effect",
+        "promptEn": "Why do earthquakes tend to happen suddenly even though tectonic plates move steadily?",
+        "promptVi": "Vì sao động đất lại xảy ra đột ngột dù các mảng kiến tạo di chuyển đều đặn chậm rãi?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Friction locks rough plate edges in place until built-up stress forces a sudden slip."
+          },
+          {
+            "id": "b",
+            "textEn": "Plates stop moving completely for 100 years and then jump several kilometres."
+          },
+          {
+            "id": "c",
+            "textEn": "Heavy rainfall lubricates underground rocks only once every decade."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Friction holds plate edges stuck while stress builds up, until the rock breaks suddenly.",
+        "explanationVi": "Ma sát giữ chặt mép đá khiến ứng suất tích tụ dần cho tới khi đá bị gãy trượt đột ngột."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why are strict building codes more effective at saving lives than trying to predict the exact hour of an earthquake?",
+      "What simple preparedness steps make cities safer in seismic zones?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Natural disasters cannot be prevented, yet poor urban planning often increases human casualties. How can governments reduce disaster risks in vulnerable cities?",
+      "speakingPart3Questions": [
+        "Why do people continue living in coastal or earthquake-prone areas?",
+        "Should disaster drills be mandatory in schools and workplaces?"
+      ],
+      "playbookIdeaKeywords": [
+        "seismic resilience",
+        "building codes",
+        "disaster preparedness"
+      ],
+      "playbookSentencePatterns": [
+        "Stress accumulates gradually beneath the surface until a sudden release occurs.",
+        "While the underlying natural force cannot be stopped, engineering reduces its human toll."
+      ]
+    }
+  },
+  {
+    "id": "world-018",
+    "kind": "discover_world",
+    "domain": "everyday_science",
+    "title": "Why Does Soap Remove Grease Better Than Plain Water?",
+    "questionHookEn": "Cooking oil and water refuse to mix in a pan, so how does a drop of dish soap wash grease right down the drain?",
+    "questionHookVi": "Dầu ăn và nước không chịu hòa vào nhau trên chảo, vậy vì sao chỉ một giọt nước rửa bát lại cuốn sạch dầu mỡ trôi xuống cống?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "foundation",
+    "estimatedMinutes": 2,
+    "visualId": "vis-world-026",
+    "sections": [
+      {
+        "id": "w018-s1",
+        "originalEn": "Water molecules attract one another strongly, while oil molecules prefer sticking only to other oils, so plain water simply beads up and rolls off a greasy pan. A soap molecule solves this standoff because it is two-faced: one end loves water, while its long tail loves oil and grease.",
+        "simpleEn": "Plain water and oil push each other away, so water alone slides off greasy dishes. Soap works because each soap molecule has two different ends: one end grabs water and the other end grabs oil.",
+        "meaningChunks": [
+          {
+            "chunkEn": "solves this standoff because it is two-faced",
+            "roleOrMeaningVi": "mô tả tính chất lưỡng cực đặc biệt giúp phân tử xà phòng bắc cầu nối dầu với nước",
+            "simpleNoteEn": "Hydrophilic head and hydrophobic tail."
+          },
+          {
+            "chunkEn": "one end loves water, while its long tail loves oil",
+            "roleOrMeaningVi": "giải thích cấu trúc hai đầu trái ngược quyết định khả năng tẩy rửa",
+            "simpleNoteEn": "Simple picture of a surfactant."
+          }
+        ],
+        "viMeaning": "Các phân tử nước hút lẫn nhau rất mạnh, trong khi phân tử dầu chỉ thích bám vào dầu khác, nên nước lã chỉ vo tròn và trượt khỏi chiếc chảo dính mỡ. Phân tử xà phòng giải quyết thế bế tắc này nhờ cấu tạo hai mặt: một đầu ưa nước, còn phần đuôi dài lại ưa dầu mỡ.",
+        "vocabNotes": [
+          {
+            "termEn": "beads up",
+            "meaningInContextVi": "vo lại thành từng giọt tròn trên bề mặt",
+            "simpleEn": "forms small round drops instead of spreading flat",
+            "collocationEn": "water beads up on oil"
+          }
+        ]
+      },
+      {
+        "id": "w018-s2",
+        "originalEn": "When you scrub with soapy water, millions of soap tails bury themselves inside grease droplets while their water-loving heads point outward. They form tiny spherical cages called micelles that trap the oil inside and let flowing water rinse the entire droplet away cleanly, along with many viruses and bacteria.",
+        "simpleEn": "When you wash with soap, the oil-loving tails sink into the grease and surround it in tiny balls. The water-loving heads face outward, so running water washes the grease and germs right off your hands or plate.",
+        "meaningChunks": [
+          {
+            "chunkEn": "tiny spherical cages called micelles",
+            "roleOrMeaningVi": "hình dung các hạt cầu siêu nhỏ bọc kín giọt dầu bên trong để nước cuốn đi dễ dàng",
+            "simpleNoteEn": "Explains micelle formation."
+          },
+          {
+            "chunkEn": "along with many viruses and bacteria",
+            "roleOrMeaningVi": "liên hệ sang tác dụng vệ sinh y tế của việc rửa tay bằng xà phòng",
+            "simpleNoteEn": "Connects dishwashing chemistry to hand hygiene."
+          }
+        ],
+        "viMeaning": "Khi bạn chà rửa với nước xà phòng, hàng triệu phần đuôi ưa dầu cắm sâu vào giọt mỡ trong khi các đầu ưa nước hướng ra ngoài. Chúng tạo thành những chiếc lồng hình cầu siêu nhỏ gọi là mixen, nhốt chặt dầu ở bên trong để dòng nước chảy cuốn trôi sạch cả giọt mỡ cùng nhiều virus và vi khuẩn.",
+        "vocabNotes": [
+          {
+            "termEn": "rinse away",
+            "meaningInContextVi": "rửa trôi đi sạch sẽ",
+            "simpleEn": "to wash off completely using water",
+            "collocationEn": "rinse grease away"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Amphiphilic surfactant molecules lower surface tension and self-assemble into micelles above the critical micelle concentration, suspending nonpolar lipids in water.",
+    "sources": [
+      {
+        "title": "How Soap Works Against Grease and Microbes",
+        "publisher": "Cambridge Science",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w018-1",
+        "type": "paraphrase_match",
+        "promptEn": "How does a micelle help water wash grease off a plate?",
+        "promptVi": "Cấu trúc mixen giúp nước rửa trôi dầu mỡ khỏi đĩa bằng cách nào?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Oil-loving tails trap grease inside while water-loving heads face outward toward the rinse water."
+          },
+          {
+            "id": "b",
+            "textEn": "Soap freezes grease into solid rocks that fall off by gravity."
+          },
+          {
+            "id": "c",
+            "textEn": "Soap turns ceramic plates into porous sponges."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Soap wraps oil droplets inside spheres whose outer shell mixes easily with water.",
+        "explanationVi": "Xà phòng bọc giọt dầu vào trong lớp vỏ cầu mà mặt ngoài ưa nước, giúp nước cuốn trôi dễ dàng."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why was handwashing with plain soap and water one of the greatest public health breakthroughs in history?",
+      "Why should households still watch how much synthetic detergent enters local rivers?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Simple public hygiene habits such as handwashing save more lives than many expensive treatments. Why are basic habits sometimes overlooked in health campaigns?",
+      "speakingPart3Questions": [
+        "How can schools teach practical hygiene habits effectively to young children?",
+        "Why do people sometimes prefer expensive products over simple, proven solutions?"
+      ],
+      "playbookIdeaKeywords": [
+        "public hygiene",
+        "preventive habits",
+        "household chemistry"
+      ],
+      "playbookSentencePatterns": [
+        "Because X bridges two substances that normally repel each other, it solves Y.",
+        "Even simple daily tools rely on clever molecular design."
+      ]
+    }
+  },
+  {
+    "id": "world-019",
+    "kind": "discover_world",
+    "domain": "engineering",
+    "title": "How Do Airplanes Stay Up in the Air?",
+    "questionHookEn": "A fully loaded passenger jet weighs hundreds of tonnes, so how does invisible air hold it steady above the clouds?",
+    "questionHookVi": "Một chiếc máy bay chở khách đầy tải nặng hàng trăm tấn, vậy không khí vô hình làm sao nâng đỡ được nó bay vững vàng trên mây?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "developing",
+    "estimatedMinutes": 3,
+    "visualId": "vis-world-024",
+    "sections": [
+      {
+        "id": "w019-s1",
+        "originalEn": "Staying aloft depends on a careful balance of four forces: engines create forward thrust, air friction causes backward drag, gravity pulls the plane downward as weight, and the wings generate upward lift. To take off, engines accelerate the aircraft until enough air rushes past the wings to lift its weight.",
+        "simpleEn": "Four forces act on every plane: engines push it forward, air slows it down, gravity pulls it down, and the wings create lift. Once the plane moves fast enough down the runway, lift beats weight and it rises.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a careful balance of four forces",
+            "roleOrMeaningVi": "giới thiệu khung phân tích bốn lực cơ bản chi phối mọi chuyến bay",
+            "simpleNoteEn": "Thrust, drag, weight, and lift."
+          },
+          {
+            "chunkEn": "until enough air rushes past the wings to lift its weight",
+            "roleOrMeaningVi": "chỉ mối liên hệ giữa tốc độ chạy đà và lực nâng đủ lớn để cất cánh",
+            "simpleNoteEn": "Explains why runways are needed."
+          }
+        ],
+        "viMeaning": "Việc giữ máy bay trên không dựa vào sự cân bằng chặt chẽ của bốn lực: động cơ tạo lực đẩy về phía trước, ma sát không khí gây lực cản ngược lại, trọng lực kéo máy bay xuống như trọng lượng và đôi cánh tạo ra lực nâng hướng lên. Để cất cánh, động cơ tăng tốc máy bay cho tới khi luồng khí lướt qua cánh đủ mạnh để nâng thắng trọng lượng.",
+        "vocabNotes": [
+          {
+            "termEn": "thrust",
+            "meaningInContextVi": "lực đẩy về phía trước do động cơ tạo ra",
+            "simpleEn": "the forward pushing force from an engine",
+            "collocationEn": "generate forward thrust"
+          },
+          {
+            "termEn": "upward lift",
+            "meaningInContextVi": "lực nâng hướng lên trên",
+            "simpleEn": "the upward force that keeps an aircraft in the air",
+            "collocationEn": "generate upward lift"
+          }
+        ]
+      },
+      {
+        "id": "w019-s2",
+        "originalEn": "Wings create lift both because their curved shape and slight upward tilt speed up air passing above them, lowering top pressure, and because the angled wing deflects oncoming air downward. By Newton's third law, pushing huge masses of air downward produces an equal upward push on the wings.",
+        "simpleEn": "A wing's curved shape and slight upward angle make air above move faster with lower pressure, while also pushing air downward. Pushing air down creates an equal push upward that holds the plane in the sky.",
+        "meaningChunks": [
+          {
+            "chunkEn": "lowering top pressure, and because the angled wing deflects oncoming air downward",
+            "roleOrMeaningVi": "kết hợp cả nguyên lý chênh lệch áp suất lẫn phản lực đẩy khí xuống dưới để giải thích trọn vẹn lực nâng",
+            "simpleNoteEn": "Avoids the incomplete equal-transit-time myth."
+          },
+          {
+            "chunkEn": "produces an equal upward push on the wings",
+            "roleOrMeaningVi": "áp dụng định luật III Newton để lý giải lực nâng",
+            "simpleNoteEn": "Action-reaction in aerodynamics."
+          }
+        ],
+        "viMeaning": "Đôi cánh tạo lực nâng vừa nhờ hình dáng cong và độ nghiêng chếch nhẹ làm không khí phía trên đi nhanh hơn và giảm áp suất mặt trên, vừa nhờ góc nghiêng cánh bẻ dòng khí tới hướng xuống dưới. Theo định luật III Newton, việc đẩy một khối lượng lớn không khí xuống dưới tạo ra phản lực tương đương đẩy ngược cánh lên trên.",
+        "vocabNotes": [
+          {
+            "termEn": "deflect",
+            "meaningInContextVi": "làm đổi hướng dòng chuyển động",
+            "simpleEn": "to make moving air or objects turn in another direction",
+            "collocationEn": "deflect oncoming air downward"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Aerodynamic lift arises from pressure differences and downward momentum transfer (deflection) governed by Navier-Stokes fluid dynamics and Newton's laws.",
+    "sources": [
+      {
+        "title": "Dynamics of Flight: Four Forces and Lift",
+        "publisher": "NASA",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w019-1",
+        "type": "inference",
+        "promptEn": "Why can stunt airplanes still fly upside down for short periods?",
+        "promptVi": "Vì sao máy bay biểu diễn vẫn có thể bay lộn ngược trong thời gian ngắn?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Pilots tilt the wings at an angle that still deflects incoming air downward to create lift."
+          },
+          {
+            "id": "b",
+            "textEn": "Gravity stops pulling downward whenever a plane flips over."
+          },
+          {
+            "id": "c",
+            "textEn": "The engines switch from air pressure to magnetic levitation."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Because angle of attack deflects air downward, even an inverted wing can produce upward lift if tilted properly.",
+        "explanationVi": "Nhờ góc đón gió vẫn bẻ dòng khí xuống dưới, cánh máy bay dù lộn ngược vẫn tạo được lực nâng hướng lên nếu nghiêng đúng góc."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "How can aviation reduce its carbon emissions as global air travel grows?",
+      "In what ways has affordable air travel reshaped global culture and trade?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Air travel connects families and economies, yet it produces significant carbon emissions. Should governments raise flight taxes to encourage rail travel?",
+      "speakingPart3Questions": [
+        "Why do people still choose airplanes over high-speed trains for medium distances?",
+        "What engineering innovations could make future transport cleaner?"
+      ],
+      "playbookIdeaKeywords": [
+        "aerodynamic efficiency",
+        "aviation emissions",
+        "sustainable transport"
+      ],
+      "playbookSentencePatterns": [
+        "Flight remains possible only while lift and thrust balance weight and drag.",
+        "Two complementary mechanisms work together rather than one acting alone."
+      ]
+    }
+  },
+  {
+    "id": "world-020",
+    "kind": "discover_world",
+    "domain": "artificial_intelligence",
+    "title": "How Do Language Models Predict the Next Word?",
+    "questionHookEn": "An AI chatbot has no living brain, so how does it write fluent answers sentence by sentence?",
+    "questionHookVi": "Một chatbot AI không có bộ não sống, vậy làm sao nó có thể viết ra những câu trả lời trôi chảy từng câu một?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-022",
+    "sections": [
+      {
+        "id": "w020-s1",
+        "originalEn": "Large language models do not store memorized scripts for every possible question; instead, they break text into sub-word units called tokens and learn statistical patterns across billions of sentences. During training, the model repeatedly guesses the missing next token and adjusts millions or billions of numerical weights whenever it guesses wrong.",
+        "simpleEn": "AI language tools do not copy fixed answers from a list. They split text into small word pieces called tokens and practice guessing the next piece over huge text collections, updating internal numbers whenever they miss.",
+        "meaningChunks": [
+          {
+            "chunkEn": "do not store memorized scripts for every possible question",
+            "roleOrMeaningVi": "phủ nhận hiểu lầm rằng AI chỉ tra cứu câu trả lời viết sẵn trong kho",
+            "simpleNoteEn": "Distinguishes generative prediction from database lookup."
+          },
+          {
+            "chunkEn": "adjusts millions or billions of numerical weights whenever it guesses wrong",
+            "roleOrMeaningVi": "mô tả quá trình học bằng cách tinh chỉnh trọng số qua hàng loạt phép thử sai",
+            "simpleNoteEn": "Essence of neural network training."
+          }
+        ],
+        "viMeaning": "Các mô hình ngôn ngữ lớn không lưu sẵn kịch bản cho mọi câu hỏi có thể gặp; thay vào đó, chúng chia văn bản thành các đơn vị nhỏ hơn từ gọi là token và học quy luật thống kê trên hàng tỷ câu văn. Trong quá trình huấn luyện, mô hình lặp đi lặp lại việc đoán token tiếp theo và điều chỉnh hàng triệu tới hàng tỷ trọng số mỗi khi đoán sai.",
+        "vocabNotes": [
+          {
+            "termEn": "statistical patterns",
+            "meaningInContextVi": "các quy luật phân bố và kết hợp mang tính thống kê",
+            "simpleEn": "regular ways words tend to appear together in large text sets",
+            "collocationEn": "learn statistical patterns"
+          }
+        ]
+      },
+      {
+        "id": "w020-s2",
+        "originalEn": "When you type a prompt, a mechanism called self-attention weighs how strongly every earlier word relates to every other word, helping the model track grammar, tone, and topic. It then picks the next token probabilistically and repeats that loop one piece at a time, which is why fluent answers can still sound confident even when a fact is wrong.",
+        "simpleEn": "When you ask a question, attention layers check which earlier words matter most for context. The model then predicts the next word piece step by step, which explains why it writes smoothly yet can still invent incorrect facts.",
+        "meaningChunks": [
+          {
+            "chunkEn": "weighs how strongly every earlier word relates to every other word",
+            "roleOrMeaningVi": "giải thích cơ chế chú ý (self-attention) giúp mô hình nắm mạch ngữ cảnh và ngữ pháp dài",
+            "simpleNoteEn": "Core idea of Transformer attention."
+          },
+          {
+            "chunkEn": "fluent answers can still sound confident even when a fact is wrong",
+            "roleOrMeaningVi": "chỉ rõ hạn chế cố hữu: dự đoán ngôn ngữ mượt mà không tự động bảo đảm tính xác thực",
+            "simpleNoteEn": "Explains AI hallucinations logically."
+          }
+        ],
+        "viMeaning": "Khi bạn nhập câu lệnh, cơ chế tự chú ý sẽ đánh giá mức độ liên kết giữa mọi từ đứng trước với nhau, giúp mô hình bám sát ngữ pháp, sắc thái và chủ đề. Sau đó nó chọn token tiếp theo theo xác suất và lặp lại vòng này từng mảnh một, lý giải vì sao câu trả lời trôi chảy vẫn có thể nghe rất tự tin ngay cả khi sai sự thật.",
+        "vocabNotes": [
+          {
+            "termEn": "probabilistically",
+            "meaningInContextVi": "theo xác suất thống kê",
+            "simpleEn": "by choosing among likely options using probabilities",
+            "collocationEn": "select tokens probabilistically"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Transformer-based large language models use sub-word tokenization, self-attention layers, and autoregressive next-token probability distributions.",
+    "sources": [
+      {
+        "title": "Large Language Models and Transformer Architecture",
+        "publisher": "Cambridge Science",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w020-1",
+        "type": "cause_effect",
+        "promptEn": "Why can a language model produce a smooth, confident-sounding paragraph that contains a false fact?",
+        "promptVi": "Vì sao một mô hình ngôn ngữ có thể viết ra đoạn văn trôi chảy, nghe đầy tự tin nhưng lại chứa thông tin sai sự thật?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "It predicts likely next word pieces from patterns rather than verifying truth against physical reality."
+          },
+          {
+            "id": "b",
+            "textEn": "It intentionally lies whenever users ask short questions."
+          },
+          {
+            "id": "c",
+            "textEn": "It cannot read more than two words of a user's prompt at a time."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Next-token prediction optimizes fluency and plausibility, not real-world fact checking.",
+        "explanationVi": "Cơ chế dự đoán từ tiếp theo tối ưu hóa sự trôi chảy và hợp ngữ cảnh chứ không tự kiểm chứng sự thật ngoài đời."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "What skills remain essential for human writers and researchers in an era of fluent AI text?",
+      "How should schools teach students to verify AI-generated claims responsibly?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Artificial intelligence tools can now draft essays and summarize reports in seconds. Does this technology weaken students' critical thinking, or can schools adapt it productively?",
+      "speakingPart3Questions": [
+        "Why is checking original sources more important than ever when reading online text?",
+        "Which human jobs rely heavily on judgment that statistical prediction cannot easily replace?"
+      ],
+      "playbookIdeaKeywords": [
+        "probabilistic prediction",
+        "source verification",
+        "critical literacy"
+      ],
+      "playbookSentencePatterns": [
+        "Rather than understanding truth directly, the system estimates what plausibly follows.",
+        "Fluency of phrasing should never be mistaken for factual accuracy."
+      ]
+    }
+  },
+  {
+    "id": "world-021",
+    "kind": "discover_world",
+    "domain": "mathematics",
+    "title": "Why Do Honeybees Build Hexagonal Cells?",
+    "questionHookEn": "Without a ruler or calculator, how did honeybees settle on the exact shape that saves the most wax?",
+    "questionHookVi": "Không có thước kẻ hay máy tính, làm sao loài ong mật lại chọn được đúng hình dạng giúp tiết kiệm sáp nhất?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-023",
+    "sections": [
+      {
+        "id": "w021-s1",
+        "originalEn": "Honeybees invest enormous energy eating honey to secrete beeswax, so wasting wax on thick walls or empty gaps would hurt the colony. Only three regular polygons can tile a flat wall without leaving gaps: equilateral triangles, squares, and regular hexagons.",
+        "simpleEn": "Making beeswax takes a lot of energy for bees, so they cannot waste space or material. Out of all equal-sided shapes, only triangles, squares, and hexagons fit together neatly with zero gaps.",
+        "meaningChunks": [
+          {
+            "chunkEn": "invest enormous energy eating honey to secrete beeswax",
+            "roleOrMeaningVi": "nêu cái giá sinh học đắt đỏ của sáp ong để giải thích áp lực tối ưu vật liệu",
+            "simpleNoteEn": "Biological cost drives geometric efficiency."
+          },
+          {
+            "chunkEn": "tile a flat wall without leaving gaps",
+            "roleOrMeaningVi": "chỉ bài toán lát kín mặt phẳng không để thừa khe hở lãng phí",
+            "simpleNoteEn": "Regular tessellation constraint."
+          }
+        ],
+        "viMeaning": "Ong mật phải tiêu tốn rất nhiều năng lượng từ việc ăn mật để tiết ra sáp, nên lãng phí sáp vào các vách dày hoặc khoảng hở sẽ gây bất lợi cho cả đàn. Chỉ có ba đa giác đều lát kín được mặt phẳng mà không để lại khe trống: tam giác đều, hình vuông và lục giác đều.",
+        "vocabNotes": [
+          {
+            "termEn": "tile a flat wall",
+            "meaningInContextVi": "lát kín một mặt phẳng bằng các hình lặp lại",
+            "simpleEn": "to cover a flat surface completely with fitted shapes",
+            "collocationEn": "tile without leaving gaps"
+          }
+        ]
+      },
+      {
+        "id": "w021-s2",
+        "originalEn": "Mathematicians proved in the Honeycomb Conjecture that among all shapes enclosing equal storage area, the regular hexagon requires the shortest total wall perimeter. Intriguingly, bees often start with round wax tubes whose warm, soft walls naturally pull into crisp six-sided cells through surface tension as neighbours press together.",
+        "simpleEn": "Mathematics shows that for the same room size, a hexagon uses less wall material than triangles or squares. Bees may actually begin with warm round tubes that naturally flatten into tidy hexagons as they touch.",
+        "meaningChunks": [
+          {
+            "chunkEn": "requires the shortest total wall perimeter",
+            "roleOrMeaningVi": "nêu kết luận toán học của Giả thuyết Tổ Ong: chu vi nhỏ nhất ứng với ít sáp nhất",
+            "simpleNoteEn": "Hales' Honeycomb Theorem."
+          },
+          {
+            "chunkEn": "naturally pull into crisp six-sided cells through surface tension",
+            "roleOrMeaningVi": "giải thích cơ chế vật lý giúp hình lục giác hình thành tự nhiên mà ong không cần đo đạc ý thức",
+            "simpleNoteEn": "Physics meets evolutionary efficiency."
+          }
+        ],
+        "viMeaning": "Các nhà toán học đã chứng minh trong Giả thuyết Tổ Ong rằng trong số mọi hình có cùng diện tích chứa, hình lục giác đều đòi hỏi tổng chu vi vách ngắn nhất. Điều thú vị là ong thường bắt đầu từ các ống sáp tròn, rồi vách sáp ấm mềm tự kéo thành sáu cạnh sắc nét nhờ sức căng bề mặt khi các ô kế bên ép sát vào nhau.",
+        "vocabNotes": [
+          {
+            "termEn": "perimeter",
+            "meaningInContextVi": "chu vi đường bao quanh một hình",
+            "simpleEn": "the total distance around the edge of a shape",
+            "collocationEn": "shortest total perimeter"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "Thomas Hales proved the Honeycomb Conjecture in 1999, confirming regular hexagons minimize total perimeter per unit area among equal-area planar partitions.",
+    "sources": [
+      {
+        "title": "The Honeycomb Conjecture and Geometry in Nature",
+        "publisher": "Cambridge Science",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w021-1",
+        "type": "paraphrase_match",
+        "promptEn": "Why is a regular hexagon better for honeybees than squares of the same area?",
+        "promptVi": "Vì sao hình lục giác đều tối ưu hơn hình vuông có cùng diện tích đối với ong mật?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "Hexagons use less total wall perimeter to hold the same amount of honey, saving wax."
+          },
+          {
+            "id": "b",
+            "textEn": "Squares cannot fit side by side on a flat surface without leaving wide gaps."
+          },
+          {
+            "id": "c",
+            "textEn": "Hexagonal cells prevent honey from ever hardening in winter."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Squares tile neatly too, but hexagons enclose the same area using less total wall length, so bees spend less wax.",
+        "explanationVi": "Hình vuông cũng xếp khít được, nhưng hình lục giác bao cùng diện tích bằng tổng chiều dài vách ngắn hơn, giúp tiết kiệm sáp."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Where do human engineers copy honeycomb structures in planes, packaging, or buildings?",
+      "Why does nature often produce clean mathematical patterns without conscious planning?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Engineers increasingly study biological structures such as honeycombs and bird wings to design lighter, stronger materials. Should governments invest more in biomimicry research?",
+      "speakingPart3Questions": [
+        "Why do people often think mathematics exists only in textbooks rather than in nature?",
+        "How can studying nature inspire smarter architectural design?"
+      ],
+      "playbookIdeaKeywords": [
+        "material efficiency",
+        "biomimicry",
+        "geometric optimization"
+      ],
+      "playbookSentencePatterns": [
+        "Where resources carry a high biological cost, efficiency becomes decisive.",
+        "Among all shapes fulfilling condition A, X minimizes waste by achieving B."
+      ]
+    }
+  },
+  {
+    "id": "world-022",
+    "kind": "discover_world",
+    "domain": "economics",
+    "title": "Why Does Inflation Make Cash Lose Purchasing Power?",
+    "questionHookEn": "Why can the exact same banknote buy a full basket of groceries in one decade and barely half a basket years later?",
+    "questionHookVi": "Vì sao cùng một tờ tiền giấy lại có thể mua đầy giỏ thực phẩm ở thập kỷ này nhưng nhiều năm sau chỉ mua được chưa tới nửa giỏ?",
+    "assumptionsEn": [],
+    "isThoughtExperiment": false,
+    "level": "advanced",
+    "estimatedMinutes": 4,
+    "visualId": "vis-world-020",
+    "sections": [
+      {
+        "id": "w022-s1",
+        "originalEn": "Inflation measures a broad, sustained rise in prices across everyday goods and services rather than a single item getting expensive. When total spending demand outpaces an economy's ability to supply goods, or when key costs such as energy and transport jump, sellers raise prices to cover expenses and balance demand.",
+        "simpleEn": "Inflation means prices rise across almost everything, not just one product. It often happens when buyers want more goods than factories can make, or when energy and shipping costs climb.",
+        "meaningChunks": [
+          {
+            "chunkEn": "a broad, sustained rise in prices across everyday goods and services",
+            "roleOrMeaningVi": "định nghĩa lạm phát là sự tăng giá diện rộng và kéo dài chứ không phải tăng giá đơn lẻ nhất thời",
+            "simpleNoteEn": "Distinguishes inflation from single-item price swings."
+          },
+          {
+            "chunkEn": "outpaces an economy's ability to supply goods",
+            "roleOrMeaningVi": "diễn tả cầu vượt quá cung khiến mặt bằng giá bị đẩy lên",
+            "simpleNoteEn": "Demand-pull inflation mechanism."
+          }
+        ],
+        "viMeaning": "Lạm phát đo lường sự tăng giá trên diện rộng và kéo dài ở các hàng hóa, dịch vụ thiết yếu thay vì chỉ một mặt hàng đắt lên. Khi tổng nhu cầu chi tiêu vượt quá khả năng cung ứng hàng hóa của nền kinh tế, hoặc khi các chi phí đầu vào như năng lượng và vận tải tăng vọt, người bán nâng giá để bù chi phí và cân bằng nhu cầu.",
+        "vocabNotes": [
+          {
+            "termEn": "outpace",
+            "meaningInContextVi": "tăng nhanh hơn, vượt tốc độ của cái khác",
+            "simpleEn": "to grow or move faster than something else",
+            "collocationEn": "demand outpaces supply"
+          }
+        ]
+      },
+      {
+        "id": "w022-s2",
+        "originalEn": "Even though the number printed on a banknote stays unchanged, what it commands in real goods shrinks steadily over time. That erosion explains why central banks aim for low, predictable inflation rather than high spikes or falling prices, since steady prices help households plan savings and wages fairly.",
+        "simpleEn": "The number printed on cash stays the same, yet each note buys less over time. Central banks try to keep inflation low and steady so families and businesses can plan wages and savings safely.",
+        "meaningChunks": [
+          {
+            "chunkEn": "what it commands in real goods shrinks steadily",
+            "roleOrMeaningVi": "giải thích sự sụt giảm sức mua thực tế dù mệnh giá ghi trên tờ tiền không đổi",
+            "simpleNoteEn": "Nominal value vs real purchasing power."
+          },
+          {
+            "chunkEn": "aim for low, predictable inflation rather than high spikes or falling prices",
+            "roleOrMeaningVi": "nêu mục tiêu điều hành tiền tệ: tránh cả lạm phát phi mã lẫn giảm phát gây trì trệ",
+            "simpleNoteEn": "Policy balance of central banks."
+          }
+        ],
+        "viMeaning": "Dù con số in trên tờ tiền giấy giữ nguyên, lượng hàng hóa thực tế mà nó đổi được lại thu hẹp dần theo thời gian. Sự bào mòn sức mua đó lý giải vì sao các ngân hàng trung ương hướng tới mức lạm phát thấp và dễ dự đoán thay vì tăng vọt hay giảm giá kéo dài, bởi giá cả ổn định giúp các gia đình hoạch định tiền tiết kiệm và tiền lương công bằng hơn.",
+        "vocabNotes": [
+          {
+            "termEn": "purchasing power",
+            "meaningInContextVi": "sức mua thực tế của đồng tiền",
+            "simpleEn": "the real amount of goods or services one unit of money can buy",
+            "collocationEn": "erode purchasing power"
+          }
+        ]
+      }
+    ],
+    "calculationOrScienceCheckNoteEn": "At 3 percent annual inflation, prices double roughly every 24 years (rule of 72), reducing the real purchasing power of uninvested cash by half.",
+    "sources": [
+      {
+        "title": "What Is Inflation and Why Does Price Stability Matter?",
+        "publisher": "Britannica",
+        "scopeNoteVi": "Giải thích nguyên lý phổ thông dựa trên kiến thức đã kiểm chứng."
+      }
+    ],
+    "comprehensionQuestions": [
+      {
+        "id": "mcq-w022-1",
+        "type": "inference",
+        "promptEn": "Why does keeping savings purely in physical cash under a mattress lose real value during inflation?",
+        "promptVi": "Vì sao giữ tiền tiết kiệm hoàn toàn bằng tiền mặt cất trong nhà lại mất giá trị thực khi có lạm phát?",
+        "options": [
+          {
+            "id": "a",
+            "textEn": "The printed face value stays fixed while the prices of everyday goods keep rising."
+          },
+          {
+            "id": "b",
+            "textEn": "Banks physically trim corners off old banknotes every year."
+          },
+          {
+            "id": "c",
+            "textEn": "Rising prices automatically double the amount of food a note buys."
+          }
+        ],
+        "correctOptionId": "a",
+        "explanationSimpleEn": "Nominal cash stays the same number, so higher prices mean each note buys fewer real goods.",
+        "explanationVi": "Mệnh giá tiền mặt không tăng theo giá hàng hóa, nên khi giá cả lên cao thì mỗi tờ tiền mua được ít đồ hơn."
+      }
+    ],
+    "discussionQuestionsEn": [
+      "Why should high school students learn basic concepts like inflation and compound interest?",
+      "Which groups in society feel the sharpest impact when food and rent prices rise quickly?"
+    ],
+    "ieltsBridge": {
+      "writingTask2PromptEn": "Rising living costs make it harder for young adults to save for housing and education. What are the main economic causes, and how can governments ease this pressure?",
+      "speakingPart3Questions": [
+        "Why do people worry more about rising food and energy prices than luxury goods?",
+        "Should personal finance be a compulsory subject in secondary schools?"
+      ],
+      "playbookIdeaKeywords": [
+        "purchasing power",
+        "cost-of-living pressure",
+        "financial literacy"
+      ],
+      "playbookSentencePatterns": [
+        "Although the nominal figure remains fixed, its real value erodes steadily.",
+        "Policy makers therefore seek a balance between stability and economic growth."
+      ]
+    }
+  }
+]

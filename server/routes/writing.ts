@@ -173,6 +173,7 @@ export function createWritingRoutes(
       taskId: string;
       taskType: "writing_task_1" | "writing_task_2";
       essayText: string;
+      templateContext?: string;
     };
 
     let promptEn = "";
@@ -193,6 +194,7 @@ export function createWritingRoutes(
       promptEn,
       essayText: body.essayText,
       visualDataJson,
+      templateContext: body.templateContext,
     });
     return c.json({ prompt });
   });

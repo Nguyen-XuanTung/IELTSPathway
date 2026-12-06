@@ -1,0 +1,594 @@
+{
+  "task1Prompts": [
+    {
+      "id": "ut-t1-01",
+      "groupKey": "line_graph",
+      "promptEn": "The line graph below shows average daily passenger trips on three urban transport modes in Harbor City between 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Biểu đồ đường dưới đây thể hiện số lượt di chuyển trung bình mỗi ngày trên ba phương tiện giao thông đô thị tại Harbor City từ năm 2015 đến năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "line",
+        "title": "Daily Urban Transit Trips in Harbor City (2015-2025)",
+        "xLabel": "Year",
+        "yLabel": "Daily trips (thousands)",
+        "unit": "thousand trips",
+        "xCategories": ["2015", "2017", "2019", "2021", "2023", "2025"],
+        "series": [
+          { "name": "Light Rail", "values": [82, 95, 118, 102, 136, 164] },
+          { "name": "Electric Buses", "values": [125, 120, 114, 98, 115, 132] },
+          { "name": "Shared Bicycles", "values": [18, 29, 44, 58, 72, 86] }
+        ]
+      },
+      "expectedOverviewFocusVi": "Nêu xu hướng tăng chung của cả ba loại phương tiện trong giai đoạn 2015-2025 (riêng tàu điện nhẹ và xe buýt điện có nhịp giảm năm 2021), đồng thời chỉ ra sự đổi ngôi khi tàu điện nhẹ vượt xe buýt điện để dẫn đầu từ năm 2019 trở đi còn xe đạp công cộng luôn thấp nhất nhưng tăng nhanh nhất theo tỷ lệ."
+    },
+    {
+      "id": "ut-t1-02",
+      "groupKey": "bar_chart",
+      "promptEn": "The bar chart compares the average number of hours per week spent by men and women on four unpaid household tasks in a European country in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Biểu đồ cột so sánh số giờ trung bình mỗi tuần mà nam giới và nữ giới dành cho bốn công việc gia đình không lương tại một quốc gia châu Âu năm 2023. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "bar",
+        "title": "Weekly Unpaid Household Tasks by Gender (2023)",
+        "orientation": "vertical",
+        "stacked": false,
+        "xLabel": "Household task",
+        "yLabel": "Hours per week",
+        "unit": "hours",
+        "categories": ["Cooking", "Cleaning", "Childcare", "Home Repairs"],
+        "series": [
+          { "name": "Women", "values": [8.4, 6.8, 11.2, 1.5] },
+          { "name": "Men", "values": [4.2, 3.1, 6.5, 4.9] }
+        ]
+      },
+      "expectedOverviewFocusVi": "Nhấn mạnh phụ nữ dành nhiều thời gian hơn nam giới ở ba công việc chăm sóc và nội trợ thường nhật (nấu ăn, dọn dẹp, chăm sóc con cái), trong khi nam giới chỉ vượt trội ở mảng sửa chữa nhà cửa; ngoài ra, chăm sóc con cái là hoạt động chiếm nhiều giờ nhất ở cả hai giới."
+    },
+    {
+      "id": "ut-t1-03",
+      "groupKey": "pie_chart",
+      "promptEn": "The two pie charts illustrate the percentage of municipal solid waste handled by five treatment methods in Silverlake City in 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Hai biểu đồ tròn minh họa tỷ lệ phần trăm rác thải rắn đô thị được xử lý theo năm phương thức tại Silverlake City vào năm 2005 và năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "pie",
+        "title": "Municipal Waste Treatment Methods in Silverlake City",
+        "unit": "%",
+        "panels": [
+          {
+            "label": "2005",
+            "slices": [
+              { "name": "Landfill", "value": 58 },
+              { "name": "Incineration", "value": 16 },
+              { "name": "Recycling", "value": 14 },
+              { "name": "Composting", "value": 7 },
+              { "name": "Export", "value": 5 }
+            ]
+          },
+          {
+            "label": "2025",
+            "slices": [
+              { "name": "Landfill", "value": 21 },
+              { "name": "Incineration", "value": 24 },
+              { "name": "Recycling", "value": 34 },
+              { "name": "Composting", "value": 17 },
+              { "name": "Export", "value": 4 }
+            ]
+          }
+        ]
+      },
+      "expectedOverviewFocusVi": "Nêu sự chuyển dịch lớn từ chôn lấp sang tái chế và ủ phân hữu cơ: tỷ lệ chôn lấp giảm gần ba lần từ mức áp đảo năm 2005, nhường vị trí dẫn đầu cho tái chế vào năm 2025, trong khi tỷ lệ xuất khẩu rác gần như không đổi ở mức thấp nhất."
+    },
+    {
+      "id": "ut-t1-04",
+      "groupKey": "table",
+      "promptEn": "The table below gives operational data for five regional public libraries in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Bảng số liệu dưới đây cung cấp dữ liệu vận hành của năm thư viện công cộng khu vực trong năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "table",
+        "title": "Regional Public Library Operations (2024)",
+        "unitNote": "Borrowers in thousands; book stock and digital loans in thousands; opening hours per week",
+        "columns": ["Active Borrowers (k)", "Print Stock (k)", "Digital Loans (k/yr)", "Weekly Hours"],
+        "rows": [
+          { "label": "Central Civic", "cells": [48.5, 210, 165, 68] },
+          { "label": "Northgate", "cells": [27.0, 115, 92, 54] },
+          { "label": "Riverside", "cells": [31.2, 95, 134, 58] },
+          { "label": "Oakwood", "cells": [14.8, 64, 41, 42] },
+          { "label": "Eastfield", "cells": [21.6, 88, 76, 48] }
+        ]
+      },
+      "expectedOverviewFocusVi": "Tóm tắt sự chênh lệch rõ giữa thư viện lớn nhất và nhỏ nhất: Central Civic đứng đầu ở cả bốn chỉ số, còn Oakwood thấp nhất trên mọi tiêu chí; đồng thời lưu ý Riverside tuy có kho sách in ít hơn Northgate nhưng lại đạt lượng mượn số và số bạn đọc cao hơn."
+    },
+    {
+      "id": "ut-t1-05",
+      "groupKey": "mixed_charts",
+      "promptEn": "The line graph shows average residential electricity prices in cents per kilowatt-hour from 2016 to 2024, while the bar chart compares average daily consumption during peak and off-peak hours across four household appliances in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Biểu đồ đường thể hiện giá điện sinh hoạt trung bình tính bằng xu mỗi kilowatt-giờ từ năm 2016 đến năm 2024, trong khi biểu đồ cột so sánh mức tiêu thụ trung bình hàng ngày vào giờ cao điểm và thấp điểm của bốn nhóm thiết bị gia dụng trong năm 2024. Hãy tóm tắt thông tin và so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "mixed",
+        "title": "Electricity Prices (2016-2024) and Appliance Usage (2024)",
+        "primary": {
+          "kind": "line",
+          "title": "Average Residential Electricity Price (2016-2024)",
+          "xLabel": "Year",
+          "yLabel": "Price (cents/kWh)",
+          "unit": "cents/kWh",
+          "xCategories": ["2016", "2018", "2020", "2022", "2024"],
+          "series": [
+            { "name": "Peak Tariff", "values": [21, 23, 24, 29, 34] },
+            { "name": "Off-Peak Tariff", "values": [11, 12, 12, 14, 15] }
+          ]
+        },
+        "secondary": {
+          "kind": "bar",
+          "title": "Daily Appliance Consumption in 2024",
+          "orientation": "vertical",
+          "stacked": false,
+          "xLabel": "Appliance",
+          "yLabel": "Consumption (kWh/day)",
+          "unit": "kWh",
+          "categories": ["Air Conditioning", "Water Heater", "Cooking", "Laundry"],
+          "series": [
+            { "name": "Peak Hours", "values": [6.4, 2.2, 2.8, 0.9] },
+            { "name": "Off-Peak Hours", "values": [2.6, 3.8, 0.8, 2.3] }
+          ]
+        }
+      },
+      "expectedOverviewFocusVi": "Nêu đồng thời hai bức tranh: giá điện giờ cao điểm tăng mạnh hơn nhiều so với giờ thấp điểm khiến khoảng cách hai biểu giá ngày càng giãn rộng; về tiêu thụ, điều hòa và nấu ăn tập trung chủ yếu vào giờ cao điểm, còn máy nước nóng và giặt giũ lại được dồn sang giờ thấp điểm."
+    },
+    {
+      "id": "ut-t1-06",
+      "groupKey": "dynamic_charts",
+      "promptEn": "The bar chart shows annual retail sales volumes for three bottled beverage categories in a coastal nation in 2012, 2017, and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Biểu đồ cột thể hiện sản lượng bán lẻ hàng năm của ba nhóm đồ uống đóng chai tại một quốc gia ven biển vào các năm 2012, 2017 và 2022. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "bar",
+        "title": "Annual Bottled Beverage Sales (2012, 2017, 2022)",
+        "orientation": "vertical",
+        "stacked": false,
+        "xLabel": "Year",
+        "yLabel": "Sales volume (million litres)",
+        "unit": "million litres",
+        "categories": ["2012", "2017", "2022"],
+        "series": [
+          { "name": "Carbonated Soft Drinks", "values": [410, 385, 340] },
+          { "name": "Bottled Water", "values": [260, 355, 465] },
+          { "name": "Fruit Juice", "values": [145, 175, 190] }
+        ]
+      },
+      "expectedOverviewFocusVi": "Dù dùng biểu đồ cột, đây là biểu đồ động qua 3 mốc thời gian: cần nhấn mạnh nước đóng chai tăng vọt để vượt nước ngọt có ga trở thành nhóm bán chạy nhất vào năm 2022, nước ép trái cây tăng nhẹ ổn định ở vị trí thứ ba, còn nước ngọt có ga giảm liên tục."
+    },
+    {
+      "id": "ut-t1-07",
+      "groupKey": "static_charts",
+      "promptEn": "The horizontal bar chart compares participation rates among adults in five community sports across three age brackets in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Biểu đồ cột ngang so sánh tỷ lệ người trưởng thành tham gia năm môn thể thao cộng đồng theo ba nhóm tuổi trong năm 2024. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "bar",
+        "title": "Adult Participation in Community Sports by Age (2024)",
+        "orientation": "horizontal",
+        "stacked": false,
+        "xLabel": "Sport",
+        "yLabel": "Participation rate (%)",
+        "unit": "%",
+        "categories": ["Running", "Swimming", "Cycling", "Badminton", "Tennis"],
+        "series": [
+          { "name": "18-34 years", "values": [38, 22, 29, 24, 14] },
+          { "name": "35-54 years", "values": [26, 28, 31, 18, 16] },
+          { "name": "55+ years", "values": [11, 34, 21, 9, 12] }
+        ]
+      },
+      "expectedOverviewFocusVi": "Đây là biểu đồ tĩnh chỉ xét năm 2024 nên tuyệt đối không dùng ngôn ngữ tăng giảm theo thời gian; trọng tâm overview là sự khác biệt theo độ tuổi: nhóm trẻ 18-34 dẫn đầu ở chạy bộ và cầu lông, nhóm 35-54 chuộng đạp xe nhất, còn nhóm từ 55 tuổi trở lên ưa chuộng bơi lội nhất."
+    },
+    {
+      "id": "ut-t1-08",
+      "groupKey": "process_diagram",
+      "promptEn": "The diagram below illustrates how a coastal desalination facility converts seawater into household drinking water through reverse osmosis. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Sơ đồ dưới đây minh họa cách một nhà máy khử mặn ven biển biến nước biển thành nước uống sinh hoạt thông qua thẩm thấu ngược. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.",
+      "visualSpec": {
+        "kind": "process",
+        "title": "Coastal Reverse-Osmosis Desalination System",
+        "cycleType": "linear",
+        "steps": [
+          { "id": "p1", "stepNumber": 1, "label": "Sea Intake", "detail": "Draw deep seawater via screen", "x": 10, "y": 25 },
+          { "id": "p2", "stepNumber": 2, "label": "Pre-filtration", "detail": "Remove sand, algae, silt", "x": 35, "y": 25 },
+          { "id": "p3", "stepNumber": 3, "label": "High-Pressure Pump", "detail": "Pressurise to 65 bar", "x": 62, "y": 25 },
+          { "id": "p4", "stepNumber": 4, "label": "RO Membranes", "detail": "Separate fresh water & brine", "x": 88, "y": 25 },
+          { "id": "p5", "stepNumber": 5, "label": "Brine Diffuser", "detail": "Return concentrated salt to sea", "x": 88, "y": 78 },
+          { "id": "p6", "stepNumber": 6, "label": "Remineralisation", "detail": "Add calcium & adjust pH", "x": 48, "y": 78 },
+          { "id": "p7", "stepNumber": 7, "label": "City Reservoir", "detail": "Store & supply drinking water", "x": 12, "y": 78 }
+        ],
+        "edges": [
+          { "from": "p1", "to": "p2" },
+          { "from": "p2", "to": "p3" },
+          { "from": "p3", "to": "p4" },
+          { "from": "p4", "to": "p5", "label": "Concentrated brine" },
+          { "from": "p4", "to": "p6", "label": "Fresh permeate" },
+          { "from": "p6", "to": "p7" }
+        ]
+      },
+      "expectedOverviewFocusVi": "Nêu quy trình kỹ thuật tuyến tính gồm 7 công đoạn và có điểm rẽ nhánh tại màng lọc thẩm thấu ngược (RO Membranes): một nhánh tách thành nước ngọt để bổ sung khoáng rồi cấp vào bể chứa thành phố, nhánh còn lại đưa nước muối đặc trở lại biển."
+    },
+    {
+      "id": "ut-t1-09",
+      "groupKey": "natural_process",
+      "promptEn": "The diagram below shows the natural life cycle of a loggerhead sea turtle from egg laying to adulthood. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Sơ đồ dưới đây trình bày vòng đời tự nhiên của rùa biển quản đồng từ giai đoạn đẻ trứng đến khi trưởng thành. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.",
+      "visualSpec": {
+        "kind": "process",
+        "title": "Natural Life Cycle of the Loggerhead Sea Turtle",
+        "cycleType": "cyclic",
+        "steps": [
+          { "id": "n1", "stepNumber": 1, "label": "Nesting", "detail": "Female lays ~100 eggs on beach", "x": 15, "y": 20 },
+          { "id": "n2", "stepNumber": 2, "label": "Incubation", "detail": "Eggs develop in warm sand (60 days)", "x": 50, "y": 15 },
+          { "id": "n3", "stepNumber": 3, "label": "Hatching", "detail": "Hatchlings crawl to sea at night", "x": 85, "y": 24 },
+          { "id": "n4", "stepNumber": 4, "label": "Oceanic Juvenile", "detail": "Drift in open-ocean currents", "x": 82, "y": 72 },
+          { "id": "n5", "stepNumber": 5, "label": "Coastal Sub-adult", "detail": "Feed on crabs in shallow reefs", "x": 45, "y": 82 },
+          { "id": "n6", "stepNumber": 6, "label": "Adult Migration", "detail": "Mature at 25+ years & return", "x": 15, "y": 68 }
+        ],
+        "edges": [
+          { "from": "n1", "to": "n2" },
+          { "from": "n2", "to": "n3" },
+          { "from": "n3", "to": "n4" },
+          { "from": "n4", "to": "n5" },
+          { "from": "n5", "to": "n6" },
+          { "from": "n6", "to": "n1", "label": "Repeats cycle" }
+        ]
+      },
+      "expectedOverviewFocusVi": "Chỉ rõ đây là vòng đời sinh học khép kín gồm 6 giai đoạn chính kéo dài hơn 25 năm, chuyển đổi môi trường sống từ bãi cát (làm tổ, ấp trứng, nở) sang đại dương khơi (giai đoạn non) rồi quay về vùng rạn ven bờ và bãi biển ban đầu để sinh sản."
+    },
+    {
+      "id": "ut-t1-10",
+      "groupKey": "manufacturing_process",
+      "promptEn": "The diagram below outlines the industrial manufacturing stages used to produce glazed ceramic floor tiles. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Sơ đồ dưới đây phác thảo các công đoạn sản xuất công nghiệp để tạo ra gạch lát nền gốm tráng men. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính.",
+      "visualSpec": {
+        "kind": "process",
+        "title": "Industrial manufacturing of glazed ceramic tiles",
+        "cycleType": "linear",
+        "steps": [
+          { "id": "m1", "stepNumber": 1, "label": "Clay Crushing", "detail": "Grind raw clay & minerals", "x": 10, "y": 24 },
+          { "id": "m2", "stepNumber": 2, "label": "Wet Mixing", "detail": "Blend with water into slurry", "x": 36, "y": 24 },
+          { "id": "m3", "stepNumber": 3, "label": "Spray Drying", "detail": "Produce fine clay powder", "x": 62, "y": 24 },
+          { "id": "m4", "stepNumber": 4, "label": "Hydraulic Pressing", "detail": "Press powder into flat tiles", "x": 88, "y": 24 },
+          { "id": "m5", "stepNumber": 5, "label": "Glaze Spraying", "detail": "Coat surface with liquid glaze", "x": 88, "y": 76 },
+          { "id": "m6", "stepNumber": 6, "label": "Kiln Firing", "detail": "Bake at 1150C for durability", "x": 50, "y": 76 },
+          { "id": "m7", "stepNumber": 7, "label": "Sorting & Packing", "detail": "Inspect quality & box tiles", "x": 12, "y": 76 }
+        ],
+        "edges": [
+          { "from": "m1", "to": "m2" },
+          { "from": "m2", "to": "m3" },
+          { "from": "m3", "to": "m4" },
+          { "from": "m4", "to": "m5" },
+          { "from": "m5", "to": "m6" },
+          { "from": "m6", "to": "m7" }
+        ]
+      },
+      "expectedOverviewFocusVi": "Nêu rõ quy trình sản xuất tuyến tính gồm 7 bước bắt đầu từ nguyên liệu đất sét thô và kết thúc bằng khâu phân loại đóng gói; điểm chia nhóm hợp lý là pha chuẩn bị bột và ép tạo hình (bước 1-4) so với pha tráng men, nung nhiệt cao 1150 độ C và hoàn thiện (bước 5-7)."
+    },
+    {
+      "id": "ut-t1-11",
+      "groupKey": "map_layout",
+      "promptEn": "The map below shows two proposed sites (Site A and Site B) for building a new community sports centre in Maplewood Town. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Bản đồ dưới đây cho thấy hai địa điểm đề xuất (Site A và Site B) để xây dựng trung tâm thể thao cộng đồng mới tại Maplewood Town. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "map",
+        "title": "Proposed Sites for Maplewood Sports Centre",
+        "compassDirection": "N",
+        "beforeLabel": "Site A (Town Centre)",
+        "afterLabel": "Site B (Riverside Edge)",
+        "beforeNodes": [
+          { "id": "sa1", "label": "Main High Street", "x": 5, "y": 10, "w": 90, "h": 12, "category": "road" },
+          { "id": "sa2", "label": "Public Library", "x": 8, "y": 28, "w": 26, "h": 22, "category": "building" },
+          { "id": "sa3", "label": "Proposed Site A", "x": 38, "y": 28, "w": 30, "h": 28, "category": "facility" },
+          { "id": "sa4", "label": "Bus Interchange", "x": 72, "y": 28, "w": 22, "h": 22, "category": "facility" },
+          { "id": "sa5", "label": "Retail Shops", "x": 8, "y": 60, "w": 42, "h": 26, "category": "building" },
+          { "id": "sa6", "label": "Small Car Park", "x": 56, "y": 62, "w": 34, "h": 22, "category": "facility" }
+        ],
+        "afterNodes": [
+          { "id": "sb1", "label": "Maple River", "x": 5, "y": 8, "w": 90, "h": 14, "category": "water" },
+          { "id": "sb2", "label": "Riverside Park", "x": 8, "y": 26, "w": 36, "h": 30, "category": "green" },
+          { "id": "sb3", "label": "Proposed Site B", "x": 48, "y": 26, "w": 44, "h": 34, "category": "facility" },
+          { "id": "sb4", "label": "Housing Estate", "x": 8, "y": 62, "w": 38, "h": 24, "category": "building" },
+          { "id": "sb5", "label": "Bypass Road", "x": 50, "y": 66, "w": 44, "h": 12, "category": "road" },
+          { "id": "sb6", "label": "Large Parking Lot", "x": 50, "y": 80, "w": 40, "h": 12, "category": "facility" }
+        ]
+      },
+      "expectedOverviewFocusVi": "Đây là dạng bản đồ tĩnh so sánh phương án mặt bằng (không phải biến đổi theo thời gian, dùng thì hiện tại đơn): tóm tắt sự đánh đổi giữa Site A (nằm ở trung tâm thương mại, thuận tiện xe buýt và gần thư viện nhưng quỹ đất hẹp hơn) và Site B (rộng hơn, cạnh công viên ven sông, khu dân cư và bãi đỗ xe lớn trên đường vành đai)."
+    },
+    {
+      "id": "ut-t1-12",
+      "groupKey": "multiple_maps",
+      "promptEn": "The two maps below show the layout of Elmwood Botanical Garden in 1990 and after redevelopment in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "promptVi": "Hai bản đồ dưới đây trình bày mặt bằng Vườn thực vật Elmwood vào năm 1990 và sau khi tái quy hoạch vào năm 2025. Hãy tóm tắt thông tin bằng cách chọn lọc và báo cáo các đặc điểm chính, đồng thời so sánh khi phù hợp.",
+      "visualSpec": {
+        "kind": "map",
+        "title": "Elmwood Botanical Garden: 1990 vs 2025",
+        "compassDirection": "N",
+        "beforeLabel": "1990",
+        "afterLabel": "2025",
+        "beforeNodes": [
+          { "id": "eb1", "label": "Victorian Glasshouse", "x": 10, "y": 12, "w": 32, "h": 24, "category": "landmark" },
+          { "id": "eb2", "label": "Rose Lawn", "x": 48, "y": 12, "w": 42, "h": 26, "category": "green" },
+          { "id": "eb3", "label": "Potting Sheds", "x": 10, "y": 44, "w": 26, "h": 22, "category": "building" },
+          { "id": "eb4", "label": "Open Meadow", "x": 42, "y": 44, "w": 48, "h": 28, "category": "green" },
+          { "id": "eb5", "label": "Gravel Footpath", "x": 10, "y": 74, "w": 55, "h": 8, "category": "road" },
+          { "id": "eb6", "label": "South Gate", "x": 68, "y": 76, "w": 22, "h": 14, "category": "facility" }
+        ],
+        "afterNodes": [
+          { "id": "ea1", "label": "Expanded Glasshouse", "x": 10, "y": 12, "w": 36, "h": 26, "category": "landmark" },
+          { "id": "ea2", "label": "Rose Lawn", "x": 50, "y": 12, "w": 40, "h": 24, "category": "green" },
+          { "id": "ea3", "label": "Visitor Cafe & Shop", "x": 10, "y": 44, "w": 28, "h": 22, "category": "building" },
+          { "id": "ea4", "label": "Wetland Pond & Boardwalk", "x": 44, "y": 42, "w": 46, "h": 30, "category": "water" },
+          { "id": "ea5", "label": "Accessible Paved Loop", "x": 10, "y": 74, "w": 55, "h": 8, "category": "road" },
+          { "id": "ea6", "label": "Ticket Hub & Parking", "x": 68, "y": 76, "w": 24, "h": 16, "category": "facility" }
+        ]
+      },
+      "expectedOverviewFocusVi": "Khái quát sự chuyển mình từ khu vườn thuần cảnh quan và nhà kho làm vườn (1990) sang tổ hợp đón khách hiện đại và sinh thái hơn (2025): nhà kính được mở rộng và bãi hoa hồng giữ nguyên, trong khi kho ươm cây cũ thành quán cà phê và đồng cỏ mở nhường chỗ cho hồ ngập nước có lối đi gỗ."
+    }
+  ],
+  "task2Prompts": [
+    {
+      "id": "ut-t2-01",
+      "groupKey": "agree_or_disagree",
+      "promptEn": "Some people believe that public museums and art galleries should charge an entrance fee to all visitors instead of relying entirely on taxpayer funding. Do you agree or disagree?",
+      "promptVi": "Một số người cho rằng các bảo tàng công lập và phòng trưng bày nghệ thuật nên thu vé vào cửa đối với tất cả khách tham quan thay vì phụ thuộc hoàn toàn vào ngân sách từ tiền thuế. Bạn đồng ý hay không đồng ý?",
+      "requiredPartsVi": [
+        "Nêu lập trường rõ ràng (đồng ý hoàn toàn, phản đối hoàn toàn, hoặc nghiêng hẳn về một phía có điều kiện).",
+        "Giải thích hệ quả tài chính hoặc khả năng tiếp cận công bằng của việc thu vé hay miễn phí.",
+        "Triển khai hai đoạn thân bài thống nhất với quan điểm đã chọn ở mở bài."
+      ],
+      "wrongTemplateWarningVi": "Không dùng khung Discuss Both Views hoặc Causes-Solutions; đề hỏi 'Do you agree or disagree?' nên nếu viết trung lập mơ hồ mà không chốt lập trường rõ ràng sẽ bị trừ điểm Task Response."
+    },
+    {
+      "id": "ut-t2-02",
+      "groupKey": "to_what_extent",
+      "promptEn": "In many cities, historic buildings are being demolished to make room for modern high-rise apartments and offices. To what extent do you agree or disagree that preserving old architecture is more important than building new housing?",
+      "promptVi": "Tại nhiều thành phố, các công trình lịch sử đang bị phá bỏ để nhường chỗ cho chung cư cao tầng và văn phòng hiện đại. Bạn đồng ý hay không đồng ý đến mức độ nào với quan điểm rằng bảo tồn kiến trúc cũ quan trọng hơn việc xây thêm nhà ở mới?",
+      "requiredPartsVi": [
+        "Xác định rõ mức độ đồng ý (ví dụ: đồng ý một phần vì cả di sản văn hóa lẫn nhu cầu nhà ở đô thị đều cần thiết).",
+        "Phân tích giá trị lịch sử, bản sắc và du lịch của công trình cổ so với áp lực dân số và mật độ nhà ở hiện đại.",
+        "Kết luận khẳng định lại mức độ đồng ý nhất quán với hai đoạn thân bài."
+      ],
+      "wrongTemplateWarningVi": "Tránh dùng mẫu Advantages/Disadvantages liệt kê chung chung ưu nhược điểm của nhà cao tầng mà quên so sánh trực tiếp tầm quan trọng giữa 'bảo tồn kiến trúc cũ' và 'xây nhà ở mới'."
+    },
+    {
+      "id": "ut-t2-03",
+      "groupKey": "discuss_both_views",
+      "promptEn": "Some educators argue that secondary school students should be allowed to choose all of their subjects according to personal interest, while others believe a compulsory core curriculum is essential. Discuss both views and give your own opinion.",
+      "promptVi": "Một số nhà giáo dục cho rằng học sinh trung học nên được tự chọn toàn bộ môn học theo sở thích cá nhân, trong khi những người khác tin rằng chương trình khung bắt buộc là thiết yếu. Hãy thảo luận cả hai quan điểm và đưa ra ý kiến của riêng bạn.",
+      "requiredPartsVi": [
+        "Thân bài 1 phân tích lý lẽ của phe ủng hộ tự chọn hoàn toàn môn học (động lực học tập, phát huy năng khiếu).",
+        "Thân bài 2 phân tích lý lẽ của phe ủng hộ chương trình cốt lõi bắt buộc (nền tảng kiến thức chung, tránh định hướng quá sớm).",
+        "Đưa ra ý kiến cá nhân rõ ràng ở mở bài và kết bài (hoặc lồng vào thân bài 2) về việc nên giữ cân bằng hay nghiêng về phía nào."
+      ],
+      "wrongTemplateWarningVi": "Không dùng mẫu Agree/Disagree một chiều bỏ qua một bên quan điểm; nếu chỉ bàn mặt lợi của môn tự chọn mà không giải thích lập luận của phe 'core curriculum', bài sẽ thiếu một nửa yêu cầu đề."
+    },
+    {
+      "id": "ut-t2-04",
+      "groupKey": "advantages_disadvantages",
+      "promptEn": "More companies are replacing fixed office desks with shared hot-desking spaces and hybrid remote schedules. What are the advantages and disadvantages of this workplace shift?",
+      "promptVi": "Ngày càng nhiều doanh nghiệp thay thế bàn làm việc cố định bằng không gian ngồi linh hoạt dùng chung và lịch làm việc kết hợp từ xa. Những lợi thế và bất lợi của sự thay đổi nơi làm việc này là gì?",
+      "requiredPartsVi": [
+        "Thân bài 1 trình bày các lợi thế chính cho doanh nghiệp và nhân viên (tối ưu chi phí mặt bằng, linh hoạt thời gian).",
+        "Thân bài 2 trình bày các bất lợi (thiếu gắn kết nhóm, khó tập trung hoặc mất cảm giác thuộc về nơi làm việc).",
+        "Giữ giọng văn phân tích khách quan vì đề không yêu cầu đánh giá lợi có vượt hại hay không."
+      ],
+      "wrongTemplateWarningVi": "Không dùng mẫu Outweigh để ép khẳng định bên nào lớn hơn nếu mở bài biến thành bài tranh luận ý kiến cá nhân thuần túy, và cũng không biến đoạn Disadvantages thành đoạn Solutions."
+    },
+    {
+      "id": "ut-t2-05",
+      "groupKey": "outweigh",
+      "promptEn": "An increasing number of consumers purchase second-hand clothing and refurbished electronics through online marketplaces rather than buying brand-new items. Do the benefits of this trend outweigh the drawbacks?",
+      "promptVi": "Ngày càng nhiều người tiêu dùng mua quần áo đã qua sử dụng và thiết bị điện tử tân trang qua các sàn trực tuyến thay vì mua đồ mới tinh. Lợi ích của xu hướng này có vượt trội hơn hạn chế không?",
+      "requiredPartsVi": [
+        "Nêu rõ phán quyết cân nặng ngay từ mở bài: lợi ích vượt trội hạn chế (hoặc ngược lại).",
+        "Phân tích cả mặt hạn chế (rủi ro chất lượng, bảo hành ngắn) và mặt lợi ích (giảm rác thải, tiết kiệm chi phí).",
+        "Lập luận chỉ rõ vì sao một bên có trọng lượng lớn hơn hẳn bên còn lại thay vì chỉ liệt kê hai bên ngang nhau."
+      ],
+      "wrongTemplateWarningVi": "Sai lầm phổ biến là dùng khung Advantages/Disadvantages trung tính mà không hề so sánh trọng lượng hai bên, khiến câu hỏi 'outweigh' không được trả lời."
+    },
+    {
+      "id": "ut-t2-06",
+      "groupKey": "causes_solutions",
+      "promptEn": "In many countries, fewer young people are choosing careers in skilled trades such as plumbing, carpentry, and electrical maintenance. What are the main causes of this shortage, and what measures can be taken to address it?",
+      "promptVi": "Tại nhiều quốc gia, ngày càng ít người trẻ lựa chọn nghề thợ lành nghề như sửa ống nước, mộc và bảo trì điện. Nguyên nhân chính của tình trạng thiếu hụt này là gì và có thể áp dụng những biện pháp nào để giải quyết?",
+      "requiredPartsVi": [
+        "Thân bài 1 giải thích rõ 2 nguyên nhân dẫn đến việc người trẻ né tránh nghề kỹ thuật thực hành (định kiến xã hội đề cao bằng đại học, thiếu thông tin về thu nhập và lộ trình thăng tiến).",
+        "Thân bài 2 đề xuất các biện pháp cụ thể gắn với tác nhân rõ ràng (trường học mở rộng đào tạo nghề kép, doanh nghiệp và nhà nước nâng chuẩn chứng chỉ và đãi ngộ).",
+        "Đảm bảo các giải pháp khớp trực tiếp với nguyên nhân đã nêu."
+      ],
+      "wrongTemplateWarningVi": "Không dùng khung Problems-Solutions để kể tác hại của việc thiếu thợ điện hay thợ mộc; đề yêu cầu phân tích 'causes' (nguyên nhân vì sao ít người trẻ chọn nghề) chứ không hỏi hậu quả."
+    },
+    {
+      "id": "ut-t2-07",
+      "groupKey": "problems_solutions",
+      "promptEn": "Rapid growth in short-term tourist rentals has changed housing availability and neighbourhood life in popular destinations. What problems does this create for local residents, and how can city authorities respond effectively?",
+      "promptVi": "Sự bùng nổ của dịch vụ cho thuê nhà du lịch ngắn ngày đã làm thay đổi nguồn cung nhà ở và đời sống khu dân cư tại các điểm đến nổi tiếng. Điều này gây ra những vấn đề gì cho cư dân địa phương và chính quyền thành phố có thể ứng phó hiệu quả ra sao?",
+      "requiredPartsVi": [
+        "Thân bài 1 phân tích các vấn đề cụ thể đối với cư dân địa phương (giá thuê nhà dài hạn tăng vọt, tiếng ồn và sự thiếu ổn định cộng đồng).",
+        "Thân bài 2 đề xuất phản ứng khả thi từ phía chính quyền thành phố (giới hạn số đêm cho thuê mỗi năm, cấp phép theo khu vực, đánh thuế bổ sung để tái đầu tư nhà ở xã hội).",
+        "Giữ giải pháp tập trung vào chủ thể được hỏi là 'city authorities'."
+      ],
+      "wrongTemplateWarningVi": "Tránh nhầm sang mẫu Causes-Solutions để viết dài dòng về lý do du khách thích đặt phòng ngắn ngày (như giá rẻ hay tiện nghi); trọng tâm thân bài 1 phải là 'problems for local residents'."
+    },
+    {
+      "id": "ut-t2-08",
+      "groupKey": "positive_or_negative",
+      "promptEn": "Automated self-checkout kiosks and cashless payment terminals have replaced staffed counters in many supermarkets and cafes. Is this a positive or negative development?",
+      "promptVi": "Các quầy tự thanh toán tự động và thiết bị thanh toán không tiền mặt đã thay thế quầy có nhân viên phục vụ tại nhiều siêu thị và quán cà phê. Đây là một xu hướng phát triển tích cực hay tiêu cực?",
+      "requiredPartsVi": [
+        "Xác định lập trường rõ ràng ngay mở bài: tích cực, tiêu cực, hoặc tích cực hơn tiêu cực (nếu chọn hỗn hợp cần lý do cân nhắc rõ).",
+        "Đánh giá tác động đối với trải nghiệm mua sắm, tốc độ phục vụ, việc làm thu ngân và nhóm khách hàng lớn tuổi.",
+        "Giữ mạch đánh giá giá trị xuyên suốt bài viết."
+      ],
+      "wrongTemplateWarningVi": "Không biến bài thành dạng Causes-Effects giải thích lý do siêu thị lắp máy tự động; câu hỏi yêu cầu đánh giá bản chất xu hướng là tốt hay xấu."
+    },
+    {
+      "id": "ut-t2-09",
+      "groupKey": "direct_questions",
+      "promptEn": "Nowadays, many amateur athletes and hobbyists track every workout using wearable sensors and share their metrics online. Why has self-tracking become so popular, and how might constant measurement affect people's enjoyment of sport?",
+      "promptVi": "Ngày nay, nhiều vận động viên không chuyên và người tập thể thao giải trí theo dõi mọi buổi tập bằng thiết bị đeo cảm biến và chia sẻ chỉ số lên mạng. Vì sao việc tự theo dõi trở nên phổ biến như vậy và việc đo lường liên tục có thể ảnh hưởng thế nào đến niềm vui chơi thể thao?",
+      "requiredPartsVi": [
+        "Thân bài 1 trả lời câu hỏi thứ nhất: lý do khiến việc tự theo dõi và chia sẻ số liệu tập luyện phổ biến (thiết bị dễ tiếp cận, động lực từ cộng đồng trực tuyến, dễ thấy tiến bộ).",
+        "Thân bài 2 trả lời câu hỏi thứ hai: tác động hai chiều hoặc cụ thể lên niềm vui thể thao (giúp tạo cảm giác thành tựu nhưng dễ gây áp lực so sánh và làm mất tính thư giãn).",
+        "Kết bài tổng hợp lại cả hai câu trả lời."
+      ],
+      "wrongTemplateWarningVi": "Không áp khung Solutions vào thân bài 2 chỉ vì thấy vấn đề áp lực thành tích; đề không hề hỏi cách khắc phục mà hỏi 'how might constant measurement affect enjoyment'."
+    },
+    {
+      "id": "ut-t2-10",
+      "groupKey": "two_part_questions",
+      "promptEn": "Public libraries in several regions now lend out tools, musical instruments, and kitchen appliances alongside books. Why are libraries expanding their services in this way, and should local governments increase funding for such programmes?",
+      "promptVi": "Thư viện công cộng ở một số khu vực hiện cho mượn cả dụng cụ sửa chữa, nhạc cụ và thiết bị nhà bếp bên cạnh sách. Vì sao thư viện lại mở rộng dịch vụ theo hướng này và chính quyền địa phương có nên tăng ngân sách cho các chương trình như vậy không?",
+      "requiredPartsVi": [
+        "Thân bài 1 giải thích động cơ thư viện mở rộng danh mục cho mượn (giảm chi phí cho hộ gia đình, thúc đẩy tái sử dụng bền vững, thu hút người dân quay lại thư viện).",
+        "Thân bài 2 trả lời dứt khoát phần ý kiến 'should local governments increase funding' kèm lập luận về công bằng tiếp cận và ngân sách công.",
+        "Thể hiện rõ quan điểm về phần ngân sách ngay trong câu luận điểm mở bài."
+      ],
+      "wrongTemplateWarningVi": "Lỗi thường gặp là dùng mẫu Discuss Both Views chỉ nói chung về lợi ích thư viện mà quên mất vế 1 là nguyên nhân mở rộng dịch vụ và vế 2 là câu hỏi quyết định chính sách ngân sách."
+    },
+    {
+      "id": "ut-t2-11",
+      "groupKey": "mixed_questions",
+      "promptEn": "Extreme heatwaves are becoming more frequent in densely built cities. What challenges does urban heat pose to public health and daily work, and who should bear the main responsibility for funding cooling infrastructure: city governments or private developers?",
+      "promptVi": "Các đợt nắng nóng cực đoan đang xuất hiện thường xuyên hơn tại các đô thị xây dựng dày đặc. Nắng nóng đô thị đặt ra những thách thức nào đối với sức khỏe cộng đồng và công việc hàng ngày, và ai nên chịu trách nhiệm chính trong việc tài trợ hạ tầng làm mát: chính quyền thành phố hay các chủ đầu tư tư nhân?",
+      "requiredPartsVi": [
+        "Thân bài 1 phân tích đầy đủ cả hai khía cạnh của phần 1: thách thức với sức khỏe cộng đồng và tác động lên năng suất làm việc hàng ngày.",
+        "Thân bài 2 giải quyết trực tiếp câu hỏi lựa chọn trách nhiệm tài trợ giữa chính quyền thành phố và chủ đầu tư tư nhân (hoặc mô hình chia sẻ trách nhiệm có lập luận rõ).",
+        "Không bỏ sót vế 'daily work' khi viết về sức khỏe."
+      ],
+      "wrongTemplateWarningVi": "Không dùng mẫu Problems-Solutions thông thường để liệt kê các mẹo trồng cây xanh chung chung; vế 2 là câu hỏi phân định trách nhiệm tài chính giữa hai đối tượng cụ thể."
+    },
+    {
+      "id": "ut-t2-12",
+      "groupKey": "mixed_questions",
+      "promptEn": "Many universities are shifting large lecture courses to recorded online modules while keeping small-group seminars on campus. Why has this hybrid model emerged, and do its educational advantages outweigh the loss of in-person lecture culture?",
+      "promptVi": "Nhiều trường đại học đang chuyển các học phần giảng đường đông người sang bài giảng ghi hình trực tuyến trong khi vẫn giữ các buổi thảo luận nhóm nhỏ tại trường. Vì sao mô hình kết hợp này xuất hiện và liệu những lợi ích giáo dục của nó có vượt trội hơn sự mất mát của văn hóa giảng đường trực tiếp không?",
+      "requiredPartsVi": [
+        "Thân bài 1 giải thích nguyên nhân hình thành mô hình giảng dạy kết hợp này (tối ưu quy mô phòng học, tăng tính linh hoạt xem lại bài giảng, tận dụng thời gian trực tiếp cho thảo luận sâu).",
+        "Thân bài 2 thực hiện phép cân đo đúng kiểu Outweigh: so sánh lợi ích học tập của bài giảng trực tuyến kết hợp seminar với mặt mất mát khi thiếu giảng đường truyền thống, rồi chốt bên nào nặng hơn.",
+        "Mở bài và kết bài phải trả lời đủ cả vế 'Why' lẫn vế 'outweigh'."
+      ],
+      "wrongTemplateWarningVi": "Đây là đề trộn bẫy kinh điển: nếu chỉ dùng mẫu Two-Part thuần lý do hoặc chỉ dùng mẫu Outweigh thuần lợi-hại mà bỏ qua một vế, bài viết sẽ mất điểm Task Response nặng; tuyệt đối không chép nguyên khung Advantages/Disadvantages mà quên giải thích 'why it emerged'."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "ut-sp-01",
+      "part": "part_1",
+      "groupKey": "likes_dislikes",
+      "promptEn": "Do you enjoy visiting quiet neighbourhood cafes or busy coffee chains when you want to relax?",
+      "promptVi": "Bạn thích ghé các quán cà phê yên tĩnh trong khu phố hay các chuỗi cà phê đông đúc khi muốn thư giãn?",
+      "adaptationFocusVi": "Dùng khung Likes/Dislikes kết hợp so sánh nhẹ: trả lời thẳng gu của bạn trong 1 câu, nêu 1 lý do gắn với không gian hoặc tiếng ồn, rồi thêm 1 chi tiết thói quen thật (không cần nói quá dài như Part 2)."
+    },
+    {
+      "id": "ut-sp-02",
+      "part": "part_1",
+      "groupKey": "habits_routines",
+      "promptEn": "What is the first thing you usually do after you finish your work or classes for the day?",
+      "promptVi": "Việc đầu tiên bạn thường làm sau khi kết thúc giờ làm việc hoặc học tập trong ngày là gì?",
+      "adaptationFocusVi": "Chuyển đổi khung Habits & Routines: giữ cụm mở đầu tự nhiên chỉ thời điểm ('Right after I wrap up...'), ghép hành động chuyển tiếp ngắn (rửa mặt, đi bộ hoặc pha trà) và giải thích nhanh tác dụng giải tỏa đầu óc."
+    },
+    {
+      "id": "ut-sp-03",
+      "part": "part_1",
+      "groupKey": "past_vs_present",
+      "promptEn": "Has the way you listen to music or podcasts changed compared with when you were younger?",
+      "promptVi": "Cách bạn nghe nhạc hoặc podcast có thay đổi so với hồi bạn còn nhỏ không?",
+      "adaptationFocusVi": "Kích hoạt cấu trúc Past vs Present ('used to' đối chiếu với hiện tại): nhắc ngắn phương tiện trước đây (tải tệp nhạc, nghe radio hoặc đĩa CD) và cách nghe theo danh sách phát cá nhân hiện nay trong 2-3 câu gọn."
+    },
+    {
+      "id": "ut-sp-04",
+      "part": "part_1",
+      "groupKey": "preferences_choices",
+      "promptEn": "When you travel to a new city, do you prefer following a fixed schedule or exploring without a strict plan?",
+      "promptVi": "Khi đi du lịch đến một thành phố mới, bạn thích đi theo lịch trình cố định hay khám phá tự do không quá gò bó?",
+      "adaptationFocusVi": "Áp dụng khung Preferences & Choices: chọn một phía rõ ràng hoặc chọn phương án kết hợp ('a bit of both, though I lean towards...'), giải thích bằng một ví dụ tình huống ngắn khi đi bộ lạc vào ngõ nhỏ hoặc quán địa phương."
+    },
+    {
+      "id": "ut-sp-05",
+      "part": "part_2",
+      "groupKey": "chronological_experience",
+      "promptEn": "Describe a time when a minor delay or change of plan led to an unexpectedly good experience.",
+      "promptVi": "Hãy mô tả một lần sự chậm trễ nhỏ hoặc thay đổi kế hoạch lại mang đến một trải nghiệm tốt đẹp bất ngờ.",
+      "bulletPointsEn": [
+        "when and where it happened",
+        "what caused the delay or change",
+        "what you decided to do instead",
+        "and explain why this experience turned out well"
+      ],
+      "adaptationFocusVi": "Xoay trục câu chuyện trải nghiệm theo trình tự thời gian (chronological_experience): giữ nguyên cấu trúc bối cảnh - biến cố - cách xử lý - cảm nhận, nhưng thay điểm nhấn sang sự bất ngờ tích cực ở ý cuối thay vì chỉ than phiền về việc bị trễ."
+    },
+    {
+      "id": "ut-sp-06",
+      "part": "part_2",
+      "groupKey": "person_portrait_episode",
+      "promptEn": "Describe a neighbour or community member who helped make your area a better place to live.",
+      "promptVi": "Hãy mô tả một người hàng xóm hoặc thành viên cộng đồng đã góp phần làm cho khu vực bạn sống trở nên tốt đẹp hơn.",
+      "bulletPointsEn": [
+        "who this person is and how you know them",
+        "what kind of personality they have",
+        "what they did for the neighbourhood",
+        "and explain how people in your area felt about their actions"
+      ],
+      "adaptationFocusVi": "Điều chỉnh khung chân dung nhân vật (person_portrait_episode): không chỉ miêu tả ngoại hình hay tính cách chung chung, mà dành ít nhất nửa thời lượng cho một hành động cụ thể của họ (trồng cây ngõ chung, tổ chức thu gom rác tái chế hoặc hỗ trợ người lớn tuổi) và phản ứng của hàng xóm."
+    },
+    {
+      "id": "ut-sp-07",
+      "part": "part_2",
+      "groupKey": "place_spatial_memory",
+      "promptEn": "Describe a public outdoor space, such as a waterfront path or community garden, where you enjoy spending time.",
+      "promptVi": "Hãy mô tả một không gian công cộng ngoài trời, chẳng hạn như lối đi ven sông hoặc vườn cộng đồng, nơi bạn thích dành thời gian.",
+      "bulletPointsEn": [
+        "where this space is located",
+        "what features and surroundings it has",
+        "what you usually do when you go there",
+        "and explain why this place appeals to you"
+      ],
+      "adaptationFocusVi": "Dùng khung Place Spatial Memory: mở đầu bằng định vị không gian (nằm ở đâu trong quận, cách nhà bao xa), vẽ lại 2-3 chi tiết giác quan (hàng cây, mặt nước, ghế gỗ, âm thanh buổi chiều) rồi nối vào hoạt động thường làm và lý do thư giãn."
+    },
+    {
+      "id": "ut-sp-08",
+      "part": "part_2",
+      "groupKey": "object_tech_utility",
+      "promptEn": "Describe a practical tool or small piece of equipment that you find surprisingly useful in daily life.",
+      "promptVi": "Hãy mô tả một dụng cụ thực tế hoặc thiết bị nhỏ gọn mà bạn thấy hữu ích đến bất ngờ trong đời sống hàng ngày.",
+      "bulletPointsEn": [
+        "what the item is and how you got it",
+        "what it looks like and how it works",
+        "how often you use it and for what tasks",
+        "and explain why you would miss it if it broke"
+      ],
+      "adaptationFocusVi": "Chuyển đổi khung Object Tech Utility: tránh chọn vật quá trừu tượng khó tả cơ chế; chọn một đồ vật cụ thể quen thuộc (như bình giữ nhiệt, đèn kẹp đọc sách hoặc bộ tua vít đa năng), mô tả ngắn kích thước - cách dùng và nhấn mạnh tình huống đời thực chứng minh nó khó thay thế."
+    },
+    {
+      "id": "ut-sp-09",
+      "part": "part_3",
+      "groupKey": "opinion",
+      "promptEn": "Do you think local governments should subsidise small independent shops so they can compete with large retail chains?",
+      "promptVi": "Bạn có nghĩ chính quyền địa phương nên trợ giá cho các cửa hàng độc lập nhỏ để họ cạnh tranh với các chuỗi bán lẻ lớn không?",
+      "adaptationFocusVi": "Áp dụng khung Opinion có điều kiện ở Part 3: mở bằng hedging tự nhiên ('I think targeted support makes sense up to a point, though...'), phân tích cân bằng giữa giữ bản sắc khu phố và tránh bao cấp kém hiệu quả."
+    },
+    {
+      "id": "ut-sp-10",
+      "part": "part_3",
+      "groupKey": "comparison",
+      "promptEn": "How do expectations about job security among young graduates today differ from those of their parents' generation?",
+      "promptVi": "Kỳ vọng về sự ổn định công việc của sinh viên mới tốt nghiệp ngày nay khác gì so với thế hệ cha mẹ họ?",
+      "adaptationFocusVi": "Dùng khung Comparison liên thế hệ: đối chiếu trực tiếp hai trục (gắn bó một cơ quan lâu năm ở thế hệ trước với ưu tiên học kỹ năng mới và linh hoạt chuyển việc ở thế hệ trẻ), kèm nguyên nhân kinh tế thay đổi."
+    },
+    {
+      "id": "ut-sp-11",
+      "part": "part_3",
+      "groupKey": "solution",
+      "promptEn": "What practical steps can schools and city planners take to encourage more teenagers to walk or cycle safely?",
+      "promptVi": "Nhà trường và các nhà quy hoạch đô thị có thể thực hiện những bước thiết thực nào để khuyến khích thêm nhiều thanh thiếu niên đi bộ hoặc đạp xe an toàn?",
+      "adaptationFocusVi": "Tách giải pháp theo đúng hai chủ thể trong câu hỏi (nhà trường và quy hoạch đô thị): tránh chỉ nói 'chính phủ nên tuyên truyền', hãy nêu rõ làn xe tách biệt quanh trường học và bãi gửi xe đạp an toàn trong khuôn viên."
+    },
+    {
+      "id": "ut-sp-12",
+      "part": "part_3",
+      "groupKey": "future_prediction",
+      "promptEn": "How might widespread use of automated translation tools change the way people learn foreign languages over the next twenty years?",
+      "promptVi": "Việc sử dụng phổ biến các công cụ dịch tự động có thể làm thay đổi cách con người học ngoại ngữ trong hai mươi năm tới như thế nào?",
+      "adaptationFocusVi": "Sử dụng khung Future Prediction kết hợp ngôn ngữ phỏng đoán ('is likely to', 'may shift from... to...'): phân biệt nhu cầu giao tiếp du lịch cơ bản (có thể phụ thuộc máy) với giao tiếp chuyên sâu và hiểu sắc thái văn hóa (vẫn cần tự học)."
+    }
+  ]
+}

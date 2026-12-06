@@ -31,6 +31,8 @@ import {
   LogOut,
   Zap,
   ChevronDown,
+  Compass,
+  User,
 } from "lucide-react";
 import { useAppContext } from "../../context/AppContext";
 import { ContextualAiTutorDrawer } from "../tutor/ContextualAiTutorDrawer";
@@ -43,32 +45,55 @@ interface NavItem {
 
 const PRIMARY_NAV_GROUPS: { title: string; items: NavItem[] }[] = [
   {
-    title: "Luyện thi trọng tâm",
+    title: "Hôm nay",
     items: [
       { to: "/", label: "Hôm nay", icon: LayoutDashboard },
       { to: "/train", label: "Luyện đề thông minh", icon: Target },
-      { to: "/writing/task-1", label: "Writing Task 1", icon: PenTool },
-      { to: "/writing/task-2", label: "Writing Task 2", icon: FileText },
-      { to: "/reading", label: "Reading", icon: BookOpen },
-      { to: "/speaking/studio", label: "Speaking Studio", icon: Mic },
-      { to: "/mock-tests", label: "Thi thử IELTS", icon: Timer },
     ],
   },
   {
-    title: "Sửa lỗi và tăng band",
+    title: "Luyện thi IELTS",
     items: [
-      { to: "/errors", label: "Ôn lỗi sai", icon: AlertTriangle },
+      { to: "/exam-prep", label: "Trung tâm Luyện thi", icon: ClipboardCheck },
+      { to: "/playbook", label: "My Playbook (Bộ khung)", icon: BookMarked },
+      { to: "/reading", label: "Reading", icon: BookOpen },
+      { to: "/writing/task-1", label: "Writing Task 1", icon: PenTool },
+      { to: "/writing/task-2", label: "Writing Task 2", icon: FileText },
+      { to: "/speaking/studio", label: "Speaking Studio", icon: Mic },
+      { to: "/mock-tests", label: "Thi thử IELTS", icon: Timer },
       { to: "/band-booster", label: "Band Booster", icon: Zap },
+    ],
+  },
+  {
+    title: "Khám phá tiếng Anh",
+    items: [
+      { to: "/discover", label: "Khám phá tổng hợp", icon: Compass },
+      { to: "/discover/videos", label: "Watch & Speak (Video)", icon: Globe2 },
+      { to: "/discover/stories", label: "Story Library (Truyện)", icon: BookOpen },
+      { to: "/discover/world", label: "Discover the World", icon: Globe2 },
+      { to: "/discover/what-if", label: "What If? English", icon: Zap },
+      { to: "/discover/think", label: "Hiểu trực tiếp (Context)", icon: Target },
+      { to: "/discover/shadowing", label: "Shadowing & Kể lại", icon: Volume2 },
+    ],
+  },
+  {
+    title: "Của tôi",
+    items: [
+      { to: "/me", label: "Góc học tập của tôi", icon: User },
+      { to: "/errors", label: "Ôn lỗi sai", icon: AlertTriangle },
+      { to: "/flashcards", label: "Từ & Cụm từ (FSRS)", icon: Layers },
       { to: "/analytics", label: "Tiến độ và Readiness", icon: BarChart3 },
-      { to: "/writing/sentence-lab", label: "Luyện câu và đoạn", icon: PenTool },
     ],
   },
 ];
 
 const REFERENCE_NAV_ITEMS: NavItem[] = [
+  { to: "/discover/serials", label: "Truyện nhiều chương", icon: BookOpen },
+  { to: "/discover/phrases", label: "Cụm từ theo ngữ cảnh", icon: Layers },
+  { to: "/discover/collections", label: "Narrow Reading", icon: Globe2 },
+  { to: "/writing/sentence-lab", label: "Luyện câu và đoạn", icon: PenTool },
   { to: "/grammar", label: "Grammar Academy", icon: BookMarked },
   { to: "/vocabulary", label: "Vocabulary Academy", icon: Layers },
-  { to: "/flashcards", label: "Flashcards FSRS", icon: Layers },
   { to: "/speaking/part-1", label: "Speaking Part 1", icon: Mic },
   { to: "/speaking/part-2", label: "Speaking Part 2", icon: Mic },
   { to: "/speaking/part-3", label: "Speaking Part 3", icon: Mic },
@@ -81,8 +106,8 @@ const REFERENCE_NAV_ITEMS: NavItem[] = [
   { to: "/history", label: "Lịch sử học", icon: History },
   { to: "/bookmarks", label: "Đã lưu", icon: Bookmark },
   { to: "/notes", label: "Ghi chú cá nhân", icon: StickyNote },
-  { to: "/search", label: "Tìm kiếm", icon: Search },
-  { to: "/settings", label: "Cài đặt", icon: Settings },
+  { to: "/search", label: "Tìm kiếm toàn hệ thống", icon: Search },
+  { to: "/settings", label: "Cài đặt & Backup", icon: Settings },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -278,6 +303,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
           <div className="flex items-center gap-1.5 sm:gap-2">
             <NavLink
+              to="/search"
+              aria-label="Mở tìm kiếm"
+              className="sm:hidden min-w-[38px] min-h-[38px] inline-flex items-center justify-center rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--ink-secondary)]"
+            >
+              <Search className="w-4 h-4" aria-hidden="true" />
+            </NavLink>
+            <NavLink
               to="/train"
               className="inline-flex items-center gap-1 min-h-[38px] px-2.5 py-1.5 text-xs sm:text-sm rounded-md bg-[var(--accent-primary)] text-white font-medium hover:bg-[var(--accent-primary-hover)]"
             >
@@ -329,16 +361,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           {children}
         </main>
 
-        {/* Mobile bottom quick navigation (4 focused tabs: Hôm nay, Luyện đề, Ôn lỗi, Tiến độ) */}
+        {/* Mobile bottom quick navigation (4 focused tabs: Hôm nay, Luyện thi, Khám phá, Của tôi) */}
         <nav
           aria-label="Điều hướng nhanh trên di động"
           className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-[var(--bg-surface)] border-t border-[var(--border-subtle)] grid grid-cols-4 text-xs pb-[env(safe-area-inset-bottom)]"
         >
           {[
             { to: "/", label: "Hôm nay", icon: LayoutDashboard },
-            { to: "/train", label: "Luyện đề", icon: Target },
-            { to: "/errors", label: "Ôn lỗi", icon: AlertTriangle },
-            { to: "/analytics", label: "Tiến độ", icon: BarChart3 },
+            { to: "/exam-prep", label: "Luyện thi", icon: Target },
+            { to: "/discover", label: "Khám phá", icon: Compass },
+            { to: "/me", label: "Của tôi", icon: User },
           ].map((item) => {
             const Icon = item.icon;
             return (

@@ -28,9 +28,59 @@ export function createVocabularyRoutes(contentRepo: ContentStore, db: DbAdapter)
 
     const dueVocabList = await contentRepo.getByIds(
       "vocabulary",
-      dueCards.map((card) => card.vocabId),
+      dueCards.filter((card) => !card.vocabId.startsWith("ctx-")).map((card) => card.vocabId),
     );
     const vocabMap = new Map(dueVocabList.map((v) => [v.id, v]));
+
+    const ctxIds = dueCards.filter((c) => c.vocabId.startsWith("ctx-")).map((c) => c.vocabId);
+    if (ctxIds.length > 0) {
+      const placeholders = ctxIds.map(() => "?").join(", ");
+      const ctxRows = await db.queryAll<{
+        card_id: string;
+        phrase_en: string;
+        original_sentence_en: string;
+        simple_en: string;
+        meaning_vi: string;
+        collocations_json: string;
+        source_item_key: string;
+      }>(
+        `SELECT * FROM discovery_context_cards WHERE card_id IN (${placeholders})`,
+        ctxIds,
+      );
+      for (const row of ctxRows) {
+        const cols = JSON.parse(row.collocations_json) as string[];
+        vocabMap.set(row.card_id, {
+          id: row.card_id,
+          skill: "vocabulary",
+          topic: "english_discovery",
+          difficulty: "5.5",
+          title: row.phrase_en,
+          prerequisites: [],
+          objectives: ["Hiểu nghĩa và sử dụng cụm từ đúng ngữ cảnh gốc"],
+          provenance: "original_practice",
+          validationStatus: "validated",
+          version: 1,
+          word: row.phrase_en,
+          ipa: "/context/",
+          partOfSpeech: "phrase",
+          register: "speaking_natural",
+          viMeaning: row.meaning_vi,
+          exampleEn: row.original_sentence_en,
+          exampleVi: row.meaning_vi,
+          collocations: cols.length > 0 ? cols : [row.phrase_en],
+          wordFamily: [],
+          nearSynonyms: [],
+          paraphraseOptions: row.simple_en ? [row.simple_en] : [],
+          commonErrorVi: row.simple_en || "Ôn cụm từ kèm câu gốc trong English Discovery.",
+          exercise: {
+            gapSentence: row.original_sentence_en,
+            answer: row.phrase_en,
+            translationPromptVi: row.meaning_vi,
+            expectedEnglish: row.original_sentence_en,
+          },
+        });
+      }
+    }
 
     const throttle = computeBacklogThrottle({
       dueVocabCount: fsrsStats.due,

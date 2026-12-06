@@ -25,6 +25,14 @@ import {
   createTranslationRoutes,
   type TranslationAssetLoader,
 } from "./routes/translations.js";
+import {
+  createPlaybookRoutes,
+  type PlaybookAssetLoader,
+} from "./routes/playbook.js";
+import {
+  createDiscoveryRoutes,
+  type DiscoveryAssetLoader,
+} from "./routes/discovery.js";
 
 export interface AppDependencies {
   db: DbAdapter;
@@ -32,6 +40,8 @@ export interface AppDependencies {
   geminiProvider?: GeminiApiProvider;
   authEnv?: Record<string, string | undefined>;
   translationLoader?: TranslationAssetLoader;
+  playbookLoader?: PlaybookAssetLoader;
+  discoveryLoader?: DiscoveryAssetLoader;
 }
 
 const MUTATING_METHODS = new Set(["POST", "PUT", "PATCH", "DELETE"]);
@@ -49,6 +59,10 @@ export function createApiApp(deps: AppDependencies) {
     c.header("X-Frame-Options", "SAMEORIGIN");
     c.header("Referrer-Policy", "strict-origin-when-cross-origin");
     c.header("Permissions-Policy", "microphone=(self)");
+    c.header(
+      "Content-Security-Policy",
+      "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'",
+    );
     if (c.req.path.startsWith("/api/")) {
       c.header("Cache-Control", "no-store");
     }
@@ -120,7 +134,10 @@ export function createApiApp(deps: AppDependencies) {
     return next();
   });
 
-  app.route("/api/content", createContentRoutes(deps.contentRepo));
+  app.route(
+    "/api/content",
+    createContentRoutes(deps.contentRepo, deps.playbookLoader, deps.discoveryLoader, deps.db),
+  );
   app.route("/api/user", createUserRoutes(deps.db, env));
   app.route("/api/diagnostic", createDiagnosticRoutes(deps.contentRepo, deps.db));
   app.route("/api/learning", createLearningRoutes(deps.contentRepo, deps.db));
@@ -136,6 +153,14 @@ export function createApiApp(deps: AppDependencies) {
   app.route(
     "/api/translations",
     createTranslationRoutes(deps.translationLoader ?? (async () => null)),
+  );
+  app.route(
+    "/api/playbook",
+    createPlaybookRoutes(deps.playbookLoader ?? (async () => null), deps.contentRepo, deps.db),
+  );
+  app.route(
+    "/api/discovery",
+    createDiscoveryRoutes(deps.discoveryLoader ?? (async () => null), deps.contentRepo, deps.db),
   );
 
   return app;

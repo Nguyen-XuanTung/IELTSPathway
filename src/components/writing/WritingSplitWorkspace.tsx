@@ -20,6 +20,7 @@ import { AlertBanner, BandBadge, BookmarkButton, Button, Card, DifficultyTag, Ta
 import { Task1Visual } from "../charts/Task1Visual";
 import { IdeaBuilderPanel } from "./IdeaBuilderPanel";
 import { ManualGeminiUltraModal } from "./ManualGeminiUltraModal";
+import { PlaybookWritingAssistant } from "../playbook/PlaybookWritingAssistant";
 import { useAppContext } from "../../context/AppContext";
 
 type WritingItem = WritingTask1Item | (WritingTask2Item & { ideaMap?: WritingTask2IdeaMap | null });
@@ -525,6 +526,16 @@ export function WritingSplitWorkspace({ item }: { item: WritingItem }) {
               Gợi ý từng bước và bài mẫu đã được tắt để mô phỏng điều kiện thi thật.
             </AlertBanner>
           )}
+
+          <PlaybookWritingAssistant
+            item={item}
+            mode={mode}
+            isSubmitted={Boolean(review)}
+            outline={outline}
+            essayText={text}
+            onUpdateOutline={(patch) => setOutline((prev) => ({ ...prev, ...patch }))}
+            onSwitchToIndependent={() => setMode("independent")}
+          />
         </div>
 
         {/* Right pane: Essay editor, word count, actions, review & rewrite diff */}

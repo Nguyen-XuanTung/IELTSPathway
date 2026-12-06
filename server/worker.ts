@@ -21,7 +21,11 @@ export default {
   async fetch(request: Request, env: WorkerEnv): Promise<Response> {
     const url = new URL(request.url);
 
-    if (url.pathname.startsWith("/_translations/")) {
+    if (
+      url.pathname.startsWith("/_translations/") ||
+      url.pathname.startsWith("/_playbook/") ||
+      url.pathname.startsWith("/_discovery/")
+    ) {
       return new Response("Not Found", { status: 404 });
     }
 
@@ -48,7 +52,28 @@ export default {
         if (!res.ok) return null;
         return res.json();
       };
-      const app = createApiApp({ db, contentRepo, authEnv, translationLoader });
+      const playbookLoader = async (relPath: string): Promise<unknown | null> => {
+        const cleanPath = relPath.replace(/^\/+/, "");
+        const assetUrl = new URL(`/_playbook/${cleanPath}`, request.url);
+        const res = await env.ASSETS.fetch(new Request(assetUrl));
+        if (!res.ok) return null;
+        return res.json();
+      };
+      const discoveryLoader = async (relPath: string): Promise<unknown | null> => {
+        const cleanPath = relPath.replace(/^\/+/, "");
+        const assetUrl = new URL(`/_discovery/${cleanPath}`, request.url);
+        const res = await env.ASSETS.fetch(new Request(assetUrl));
+        if (!res.ok) return null;
+        return res.json();
+      };
+      const app = createApiApp({
+        db,
+        contentRepo,
+        authEnv,
+        translationLoader,
+        playbookLoader,
+        discoveryLoader,
+      });
       return app.fetch(request);
     }
 
