@@ -286,6 +286,16 @@ function Data({ s }: { s: Spec<"line" | "bar" | "pie"> }) {
   return <Grid caption={s.title} head={["", ...(s.kind === "line" ? s.xCategories : s.categories)]} rows={s.series.map((x) => [x.name, x.values])} />;
 }
 
+/** Hình của đề Task 1 kèm lời nhắc: đề do dự án tự soạn nên số liệu không phải thống kê thật. */
+export function TaskVisual({ spec }: { spec: Task1VisualSpec }) {
+  return (
+    <div className="mt-6">
+      <Visual spec={spec} />
+      <p className="mt-3 text-sm text-soft">{spec.kind === "map" || spec.kind === "process" ? "Hình tự vẽ để luyện viết, không mô tả một nơi hay nhà máy có thật." : "Số liệu tự tạo để luyện viết, không phải thống kê thật. Đừng trích dẫn."}</p>
+    </div>
+  );
+}
+
 export function Visual({ spec, title = true }: { spec: Task1VisualSpec; title?: boolean }) {
   const [table, setTable] = useState(false);
   let body: ReactNode;

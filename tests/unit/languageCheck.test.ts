@@ -8,6 +8,11 @@ const WRONG: [string, string, string | null][] = [
   ["I am agree with this idea.", "be-agree", "I agree"],
   ["I'm not agree with him.", "be-agree", "I don't agree"],
   ["I am go to school by bus.", "be-plus-base-verb", "I go"],
+  ["Children is go to school.", "plural-be-base-verb", "Children go"],
+  ["They was go home at six.", "was-plus-base-verb", null],
+  ["She doesn't likes coffee.", "do-not-s", "doesn't like"],
+  ["Does she likes coffee?", "do-question-s", "Does she like"],
+  ["Technology can helps students.", "modal-s", "Technology can help"],
   ["He don't like it.", "he-dont", "He doesn't"],
   ["I love my hometown because it have many trees.", "he-dont", "it has"],
   ["My mother work in a hospital.", "my-mother-have", "My mother works"],
@@ -54,6 +59,12 @@ const WRONG: [string, string, string | null][] = [
 
 /** Câu đúng nhưng trông giống lỗi. Bản cũ từng bắt nhầm ba câu đầu. */
 const CORRECT = [
+  "She researches climate change.",
+  "Technology has changed our lives.",
+  "People are becoming more dependent on technology.",
+  "The way he does it makes me happy. What he does works. The will makes no mention of it.",
+  "All you need to do is go home. What people need is take-away food.",
+  "Books are read by children, and we are live on air. It does not always work.",
   "She researches how children learn because tuition is so expensive.",
   "Since the pandemic, parents have become so used to online classes.",
   "The gap was very small, and the change was very important.",
@@ -94,6 +105,40 @@ describe("findLanguageHints", () => {
 
   it.each(CORRECT)("không bắt nhầm câu đúng: %s", (sentence) => {
     expect(findLanguageHints(sentence)).toEqual([]);
+  });
+
+  it.each([
+    ["Children is go to school.", "Children go to school."],
+    ["She doesn't likes coffee.", "She doesn't like coffee."],
+    ["She don't likes coffee.", "She doesn't like coffee."],
+    ["He don't has a car.", "He doesn't have a car."],
+    ["Many people is think so.", "Many people think so."],
+    ["My mother have went to Hanoi.", "My mother has gone to Hanoi."],
+    ["Students has went home.", "Students have gone home."],
+    ["I am agree, but he don't likes it.", "I agree, but he doesn't like it."],
+  ])("thay hết gợi ý vào thì câu phải đúng: %s", (wrong, right) => {
+    const hints = findLanguageHints(wrong);
+    let out = wrong;
+    for (const h of [...hints].reverse()) if (h.suggestion !== null) out = out.slice(0, h.start) + h.suggestion + out.slice(h.end);
+    expect(out).toBe(right);
+  });
+
+  it("không chắc thì chỉ giải thích, không đưa câu thay thế còn sai", () => {
+    const [h, ...rest] = findLanguageHints("They was go to the park yesterday.");
+    expect(rest).toEqual([]);
+    expect(h!.suggestion).toBeNull();
+    expect(h!.reasonVi).toContain("was/were");
+  });
+
+  it("áp dụng gợi ý rồi soát lại thì chỗ vừa sửa không còn bị báo", () => {
+    for (const [sentence] of WRONG) {
+      for (const h of findLanguageHints(sentence)) {
+        if (h.suggestion === null || /[()+…]|, hoặc/.test(h.suggestion)) continue;
+        const fixed = sentence.slice(0, h.start) + h.suggestion + sentence.slice(h.end);
+        const still = findLanguageHints(fixed).filter((x) => x.start < h.start + h.suggestion!.length && x.end > h.start);
+        expect(still, fixed).toEqual([]);
+      }
+    }
   });
 
   it("vị trí đánh dấu khớp với đoạn chữ", () => {

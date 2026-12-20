@@ -1,4 +1,5 @@
 /** Ngữ pháp, từ vựng nâng cao, cụm từ, chủ đề. */
+import { makeCounter, wordLevel } from "../difficulty.js";
 import { readBatches, readJson, type Write } from "../io.js";
 import { topicName, VOCAB_TOPIC } from "../../../shared/domain/topics.js";
 import { seededHash } from "../learn-parser.js";
@@ -127,19 +128,21 @@ export function convertExercises(write: Write, problems: string[]): void {
   write("drills/index.json", index);
 }
 
-export function convertVocab(write: Write, ipa: Record<string, [string, string]>, problems: string[]): { search: SearchItem[]; topics: { topic: string; n: number }[]; link: Map<string, string> } {
+export function convertVocab(write: Write, ipa: Record<string, [string, string]>, texts: string[], problems: string[]): { search: SearchItem[]; topics: { topic: string; n: number }[]; link: Map<string, string> } {
   const byTopic = new Map<string, Any[]>();
   const link = new Map<string, string>();
   const hooks = new Map<string, string>();
+  const count = makeCounter(texts);
   for (let i = 1; i <= 8; i++) for (const v of readJson<Any[]>(`content/visuals/vocab-visuals-0${i}.json`)) hooks.set(v.vocabId as string, v.memoryHookVi as string);
   for (const w of readBatches<Any>("content/vocabulary")) {
     const raw = w.topic as string;
     const topic = VOCAB_TOPIC[raw] ?? (/^task1/.test(raw) ? "task1" : raw);
     const p = ipa[(w.word as string).toLowerCase()];
     const list = byTopic.get(topic) ?? [];
+    const seen = count(w.word as string);
     const ex = w.exercise as Record<string, string> | undefined;
     list.push({
-      id: w.id, w: w.word, pos: w.partOfSpeech, vi: w.viMeaning, band: w.difficulty, reg: w.register, us: p?.[0] ?? "", uk: p?.[1] ?? (w.ipa as string).replace(/[/.]/g, ""),
+      id: w.id, w: w.word, pos: w.partOfSpeech, vi: w.viMeaning, lv: wordLevel(w.word as string, seen), seen, reg: w.register, us: p?.[0] ?? "", uk: p?.[1] ?? (w.ipa as string).replace(/[/.]/g, ""),
       ex: [{ en: w.exampleEn, vi: w.exampleVi }, ...(ex?.expectedEnglish && ex.translationPromptVi ? [{ en: ex.expectedEnglish, vi: ex.translationPromptVi }] : [])],
       col: w.collocations, fam: w.wordFamily, near: (w.nearSynonyms as Any[]).map((n) => ({ en: n.word, vi: n.nuanceVi })), para: w.paraphraseOptions, err: w.commonErrorVi,
       ...(hooks.get(w.id as string) ? { hook: hooks.get(w.id as string) } : {}), ...(ex?.gapSentence ? { gap: ex.gapSentence, gapA: ex.answer } : {}),
@@ -149,7 +152,7 @@ export function convertVocab(write: Write, ipa: Record<string, [string, string]>
   }
   const topics = [...byTopic].map(([topic, l]) => ({ topic, name: topic === "task1" ? "Số liệu và xu hướng" : topicName(topic), n: l.length }));
   for (const [topic, l] of byTopic) {
-    write(`vocab/${topic}.json`, l.sort((a, b) => Number(a.band) - Number(b.band) || seededHash(a.id as string) - seededHash(b.id as string)));
+    write(`vocab/${topic}.json`, l.sort((a, b) => (a.lv as number) - (b.lv as number) || (b.seen as number) - (a.seen as number) || seededHash(a.id as string) - seededHash(b.id as string)));
     const seen = new Set<string>();
     for (const w of l) {
       const k = (w.w as string).toLowerCase();

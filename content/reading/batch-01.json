@@ -172,7 +172,7 @@
         "number": 6,
         "type": "multiple_choice",
         "instructionVi": "Chọn một đáp án đúng nhất A, B, C hoặc D.",
-        "prompt": "What limitation of spaced-repetition software is highlighted in paragraph E?",
+        "prompt": "What limitation of spaced-repetition software does the writer point out?",
         "options": [
           "A. It presents flashcards in a rigid sequence that cannot be adjusted.",
           "B. It requires more daily study time than printed notebooks.",
@@ -552,7 +552,7 @@
         "number": 6,
         "type": "multiple_choice",
         "instructionVi": "Chọn một đáp án đúng nhất A, B, C hoặc D.",
-        "prompt": "What benefit of solar-powered E-Ink bus stop displays is mentioned in paragraph E?",
+        "prompt": "What is one benefit of solar-powered E-Ink displays at bus stops?",
         "options": [
           "A. They display full-motion video advertisements for transit riders.",
           "B. They can operate without digging trenches for underground electrical cables.",
@@ -2026,7 +2026,7 @@
         "number": 5,
         "type": "multiple_choice",
         "instructionVi": "Chọn một đáp án đúng nhất A, B, C hoặc D.",
-        "prompt": "What safety advantage of LFP batteries over nickel-manganese-cobalt cells is mentioned in paragraph B?",
+        "prompt": "What safety advantage do LFP batteries have over nickel-manganese-cobalt cells?",
         "options": [
           "A. They generate zero heat while charging during summer afternoons.",
           "B. They possess higher thermal stability and lower fire risk in dense racks.",
@@ -3617,23 +3617,23 @@
         "number": 8,
         "type": "sentence_completion",
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
-        "prompt": "Because deep-ocean habitats have ______, abyssal creatures grow slowly and recover poorly from damage.",
+        "prompt": "Because deep-ocean habitats offer only sparse ______, abyssal creatures grow slowly and recover poorly from damage.",
         "wordLimit": 2,
         "acceptedAnswers": [
-          "sparse food",
-          "food supplies"
+          "food supplies",
+          "food"
         ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Furthermore, because frigid abyssal waters hold sparse food supplies, resident organisms grow slowly, reproduce infrequently, and show limited capacity to recover after physical disturbance.",
-          "explanationVi": "Đoạn B giải thích vùng nước sâu lạnh giá có nguồn thức ăn khan hiếm (sparse food supplies). Giới hạn tối đa 2 từ nên 'sparse food' hoặc 'food supplies' đều đạt.",
+          "explanationVi": "Đoạn B giải thích vùng nước sâu lạnh giá có nguồn thức ăn khan hiếm (sparse food supplies). Chữ sparse đã có sẵn trước chỗ trống nên chỉ cần điền food supplies.",
           "paraphrasePairs": [
             {
               "questionPhrase": "recover poorly from damage",
               "passagePhrase": "limited capacity to recover after physical disturbance"
             }
           ],
-          "distractorNoteVi": "Cụm gốc 'sparse food supplies' gồm 3 từ, cần rút còn 2 từ.",
+          "distractorNoteVi": "Đừng chép lại sparse, vì từ này đã nằm trong câu hỏi.",
           "strategyTipVi": "Tìm tân ngữ của động từ 'hold' ngay sau 'because frigid abyssal waters'."
         }
       },

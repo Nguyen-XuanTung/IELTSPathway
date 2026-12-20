@@ -3,7 +3,7 @@ import { useData } from "@/lib/data";
 import { Back, Head, LoadProblem, Page, Say } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
 import { Block, Row } from "@/ui/list";
-import { bandName } from "./Reading";
+import { LEVEL_NAME, type Level3 } from "@shared/schemas/practice";
 
 interface Topic {
   id: string;
@@ -22,8 +22,8 @@ interface Topic {
   vocab: number;
   p1: { id: string; name: string; n: number }[];
   p3: number;
-  writing: { id: string; title: string; band: string }[];
-  reading: { id: string; title: string; vi: string; band: string }[];
+  writing: { id: string; title: string }[];
+  reading: { id: string; title: string; vi: string; level: Level3 }[];
 }
 
 export function Topics() {
@@ -56,8 +56,8 @@ export function TopicPage() {
           {t.p1.map((p) => <Row key={p.id} to={`/speaking/${p.id}`} title={`Speaking Part 1: ${p.name}`} side={`${p.n} câu`} />)}
           {t.p3 ? <Row to={`/speaking/p3-${t.id}`} title="Speaking Part 3" side={`${t.p3} câu`} /> : null}
           {ideas.filter((i) => t.ideas.includes(i.id)).map((i) => <Row key={i.id} to={`/writing/y-tuong/${i.id}`} title={`Ý tưởng: ${i.name}`} side={`${i.n} ý`} />)}
-          {t.writing.map((w) => <Row key={w.id} to={`/writing/${w.id}`} title={w.title} sub="Writing Task 2" side={bandName(w.band)} />)}
-          {t.reading.map((r) => <Row key={r.id} to={`/reading/${r.id}`} en title={r.title} sub={`Reading: ${r.vi}`} side={bandName(r.band)} />)}
+          {t.writing.map((w) => <Row key={w.id} to={`/writing/${w.id}`} title={w.title} sub="Writing Task 2" />)}
+          {t.reading.map((r) => <Row key={r.id} to={`/reading/${r.id}`} en title={r.title} sub={`Reading: ${r.vi}`} side={LEVEL_NAME[r.level]} />)}
         </ul>
       </Block>
       <Block id="angles" title="Đề hay hỏi gì"><ul className="space-y-2">{t.angles.map((a) => <li key={a} className="flex gap-2.5"><span aria-hidden className="text-accent">•</span><span>{a}</span></li>)}</ul></Block>

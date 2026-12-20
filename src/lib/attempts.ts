@@ -30,9 +30,9 @@ export const useAttempts = (ref?: string): { id: string; value: Attempt }[] =>
   useList<Attempt>("attempt").filter((a) => !ref || a.value.ref === ref).sort((a, b) => b.value.at.localeCompare(a.value.at));
 export const dropAttempt = (id: string): void => remove("attempt", id);
 
-/** Một câu Reading hoặc Listening đã làm sai. Làm lại đúng thì tự biến mất khỏi Sổ lỗi. */
+/** Một câu đã làm sai. Làm lại đúng thì tự biến mất khỏi Sổ lỗi. `practice` là bài tập ngắn ở Ngữ pháp và Từ vựng. */
 export interface Miss {
-  skill: "reading" | "listening";
+  skill: "reading" | "listening" | "practice";
   type: string;
   prompt: string;
   given: string;
@@ -61,6 +61,11 @@ export function saveMisses(m: Pick<Miss, "skill" | "title" | "to">, groups: Ques
       const text = QTYPES[g.type].kind === "text";
       write<Miss>("miss", q.id, { ...m, type: g.type, prompt: q.prompt, given: text ? answers[q.id]! : name(answers[q.id]!), answer: text ? q.accepted[0]! : name(q.accepted[0]!), why: q.why, at, ...(reasons[q.id] ? { reason: reasons[q.id]! } : {}) });
     }
+}
+/** Bài tập ngắn chấm từng câu: câu sai vào sổ ngay lúc trả lời, làm lại đúng thì ra. */
+export function saveShortMiss(id: string, right: boolean, m: Omit<Miss, "skill" | "at">): void {
+  if (!right) write<Miss>("miss", id, { ...m, skill: "practice", at: new Date().toISOString() });
+  else if (read("miss", id)) remove("miss", id);
 }
 export const setMissReason = (id: string, reason: string): void => {
   if (read("miss", id)) patch<Miss>("miss", id, { reason });

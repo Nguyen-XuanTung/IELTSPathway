@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
-import type { Listening as Part, ListeningSummary, QType, Question, TestSummary } from "@shared/schemas/practice";
+import { LEVEL_NAME, type Listening as Part, type ListeningSummary, type QType, type Question, type TestSummary } from "@shared/schemas/practice";
 import type { Cue } from "@shared/schemas/learn";
 import { estimateBand, scoreGroups } from "@shared/domain/practice";
 import { QTYPES } from "@shared/domain/qtypes";
@@ -16,7 +16,7 @@ import { SiteMap, type SiteMapSpec } from "@/ui/SiteMap";
 import { Long, Pick, Row } from "@/ui/list";
 import { LISTEN_REASONS, Questions } from "./practice/Questions";
 import { Result, tally } from "./practice/Result";
-import { bandName, countTypes, Done, GuideView, lastOf, TypeList, type Guide } from "./Reading";
+import { countTypes, Done, GuideView, lastOf, TypeList, type Guide } from "./Reading";
 
 const TABS = [
   { to: "/listening", label: "Luyện nghe", end: true },
@@ -80,7 +80,7 @@ export function ListeningType() {
   const attempts = useAttempts();
   if (!info) return <Page><Back to="/listening/dang">Listening</Back><Missing /></Page>;
   const g = guides.data?.[type];
-  const list = (index.data ?? []).filter((p) => p.types.includes(type as QType)).sort((a, b) => Number(a.band) - Number(b.band));
+  const list = (index.data ?? []).filter((p) => p.types.includes(type as QType)).sort((a, b) => a.level - b.level);
   return (
     <Page>
       <Back to="/listening/dang">Các dạng câu hỏi</Back>
@@ -88,7 +88,7 @@ export function ListeningType() {
       {!guides.data ? <LoadProblem state={guides} /> : g ? <GuideView g={g} /> : null}
       <section aria-labelledby="do" className="mt-10">
         <h2 id="do" className="text-2xl">Nghe và làm dạng này</h2>
-        <ul className="rows mt-1">{list.map((p) => <Row key={p.id} to={`/listening/${p.id}?dang=${type}`} title={p.title} sub={`Part ${p.section}, ${clock(p.dur)}`} side={<>{bandName(p.band)}<br /><Done a={lastOf(attempts, `${p.id}~${type}`)} /></>} />)}</ul>
+        <ul className="rows mt-1">{list.map((p) => <Row key={p.id} to={`/listening/${p.id}?dang=${type}`} title={p.title} sub={`Part ${p.section}, ${clock(p.dur)}`} side={<>{LEVEL_NAME[p.level]}<br /><Done a={lastOf(attempts, `${p.id}~${type}`)} /></>} />)}</ul>
       </section>
     </Page>
   );
@@ -102,7 +102,7 @@ export function ListeningParts() {
   const topic = q.get("chu-de") ?? "";
   const set = (k: string, v: string) => setQ((old) => { if (v) old.set(k, v); else old.delete(k); return old; }, { replace: true });
   const all = index.data ?? [];
-  const list = all.filter((p) => (!part || p.section === Number(part)) && (!topic || p.topic === topic)).sort((a, b) => Number(a.band) - Number(b.band));
+  const list = all.filter((p) => (!part || p.section === Number(part)) && (!topic || p.topic === topic)).sort((a, b) => a.level - b.level);
   return (
     <Page wide>
       <Head title="Listening" />
@@ -113,7 +113,7 @@ export function ListeningParts() {
             <Pick label="Phần thi" value={part} onChange={(v) => set("phan", v)} options={[["", "Cả bốn phần"], ...Object.keys(SECTIONS).map((n): [string, string] => [n, `Part ${n}`])]} />
             <Pick label="Chủ đề" value={topic} onChange={(v) => set("chu-de", v)} options={[["", "Mọi chủ đề"], ...[...new Set(all.map((p) => p.topic))].map((t): [string, string] => [t, topicName(t)])]} />
           </div>
-          <Long key={part + topic} items={list}>{(p) => <Row key={p.id} to={`/listening/${p.id}`} title={p.title} sub={`Part ${p.section}, ${clock(p.dur)}. ${p.types.map((t) => QTYPES[t].en).join(", ")}`} side={<>{bandName(p.band)}<br /><Done a={lastOf(attempts, p.id)} /></>} />}</Long>
+          <Long key={part + topic} items={list}>{(p) => <Row key={p.id} to={`/listening/${p.id}`} title={p.title} sub={`Part ${p.section}, ${clock(p.dur)}. ${p.types.map((t) => QTYPES[t].en).join(", ")}`} side={<>{LEVEL_NAME[p.level]}<br /><Done a={lastOf(attempts, p.id)} /></>} />}</Long>
         </>
       )}
     </Page>
@@ -148,7 +148,7 @@ function Work({ p, ref1, to, back }: { p: Part; ref1: string; to: string; back: 
 
   const submit = () => {
     const s = scoreGroups(p.groups, work.answers);
-    if (s.answered) saveMisses({ skill: "listening", title: p.title, to }, p.groups, work.answers);
+    if (s.answered) saveMisses({ skill: "listening", title: p.title, to }, p.groups, work.answers, work.reasons);
     if (s.answered) saveAttempt({ skill: "listening", ref: ref1, title: p.title, to, mode: "practice", ...s, secs: p.dur, ...tally(p.groups, work.answers) });
     update({ submitted: true });
     window.scrollTo({ top: 0 });
@@ -174,10 +174,11 @@ function Work({ p, ref1, to, back }: { p: Part; ref1: string; to: string; back: 
             <div>
               {done ? <div className="mb-9"><Result skill="listening" groups={p.groups} answers={work.answers} retry={() => { if (confirm("Xóa câu trả lời của bài này để nghe lại từ đầu?")) reset(); }} /></div> : <p className="mb-6 text-soft">Đọc câu hỏi trước rồi bấm nghe. Khi luyện bạn có thể dừng và nghe lại tùy ý, còn khi thi chỉ được nghe một lần.</p>}
               <Questions
-                groups={p.groups} answers={work.answers} onAnswer={(k, v) => update({ answers: { ...work.answers, [k]: v } })} checked={() => done} onEvidence={replay} evidenceLabel="Nghe lại đoạn này"
+                groups={p.groups} answers={work.answers} onAnswer={(k, v) => update({ answers: { ...work.answers, [k]: v } })} checked={(i) => done || work.checked.includes(i)} onEvidence={replay} evidenceLabel="Nghe lại đoạn này"
+                {...(p.groups.length > 1 ? { onCheck: (i: number) => { saveMisses({ skill: "listening", title: p.title, to }, [p.groups[i]!], work.answers, work.reasons); update({ checked: [...work.checked, i] }); } } : {})}
                 reasons={work.reasons ?? {}} onReason={(k, r) => { update({ reasons: { ...work.reasons, [k]: r } }); setMissReason(k, r); }} reasonList={LISTEN_REASONS} renderMap={(m) => (maps.data?.[m] ? <SiteMap spec={maps.data[m]!} /> : null)}
               />
-              {done ? null : <button type="button" className="btn btn-main mt-9 text-lg" onClick={submit}>Chấm bài</button>}
+              {done ? null : <button type="button" className="btn btn-main mt-9 text-lg" onClick={submit}>Chấm cả bài</button>}
             </div>
             {done ? (
               <section aria-labelledby="sc" className="mt-12 lg:mt-0">
@@ -290,7 +291,7 @@ function TestWork({ id, title, parts }: { id: string; title: string; parts: Part
   const submit = () => {
     stop();
     const s = scoreGroups(groups, work.answers);
-    if (s.answered) saveMisses({ skill: "listening", title, to }, groups, work.answers);
+    if (s.answered) saveMisses({ skill: "listening", title, to }, groups, work.answers, work.reasons);
     if (s.answered) saveAttempt({ skill: "listening", ref: id, title, to, mode: "test", ...s, band: estimateBand("listening", s), secs: parts.reduce((a, x) => a + x.dur, 0), ...tally(groups, work.answers) });
     update({ submitted: true });
     setShown(0);

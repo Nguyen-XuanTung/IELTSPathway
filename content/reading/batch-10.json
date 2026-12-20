@@ -434,7 +434,7 @@
         "number": 14,
         "type": "short_answer",
         "instructionVi": "Trả lời ngắn gọn bằng tối đa BA từ lấy từ bài đọc.",
-        "prompt": "What two environmental conditions must standardized dust-tolerance testing replicate alongside vacuum to ensure hardware lasts for years?",
+        "prompt": "Besides a vacuum, which condition must standardized dust-tolerance testing recreate?",
         "wordLimit": 3,
         "acceptedAnswers": [
           "ultraviolet charging",
@@ -1323,12 +1323,14 @@
         "number": 14,
         "type": "short_answer",
         "instructionVi": "Trả lời ngắn gọn bằng tối đa BA từ lấy từ bài đọc.",
-        "prompt": "Across how many decades must industrial ecologists average out manufacturing emissions for large thermal piping and fluids in paragraph G?",
+        "prompt": "Over how many years must the manufacturing emissions of a pumped thermal plant be spread?",
         "wordLimit": 3,
         "acceptedAnswers": [
+          "thirty",
+          "30",
           "thirty years",
-          "thirty-year",
-          "thirty-year operating lifespans"
+          "30 years",
+          "thirty-year"
         ],
         "evidence": {
           "paragraphLabel": "G",
@@ -3532,11 +3534,11 @@
         "number": 12,
         "type": "short_answer",
         "instructionVi": "Trả lời ngắn gọn bằng tối đa HAI từ lấy từ bài đọc.",
-        "prompt": "Besides inventory and competitors, what personal record do pricing algorithms analyze to infer willingness to pay?",
+        "prompt": "Besides inventory and competitors, which personal histories do pricing algorithms analyze to infer willingness to pay?",
         "wordLimit": 2,
         "acceptedAnswers": [
           "browsing histories",
-          "device types"
+          "browsing"
         ],
         "evidence": {
           "paragraphLabel": "A",
@@ -4000,7 +4002,7 @@
         "number": 12,
         "type": "ynng",
         "instructionVi": "Xác định nhận định sau là YES, NO hay NOT GIVEN theo quan điểm trong bài.",
-        "prompt": "International space treaties forbid missions from introducing even a slight risk of carrying viable Earth microbes into an alien subsurface ocean.",
+        "prompt": "International guidelines require missions to keep the risk of carrying living Earth microbes into an alien ocean extremely low.",
         "acceptedAnswers": [
           "YES",
           "Y"

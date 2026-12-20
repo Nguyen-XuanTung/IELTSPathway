@@ -161,7 +161,7 @@ export function Mistakes() {
   return (
     <Page>
       <Tabs items={REVIEW_TABS} />
-      <Head title="Sổ lỗi">{none ? "Chưa có lỗi nào. Câu làm sai ở Reading, Listening và lỗi viết bạn tự xác nhận sẽ nằm ở đây." : "Đọc lại vì sao mình sai, rồi làm lại. Câu nào làm đúng sẽ tự rời khỏi sổ."}</Head>
+      <Head title="Sổ lỗi">{none ? "Chưa có lỗi nào. Câu làm sai ở Reading, Listening, Ngữ pháp và lỗi viết bạn tự xác nhận sẽ nằm ở đây." : "Đọc lại vì sao mình sai, rồi làm lại. Câu nào làm đúng sẽ tự rời khỏi sổ."}</Head>
       {none ? <Link className="btn btn-main" to="/">Chọn phần để luyện</Link> : (
         <>
           <Choice hideLabel label="Loại lỗi" value={tab} onChange={setTab} options={[{ value: "bai", label: `Câu làm sai (${misses.length})` }, { value: "viet", label: `Lỗi viết (${list.length})` }]} />
@@ -173,7 +173,7 @@ export function Mistakes() {
 }
 
 function Misses({ items }: { items: { id: string; value: Miss }[] }) {
-  if (!items.length) return <p>Chưa có câu nào. Làm một bài Reading hoặc Listening, câu sai sẽ vào đây.</p>;
+  if (!items.length) return <p>Chưa có câu nào. Chấm từng nhóm câu hay nộp cả bài, câu sai đều vào đây.</p>;
   const groups = new Map<string, typeof items>();
   for (const m of items) groups.set(`${m.value.skill}/${m.value.type}`, [...(groups.get(`${m.value.skill}/${m.value.type}`) ?? []), m]);
   return (
@@ -182,8 +182,8 @@ function Misses({ items }: { items: { id: string; value: Miss }[] }) {
         const [skill = "", type = ""] = key.split("/");
         return (
           <details key={key} className="group border-b border-line" open={groups.size === 1}>
-            <summary className="flex min-h-14 items-center justify-between gap-3 py-2"><span><strong className="text-[1.08rem]">{QTYPES[type as QType]?.en ?? type}</strong><span className="block text-soft">{skill === "reading" ? "Reading" : "Listening"}, {list.length} câu</span></span><ChevronDown size={20} aria-hidden className="shrink-0 text-soft transition-transform group-open:rotate-180" /></summary>
-            <p className="pb-1"><Link className="link" to={`/${skill}/dang/${type}`}>Xem cách làm và luyện dạng này</Link></p>
+            <summary className="flex min-h-14 items-center justify-between gap-3 py-2"><span><strong className="text-[1.08rem]">{QTYPES[type as QType]?.en ?? type}</strong><span className="block text-soft">{skill === "reading" ? "Reading, " : skill === "listening" ? "Listening, " : "Bài tập ngắn, "}{list.length} câu</span></span><ChevronDown size={20} aria-hidden className="shrink-0 text-soft transition-transform group-open:rotate-180" /></summary>
+            {skill === "practice" ? null : <p className="pb-1"><Link className="link" to={`/${skill}/dang/${type}`}>Xem cách làm và luyện dạng này</Link></p>}
             <ul className="rows">
               {list.slice(0, 60).map(({ id, value: m }) => (
                 <li key={id} className="py-4">

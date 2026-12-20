@@ -21,12 +21,17 @@ interface TopicIndex {
   name: string;
   n: number;
 }
+const WORD_LEVEL: Record<string, string> = { 1: "Thông dụng", 2: "Mở rộng", 3: "Chuyên sâu" };
+
 interface Word {
   id: string;
   w: string;
   pos: string;
   vi: string;
-  band: string;
+  /** 1 thông dụng, 2 mở rộng, 3 chuyên sâu. Cách tính ở scripts/lib/difficulty.ts. */
+  lv: 1 | 2 | 3;
+  /** Số bài đọc của trang có từ này. */
+  seen: number;
   reg: string;
   us: string;
   uk: string;
@@ -92,10 +97,9 @@ export function VocabTopic() {
   const state = useData<Word[]>(`vocab/${topic}.json`);
   const name = index.data?.find((t) => t.topic === topic)?.name ?? "Từ vựng";
   const saved = new Set(useCards().map((c) => c.id));
-  const [band, setBand] = useState("");
+  const [level, setLevel] = useState("");
   const [hide, setHide] = useState(false);
-  const list = (state.data ?? []).filter((w) => !band || w.band === band);
-  const bands = [...new Set((state.data ?? []).map((w) => w.band))].sort();
+  const list = (state.data ?? []).filter((w) => !level || w.lv === Number(level));
   useEffect(() => {
     if (index.data) rememberVisit({ to: `/vocabulary/chu-de/${topic}`, title: `Từ vựng ${name.toLowerCase()}`, kind: "từ vựng" });
   }, [topic, name, index.data]);
@@ -106,10 +110,10 @@ export function VocabTopic() {
       {!state.data ? <LoadProblem state={state} /> : (
         <>
           <div className="mb-2 flex flex-wrap items-center gap-x-5 gap-y-2">
-            {bands.length > 1 ? <Pick label="Độ khó" value={band} onChange={setBand} options={[["", "Từ dễ đến khó"], ...bands.map((b): [string, string] => [b, `Mức band ${b.replace(".0", "")}`])]} /> : null}
+            <Pick label="Mức từ" value={level} onChange={setLevel} options={[["", "Mọi từ"], ...Object.entries(WORD_LEVEL)]} />
             <label className="inline-flex min-h-11 items-center gap-2 font-semibold"><input type="checkbox" className="size-5 accent-(--accent)" checked={hide} onChange={(e) => setHide(e.target.checked)} /> Che nghĩa để tự nhớ</label>
           </div>
-          <Long key={band} items={list} step={48} className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
+          <Long key={level} items={list} step={48} className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
             {(w) => (
               <li key={w.id} className="flex items-center border-b border-line">
                 <span className="-ml-2"><Say text={w.w} size="sm" /></span>

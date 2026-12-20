@@ -3,6 +3,7 @@ import fs from "node:fs";
 import type { Option, Passage, PassageSummary, QType, Question, QuestionGroup, TestSummary } from "../../../shared/schemas/practice.js";
 import { QTYPES, limitText } from "../../../shared/domain/qtypes.js";
 import { markAnswer } from "../../../shared/domain/practice.js";
+import { blend, rankLevels, textLoad } from "../difficulty.js";
 import { seededHash } from "../learn-parser.js";
 import { readBatches, readJson } from "../io.js";
 
@@ -49,16 +50,53 @@ function blanks(s: string): string {
   return squash(s.replace(/\[\s*_+\s*\]/g, BLANK).replace(/(?:\[\d+\]\s*)?_{3,}/g, BLANK));
 }
 
-/** Bỏ chỉ dẫn tự khai đoạn chứa đáp án: "According to paragraph C, why…" thành "Why…". */
+/**
+ * Bỏ chỉ dẫn tự khai đoạn chứa đáp án: "According to paragraph C, why…" thành "Why…".
+ * "is mentioned in paragraph B" chỉ được bỏ "in paragraph B", bỏ cả động từ thì câu hỏi gãy.
+ */
 export function hideLocation(prompt: string): string {
   return cap(
     squash(
       prompt
         .replace(/^(?:according to|as (?:stated|described|noted|explained) in|based on|in)\s+(?:the (?:text|passage),?\s+)?paragraphs?\s+[A-H](?:\s+and\s+[A-H])?\s*,\s*/i, "")
         .replace(/,?\s*\((?:see )?paragraphs?\s+[A-H]\)/gi, "")
+        .replace(/\b(is|are|was|were)(\s+\w+ed|\s+given)\s+in\s+paragraphs?\s+[A-H]\b/gi, "$1$2")
         .replace(/,?\s+(?:according to|as (?:stated|described|noted|explained|mentioned) in|(?:mentioned|described|discussed|cited|given|identified|highlighted|outlined|presented|named) in|in|of|from)\s+paragraphs?\s+[A-H](?:\s+and\s+[A-H])?\b/gi, ""),
     ),
   );
+}
+
+/** Dấu hiệu câu hỏi bị cắt hỏng: "…software is?", "…is as evidence", thiếu chủ ngữ hay thừa dấu câu. */
+export const brokenPrompt = (s: string): boolean => /\b(?:the|a|an|of|and)\s*[?.]$|\b(?:is|are|was|were)\s*\?$|\b(?:is|are|was|were) as (?:evidence|proof|an example)\b|\s[,?]|,\s*[?.]|\(\s*\)|\bparagraph [A-H]\b/i.test(s.replaceAll(BLANK, "x"));
+
+const bag = (s: string) => new Set(s.toLowerCase().match(/[a-z]{4,}/g) ?? []);
+const alike = (a: string, b: string) => {
+  const [x, y] = [bag(a), bag(b)];
+  return [...x].filter((w) => y.has(w)).length / Math.max(1, Math.min(x.size, y.size)) > 0.5;
+};
+
+/** Bài thi thật cho cả nhóm nối câu dùng chung một danh sách. Nguồn cũ soạn mỗi câu một danh sách, nên gộp lại: mọi nửa câu đúng cộng vài nửa câu nhiễu. */
+function shareEndings(questions: RawQ[]): RawQ[] {
+  const mine = questions.filter((q) => q.type === "matching_sentence_endings");
+  if (mine.length < 2) return questions;
+  const text = (o: string) => parseOption(o).t ?? "";
+  const answer = (q: RawQ) => text(q.options!.find((o) => o === q.acceptedAnswers[0] || parseOption(o).k === q.acceptedAnswers[0] || text(o) === text(q.acceptedAnswers[0]!))!);
+  let moved = mine;
+  if (new Set(mine.map((q) => q.options!.join("¦"))).size > 1) {
+    const right = [...new Set(mine.map(answer))];
+    const seen = new Map<string, number>();
+    for (const q of mine) for (const o of q.options!) seen.set(text(o), (seen.get(text(o)) ?? 0) + 1);
+    const spare: string[] = [];
+    for (const [o] of [...seen].sort((a, b) => b[1] - a[1])) {
+      if (spare.length < Math.min(3, 8 - right.length) && ![...right, ...spare].some((r) => r === o || alike(r, o))) spare.push(o);
+    }
+    const options = [...right, ...spare].map((t, i) => `${String.fromCharCode(65 + i)}. ${t}`);
+    // Ghi chú về câu nhiễu nhắc chữ cái của danh sách cũ nên không còn dùng được.
+    moved = mine.map((q) => ({ ...q, options, acceptedAnswers: [options.find((o) => text(o) === answer(q))!], evidence: { ...q.evidence, distractorNoteVi: undefined } }));
+  }
+  const at = questions.indexOf(mine[0]!);
+  const rest = questions.filter((q) => q.type !== "matching_sentence_endings");
+  return [...rest.slice(0, at), ...moved, ...rest.slice(at)];
 }
 
 function split(prompt: string, type: QType): { ctx: string[]; prompt: string } {
@@ -117,7 +155,7 @@ export function convertPassage(p: RawPassage, vi: RawVi | undefined, problems: s
   const say = (q: RawQ, msg: string) => problems.push(`${q.id}: ${msg}`);
   const last = { type: "" as string, key: "" };
 
-  for (const q of p.questions) {
+  for (const q of shareEndings(p.questions)) {
     const info = QTYPES[q.type];
     const isText = info.kind === "text";
     const shared = /^matching/.test(q.type);
@@ -182,16 +220,20 @@ export function convertPassage(p: RawPassage, vi: RawVi | undefined, problems: s
         if (!q.acceptedAnswers.some((a) => flat([...text.values()].join(" ")).includes(flat(a)))) say(q, `đáp án "${q.acceptedAnswers[0]}" không có nguyên văn trong bài`);
       }
     }
+    // Chỉ giữ cặp diễn đạt lại khi vế bên câu hỏi còn thấy trên màn hình.
+    const shown = [body.prompt, ...body.ctx, ...(options ?? group.options ?? []).map((o) => o.t ?? "")].join(" ").toLowerCase();
+    const pairs = (e.paraphrasePairs ?? []).filter((x) => x.questionPhrase.toLowerCase().split(/\s*(?:\.\.\.|…)\s*/).every((part) => shown.includes(part))).map((x) => [x.questionPhrase, x.passagePhrase] as [string, string]);
     const out: Question = {
       id: q.id, n: 0, prompt: body.prompt, accepted, para: e.paragraphLabel, why: relabel(e.explanationVi, map),
       ...(body.ctx.length ? { ctx: body.ctx } : {}),
       ...(options ? { options } : {}),
       ...(viQ.get(q.id)?.promptVi ? { vi: hideViLocation(viQ.get(q.id)!.promptVi) } : {}),
       ...(e.exactQuote ? { quote: squash(e.exactQuote) } : {}),
-      ...(e.paraphrasePairs?.length ? { pairs: e.paraphrasePairs.map((x) => [x.questionPhrase, x.passagePhrase] as [string, string]) } : {}),
+      ...(pairs.length ? { pairs } : {}),
       ...(e.distractorNoteVi ? { trap: relabel(e.distractorNoteVi, map) } : {}),
       ...(e.strategyTipVi ? { tip: relabel(e.strategyTipVi, map) } : {}),
     };
+    if (q.type !== "matching_headings" && brokenPrompt(out.prompt)) say(q, `câu hỏi bị gãy: "${out.prompt}"`);
     if (markAnswer(group, out, accepted[0]) !== "right") say(q, `bộ chấm không nhận chính đáp án "${accepted[0]}"`);
     group.qs.push(out);
   }
@@ -213,7 +255,7 @@ export function convertPassage(p: RawPassage, vi: RawVi | undefined, problems: s
 
   const viPara = new Map(vi?.paragraphs.map((x) => [x.label, x]) ?? []);
   return {
-    id: p.id, title: p.title, subtitle: p.subtitle, vi: vi?.titleVi ?? "", topic: p.topic, band: p.difficulty, mins: p.recommendedMinutes,
+    id: p.id, title: p.title, subtitle: p.subtitle, vi: vi?.titleVi ?? "", topic: p.topic, level: 2, mins: p.recommendedMinutes,
     words: [...text.values()].reduce((a, t) => a + t.split(/\s+/).length, 0),
     types: [...new Set(groups.map((g) => g.type))], n,
     paras: p.paragraphs.map((x) => {
@@ -234,13 +276,15 @@ export function loadReading(problems: string[]): { passages: Passage[]; tests: T
   const raw = batches.flatMap((f) => readJson<RawPassage[]>(`content/reading/${f}`));
   const vi = new Map(readBatches<RawVi>("content/translations/reading").map((v) => [v.id, v]));
   const passages = raw.map((p) => convertPassage(p, vi.get(p.id), problems));
+  const load = (p: Passage) => textLoad(p.paras.map((x) => x.text).join(" "));
+  rankLevels(blend(passages.map((p) => [load(p).sentence, load(p).rare, p.words / 1000]))).forEach((l, i) => { passages[i]!.level = l; });
   const held = readJson<{ readingTest: { id: string; passages: RawPassage[] } }>("content/assessment/unseen-readiness.json").readingTest;
   const heldVi = heldTranslations();
   const extra = held.passages.map((p) => convertPassage(p, heldVi.get(p.id), problems));
   const tests: TestSummary[] = readJson<{ id: string; difficulty: string; passageIds: string[] }[]>("content/reading/tests.json").map((t, i) => ({
-    id: t.id, title: `Đề đọc ${i + 1}`, band: t.difficulty, parts: t.passageIds,
+    id: t.id, title: `Đề đọc ${i + 1}`, parts: t.passageIds,
   }));
-  tests.push({ id: held.id, title: `Đề đọc ${tests.length + 1}`, band: "6.5", parts: extra.map((p) => p.id), heldOut: true });
+  tests.push({ id: held.id, title: `Đề đọc ${tests.length + 1}`, parts: extra.map((p) => p.id), heldOut: true });
   for (const t of tests) {
     const n = t.parts.reduce((a, id) => a + ([...passages, ...extra].find((p) => p.id === id)?.n ?? 0), 0);
     if (n !== 40) problems.push(`${t.id}: có ${n} câu, cần 40`);
@@ -263,4 +307,4 @@ function heldTranslations(): Map<string, RawVi> {
   return out;
 }
 
-export const summary = ({ id, title, vi, topic, band, mins, words, types, n }: Passage): PassageSummary => ({ id, title, vi, topic, band, mins, words, types, n });
+export const summary = ({ id, title, vi, topic, level, mins, words, types, n }: Passage): PassageSummary => ({ id, title, vi, topic, level, mins, words, types, n });

@@ -5,6 +5,9 @@
  * không thể đúng trong ngữ cảnh nào khác, và được thử trên toàn bộ văn bản tiếng
  * Anh đúng của dự án (xem tests/unit/languageCheck.test.ts). Kết quả chỉ là gợi ý:
  * không chấm điểm và không tự lưu vào sổ lỗi.
+ *
+ * Gợi ý thay thế luôn được thử lại: chỗ vừa sửa mà vẫn còn lỗi thì gộp thành một lần
+ * sửa trọn vẹn, còn không chắc thì chỉ giải thích, không đưa câu thay thế.
  */
 
 export interface LanguageHint {
@@ -39,6 +42,22 @@ const BASE_TO_S: Record<string, string> = {
 const BASE_VERBS = Object.keys(BASE_TO_S)
   .sort((a, b) => b.length - a.length)
   .join("|");
+
+/**
+ * Động từ không bao giờ đứng ngay sau am/is/are ở dạng nguyên mẫu. Bỏ read, run, cut, put, live, open
+ * vì chúng có thể là bị động hoặc tính từ ("books are read", "we are live").
+ */
+const AFTER_BE = "go|want|have|eat|think|know|need|make|take|see|learn|study|play|speak|teach|buy|spend|enjoy|depend|believe|prefer|choose|give|understand|write|watch|listen|travel|use|follow|contain|require|include";
+/** Dạng thêm -s của động từ thường gặp, trỏ về nguyên mẫu. */
+const S_FORMS: Record<string, string> = {
+  ...Object.fromEntries(Object.entries(BASE_TO_S).filter(([b]) => !b.includes(" ") && !b.includes("'")).map(([b, x]) => [x, b])),
+  ...Object.fromEntries(AFTER_BE.split("|").filter((b) => !(b in BASE_TO_S)).map((b) => [/(?:ch|sh|s|x|o)$/.test(b) ? `${b}es` : /[^aeiou]y$/.test(b) ? `${b.slice(0, -1)}ies` : `${b}s`, b])),
+  comes: "come", gives: "give", uses: "use", reads: "read", runs: "run", looks: "look", feels: "feel", seems: "seem", becomes: "become",
+  allows: "allow", causes: "cause", affects: "affect", provides: "provide", improves: "improve", increases: "increase", wakes: "wake", sleeps: "sleep",
+  drinks: "drink", drives: "drive", stays: "stay", starts: "start", finishes: "finish", says: "say", tells: "tell", asks: "ask", leaves: "leave", pays: "pay",
+};
+const S_VERBS = Object.keys(S_FORMS).sort((a, b) => b.length - a.length).join("|");
+const PLURAL = "children|people|students|men|women|parents|teenagers|adults|workers|teachers";
 
 const S_TO_BASE: Record<string, string> = {
   is: "are", was: "were", has: "have", does: "do", "doesn't": "don't", goes: "go", likes: "like",
@@ -125,14 +144,46 @@ const RULES: Rule[] = [
   {
     id: "be-plus-base-verb",
     pattern:
-      /\b(?<s>I|he|she|we|they)(?:\s+(?:am|is|are)|['’](?:m|s|re))\s+(?<v>go|want|have|eat|think|know|need|come|make|take|see|learn)\b(?!-)/gi,
+      new RegExp(`\\b(?<s>I|he|she|we|they)(?:\\s+(?:am|is|are)|['’](?:m|s|re))\\s+(?<v>${AFTER_BE}|come)\\b(?!-)`, "gi"),
     suggest: (m) => {
       const s = m.groups!.s!;
       const v = m.groups!.v!.toLowerCase();
-      return `${s} ${/^(he|she)$/i.test(s) ? (BASE_TO_S[v] ?? `${v}s`) : v}`;
+      return `${s} ${/^(he|she)$/i.test(s) ? (Object.keys(S_FORMS).find((x) => S_FORMS[x] === v) ?? `${v}s`) : v}`;
     },
     accept: (m) => !/['’]s/.test(m[0]),
     reasonVi: "Không dùng am/is/are ngay trước động từ nguyên mẫu. Chọn một: “I go” hoặc “I am going”.",
+  },
+  {
+    id: "plural-be-base-verb",
+    pattern: new RegExp(`${CLAUSE_START}(?<x>(?<s>(?:(?:many|some|most|these|those|other|a lot of|the|my|our|their)\\s+)?(?:${PLURAL}))\\s+(?:is|are)\\s+(?<v>${AFTER_BE}|come))\\b(?!-)`, "gim"),
+    group: "x",
+    suggest: (m) => `${m.groups!.s} ${m.groups!.v}`,
+    reasonVi: "Không dùng is/are ngay trước động từ nguyên mẫu. Nói thói quen: “Children go to school”. Nói việc đang xảy ra: “Children are going to school”.",
+  },
+  {
+    id: "was-plus-base-verb",
+    pattern: new RegExp(`\\b(?:I|he|she|we|they|${PLURAL})\\s+(?:was|were)\\s+(?:${AFTER_BE}|come)\\b(?!-)`, "gi"),
+    suggest: () => null,
+    reasonVi: "Sau was/were không có động từ nguyên mẫu. Kể việc đã xong thì dùng quá khứ đơn (“they went”), tả việc đang xảy ra lúc đó thì dùng “they were going”.",
+  },
+  {
+    id: "do-not-s",
+    pattern: new RegExp(`\\b(?<d>(?:do|does|did)(?:n['’]t|\\s+not))\\s+(?<adv>(?:really|always|often|usually|even|just|only|still)\\s+)?(?<v>${S_VERBS}|has|goes|does)\\b`, "gi"),
+    suggest: (m) => `${m.groups!.d} ${m.groups!.adv ?? ""}${S_FORMS[m.groups!.v!.toLowerCase()]}`,
+    reasonVi: "Sau don’t/doesn’t/didn’t dùng động từ nguyên mẫu. Đuôi -s đã nằm ở “does” rồi: “She doesn’t like coffee”.",
+  },
+  {
+    id: "do-question-s",
+    pattern: new RegExp(`(?:${SENTENCE_START}|\\b(?:what|where|when|why|how|who|which)\\s+)(?<x>(?<d>do|does|did)\\s+(?<s>he|she|they|you|we|${PLURAL})\\s+(?<v>${S_VERBS}))\\b(?=[^.!\\n]*\\?)`, "gim"),
+    group: "x",
+    suggest: (m) => `${m.groups!.d} ${m.groups!.s} ${S_FORMS[m.groups!.v!.toLowerCase()]}`,
+    reasonVi: "Trong câu hỏi đã có do/does/did thì động từ chính về nguyên mẫu: “Does she like coffee?”.",
+  },
+  {
+    id: "modal-s",
+    pattern: new RegExp(`\\b(?<s>I|you|he|she|it|we|they|${PLURAL}|technology)\\s+(?<m>(?:can|could|will|would|should|must|may|might)(?:\\s+not)?|can['’]t|cannot|won['’]t|shouldn['’]t|couldn['’]t|wouldn['’]t)\\s+(?<v>${S_VERBS})\\b`, "gi"),
+    suggest: (m) => `${m.groups!.s} ${m.groups!.m} ${S_FORMS[m.groups!.v!.toLowerCase()]}`,
+    reasonVi: "Sau can, will, should, must… dùng động từ nguyên mẫu, không thêm -s.",
   },
   {
     id: "he-dont",
@@ -156,7 +207,7 @@ const RULES: Rule[] = [
   {
     id: "plural-is",
     pattern: new RegExp(
-      `${CLAUSE_START}(?<x>(?<s>(?:(?:many|some|most|these|those|other|a lot of)\\s+)?(?:children|people|men|women|students|they|we))\\s+(?<v>is|was|has|does|doesn't|goes|likes|thinks|wants|needs|works|lives))\\b`,
+      `${CLAUSE_START}(?<x>(?<s>(?:(?:many|some|most|these|those|other|a lot of)\\s+)?(?:${PLURAL}|they|we))\\s+(?<v>is|was|has|does|doesn't|goes|likes|thinks|wants|needs|works|lives))\\b`,
       "gim",
     ),
     group: "x",
@@ -186,7 +237,7 @@ const RULES: Rule[] = [
   {
     id: "have-past",
     pattern: new RegExp(
-      `\\b(?<h>I have|you have|we have|they have|I['’]ve|we['’]ve|they['’]ve|he has|she has|it has|I had|we had|they had|he had|she had)\\s+(?:(?<adv>already|just|never|ever|also)\\s+)?(?<v>${Object.keys(PAST_TO_PARTICIPLE).join("|")})\\b`,
+      `\\b(?<h>I have|you have|we have|they have|(?:${PLURAL}) have|my \\w+ has|I['’]ve|we['’]ve|they['’]ve|he has|she has|it has|I had|we had|they had|he had|she had)\\s+(?:(?<adv>already|just|never|ever|also)\\s+)?(?<v>${Object.keys(PAST_TO_PARTICIPLE).join("|")})\\b`,
       "gi",
     ),
     suggest: (m) =>
@@ -420,7 +471,7 @@ const RULES: Rule[] = [
 
 export const LANGUAGE_RULE_IDS = RULES.map((r) => r.id);
 
-export function findLanguageHints(text: string): LanguageHint[] {
+function rawHints(text: string): LanguageHint[] {
   const hints: LanguageHint[] = [];
   for (const rule of RULES) {
     rule.pattern.lastIndex = 0;
@@ -433,23 +484,43 @@ export function findLanguageHints(text: string): LanguageHint[] {
       if (rule.accept && !rule.accept(m, text)) continue;
       const piece = rule.group ? (m.groups?.[rule.group] ?? m[0]) : m[0];
       const start = m.index + (rule.group ? m[0].lastIndexOf(piece) : 0);
-      hints.push({
-        ruleId: rule.id,
-        start,
-        end: start + piece.length,
-        text: piece,
-        suggestion: rule.suggest(m),
-        reasonVi: rule.reasonVi,
-      });
+      hints.push({ ruleId: rule.id, start, end: start + piece.length, text: piece, suggestion: rule.suggest(m), reasonVi: rule.reasonVi });
     }
   }
-  hints.sort((a, b) => a.start - b.start || b.end - a.end);
+  return hints.sort((a, b) => a.start - b.start || b.end - a.end);
+}
+
+/** Gợi ý là chữ thay thẳng vào bài được, không phải lời hướng dẫn như “(bỏ but)”. */
+const replaceable = (s: string | null): s is string => s !== null && !/[()+…]|, hoặc/.test(s);
+
+/** Thử thay gợi ý vào bài. Chỗ vừa thay còn lỗi thì sửa tiếp cho trọn, không sửa được thì chỉ giữ lời giải thích. */
+function complete(text: string, h: LanguageHint): LanguageHint {
+  if (!replaceable(h.suggestion)) return h;
+  let { start, end, suggestion } = h as LanguageHint & { suggestion: string };
+  const reasons = [h.reasonVi];
+  const done = (final: string | null): LanguageHint => ({ ...h, start, end, text: text.slice(start, end), suggestion: final, reasonVi: [...new Set(reasons)].join(" ") });
+  for (let round = 0; round < 4; round++) {
+    const next = text.slice(0, start) + suggestion + text.slice(end);
+    const stop = start + suggestion.length;
+    const left = rawHints(next).find((x) => x.start < stop && x.end > start);
+    if (!left) return done(suggestion);
+    reasons.push(left.reasonVi);
+    const from = Math.min(start, left.start);
+    const to = Math.max(stop, left.end);
+    end += to - stop;
+    start = from;
+    if (!replaceable(left.suggestion)) return done(null);
+    suggestion = next.slice(from, left.start) + left.suggestion + next.slice(left.end, to);
+  }
+  return done(null);
+}
+
+export function findLanguageHints(text: string): LanguageHint[] {
   // Hai quy tắc chạm cùng một đoạn: giữ gợi ý bao trùm, tránh báo hai lần một lỗi.
   const kept: LanguageHint[] = [];
-  for (const h of hints) {
-    const last = kept[kept.length - 1];
-    if (last && h.start < last.end) continue;
-    kept.push(h);
+  for (const raw of rawHints(text)) {
+    if (kept.length && raw.start < kept[kept.length - 1]!.end) continue;
+    kept.push(complete(text, raw));
   }
   return kept;
 }

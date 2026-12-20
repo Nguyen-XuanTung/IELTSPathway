@@ -125,7 +125,7 @@ function LessonView({ g }: { g: Lesson }) {
       ) : null}
       {g.detail ? <details className="mt-9 border-y border-line py-2"><summary className="min-h-11 content-center text-[1.08rem] font-semibold">Giải thích đầy đủ</summary><div className="space-y-3 pb-4 pt-1">{g.detail.split(/\n+/).map((p) => <p key={p}>{p}</p>)}</div></details> : null}
 
-      {g.quiz.length ? <Block id="quiz" title="Thử ngay" className="mt-10"><Mcqs items={g.quiz} /></Block> : null}
+      {g.quiz.length ? <Block id="quiz" title="Thử ngay" className="mt-10"><Mcqs items={g.quiz} from={{ key: g.id, group: "Ngữ pháp", title: g.title, to: `/grammar/${g.id}` }} /></Block> : null}
       {g.drills.length ? <Block id="say" title="Nói câu này bằng tiếng Anh" className="mt-10"><ul className="space-y-6">{g.drills.map((d) => <Translate key={d.vi} d={d} />)}</ul></Block> : null}
       {g.own ? (
         <section className="mt-11 border-t-2 border-ink pt-5" aria-labelledby="own">

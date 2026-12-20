@@ -827,22 +827,22 @@
         "number": 8,
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không được đề cập (NOT GIVEN) dựa vào bài đọc.",
-        "prompt": "Barcelona's removal of certain bus routes from digital maps completely eliminated tourist overcrowding in hillside neighbourhoods.",
+        "prompt": "Since Barcelona removed certain bus routes from digital maps, fewer tourists have visited its hillside neighbourhoods.",
         "acceptedAnswers": [
           "NOT GIVEN"
         ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": null,
-          "explanationVi": "Đoạn D cho biết Barcelona đã gỡ một số tuyến xe buýt phục vụ khu vực đồi dốc khỏi gợi ý bản đồ số, nhưng bài đọc không hề đề cập biện pháp này đã xóa bỏ hoàn toàn tình trạng quá tải ở đó hay chưa.",
+          "explanationVi": "Đoạn D cho biết Barcelona đã gỡ một số tuyến xe buýt khỏi gợi ý bản đồ số, nhưng không nói sau đó lượng khách tăng hay giảm.",
           "paraphrasePairs": [
             {
               "questionPhrase": "removal of certain bus routes from digital maps",
               "passagePhrase": "removed certain bus routes serving heavily photographed hillside neighbourhoods from digital map recommendations"
             }
           ],
-          "distractorNoteVi": "Các từ tuyệt đối như completely eliminated thường là bẫy, nhưng ở đây bài viết không nêu kết quả định lượng cho riêng Barcelona nên không đủ cơ sở kết luận TRUE hay FALSE.",
-          "strategyTipVi": "Đừng vội chọn FALSE chỉ vì thấy từ completely nếu bài đọc hoàn toàn không nhắc tới kết quả thực tế của hành động đó."
+          "distractorNoteVi": "Mục đích của biện pháp nghe rất rõ, nên dễ tự suy ra kết quả. Bài không nêu kết quả.",
+          "strategyTipVi": "Phân biệt điều người ta làm với kết quả của việc đó."
         }
       },
       {
@@ -1177,22 +1177,22 @@
         "number": 3,
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không được đề cập (NOT GIVEN) dựa vào bài đọc.",
-        "prompt": "Storing locally grown apples in cold warehouses for nine months always produces more emissions than importing any fruit by sea.",
+        "prompt": "Shoppers in Europe buy more apples from New Zealand than locally grown ones.",
         "acceptedAnswers": [
           "NOT GIVEN"
         ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": null,
-          "explanationVi": "Đoạn D chỉ nêu ví dụ cụ thể rằng vận chuyển táo bằng đường biển từ New Zealand sang châu Âu có thể tạo ít khí thải hơn bảo quản táo nội địa 9 tháng, chứ không khẳng định điều này đúng với mọi loại trái cây (any fruit) trong mọi trường hợp (always).",
+          "explanationVi": "Đoạn D chỉ so lượng khí thải của táo chở từ New Zealand với táo trữ lạnh trong nước, không nói người mua chọn loại nào nhiều hơn.",
           "paraphrasePairs": [
             {
               "questionPhrase": "storing locally grown apples in cold warehouses for nine months",
               "passagePhrase": "storing domestic apples in refrigerated warehouses for nine months"
             }
           ],
-          "distractorNoteVi": "Cẩn thận với phép khái quát quá mức từ một ví dụ hẹp (apples from New Zealand to Europe) thành quy luật tuyệt đối (always, any fruit).",
-          "strategyTipVi": "Khi câu hỏi mở rộng một ví dụ cụ thể thành quy luật chung bằng always hoặc any, kiểm tra xem tác giả có thực sự khái quát hóa như vậy không."
+          "distractorNoteVi": "Táo New Zealand và táo nội địa đều có trong bài, nhưng bài so khí thải chứ không so lượng bán.",
+          "strategyTipVi": "Kiểm tra xem bài so sánh hai thứ theo tiêu chí nào."
         }
       },
       {
@@ -3400,16 +3400,15 @@
         "number": 12,
         "type": "summary_completion",
         "instructionVi": "Hoàn thành đoạn tóm tắt bằng TỐI ĐA HAI TỪ lấy từ bài đọc cho mỗi chỗ trống.",
-        "prompt": "Summary (3/5): Automation reduces the importance of wage differences, shifting firms' attention toward energy costs, land, and [12] ______.",
+        "prompt": "Summary (3/5): Automation reduces the importance of wage differences, shifting firms' attention toward energy costs, land, and skilled [12] ______.",
         "wordLimit": 2,
         "acceptedAnswers": [
-          "skilled technician",
           "technician availability"
         ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Once electricity prices, industrial land, and skilled technician availability enter the calculation, operating a highly automated plant near final consumers often beats transoceanic shipping expenses, particularly for bulky goods such as wind-turbine blades, household appliances, and commercial heat pumps.",
-          "explanationVi": "Đoạn C liệt kê ba yếu tố đầu vào: giá điện, đất công nghiệp và sự sẵn có của kỹ thuật viên lành nghề (skilled technician availability). Với giới hạn 2 từ, đáp án tự nhiên nhất là technician availability.",
+          "explanationVi": "Đoạn C liệt kê ba yếu tố đầu vào: giá điện, đất công nghiệp và việc có sẵn kỹ thuật viên lành nghề (skilled technician availability). Chữ skilled đã có sẵn trước chỗ trống.",
           "paraphrasePairs": [
             {
               "questionPhrase": "energy costs",
@@ -3420,8 +3419,8 @@
               "passagePhrase": "industrial land"
             }
           ],
-          "distractorNoteVi": "Cụm skilled technician availability có 3 từ, vượt quá giới hạn tối đa 2 từ, nên cần rút gọn thành technician availability.",
-          "strategyTipVi": "Trong cụm 3 từ gồm tính từ + danh từ bổ nghĩa + danh từ chính, ưu tiên giữ danh từ bổ nghĩa và danh từ chính để đảm bảo đúng ngữ pháp."
+          "distractorNoteVi": "Đừng chép lại skilled, vì từ này đã nằm trong câu hỏi.",
+          "strategyTipVi": "Đọc chữ đứng ngay trước chỗ trống để không điền lặp."
         }
       },
       {
@@ -3683,22 +3682,22 @@
         "number": 4,
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không được đề cập (NOT GIVEN) dựa vào bài đọc.",
-        "prompt": "Recent expeditions to Europa and Enceladus have already detected living microbes near subsurface alkaline vents.",
+        "prompt": "Space agencies plan to explore Europa before they explore Enceladus.",
         "acceptedAnswers": [
           "NOT GIVEN"
         ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": null,
-          "explanationVi": "Đoạn E chỉ nói các nhà sinh học vũ trụ xem những miệng phun ngầm tương tự trên Europa và Enceladus là môi trường sống khả dĩ (plausible habitats), không hề nhắc đến bất kỳ chuyến thám hiểm nào đã phát hiện vi sinh vật sống ở đó.",
+          "explanationVi": "Đoạn E chỉ nói giới sinh học vũ trụ xem miệng phun ngầm trên Europa và Enceladus là nơi có thể có sự sống, không nói kế hoạch thám hiểm nào trước, nào sau.",
           "paraphrasePairs": [
             {
               "questionPhrase": "Europa and Enceladus",
               "passagePhrase": "icy moons like Europa and Enceladus as plausible habitats"
             }
           ],
-          "distractorNoteVi": "Đây là bẫy thường gặp khi biến giả thuyết khoa học (plausible habitats) thành sự kiện khám phá đã xảy ra (already detected).",
-          "strategyTipVi": "Phân biệt rõ ngôn ngữ giả định/tiềm năng (plausible) với kết quả quan sát thực tế."
+          "distractorNoteVi": "Tên hai mặt trăng xuất hiện cạnh nhau nhưng bài không nói gì tới lịch thám hiểm.",
+          "strategyTipVi": "Thấy đúng tên riêng chưa đủ, phải tìm được thông tin mà câu hỏi nói về tên đó."
         }
       },
       {

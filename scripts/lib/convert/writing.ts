@@ -38,6 +38,9 @@ function byParagraph(id: string, text: string, list: (Pair & { roleVi?: string }
   if (Math.abs(a - b) > 4) problems.push(`${id}: bài mẫu ${a} ký tự, bản câu ${b} ký tự`);
   return out;
 }
+/** Ghi chú cũ hay mở đầu bằng "Bài đạt Band 7.5 nhờ". Không ai chấm các bài mẫu này nên bỏ phần tự cho điểm, giữ phần giải thích. */
+export const noBand = (s: unknown): string =>
+  typeof s !== "string" ? "" : s.replace(/^(?:Bài mẫu|Bài viết|Bài|Đây là bài mẫu|Bài làm)(?: này)? (?:xứng đáng |hoàn toàn |có thể )?(?:đạt|ở|chạm)(?: mức| ngưỡng)? ?Band [\d.]+\+? (?=nhờ|vì|do|bởi|khi|với)/i, "Bài viết tốt ").replace(/^Đây là bài mẫu nhờ/, "Bài viết tốt nhờ").replace(/^Bài đạt chất lượng nhờ/, "Bài viết tốt nhờ").replace(/\s*\(?\bBand \d(?:[.,]\d)?\+?\)?/gi, "");
 const expr = (list: { term: string; viMeaning: string; explanationVi?: string }[] | undefined): Expr[] =>
   (list ?? []).map((e) => ({ en: e.term, vi: e.viMeaning, ...(e.explanationVi ? { note: e.explanationVi } : {}) }));
 
@@ -64,7 +67,7 @@ export function convertWriting(write: Write, problems: string[]): SearchItem[] {
     write(`writing/${id}.json`, {
       id, task: 1, title: x.title, topic: x.topic, band: x.difficulty, kind: x.chartType, prompt: x.promptEn, promptVi: v.promptVi ?? "", visual: x.visualSpec, visualVi: v.visual ?? null,
       tense: x.timeTenseNoteVi, features: x.keyFeaturesVi, outline: x.outlineVi, hints: x.hints, traps: x.vietL1TrapsVi,
-      model: byParagraph(id, x.modelBand75En as string, (v.modelSentences ?? []) as Pair[], problems), note: x.explanationVi, expr: expr(v.usefulExpressions as never),
+      model: byParagraph(id, x.modelBand75En as string, (v.modelSentences ?? []) as Pair[], problems), note: noBand(x.explanationVi), expr: expr(v.usefulExpressions as never),
     });
     index.t1.push({ id, title: x.title, kind: x.chartType, band: x.difficulty });
   }
@@ -89,7 +92,7 @@ export function convertWriting(write: Write, problems: string[]): SearchItem[] {
       scope: an.scope, requirement: an.requirement, trap: an.offTopicTrapVi, keywords: m?.keywords ?? [],
       approaches: x.approaches,
       ideas: (m?.branches ?? []).map((b) => ({ side: b.stance, vi: b.claimVi, en: b.claimEn, why: b.reasonVi, explain: b.explanationEn, example: b.exampleEn, result: b.resultEn, counter: b.counterArgumentVi })),
-      hints: x.hints, traps: x.commonErrorsVi, model: byParagraph(id, x.modelBand75En as string, (v.modelSentences ?? []) as Pair[], problems), note: x.explanationVi,
+      hints: x.hints, traps: x.commonErrorsVi, model: byParagraph(id, x.modelBand75En as string, (v.modelSentences ?? []) as Pair[], problems), note: noBand(x.explanationVi),
       expr: expr(v.usefulCollocations as never), micro: ((x.microExercises ?? []) as Any[]).map((e) => (Array.isArray(e.options) ? { ...e, options: shuffled(e.options as string[], `${id}${e.id as string}`) } : e)),
     });
     index.t2.push({ id, title: x.title, kind: x.questionType, topic: x.topic, band: x.difficulty });

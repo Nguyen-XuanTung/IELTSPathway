@@ -46,7 +46,7 @@ export function buildLibrary({ write: rawWrite, problems, ipa, rankOf }: { write
   write("writing/mistakes.json", grammar.mistakes);
   write("writing/letters.json", readJson("content/learn/letters.json"));
   convertExercises(write, problems);
-  const vocab = convertVocab(write, ipa, problems);
+  const vocab = convertVocab(write, ipa, passages.map((p) => p.paras.map((x) => x.text).join(" ")), problems);
   convertPhrases(write);
   const explore = convertExplore(write, rankOf, problems);
 
@@ -63,8 +63,8 @@ export function buildLibrary({ write: rawWrite, problems, ipa, rankOf }: { write
       ideas, vocab: vocab.topics.find((v) => v.topic === key)?.n ?? 0,
       p1: speaking.p1.filter((p) => P1_TO_TOPIC[p.topic] === key).map(({ id, name, n }) => ({ id, name, n })),
       p3: speaking.p3.find((p) => p.topic === key)?.n ?? 0,
-      writing: t2.filter((x) => x.topic === key).map((x) => ({ id: x.id, title: x.title, band: x.difficulty })),
-      reading: passages.filter((p) => p.topic === key).map((p) => ({ id: p.id, title: p.title, vi: p.vi, band: p.band })),
+      writing: t2.filter((x) => x.topic === key).map((x) => ({ id: x.id, title: x.title })),
+      reading: passages.filter((p) => p.topic === key).map((p) => ({ id: p.id, title: p.title, vi: p.vi, level: p.level })),
     };
     write(`topics/${key}.json`, data);
     return { id: key, name: data.name, n: data.vocab, writing: data.writing.length, speaking: data.p3 };

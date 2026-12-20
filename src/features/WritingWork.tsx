@@ -10,7 +10,7 @@ import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, useTitle } from "@/ui/kit";
 import { Row } from "@/ui/list";
 import { En } from "@/ui/Lookup";
-import { Visual } from "@/ui/Chart";
+import { TaskVisual } from "@/ui/Chart";
 import { LanguageHints } from "./Hints";
 import { KINDS } from "./writingKinds";
 import { Phrases } from "./practice/Phrases";
@@ -76,7 +76,7 @@ export function WritingPage() {
   const kind = KINDS[t.kind];
   return (
     <Desk key={id} id={id} title={t.title} to={`/writing/${id}`} back={`/writing/task-${t.task}`} prompt={t.prompt} promptVi={t.promptVi} min={t.task === 1 ? 150 : 250} minutes={t.task === 1 ? 20 : 40} check={kind?.check ?? []} taskName={t.task === 1 ? "IELTS Academic Writing Task 1" : "IELTS Writing Task 2"}>
-      {t.visual ? <div className="mt-6"><Visual spec={t.visual} /></div> : null}
+      {t.visual ? <TaskVisual spec={t.visual} /> : null}
       <Help t={t} how={kind?.how} />
     </Desk>
   );
@@ -271,7 +271,7 @@ export function Model({ t }: { t: Pick<Task, "model" | "note" | "task"> }) {
           </div>
         ))}
       </div>
-      {t.note ? <p className="mt-5"><strong>Vì sao viết như vậy:</strong> {t.note.replace(/^Bài mẫu đạt Band [\d.]+ nhờ /, "Bài dùng ").replace(/\s*\(?Band \d(\.\d)?\+?\)?/g, "")}</p> : null}
+      {t.note ? <p className="mt-5"><strong>Vì sao viết như vậy:</strong> {t.note}</p> : null}
     </div>
   );
 }

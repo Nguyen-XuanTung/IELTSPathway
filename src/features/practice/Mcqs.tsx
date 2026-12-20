@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { markAnswer } from "@shared/domain/practice";
+import { saveShortMiss } from "@/lib/attempts";
 import { useData } from "@/lib/data";
 import { useProgress, useProgressMap } from "@/lib/progress";
 import { Back, Head, LoadProblem, Page } from "@/ui/kit";
@@ -17,19 +18,30 @@ export interface Mcq {
   vi?: string;
 }
 
-/** Danh sách câu hỏi ngắn, trả lời câu nào biết kết quả câu đó. */
-export function Mcqs({ items, onScore }: { items: Mcq[]; onScore?: (right: number, done: number) => void }) {
+/** Nơi câu hỏi thuộc về, để câu sai vào Sổ lỗi có đường quay lại. */
+export interface McqSource {
+  key: string;
+  /** Tên nhóm trong Sổ lỗi. */
+  group: string;
+  title: string;
+  to: string;
+}
+
+/** Danh sách câu hỏi ngắn, trả lời câu nào biết kết quả câu đó. Câu sai vào Sổ lỗi ngay. */
+export function Mcqs({ items, onScore, from }: { items: Mcq[]; onScore?: (right: number, done: number) => void; from?: McqSource }) {
   const [marks, setMarks] = useState<Record<number, boolean>>({});
-  const set = (i: number, ok: boolean) => {
+  const set = (i: number, ok: boolean, given: string) => {
     if (i in marks) return;
+    const m = items[i]!;
+    if (from) saveShortMiss(`q/${from.key}/${i}`, ok, { type: from.group, prompt: m.s || m.ask, given, answer: m.options?.[m.answer ?? -1] ?? m.accepted?.[0] ?? "", why: m.why, title: from.title, to: from.to });
     const next = { ...marks, [i]: ok };
     setMarks(next);
     onScore?.(Object.values(next).filter(Boolean).length, Object.keys(next).length);
   };
-  return <ol className="space-y-9">{items.map((m, i) => <One key={i} m={m} n={i + 1} onDone={(ok) => set(i, ok)} />)}</ol>;
+  return <ol className="space-y-9">{items.map((m, i) => <One key={i} m={m} n={i + 1} onDone={(ok, given) => set(i, ok, given)} />)}</ol>;
 }
 
-function One({ m, n, onDone }: { m: Mcq; n: number; onDone: (ok: boolean) => void }) {
+function One({ m, n, onDone }: { m: Mcq; n: number; onDone: (ok: boolean, given: string) => void }) {
   const [pick, setPick] = useState<number | null>(null);
   const [text, setText] = useState("");
   const [sent, setSent] = useState(false);
@@ -41,14 +53,14 @@ function One({ m, n, onDone }: { m: Mcq; n: number; onDone: (ok: boolean) => voi
       <p className="font-semibold"><span className="mr-2 text-accent">{n}</span>{m.ask}</p>
       {m.s ? <p className="mt-1 text-lg"><En>{m.s}</En></p> : null}
       {typed ? (
-        <form className="mt-2 flex max-w-xl gap-2" onSubmit={(e) => { e.preventDefault(); if (text.trim() && !sent) { setSent(true); onDone((m.accepted ?? []).some((a) => markAnswer({ type: "sentence_completion" }, { accepted: [a] }, text) === "right")); } }}>
+        <form className="mt-2 flex max-w-xl gap-2" onSubmit={(e) => { e.preventDefault(); if (text.trim() && !sent) { setSent(true); onDone((m.accepted ?? []).some((a) => markAnswer({ type: "sentence_completion" }, { accepted: [a] }, text) === "right"), text.trim()); } }}>
           <input className="field en flex-1" lang="en" autoComplete="off" autoCapitalize="off" spellCheck={false} aria-label={`Câu trả lời ${n}`} value={text} disabled={sent} onChange={(e) => setText(e.target.value)} />
           <button type="submit" className="btn btn-line" disabled={!text.trim() || sent}>Kiểm tra</button>
         </form>
       ) : (
         <div className="mt-2 space-y-2">
           {m.options!.map((o, i) => (
-            <button key={o} type="button" disabled={done} onClick={() => { setPick(i); onDone(i === m.answer); }} className={`en block min-h-11 w-full rounded-lg border-[1.5px] px-3.5 py-2 text-left ${done && i === m.answer ? "border-good bg-good-soft" : pick === i ? "border-bad bg-bad-soft" : "border-line bg-surface"} ${done ? "" : "hover:border-accent"}`} lang="en">{o}</button>
+            <button key={o} type="button" disabled={done} onClick={() => { setPick(i); onDone(i === m.answer, o); }} className={`en block min-h-11 w-full rounded-lg border-[1.5px] px-3.5 py-2 text-left ${done && i === m.answer ? "border-good bg-good-soft" : pick === i ? "border-bad bg-bad-soft" : "border-line bg-surface"} ${done ? "" : "hover:border-accent"}`} lang="en">{o}</button>
           ))}
         </div>
       )}
@@ -100,7 +112,7 @@ export function DrillPage() {
       <Head title={`Lượt ${n}`} />
       {!state.data ? <LoadProblem state={state} /> : (
         <>
-          <Mcqs key={`${skill}${n}`} items={state.data} onScore={(r, d) => { setScore([r, d]); if (d === state.data!.length) setProgress({ status: "done", section: `${r}/${d}` }); }} />
+          <Mcqs key={`${skill}${n}`} items={state.data} from={{ key: `${skill}-${n}`, group: HOME[skill]?.[1] ?? "Bài tập", title: `Bài tập, lượt ${n}`, to: `/bai-tap/${skill}/${n}` }} onScore={(r, d) => { setScore([r, d]); if (d === state.data!.length) setProgress({ status: "done", section: `${r}/${d}` }); }} />
           <div className="mt-10 border-t border-line pt-5" role="status">
             {score[1] === state.data.length ? <p className="text-xl font-semibold">Đúng {score[0]} trên {score[1]} câu.</p> : <p className="text-soft">Đã trả lời {score[1]} trên {state.data.length} câu.</p>}
             <Link className="btn btn-line mt-3" to={`/bai-tap/${skill}/${Number(n) + 1}`}>Lượt tiếp theo</Link>

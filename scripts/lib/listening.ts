@@ -12,6 +12,7 @@
  *   * A lựa chọn         cho dạng nối và bản đồ
  *   --- signals          cụm nghe được | tác dụng
  */
+import { blend, rankLevels, textLoad } from "./difficulty.js";
 import fs from "node:fs";
 import type { AudioRef, Cue } from "../../shared/schemas/learn.js";
 import type { Listening, Question, QuestionGroup, QType, TestSummary } from "../../shared/schemas/practice.js";
@@ -69,11 +70,11 @@ export function parseListening(file: string): ParsedListening[] {
     if (at && section !== "signals") {
       const [, key, value] = at as unknown as [string, string, string];
       if (key === "id") where = new Map();
-      if (key === "id") u = { id: value, title: "", en: "", section: 1, topic: "", band: "", dur: 0, types: [], n: 0, setting: "", lines: [], groups: [], signals: [], voices: {} };
+      if (key === "id") u = { id: value, title: "", en: "", section: 1, topic: "", level: 2, dur: 0, types: [], n: 0, setting: "", lines: [], groups: [], signals: [], voices: {} };
       else if (!u) fail("thiếu @id");
       else if (key === "voices") for (const p of value.split(",")) { const [a, b] = p.split("=").map((x) => x.trim()); u.voices[a!] = b!; }
       else if (key === "section") u.section = Number(value) as 1 | 2 | 3 | 4;
-      else if (["title", "en", "topic", "band", "setting"].includes(key)) (u as unknown as Record<string, string>)[key] = value;
+      else if (["title", "en", "topic", "setting"].includes(key)) (u as unknown as Record<string, string>)[key] = value;
       else fail("khóa lạ");
       return;
     }
@@ -216,7 +217,10 @@ export function convertListening(write: Write, attach: (p: AudioPlan) => AudioRe
     write(`listening/${u.id}.json`, { ...rest, dur: Math.round(audio?.dur ?? 0), ...(audio ? { audio } : {}) });
     u.dur = Math.round(audio?.dur ?? 0);
   }
-  write("listening/index.json", all.map(({ id, title, en, section, topic, band, dur, types, n }) => ({ id, title, en, section, topic, band, dur, types, n })));
+  // Phần thi sau, nói nhanh và nhiều từ lạ thì khó hơn.
+  const loads = all.map((u) => { const t = u.lines.map((l) => l.en).join(" "); return [u.section, t.split(/\s+/).length / Math.max(1, u.dur), textLoad(t).rare]; });
+  rankLevels(blend(loads)).forEach((l, i) => { all[i]!.level = l; });
+  write("listening/index.json", all.map(({ id, title, en, section, topic, level, dur, types, n }) => ({ id, title, en, section, topic, level, dur, types, n })));
   write("listening/maps.json", maps);
   const tests = fs.existsSync(`${DIR}/tests.json`) ? readJson<TestSummary[]>(`${DIR}/tests.json`) : [];
   for (const t of tests) {

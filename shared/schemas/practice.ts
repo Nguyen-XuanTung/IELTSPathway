@@ -52,12 +52,16 @@ export interface Paragraph {
   gist?: string;
 }
 
+/** Độ khó so với các bài khác trong kho: 1 dễ hơn, 2 vừa, 3 khó hơn. Không phải band. */
+export type Level3 = 1 | 2 | 3;
+export const LEVEL_NAME: Record<Level3, string> = { 1: "Dễ hơn", 2: "Vừa", 3: "Khó hơn" };
+
 export interface PassageSummary {
   id: string;
   title: string;
   vi: string;
   topic: string;
-  band: string;
+  level: Level3;
   mins: number;
   words: number;
   types: QType[];
@@ -74,7 +78,6 @@ export interface Passage extends PassageSummary {
 export interface TestSummary {
   id: string;
   title: string;
-  band: string;
   parts: string[];
   heldOut?: boolean;
 }
@@ -85,7 +88,7 @@ export interface ListeningSummary {
   en: string;
   section: 1 | 2 | 3 | 4;
   topic: string;
-  band: string;
+  level: Level3;
   dur: number;
   types: QType[];
   n: number;

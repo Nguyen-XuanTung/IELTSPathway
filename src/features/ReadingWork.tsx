@@ -145,6 +145,7 @@ function Work({ id, title, passages, back, to, minutes }: { id: string; title: s
         <div className="mx-auto max-w-2xl">
           <h1 className="en text-3xl font-semibold leading-tight" lang="en" style={{ fontFamily: "var(--font-en)" }}>{p.title}</h1>
           <p className="en mt-2 text-soft" lang="en">{p.subtitle}</p>
+          <p className="mt-2 text-sm text-soft">Bài tự soạn để luyện đọc. Nhân vật, nghiên cứu và con số trong bài có thể là hư cấu, đừng dùng làm nguồn trích dẫn.</p>
           {exam && !done ? null : (
             <div className="mt-3 flex flex-wrap items-center gap-x-4">
               <button type="button" className="btn btn-text -ml-2" aria-pressed={vi} onClick={() => setVi(!vi)}><Languages size={18} aria-hidden /> {vi ? "Ẩn bản dịch" : "Hiện bản dịch"}</button>
@@ -178,7 +179,7 @@ function Work({ id, title, passages, back, to, minutes }: { id: string; title: s
           <Questions
             groups={p.groups} answers={work.answers} onAnswer={(k, v) => update({ answers: { ...work.answers, [k]: v } })}
             checked={(i) => done || work.checked.includes(part * 100 + i)}
-            {...(exam ? {} : { onCheck: (i: number) => update({ checked: [...work.checked, part * 100 + i] }) })}
+            {...(exam ? {} : { onCheck: (i: number) => { saveMisses({ skill: "reading", title, to }, [p.groups[i]!], work.answers, work.reasons); update({ checked: [...work.checked, part * 100 + i] }); } })}
             onEvidence={show} reasons={work.reasons ?? {}} onReason={(k, r) => { update({ reasons: { ...work.reasons, [k]: r } }); setMissReason(k, r); }}
           />
           {exam && part < passages.length - 1 ? <button type="button" className="btn btn-line mt-10" onClick={() => go(part + 1)}>Sang bài {part + 2}</button> : null}

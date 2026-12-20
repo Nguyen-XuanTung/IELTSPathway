@@ -9,7 +9,6 @@ import { AutosaveText, Back, Head, LoadProblem, Page, Say, Tabs } from "@/ui/kit
 import { En } from "@/ui/Lookup";
 import { Block, Long, Pick, Row } from "@/ui/list";
 import { LanguageHints, type Mistake } from "./Hints";
-import { bandName } from "./Reading";
 import { T1_KINDS, T2_KINDS } from "./writingKinds";
 
 export const WRITING_TABS = [
@@ -20,8 +19,8 @@ export const WRITING_TABS = [
 ];
 
 interface WritingIndex {
-  t1: { id: string; title: string; kind: string; band: string }[];
-  t2: { id: string; title: string; kind: string; topic: string; band: string }[];
+  t1: { id: string; title: string; kind: string }[];
+  t2: { id: string; title: string; kind: string; topic: string }[];
 }
 
 export function Writing() {
@@ -77,7 +76,7 @@ export function WritingTasks({ task }: { task: 1 | 2 }) {
           </div>
           {kind && kinds[kind] ? <p className="mb-3 max-w-2xl text-lg">{kinds[kind]!.how}</p> : null}
           <Long key={kind + topic} items={list} step={20}>
-            {(x) => <Row key={x.id} to={`/writing/${x.id}`} title={x.title} sub={kinds[x.kind]?.vi ?? x.kind} side={<>{bandName(x.band)}{tried.has(x.id) ? <span className="block font-semibold text-good">Đã viết</span> : null}</>} />}
+            {(x) => <Row key={x.id} to={`/writing/${x.id}`} title={x.title} sub={kinds[x.kind]?.vi ?? x.kind} side={tried.has(x.id) ? <span className="font-semibold text-good">Đã viết</span> : null} />}
           </Long>
         </>
       )}

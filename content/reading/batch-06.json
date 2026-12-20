@@ -1058,24 +1058,24 @@
         "number": 6,
         "type": "note_completion",
         "instructionVi": "Hoàn thành ghi chú dưới đây bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
-        "prompt": "Acoustic retrofit results (Sweden & Netherlands): Engineers added porous ceiling tiles, felt wall panels, and ______ to food carts.",
+        "prompt": "Acoustic retrofit results (Sweden & Netherlands): Engineers added porous ceiling tiles, felt wall panels, and rubberized ______ to soften impact noise.",
         "wordLimit": 2,
         "acceptedAnswers": [
-          "rubberized wheels",
-          "trolley wheels"
+          "trolley wheels",
+          "wheels"
         ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "acoustic engineers installed porous ceiling tiles, felt wall panels, and rubberized trolley wheels to dampen sharp impact noise",
-          "explanationVi": "Đoạn B nêu kỹ sư lắp gạch trần xốp, tấm nỉ tường và bánh xe đẩy bọc cao su (rubberized trolley wheels); vì sau chỗ trống đã có 'to food carts', 'rubberized wheels' hoặc 'trolley wheels' đều hợp nghĩa trong 2 từ.",
+          "explanationVi": "Đoạn B nêu kỹ sư lắp gạch trần xốp, tấm nỉ ốp tường và bánh xe đẩy bọc cao su (rubberized trolley wheels). Chữ rubberized đã có sẵn nên điền trolley wheels.",
           "paraphrasePairs": [
             {
               "questionPhrase": "food carts",
               "passagePhrase": "trolley"
             }
           ],
-          "distractorNoteVi": "Cụm gốc là 3 từ 'rubberized trolley wheels', vượt giới hạn 2 từ nếu chép cả ba, nên chọn 'rubberized wheels' (hoặc 'trolley wheels').",
-          "strategyTipVi": "Luôn kiểm tra giới hạn từ và tránh lặp lại danh từ đã được diễn đạt lại ngoài chỗ trống."
+          "distractorNoteVi": "Đừng chép lại rubberized, vì từ này đã nằm trong câu hỏi.",
+          "strategyTipVi": "Đọc chữ đứng ngay trước chỗ trống để biết cần điền từ nào và bỏ từ nào."
         }
       },
       {
@@ -1559,7 +1559,7 @@
         "number": 10,
         "type": "multiple_choice",
         "instructionVi": "Chọn một đáp án đúng nhất (A, B, C hoặc D).",
-        "prompt": "What problem in corporate law and investment banking is highlighted in paragraph D?",
+        "prompt": "What problem does the writer identify in corporate law and investment banking?",
         "options": [
           "A. Employees in these firms are legally excluded from national parental leave statutes",
           "B. Long-hour billing norms still punish workers who step away for extended leave",
@@ -1947,24 +1947,23 @@
         "number": 9,
         "type": "note_completion",
         "instructionVi": "Hoàn thành ghi chú dưới đây bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
-        "prompt": "Historical vs modern contact: In the past, high phone charges meant migrants called home mainly during ______.",
+        "prompt": "Historical vs modern contact: In the past, high phone charges meant migrants called home mainly during ______ billing hours.",
         "wordLimit": 2,
         "acceptedAnswers": [
-          "off-peak hours",
           "off-peak"
         ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "expensive international telephone calls timed around off-peak billing hours",
-          "explanationVi": "Đoạn A cho biết trước đây các cuộc gọi quốc tế đắt đỏ phải canh đúng khung giờ cước thấp điểm (off-peak billing hours); với giới hạn 2 từ, 'off-peak hours' khớp chuẩn ngữ pháp.",
+          "explanationVi": "Đoạn A cho biết trước đây các cuộc gọi quốc tế đắt đỏ phải canh đúng khung giờ cước thấp điểm (off-peak billing hours).",
           "paraphrasePairs": [
             {
               "questionPhrase": "high phone charges",
               "passagePhrase": "expensive international telephone calls"
             }
           ],
-          "distractorNoteVi": "Cụm gốc có 3 từ 'off-peak billing hours', không thể chép cả ba vì vượt giới hạn 2 từ.",
-          "strategyTipVi": "Lược bỏ từ bổ nghĩa phụ 'billing' để giữ trọn nghĩa cốt lõi 'off-peak hours' trong 2 từ."
+          "distractorNoteVi": "Chữ billing hours đã có sẵn sau chỗ trống, chỉ cần điền off-peak.",
+          "strategyTipVi": "Đọc cả chữ đứng sau chỗ trống để biết còn thiếu đúng từ nào."
         }
       },
       {

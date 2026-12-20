@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { Check } from "lucide-react";
-import type { PassageSummary, QType } from "@shared/schemas/practice";
+import { LEVEL_NAME, type PassageSummary, type QType } from "@shared/schemas/practice";
 import { QTYPES } from "@shared/domain/qtypes";
 import { topicName } from "@shared/domain/topics";
 import { useAttempts, type Attempt } from "@/lib/attempts";
@@ -23,7 +23,6 @@ export interface Guide {
   example?: { text: string; q: string; a: string; why: string };
 }
 
-export const bandName = (b: string): string => `Band ${b.replace(".0", "")}`;
 export const lastOf = (attempts: { value: Attempt }[], ref: string): Attempt | undefined => attempts.find((a) => a.value.ref === ref)?.value;
 
 export function Done({ a }: { a: Attempt | undefined }) {
@@ -123,7 +122,7 @@ export function ReadingType() {
   const attempts = useAttempts();
   if (!info) return <Page><Back to="/reading">Reading</Back><Missing /></Page>;
   const g = guides.data?.[type];
-  const list = (index.data ?? []).filter((p) => p.types.includes(type as QType)).sort((a, b) => Number(a.band) - Number(b.band));
+  const list = (index.data ?? []).filter((p) => p.types.includes(type as QType)).sort((a, b) => a.level - b.level);
   return (
     <Page>
       <Back to="/reading">Các dạng câu hỏi</Back>
@@ -134,7 +133,7 @@ export function ReadingType() {
         <p className="mt-1 text-soft">Mỗi bài chỉ hiện các câu thuộc dạng này. Muốn làm cả bài thì mở từ mục Bài đọc.</p>
         {!index.data ? <LoadProblem state={index} /> : (
           <Long items={list} step={12}>
-            {(p) => <Row key={p.id} to={`/reading/${p.id}?dang=${type}`} en title={p.title} sub={p.vi} side={<>{bandName(p.band)}<br /><Done a={lastOf(attempts, `${p.id}~${type}`)} /></>} />}
+            {(p) => <Row key={p.id} to={`/reading/${p.id}?dang=${type}`} en title={p.title} sub={p.vi} side={<>{LEVEL_NAME[p.level]}<br /><Done a={lastOf(attempts, `${p.id}~${type}`)} /></>} />}
           </Long>
         )}
       </section>
@@ -147,11 +146,11 @@ export function Passages() {
   const attempts = useAttempts();
   const [q, setQ] = useSearchParams();
   const topic = q.get("chu-de") ?? "";
-  const band = q.get("band") ?? "";
+  const level = q.get("do-kho") ?? "";
   const set = (k: string, v: string) => setQ((old) => { if (v) old.set(k, v); else old.delete(k); return old; }, { replace: true });
   const all = (index.data ?? []).filter((p) => !p.id.startsWith("unseen"));
   const topics = [...new Set(all.map((p) => p.topic))].sort((a, b) => topicName(a).localeCompare(topicName(b), "vi"));
-  const list = all.filter((p) => (!topic || p.topic === topic) && (!band || p.band === band));
+  const list = all.filter((p) => (!topic || p.topic === topic) && (!level || p.level === Number(level)));
   return (
     <Page wide>
       <Head title="Reading" />
@@ -160,12 +159,12 @@ export function Passages() {
         <>
           <div className="mb-2 flex gap-2">
             <Pick label="Chủ đề" value={topic} onChange={(v) => set("chu-de", v)} options={[["", "Mọi chủ đề"], ...topics.map((t): [string, string] => [t, topicName(t)])]} />
-            <Pick label="Độ khó" value={band} onChange={(v) => set("band", v)} options={[["", "Mọi độ khó"], ...[...new Set(all.map((p) => p.band))].sort().map((b): [string, string] => [b, bandName(b)])]} />
+            <Pick label="Độ khó" value={level} onChange={(v) => set("do-kho", v)} options={[["", "Mọi độ khó"], ...Object.entries(LEVEL_NAME)]} />
           </div>
-          <Long key={topic + band} items={list} step={20}>
-            {(p) => <Row key={p.id} to={`/reading/${p.id}`} en title={p.title} sub={p.vi} side={<>{bandName(p.band)}<br /><Done a={lastOf(attempts, p.id)} /></>} />}
+          <Long key={topic + level} items={list} step={20}>
+            {(p) => <Row key={p.id} to={`/reading/${p.id}`} en title={p.title} sub={p.vi} side={<>{LEVEL_NAME[p.level]}<br /><Done a={lastOf(attempts, p.id)} /></>} />}
           </Long>
-          <p className="mt-8 text-sm text-soft">Bài đọc do dự án tự soạn theo dạng IELTS Academic. Mức band là ước lượng của người soạn, không phải của IELTS.</p>
+          <p className="mt-8 text-sm text-soft">Bài đọc do dự án tự soạn theo dạng IELTS Academic. Độ khó so giữa các bài với nhau, tính theo độ dài câu và tỉ lệ từ ngoài 2.800 từ thông dụng. Đây không phải band IELTS.</p>
         </>
       )}
     </Page>

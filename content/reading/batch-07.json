@@ -3150,7 +3150,7 @@
         "number": 11,
         "type": "sentence_completion",
         "instructionVi": "Hoàn thành câu sau bằng cách điền không quá 2 từ lấy từ bài đọc.",
-        "prompt": "Before reaching the Ottoman Empire, coffee beans originally came from trading ports in _____.",
+        "prompt": "Before spreading across the Ottoman Empire, coffee beans passed through _____ port markets.",
         "wordLimit": 2,
         "acceptedAnswers": [
           "Yemeni"
@@ -3165,7 +3165,7 @@
               "passagePhrase": "port markets"
             }
           ],
-          "distractorNoteVi": "Chú ý giới từ 'in' trước chỗ trống, trong văn bản chỉ có tính từ 'Yemeni' (hoặc có thể chọn đáp án ngắn gọn phù hợp ngữ cảnh từ bài).",
+          "distractorNoteVi": "Sau chỗ trống là danh từ port markets nên cần tính từ Yemeni, không phải tên nước Yemen.",
           "strategyTipVi": "Đọc ngay câu đầu tiên của bài đọc để tìm xuất xứ địa lý của hạt cà phê."
         }
       },
@@ -4001,15 +4001,15 @@
         "number": 13,
         "type": "sentence_completion",
         "instructionVi": "Hoàn thành câu sau bằng cách điền không quá 2 từ lấy từ bài đọc.",
-        "prompt": "Curator Miriam Halvorsen maintains that traces of soil on garments serve as _____ rather than a flaw.",
+        "prompt": "Curator Miriam Halvorsen maintains that traces of soil on garments serve as an _____ rather than a flaw.",
         "wordLimit": 2,
         "acceptedAnswers": [
-          "an archive"
+          "archive"
         ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "As curator Miriam Halvorsen argues, dirt often functions as an archive rather than a defect.",
-          "explanationVi": "Đoạn D trích lời giám tuyển Miriam Halvorsen rằng bụi bẩn thường đóng vai trò như một kho lưu trữ ('an archive') hơn là một khiếm khuyết.",
+          "explanationVi": "Đoạn D trích lời giám tuyển Miriam Halvorsen rằng vết bẩn thường là một kho lưu trữ (an archive) hơn là một khiếm khuyết.",
           "paraphrasePairs": [
             {
               "questionPhrase": "maintains",
@@ -4020,7 +4020,7 @@
               "passagePhrase": "defect"
             }
           ],
-          "distractorNoteVi": "Cả 'an archive' hoặc 'archive' đều đúng 1-2 từ; dùng 'an archive' khớp trực tiếp với văn bản.",
+          "distractorNoteVi": "Mạo từ an đã có sẵn, chỉ cần điền archive.",
           "strategyTipVi": "Tìm tên riêng 'Miriam Halvorsen' ở cuối đoạn D."
         }
       }

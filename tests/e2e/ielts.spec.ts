@@ -119,6 +119,46 @@ test("Reading: luyện một dạng, chấm từng nhóm, xem bằng chứng, c�
   await expect(page.getByText("Chưa có lỗi nào", { exact: false })).toBeVisible();
 });
 
+test("Chấm từng nhóm mà chưa nộp cả bài thì câu sai vẫn vào Sổ lỗi, ở Reading, Listening và Ngữ pháp", async ({
+  page,
+}) => {
+  const p = data<{ groups: Group[] }>("reading/rd-001.json");
+  const g = p.groups.find((x) => x.type === "tfng")!;
+  const wrong = (q: Q) => (q.accepted[0] === "TRUE" ? "FALSE" : "TRUE");
+  await page.goto("/reading/rd-001");
+  await answer(page, [g], (q) => (q.n === g.qs[0]!.n ? wrong(q) : q.accepted[0]!));
+  await page.getByRole("button", { name: /^Chấm nhóm này/ }).nth(p.groups.indexOf(g)).click();
+  await settled(page);
+  await page.goto("/saved/so-loi");
+  await expect(page.getByText("Câu làm sai (1)")).toBeVisible();
+
+  // Nộp cả bài sau đó không ghi trùng câu đã ghi.
+  await page.goto("/reading/rd-001");
+  page.once("dialog", (d) => d.accept());
+  await page.getByRole("button", { name: "Nộp bài" }).click();
+  await settled(page);
+  await page.goto("/saved/so-loi");
+  await expect(page.getByText("Câu làm sai (1)")).toBeVisible();
+
+  const l = data<{ groups: Group[] }>("listening/ls-01.json");
+  await page.goto("/listening/ls-01");
+  const first = l.groups[0]!;
+  await answer(page, [first], (q) => (q.n === first.qs[0]!.n ? "zzz" : q.accepted[0]!));
+  await page.getByRole("button", { name: /^Chấm nhóm này/ }).first().click();
+  await settled(page);
+  await page.goto("/saved/so-loi");
+  await expect(page.getByText("Câu làm sai (2)")).toBeVisible();
+
+  const quiz = data<{ quiz: { options?: string[]; answer?: number }[] }>("grammar/gram-05.json").quiz;
+  const at = quiz.findIndex((m) => m.options?.length);
+  const m = quiz[at]!;
+  await page.goto("/grammar/gram-05");
+  await page.locator("section[aria-labelledby=quiz] ol > li").nth(at).getByRole("button", { name: m.options![(m.answer! + 1) % m.options!.length]!, exact: true }).click();
+  await settled(page);
+  await page.goto("/saved/so-loi");
+  await expect(page.getByText("Câu làm sai (3)")).toBeVisible();
+});
+
 test("Reading: đề 40 câu nộp trắng không có band, làm đủ thì có band kèm lời dặn", async ({
   page,
 }) => {
@@ -158,7 +198,7 @@ test("Listening: nghe thật, chấm, nghe lại đúng đoạn, thấy lời th
   // Khi chưa chấm, lời thoại không tự hiện ra.
   await expect(page.getByText("ends in O W", { exact: false })).toHaveCount(0);
   await answer(page, p.groups, (q) => (q.n === 3 ? "Mill" : q.accepted[0]!));
-  await page.getByRole("button", { name: "Chấm bài" }).click();
+  await page.getByRole("button", { name: "Chấm cả bài" }).click();
   await expect(page.getByRole("heading", { name: "Đúng 9 trên 10 câu" })).toBeVisible();
   await page
     .locator('[id="q-ls-01-q3"]')

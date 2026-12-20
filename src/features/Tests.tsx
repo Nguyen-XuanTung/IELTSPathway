@@ -8,7 +8,7 @@ import { useData } from "@/lib/data";
 import { speakWithDevice } from "@/lib/player";
 import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, Tabs, useTitle } from "@/ui/kit";
-import { Visual } from "@/ui/Chart";
+import { TaskVisual } from "@/ui/Chart";
 import { Block, Row } from "@/ui/list";
 import { Recorder } from "@/ui/Recorder";
 import { Done, lastOf } from "./Reading";
@@ -178,7 +178,7 @@ function WritingSit({ n, t1, t2 }: { n: number; t1: Fresh["t1"][number]; t2: Fre
         <button type="button" className="btn btn-main" onClick={() => confirm("Nộp cả hai bài?") && finish()}>Nộp bài</button>
       </div>
       <div className="px-4 py-6 sm:px-8 lg:min-h-0 lg:overflow-y-auto lg:border-r lg:border-line">
-        <div className="mx-auto max-w-2xl"><p className="en text-lg leading-relaxed" lang="en">{task === 1 ? t1.prompt : t2.prompt}</p><p className="en mt-3 text-soft" lang="en">{task === 1 ? "Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words." : "Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."}</p>{task === 1 ? <div className="mt-6"><Visual spec={t1.visual} /></div> : null}</div>
+        <div className="mx-auto max-w-2xl"><p className="en text-lg leading-relaxed" lang="en">{task === 1 ? t1.prompt : t2.prompt}</p><p className="en mt-3 text-soft" lang="en">{task === 1 ? "Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words." : "Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words."}</p>{task === 1 ? <TaskVisual spec={t1.visual} /> : null}</div>
       </div>
       <div className="px-4 py-6 pb-28 sm:px-8 lg:min-h-0 lg:overflow-y-auto"><div className="mx-auto max-w-2xl">
         <AutosaveText key={task} label={`Bài viết Task ${task}`} rows={18} value={task === 1 ? cur.a : cur.b} onSave={(t) => put(task === 1 ? { a: t } : { b: t })} placeholder="Write your answer here" />

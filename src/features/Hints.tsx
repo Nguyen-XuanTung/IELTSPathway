@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { findLanguageHints, type LanguageHint } from "@shared/domain/languageCheck";
+import { findLanguageHints, LANGUAGE_RULE_IDS, type LanguageHint } from "@shared/domain/languageCheck";
 import { write } from "@/lib/store";
 
 export interface Mistake {
@@ -37,7 +37,7 @@ export function LanguageHints({ text, from }: { text: string; from: string }) {
               <ul className="rows">
                 {hints.map((h) => (
                   <li key={`${key(h)}${h.start}`} className="py-3">
-                    <p className="en" lang="en"><span className="text-bad line-through">{h.text}</span>{h.suggestion ? <> → <strong>{h.suggestion}</strong></> : null}</p>
+                    <p className="en" lang="en">{h.suggestion ? <><span className="text-bad line-through">{h.text}</span> → <strong>{h.suggestion}</strong></> : <mark className="rounded bg-bad-soft px-1 text-bad">{h.text}</mark>}</p>
                     <p className="text-soft">{h.reasonVi}</p>
                     <div className="flex flex-wrap gap-x-2">
                       {saved.includes(key(h)) ? <span className="inline-flex min-h-11 items-center font-semibold text-good">Đã ghi vào sổ lỗi</span> : (
@@ -53,7 +53,7 @@ export function LanguageHints({ text, from }: { text: string; from: string }) {
               </ul>
             </>
           )}
-          <p className="mt-2 text-sm text-soft">Công cụ này chỉ nhận ra khoảng 45 lỗi người Việt hay gặp và không hiểu nội dung bài. Không có gợi ý không có nghĩa là bài đã hết lỗi.</p>
+          <p className="mt-2 text-sm text-soft">Công cụ này chỉ dò {LANGUAGE_RULE_IDS.length} kiểu lỗi người Việt hay gặp và chỉ sửa đúng phần được đánh dấu. Nó không hiểu nội dung bài, nên phần còn lại của câu bạn vẫn phải tự đọc lại.</p>
         </div>
       ) : null}
     </div>
