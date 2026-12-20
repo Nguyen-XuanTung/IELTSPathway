@@ -26,6 +26,8 @@ let el: HTMLAudioElement | null = null;
 let raf = 0;
 let waitTimer = 0;
 let run = 0;
+/** Có trình duyệt không phát được âm thanh lấy từ bộ nhớ. Gặp một lần thì từ đó phát thẳng từ địa chỉ file. */
+let direct = false;
 
 const set = (p: Partial<PlayerState>) => {
   state = { ...state, ...p };
@@ -76,9 +78,11 @@ export function stop(): void {
   if (state.status !== "idle") set(IDLE);
 }
 
-function playCue(url: string, cue: Cue | null, id: number, rate: number): Promise<void> {
+function playCue(src: string, blob: string, cue: Cue | null, id: number, rate: number): Promise<void> {
   return new Promise((resolve, reject) => {
     const a = audio();
+    const file = new URL(src, location.href).href;
+    const url = direct ? file : blob;
     const begin = () => {
       a.playbackRate = rate;
       if (cue) a.currentTime = Math.max(0, cue[0] - 0.04);
@@ -101,7 +105,12 @@ function playCue(url: string, cue: Cue | null, id: number, rate: number): Promis
     if (a.src !== url) {
       a.src = url;
       a.onloadedmetadata = begin;
-      a.onerror = () => reject(new Error("decode"));
+      a.onerror = () => {
+        if (id !== run || a.src !== blob) return reject(new Error("decode"));
+        direct = true;
+        a.src = file;
+        a.load();
+      };
       a.load();
     } else begin();
   });
@@ -124,12 +133,12 @@ export async function play(src: string, cues: Cue[] = [], opts: PlayOptions = {}
   try {
     const url = await preload(src);
     if (id !== run) return;
-    if (cues.length === 0) await playCue(url, null, id, rate);
+    if (cues.length === 0) await playCue(src, url, null, id, rate);
     else {
       for (let i = opts.from ?? 0; i < cues.length; i++) {
         if (id !== run) return;
         set({ index: i });
-        await playCue(url, cues[i]!, id, rate);
+        await playCue(src, url, cues[i]!, id, rate);
         if (id !== run) return;
         const gap = opts.echo ? ((cues[i]![1] - cues[i]![0]) / rate) * opts.echo + 0.6 : 0.35;
         if (i < cues.length - 1 || opts.echo) {

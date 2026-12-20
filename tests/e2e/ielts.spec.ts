@@ -466,3 +466,20 @@ test("địa chỉ gõ nhầm và trang không tải được đều có lời b
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ngữ pháp");
   await context.close();
 });
+
+test("Listening: máy không phát được âm thanh từ bộ nhớ thì phát thẳng từ file, không rơi xuống giọng máy", async ({
+  browser,
+}) => {
+  const context = await browser.newContext();
+  const page = await context.newPage();
+  await page.addInitScript(() => {
+    URL.createObjectURL = () => `blob:${location.origin}/khong-phat-duoc`;
+  });
+  await page.goto("/listening/ls-01");
+  await page.getByRole("button", { name: "Nghe cả bài" }).click();
+  await expect
+    .poll(async () => Number(await page.getByRole("slider").inputValue()), { timeout: 15_000 })
+    .toBeGreaterThan(1);
+  await expect(page.getByText("Không tải được bản ghi", { exact: false })).toHaveCount(0);
+  await context.close();
+});
