@@ -7,7 +7,7 @@ import { hms, useClock } from "@/lib/attempts";
 import { useData } from "@/lib/data";
 import { rememberVisit } from "@/lib/progress";
 import { useRecord } from "@/lib/store";
-import { AutosaveText, Back, Head, LoadProblem, Page, Say, useTitle } from "@/ui/kit";
+import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, useTitle } from "@/ui/kit";
 import { Row } from "@/ui/list";
 import { En } from "@/ui/Lookup";
 import { Visual } from "@/ui/Chart";
@@ -306,7 +306,7 @@ export function LetterPage() {
   const { id = "" } = useParams();
   const state = useData<Letter[]>("writing/letters.json");
   const l = state.data?.find((x) => x.id === id);
-  if (!l) return <Page><Back to="/writing/thu">Viết thư</Back>{state.data ? <p>Không có đề này.</p> : <LoadProblem state={state} />}</Page>;
+  if (!l) return <Page><Back to="/writing/thu">Viết thư</Back>{state.data ? <Missing /> : <LoadProblem state={state} />}</Page>;
   return (
     <Desk
       key={id} id={id} title={l.title} to={`/writing/thu/${id}`} back="/writing/thu" min={150} minutes={20} taskName="IELTS General Training Writing Task 1" check={["Có đủ ba ý đề yêu cầu", "Lời chào và lời kết hợp với người nhận", "Giọng văn giữ nguyên từ đầu đến cuối"]}

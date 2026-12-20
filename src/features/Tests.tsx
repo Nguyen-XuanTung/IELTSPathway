@@ -7,7 +7,7 @@ import { hms, saveAttempt, useAttempts, useClock } from "@/lib/attempts";
 import { useData } from "@/lib/data";
 import { speakWithDevice } from "@/lib/player";
 import { useRecord } from "@/lib/store";
-import { AutosaveText, Back, Head, LoadProblem, Page, Say, Tabs, useTitle } from "@/ui/kit";
+import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, Tabs, useTitle } from "@/ui/kit";
 import { Visual } from "@/ui/Chart";
 import { Block, Row } from "@/ui/list";
 import { Recorder } from "@/ui/Recorder";
@@ -108,7 +108,7 @@ export function WritingTest() {
   if (!state.data) return <Page><Back to="/tests">Thi thử</Back><LoadProblem state={state} /></Page>;
   const t1 = state.data.t1[i];
   const t2 = state.data.t2[i];
-  if (!t1 || !t2) return <Page><Back to="/tests">Thi thử</Back><p>Không có đề này.</p></Page>;
+  if (!t1 || !t2) return <Page><Back to="/tests">Thi thử</Back><Missing /></Page>;
   return <WritingSit key={n} n={Number(n)} t1={t1} t2={t2} />;
 }
 

@@ -9,6 +9,7 @@
     "dev:web": "vite",
     "build:data": "tsx --no-warnings=ExperimentalWarning scripts/build-data.ts",
     "build": "npm run build:data && vite build && node scripts/build-server.mjs",
+    "build:preview": "npm run build:data && vite build --outDir dist/preview",
     "start": "node --no-warnings=ExperimentalWarning dist/server/index.js",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.server.json",
     "lint": "eslint .",

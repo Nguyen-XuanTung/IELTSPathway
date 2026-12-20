@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes, useParams } from "react-router-
 import { Home } from "./features/Home";
 import { Shell } from "./features/Shell";
 import { Head, Loading, Page } from "./ui/kit";
+import { Guard } from "./ui/Guard";
 import { LookupProvider } from "./ui/Lookup";
 
 const page = <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) =>
@@ -127,21 +128,25 @@ function NotFound() {
 export function App() {
   return (
     <BrowserRouter>
-      <LookupProvider>
-        <Shell>
-          <Suspense fallback={<Page><Loading /></Page>}>
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/writing/task-1" element={<WritingTasks key={1} task={1} />} />
-              <Route path="/writing/task-2" element={<WritingTasks key={2} task={2} />} />
-              {([1, 2, 3] as const).map((n) => <Route key={n} path={`/speaking/part-${n}`} element={<SpeakingPart key={n} part={n} />} />)}
-              {ROUTES.map(([path, C]) => <Route key={path} path={path} element={<C />} />)}
-              {MOVED.map(([from, to]) => <Route key={from} path={from} element={<Moved to={to} />} />)}
-              <Route path="*" element={<NotFound />} />
-            </Routes>
-          </Suspense>
-        </Shell>
-      </LookupProvider>
+      <Guard>
+        <LookupProvider>
+          <Shell>
+            <Guard>
+              <Suspense fallback={<Page><Loading /></Page>}>
+                <Routes>
+                  <Route path="/" element={<Home />} />
+                  <Route path="/writing/task-1" element={<WritingTasks key={1} task={1} />} />
+                  <Route path="/writing/task-2" element={<WritingTasks key={2} task={2} />} />
+                  {([1, 2, 3] as const).map((n) => <Route key={n} path={`/speaking/part-${n}`} element={<SpeakingPart key={n} part={n} />} />)}
+                  {ROUTES.map(([path, C]) => <Route key={path} path={path} element={<C />} />)}
+                  {MOVED.map(([from, to]) => <Route key={from} path={from} element={<Moved to={to} />} />)}
+                  <Route path="*" element={<NotFound />} />
+                </Routes>
+              </Suspense>
+            </Guard>
+          </Shell>
+        </LookupProvider>
+      </Guard>
     </BrowserRouter>
   );
 }

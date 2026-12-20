@@ -1,0 +1,13 @@
+{
+  // Bản xem trước: chỉ có file tĩnh, không có API, không nối D1, không dính tới bản production.
+  // Dựng: npm run build:preview (bỏ các gói dữ liệu của giao diện cũ). Đăng (chỉ khi được chủ dự án đồng ý): npx wrangler deploy -c wrangler.preview.jsonc
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ielts-pathway-preview",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist/preview",
+    "not_found_handling": "single-page-application"
+  }
+}

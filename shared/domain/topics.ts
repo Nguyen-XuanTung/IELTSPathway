@@ -10,6 +10,8 @@ export const TOPICS: Record<string, string> = {
   daily_routines: "Nếp sinh hoạt", hobbies: "Sở thích", gifts: "Quà tặng", festivals: "Lễ hội", local_commuting: "Đi lại hằng ngày",
   oceanography: "Đại dương", linguistics: "Ngôn ngữ", architecture: "Kiến trúc", paleontology: "Cổ sinh vật", psychology: "Tâm lý", botany: "Thực vật",
   acoustics: "Âm thanh", cartography: "Bản đồ", "renewable-materials": "Vật liệu mới", archaeology: "Khảo cổ", heritage_crafts: "Nghề thủ công",
+  community: "Cộng đồng", libraries_and_reading: "Thư viện và việc đọc",
+  linking_cohesion: "Từ nối ý", speaking_phrasal_verbs: "Cụm động từ khi nói", hedging_modality: "Nói cho bớt chắc chắn", academic_paraphrasing: "Diễn đạt lại khi viết",
 };
 export const topicName = (t: string): string => TOPICS[t] ?? t.replace(/[-_]/g, " ").replace(/^./, (c) => c.toUpperCase());
 

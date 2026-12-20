@@ -447,3 +447,22 @@ for (const scheme of ["light", "dark"] as const)
       ).toEqual([]);
     }
   });
+
+test("địa chỉ gõ nhầm và trang không tải được đều có lời báo, không trắng màn hình", async ({ browser }) => {
+  const context = await browser.newContext({ serviceWorkers: "block" });
+  const page = await context.newPage();
+  for (const path of ["/vocabulary/common-1", "/vocabulary/khong-co-tu-nay", "/writing/thu/khong-co", "/tests/reading/khong-co", "/reading/dang/khong-co"]) {
+    await page.goto(path);
+    await expect(page.getByRole("heading", { level: 1 }), path).toHaveText("Không có nội dung này");
+  }
+  await page.route(/\/assets\/Grammar-.*\.js/, (route) => route.abort());
+  await page.goto("/grammar");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Chưa tải được trang này");
+  // Phần còn lại của web vẫn dùng được mà không phải tải lại.
+  await page.getByRole("link", { name: "Từ vựng" }).filter({ visible: true }).first().click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Từ vựng");
+  await page.unroute(/\/assets\/Grammar-.*\.js/);
+  await page.goto("/grammar");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ngữ pháp");
+  await context.close();
+});

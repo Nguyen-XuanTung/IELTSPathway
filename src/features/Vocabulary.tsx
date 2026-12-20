@@ -10,7 +10,7 @@ import { useData } from "@/lib/data";
 import { usePrefs } from "@/lib/prefs";
 import { rememberVisit } from "@/lib/progress";
 import { useRecord } from "@/lib/store";
-import { AutosaveText, Back, Head, LoadProblem, Page, Say, useTitle } from "@/ui/kit";
+import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, useTitle } from "@/ui/kit";
 import { En, POS_VI, useLookup } from "@/ui/Lookup";
 import { Block, Long, Pick, Row } from "@/ui/list";
 import { LanguageHints } from "./Hints";
@@ -134,7 +134,7 @@ export function VocabWord() {
   const at = state.data?.findIndex((w) => w.id === id) ?? -1;
   const w = state.data?.[at];
   useTitle(w?.w);
-  if (!w) return <Page><Back to={`/vocabulary/chu-de/${topic}`}>Danh sách từ</Back>{state.data ? <p>Không có từ này.</p> : <LoadProblem state={state} />}</Page>;
+  if (!w) return <Page><Back to={`/vocabulary/chu-de/${topic}`}>Danh sách từ</Back>{state.data ? <Missing /> : <LoadProblem state={state} />}</Page>;
   const prev = state.data![at - 1];
   const next = state.data![at + 1];
   return (

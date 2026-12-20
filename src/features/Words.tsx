@@ -9,7 +9,7 @@ import { useData } from "@/lib/data";
 import { play } from "@/lib/player";
 import { usePrefs } from "@/lib/prefs";
 import { useRecord } from "@/lib/store";
-import { AutosaveText, Back, Choice, Head, LoadProblem, Page, PlayButton, Say, useTitle } from "@/ui/kit";
+import { AutosaveText, Back, Choice, Head, LoadProblem, Missing, Page, PlayButton, Say, useTitle } from "@/ui/kit";
 import { En, POS_VI, useLookup } from "@/ui/Lookup";
 import { LanguageHints } from "./Hints";
 
@@ -75,7 +75,7 @@ export function WordPage() {
   return (
     <Page>
       <Back to="/vocabulary">Từ vựng</Back>
-      {state.data ? <WordView key={id} w={state.data} /> : <LoadProblem state={state} />}
+      {!state.data ? <LoadProblem state={state} /> : state.data.examples ? <WordView key={id} w={state.data} /> : <Missing />}
     </Page>
   );
 }

@@ -1,52 +1,61 @@
 # IELTSPathway: bàn giao cho phiên sau
 
-Ứng dụng web cá nhân, một người dùng, giúp người Việt học tiếng Anh và IELTS Academic.
+Ứng dụng web cá nhân, một người dùng, giúp người Việt ôn IELTS Academic và học tiếng Anh thật.
 
 ## Trạng thái (20/12/2026)
 
-- Đã kiểm toán xong bản v1.3.0 (`5342a88`). **Đang chờ chủ dự án chốt hướng phát triển. Chưa được sửa sản phẩm.**
-- Đọc trước: `.ai-local/BAO_CAO_KIEM_TOAN.md` (kết quả, lỗi, đề xuất), `.ai-local/work.log` (nhật ký).
+- Nhánh `redesign/v2`: giao diện mới, chạy hoàn toàn trong trình duyệt, không đăng nhập. **Đang chờ chủ dự án và ChatGPT nghiệm thu.** Chưa merge main, chưa deploy.
+- Production vẫn là bản v1.3.0 (`5342a88`).
+- Đọc trước: `.ai-local/work.log` (nhật ký, việc còn lại). `.ai-local/BAO_CAO_KIEM_TOAN.md` là kiểm toán bản cũ.
 
 ## Mục tiêu của chủ dự án
 
-- Học tiếng Anh thật: hiểu, nhớ lâu, dùng được. Không học mẹo thi hay thuộc văn mẫu.
-- Nghe nhiều, đọc to nhiều, tự diễn đạt. Câu mẫu gần gũi, đúng trình độ.
-- Giao diện như sản phẩm giáo dục được thiết kế cẩn thận, không phải dashboard nhiều thẻ, badge và thống kê. Tốt trên cả điện thoại và máy tính.
+- Trước hết là **nền tảng ôn IELTS toàn diện**, không phải khóa học tuần tự. Người học tự chọn kỹ năng, dạng bài, chủ đề mỗi lần mở trang.
+- Học thật: hiểu, nhớ lâu, dùng được. Không mẹo thi, không thuộc văn mẫu. Nhiều ví dụ gần gũi để đọc to.
+- Giao diện cao cấp, cực kỳ đơn giản. Không dashboard, badge, thống kê trang trí. Tốt trên điện thoại và máy tính, nền sáng và tối.
+- 12 bài tình huống chỉ là kho phụ trong Khám phá. Không mở rộng thành chương trình chính.
 - Không sao chép cách tổ chức bài của HanPath hay LearnAIWithTung.
 
 ## Quy tắc làm việc
 
-- Không commit, push, deploy, xóa tính năng hay đụng dữ liệu production khi chưa được yêu cầu.
-- Không gọi API trả phí khi chưa được đồng ý.
+- Commit mốc trên `redesign/v2` được phép. Không push, merge, deploy, xóa tính năng hay đụng dữ liệu production khi chưa được yêu cầu.
+- Không dùng dịch vụ trả phí khi chưa được đồng ý.
 - Không tạo thêm file báo cáo. Cập nhật file sẵn có.
 - Dùng script thống kê học liệu, không đưa hàng loạt JSON vào context.
 - "0 lỗi" từ các script `validate:*` chỉ chứng minh đúng cấu trúc, không chứng minh học liệu đúng.
+- Không nới test để lấy kết quả xanh.
 
 ## Lệnh
 
 ```bash
-npm run dev            # API 3001, web 5173
-npm run typecheck && npm run lint && npm test
-npm run validate:content      # và :playbook, :discovery, :translations (chỉ đọc)
-npm run build
+npm run build:data            # content/ -> public/data/. Thêm -- --all để xem hết cảnh báo
+npm run dev:web               # cổng 5173, cần build:data trước
+npm run typecheck && npm run lint && npm test     # test cần public/data
+npm run build && npx playwright test              # e2e chạy trên dist/client, nhớ build lại
+npx vite preview              # xem bản build
 ```
 
-Thử nghiệm không đụng dữ liệu học thật trong `data/ielts-pathway.db`: chạy `dist/server/index.js` với `IELTS_DB_PATH` trỏ ra ngoài repo, `AUTH_REQUIRED=false`, `HOST=127.0.0.1` và một `PORT` riêng.
-
-Các script **có ghi đè file**: `build:*`, `coverage:content`, `screenshots`, `scripts/simulate-learning.ts`, `scripts/link-topics.ts`.
+Đổi `vite.config.ts` hoặc chạy lại `build:data` thì phải khởi động lại dev server (mã phiên bản dữ liệu được nhúng lúc khởi động).
 
 ## Bản đồ mã nguồn
 
-- `src/pages/`, `src/components/`: giao diện React. Route ở `src/App.tsx`, menu ở `src/components/layout/AppShell.tsx`.
-- `server/`: API Hono. `index.ts` chạy local (Node, SQLite), `worker.ts` chạy cloud (Cloudflare Workers, D1).
-- `shared/domain/`: logic thuần như FSRS, chấm điểm, bộ bắt lỗi Writing, kế hoạch học.
-- `content/`: học liệu JSON. `migrations/`: D1.
-- `ARCHITECTURE.md`, `SECURITY_REVIEW.md`, `.env.example` còn nhắc Turso và Render. Hệ thống thật dùng Cloudflare.
+- `src/App.tsx`: mọi route và các đường dẫn cũ chuyển sang đường dẫn mới.
+- `src/features/`: từng trang. `src/ui/`: thành phần dùng chung. `src/lib/`: lưu trữ (`store.ts`, IndexedDB), tải dữ liệu, phát âm thanh, ngoại tuyến.
+- `shared/domain/`: logic thuần. `practice.ts` chấm bài và ước lượng band, `cards.ts` lịch ôn, `languageCheck` gợi ý lỗi viết.
+- `scripts/lib/convert/`: chuyển học liệu cũ. `learn-parser.ts`, `listening.ts`, `grammar-notes.ts`: đọc file soạn tay, cú pháp ghi ở đầu mỗi file.
+- `content/learn/`: học liệu mới dạng chữ (`listening`, `grammar`, `words`, `units`). Còn lại trong `content/` là JSON của bản cũ, vẫn đang dùng.
+- `server/`, `migrations/`: API và D1 của bản cũ. Giao diện mới không gọi tới. `src/pages/`, `src/components/` cũng là mã cũ không còn route, giữ tới khi nghiệm thu xong rồi xóa.
+
+## Âm thanh
+
+- `npm run audio:plan` lập danh sách, `scripts/audio/synth.py` đọc bằng Kokoro-82M trên máy, `npm run audio:merge` ghi mốc thời gian vào `content/learn/audio.json`, `scripts/audio/verify.py` nghe lại bằng Whisper.
+- Sửa câu nào thì phải thu lại file chứa câu đó, `build:data` sẽ báo file nào lệch.
+- Từ đồng dạng khác âm (read, live, increase) dễ bị đọc sai. Nên viết lại câu hoặc thêm vào `scripts/audio/lexicon.json`.
 
 ## Điều dễ hiểu nhầm
 
-- Không có Listening: không âm thanh, không transcript. Giọng đọc là giọng máy của thiết bị.
-- Câu hỏi video được viết từ tiêu đề và mô tả, chưa ai xem video.
-- Lựa chọn trắc nghiệm không được xáo trộn, đáp án đúng thường đứng đầu.
-- `writingAnalyzer.ts` là khoảng 12 biểu thức chính quy, có bắt nhầm câu đúng.
-- Nút "Lưu đọc offline" không giúp mở ứng dụng khi mất mạng.
+- Đề và âm thanh đều tự soạn, giọng tổng hợp Anh và Mỹ. Giao diện phải nói rõ điều này.
+- Band chỉ hiện khi làm đề đủ 40 câu, trả lời từ 30 câu và đúng từ 10 câu. Writing và Speaking không có band.
+- Câu hỏi video viết từ tiêu đề và mô tả, chưa ai xem video.
+- Phiên âm sinh từ `scripts/build-ipa.ts`. Đừng sửa tay `ipa.json`, thêm ngoại lệ vào `FIX`.
+- `docs/` và các file `*_REPORT.md`, `ARCHITECTURE.md`, `SECURITY_REVIEW.md`, `USER_GUIDE_VI.md` mô tả bản cũ.

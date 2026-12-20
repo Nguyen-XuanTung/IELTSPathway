@@ -43,15 +43,18 @@ export function Loading() {
   );
 }
 
+export function Missing() {
+  return (
+    <div role="alert" className="py-6">
+      <h1 className="text-3xl">Không có nội dung này</h1>
+      <p className="mt-2 text-lg">Địa chỉ có thể đã đổi hoặc gõ nhầm. <Link className="link" to="/">Về trang luyện tập</Link></p>
+    </div>
+  );
+}
+
 export function LoadProblem({ state }: { state: Loaded<unknown> }) {
   if (!state.error) return <Loading />;
-  if (state.error instanceof MissingError)
-    return (
-      <div role="alert" className="py-6">
-        <h1 className="text-3xl">Không có nội dung này</h1>
-        <p className="mt-2 text-lg">Địa chỉ có thể đã đổi hoặc gõ nhầm. <Link className="link" to="/">Về trang luyện tập</Link></p>
-      </div>
-    );
+  if (state.error instanceof MissingError) return <Missing />;
   const offline = state.error instanceof OfflineError || !navigator.onLine;
   return (
     <div role="alert" className="py-8">

@@ -8,7 +8,7 @@ import { scoreGroups, estimateBand } from "@shared/domain/practice";
 import { hms, saveAttempt, saveMisses, setMissReason, useClock, useWork } from "@/lib/attempts";
 import { loadData, useData } from "@/lib/data";
 import { rememberVisit } from "@/lib/progress";
-import { Back, LoadProblem, Page, useTitle } from "@/ui/kit";
+import { Back, LoadProblem, Missing, Page, useTitle } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
 import { Phrases } from "./practice/Phrases";
 import { Questions } from "./practice/Questions";
@@ -46,7 +46,7 @@ export function ReadingTest() {
       alive = false;
     };
   }, [test, tryNo]);
-  if (!passages || !test) return <Page><Back to="/tests">Thi thử</Back>{tests.data && !test ? <p>Không có đề này.</p> : <LoadProblem state={{ data: null, error: error ?? tests.error, retry: () => { tests.retry(); setTryNo(tryNo + 1); } }} />}</Page>;
+  if (!passages || !test) return <Page><Back to="/tests">Thi thử</Back>{tests.data && !test ? <Missing /> : <LoadProblem state={{ data: null, error: error ?? tests.error, retry: () => { tests.retry(); setTryNo(tryNo + 1); } }} />}</Page>;
   return <Work key={id} id={id} title={test.title} passages={passages} back="/tests" to={`/tests/reading/${id}`} minutes={60} />;
 }
 

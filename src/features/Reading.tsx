@@ -6,7 +6,7 @@ import { QTYPES } from "@shared/domain/qtypes";
 import { topicName } from "@shared/domain/topics";
 import { useAttempts, type Attempt } from "@/lib/attempts";
 import { useData } from "@/lib/data";
-import { Back, Head, LoadProblem, Page, Tabs } from "@/ui/kit";
+import { Back, Head, LoadProblem, Missing, Page, Tabs } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
 import { Long, Pick, Row } from "@/ui/list";
 
@@ -121,7 +121,7 @@ export function ReadingType() {
   const guides = useData<Record<string, Guide>>("reading/guides.json");
   const index = useData<PassageSummary[]>("reading/index.json");
   const attempts = useAttempts();
-  if (!info) return <Page><Back to="/reading">Reading</Back><p>Không có dạng câu hỏi này.</p></Page>;
+  if (!info) return <Page><Back to="/reading">Reading</Back><Missing /></Page>;
   const g = guides.data?.[type];
   const list = (index.data ?? []).filter((p) => p.types.includes(type as QType)).sort((a, b) => Number(a.band) - Number(b.band));
   return (

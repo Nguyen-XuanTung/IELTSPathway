@@ -162,3 +162,10 @@ describe("phiên âm", () => {
     }
   });
 });
+
+it("tên chủ đề hiện cho người học đều là tiếng Việt, không phải mã nội bộ", () => {
+  const names = (f: string, pick: (x: never) => { name: string }[]) => pick(JSON.parse(fs.readFileSync(`public/data/${f}`, "utf8")) as never).map((x) => x.name);
+  const all = [...names("vocab/index.json", (x) => x), ...names("topics/index.json", (x) => x), ...names("phrases/index.json", (x) => x), ...names("speaking/index.json", (x: { p1: { name: string }[]; p3: { name: string }[] }) => [...x.p1, ...x.p3])];
+  // Mã chưa có tên sẽ hiện thành tiếng Anh không dấu, trừ vài tên vốn không có dấu.
+  expect(all.filter((n) => n === n.normalize("NFD").replace(/\p{M}|[đĐ]/gu, "") && !["Kinh doanh", "Internet"].includes(n))).toEqual([]);
+});

@@ -9,7 +9,7 @@ import { saveAttempt, saveMisses, setMissReason, useAttempts, useWork } from "@/
 import { loadData, useData } from "@/lib/data";
 import { play, preload, stop, unlock, usePlayer } from "@/lib/player";
 import { rememberVisit } from "@/lib/progress";
-import { Back, Head, LoadProblem, Page, Say, Tabs, useTitle } from "@/ui/kit";
+import { Back, Head, LoadProblem, Missing, Page, Say, Tabs, useTitle } from "@/ui/kit";
 import { AudioBar, clock, Dictation, Transcript } from "@/ui/Listen";
 import { En } from "@/ui/Lookup";
 import { SiteMap, type SiteMapSpec } from "@/ui/SiteMap";
@@ -78,7 +78,7 @@ export function ListeningType() {
   const guides = useData<Record<string, Guide>>("listening/guides.json");
   const index = useIndex();
   const attempts = useAttempts();
-  if (!info) return <Page><Back to="/listening/dang">Listening</Back><p>Không có dạng câu hỏi này.</p></Page>;
+  if (!info) return <Page><Back to="/listening/dang">Listening</Back><Missing /></Page>;
   const g = guides.data?.[type];
   const list = (index.data ?? []).filter((p) => p.types.includes(type as QType)).sort((a, b) => Number(a.band) - Number(b.band));
   return (
@@ -258,7 +258,7 @@ export function ListeningTest() {
       alive = false;
     };
   }, [test, tryNo]);
-  if (!parts || !test) return <Page><Back to="/tests">Thi thử</Back>{tests.data && !test ? <p>Không có đề này.</p> : <LoadProblem state={{ data: null, error: error ?? tests.error, retry: () => { tests.retry(); setTryNo(tryNo + 1); } }} />}</Page>;
+  if (!parts || !test) return <Page><Back to="/tests">Thi thử</Back>{tests.data && !test ? <Missing /> : <LoadProblem state={{ data: null, error: error ?? tests.error, retry: () => { tests.retry(); setTryNo(tryNo + 1); } }} />}</Page>;
   return <TestWork key={id} id={id} title={test.title} parts={parts} />;
 }
 
