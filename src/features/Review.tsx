@@ -1,0 +1,182 @@
+import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
+import { clozeOf, isDue, isSecure, nextTask, review, type ReviewCard, type TaskKind } from "@shared/domain/cards";
+import type { FsrsRating } from "@shared/domain/fsrs";
+import { saveCard, useCards } from "@/lib/cards";
+import { read, remove, useList, write } from "@/lib/store";
+import { Back, Head, Page, Tabs, useTitle } from "@/ui/kit";
+import { En } from "@/ui/Lookup";
+import type { Mistake } from "./Hints";
+import { ReviewTask } from "./ReviewTask";
+
+const SESSION = 12;
+export const REVIEW_TABS = [
+  { to: "/review", label: "Ôn tập", end: true },
+  { to: "/saved", label: "Đã lưu", end: true },
+  { to: "/saved/so-loi", label: "Sổ lỗi" },
+  { to: "/saved/bai-viet", label: "Bài viết" },
+];
+
+const daysUntil = (iso: string) => Math.max(1, Math.ceil((new Date(iso).getTime() - Date.now()) / 86400000));
+const byDue = (a: { value: ReviewCard }, b: { value: ReviewCard }) => a.value.memory.dueAt.localeCompare(b.value.memory.dueAt);
+
+export function ReviewHome() {
+  const cards = useCards();
+  const due = cards.filter((c) => isDue(c.value));
+  const next = cards.filter((c) => !isDue(c.value)).sort(byDue)[0];
+  const n = Math.min(SESSION, due.length);
+  return (
+    <Page>
+      <Tabs items={REVIEW_TABS} />
+      <Head title="Ôn tập" />
+      {cards.length === 0 ? (
+        <div className="text-lg">
+          <p>Chưa có gì để ôn. Khi học, chạm vào một từ hoặc bấm “Lưu” ở cụm từ bạn thích. Ứng dụng sẽ hỏi lại đúng lúc bạn sắp quên.</p>
+          <Link className="btn btn-main mt-4" to="/">Học bài hôm nay</Link>
+        </div>
+      ) : due.length ? (
+        <div>
+          <p className="text-lg"><strong>{due.length} mục</strong> đến lúc ôn. Mỗi lượt tối đa {SESSION} mục.</p>
+          <Link className="btn btn-main mt-4 text-lg" to="/review/session">Ôn {n} mục</Link>
+        </div>
+      ) : (
+        <p className="text-lg">
+          Hôm nay không còn gì đến hạn.
+          {next ? <> Mục gần nhất là <span className="en font-semibold" lang="en">{next.value.en}</span>, {daysUntil(next.value.memory.dueAt) === 1 ? "vào ngày mai" : `sau ${daysUntil(next.value.memory.dueAt)} ngày nữa`}.</> : null}
+        </p>
+      )}
+      <section className="mt-10" aria-labelledby="how">
+        <h2 id="how" className="text-xl">Cách ôn ở đây</h2>
+        <p className="mt-1 text-soft">Lần đầu bạn chỉ cần nhận ra nghĩa. Những lần sau khó dần: điền vào câu, nghe ra, tự nhớ lại, rồi tự đặt câu. Nhớ được thì lần ôn tiếp theo xa hơn, quên thì gặp lại vào ngày mai.</p>
+      </section>
+    </Page>
+  );
+}
+
+interface Item {
+  id: string;
+  task: TaskKind;
+}
+const buildQueue = (cards: { id: string; value: ReviewCard }[]): Item[] =>
+  cards.filter((c) => isDue(c.value)).sort(byDue).slice(0, SESSION).map((c) => ({ id: c.id, task: nextTask(c.value) }));
+
+export function ReviewSession() {
+  useTitle("Ôn tập");
+  const all = useCards();
+  // Hàng đợi chốt lúc mở phiên, để thẻ vừa trả lời không tự biến mất giữa chừng.
+  const [queue, setQueue] = useState<Item[]>(() => buildQueue(all));
+  const total = useRef(queue.length);
+  const [missed, setMissed] = useState<string[]>([]);
+  const [count, setCount] = useState(0);
+  const item = queue[0];
+  const card = item ? read<ReviewCard>("card", item.id) : undefined;
+
+  useEffect(() => {
+    if (item && !card) setQueue((q) => q.slice(1));
+  }, [item, card]);
+
+  if (!total.current) return <Page><Back to="/review">Ôn tập</Back><p className="text-lg">Không có gì đến hạn lúc này.</p></Page>;
+  if (!item || !card) {
+    const restart = () => {
+      const q = buildQueue(all);
+      total.current = q.length;
+      setMissed([]);
+      setCount(0);
+      setQueue(q);
+    };
+    return (
+      <Page>
+        <h1 className="text-3xl">Xong lượt này</h1>
+        <p className="mt-2 text-lg">Bạn vừa ôn {total.current} mục.{missed.length ? " Những mục dưới đây còn lỏng, ngày mai sẽ gặp lại:" : " Nhớ được hết."}</p>
+        <ul className="rows mt-3">
+          {missed.map((id) => {
+            const c = read<ReviewCard>("card", id);
+            return c ? <li key={id} className="py-2.5"><En className="text-lg font-semibold">{c.en}</En><span className="block text-soft">{c.vi}</span></li> : null;
+          })}
+        </ul>
+        <div className="mt-6 flex flex-wrap gap-2">
+          {all.some((c) => isDue(c.value)) ? <button type="button" className="btn btn-main" onClick={restart}>Ôn tiếp</button> : null}
+          <Link className="btn btn-line" to="/">Về trang Hôm nay</Link>
+        </div>
+      </Page>
+    );
+  }
+  const grade = (rating: FsrsRating) => {
+    const again = missed.includes(item.id);
+    // Gặp lại trong cùng phiên chỉ để luyện, không tính thêm vào lịch ôn.
+    if (!again) write("card", item.id, review(card, item.task, rating));
+    if (rating === 1) {
+      if (!again) setMissed([...missed, item.id]);
+      setQueue([...queue.slice(1), { id: item.id, task: clozeOf(card).length ? "cloze" : card.type === "sentence" ? "recall" : "meaning" }]);
+    } else setQueue(queue.slice(1));
+    setCount(count + 1);
+  };
+  return (
+    <Page>
+      <div className="mb-6 flex items-center gap-4">
+        <Link to="/review" className="btn btn-text -ml-2">Dừng</Link>
+        <progress className="h-2 flex-1 accent-(--accent)" max={count + queue.length} value={count} aria-label="Tiến độ lượt ôn" />
+        <span className="text-soft">Còn {queue.length}</span>
+      </div>
+      <ReviewTask key={`${item.id}-${count}`} card={card} task={item.task} others={all.map((c) => c.value)} onGrade={grade} />
+    </Page>
+  );
+}
+
+export function Saved() {
+  const cards = useCards();
+  const [q, setQ] = useState("");
+  const needle = q.toLowerCase();
+  const shown = cards.filter((c) => `${c.value.en} ${c.value.vi}`.toLowerCase().includes(needle)).sort((a, b) => b.value.addedAt.localeCompare(a.value.addedAt));
+  return (
+    <Page>
+      <Tabs items={REVIEW_TABS} />
+      <Head title="Đã lưu">{cards.length ? `${cards.length} mục.` : "Chưa lưu mục nào."}</Head>
+      {cards.length > 8 ? <input type="search" className="field mb-3" aria-label="Lọc mục đã lưu" placeholder="Lọc theo từ hoặc nghĩa" value={q} onChange={(e) => setQ(e.target.value)} /> : null}
+      <ul className="rows">
+        {shown.slice(0, 300).map(({ id, value: c }) => (
+          <li key={id} className="flex items-start gap-2 py-3">
+            <div className="min-w-0 flex-1">
+              {c.link ? <Link to={c.link} className="en text-lg font-semibold hover:text-accent" lang="en">{c.en}</Link> : <span className="en text-lg font-semibold" lang="en">{c.en}</span>}
+              <p className="text-soft">{c.vi}</p>
+              <p className="text-sm text-soft">{isSecure(c) ? "Nhớ chắc. " : ""}{isDue(c) ? "Đến lúc ôn" : `Ôn lại sau ${daysUntil(c.memory.dueAt)} ngày`}</p>
+            </div>
+            <button type="button" className="btn btn-text text-soft" aria-label={`Bỏ ${c.en}`} onClick={() => confirm(`Bỏ “${c.en}” khỏi phần ôn? Lịch sử ôn của mục này cũng mất.`) && remove("card", id)}>Bỏ</button>
+          </li>
+        ))}
+      </ul>
+      {shown.length > 300 ? <p className="mt-3 text-soft">Đang hiện 300 mục mới nhất. Dùng ô lọc để tìm mục cũ hơn.</p> : null}
+    </Page>
+  );
+}
+
+export function Mistakes() {
+  const list = [...useList<Mistake>("mistake")].sort((a, b) => b.value.at.localeCompare(a.value.at));
+  const cards = new Set(useCards().map((c) => c.id));
+  return (
+    <Page>
+      <Tabs items={REVIEW_TABS} />
+      <Head title="Sổ lỗi">{list.length ? "Những lỗi bạn đã tự xác nhận. Đọc lại trước khi viết bài mới." : "Chưa có lỗi nào. Khi viết, bấm “Tìm lỗi hay gặp”, chỗ nào đúng là lỗi của bạn thì ghi lại ở đây."}</Head>
+      <ul className="rows">
+        {list.map(({ id, value: m }) => {
+          const cardId = `m:${id}`;
+          // Chỉ đưa vào ôn khi gợi ý là một cụm tiếng Anh thay thế được, không phải lời chỉ dẫn.
+          const fixable = !!m.right && !/[(+]|[^\p{ASCII}]/u.test(m.right) && m.sentence.includes(m.wrong);
+          return (
+            <li key={id} className="py-4">
+              <p className="en text-lg" lang="en"><span className="text-bad line-through">{m.wrong}</span>{m.right ? <> → <strong>{m.right}</strong></> : null}</p>
+              <p>{m.why}</p>
+              <p className="text-sm text-soft">Từ bài: {m.from}. Câu gốc: <span className="en" lang="en">{m.sentence}</span></p>
+              <div className="flex flex-wrap gap-2">
+                {cards.has(cardId) ? <span className="inline-flex min-h-11 items-center font-semibold text-good">Đã có trong phần ôn</span> : fixable ? (
+                  <button type="button" className="btn btn-text -ml-2" onClick={() => saveCard(cardId, { type: "sentence", en: m.sentence.replace(m.wrong, m.right), vi: `Viết lại cho đúng: “${m.sentence}”`, note: m.why, examples: [] })}>Đưa vào phần ôn</button>
+                ) : null}
+                <button type="button" className="btn btn-text text-soft" onClick={() => remove("mistake", id)}>Xóa</button>
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </Page>
+  );
+}

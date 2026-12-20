@@ -1,13 +1,14 @@
 {
   "name": "ielts-pathway-75",
-  "version": "1.0.0",
+  "version": "2.0.0-dev.1",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite\"",
+    "dev": "npm run build:data && concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite\"",
     "dev:api": "tsx watch server/index.ts",
     "dev:web": "vite",
-    "build": "vite build && node scripts/build-server.mjs",
+    "build:data": "tsx --no-warnings=ExperimentalWarning scripts/build-data.ts",
+    "build": "npm run build:data && vite build && node scripts/build-server.mjs",
     "start": "node --no-warnings=ExperimentalWarning dist/server/index.js",
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.server.json",
     "lint": "eslint .",
@@ -33,9 +34,14 @@
     "cf:setup-auth": "tsx scripts/setup-cf-auth.ts",
     "cf:deploy": "npm run build && wrangler deploy",
     "verify:prod": "tsx scripts/verify-production.ts",
-    "screenshots": "tsx --no-warnings=ExperimentalWarning scripts/capture-screenshots.ts"
+    "screenshots": "tsx --no-warnings=ExperimentalWarning scripts/capture-screenshots.ts",
+    "audio:plan": "tsx scripts/audio-plan.ts plan",
+    "audio:merge": "tsx scripts/audio-plan.ts merge"
   },
   "dependencies": {
+    "@fontsource-variable/literata": "^5.3.1",
+    "@fontsource-variable/source-sans-3": "^5.3.2",
+    "@fontsource/barlow-semi-condensed": "^5.3.1",
     "@hono/node-server": "^1.13.7",
     "hono": "^4.6.15",
     "lucide-react": "^0.468.0",
