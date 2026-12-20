@@ -1,0 +1,133 @@
+{
+  "fenwick": {
+    "title": "Fenwick Nature Reserve",
+    "alt": "Map of the reserve. You are here: outside the visitor centre at the bottom. The main path runs north to a crossroads and on to the lake at the top. A path on the left runs past a wood. A path on the right runs towards a meadow. A is on the left of the main path, low down. B is on the right of the main path, just before the crossroads. C is on the north side of the left path, about halfway along. D is at the far end of the left path. E is at the lake on the left. F is at the lake on the right. G is on the north side of the right path, about halfway along. H is at the far end of the right path.",
+    "areas": [
+      {
+        "x": 34,
+        "y": 4,
+        "w": 32,
+        "h": 13,
+        "label": "Lake",
+        "kind": "water"
+      },
+      {
+        "x": 6,
+        "y": 5,
+        "w": 23,
+        "h": 20,
+        "label": "Wood",
+        "kind": "green"
+      },
+      {
+        "x": 72,
+        "y": 5,
+        "w": 22,
+        "h": 20,
+        "label": "Meadow",
+        "kind": "green"
+      },
+      {
+        "x": 60,
+        "y": 65,
+        "w": 25,
+        "h": 9,
+        "label": "Visitor centre",
+        "kind": "building"
+      }
+    ],
+    "paths": [
+      {
+        "d": [
+          [
+            50,
+            68
+          ],
+          [
+            50,
+            40
+          ],
+          [
+            50,
+            22
+          ]
+        ],
+        "w": 3
+      },
+      {
+        "d": [
+          [
+            50,
+            40
+          ],
+          [
+            14,
+            40
+          ]
+        ],
+        "w": 3
+      },
+      {
+        "d": [
+          [
+            50,
+            40
+          ],
+          [
+            86,
+            40
+          ]
+        ],
+        "w": 3
+      }
+    ],
+    "labels": [],
+    "spots": [
+      {
+        "x": 42,
+        "y": 59,
+        "k": "A"
+      },
+      {
+        "x": 58,
+        "y": 48,
+        "k": "B"
+      },
+      {
+        "x": 31,
+        "y": 32,
+        "k": "C"
+      },
+      {
+        "x": 9,
+        "y": 40,
+        "k": "D"
+      },
+      {
+        "x": 42,
+        "y": 23,
+        "k": "E"
+      },
+      {
+        "x": 58,
+        "y": 23,
+        "k": "F"
+      },
+      {
+        "x": 69,
+        "y": 32,
+        "k": "G"
+      },
+      {
+        "x": 91,
+        "y": 40,
+        "k": "H"
+      }
+    ],
+    "start": {
+      "x": 50,
+      "y": 68,
+      "t": "You are here"
+    }
+  }
+}

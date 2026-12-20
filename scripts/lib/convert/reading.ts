@@ -237,7 +237,7 @@ export function loadReading(problems: string[]): { passages: Passage[]; tests: T
   const held = readJson<{ readingTest: { id: string; passages: RawPassage[] } }>("content/assessment/unseen-readiness.json").readingTest;
   const heldVi = heldTranslations();
   const extra = held.passages.map((p) => convertPassage(p, heldVi.get(p.id), problems));
-  const tests = readJson<{ id: string; difficulty: string; passageIds: string[] }[]>("content/reading/tests.json").map((t, i) => ({
+  const tests: TestSummary[] = readJson<{ id: string; difficulty: string; passageIds: string[] }[]>("content/reading/tests.json").map((t, i) => ({
     id: t.id, title: `Đề đọc ${i + 1}`, band: t.difficulty, parts: t.passageIds,
   }));
   tests.push({ id: held.id, title: `Đề đọc ${tests.length + 1}`, band: "6.5", parts: extra.map((p) => p.id), heldOut: true });

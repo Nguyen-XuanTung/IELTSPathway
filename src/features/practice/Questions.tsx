@@ -93,7 +93,7 @@ function Field({ g, q, name, value, disabled, onChange }: { g: QuestionGroup; q:
   if (g.options) {
     return (
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-        <p className="en min-w-[12rem] flex-1" lang="en">{q.prompt}</p>
+        <p className="en min-w-[9rem] flex-1" lang="en">{q.prompt}</p>
         <select className="field w-auto min-w-24 font-semibold disabled:opacity-100" aria-label={`Câu ${q.n}: ${q.prompt}`} value={value} disabled={disabled} onChange={(e) => onChange(e.target.value)}>
           <option value="">Chọn</option>
           {g.options.map((o) => <option key={o.k} value={o.k}>{o.k}</option>)}

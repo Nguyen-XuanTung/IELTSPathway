@@ -60,6 +60,13 @@ export function preload(src: string): Promise<string> {
   return p;
 }
 
+/** iPhone chỉ cho phát tiếng sau một cú chạm. Gọi khi người học bấm bắt đầu, để sau đó đồng hồ tự phát được. */
+export function unlock(): void {
+  const a = audio();
+  a.src = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
+  a.play().catch(() => undefined);
+}
+
 export function stop(): void {
   run++;
   cancelAnimationFrame(raf);

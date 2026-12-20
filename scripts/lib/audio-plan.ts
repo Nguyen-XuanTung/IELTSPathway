@@ -85,12 +85,16 @@ export function unitPlans(u: ParsedUnit): AudioPlan[] {
   ];
 }
 
+/** Từ đổi trọng âm theo từ loại: đọc kèm “to” để nghe ra đúng động từ. */
+const STRESS_SHIFT = new Set(["increase", "decrease", "record", "present", "object", "project"]);
+
 export function wordPlan(w: WordEntry): AudioPlan {
+  const head = speakable(w.pos === "v" && STRESS_SHIFT.has(w.w) ? `to ${w.w}` : w.w);
   return {
     id: `w/${w.id}`,
     segments: [
-      { text: speakable(w.w), voice: NARRATOR_US, gap: 0.5, speed: 0.9, set: (c) => (w.usT = c) },
-      { text: speakable(w.w), voice: NARRATOR_UK, gap: 0.6, speed: 0.9, set: (c) => (w.ukT = c) },
+      { text: head, voice: NARRATOR_US, gap: 0.5, speed: 0.9, set: (c) => (w.usT = c) },
+      { text: head, voice: NARRATOR_UK, gap: 0.6, speed: 0.9, set: (c) => (w.ukT = c) },
       ...w.examples.flatMap((e, i) =>
         turns(e, i % 3 === 2 ? PARTNER : NARRATOR_US, i % 3 === 2 ? NARRATOR_US : PARTNER, 0.8),
       ),

@@ -5,7 +5,7 @@ import type { Passage, Question, TestSummary } from "@shared/schemas/practice";
 import { QTYPES } from "@shared/domain/qtypes";
 import { topicName } from "@shared/domain/topics";
 import { scoreGroups, estimateBand } from "@shared/domain/practice";
-import { hms, saveAttempt, useClock, useWork } from "@/lib/attempts";
+import { hms, saveAttempt, saveMisses, setMissReason, useClock, useWork } from "@/lib/attempts";
 import { loadData, useData } from "@/lib/data";
 import { rememberVisit } from "@/lib/progress";
 import { Back, LoadProblem, Page, useTitle } from "@/ui/kit";
@@ -71,6 +71,7 @@ function Work({ id, title, passages, back, to, minutes }: { id: string; title: s
     const s = scoreGroups(groups, work.answers);
     if (!done && s.answered > 0) {
       saveAttempt({ skill: "reading", ref: id, title, to, mode: exam ? "test" : "practice", ...s, ...(exam ? { band: estimateBand("reading", s) } : {}), secs, ...tally(groups, work.answers) });
+      saveMisses({ skill: "reading", title, to }, groups, work.answers, work.reasons);
     }
     update({ submitted: true, secs, checked: passages.flatMap((x, pi) => x.groups.map((_, i) => pi * 100 + i)) });
     setPane("questions");
@@ -178,7 +179,7 @@ function Work({ id, title, passages, back, to, minutes }: { id: string; title: s
             groups={p.groups} answers={work.answers} onAnswer={(k, v) => update({ answers: { ...work.answers, [k]: v } })}
             checked={(i) => done || work.checked.includes(part * 100 + i)}
             {...(exam ? {} : { onCheck: (i: number) => update({ checked: [...work.checked, part * 100 + i] }) })}
-            onEvidence={show} reasons={work.reasons ?? {}} onReason={(k, r) => update({ reasons: { ...work.reasons, [k]: r } })}
+            onEvidence={show} reasons={work.reasons ?? {}} onReason={(k, r) => { update({ reasons: { ...work.reasons, [k]: r } }); setMissReason(k, r); }}
           />
           {exam && part < passages.length - 1 ? <button type="button" className="btn btn-line mt-10" onClick={() => go(part + 1)}>Sang bài {part + 2}</button> : null}
           {!exam && !done ? <p className="mt-10 text-soft">Chủ đề {topicName(p.topic).toLowerCase()}, {p.words} từ. Thời gian gợi ý {p.mins} phút, nhưng không giới hạn.</p> : null}

@@ -1,10 +1,35 @@
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "node:path";
+import fs from "node:fs";
+import { createHash } from "node:crypto";
+
+/** Mã phiên bản học liệu, đổi khi nội dung public/data đổi. */
+const dataVersion = (): string => {
+  try {
+    return (JSON.parse(fs.readFileSync("public/data/version.json", "utf8")) as { hash?: string }).hash ?? "";
+  } catch {
+    return "";
+  }
+};
+
+/** Điền danh sách file của bản build vào service worker. Bỏ bộ chữ Nga, Hy Lạp vì ứng dụng không dùng. */
+const serviceWorker = (): Plugin => ({
+  name: "dien-service-worker",
+  apply: "build",
+  writeBundle(options, bundle) {
+    const files = Object.keys(bundle).filter((f) => f.startsWith("assets/") && !/cyrillic|greek|\.woff$/.test(f)).map((f) => `/${f}`).sort();
+    const out = path.join(options.dir!, "sw.js");
+    const html = fs.readFileSync(path.join(options.dir!, "index.html"), "utf8");
+    const build = createHash("sha1").update(files.join() + html).digest("hex").slice(0, 10);
+    fs.writeFileSync(out, fs.readFileSync("public/sw.js", "utf8").replace("__BUILD__", build).replace("__DATA__", dataVersion()).replace('["__ASSETS__"]', JSON.stringify(files)));
+  },
+});
 
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [react(), tailwindcss(), serviceWorker()],
+  define: { __DATA_VERSION__: JSON.stringify(dataVersion()) },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),

@@ -37,17 +37,25 @@ export const GRAMMAR_GROUPS: [string, string, string[]][] = [
 ];
 const groupOf = (cat: string) => GRAMMAR_GROUPS.find(([, , c]) => c.includes(cat))?.[0] ?? "cau";
 
+interface GrammarItem {
+  id: string;
+  title: string;
+  group: string;
+  hook: string;
+  keys: string;
+}
 type Fix = { no: string; ok: string; vi: string; why: string };
 
-export function convertGrammar(write: Write, problems: string[]): { search: SearchItem[]; index: { id: string; title: string; group: string; hook: string }[]; mistakes: { group: string; items: Fix[] }[] } {
+export function convertGrammar(write: Write, problems: string[]): { search: SearchItem[]; index: GrammarItem[]; mistakes: { group: string; items: Fix[] }[] } {
   const mistakes = new Map<string, Fix[]>();
   const notes = loadGrammarNotes();
   const vi = new Map(readBatches<Any>("content/translations/grammar").map((x) => [x.id as string, x]));
   const visuals = readJson<Any[]>("content/visuals/grammar-visuals.json");
-  const index: { id: string; title: string; group: string; hook: string }[] = [];
-  const emit = (id: string, data: Any & { title: string; group: string; hook: string }) => {
+  const index: GrammarItem[] = [];
+  /** `keys`: tên gọi trong sách ngữ pháp, để gõ "mạo từ" hay "bị động" đều tìm ra mục có tiêu đề gọn hơn. */
+  const emit = (id: string, keys: string, data: Any & { title: string; group: string; hook: string }) => {
     write(`grammar/${id}.json`, { id, ...data });
-    index.push({ id, title: data.title, group: data.group, hook: data.hook });
+    index.push({ id, title: data.title, group: data.group, hook: data.hook, keys });
   };
   for (const g of readBatches<Any>("content/grammar")) {
     const id = g.id as string;
@@ -57,24 +65,30 @@ export function convertGrammar(write: Write, problems: string[]): { search: Sear
     const fixes: Fix[] = ((g.errorFixes as Any[]) ?? []).map((e) => ({ no: e.faultySentence as string, ok: e.correctedSentence as string, why: e.explanationVi as string, vi: v.errorFixes?.find((x) => x.id === e.id)?.rightVi ?? "" }));
     mistakes.set(group, [...(mistakes.get(group) ?? []), ...fixes]);
     if (!n) problems.push(`${id}: chưa có phần tóm tắt ngắn`);
+    // Mỗi sơ đồ của bản cũ có một cặp đúng sai và một câu kiểm tra nhanh.
+    const cards = visuals.filter((x) => x.grammarLessonId === id) as { exampleEn: string; contrastErrorEn: string; explanationVi: string; miniCheck: { questionVi: string; options: string[]; correctAnswer: string; explanationVi: string } }[];
     const quiz = [
       ...(g.guidedExercises as Any[]).map((e) => mcq(`${id}${e.id as string}`, e.promptVi as string, (e.options ?? []) as string[], e.correctAnswer as string, e.explanationVi as string, /^_+$/.test(e.sentenceEn as string) ? undefined : (e.sentenceEn as string), v.guidedExercises?.find((x) => x.id === e.id)?.sentenceVi)),
       ...(g.conceptChecks as Any[]).map((e) => mcq(`${id}${e.id as string}`, e.questionVi as string, e.options as string[], e.correctAnswer as string, e.explanationVi as string)),
+      ...cards.map(({ miniCheck: c }, i) => mcq(`${id}card${i}`, c.questionVi, c.options, c.correctAnswer, c.explanationVi)),
     ].filter((x): x is Mcq => !!x);
-    emit(id, {
+    emit(id, g.title as string, {
       title: n?.title ?? (g.title as string), group, hook: n?.use ?? (g.usageContextVi as string), band: g.difficulty,
-      rules: n?.rules ?? [], vs: n?.vs ?? [], say: n?.say ?? [], write: n?.write ?? [], detail: g.explanationVi, traps: g.vietnameseTrapsVi,
-      examples: (g.examples as Any[]).map((e) => ({ ok: e.correct, no: e.incorrect, why: e.analysisVi, vi: v.examples?.find((x) => x.en === e.correct)?.vi ?? "" })),
-      visual: visuals.find((x) => x.grammarLessonId === id) ?? null, quiz,
+      rules: n?.rules ?? [], vs: n?.vs ?? [], say: n?.say ?? [], write: n?.write ?? [], detail: [g.explanationVi, ...(n?.traps.length ? (g.vietnameseTrapsVi as string[]) : [])].join("\n"), traps: n?.traps.length ? n.traps : g.vietnameseTrapsVi,
+      examples: [
+        ...(g.examples as Any[]).map((e) => ({ ok: e.correct, no: e.incorrect, why: e.analysisVi, vi: v.examples?.find((x) => x.en === e.correct)?.vi ?? "" })),
+        ...cards.map((c) => ({ ok: c.exampleEn, no: c.contrastErrorEn, why: c.explanationVi, vi: "" })),
+      ],
+      quiz,
       fixes,
       drills: ((g.similarDrills as Any[]) ?? []).map((d) => ({ vi: d.vietnamese, en: (d.acceptableEnglish as string[])[0], more: (d.acceptableEnglish as string[]).slice(1), note: d.keyStructureNoteVi })),
       own: { task: g.independentPromptVi, en: g.independentModelEn },
     });
   }
   for (const [id, n] of notes) {
-    if (id.startsWith("gram-")) continue;
-    emit(id, {
-      title: n.title, group: n.group ?? "cau", hook: n.use, rules: n.rules, vs: n.vs, say: n.say, write: n.write, detail: "", traps: n.traps, visual: null,
+    if (index.some((x) => x.id === id)) continue;
+    emit(id, n.rules.map((r) => r.form).join(" "), {
+      title: n.title, group: n.group ?? "cau", hook: n.use, rules: n.rules, vs: n.vs, say: n.say, write: n.write, detail: "", traps: n.traps,
       examples: n.pairs, quiz: n.quiz.map((q, i) => mcq(`${id}${i}`, q.ask, [q.right, ...q.wrong], q.right, q.why)).filter((x): x is Mcq => !!x), fixes: [],
       drills: n.drills.map((d) => ({ ...d, more: [], note: "" })), own: n.own ? { task: n.own.vi, en: n.own.en } : null,
     });

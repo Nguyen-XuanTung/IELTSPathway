@@ -1,5 +1,9 @@
 import { useEffect, useState } from "react";
 
+declare const __DATA_VERSION__: string | undefined;
+/** Gắn mã phiên bản vào địa chỉ để trình duyệt giữ file lâu mà không bao giờ dùng nhầm bản cũ. */
+export const DATA_VERSION = typeof __DATA_VERSION__ === "undefined" ? "" : __DATA_VERSION__;
+
 const memory = new Map<string, Promise<unknown>>();
 
 export class OfflineError extends Error {
@@ -12,7 +16,7 @@ export class OfflineError extends Error {
 export function loadData<T>(path: string): Promise<T> {
   const hit = memory.get(path);
   if (hit) return hit as Promise<T>;
-  const p = fetch(`/data/${path}`)
+  const p = fetch(`/data/${path}?v=${DATA_VERSION}`)
     .catch(() => {
       throw new OfflineError();
     })

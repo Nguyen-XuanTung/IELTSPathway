@@ -221,7 +221,7 @@ export function parseWords(file: string): WordEntry[] {
       w.examples.push(tagged ? { ...ex, tag: m![1] === "i" ? "ielts" : "noi" } : ex);
     } else if (tag === "&") w.family.push(line2(body, file, no));
     else if (tag === "~") w.near.push(line2(body, file, no));
-    else if (tag === "!") w.pitfall = body;
+    else if (tag === "!") w.pitfall = w.pitfall ? `${w.pitfall} ${body}` : body;
     else if (tag === "?") w.prompt = drill(body, file, no);
     else throw new ParseError(file, no, `ký hiệu lạ: ${l}`);
   });

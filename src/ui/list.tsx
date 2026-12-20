@@ -2,10 +2,10 @@ import { useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 
-/** Một hàng dẫn tới nội dung. Cả hàng là vùng bấm. */
-export function Row({ to, title, sub, side, en = false }: { to: string; title: ReactNode; sub?: ReactNode; side?: ReactNode; en?: boolean }) {
+/** Một hàng dẫn tới nội dung. Cả hàng là vùng bấm. `line`: tự kẻ viền dưới khi xếp trong lưới nhiều cột. */
+export function Row({ to, title, sub, side, en = false, line = false }: { to: string; title: ReactNode; sub?: ReactNode; side?: ReactNode; en?: boolean; line?: boolean }) {
   return (
-    <li>
+    <li className={line ? "border-b border-line" : undefined}>
       <Link to={to} className="row-link">
         <span className="min-w-0 flex-1">
           <span className={`row-title block text-[1.08rem] font-semibold leading-snug ${en ? "en" : ""}`} {...(en ? { lang: "en" } : {})}>{title}</span>

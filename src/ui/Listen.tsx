@@ -11,7 +11,7 @@ const RATES = [0.7, 0.85, 1, 1.15];
 export const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 /** Thanh nghe: phát, tua, đổi tốc độ, nghe và nhại từng câu. Dính ở đầu màn hình khi cuộn. */
-export function AudioBar({ audio, lines, onPlayed, children }: { audio: AudioRef; lines: Line[]; onPlayed?: () => void; children?: ReactNode }) {
+export function AudioBar({ audio, lines, onPlayed, children, className = "" }: { audio: AudioRef; lines: Line[]; onPlayed?: () => void; children?: ReactNode; className?: string }) {
   const [prefs, setPrefs] = usePrefs();
   const p = usePlayer();
   const mine = p.src === audio.src && (p.tag ?? "").startsWith("scene");
@@ -32,7 +32,7 @@ export function AudioBar({ audio, lines, onPlayed, children }: { audio: AudioRef
     }
   };
   return (
-    <div className="sticky top-14 z-20 -mx-4 border-y border-line bg-surface px-4 py-2.5 sm:mx-0 sm:rounded-xl sm:border">
+    <div className={`sticky top-14 z-20 -mx-4 border-y border-line bg-surface px-4 py-2.5 sm:mx-0 sm:rounded-xl sm:border ${className}`}>
       <div className="flex items-center gap-3">
         <button type="button" className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink" onPointerEnter={() => void preload(audio.src).catch(() => undefined)} onClick={() => (running ? (p.status === "waiting" ? stop() : pause()) : start())} aria-label={running ? "Dừng" : "Nghe cả bài"}>
           {running ? <Pause size={22} aria-hidden /> : <Play size={22} className="ml-0.5" aria-hidden />}

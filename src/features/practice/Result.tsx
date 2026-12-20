@@ -19,7 +19,7 @@ export function tally(groups: QuestionGroup[], answers: Answers): { wrong: Recor
 }
 
 /** Kết quả nói đúng những gì đo được. Không có band khi bài bỏ trống hoặc không đủ 40 câu. */
-export function Result({ skill, groups, answers, secs, retry }: { skill: "reading" | "listening"; groups: QuestionGroup[]; answers: Answers; secs: number; retry: () => void }) {
+export function Result({ skill, groups, answers, secs, retry }: { skill: "reading" | "listening"; groups: QuestionGroup[]; answers: Answers; secs?: number; retry: () => void }) {
   const s = scoreGroups(groups, answers);
   const band = estimateBand(skill, s);
   const { wrong, seen } = tally(groups, answers);
@@ -31,7 +31,7 @@ export function Result({ skill, groups, answers, secs, retry }: { skill: "readin
         <p className="mt-1">Chưa có gì để chấm. Đáp án và giải thích ở bên dưới, hoặc làm lại từ đầu.</p>
       ) : (
         <>
-          <p className="mt-1 text-soft">Thời gian {hms(secs)}.{s.answered < s.total ? ` Bỏ trống ${s.total - s.answered} câu.` : ""}</p>
+          <p className="mt-1 text-soft">{secs ? `Thời gian ${hms(secs)}. ` : ""}{s.answered < s.total ? `Bỏ trống ${s.total - s.answered} câu. ` : ""}<Link className="link" to="/saved/so-loi">Câu sai đã vào Sổ lỗi</Link></p>
           {s.total === 40 ? (
             band === null ? (
               <p className="mt-3">Chưa đủ câu trả lời để ước lượng band. Cần làm ít nhất 30 câu và đúng từ 10 câu.</p>

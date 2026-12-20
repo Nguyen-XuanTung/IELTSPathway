@@ -3,11 +3,14 @@ import { Link } from "react-router-dom";
 import { clozeOf, isDue, isSecure, nextTask, review, type ReviewCard, type TaskKind } from "@shared/domain/cards";
 import type { FsrsRating } from "@shared/domain/fsrs";
 import { saveCard, useCards } from "@/lib/cards";
-import { read, remove, useList, write } from "@/lib/store";
-import { Back, Head, Page, Tabs, useTitle } from "@/ui/kit";
+import { read, remove, useList, useRecord, write } from "@/lib/store";
+import { Back, Choice, Head, Page, Tabs, useTitle } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
 import type { Mistake } from "./Hints";
 import { ReviewTask } from "./ReviewTask";
+import type { QType } from "@shared/schemas/practice";
+import { QTYPES } from "@shared/domain/qtypes";
+import type { Miss } from "@/lib/attempts";
 
 const SESSION = 12;
 export const REVIEW_TABS = [
@@ -151,11 +154,57 @@ export function Saved() {
 
 export function Mistakes() {
   const list = [...useList<Mistake>("mistake")].sort((a, b) => b.value.at.localeCompare(a.value.at));
-  const cards = new Set(useCards().map((c) => c.id));
+  const misses = [...useList<Miss>("miss")].sort((a, b) => b.value.at.localeCompare(a.value.at));
+  const [tab = "bai", setTab] = useRecord<string>("pref", "mistake-tab");
+  const none = !list.length && !misses.length;
   return (
     <Page>
       <Tabs items={REVIEW_TABS} />
-      <Head title="Sổ lỗi">{list.length ? "Những lỗi bạn đã tự xác nhận. Đọc lại trước khi viết bài mới." : "Chưa có lỗi nào. Khi viết, bấm “Tìm lỗi hay gặp”, chỗ nào đúng là lỗi của bạn thì ghi lại ở đây."}</Head>
+      <Head title="Sổ lỗi">{none ? "Chưa có lỗi nào. Câu làm sai ở Reading, Listening và lỗi viết bạn tự xác nhận sẽ nằm ở đây." : "Đọc lại vì sao mình sai, rồi làm lại. Câu nào làm đúng sẽ tự rời khỏi sổ."}</Head>
+      {none ? <Link className="btn btn-main" to="/">Chọn phần để luyện</Link> : (
+        <>
+          <Choice hideLabel label="Loại lỗi" value={tab} onChange={setTab} options={[{ value: "bai", label: `Câu làm sai (${misses.length})` }, { value: "viet", label: `Lỗi viết (${list.length})` }]} />
+          <div className="mt-5">{tab === "bai" ? <Misses items={misses} /> : <WritingMistakes list={list} />}</div>
+        </>
+      )}
+    </Page>
+  );
+}
+
+function Misses({ items }: { items: { id: string; value: Miss }[] }) {
+  if (!items.length) return <p>Chưa có câu nào. Làm một bài Reading hoặc Listening, câu sai sẽ vào đây.</p>;
+  const groups = new Map<string, typeof items>();
+  for (const m of items) groups.set(`${m.value.skill}/${m.value.type}`, [...(groups.get(`${m.value.skill}/${m.value.type}`) ?? []), m]);
+  return (
+    <>
+      {[...groups].sort((a, b) => b[1].length - a[1].length).map(([key, list]) => {
+        const [skill = "", type = ""] = key.split("/");
+        return (
+          <details key={key} className="border-b border-line" open={groups.size === 1}>
+            <summary className="flex min-h-14 items-center justify-between gap-3 py-2"><span><strong className="text-[1.08rem]">{QTYPES[type as QType]?.en ?? type}</strong><span className="block text-soft">{skill === "reading" ? "Reading" : "Listening"}, {list.length} câu</span></span></summary>
+            <p className="pb-1"><Link className="link" to={`/${skill}/dang/${type}`}>Xem cách làm và luyện dạng này</Link></p>
+            <ul className="rows">
+              {list.slice(0, 60).map(({ id, value: m }) => (
+                <li key={id} className="py-4">
+                  <p className="en text-lg" lang="en">{m.prompt.replace("____", "……")}</p>
+                  <p className="mt-1">Bạn chọn: <span className="en text-bad" lang="en">{m.given}</span></p>
+                  <p>Đáp án: <strong className="en" lang="en">{m.answer}</strong></p>
+                  <p className="mt-1">{m.why}</p>
+                  <p className="mt-1 text-sm text-soft">{m.reason ? `${m.reason}. ` : ""}Từ bài: <Link className="link" to={m.to}>{m.title}</Link></p>
+                </li>
+              ))}
+            </ul>
+          </details>
+        );
+      })}
+    </>
+  );
+}
+
+function WritingMistakes({ list }: { list: { id: string; value: Mistake }[] }) {
+  const cards = new Set(useCards().map((c) => c.id));
+  if (!list.length) return <p>Chưa có lỗi viết nào. Khi viết, bấm “Tìm lỗi hay gặp”, chỗ nào đúng là lỗi của bạn thì ghi lại.</p>;
+  return (
       <ul className="rows">
         {list.map(({ id, value: m }) => {
           const cardId = `m:${id}`;
@@ -176,6 +225,5 @@ export function Mistakes() {
           );
         })}
       </ul>
-    </Page>
   );
 }

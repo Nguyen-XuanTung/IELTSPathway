@@ -4,7 +4,7 @@ import { Download, Upload } from "lucide-react";
 import { exportBackup, importRecords, isBackupFile, storageBackend, useList } from "@/lib/store";
 import { usePrefs, type Prefs } from "@/lib/prefs";
 import { convertOldBackup, isOldBackup } from "@/lib/oldData";
-import { offlineSize, removeOffline, saveOffline, OFFLINE_PACKS, type PackId } from "@/lib/offline";
+import { offlineSize, packBytes, removeOffline, saveOffline, OFFLINE_PACKS, type PackId } from "@/lib/offline";
 import { speakWithDevice } from "@/lib/player";
 import { Choice, Head, Page } from "@/ui/kit";
 import { Block } from "@/ui/list";
@@ -78,6 +78,8 @@ function Offline() {
   const [sizes, setSizes] = useState<Partial<Record<PackId, number>>>({});
   const [busy, setBusy] = useState<{ id: PackId; done: number; total: number } | null>(null);
   const [error, setError] = useState("");
+  const [bytes, setBytes] = useState<Partial<Record<PackId, number>>>({});
+  useEffect(() => void packBytes().then(setBytes), []);
   const supported = "caches" in window;
   useEffect(() => {
     if (supported) void offlineSize().then(setSizes);
@@ -104,7 +106,7 @@ function Offline() {
                 <span><strong>{p.name}</strong><span className="block text-soft">{p.about}</span></span>
                 {mine ? <span role="status" className="text-accent">Đang tải {Math.round((busy.done / busy.total) * 100)}%</span> : have ? (
                   <span className="flex items-center gap-1"><span className="font-semibold text-good">Đã tải, {mb(have)}</span><button type="button" className="btn btn-text" onClick={() => void removeOffline(p.id).then(offlineSize).then(setSizes)}>Xóa</button></span>
-                ) : <button type="button" className="btn btn-line" disabled={!!busy} onClick={() => void load(p.id)}>Tải về</button>}
+                ) : <button type="button" className="btn btn-line" disabled={!!busy} onClick={() => void load(p.id)}>{have === 0 ? "Cập nhật" : "Tải về"}{bytes[p.id] ? `, ${mb(bytes[p.id]!)}` : ""}</button>}
               </li>
             );
           })}

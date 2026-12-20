@@ -110,7 +110,7 @@ export function SpeakingPart({ part }: { part: 1 | 2 | 3 }) {
         </>
       ) : (
         <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
-          {(part === 1 ? d.p1.map((x) => ({ to: `/speaking/${x.id}`, name: x.name, n: x.n })) : d.p3.map((x) => ({ to: `/speaking/p3-${x.topic}`, name: x.name, n: x.n }))).map((x) => <div key={x.to} className="border-b border-line"><Row to={x.to} title={x.name} side={`${x.n} câu`} /></div>)}
+          {(part === 1 ? d.p1.map((x) => ({ to: `/speaking/${x.id}`, name: x.name, n: x.n })) : d.p3.map((x) => ({ to: `/speaking/p3-${x.topic}`, name: x.name, n: x.n }))).map((x) => <Row key={x.to} line to={x.to} title={x.name} side={`${x.n} câu`} />)}
         </ul>
       )}
     </Page>

@@ -32,7 +32,7 @@ export function Topics() {
     <Page wide>
       <Head title="Ôn theo chủ đề">Một chủ đề, đủ từ vựng, ý tưởng, đề nói, đề viết và bài đọc. Hợp khi bạn muốn học sâu một mảng thay vì nhảy qua lại.</Head>
       {!index.data ? <LoadProblem state={index} /> : (
-        <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">{index.data.map((t) => <div key={t.id} className="border-b border-line"><Row to={`/topics/${t.id}`} title={t.name} /></div>)}</ul>
+        <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">{index.data.map((t) => <Row key={t.id} line to={`/topics/${t.id}`} title={t.name} />)}</ul>
       )}
     </Page>
   );

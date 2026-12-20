@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from "react";
-import { remove, useList, useRecord, write } from "./store";
+import type { QuestionGroup } from "@shared/schemas/practice";
+import { markAnswer } from "@shared/domain/practice";
+import { QTYPES } from "@shared/domain/qtypes";
+import { patch, read, remove, useList, useRecord, write } from "./store";
 
 export interface Attempt {
   skill: "reading" | "listening" | "writing" | "speaking";
@@ -26,6 +29,42 @@ export const saveAttempt = (a: Omit<Attempt, "at">): void => {
 export const useAttempts = (ref?: string): { id: string; value: Attempt }[] =>
   useList<Attempt>("attempt").filter((a) => !ref || a.value.ref === ref).sort((a, b) => b.value.at.localeCompare(a.value.at));
 export const dropAttempt = (id: string): void => remove("attempt", id);
+
+/** Một câu Reading hoặc Listening đã làm sai. Làm lại đúng thì tự biến mất khỏi Sổ lỗi. */
+export interface Miss {
+  skill: "reading" | "listening";
+  type: string;
+  prompt: string;
+  given: string;
+  answer: string;
+  why: string;
+  title: string;
+  to: string;
+  reason?: string;
+  at: string;
+}
+
+export function saveMisses(m: Pick<Miss, "skill" | "title" | "to">, groups: QuestionGroup[], answers: Record<string, string>, reasons: Record<string, string> = {}): void {
+  const at = new Date().toISOString();
+  for (const g of groups)
+    for (const q of g.qs) {
+      const mark = markAnswer(g, q, answers[q.id]);
+      if (mark === "blank") continue;
+      if (mark === "right") {
+        if (read("miss", q.id)) remove("miss", q.id);
+        continue;
+      }
+      const name = (k: string) => {
+        const t = (q.options ?? g.options)?.find((o) => o.k === k)?.t;
+        return t ? `${k}. ${t}` : k;
+      };
+      const text = QTYPES[g.type].kind === "text";
+      write<Miss>("miss", q.id, { ...m, type: g.type, prompt: q.prompt, given: text ? answers[q.id]! : name(answers[q.id]!), answer: text ? q.accepted[0]! : name(q.accepted[0]!), why: q.why, at, ...(reasons[q.id] ? { reason: reasons[q.id]! } : {}) });
+    }
+}
+export const setMissReason = (id: string, reason: string): void => {
+  if (read("miss", id)) patch<Miss>("miss", id, { reason });
+};
 
 export interface WorkState {
   answers: Record<string, string>;

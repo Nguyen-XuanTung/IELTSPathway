@@ -78,7 +78,7 @@ export function Vocabulary() {
       <Block id="topics" title="Theo chủ đề IELTS" note="Mỗi từ có phát âm, câu ví dụ, kết hợp từ, từ gần nghĩa và lỗi hay gặp.">
         {!topics.data ? <LoadProblem state={topics} /> : (
           <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
-            {topics.data.filter((t) => !FUNCTION_TOPICS.includes(t.topic)).map((t) => <div key={t.topic} className="border-b border-line"><Row to={`/vocabulary/chu-de/${t.topic}`} title={t.name} side={`${t.n} từ`} /></div>)}
+            {topics.data.filter((t) => !FUNCTION_TOPICS.includes(t.topic)).map((t) => <Row key={t.topic} line to={`/vocabulary/chu-de/${t.topic}`} title={t.name} side={`${t.n} từ`} />)}
           </ul>
         )}
       </Block>
@@ -233,7 +233,7 @@ export function PhraseTopics() {
       <Back to="/vocabulary">Từ vựng</Back>
       <Head title="Cụm từ hay dùng">Người ta nói theo cụm chứ không ghép từng từ. Học cả cụm thì vừa đúng vừa nhanh hơn.</Head>
       {!index.data ? <LoadProblem state={index} /> : (
-        <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">{index.data.map((t) => <div key={t.id} className="border-b border-line"><Row to={`/vocabulary/cum-tu/${t.id}`} title={t.name} side={`${t.n} cụm`} /></div>)}</ul>
+        <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">{index.data.map((t) => <Row key={t.id} line to={`/vocabulary/cum-tu/${t.id}`} title={t.name} side={`${t.n} cụm`} />)}</ul>
       )}
     </Page>
   );

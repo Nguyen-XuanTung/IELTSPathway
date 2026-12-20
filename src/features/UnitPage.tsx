@@ -49,8 +49,8 @@ function UnitView({ u }: { u: Unit }) {
   const unsaved = u.phrases.filter((p) => !cards.some((c) => c.id === `p:${p.id}`));
 
   useEffect(() => {
-    rememberVisit({ to: `/explore/tinh-huong/${u.id}`, title: u.title, kind: "nghe tình huống" });
-  }, [u.id, u.title]);
+    rememberVisit({ to: `/explore/tinh-huong/${u.id}${section === "nghe" ? "" : `#${section}`}`, title: u.title, kind: "nghe tình huống" });
+  }, [u.id, u.title, section]);
 
   // Nhớ phần đang học dở, để lần sau mở ra đúng chỗ.
   const status = progress?.status;

@@ -14,11 +14,11 @@ const phone = { width: 390, height: 800 };
 /** Dữ liệu được ghi gộp sau một nhịp ngắn, nên đợi tới khi trang báo đã lưu xong. */
 const settled = (page: Page) => page.waitForTimeout(900);
 
-test("mở lần đầu là học được ngay, học xong một bài, tải lại vẫn còn tiến độ", async ({ page }) => {
+test("kho tình huống: nghe, tra từ, lưu cụm, học xong một bài, tải lại vẫn còn tiến độ", async ({ page }) => {
   await page.setViewportSize(phone);
-  await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Trễ hẹn vì kẹt xe" })).toBeVisible();
-  await page.getByRole("link", { name: "Bắt đầu học" }).click();
+  await page.goto("/explore/tinh-huong");
+  await page.getByRole("link", { name: /Trễ hẹn vì kẹt xe/ }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Trễ hẹn vì kẹt xe" })).toBeVisible();
 
   // Nghe: thời gian thật sự chạy, không chỉ đổi biểu tượng nút.
   await page.getByRole("button", { name: "Nghe cả bài" }).click();
@@ -56,25 +56,24 @@ test("mở lần đầu là học được ngay, học xong một bài, tải l�
 
   await page.reload();
   await expect(page.getByText("Bạn đã học xong bài này.")).toBeVisible();
-  await page.goto("/");
-  await expect(page.getByText(/Bạn đã học 1 trên/)).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Trễ hẹn vì kẹt xe" })).toHaveCount(0);
+  await page.goto("/explore/tinh-huong");
+  await expect(page.getByRole("listitem").filter({ hasText: "Trễ hẹn vì kẹt xe" })).toContainText("Đã nghe");
 });
 
 test("học dở giữa chừng thì lần sau mở đúng phần đang học", async ({ page }) => {
-  await page.goto("/learn/running-late");
+  await page.goto("/explore/tinh-huong/running-late");
   await page.locator("#mau-cau").scrollIntoViewIfNeeded();
   await page.evaluate(() => document.getElementById("mau-cau")!.scrollIntoView());
   await expect(page.locator('nav a[href="#mau-cau"]')).toHaveAttribute("aria-current", "true");
   await settled(page);
   await page.goto("/");
-  await page.getByRole("link", { name: "Học tiếp" }).click();
+  await page.getByRole("link", { name: /Trễ hẹn vì kẹt xe/ }).click();
   await expect(page).toHaveURL(/running-late#mau-cau$/);
   await expect(page.locator("#mau-cau")).toBeInViewport();
 });
 
 test("bài viết tự lưu, gợi ý chỉ nêu lỗi thật", async ({ page }) => {
-  await page.goto("/learn/running-late");
+  await page.goto("/explore/tinh-huong/running-late");
   const box = page.getByLabel("Viết câu chuyện của bạn bằng tiếng Anh");
   await box.fill("Yesterday I was late because the bus broke down. My friend was very kind about it.");
   await page.getByRole("button", { name: "Tìm lỗi hay gặp" }).click();
@@ -88,7 +87,7 @@ test("bài viết tự lưu, gợi ý chỉ nêu lỗi thật", async ({ page })
 });
 
 test("ôn tập hỏi lại mục đã lưu và ghi lịch từ câu trả lời", async ({ page }) => {
-  await page.goto("/words/achieve");
+  await page.goto("/vocabulary/achieve");
   await page.getByRole("button", { name: "Lưu để ôn" }).click();
   await settled(page);
   await page.goto("/review");

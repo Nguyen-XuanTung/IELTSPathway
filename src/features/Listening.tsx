@@ -5,9 +5,9 @@ import type { Cue } from "@shared/schemas/learn";
 import { estimateBand, scoreGroups } from "@shared/domain/practice";
 import { QTYPES } from "@shared/domain/qtypes";
 import { topicName } from "@shared/domain/topics";
-import { saveAttempt, useAttempts, useWork } from "@/lib/attempts";
+import { saveAttempt, saveMisses, setMissReason, useAttempts, useWork } from "@/lib/attempts";
 import { loadData, useData } from "@/lib/data";
-import { play, preload, stop, usePlayer } from "@/lib/player";
+import { play, preload, stop, unlock, usePlayer } from "@/lib/player";
 import { rememberVisit } from "@/lib/progress";
 import { Back, Head, LoadProblem, Page, Say, Tabs, useTitle } from "@/ui/kit";
 import { AudioBar, clock, Dictation, Transcript } from "@/ui/Listen";
@@ -148,6 +148,7 @@ function Work({ p, ref1, to, back }: { p: Part; ref1: string; to: string; back: 
 
   const submit = () => {
     const s = scoreGroups(p.groups, work.answers);
+    if (s.answered) saveMisses({ skill: "listening", title: p.title, to }, p.groups, work.answers);
     if (s.answered) saveAttempt({ skill: "listening", ref: ref1, title: p.title, to, mode: "practice", ...s, secs: p.dur, ...tally(p.groups, work.answers) });
     update({ submitted: true });
     window.scrollTo({ top: 0 });
@@ -163,9 +164,7 @@ function Work({ p, ref1, to, back }: { p: Part; ref1: string; to: string; back: 
       <Back to={back}>Bài nghe</Back>
       <h1 className="text-3xl">{p.title}</h1>
       <p className="mt-1 text-soft">Part {p.section}. {p.setting}</p>
-      <div className="mt-4">
-        {p.audio ? <AudioBar audio={p.audio} lines={p.lines} /> : <p role="alert" className="rounded-lg bg-bad-soft px-4 py-3">Bài này chưa có âm thanh.</p>}
-      </div>
+      {p.audio ? <AudioBar className="mt-4" audio={p.audio} lines={p.lines} /> : <p role="alert" className="mt-4 rounded-lg bg-bad-soft px-4 py-3">Bài này chưa có âm thanh.</p>}
       <div className="mt-4 flex gap-6 overflow-x-auto border-b border-line" role="tablist" aria-label="Cách luyện">
         {([["questions", "Câu hỏi"], ["script", "Lời thoại"], ["dictation", "Chép chính tả"]] as const).map(([k, label]) => <button key={k} type="button" role="tab" aria-selected={view === k} onClick={() => setView(k)} className={`-mb-px min-h-11 shrink-0 border-b-[3px] font-semibold ${view === k ? "border-accent text-accent" : "border-transparent text-soft hover:text-ink"}`}>{label}</button>)}
       </div>
@@ -173,10 +172,10 @@ function Work({ p, ref1, to, back }: { p: Part; ref1: string; to: string; back: 
         {view === "questions" ? (
           <div className={done ? "grid gap-x-12 lg:grid-cols-2" : "max-w-3xl"}>
             <div>
-              {done ? <div className="mb-9"><Result skill="listening" groups={p.groups} answers={work.answers} secs={p.dur} retry={() => { if (confirm("Xóa câu trả lời của bài này để nghe lại từ đầu?")) reset(); }} /></div> : <p className="mb-6 text-soft">Đọc câu hỏi trước rồi bấm nghe. Khi luyện bạn có thể dừng và nghe lại tùy ý, còn khi thi chỉ được nghe một lần.</p>}
+              {done ? <div className="mb-9"><Result skill="listening" groups={p.groups} answers={work.answers} retry={() => { if (confirm("Xóa câu trả lời của bài này để nghe lại từ đầu?")) reset(); }} /></div> : <p className="mb-6 text-soft">Đọc câu hỏi trước rồi bấm nghe. Khi luyện bạn có thể dừng và nghe lại tùy ý, còn khi thi chỉ được nghe một lần.</p>}
               <Questions
                 groups={p.groups} answers={work.answers} onAnswer={(k, v) => update({ answers: { ...work.answers, [k]: v } })} checked={() => done} onEvidence={replay} evidenceLabel="Nghe lại đoạn này"
-                reasons={work.reasons ?? {}} onReason={(k, r) => update({ reasons: { ...work.reasons, [k]: r } })} reasonList={LISTEN_REASONS} renderMap={(m) => (maps.data?.[m] ? <SiteMap spec={maps.data[m]!} /> : null)}
+                reasons={work.reasons ?? {}} onReason={(k, r) => { update({ reasons: { ...work.reasons, [k]: r } }); setMissReason(k, r); }} reasonList={LISTEN_REASONS} renderMap={(m) => (maps.data?.[m] ? <SiteMap spec={maps.data[m]!} /> : null)}
               />
               {done ? null : <button type="button" className="btn btn-main mt-9 text-lg" onClick={submit}>Chấm bài</button>}
             </div>
@@ -291,6 +290,7 @@ function TestWork({ id, title, parts }: { id: string; title: string; parts: Part
   const submit = () => {
     stop();
     const s = scoreGroups(groups, work.answers);
+    if (s.answered) saveMisses({ skill: "listening", title, to }, groups, work.answers);
     if (s.answered) saveAttempt({ skill: "listening", ref: id, title, to, mode: "test", ...s, band: estimateBand("listening", s), secs: parts.reduce((a, x) => a + x.dur, 0), ...tally(groups, work.answers) });
     update({ submitted: true });
     setShown(0);
@@ -348,7 +348,7 @@ function TestWork({ id, title, parts }: { id: string; title: string; parts: Part
         <p className="mt-4 text-soft">Đề tự soạn, giọng tổng hợp, không phải đề chính thức. Nên đeo tai nghe.</p>
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <Say text="Can you hear this clearly?" label="Thử âm thanh" /><span className="text-soft">Thử loa</span>
-          <button type="button" className="btn btn-main text-lg" onClick={() => setStage("read")}>{work.part ? "Làm tiếp" : "Bắt đầu nghe"}</button>
+          <button type="button" className="btn btn-main text-lg" onClick={() => { unlock(); setStage("read"); }}>{work.part ? "Làm tiếp" : "Bắt đầu nghe"}</button>
         </div>
       </Page>
     );
@@ -380,7 +380,7 @@ function TestWork({ id, title, parts }: { id: string; title: string; parts: Part
           <Questions
             groups={x.groups} answers={work.answers} onAnswer={(k, v) => update({ answers: { ...work.answers, [k]: v } })} checked={() => done} evidenceLabel="Nghe lại đoạn này"
             {...(done ? { onEvidence: (q: Question) => { const a = x.lines[Math.max(0, (q.line ?? 0) - 1)]?.t?.[0]; const b = x.lines[q.line ?? 0]?.t?.[1]; if (x.audio && a !== undefined && b !== undefined) void play(x.audio.src, [[a, b] as Cue], { tag: q.id }); } } : {})}
-            reasons={work.reasons ?? {}} onReason={(k, r) => update({ reasons: { ...work.reasons, [k]: r } })} reasonList={LISTEN_REASONS} renderMap={(m) => (maps.data?.[m] ? <SiteMap spec={maps.data[m]!} /> : null)}
+            reasons={work.reasons ?? {}} onReason={(k, r) => { update({ reasons: { ...work.reasons, [k]: r } }); setMissReason(k, r); }} reasonList={LISTEN_REASONS} renderMap={(m) => (maps.data?.[m] ? <SiteMap spec={maps.data[m]!} /> : null)}
           />
         </div>
       ))}

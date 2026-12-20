@@ -4,7 +4,7 @@
     var t = localStorage.getItem("ieltspathway-theme") || "auto";
     var dark = t === "dark" || (t === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
     document.documentElement.dataset.theme = dark ? "dark" : "light";
-  } catch (e) {
+  } catch {
     document.documentElement.dataset.theme = "light";
   }
 })();

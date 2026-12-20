@@ -7,7 +7,7 @@
  */
 import { useCallback, useMemo, useSyncExternalStore } from "react";
 
-export type Kind = "pref" | "progress" | "card" | "draft" | "attempt" | "note" | "mistake" | "legacy";
+export type Kind = "pref" | "progress" | "card" | "draft" | "attempt" | "miss" | "note" | "mistake" | "legacy";
 
 export interface StoredRecord<T = unknown> {
   key: string;
@@ -193,7 +193,7 @@ export function exportBackup(): BackupFile {
   };
 }
 
-const KINDS: Kind[] = ["pref", "progress", "card", "draft", "attempt", "note", "mistake", "legacy"];
+const KINDS: Kind[] = ["pref", "progress", "card", "draft", "attempt", "miss", "note", "mistake", "legacy"];
 
 export function isBackupFile(x: unknown): x is BackupFile {
   const b = x as BackupFile;

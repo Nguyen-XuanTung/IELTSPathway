@@ -16,6 +16,7 @@ interface Item {
   title: string;
   group: string;
   hook: string;
+  keys: string;
 }
 interface Pair {
   en: string;
@@ -26,7 +27,7 @@ interface Lesson {
   title: string;
   group: string;
   hook: string;
-  rules: { form: string; en: string; vi: string }[];
+  rules: { form: string; ex: Pair[] }[];
   vs: string[];
   say: Pair[];
   write: Pair[];
@@ -44,7 +45,7 @@ export function Grammar() {
   const index = useData<{ groups: { id: string; name: string }[]; items: Item[] }>("grammar/index.json");
   const [q, setQ] = useState("");
   const done = useProgressMap();
-  const hit = (i: Item) => fold(q).split(/\s+/).every((w) => fold(`${i.title} ${i.hook}`).includes(w));
+  const hit = (i: Item) => fold(q).split(/\s+/).every((w) => fold(`${i.title} ${i.hook} ${i.keys}`).includes(w));
   const d = index.data;
   const list = d?.items.filter(hit) ?? [];
   return (
@@ -92,9 +93,9 @@ function LessonView({ g }: { g: Lesson }) {
         <Block id="rules" title="Cách dùng" className="mt-8">
           <ul className="space-y-5">
             {g.rules.map((r) => (
-              <li key={r.form + r.en}>
+              <li key={r.form}>
                 <p className="font-semibold">{r.form}</p>
-                <div className="mt-1 flex items-start gap-1"><span className="-ml-2 -mt-1.5"><Say text={r.en} size="sm" /></span><p className="text-lg"><En vi={r.vi}>{r.en}</En><span className="block text-base text-soft">{r.vi}</span></p></div>
+                {r.ex.map((x) => <div key={x.en} className="mt-1 flex items-start gap-1"><span className="-ml-2 -mt-1.5"><Say text={x.en} size="sm" /></span><p className="text-lg"><En vi={x.vi}>{x.en}</En><span className="block text-base text-soft">{x.vi}</span></p></div>)}
               </li>
             ))}
           </ul>

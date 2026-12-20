@@ -4,6 +4,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { findTarget, lemmaCandidates } from "../shared/domain/morph.js";
 import type { AudioRef, Cue } from "../shared/schemas/learn.js";
 import { planHash, unitPlans, wordPlan, type AudioPlan } from "./lib/audio-plan.js";
@@ -196,4 +197,6 @@ if (problems.length) {
   problems.filter((p) => !p.startsWith("thiếu âm thanh")).slice(0, process.argv.includes("--all") ? 9999 : 30).forEach((p) => console.warn(`- ${p}`));
 }
 if (process.argv.includes("--strict") && problems.length) process.exit(1);
-fs.writeFileSync(path.join(OUT, "version.json"), JSON.stringify({ units: units.length, words: words.length }));
+const digest = createHash("sha1");
+for (const f of sizes.keys()) digest.update(f).update(fs.readFileSync(path.join(OUT, f)));
+fs.writeFileSync(path.join(OUT, "version.json"), JSON.stringify({ units: units.length, words: words.length, hash: digest.digest("hex").slice(0, 10) }));

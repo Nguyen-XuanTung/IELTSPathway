@@ -136,7 +136,7 @@ export function Ideas() {
     <Page>
       <Back to="/writing">Writing</Back>
       <Head title="Tìm ý theo chủ đề">Mỗi ý được viết đủ: nói gì, vì sao, ví dụ nào, dẫn tới đâu. Đọc để mở đầu suy nghĩ, rồi viết lại bằng ý của chính bạn.</Head>
-      {!index.data ? <LoadProblem state={index} /> : <ul className="grid gap-x-10 sm:grid-cols-2">{index.data.map((t) => <div key={t.id} className="border-b border-line"><Row to={`/writing/y-tuong/${t.id}`} title={t.name} side={`${t.n} ý`} /></div>)}</ul>}
+      {!index.data ? <LoadProblem state={index} /> : <ul className="grid gap-x-10 sm:grid-cols-2">{index.data.map((t) => <Row key={t.id} line to={`/writing/y-tuong/${t.id}`} title={t.name} side={`${t.n} ý`} />)}</ul>}
     </Page>
   );
 }
@@ -342,7 +342,7 @@ export function Expressions() {
     <Page>
       <Back to="/writing">Writing</Back>
       <Head title="Cách diễn đạt">Xếp theo điều bạn muốn làm với câu nói: nêu ý, so sánh, nhượng bộ, giải thích. Mỗi mẫu có câu ví dụ và ghi rõ hợp với viết hay nói.</Head>
-      {!index.data ? <LoadProblem state={index} /> : <ul className="grid gap-x-10 sm:grid-cols-2">{index.data.map((t) => <div key={t.id} className="border-b border-line"><Row to={`/writing/dien-dat/${t.id}`} title={t.name} side={`${t.n} mẫu`} /></div>)}</ul>}
+      {!index.data ? <LoadProblem state={index} /> : <ul className="grid gap-x-10 sm:grid-cols-2">{index.data.map((t) => <Row key={t.id} line to={`/writing/dien-dat/${t.id}`} title={t.name} side={`${t.n} mẫu`} />)}</ul>}
     </Page>
   );
 }
