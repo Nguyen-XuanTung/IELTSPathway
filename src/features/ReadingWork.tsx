@@ -124,15 +124,15 @@ function Work({ id, title, passages, back, to, minutes }: { id: string; title: s
   return (
     <main id="main" className="work lg:grid lg:h-[calc(100dvh-3.5rem)] lg:grid-cols-2">
       <div className="sticky top-14 z-20 border-b border-line bg-page px-4 py-2 lg:static lg:col-span-2 lg:px-6">
-        <div className="flex items-center gap-3">
-          <Link to={back} className="inline-flex size-11 shrink-0 items-center justify-center rounded-lg text-soft hover:bg-sunken" aria-label="Quay lại"><ArrowLeft size={20} aria-hidden /></Link>
+        <div className="flex items-center gap-2 sm:gap-3">
+          <Link to={back} className="-ml-2 inline-flex size-11 shrink-0 items-center justify-center rounded-lg text-soft hover:bg-sunken" aria-label="Quay lại"><ArrowLeft size={20} aria-hidden /></Link>
           {passages.length > 1 ? (
             <div className="flex gap-1" role="group" aria-label="Chọn bài đọc">
-              {passages.map((x, i) => <button key={x.id} type="button" aria-pressed={i === part} onClick={() => go(i)} className={`btn px-3 ${i === part ? "bg-accent-soft text-accent" : "text-soft"}`}>Bài {i + 1}</button>)}
+              {passages.map((x, i) => <button key={x.id} type="button" aria-pressed={i === part} onClick={() => go(i)} aria-label={`Bài ${i + 1}`} className={`btn min-w-9 px-2 sm:px-3 ${i === part ? "bg-accent-soft text-accent" : "text-soft"}`}><span className="hidden sm:inline">Bài</span>{i + 1}</button>)}
             </div>
           ) : <p className="en min-w-0 flex-1 truncate font-semibold" lang="en">{p.title}</p>}
           <p className={`ml-auto shrink-0 font-semibold tabular-nums ${exam && left < 300 && !done ? "text-bad" : "text-soft"}`} aria-label={exam ? "Thời gian còn lại" : "Thời gian đã dùng"}>{exam && !done ? hms(left) : hms(done ? work.secs : secs)}</p>
-          {done ? null : <button type="button" className="btn btn-main shrink-0" onClick={() => { if (!blank || confirm(`Còn ${blank} câu trống. Nộp bài luôn?`)) submit(); }}>Nộp bài</button>}
+          {done ? null : <button type="button" className="btn btn-main shrink-0 px-3 sm:px-[1.1rem]" onClick={() => { if (!blank || confirm(`Còn ${blank} câu trống. Nộp bài luôn?`)) submit(); }}>Nộp bài</button>}
         </div>
         <div className="mt-1 flex gap-1 lg:hidden" role="tablist" aria-label="Phần đang xem">
           {(["text", "questions"] as const).map((x) => (

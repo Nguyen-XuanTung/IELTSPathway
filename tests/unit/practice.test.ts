@@ -5,6 +5,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { estimateBand, markAnswer, scoreGroups } from "@shared/domain/practice";
 import type { QuestionGroup, TestSummary } from "@shared/schemas/practice";
 import { parseListening } from "../../scripts/lib/listening.js";
+import { toIpa } from "../../scripts/build-ipa.js";
 import { mcq } from "../../scripts/lib/convert/language.js";
 import { saveMisses, type Miss } from "@/lib/attempts";
 import { list, read } from "@/lib/store";
@@ -144,6 +145,20 @@ describe("học liệu luyện đề", () => {
       expect(g.rules.every((r) => r.ex.length > 0 && r.ex.every((x) => x.en && x.vi)), id).toBe(true);
       for (const k of ["examples", "quiz", "traps"] as const) expect(g[k].length, `${id} ${k}`).toBeGreaterThan(0);
       expect(g.own, id).toBeTruthy();
+    }
+  });
+});
+
+describe("phiên âm", () => {
+  it("giữ nguyên âm đôi /eə/ kiểu Anh và vị trí dấu nhấn", () => {
+    expect(toIpa("ʧˈɛː", true)).toBe("tʃeə");
+    expect(toIpa("pˈɛːɹᵊnt", true)).toBe("ˈpeərənt");
+    expect(toIpa("ʧˈɛɹ", false)).toBe("tʃer");
+  });
+  it("từ điển không còn ký hiệu nội bộ của nguồn", () => {
+    for (const [w, [us, uk]] of Object.entries(JSON.parse(fs.readFileSync("content/learn/dict/ipa.json", "utf8")) as Record<string, [string, string]>)) {
+      expect(us + uk, w).not.toMatch(/[ᵻᵊɐɹʤʧAIWYOQT]/);
+      expect(uk, w).not.toMatch(/(?:^|[^aeə])e$/);
     }
   });
 });

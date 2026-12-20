@@ -17,7 +17,8 @@ export function toIpa(raw: string, uk: boolean): string {
     .replace(/ʤ/g, "dʒ").replace(/ʧ/g, "tʃ").replace(/ɹ/g, "r").replace(/T/g, "t").replace(/ɾ/g, "t").replace(/g/g, "ɡ")
     .replace(/ᵊ/g, "ə").replace(/ᵻ/g, "ɪ").replace(/ɐ/g, "ə")
     .replace(/A/g, "eɪ").replace(/I/g, "aɪ").replace(/W/g, "aʊ").replace(/Y/g, "ɔɪ").replace(/O/g, "oʊ").replace(/Q/g, "əʊ")
-    .replace(/ː/g, "");
+    // Âm /eə/ kiểu Anh (chair, parent) được ghi là ɛː, phải đổi trước khi bỏ dấu dài.
+    .replace(/ɛː/g, uk ? "ɛə" : "ɛ").replace(/ː/g, "");
   if (uk) s = s.replace(/ɛə/g, "eə").replace(/a(?![ɪʊ])/g, "æ").replace(/ɛ/g, "e");
   else s = s.replace(/ɛ/g, "e").replace(/ɜr/g, "ɝ");
   // Dấu dài theo quy ước từ điển học tập.
@@ -40,6 +41,20 @@ export function toIpa(raw: string, uk: boolean): string {
   return syllables <= 1 ? s.replace(/[ˈˌ]/g, "") : s;
 }
 
+/** Những từ từ điển nguồn ghi theo cách ít gặp, đã đối chiếu từ điển học tập. */
+const FIX: Record<string, [string, string]> = {
+  embarrass: ["ɪmˈberəs", "ɪmˈbærəs"],
+  embarrassed: ["ɪmˈberəst", "ɪmˈbærəst"],
+  student: ["ˈstuːdənt", "ˈstjuːdənt"],
+  worried: ["ˈwɝːid", "ˈwʌrid"],
+  lineage: ["ˈlɪniɪdʒ", "ˈlɪniɪdʒ"],
+  hobbyist: ["ˈhɑːbiɪst", "ˈhɒbiɪst"],
+  recent: ["ˈriːsənt", "ˈriːsənt"],
+  northern: ["ˈnɔːrðərn", "ˈnɔːðən"],
+  southern: ["ˈsʌðərn", "ˈsʌðən"],
+  schedule: ["ˈskedʒuːl", "ˈʃedjuːl"],
+};
+
 const POS_KEY: Record<string, string[]> = { v: ["VERB", "VBP", "VB"], n: ["NOUN"], adj: ["ADJ"], adv: ["ADV"] };
 function pick(gold: Gold, word: string, pos: string): string | null {
   const hit = gold[word] ?? gold[word[0]!.toUpperCase() + word.slice(1)];
@@ -56,6 +71,10 @@ if (usFile && gbFile) {
   const out: Record<string, [string, string]> = {};
   const missing: string[] = [];
   for (const { w, pos } of loadDictWords()) {
+    if (FIX[w.toLowerCase()]) {
+      out[w.toLowerCase()] = FIX[w.toLowerCase()]!;
+      continue;
+    }
     const parts = w.toLowerCase().split(/[\s-]+/);
     const u = parts.map((p) => pick(us, p, pos));
     const g = parts.map((p) => pick(gb, p, pos) ?? pick(us, p, pos));

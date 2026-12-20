@@ -12,6 +12,9 @@ export class OfflineError extends Error {
   }
 }
 
+/** Địa chỉ trỏ tới nội dung không tồn tại, khác với mạng chập chờn: thử lại cũng vô ích. */
+export class MissingError extends Error {}
+
 /** Tải một file học liệu tĩnh. Kết quả được giữ lại trong phiên, lỗi thì lần sau thử lại. */
 export function loadData<T>(path: string): Promise<T> {
   const hit = memory.get(path);
@@ -22,6 +25,8 @@ export function loadData<T>(path: string): Promise<T> {
     })
     .then((res) => {
       const type = res.headers.get("content-type") ?? "";
+      // Máy chủ tĩnh trả trang index.html cho file không có.
+      if (res.status === 404 || (res.ok && type.includes("html"))) throw new MissingError(path);
       if (!res.ok || !type.includes("json")) throw new Error(`Không có dữ liệu: ${path}`);
       return res.json() as Promise<T>;
     });

@@ -329,10 +329,10 @@ export function TestFormat() {
         <div className="mt-4"><Criteria skill="speaking" /></div>
         <p className="mt-3 text-soft"><Src to={`${A}/ielts-academic-format-speaking`}>Nguồn: định dạng Speaking</Src></p>
       </Block>
-      <Block id="b" title="Số câu đúng và band" note="Đây là mốc trung bình do IELTS công bố. Mỗi đề có thể chênh một hai câu.">
+      <Block id="b" title="Số câu đúng và band" note="Đây là mốc trung bình do IELTS công bố, mỗi đề có thể chênh một hai câu. Dấu gạch là mức không được công bố.">
         <div className="overflow-x-auto">
           <table className="w-full max-w-xl text-left"><thead><tr className="border-b-2 border-ink">{["Band", "Listening", "Reading Academic", "Reading General"].map((h) => <th key={h} scope="col" className="py-2 pr-3">{h}</th>)}</tr></thead>
-            <tbody>{[["4", "", "", "15"], ["5", "16", "15", "23"], ["6", "23", "23", "30"], ["7", "30", "30", "35"], ["8", "35", "35", ""]].map((r) => <tr key={r[0]} className="border-b border-line">{r.map((c, i) => i ? <td key={i} className="py-2 tabular-nums">{c ? `${c}/40` : "không công bố"}</td> : <th key={i} scope="row" className="py-2">{c}</th>)}</tr>)}</tbody></table>
+            <tbody>{[["4", "", "", "15"], ["5", "16", "15", "23"], ["6", "23", "23", "30"], ["7", "30", "30", "35"], ["8", "35", "35", ""]].map((r) => <tr key={r[0]} className="border-b border-line">{r.map((c, i) => i ? <td key={i} className="py-2 tabular-nums">{c ? `${c}/40` : "–"}</td> : <th key={i} scope="row" className="py-2">{c}</th>)}</tr>)}</tbody></table>
         </div>
         <p className="mt-3 text-soft"><Src to="https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail">Nguồn: cách tính điểm IELTS</Src></p>
       </Block>

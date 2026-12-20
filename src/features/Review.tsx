@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { ChevronDown } from "lucide-react";
 import { clozeOf, isDue, isSecure, nextTask, review, type ReviewCard, type TaskKind } from "@shared/domain/cards";
 import type { FsrsRating } from "@shared/domain/fsrs";
 import { saveCard, useCards } from "@/lib/cards";
@@ -77,7 +78,7 @@ export function ReviewSession() {
     if (item && !card) setQueue((q) => q.slice(1));
   }, [item, card]);
 
-  if (!total.current) return <Page><Back to="/review">Ôn tập</Back><p className="text-lg">Không có gì đến hạn lúc này.</p></Page>;
+  if (!total.current) return <Page><Back to="/review">Ôn tập</Back><h1 className="text-3xl">Không có gì đến hạn</h1><p className="mt-2 text-lg">Mục bạn lưu sẽ quay lại đây đúng lúc sắp quên. <Link className="link" to="/saved">Xem mục đã lưu</Link></p></Page>;
   if (!item || !card) {
     const restart = () => {
       const q = buildQueue(all);
@@ -117,7 +118,7 @@ export function ReviewSession() {
     <Page>
       <div className="mb-6 flex items-center gap-4">
         <Link to="/review" className="btn btn-text -ml-2">Dừng</Link>
-        <progress className="h-2 flex-1 accent-(--accent)" max={count + queue.length} value={count} aria-label="Tiến độ lượt ôn" />
+        <progress className="bar flex-1" max={count + queue.length} value={count} aria-label="Tiến độ lượt ôn" />
         <span className="text-soft">Còn {queue.length}</span>
       </div>
       <ReviewTask key={`${item.id}-${count}`} card={card} task={item.task} others={all.map((c) => c.value)} onGrade={grade} />
@@ -180,8 +181,8 @@ function Misses({ items }: { items: { id: string; value: Miss }[] }) {
       {[...groups].sort((a, b) => b[1].length - a[1].length).map(([key, list]) => {
         const [skill = "", type = ""] = key.split("/");
         return (
-          <details key={key} className="border-b border-line" open={groups.size === 1}>
-            <summary className="flex min-h-14 items-center justify-between gap-3 py-2"><span><strong className="text-[1.08rem]">{QTYPES[type as QType]?.en ?? type}</strong><span className="block text-soft">{skill === "reading" ? "Reading" : "Listening"}, {list.length} câu</span></span></summary>
+          <details key={key} className="group border-b border-line" open={groups.size === 1}>
+            <summary className="flex min-h-14 items-center justify-between gap-3 py-2"><span><strong className="text-[1.08rem]">{QTYPES[type as QType]?.en ?? type}</strong><span className="block text-soft">{skill === "reading" ? "Reading" : "Listening"}, {list.length} câu</span></span><ChevronDown size={20} aria-hidden className="shrink-0 text-soft transition-transform group-open:rotate-180" /></summary>
             <p className="pb-1"><Link className="link" to={`/${skill}/dang/${type}`}>Xem cách làm và luyện dạng này</Link></p>
             <ul className="rows">
               {list.slice(0, 60).map(({ id, value: m }) => (

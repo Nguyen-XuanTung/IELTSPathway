@@ -2,7 +2,7 @@ import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from 
 import { Link, NavLink } from "react-router-dom";
 import { ArrowLeft, Pause, Play, Volume2, X } from "lucide-react";
 import type { Cue } from "@shared/schemas/learn";
-import { OfflineError, type Loaded } from "@/lib/data";
+import { MissingError, OfflineError, type Loaded } from "@/lib/data";
 import { pause, play, speakWithDevice, stop, usePlayer } from "@/lib/player";
 
 export function Page({ children, wide = false }: { children: ReactNode; wide?: boolean }) {
@@ -45,6 +45,13 @@ export function Loading() {
 
 export function LoadProblem({ state }: { state: Loaded<unknown> }) {
   if (!state.error) return <Loading />;
+  if (state.error instanceof MissingError)
+    return (
+      <div role="alert" className="py-6">
+        <h1 className="text-3xl">Không có nội dung này</h1>
+        <p className="mt-2 text-lg">Địa chỉ có thể đã đổi hoặc gõ nhầm. <Link className="link" to="/">Về trang luyện tập</Link></p>
+      </div>
+    );
   const offline = state.error instanceof OfflineError || !navigator.onLine;
   return (
     <div role="alert" className="py-8">
