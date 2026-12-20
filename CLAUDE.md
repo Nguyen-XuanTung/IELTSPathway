@@ -4,7 +4,8 @@
 
 ## Trạng thái (20/12/2026)
 
-- Nhánh `redesign/v2`: giao diện mới, chạy hoàn toàn trong trình duyệt, không đăng nhập. **Đang chờ chủ dự án và ChatGPT nghiệm thu.** Chưa merge main, chưa deploy.
+- Nhánh `redesign/v2`: giao diện mới, chạy hoàn toàn trong trình duyệt, không đăng nhập. **Đang chờ chủ dự án và ChatGPT nghiệm thu.** Chưa push, chưa merge main.
+- Bản xem trước: https://ielts-pathway-preview.hanpath.workers.dev (Worker riêng, chỉ file tĩnh, không API, không D1). Đăng lại: commit, `npm run build:preview`, rồi `npx wrangler deploy -c wrangler.preview.jsonc`. Không được bỏ `-c`, vì thiếu nó là đăng đè production.
 - Production vẫn là bản v1.3.0 (`5342a88`).
 - Đọc trước: `.ai-local/work.log` (nhật ký, việc còn lại). `.ai-local/BAO_CAO_KIEM_TOAN.md` là kiểm toán bản cũ.
 
@@ -13,6 +14,7 @@
 - Trước hết là **nền tảng ôn IELTS toàn diện**, không phải khóa học tuần tự. Người học tự chọn kỹ năng, dạng bài, chủ đề mỗi lần mở trang.
 - Học thật: hiểu, nhớ lâu, dùng được. Không mẹo thi, không thuộc văn mẫu. Nhiều ví dụ gần gũi để đọc to.
 - Giao diện cao cấp, cực kỳ đơn giản. Không dashboard, badge, thống kê trang trí. Tốt trên điện thoại và máy tính, nền sáng và tối.
+- Đơn giản không có nghĩa là bỏ hình. Chủ dự án muốn hình ảnh sinh động ở những chỗ giúp hiểu kiến thức. 1.486 hình SVG của bản cũ trong `public/assets/visuals/` hiện chưa nối vào giao diện mới.
 - 12 bài tình huống chỉ là kho phụ trong Khám phá. Không mở rộng thành chương trình chính.
 - Không sao chép cách tổ chức bài của HanPath hay LearnAIWithTung.
 

@@ -4,6 +4,7 @@ import { BookmarkCheck, BookmarkPlus, Check } from "lucide-react";
 import type { Phrase, Unit, UnitSummary } from "@shared/schemas/learn";
 import { saveCard, toExample, useCard, useCards } from "@/lib/cards";
 import { useData } from "@/lib/data";
+import { ccLink } from "@/lib/cc";
 import { play } from "@/lib/player";
 import { rememberVisit, useProgress, useProgressMap } from "@/lib/progress";
 import { useRecord } from "@/lib/store";
@@ -86,7 +87,7 @@ function UnitView({ u }: { u: Unit }) {
         {u.photo ? (
           <figure className="mt-5">
             <img src={u.photo} alt={u.alt ?? ""} width={1200} height={800} className="aspect-[3/2] w-full rounded-2xl object-cover sm:aspect-[2/1]" />
-            {u.credit ? <figcaption className="mt-1 text-right text-sm text-soft">Ảnh: <a className="hover:underline" href={u.credit.url} target="_blank" rel="noreferrer">{u.credit.author}</a>, {u.credit.license}</figcaption> : null}
+            {u.credit ? <figcaption className="mt-1 text-right text-sm text-soft">Ảnh: <a className="hover:underline" href={u.credit.url} target="_blank" rel="noreferrer">{u.credit.author}</a>, <a className="hover:underline" href={ccLink(u.credit.license)} target="_blank" rel="noreferrer">{u.credit.license}</a></figcaption> : null}
           </figure>
         ) : null}
         <p className="mt-4 text-lg">{u.setting}</p>

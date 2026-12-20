@@ -5,6 +5,7 @@ import { exportBackup, importRecords, isBackupFile, storageBackend, useList } fr
 import { usePrefs, type Prefs } from "@/lib/prefs";
 import { convertOldBackup, isOldBackup } from "@/lib/oldData";
 import { offlineSize, packBytes, removeOffline, saveOffline, OFFLINE_PACKS, type PackId } from "@/lib/offline";
+import { ccLink } from "@/lib/cc";
 import { speakWithDevice } from "@/lib/player";
 import { Choice, Head, Page } from "@/ui/kit";
 import { Block } from "@/ui/list";
@@ -29,7 +30,36 @@ export function Settings() {
       <p className="mt-4 text-soft">Các bài nghe dùng giọng tổng hợp được thu sẵn và kiểm tra lại với lời thoại. Những chỗ chưa thu sẵn sẽ dùng giọng máy của thiết bị, nên nghe khác nhau tùy điện thoại hay máy tính.</p>
       <Backup />
       <Offline />
+      <Sources />
     </Page>
+  );
+}
+
+const SOURCES: { what: string; by: string; href?: string; license: string; licenseHref?: string }[] = [
+  { what: "Bài đọc, bài nghe, đề, từ vựng, ngữ pháp", by: "IELTSPathway tự soạn, không phải đề IELTS chính thức", license: "" },
+  { what: "Giọng đọc thu sẵn", by: "Kokoro-82M, giọng tổng hợp", href: "https://huggingface.co/hexgrad/Kokoro-82M", license: "Apache 2.0", licenseHref: "https://www.apache.org/licenses/LICENSE-2.0" },
+  { what: "Phiên âm", by: "misaki, đã chỉnh cách ghi và sửa một số từ", href: "https://github.com/hexgrad/misaki", license: "Apache 2.0", licenseHref: "https://www.apache.org/licenses/LICENSE-2.0" },
+  { what: "Thứ tự từ thông dụng", by: "New General Service List 1.2 của Browne, Culligan và Phillips, đã thêm nghĩa tiếng Việt", href: "https://www.newgeneralservicelist.com/", license: "CC BY-SA 4.0", licenseHref: ccLink("CC BY-SA 4.0") },
+  { what: "Ảnh chụp", by: "Wikimedia Commons, đã cắt và thu nhỏ. Tên tác giả nằm dưới từng ảnh", license: "CC BY và CC BY-SA" },
+  { what: "Phông chữ", by: "Source Sans 3, Literata, Barlow Semi Condensed", license: "OFL 1.1", licenseHref: "https://openfontlicense.org/" },
+  { what: "Biểu tượng", by: "Lucide", href: "https://lucide.dev/", license: "ISC", licenseHref: "https://lucide.dev/license" },
+];
+
+function Sources() {
+  return (
+    <Block id="nguon" title="Nguồn và giấy phép" note="Video trong Khám phá là liên kết tới YouTube, thuộc về các kênh đăng chúng.">
+      <dl className="space-y-3">
+        {SOURCES.map((s) => (
+          <div key={s.what}>
+            <dt className="font-semibold">{s.what}</dt>
+            <dd className="text-soft">
+              {s.href ? <a className="link" href={s.href} target="_blank" rel="noreferrer">{s.by}</a> : s.by}
+              {s.license ? <>. Giấy phép {s.licenseHref ? <a className="link" href={s.licenseHref} target="_blank" rel="noreferrer">{s.license}</a> : s.license}</> : null}.
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </Block>
   );
 }
 
