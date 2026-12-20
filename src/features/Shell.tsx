@@ -1,15 +1,26 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { BookOpen, GraduationCap, RotateCcw, Search, Settings, Sun } from "lucide-react";
+import { BookA, ClipboardList, Compass, RotateCcw, Search, Settings } from "lucide-react";
 import { isDue } from "@shared/domain/cards";
 import { useCards } from "@/lib/cards";
 import { storageBackend, useWriteError } from "@/lib/store";
 import { SearchDialog } from "./Search";
 
+/** Máy tính thấy hết sáu kỹ năng. Điện thoại có bốn ô, ô đầu mở trang chủ với sáu kỹ năng. */
 const NAV = [
-  { to: "/", label: "Hôm nay", icon: Sun, match: /^\/$/ },
-  { to: "/learn", label: "Học", icon: BookOpen, match: /^\/(learn|words|grammar|listen|read|speak|write)/ },
-  { to: "/ielts", label: "Luyện IELTS", icon: GraduationCap, match: /^\/ielts/ },
+  { to: "/listening", label: "Listening" },
+  { to: "/reading", label: "Reading" },
+  { to: "/writing", label: "Writing" },
+  { to: "/speaking", label: "Speaking" },
+  { to: "/vocabulary", label: "Từ vựng" },
+  { to: "/grammar", label: "Ngữ pháp" },
+  { to: "/tests", label: "Thi thử" },
+  { to: "/review", label: "Ôn tập" },
+].map((n) => ({ ...n, match: new RegExp(`^${n.to}(/|$)${n.to === "/review" ? "|^/saved" : ""}`) }));
+const PHONE = [
+  { to: "/", label: "Luyện tập", icon: Compass, match: /^\/($|listening|reading|writing|speaking|grammar|topics|explore)/ },
+  { to: "/vocabulary", label: "Từ vựng", icon: BookA, match: /^\/vocabulary/ },
+  { to: "/tests", label: "Thi thử", icon: ClipboardList, match: /^\/tests/ },
   { to: "/review", label: "Ôn tập", icon: RotateCcw, match: /^\/(review|saved)/ },
 ];
 
@@ -38,13 +49,13 @@ export function Shell({ children }: { children: ReactNode }) {
     <div className="min-h-dvh">
       <a href="#main" className="btn btn-main sr-only z-50 focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Tới nội dung chính</a>
       <header className="sticky top-0 z-30 border-b border-line bg-page">
-        <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4 sm:px-6">
-          <Link to="/" aria-label="IELTSPathway, về trang Hôm nay" className="mr-auto md:mr-8"><span className="plate text-lg">IELTSPathway</span></Link>
-          <nav aria-label="Chính" className="mr-auto hidden h-full md:block">
+        <div className="mx-auto flex h-14 max-w-7xl items-center gap-1 px-4 sm:px-6">
+          <Link to="/" aria-label="IELTSPathway, về trang chủ" className="mr-auto shrink-0 lg:mr-5"><span className="plate text-lg">IELTSPathway</span></Link>
+          <nav aria-label="Chính" className="mr-auto hidden h-full lg:block">
             <ul className="flex h-full">
               {NAV.map((n) => (
                 <li key={n.to}>
-                  <NavLink to={n.to} aria-current={n.match.test(pathname) ? "page" : undefined} className={`flex h-full items-center border-b-[3px] px-4 font-semibold ${n.match.test(pathname) ? "border-accent text-accent" : "border-transparent text-soft hover:text-ink"}`}>
+                  <NavLink to={n.to} aria-current={n.match.test(pathname) ? "page" : undefined} className={`flex h-full items-center border-b-[3px] px-2.5 font-semibold xl:px-3.5 ${n.match.test(pathname) ? "border-accent text-accent" : "border-transparent text-soft hover:text-ink"}`}>
                     {n.label}{n.to === "/review" ? badge : null}
                   </NavLink>
                 </li>
@@ -52,7 +63,7 @@ export function Shell({ children }: { children: ReactNode }) {
             </ul>
           </nav>
           <button type="button" onClick={() => setSearching(true)} className="inline-flex min-h-11 items-center gap-2 rounded-lg px-3 text-soft hover:bg-sunken hover:text-ink" aria-label="Tìm kiếm" aria-keyshortcuts="Control+K">
-            <Search size={20} aria-hidden /> <span className="hidden lg:inline">Tìm từ, bài học</span>
+            <Search size={20} aria-hidden /> <span className="hidden sm:inline lg:hidden xl:inline">Tìm kiếm</span>
           </button>
           <Link to="/settings" aria-label="Cài đặt" className="-mr-2 inline-flex size-11 items-center justify-center rounded-lg text-soft hover:bg-sunken hover:text-ink"><Settings size={20} aria-hidden /></Link>
         </div>
@@ -64,9 +75,9 @@ export function Shell({ children }: { children: ReactNode }) {
         </p>
       ) : null}
       {children}
-      <nav aria-label="Chính" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] md:hidden">
+      <nav aria-label="Chính" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden">
         <ul className="mx-auto flex max-w-lg">
-          {NAV.map((n) => {
+          {PHONE.map((n) => {
             const on = n.match.test(pathname);
             return (
               <li key={n.to} className="flex-1">

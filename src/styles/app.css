@@ -27,6 +27,9 @@
   --bad: #ab3126;
   --bad-soft: #fbe6e3;
   --shadow: 0 1px 2px rgb(22 32 46 / 0.06), 0 8px 24px -12px rgb(22 32 46 / 0.18);
+  /* Màu biểu đồ: thứ tự cố định, đã kiểm tra phân biệt được khi mù màu. */
+  --c1: #257de0; --c2: #f47230; --c3: #00b894; --c4: #f2a600; --c5: #ee7fac; --c6: #008a17;
+  --m-building: #ece2cf; --m-road: #d9dde3; --m-water: #cfe4f3; --m-green: #d3e9d2; --m-facility: #e6dcef; --m-landmark: #f6dcd1;
 }
 [data-theme="dark"] {
   --page: #0f1723;
@@ -46,6 +49,8 @@
   --bad: #f2a096;
   --bad-soft: #43211e;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 10px 28px -12px rgb(0 0 0 / 0.6);
+  --c1: #338ced; --c2: #e76624; --c3: #00a888; --c4: #d28e05; --c5: #e24d8b; --c6: #0aac23;
+  --m-building: #453c2c; --m-road: #394452; --m-water: #1d4159; --m-green: #24452c; --m-facility: #41344f; --m-landmark: #573529;
   color-scheme: dark;
 }
 
@@ -111,6 +116,24 @@
     border-radius: 0.3em;
     box-shadow: inset 0 0 0 1.5px var(--plate), inset 0 0 0 2.5px rgb(255 255 255 / 0.75);
   }
+
+  /* Sáu biển chỉ đường ở trang chủ. */
+  .sign {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    min-height: 6.4rem;
+    padding: 1rem 1.15rem 1.1rem;
+    border-radius: 0.7rem;
+    background: var(--plate);
+    color: #fff;
+    box-shadow: inset 0 0 0 4px var(--plate), inset 0 0 0 5.5px rgb(255 255 255 / 0.8);
+    transition: background-color 0.15s;
+  }
+  .sign:hover { background: color-mix(in srgb, var(--plate) 86%, #000); }
+  .sign-name { font-family: var(--font-head); font-size: clamp(1.45rem, 1.1rem + 1.5vw, 2rem); font-weight: 700; line-height: 1.1; }
+  .sign-about { margin-top: 0.3rem; font-size: 0.95rem; line-height: 1.35; color: rgb(255 255 255 / 0.92); }
 
   .btn {
     display: inline-flex;

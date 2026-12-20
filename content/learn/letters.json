@@ -1,0 +1,559 @@
+[
+  {
+    "id": "letter-01",
+    "title": "Rủ bạn về quê chơi",
+    "tone": "informal",
+    "prompt": "An English-speaking friend is coming to your country next month and wants to spend a few days in your hometown. Write a letter to your friend.",
+    "promptVi": "Một người bạn nói tiếng Anh sắp sang nước bạn vào tháng tới và muốn ở lại quê bạn vài ngày. Hãy viết thư cho bạn ấy.",
+    "bullets": [
+      "say how you feel about the visit",
+      "suggest some things you could do together",
+      "explain what your friend should bring"
+    ],
+    "bulletsVi": [
+      "nói cảm xúc của bạn về chuyến thăm",
+      "gợi ý vài việc hai người có thể cùng làm",
+      "giải thích bạn ấy nên mang theo gì"
+    ],
+    "tips": [
+      "Thư cho bạn thân nên viết như đang nói chuyện: dùng I'm, you'll, can't wait.",
+      "Mở đầu bằng Hi Tom, hoặc Dear Tom, rồi kết bằng See you soon, hoặc Take care, và tên.",
+      "Mỗi ý trong đề viết thành một đoạn riêng thì không bị sót."
+    ],
+    "model": [
+      {
+        "en": "Dear Tom,",
+        "vi": "Tom thân mến,",
+        "p": 0,
+        "role": "Lời chào hợp với bạn bè."
+      },
+      {
+        "en": "I was so happy to read that you're finally coming to Vietnam next month.",
+        "vi": "Mình vui quá khi đọc tin cuối cùng cậu cũng sang Việt Nam vào tháng tới.",
+        "p": 1,
+        "role": "Ý thứ nhất: cảm xúc về chuyến thăm."
+      },
+      {
+        "en": "My parents have heard so much about you that they're already planning what to cook.",
+        "vi": "Bố mẹ mình nghe kể về cậu nhiều tới mức đã lên sẵn thực đơn rồi.",
+        "p": 1,
+        "role": "Thêm chi tiết riêng để thư có hơi ấm."
+      },
+      {
+        "en": "There's plenty to do here, even though it's a small town.",
+        "vi": "Ở đây có nhiều trò lắm, dù chỉ là một thị trấn nhỏ.",
+        "p": 2,
+        "role": "Ý thứ hai: câu mở cho phần gợi ý."
+      },
+      {
+        "en": "We could rent bikes and ride along the river in the morning, when it's still cool.",
+        "vi": "Mình có thể thuê xe đạp, đạp dọc bờ sông vào buổi sáng lúc trời còn mát.",
+        "p": 2,
+        "role": "Gợi ý cụ thể, dùng We could."
+      },
+      {
+        "en": "On Saturday there's a night market, and I know a stall that makes the best grilled squid you'll ever taste.",
+        "vi": "Thứ Bảy có chợ đêm, mình biết một quầy mực nướng ngon nhất mà cậu từng ăn.",
+        "p": 2,
+        "role": "Gợi ý thứ hai, có chi tiết thật."
+      },
+      {
+        "en": "If you have the energy, we can climb the hill behind my house to watch the sunrise.",
+        "vi": "Nếu cậu còn sức, tụi mình leo ngọn đồi sau nhà ngắm bình minh.",
+        "p": 2,
+        "role": "Gợi ý có điều kiện, nghe thân thiện."
+      },
+      {
+        "en": "Just bring light clothes, because it'll be around 35 degrees, and a raincoat, as it often pours in the afternoon.",
+        "vi": "Cậu chỉ cần mang quần áo mỏng, vì trời khoảng 35 độ, và áo mưa, vì chiều hay mưa to.",
+        "p": 3,
+        "role": "Ý thứ ba: mang gì và vì sao."
+      },
+      {
+        "en": "You won't need a towel or a sleeping bag; we have everything at home.",
+        "vi": "Không cần khăn tắm hay túi ngủ đâu, nhà mình có đủ cả.",
+        "p": 3,
+        "role": "Nói thêm thứ không cần mang."
+      },
+      {
+        "en": "Oh, and leave some space in your suitcase for coffee!",
+        "vi": "À, nhớ chừa chỗ trong vali để mang cà phê về nhé!",
+        "p": 3,
+        "role": "Câu thêm vào cho vui, đúng giọng bạn bè."
+      },
+      {
+        "en": "Let me know what time your bus gets in and I'll pick you up.",
+        "vi": "Nhắn mình giờ xe tới nhé, mình ra đón.",
+        "p": 4,
+        "role": "Câu kết hướng tới việc sắp làm."
+      },
+      {
+        "en": "See you soon,",
+        "vi": "Hẹn gặp cậu,",
+        "p": 5
+      },
+      {
+        "en": "Linh",
+        "vi": "Linh",
+        "p": 5
+      }
+    ]
+  },
+  {
+    "id": "letter-02",
+    "title": "Xin lỗi bạn vì làm hỏng đồ mượn",
+    "tone": "informal",
+    "prompt": "You borrowed something from a friend and it was damaged while you had it. Write a letter to your friend.",
+    "promptVi": "Bạn mượn đồ của một người bạn và món đồ bị hỏng khi bạn đang giữ. Hãy viết thư cho bạn ấy.",
+    "bullets": [
+      "say what happened",
+      "apologise",
+      "suggest how you can put things right"
+    ],
+    "bulletsVi": [
+      "nói chuyện gì đã xảy ra",
+      "xin lỗi",
+      "đề nghị cách bù lại"
+    ],
+    "tips": [
+      "Nói thẳng chuyện xảy ra rồi xin lỗi, đừng vòng vo giải thích lý do trước.",
+      "Đưa một đề nghị cụ thể và cho bạn mình chọn.",
+      "Dùng I'm really sorry, tránh I would like to apologise vì quá trang trọng với bạn thân."
+    ],
+    "model": [
+      {
+        "en": "Hi Mai,",
+        "vi": "Chào Mai,",
+        "p": 0
+      },
+      {
+        "en": "I'm afraid I have some bad news about the camera you lent me for my trip.",
+        "vi": "Mình có tin không vui về cái máy ảnh cậu cho mình mượn đi chơi.",
+        "p": 1,
+        "role": "Nói lý do viết thư ngay câu đầu."
+      },
+      {
+        "en": "On the last day I put my bag down on a bench at the station, and a man walking past knocked it onto the floor.",
+        "vi": "Hôm cuối, mình đặt túi lên ghế ở nhà ga, một người đi ngang làm nó rơi xuống đất.",
+        "p": 1,
+        "role": "Kể chuyện bằng quá khứ đơn."
+      },
+      {
+        "en": "The camera still turns on, but there's a crack across the lens and the photos come out blurry.",
+        "vi": "Máy vẫn bật được, nhưng ống kính bị nứt và ảnh chụp ra bị mờ.",
+        "p": 1,
+        "role": "Nói rõ hỏng đến đâu."
+      },
+      {
+        "en": "I'm really sorry.",
+        "vi": "Mình thật sự xin lỗi.",
+        "p": 2,
+        "role": "Lời xin lỗi ngắn và thẳng."
+      },
+      {
+        "en": "I should have kept it round my neck instead of leaving it in the bag, especially when I know how long you saved up for it.",
+        "vi": "Đáng lẽ mình phải đeo nó trên cổ chứ không để trong túi, nhất là khi mình biết cậu đã dành dụm bao lâu để mua.",
+        "p": 2,
+        "role": "Nhận trách nhiệm bằng should have."
+      },
+      {
+        "en": "I took it to a repair shop this morning, and they can fit a new lens by Friday.",
+        "vi": "Sáng nay mình đem ra tiệm, họ thay ống kính mới xong trước thứ Sáu.",
+        "p": 3,
+        "role": "Cách bù lại thứ nhất, đã làm rồi."
+      },
+      {
+        "en": "I'll pay for it, of course.",
+        "vi": "Tất nhiên mình trả tiền.",
+        "p": 3
+      },
+      {
+        "en": "If you'd rather have a new one, just tell me and we can go and choose it together at the weekend.",
+        "vi": "Nếu cậu muốn cái mới thì cứ nói, cuối tuần mình cùng đi chọn.",
+        "p": 3,
+        "role": "Cho bạn quyền chọn."
+      },
+      {
+        "en": "Please give me a call when you get this, because I feel terrible about it.",
+        "vi": "Nhận được thư thì gọi cho mình nhé, mình áy náy lắm.",
+        "p": 4
+      },
+      {
+        "en": "Love,",
+        "vi": "Thương,",
+        "p": 5
+      },
+      {
+        "en": "Hà",
+        "vi": "Hà",
+        "p": 5
+      }
+    ]
+  },
+  {
+    "id": "letter-03",
+    "title": "Nhờ hàng xóm vì tiếng ồn",
+    "tone": "semi",
+    "prompt": "Your neighbour's dog has been barking at night and you cannot sleep. Write a letter to your neighbour.",
+    "promptVi": "Chó nhà hàng xóm sủa ban đêm khiến bạn mất ngủ. Hãy viết thư cho người hàng xóm.",
+    "bullets": [
+      "describe the problem",
+      "explain how it is affecting you",
+      "suggest a solution"
+    ],
+    "bulletsVi": [
+      "miêu tả vấn đề",
+      "giải thích nó ảnh hưởng đến bạn ra sao",
+      "đề nghị một cách giải quyết"
+    ],
+    "tips": [
+      "Người này bạn biết nhưng không thân, nên giữ lịch sự và thiện chí: Dear Mr Tan, … Kind regards,",
+      "Tránh giọng buộc tội. I wonder if you know nghe nhẹ hơn Your dog is too noisy.",
+      "Đề nghị cách giải quyết bằng Would it be possible to…"
+    ],
+    "model": [
+      {
+        "en": "Dear Mr Tan,",
+        "vi": "Kính gửi bác Tân,",
+        "p": 0
+      },
+      {
+        "en": "I hope you and your family are well.",
+        "vi": "Mong bác và gia đình vẫn khỏe.",
+        "p": 1
+      },
+      {
+        "en": "I am writing about something that you may not have noticed, as I know you often work night shifts.",
+        "vi": "Cháu viết thư về một chuyện có thể bác chưa để ý, vì cháu biết bác hay làm ca đêm.",
+        "p": 1,
+        "role": "Mở lời nhẹ nhàng, không đổ lỗi."
+      },
+      {
+        "en": "For the past two weeks, your dog has been barking for long periods between midnight and about three in the morning.",
+        "vi": "Hai tuần nay, chó nhà bác sủa khá lâu trong khoảng từ nửa đêm tới ba giờ sáng.",
+        "p": 2,
+        "role": "Miêu tả vấn đề, có thời gian cụ thể."
+      },
+      {
+        "en": "It usually starts after your car leaves, so I think he may be lonely.",
+        "vi": "Nó thường bắt đầu sủa sau khi xe bác đi, nên cháu nghĩ chắc nó buồn.",
+        "p": 2,
+        "role": "Đoán nguyên nhân một cách thông cảm."
+      },
+      {
+        "en": "My bedroom faces your garden, and I am finding it hard to get enough sleep before my early classes.",
+        "vi": "Phòng ngủ của cháu nhìn ra vườn nhà bác, và cháu khó ngủ đủ giấc trước những buổi học sớm.",
+        "p": 3,
+        "role": "Nói ảnh hưởng tới mình."
+      },
+      {
+        "en": "Last week I was late twice because I had slept through my alarm.",
+        "vi": "Tuần trước cháu đi muộn hai lần vì ngủ quên không nghe báo thức.",
+        "p": 3,
+        "role": "Ví dụ cụ thể."
+      },
+      {
+        "en": "I am sure you would want to know about this.",
+        "vi": "Cháu tin là bác cũng muốn biết chuyện này.",
+        "p": 3,
+        "role": "Giữ thiện chí trước khi đưa ra đề nghị."
+      },
+      {
+        "en": "Would it be possible to keep him indoors while you are at work?",
+        "vi": "Liệu bác có thể cho nó ở trong nhà lúc bác đi làm không ạ?",
+        "p": 4,
+        "role": "Đề nghị lịch sự."
+      },
+      {
+        "en": "If that is difficult, I would be happy to take him for a walk in the evening so that he is tired by bedtime.",
+        "vi": "Nếu bất tiện, cháu sẵn lòng dắt nó đi dạo buổi tối để tới giờ ngủ là nó mệt.",
+        "p": 4,
+        "role": "Phương án thứ hai, có thiện chí."
+      },
+      {
+        "en": "Thank you for your understanding.",
+        "vi": "Cảm ơn bác đã thông cảm.",
+        "p": 5
+      },
+      {
+        "en": "Kind regards,",
+        "vi": "Trân trọng,",
+        "p": 6
+      },
+      {
+        "en": "Minh Phạm (number 14)",
+        "vi": "Minh Phạm (nhà số 14)",
+        "p": 6
+      }
+    ]
+  },
+  {
+    "id": "letter-04",
+    "title": "Xin nghỉ học vài ngày",
+    "tone": "semi",
+    "prompt": "You are taking an evening course and need to miss some classes. Write a letter to your teacher.",
+    "promptVi": "Bạn đang học một khóa buổi tối và cần nghỉ vài buổi. Hãy viết thư cho giáo viên.",
+    "bullets": [
+      "explain why you will be away",
+      "say which classes you will miss",
+      "ask how you can catch up"
+    ],
+    "bulletsVi": [
+      "giải thích vì sao bạn vắng",
+      "nói bạn sẽ nghỉ những buổi nào",
+      "hỏi cách học bù"
+    ],
+    "tips": [
+      "Nêu lý do gọn trong một hai câu, không cần kể hết chuyện riêng.",
+      "Viết rõ ngày tháng để người đọc khỏi hỏi lại.",
+      "Câu hỏi gián tiếp nghe lịch sự hơn: I was wondering whether…"
+    ],
+    "model": [
+      {
+        "en": "Dear Ms Carter,",
+        "vi": "Kính gửi cô Carter,",
+        "p": 0
+      },
+      {
+        "en": "I am a student in your Tuesday and Thursday evening accounting class.",
+        "vi": "Em là học viên lớp kế toán tối thứ Ba và thứ Năm của cô.",
+        "p": 1,
+        "role": "Giới thiệu mình là ai."
+      },
+      {
+        "en": "I am writing to let you know that I will need to be away next week.",
+        "vi": "Em viết thư để báo cô biết tuần sau em phải vắng mặt.",
+        "p": 1,
+        "role": "Nói mục đích viết thư."
+      },
+      {
+        "en": "My company is sending me to Da Nang to help open a new branch, and the dates were only confirmed yesterday.",
+        "vi": "Công ty cử em vào Đà Nẵng hỗ trợ mở chi nhánh mới, và hôm qua mới chốt ngày.",
+        "p": 2,
+        "role": "Lý do, nói gọn."
+      },
+      {
+        "en": "As a result, I will miss the classes on 12 and 14 May.",
+        "vi": "Vì vậy em sẽ nghỉ hai buổi ngày 12 và 14 tháng 5.",
+        "p": 2,
+        "role": "Ngày cụ thể."
+      },
+      {
+        "en": "I will be back for the session on the 19th, so I will not miss the mid-term test.",
+        "vi": "Em sẽ có mặt lại vào buổi ngày 19, nên không lỡ bài kiểm tra giữa kỳ.",
+        "p": 2
+      },
+      {
+        "en": "I was wondering whether you could tell me which chapters you plan to cover that week.",
+        "vi": "Không biết cô có thể cho em biết tuần đó cô dạy những chương nào không ạ.",
+        "p": 3,
+        "role": "Hỏi gián tiếp cho lịch sự."
+      },
+      {
+        "en": "If the slides are available online, I can read them in the evenings at my hotel.",
+        "vi": "Nếu bài giảng có trên mạng, em có thể đọc vào buổi tối ở khách sạn.",
+        "p": 3,
+        "role": "Cho thấy mình chủ động."
+      },
+      {
+        "en": "I could also hand in the homework early if you would prefer that.",
+        "vi": "Em cũng có thể nộp bài tập sớm nếu cô muốn.",
+        "p": 3
+      },
+      {
+        "en": "Please let me know which option is easier for you.",
+        "vi": "Cô cho em biết cách nào tiện cho cô hơn ạ.",
+        "p": 3
+      },
+      {
+        "en": "I am sorry for the short notice, and thank you for your help.",
+        "vi": "Em xin lỗi vì báo gấp, và cảm ơn cô đã giúp.",
+        "p": 4
+      },
+      {
+        "en": "Best wishes,",
+        "vi": "Chúc cô sức khỏe,",
+        "p": 5
+      },
+      {
+        "en": "Thu Trang Lê",
+        "vi": "Lê Thu Trang",
+        "p": 5
+      }
+    ]
+  },
+  {
+    "id": "letter-05",
+    "title": "Khiếu nại đơn hàng",
+    "tone": "formal",
+    "prompt": "You bought a washing machine online. It arrived late and does not work properly. Write a letter to the company.",
+    "promptVi": "Bạn mua máy giặt trên mạng. Máy giao trễ và chạy không đúng. Hãy viết thư cho công ty.",
+    "bullets": [
+      "give details of your order",
+      "describe the problems",
+      "say what you want the company to do"
+    ],
+    "bulletsVi": [
+      "cho biết chi tiết đơn hàng",
+      "miêu tả các vấn đề",
+      "nói bạn muốn công ty làm gì"
+    ],
+    "tips": [
+      "Không biết tên người nhận thì mở bằng Dear Sir or Madam, và kết bằng Yours faithfully,. Biết tên thì kết bằng Yours sincerely,.",
+      "Không viết tắt: I am, do not, I would like.",
+      "Giữ bình tĩnh và nêu yêu cầu rõ, có thời hạn."
+    ],
+    "model": [
+      {
+        "en": "Dear Sir or Madam,",
+        "vi": "Kính gửi quý công ty,",
+        "p": 0
+      },
+      {
+        "en": "I am writing to complain about a washing machine that I ordered from your website on 3 March (order number 58214).",
+        "vi": "Tôi viết thư để khiếu nại về chiếc máy giặt tôi đặt trên trang web của quý công ty ngày 3 tháng 3 (mã đơn 58214).",
+        "p": 1,
+        "role": "Mục đích và chi tiết đơn hàng trong một câu."
+      },
+      {
+        "en": "First of all, the machine was delivered twelve days later than the date given in your confirmation email.",
+        "vi": "Trước hết, máy được giao trễ mười hai ngày so với ngày ghi trong email xác nhận.",
+        "p": 2,
+        "role": "Vấn đề thứ nhất."
+      },
+      {
+        "en": "I had taken a day off work to receive it, but nobody contacted me to say that it was delayed.",
+        "vi": "Tôi đã nghỉ làm một ngày để nhận hàng, nhưng không ai liên lạc báo là hàng bị chậm.",
+        "p": 2,
+        "role": "Hậu quả với người mua."
+      },
+      {
+        "en": "More seriously, the machine stops in the middle of every wash and leaves the clothes full of water.",
+        "vi": "Nghiêm trọng hơn, máy dừng giữa chừng ở mọi lần giặt và quần áo còn sũng nước.",
+        "p": 2,
+        "role": "Vấn đề thứ hai, nặng hơn."
+      },
+      {
+        "en": "I have followed all the steps in the manual, but the problem remains.",
+        "vi": "Tôi đã làm theo mọi bước trong sách hướng dẫn mà vẫn không khắc phục được.",
+        "p": 2
+      },
+      {
+        "en": "I would therefore like you to collect this machine and replace it with a new one within seven days.",
+        "vi": "Vì vậy tôi đề nghị quý công ty đến lấy máy này và đổi máy mới trong vòng bảy ngày.",
+        "p": 3,
+        "role": "Yêu cầu rõ, có thời hạn."
+      },
+      {
+        "en": "If this is not possible, I would expect a full refund, including the delivery charge.",
+        "vi": "Nếu không được, tôi mong được hoàn lại toàn bộ tiền, kể cả phí giao hàng.",
+        "p": 3,
+        "role": "Phương án thay thế."
+      },
+      {
+        "en": "I have attached a copy of the receipt and a short video of the fault.",
+        "vi": "Tôi gửi kèm bản sao hóa đơn và một đoạn video ngắn quay lỗi của máy.",
+        "p": 4
+      },
+      {
+        "en": "I look forward to hearing from you soon.",
+        "vi": "Tôi mong sớm nhận được phản hồi.",
+        "p": 4
+      },
+      {
+        "en": "Yours faithfully,",
+        "vi": "Trân trọng,",
+        "p": 5
+      },
+      {
+        "en": "Nguyen Van An",
+        "vi": "Nguyễn Văn An",
+        "p": 5
+      }
+    ]
+  },
+  {
+    "id": "letter-06",
+    "title": "Xin làm tình nguyện viên",
+    "tone": "formal",
+    "prompt": "You have seen an advertisement for volunteers at a local library. Write a letter to the manager of the library.",
+    "promptVi": "Bạn thấy quảng cáo tuyển tình nguyện viên của thư viện địa phương. Hãy viết thư cho người quản lý thư viện.",
+    "bullets": [
+      "explain why you would like to volunteer",
+      "describe any useful skills or experience you have",
+      "say when you would be available"
+    ],
+    "bulletsVi": [
+      "giải thích vì sao bạn muốn làm tình nguyện",
+      "nêu kỹ năng hoặc kinh nghiệm có ích",
+      "nói bạn rảnh khi nào"
+    ],
+    "tips": [
+      "Biết chức danh mà không biết tên thì dùng Dear Sir or Madam,.",
+      "Kỹ năng nên đi kèm một việc bạn đã làm, đừng chỉ viết I am hard-working.",
+      "Nói lịch rảnh thật cụ thể."
+    ],
+    "model": [
+      {
+        "en": "Dear Sir or Madam,",
+        "vi": "Kính gửi ông/bà,",
+        "p": 0
+      },
+      {
+        "en": "I saw your notice asking for weekend volunteers, and I would like to offer my help.",
+        "vi": "Tôi đọc thông báo tuyển tình nguyện viên cuối tuần và muốn đăng ký tham gia.",
+        "p": 1,
+        "role": "Mục đích viết thư."
+      },
+      {
+        "en": "The library has been important to me since I was a child, as it was the only quiet place where I could study.",
+        "vi": "Thư viện gắn bó với tôi từ nhỏ, vì đó là nơi yên tĩnh duy nhất tôi có thể học bài.",
+        "p": 2,
+        "role": "Lý do riêng, cụ thể."
+      },
+      {
+        "en": "Now that I have finished my degree, I would like to give something back.",
+        "vi": "Giờ đã học xong đại học, tôi muốn đóng góp lại.",
+        "p": 2
+      },
+      {
+        "en": "I believe I could be especially useful in the children's section.",
+        "vi": "Tôi nghĩ mình có thể giúp được nhiều nhất ở khu thiếu nhi.",
+        "p": 3,
+        "role": "Nối kỹ năng với việc cần người."
+      },
+      {
+        "en": "For two summers I ran a reading club for ten-year-olds, where I chose the books and planned the activities.",
+        "vi": "Hai mùa hè liền tôi phụ trách một câu lạc bộ đọc sách cho trẻ mười tuổi, tự chọn sách và lên kế hoạch hoạt động.",
+        "p": 3,
+        "role": "Kinh nghiệm có bằng chứng."
+      },
+      {
+        "en": "I also work with computers every day, so I could help older visitors who are not used to the online catalogue.",
+        "vi": "Tôi cũng làm việc với máy tính hằng ngày, nên có thể giúp các bác lớn tuổi chưa quen tra cứu trên mạng.",
+        "p": 3
+      },
+      {
+        "en": "I am free on Saturdays from nine to five and on Sunday mornings, and I could start at the beginning of June.",
+        "vi": "Tôi rảnh thứ Bảy từ chín giờ tới năm giờ và sáng Chủ nhật, và có thể bắt đầu từ đầu tháng Sáu.",
+        "p": 4,
+        "role": "Lịch rảnh rõ ràng."
+      },
+      {
+        "en": "Please let me know if you would like to meet me or need a reference.",
+        "vi": "Nếu cần gặp trao đổi hoặc cần người giới thiệu, xin báo cho tôi biết.",
+        "p": 4
+      },
+      {
+        "en": "Yours faithfully,",
+        "vi": "Trân trọng,",
+        "p": 5
+      },
+      {
+        "en": "Tran Thi Ngoc",
+        "vi": "Trần Thị Ngọc",
+        "p": 5
+      }
+    ]
+  }
+]

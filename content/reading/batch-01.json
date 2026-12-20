@@ -45,13 +45,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Distributed practice requires learners to spend more total hours studying than massed practice.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Hundreds of laboratory and classroom experiments demonstrate that spacing out review consistently produces stronger long-term recall without requiring extra study time.",
           "explanationVi": "Đoạn A khẳng định phương pháp chia nhỏ thời gian học tạo trí nhớ lâu hơn mà không cần thêm tổng thời gian học (without requiring extra study time), trái ngược với câu hỏi.",
           "paraphrasePairs": [
-            { "questionPhrase": "spend more total hours studying", "passagePhrase": "requiring extra study time" }
+            {
+              "questionPhrase": "spend more total hours studying",
+              "passagePhrase": "requiring extra study time"
+            }
           ],
           "distractorNoteVi": "Dễ chọn TRUE nếu tưởng học nhiều lần nghĩa là tốn nhiều tổng thời gian hơn.",
           "strategyTipVi": "Chú ý cụm phủ định 'without requiring' khi đối chiếu số lượng thời gian."
@@ -63,14 +68,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Retrieving information after a time gap feels more difficult than reviewing it right away.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "However, allowing a modest gap between sessions forces the brain to work harder to reconstruct the memory from partial cues.",
           "explanationVi": "Đoạn B đối chiếu việc ôn ngay lập tức (feels effortless) với việc để khoảng cách thời gian (forces the brain to work harder), khớp hoàn toàn với nhận định câu hỏi.",
           "paraphrasePairs": [
-            { "questionPhrase": "feels more difficult", "passagePhrase": "forces the brain to work harder" },
-            { "questionPhrase": "after a time gap", "passagePhrase": "allowing a modest gap between sessions" }
+            {
+              "questionPhrase": "feels more difficult",
+              "passagePhrase": "forces the brain to work harder"
+            },
+            {
+              "questionPhrase": "after a time gap",
+              "passagePhrase": "allowing a modest gap between sessions"
+            }
           ],
           "distractorNoteVi": "Cẩn thận nhầm giữa 'desirable difficulty' có lợi cho não với nhận định về cảm giác khó hơn.",
           "strategyTipVi": "Đọc cả câu trước để thấy cặp đối lập 'effortless' và 'work harder'."
@@ -82,7 +95,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Most university instructors receive formal training in cognitive psychology before designing syllabuses.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": null,
@@ -98,14 +113,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "In the midwestern engineering trial, the two student groups attended different numbers of lecture hours.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Importantly, the total number of classroom lecture hours remained identical for both cohorts throughout the academic year.",
           "explanationVi": "Đoạn D nêu rõ tổng số giờ giảng trên lớp của hai nhóm là giống hệt nhau (remained identical), mâu thuẫn với 'different numbers'.",
           "paraphrasePairs": [
-            { "questionPhrase": "two student groups", "passagePhrase": "both cohorts" },
-            { "questionPhrase": "different numbers of lecture hours", "passagePhrase": "total number of classroom lecture hours remained identical" }
+            {
+              "questionPhrase": "two student groups",
+              "passagePhrase": "both cohorts"
+            },
+            {
+              "questionPhrase": "different numbers of lecture hours",
+              "passagePhrase": "total number of classroom lecture hours remained identical"
+            }
           ],
           "distractorNoteVi": "Dễ bỏ sót câu cuối đoạn D vì câu trước tập trung nói về kết quả bài kiểm tra bất ngờ.",
           "strategyTipVi": "Đọc hết đoạn chứa tên riêng nghiên cứu để kiểm tra các điều kiện kiểm soát."
@@ -121,16 +144,24 @@
           "A. Textbooks rarely explain how long-term memory is formed.",
           "B. The immediate ease of massed repetition creates a false sense of mastery.",
           "C. Weekly quizzes take too much time away from major assignments.",
-          "D. Cramming consistently produces higher grades on final examinations."
+          "D. Cramming consistently produces higher grades on final examinations than spaced study does."
         ],
-        "acceptedAnswers": ["B. The immediate ease of massed repetition creates a false sense of mastery."],
+        "acceptedAnswers": [
+          "B. The immediate ease of massed repetition creates a false sense of mastery."
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Surveys of undergraduate study habits reveal that students frequently mistake the smooth fluency experienced during cramming for genuine mastery.",
           "explanationVi": "Đoạn C giải thích sinh viên nhầm lẫn cảm giác trôi chảy tức thời khi học dồn (smooth fluency) với sự thành thạo thực sự (genuine mastery).",
           "paraphrasePairs": [
-            { "questionPhrase": "immediate ease", "passagePhrase": "smooth fluency experienced during cramming" },
-            { "questionPhrase": "false sense of mastery", "passagePhrase": "mistake ... for genuine mastery" }
+            {
+              "questionPhrase": "immediate ease",
+              "passagePhrase": "smooth fluency experienced during cramming"
+            },
+            {
+              "questionPhrase": "false sense of mastery",
+              "passagePhrase": "mistake ... for genuine mastery"
+            }
           ],
           "distractorNoteVi": "Đáp án D sai vì bài viết nói người học tự dự đoán điểm cao hơn chứ thực tế kết quả chứng minh điều ngược lại.",
           "strategyTipVi": "Tìm câu giải thích nhận thức sai lầm của sinh viên ngay sau cụm 'Surveys of undergraduate study habits'."
@@ -148,14 +179,22 @@
           "C. It does not automatically build deep conceptual understanding for essays.",
           "D. It is primarily suitable for engineering rather than humanities subjects."
         ],
-        "acceptedAnswers": ["C. It does not automatically build deep conceptual understanding for essays."],
+        "acceptedAnswers": [
+          "C. It does not automatically build deep conceptual understanding for essays."
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Memorizing isolated definitions without understanding underlying principles still leaves students unprepared for analytical essay questions.",
           "explanationVi": "Đoạn E cảnh báo thuật toán phần mềm không thay thế được sự hiểu sâu bản chất, nên học thuộc định nghĩa rời rạc vẫn khiến sinh viên thiếu chuẩn bị cho câu hỏi tiểu luận phân tích.",
           "paraphrasePairs": [
-            { "questionPhrase": "deep conceptual understanding", "passagePhrase": "understanding underlying principles" },
-            { "questionPhrase": "essays", "passagePhrase": "analytical essay questions" }
+            {
+              "questionPhrase": "deep conceptual understanding",
+              "passagePhrase": "understanding underlying principles"
+            },
+            {
+              "questionPhrase": "essays",
+              "passagePhrase": "analytical essay questions"
+            }
           ],
           "distractorNoteVi": "Đáp án A trái ngược bài đọc vì phần mềm không hiển thị theo thứ tự cố định (Rather than showing every card in fixed order).",
           "strategyTipVi": "Chú ý từ nối chuyển hướng 'however' ở giữa đoạn E để tìm hạn chế của công cụ."
@@ -168,13 +207,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Psychologists describe uninterrupted pre-exam cramming as ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["massed practice"],
+        "acceptedAnswers": [
+          "massed practice"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Cognitive psychologists refer to this strategy as massed practice because study time is compressed into one uninterrupted block.",
           "explanationVi": "Đoạn A dùng thuật ngữ 'massed practice' để chỉ chiến lược học dồn trong một khối thời gian liên tục.",
           "paraphrasePairs": [
-            { "questionPhrase": "describe ... as", "passagePhrase": "refer to this strategy as" }
+            {
+              "questionPhrase": "describe ... as",
+              "passagePhrase": "refer to this strategy as"
+            }
           ],
           "distractorNoteVi": "Không điền 'distributed practice' vì đó là tên của phương pháp học chia nhỏ đối lập.",
           "strategyTipVi": "Tìm cụm định nghĩa chuyên môn sau 'refer to ... as'."
@@ -187,14 +231,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Varying the environment and time of study creates several ______ for recalling knowledge.",
         "wordLimit": 2,
-        "acceptedAnswers": ["retrieval routes"],
+        "acceptedAnswers": [
+          "retrieval routes"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Additionally, spacing exposes learners to slightly different contexts, moods, and times of day, creating multiple retrieval routes that make memories less dependent on a single study setting.",
           "explanationVi": "Đoạn B nêu việc thay đổi bối cảnh và thời điểm học tạo ra nhiều 'retrieval routes' (lối truy xuất ký ức).",
           "paraphrasePairs": [
-            { "questionPhrase": "several", "passagePhrase": "multiple" },
-            { "questionPhrase": "environment and time of study", "passagePhrase": "contexts, moods, and times of day" }
+            {
+              "questionPhrase": "several",
+              "passagePhrase": "multiple"
+            },
+            {
+              "questionPhrase": "environment and time of study",
+              "passagePhrase": "contexts, moods, and times of day"
+            }
           ],
           "distractorNoteVi": "Tránh chép thêm từ 'multiple' vì câu hỏi đã có sẵn từ 'several'.",
           "strategyTipVi": "Chỗ trống đứng sau 'several' cần một cụm danh từ số nhiều."
@@ -207,14 +259,22 @@
         "instructionVi": "Hoàn thành câu sau bằng MỘT TỪ lấy từ bài đọc.",
         "prompt": "Engineering students who took weekly cumulative tests scored better on an unexpected ______ four months later.",
         "wordLimit": 1,
-        "acceptedAnswers": ["test"],
+        "acceptedAnswers": [
+          "test"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "students taking cumulative weekly quizzes outperformed peers in a conventional lecture group on a surprise retention test given four months after the course ended.",
           "explanationVi": "Giới hạn một từ nên từ phù hợp nhất đứng sau 'unexpected' (paraphrase của 'surprise') là danh từ chính 'test'.",
           "paraphrasePairs": [
-            { "questionPhrase": "scored better", "passagePhrase": "outperformed peers" },
-            { "questionPhrase": "unexpected", "passagePhrase": "surprise" }
+            {
+              "questionPhrase": "scored better",
+              "passagePhrase": "outperformed peers"
+            },
+            {
+              "questionPhrase": "unexpected",
+              "passagePhrase": "surprise"
+            }
           ],
           "distractorNoteVi": "Nếu giới hạn là 1 từ thì không thể điền 'retention test'.",
           "strategyTipVi": "Kiểm tra kỹ yêu cầu giới hạn 1 từ trước khi chọn danh từ ghép."
@@ -227,13 +287,18 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt về phần mềm thẻ ghi nhớ (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Spaced-repetition applications adjust review schedules dynamically instead of presenting cards in a ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["fixed order"],
+        "acceptedAnswers": [
+          "fixed order"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Rather than showing every card in fixed order, spaced-repetition software schedules each item just before the learner is statistically likely to forget it.",
           "explanationVi": "Đoạn E đối chiếu việc lên lịch linh hoạt với cách hiển thị mọi thẻ theo thứ tự cố định (fixed order).",
           "paraphrasePairs": [
-            { "questionPhrase": "instead of presenting", "passagePhrase": "Rather than showing" }
+            {
+              "questionPhrase": "instead of presenting",
+              "passagePhrase": "Rather than showing"
+            }
           ],
           "distractorNoteVi": "Lưu ý giới từ 'in a' đã có sẵn nên không điền lại từ 'in'.",
           "strategyTipVi": "Tìm cụm tương phản sau 'Rather than' ở đầu đoạn E."
@@ -244,19 +309,28 @@
         "number": 11,
         "type": "summary_completion",
         "instructionVi": "Hoàn thành đoạn tóm tắt về phần mềm thẻ ghi nhớ (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
-        "prompt": "When users make mistakes, the program assigns ______ so the item returns sooner.",
+        "prompt": "When users make mistakes, the program chooses shorter ______ so the item returns sooner.",
         "wordLimit": 2,
-        "acceptedAnswers": ["shorter review", "review intervals"],
+        "acceptedAnswers": [
+          "review intervals",
+          "intervals"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Items answered quickly are pushed further into the future, while errors trigger shorter review intervals.",
-          "explanationVi": "Đoạn E nêu rõ lỗi sai kích hoạt các khoảng ôn tập ngắn hơn (shorter review intervals). Vì giới hạn 2 từ và ngữ pháp sau 'assigns', 'review intervals' là cụm 2 từ tự nhiên nhất; đáp án gốc chứa 'shorter review intervals' có 3 từ.",
+          "explanationVi": "Đoạn E nêu rõ lỗi sai kích hoạt khoảng cách ôn ngắn hơn: 'errors trigger shorter review intervals'.",
           "paraphrasePairs": [
-            { "questionPhrase": "make mistakes", "passagePhrase": "errors" },
-            { "questionPhrase": "assigns", "passagePhrase": "trigger" }
+            {
+              "questionPhrase": "make mistakes",
+              "passagePhrase": "errors"
+            },
+            {
+              "questionPhrase": "assigns",
+              "passagePhrase": "trigger"
+            }
           ],
-          "distractorNoteVi": "Cẩn thận không điền cả 3 từ 'shorter review intervals' vì vượt giới hạn 2 từ.",
-          "strategyTipVi": "Kiểm tra số từ tối đa và chọn danh từ lõi nếu cụm trong bài dài 3 từ."
+          "distractorNoteVi": "Chữ 'shorter' đã có sẵn trong câu, chép lại sẽ vượt giới hạn 2 từ.",
+          "strategyTipVi": "Đọc chữ đứng ngay trước chỗ trống để biết cụm nào trong bài đã được cho sẵn."
         }
       },
       {
@@ -266,13 +340,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "What do learners rely on when they reconstruct a memory after a spacing gap?",
         "wordLimit": 3,
-        "acceptedAnswers": ["partial cues"],
+        "acceptedAnswers": [
+          "partial cues"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "However, allowing a modest gap between sessions forces the brain to work harder to reconstruct the memory from partial cues.",
           "explanationVi": "Đoạn B viết não phải tái dựng ký ức từ các gợi ý từng phần (partial cues).",
           "paraphrasePairs": [
-            { "questionPhrase": "rely on", "passagePhrase": "reconstruct the memory from" }
+            {
+              "questionPhrase": "rely on",
+              "passagePhrase": "reconstruct the memory from"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'retrieval pathways' vì đó là kết quả được củng cố sau khi nhớ lại.",
           "strategyTipVi": "Tìm động từ 'reconstruct the memory' và xem giới từ 'from' dẫn tới danh từ nào."
@@ -285,13 +364,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Besides tight deadlines, what personal habit pushes students toward last-minute study?",
         "wordLimit": 3,
-        "acceptedAnswers": ["procrastination"],
+        "acceptedAnswers": [
+          "procrastination"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Procrastination and tight assignment deadlines also encourage last-minute bursts of effort.",
           "explanationVi": "Đoạn C liệt kê hai yếu tố thúc đẩy học nước rút là sự trì hoãn (Procrastination) và hạn nộp bài gấp.",
           "paraphrasePairs": [
-            { "questionPhrase": "last-minute study", "passagePhrase": "last-minute bursts of effort" }
+            {
+              "questionPhrase": "last-minute study",
+              "passagePhrase": "last-minute bursts of effort"
+            }
           ],
           "distractorNoteVi": "Không lặp lại 'tight deadlines' vì câu hỏi đã dùng cụm 'Besides tight deadlines'.",
           "strategyTipVi": "Với câu hỏi 'Besides X, what...', tìm cặp song song 'Y and X' trong đoạn."
@@ -345,13 +429,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Lowering the brightness of a conventional LCD screen completely eliminates eye muscle strain.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Even when brightness is lowered, subtle screen flicker and glare in brightly lit rooms force eye muscles to adjust continuously.",
           "explanationVi": "Đoạn A nói ngay cả khi giảm độ sáng, hiện tượng nhấp nháy nhẹ và lóa vẫn buộc cơ mắt điều tiết liên tục, trái với 'completely eliminates'.",
           "paraphrasePairs": [
-            { "questionPhrase": "Lowering the brightness", "passagePhrase": "brightness is lowered" }
+            {
+              "questionPhrase": "Lowering the brightness",
+              "passagePhrase": "brightness is lowered"
+            }
           ],
           "distractorNoteVi": "Cẩn thận với trạng từ tuyệt đối 'completely' trong câu hỏi khi bài đọc dùng 'Even when'.",
           "strategyTipVi": "Các từ cực đoan như 'completely', 'always' thường là tín hiệu kiểm tra khả năng FALSE."
@@ -363,13 +452,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Black pigment particles inside E-Ink capsules carry a positive electrical charge.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "negatively charged black pigment particles, and positively charged white particles.",
           "explanationVi": "Đoạn B nêu rõ các hạt sắc tố đen mang điện tích âm (negatively charged), còn hạt trắng mới mang điện tích dương.",
           "paraphrasePairs": [
-            { "questionPhrase": "Black pigment particles", "passagePhrase": "negatively charged black pigment particles" }
+            {
+              "questionPhrase": "Black pigment particles",
+              "passagePhrase": "negatively charged black pigment particles"
+            }
           ],
           "distractorNoteVi": "Người đọc vội dễ bị tráo đổi cực điện tích giữa hạt đen và hạt trắng.",
           "strategyTipVi": "Gạch chân cặp tính từ đối lập (negatively/positively, black/white) khi đọc mô tả kỹ thuật."
@@ -381,14 +475,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "E-Ink displays are easier to read in direct sunlight than standard tablet screens.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "First, legibility actually improves in direct sunlight, whereas conventional tablets wash out and become difficult to read outdoors.",
           "explanationVi": "Đoạn C đối chiếu khả năng đọc của E-Ink cải thiện dưới nắng trực tiếp trong khi máy tính bảng thông thường bị chói mờ khó đọc.",
           "paraphrasePairs": [
-            { "questionPhrase": "easier to read", "passagePhrase": "legibility actually improves" },
-            { "questionPhrase": "standard tablet screens", "passagePhrase": "conventional tablets" }
+            {
+              "questionPhrase": "easier to read",
+              "passagePhrase": "legibility actually improves"
+            },
+            {
+              "questionPhrase": "standard tablet screens",
+              "passagePhrase": "conventional tablets"
+            }
           ],
           "distractorNoteVi": "Đừng nhầm 'legibility' là tốc độ làm mới trang.",
           "strategyTipVi": "Tìm liên từ so sánh 'whereas' để xác nhận quan hệ hơn kém giữa hai loại màn hình."
@@ -400,7 +502,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Color E-Ink panels are currently more expensive to manufacture than monochrome versions.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": null,
@@ -419,17 +523,25 @@
         "options": [
           "A. The screen harvests energy directly from indoor overhead lighting.",
           "B. The pigment particles remain fixed in position without ongoing electricity.",
-          "C. The wireless receiver automatically reduces processor clock speed.",
+          "C. The wireless receiver automatically reduces processor clock speed whenever a page is displayed.",
           "D. The front glass blocks heat generated by the battery compartment."
         ],
-        "acceptedAnswers": ["B. The pigment particles remain fixed in position without ongoing electricity."],
+        "acceptedAnswers": [
+          "B. The pigment particles remain fixed in position without ongoing electricity."
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Second, because E-Ink capsules stay locked in place after an electrical pulse positions them, the screen consumes virtually zero power while displaying a static page.",
           "explanationVi": "Đoạn C giải thích do các vi nang mực giữ nguyên vị trí sau xung điện nên màn hình hầu như không tiêu thụ điện khi hiển thị trang tĩnh.",
           "paraphrasePairs": [
-            { "questionPhrase": "remain fixed in position", "passagePhrase": "stay locked in place" },
-            { "questionPhrase": "stays on one page", "passagePhrase": "displaying a static page" }
+            {
+              "questionPhrase": "remain fixed in position",
+              "passagePhrase": "stay locked in place"
+            },
+            {
+              "questionPhrase": "stays on one page",
+              "passagePhrase": "displaying a static page"
+            }
           ],
           "distractorNoteVi": "Đáp án A nhầm lẫn với việc bảng tin ngoài trời ở đoạn E dùng tấm pin mặt trời.",
           "strategyTipVi": "Tìm liên từ chỉ nguyên nhân 'because' ngay sau 'Second' trong đoạn C."
@@ -444,16 +556,21 @@
         "options": [
           "A. They display full-motion video advertisements for transit riders.",
           "B. They can operate without digging trenches for underground electrical cables.",
-          "C. They automatically translate arrival schedules into multiple languages.",
+          "C. They automatically translate arrival schedules into multiple languages for foreign visitors.",
           "D. They cost less to insure against vandalism than paper timetables."
         ],
-        "acceptedAnswers": ["B. They can operate without digging trenches for underground electrical cables."],
+        "acceptedAnswers": [
+          "B. They can operate without digging trenches for underground electrical cables."
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Several European transit networks have installed weatherproof E-Ink arrival boards at bus stops powered by small rooftop solar panels, eliminating the need to trench underground power cables.",
           "explanationVi": "Đoạn E nêu rõ bảng E-Ink dùng pin mặt trời giúp loại bỏ nhu cầu đào rãnh kéo cáp điện ngầm.",
           "paraphrasePairs": [
-            { "questionPhrase": "digging trenches for underground electrical cables", "passagePhrase": "trench underground power cables" }
+            {
+              "questionPhrase": "digging trenches for underground electrical cables",
+              "passagePhrase": "trench underground power cables"
+            }
           ],
           "distractorNoteVi": "Các đáp án A, C, D đều không được nhắc tới trong đoạn E.",
           "strategyTipVi": "Đọc kỹ cụm phân từ chỉ kết quả bắt đầu bằng 'eliminating the need to...'."
@@ -466,14 +583,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Reading on backlit screens late in the evening can suppress ______ secretion and disturb sleep.",
         "wordLimit": 2,
-        "acceptedAnswers": ["melatonin"],
+        "acceptedAnswers": [
+          "melatonin"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "In addition, exposure to short-wavelength blue light during evening study can delay melatonin release, disrupting sleep schedules for students who read late at night.",
           "explanationVi": "Đoạn A cho biết ánh sáng xanh buổi tối làm chậm quá trình giải phóng 'melatonin' (melatonin release).",
           "paraphrasePairs": [
-            { "questionPhrase": "secretion", "passagePhrase": "release" },
-            { "questionPhrase": "disturb sleep", "passagePhrase": "disrupting sleep schedules" }
+            {
+              "questionPhrase": "secretion",
+              "passagePhrase": "release"
+            },
+            {
+              "questionPhrase": "disturb sleep",
+              "passagePhrase": "disrupting sleep schedules"
+            }
           ],
           "distractorNoteVi": "Chú ý từ 'secretion' đã thay thế cho 'release' nên chỉ điền 'melatonin'.",
           "strategyTipVi": "Xác định danh từ đứng trước 'release' trong câu cuối đoạn A."
@@ -486,13 +611,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "E-Ink battery life can stretch across ______ if Wi-Fi or cellular features are disabled.",
         "wordLimit": 2,
-        "acceptedAnswers": ["several weeks"],
+        "acceptedAnswers": [
+          "several weeks"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Consequently, many e-readers operate for several weeks on a single battery charge, provided wireless connectivity is switched off.",
           "explanationVi": "Đoạn C nêu nhiều máy đọc sách hoạt động trong 'several weeks' sau một lần sạc nếu tắt kết nối không dây.",
           "paraphrasePairs": [
-            { "questionPhrase": "Wi-Fi or cellular features are disabled", "passagePhrase": "wireless connectivity is switched off" }
+            {
+              "questionPhrase": "Wi-Fi or cellular features are disabled",
+              "passagePhrase": "wireless connectivity is switched off"
+            }
           ],
           "distractorNoteVi": "Không điền 'battery charge' vì ngữ cảnh đứng sau 'stretch across' yêu cầu khoảng thời gian.",
           "strategyTipVi": "Đối chiếu điều kiện 'provided ... is switched off' để khoanh vùng đúng câu."
@@ -505,14 +635,22 @@
         "instructionVi": "Hoàn thành câu sau bằng MỘT TỪ lấy từ bài đọc.",
         "prompt": "Rapid scrolling on an electronic paper screen can cause noticeable ______ and delay.",
         "wordLimit": 1,
-        "acceptedAnswers": ["ghosting"],
+        "acceptedAnswers": [
+          "ghosting"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Watching high-frame-rate video or scrolling rapidly through dense spreadsheets produces visible ghosting and lag.",
           "explanationVi": "Đoạn D chỉ ra việc cuộn nhanh gây ra 'ghosting' (bóng mờ) và độ trễ (lag).",
           "paraphrasePairs": [
-            { "questionPhrase": "noticeable", "passagePhrase": "visible" },
-            { "questionPhrase": "delay", "passagePhrase": "lag" }
+            {
+              "questionPhrase": "noticeable",
+              "passagePhrase": "visible"
+            },
+            {
+              "questionPhrase": "delay",
+              "passagePhrase": "lag"
+            }
           ],
           "distractorNoteVi": "Từ 'delay' trong câu hỏi tương ứng với 'lag', nên từ cần điền trước 'and' là 'ghosting'.",
           "strategyTipVi": "Tận dụng cấu trúc song song '... and lag' để định vị từ còn thiếu."
@@ -525,14 +663,22 @@
         "instructionVi": "Hoàn thành tóm tắt cơ chế màn hình E-Ink (Đoạn B) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "An E-Ink display contains tiny transparent capsules holding ______ along with black and white pigment particles.",
         "wordLimit": 2,
-        "acceptedAnswers": ["clear fluid"],
+        "acceptedAnswers": [
+          "clear fluid"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "a standard monochrome E-Ink screen contains millions of microscopic transparent capsules filled with clear fluid, negatively charged black pigment particles, and positively charged white particles.",
           "explanationVi": "Đoạn B mô tả các vi nang trong suốt chứa chất lỏng trong (clear fluid) cùng hai loại hạt sắc tố đen và trắng.",
           "paraphrasePairs": [
-            { "questionPhrase": "tiny", "passagePhrase": "microscopic" },
-            { "questionPhrase": "holding", "passagePhrase": "filled with" }
+            {
+              "questionPhrase": "tiny",
+              "passagePhrase": "microscopic"
+            },
+            {
+              "questionPhrase": "holding",
+              "passagePhrase": "filled with"
+            }
           ],
           "distractorNoteVi": "Chú ý câu hỏi đã có sẵn cụm 'black and white pigment particles' ở phía sau.",
           "strategyTipVi": "Tìm danh sách 3 thành phần sau cụm 'filled with'."
@@ -545,13 +691,18 @@
         "instructionVi": "Hoàn thành tóm tắt cơ chế màn hình E-Ink (Đoạn B) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Without an internal light source, the screen uses ______ to create an image similar to ink on matte paper.",
         "wordLimit": 2,
-        "acceptedAnswers": ["ambient light"],
+        "acceptedAnswers": [
+          "ambient light"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Once the page is drawn, the display relies purely on reflected ambient light, closely mimicking the visual appearance of ink printed on matte paper.",
           "explanationVi": "Đoạn B nêu màn hình hoàn toàn dựa vào ánh sáng môi trường phản xạ (reflected ambient light). Với giới hạn tối đa 2 từ, 'ambient light' vừa đủ và chính xác.",
           "paraphrasePairs": [
-            { "questionPhrase": "similar to", "passagePhrase": "closely mimicking" }
+            {
+              "questionPhrase": "similar to",
+              "passagePhrase": "closely mimicking"
+            }
           ],
           "distractorNoteVi": "Tránh viết cả 3 từ 'reflected ambient light' vì vượt quá giới hạn 2 từ.",
           "strategyTipVi": "Kiểm tra số từ cho phép trước khi sao chép cụm danh từ có nhiều tính từ."
@@ -564,13 +715,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Which group of workers benefits from E-Ink battery endurance in areas without stable power?",
         "wordLimit": 3,
-        "acceptedAnswers": ["field researchers"],
+        "acceptedAnswers": [
+          "field researchers"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "For field researchers working in remote regions with unreliable electricity, such battery endurance makes digital manuals far more dependable than laptops.",
           "explanationVi": "Đoạn C nhắc đến 'field researchers' (các nhà nghiên cứu thực địa) làm việc ở vùng xa có nguồn điện không ổn định.",
           "paraphrasePairs": [
-            { "questionPhrase": "areas without stable power", "passagePhrase": "remote regions with unreliable electricity" }
+            {
+              "questionPhrase": "areas without stable power",
+              "passagePhrase": "remote regions with unreliable electricity"
+            }
           ],
           "distractorNoteVi": "Không nhầm với sinh viên y khoa hoặc sinh viên luật ở các đoạn sau.",
           "strategyTipVi": "Tìm cụm chỉ nhóm người đi cùng 'unreliable electricity' trong đoạn C."
@@ -583,13 +739,19 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "According to paragraph E, what reading task still favors physical printed books?",
         "wordLimit": 3,
-        "acceptedAnswers": ["quick spatial browsing", "spatial browsing"],
+        "acceptedAnswers": [
+          "quick spatial browsing",
+          "spatial browsing"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Although printed books remain preferred for quick spatial browsing across chapters, reflective screens increasingly occupy a distinct niche for sustained text focus.",
           "explanationVi": "Đoạn E chỉ ra sách in vẫn được ưa chuộng khi cần lướt nhanh theo không gian giữa các chương (quick spatial browsing).",
           "paraphrasePairs": [
-            { "questionPhrase": "still favors physical printed books", "passagePhrase": "printed books remain preferred for" }
+            {
+              "questionPhrase": "still favors physical printed books",
+              "passagePhrase": "printed books remain preferred for"
+            }
           ],
           "distractorNoteVi": "Không điền 'sustained text focus' vì đó là ưu thế của màn hình phản xạ.",
           "strategyTipVi": "Đọc vế nhượng bộ bắt đầu bằng 'Although' ở câu cuối đoạn E."
@@ -643,13 +805,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Concrete seawalls are completely immune to erosion caused by ocean waves.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Unlike rigid concrete seawalls that reflect wave energy and erode at their base over time, dense mangrove prop roots create friction that dissipates incoming storm surges.",
           "explanationVi": "Đoạn A nói tường bê tông phản xạ năng lượng sóng và bị xói mòn ở phần chân theo thời gian (erode at their base over time), trái với 'completely immune to erosion'.",
           "paraphrasePairs": [
-            { "questionPhrase": "completely immune to erosion", "passagePhrase": "erode at their base over time" }
+            {
+              "questionPhrase": "completely immune to erosion",
+              "passagePhrase": "erode at their base over time"
+            }
           ],
           "distractorNoteVi": "Cụm 'rigid concrete seawalls' dễ gây cảm giác bền vững vĩnh viễn nếu không đọc tiếp động từ 'erode'.",
           "strategyTipVi": "Kiểm tra mệnh đề quan hệ mô tả tường bê tông ngay sau 'Unlike'."
@@ -661,13 +828,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Most of the carbon stored in mangrove ecosystems is located in their underground mud rather than only in trunks.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "While terrestrial rainforests hold most of their carbon inside trunks and branches, mangroves trap large amounts of decaying organic matter inside waterlogged, oxygen-poor mud beneath their roots.",
           "explanationVi": "Đoạn B đối chiếu rừng trên cạn (giữ phần lớn carbon trong thân và cành) với rừng ngập mặn (tích tụ lượng lớn chất hữu cơ phân hủy trong bùn ngập nước dưới rễ).",
           "paraphrasePairs": [
-            { "questionPhrase": "underground mud", "passagePhrase": "waterlogged, oxygen-poor mud beneath their roots" }
+            {
+              "questionPhrase": "underground mud",
+              "passagePhrase": "waterlogged, oxygen-poor mud beneath their roots"
+            }
           ],
           "distractorNoteVi": "Đọc kỹ sự đối lập 'While terrestrial rainforests ... mangroves ...' để không đảo ngược hai loại rừng.",
           "strategyTipVi": "Chú ý cấu trúc so sánh 'While A ..., B ...' trong đoạn B."
@@ -679,7 +851,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Commercial shrimp farming expanded faster in South America than in Southeast Asia during the late twentieth century.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": null,
@@ -695,13 +869,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Repairing natural tidal water flow can allow mangrove seeds to establish themselves without manual planting.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "When natural seawater circulation returns to former shrimp ponds, floating mangrove seeds carried by incoming tides often colonize the site spontaneously, achieving higher survival rates and greater species diversity than manual monoculture planting.",
           "explanationVi": "Đoạn D khẳng định khi tuần hoàn nước biển tự nhiên quay lại, hạt giống trôi nổi theo thủy triều thường tự mọc lại (colonize the site spontaneously) mà không cần trồng thủ công.",
           "paraphrasePairs": [
-            { "questionPhrase": "establish themselves without manual planting", "passagePhrase": "colonize the site spontaneously" }
+            {
+              "questionPhrase": "establish themselves without manual planting",
+              "passagePhrase": "colonize the site spontaneously"
+            }
           ],
           "distractorNoteVi": "Từ 'spontaneously' chính là từ đồng nghĩa quan trọng của việc tự mọc không cần can thiệp trồng tay.",
           "strategyTipVi": "Chú ý các trạng từ mô tả cách thức như 'spontaneously' khi đối chiếu ý."
@@ -719,14 +898,22 @@
           "C. Thick concrete barriers seal coastal sediments against tidal movement.",
           "D. Mangrove trunks absorb carbon dioxide faster at night than during daylight."
         ],
-        "acceptedAnswers": ["B. Oxygen scarcity in flooded mud slows down breakdown by bacteria."],
+        "acceptedAnswers": [
+          "B. Oxygen scarcity in flooded mud slows down breakdown by bacteria."
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Because low oxygen levels slow bacterial decomposition, buried carbon can remain undisturbed in coastal sediments for centuries.",
           "explanationVi": "Đoạn B giải thích nồng độ oxy thấp (low oxygen levels) làm chậm quá trình phân hủy của vi khuẩn (slow bacterial decomposition), giúp carbon tồn tại hàng thế kỷ.",
           "paraphrasePairs": [
-            { "questionPhrase": "Oxygen scarcity", "passagePhrase": "low oxygen levels" },
-            { "questionPhrase": "breakdown by bacteria", "passagePhrase": "bacterial decomposition" }
+            {
+              "questionPhrase": "Oxygen scarcity",
+              "passagePhrase": "low oxygen levels"
+            },
+            {
+              "questionPhrase": "breakdown by bacteria",
+              "passagePhrase": "bacterial decomposition"
+            }
           ],
           "distractorNoteVi": "Đáp án A sai vì chất hữu cơ phân hủy vẫn rơi xuống bùn; C và D không có trong bài.",
           "strategyTipVi": "Tìm liên từ 'Because' ở giữa đoạn B để xác định cơ chế giữ carbon."
@@ -741,17 +928,25 @@
         "options": [
           "A. They receive direct annual salaries from European conservation charities.",
           "B. They save on chemical expenses and obtain higher certified selling prices.",
-          "C. They harvest mature mangrove timber every two years for furniture export.",
+          "C. They harvest mature mangrove timber every two years and export it to furniture manufacturers.",
           "D. They expand their ponds into neighboring upland rainforests."
         ],
-        "acceptedAnswers": ["B. They save on chemical expenses and obtain higher certified selling prices."],
+        "acceptedAnswers": [
+          "B. They save on chemical expenses and obtain higher certified selling prices."
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Although annual shrimp yields per hectare are lower than in intensive open ponds, farmers avoid expensive chemical inputs and often earn premium certification prices from European importers.",
           "explanationVi": "Đoạn E nêu rõ dù sản lượng thấp hơn nhưng nông dân tránh được chi phí hóa chất đắt đỏ và thường bán được giá chứng nhận cao hơn cho nhà nhập khẩu châu Âu.",
           "paraphrasePairs": [
-            { "questionPhrase": "save on chemical expenses", "passagePhrase": "avoid expensive chemical inputs" },
-            { "questionPhrase": "higher certified selling prices", "passagePhrase": "premium certification prices" }
+            {
+              "questionPhrase": "save on chemical expenses",
+              "passagePhrase": "avoid expensive chemical inputs"
+            },
+            {
+              "questionPhrase": "higher certified selling prices",
+              "passagePhrase": "premium certification prices"
+            }
           ],
           "distractorNoteVi": "Đáp án A bóp méo thông tin 'European importers' thành tiền trợ cấp từ tổ chức từ thiện.",
           "strategyTipVi": "Đọc vế chính đứng sau mệnh đề nhượng bộ 'Although annual shrimp yields per hectare are lower...'."
@@ -764,14 +959,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Field data shows that a 100-meter strip of mature mangroves can cut ______ by over 50 percent.",
         "wordLimit": 2,
-        "acceptedAnswers": ["wave height"],
+        "acceptedAnswers": [
+          "wave height"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "even a hundred-meter belt of mature mangroves can reduce wave height by more than half.",
           "explanationVi": "Đoạn A cho biết dải rừng ngập mặn rộng 100 mét có thể giảm chiều cao sóng (wave height) hơn một nửa.",
           "paraphrasePairs": [
-            { "questionPhrase": "over 50 percent", "passagePhrase": "more than half" },
-            { "questionPhrase": "strip", "passagePhrase": "belt" }
+            {
+              "questionPhrase": "over 50 percent",
+              "passagePhrase": "more than half"
+            },
+            {
+              "questionPhrase": "strip",
+              "passagePhrase": "belt"
+            }
           ],
           "distractorNoteVi": "Không điền 'storm surges' vì câu đo đạc cụ thể nói đến 'wave height'.",
           "strategyTipVi": "Chú ý cụm số liệu 'hundred-meter' và 'more than half' để định vị đúng từ."
@@ -784,13 +987,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Because of their high carbon storage capacity, mangrove forests are often termed ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["carbon sinks"],
+        "acceptedAnswers": [
+          "carbon sinks"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "earning these habitats the label blue carbon sinks.",
           "explanationVi": "Cụm gốc là 'blue carbon sinks' (3 từ), nhưng vì câu hỏi giới hạn tối đa HAI từ nên đáp án đúng giới hạn là 'carbon sinks'.",
           "paraphrasePairs": [
-            { "questionPhrase": "are often termed", "passagePhrase": "earning these habitats the label" }
+            {
+              "questionPhrase": "are often termed",
+              "passagePhrase": "earning these habitats the label"
+            }
           ],
           "distractorNoteVi": "Cẩn thận kiểm tra giới hạn 2 từ để không điền 'blue carbon sinks' (3 từ).",
           "strategyTipVi": "Luôn đếm lại số từ trong đáp án trước khi hoàn tất."
@@ -803,13 +1011,19 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Many early planting projects failed when organizers planted a ______ on wave-exposed beaches.",
         "wordLimit": 2,
-        "acceptedAnswers": ["single species", "commercial species"],
+        "acceptedAnswers": [
+          "single species",
+          "commercial species"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Volunteers frequently planted a single commercial species in neat rows along exposed sandy beaches where waves uprooted young saplings within months.",
           "explanationVi": "Trong đoạn D, cụm gốc là 'a single commercial species'. Sau mạo từ 'a' và giới hạn tối đa 2 từ, 'commercial species' hoặc 'single species' đều đúng nghĩa và đúng giới hạn.",
           "paraphrasePairs": [
-            { "questionPhrase": "wave-exposed beaches", "passagePhrase": "exposed sandy beaches" }
+            {
+              "questionPhrase": "wave-exposed beaches",
+              "passagePhrase": "exposed sandy beaches"
+            }
           ],
           "distractorNoteVi": "Tránh viết 'single commercial species' vì có 3 từ, vượt quá giới hạn 2 từ.",
           "strategyTipVi": "Giữ lại danh từ chính 'species' và một tính từ bổ nghĩa cốt lõi."
@@ -822,14 +1036,22 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt nguyên nhân suy thoái rừng ngập mặn (Đoạn C) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "In the late twentieth century, mangrove forests were cleared for cities, ports, and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["shrimp farming"],
+        "acceptedAnswers": [
+          "shrimp farming"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Rapid coastal urbanization, port expansion, and commercial shrimp farming cleared vast stretches of intertidal woodland.",
           "explanationVi": "Đoạn C liệt kê 3 nguyên nhân: đô thị hóa ven biển, mở rộng cảng và nghề nuôi tôm (shrimp farming).",
           "paraphrasePairs": [
-            { "questionPhrase": "cities", "passagePhrase": "coastal urbanization" },
-            { "questionPhrase": "ports", "passagePhrase": "port expansion" }
+            {
+              "questionPhrase": "cities",
+              "passagePhrase": "coastal urbanization"
+            },
+            {
+              "questionPhrase": "ports",
+              "passagePhrase": "port expansion"
+            }
           ],
           "distractorNoteVi": "Giới hạn 2 từ nên bỏ bớt tính từ 'commercial' và giữ 'shrimp farming'.",
           "strategyTipVi": "Theo dõi danh sách 3 mục song song ở câu thứ hai đoạn C."
@@ -842,13 +1064,19 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt nguyên nhân suy thoái rừng ngập mặn (Đoạn C) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Many shrimp ponds were later abandoned due to acidic soil and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["viral disease", "disease outbreaks"],
+        "acceptedAnswers": [
+          "viral disease",
+          "disease outbreaks"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "yet acidifying soils and viral disease outbreaks frequently forced operators to abandon ponds within a decade.",
           "explanationVi": "Đoạn C nêu hai nguyên nhân khiến người nuôi bỏ ao là đất bị axit hóa và các đợt bùng phát dịch bệnh do virus (viral disease outbreaks).",
           "paraphrasePairs": [
-            { "questionPhrase": "acidic soil", "passagePhrase": "acidifying soils" }
+            {
+              "questionPhrase": "acidic soil",
+              "passagePhrase": "acidifying soils"
+            }
           ],
           "distractorNoteVi": "Không chép cả 3 từ 'viral disease outbreaks' vì giới hạn tối đa là 2 từ.",
           "strategyTipVi": "Tìm danh từ ghép 2 từ đi sau 'acidifying soils and'."
@@ -861,13 +1089,19 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "What physical part of mangrove trees creates friction to slow down storm surges?",
         "wordLimit": 3,
-        "acceptedAnswers": ["prop roots", "dense prop roots"],
+        "acceptedAnswers": [
+          "prop roots",
+          "dense prop roots"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "dense mangrove prop roots create friction that dissipates incoming storm surges.",
           "explanationVi": "Đoạn A cho biết hệ thống rễ chống (prop roots) tạo ra ma sát làm tiêu tán sóng bão.",
           "paraphrasePairs": [
-            { "questionPhrase": "slow down storm surges", "passagePhrase": "dissipates incoming storm surges" }
+            {
+              "questionPhrase": "slow down storm surges",
+              "passagePhrase": "dissipates incoming storm surges"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'trunks and branches' được nhắc ở đoạn B về rừng trên cạn.",
           "strategyTipVi": "Tìm chủ ngữ trực tiếp đứng trước động từ 'create friction'."
@@ -880,13 +1114,20 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "What minimum percentage of a pond must remain covered by mangroves in the integrated farming model?",
         "wordLimit": 3,
-        "acceptedAnswers": ["fifty percent", "50%", "50 percent"],
+        "acceptedAnswers": [
+          "fifty percent",
+          "50%",
+          "50 percent"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "farmers maintain at least fifty percent of each pond area under mangrove canopy while raising shrimp in the surrounding shaded channels",
           "explanationVi": "Đoạn E quy định nông dân phải duy trì ít nhất năm mươi phần trăm (fifty percent) diện tích mỗi ao dưới tán rừng ngập mặn.",
           "paraphrasePairs": [
-            { "questionPhrase": "minimum", "passagePhrase": "at least" }
+            {
+              "questionPhrase": "minimum",
+              "passagePhrase": "at least"
+            }
           ],
           "distractorNoteVi": "Chú ý từ 'fifty percent' viết bằng chữ trong bài đọc.",
           "strategyTipVi": "Tìm cụm chỉ mức tối thiểu 'at least' trong đoạn E."
@@ -940,14 +1181,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Vendors claim that automated screening helps stop tired human recruiters from grading later resumes harshly.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Vendors argue that algorithmic triage accelerates hiring cycles and prevents human fatigue from unfairly penalizing resumes reviewed late in the afternoon.",
           "explanationVi": "Đoạn A cho biết các nhà cung cấp phần mềm lập luận công cụ thuật toán ngăn sự mệt mỏi của con người làm bất lợi cho hồ sơ xem vào cuối buổi chiều.",
           "paraphrasePairs": [
-            { "questionPhrase": "tired human recruiters", "passagePhrase": "human fatigue" },
-            { "questionPhrase": "grading later resumes harshly", "passagePhrase": "unfairly penalizing resumes reviewed late in the afternoon" }
+            {
+              "questionPhrase": "tired human recruiters",
+              "passagePhrase": "human fatigue"
+            },
+            {
+              "questionPhrase": "grading later resumes harshly",
+              "passagePhrase": "unfairly penalizing resumes reviewed late in the afternoon"
+            }
           ],
           "distractorNoteVi": "Chú ý câu hỏi hỏi về tuyên bố của 'Vendors' (nhà cung cấp), không phải kết luận của tác giả.",
           "strategyTipVi": "Đối chiếu đúng chủ thể phát ngôn ('Vendors argue') trước khi kết luận."
@@ -959,14 +1208,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Removing gender labels from training files guarantees that an algorithm cannot detect an applicant's gender.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Even when gender labels are explicitly deleted from the dataset, models quickly infer demographic traits through subtle linguistic clues.",
           "explanationVi": "Đoạn B khẳng định ngay cả khi nhãn giới tính bị xóa rõ ràng khỏi dữ liệu, mô hình vẫn suy luận ra đặc điểm nhân khẩu học qua manh mối ngôn ngữ tinh vi.",
           "paraphrasePairs": [
-            { "questionPhrase": "Removing gender labels", "passagePhrase": "gender labels are explicitly deleted" },
-            { "questionPhrase": "detect an applicant's gender", "passagePhrase": "infer demographic traits" }
+            {
+              "questionPhrase": "Removing gender labels",
+              "passagePhrase": "gender labels are explicitly deleted"
+            },
+            {
+              "questionPhrase": "detect an applicant's gender",
+              "passagePhrase": "infer demographic traits"
+            }
           ],
           "distractorNoteVi": "Đừng bị lừa bởi động từ 'guarantees' trong câu hỏi khi đoạn văn dùng cấu trúc 'Even when...'.",
           "strategyTipVi": "Tìm câu cuối đoạn B để kiểm tra hiệu quả thực tế của việc xóa nhãn giới tính."
@@ -978,7 +1235,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Employers in New York City must pay substantial fines if applicants decline automated screening.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": null,
@@ -994,14 +1253,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Some leading employers now restrict hiring software to checking mandatory qualifications like licenses.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "leading employers increasingly confine software to basic eligibility checks such as verifying required professional licenses.",
           "explanationVi": "Đoạn E nêu các nhà tuyển dụng hàng đầu ngày càng giới hạn phần mềm ở khâu kiểm tra điều kiện cơ bản như xác minh chứng chỉ hành nghề bắt buộc.",
           "paraphrasePairs": [
-            { "questionPhrase": "restrict hiring software to", "passagePhrase": "confine software to" },
-            { "questionPhrase": "mandatory qualifications", "passagePhrase": "required professional licenses" }
+            {
+              "questionPhrase": "restrict hiring software to",
+              "passagePhrase": "confine software to"
+            },
+            {
+              "questionPhrase": "mandatory qualifications",
+              "passagePhrase": "required professional licenses"
+            }
           ],
           "distractorNoteVi": "Cụm 'confine software to' đồng nghĩa trực tiếp với 'restrict ... to'.",
           "strategyTipVi": "Tìm động từ diễn đạt sự giới hạn phạm vi sử dụng phần mềm trong đoạn E."
@@ -1019,14 +1286,22 @@
           "C. Candidates living close to offices tend to demand higher starting salaries.",
           "D. Postal codes are frequently mistyped when applicants upload PDF files."
         ],
-        "acceptedAnswers": ["B. Residential location often overlaps with socioeconomic status and ethnicity."],
+        "acceptedAnswers": [
+          "B. Residential location often overlaps with socioeconomic status and ethnicity."
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "In segregated metropolitan areas, however, geography correlates closely with household income and ethnic background, meaning a distance penalty can systematically exclude qualified minority candidates.",
           "explanationVi": "Đoạn C giải thích yếu tố địa lý tương quan chặt chẽ với thu nhập hộ gia đình và sắc tộc, khiến việc trừ điểm khoảng cách vô tình loại bỏ ứng viên thiểu số đủ năng lực.",
           "paraphrasePairs": [
-            { "questionPhrase": "Residential location", "passagePhrase": "geography" },
-            { "questionPhrase": "socioeconomic status and ethnicity", "passagePhrase": "household income and ethnic background" }
+            {
+              "questionPhrase": "Residential location",
+              "passagePhrase": "geography"
+            },
+            {
+              "questionPhrase": "socioeconomic status and ethnicity",
+              "passagePhrase": "household income and ethnic background"
+            }
           ],
           "distractorNoteVi": "Các đáp án A, C, D là chi tiết bịa đặt không có trong bài đọc.",
           "strategyTipVi": "Tìm liên từ 'however' sau phần nói về 'commute distances' ở đoạn C."
@@ -1044,13 +1319,18 @@
           "C. Hybrid human-and-algorithm screening tools may escape strict oversight.",
           "D. Applicants rarely read advance notices sent before screening."
         ],
-        "acceptedAnswers": ["C. Hybrid human-and-algorithm screening tools may escape strict oversight."],
+        "acceptedAnswers": [
+          "C. Hybrid human-and-algorithm screening tools may escape strict oversight."
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Nevertheless, legal scholars point out that audit rules often apply narrowly to fully automated decisions while leaving hybrid scoring tools lightly supervised.",
           "explanationVi": "Đoạn D ghi nhận giới luật học chỉ ra quy định kiểm định thường chỉ áp dụng cho quyết định hoàn toàn tự động, còn công cụ chấm điểm kết hợp (hybrid) chỉ được giám sát nhẹ.",
           "paraphrasePairs": [
-            { "questionPhrase": "escape strict oversight", "passagePhrase": "leaving hybrid scoring tools lightly supervised" }
+            {
+              "questionPhrase": "escape strict oversight",
+              "passagePhrase": "leaving hybrid scoring tools lightly supervised"
+            }
           ],
           "distractorNoteVi": "Chú ý từ nối 'Nevertheless' ở cuối đoạn D báo hiệu hạn chế của luật.",
           "strategyTipVi": "Tìm đúng chủ thể 'legal scholars' ở câu cuối đoạn D."
@@ -1063,13 +1343,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Automated resume screening programs depend on ______ to extract skills and job titles from uploaded CVs.",
         "wordLimit": 2,
-        "acceptedAnswers": ["language processing"],
+        "acceptedAnswers": [
+          "language processing"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "human resources departments increasingly deploy automated screening software powered by natural language processing.",
           "explanationVi": "Cụm gốc là 'natural language processing' (3 từ). Do câu hỏi giới hạn tối đa 2 từ nên 'language processing' là đáp án nằm trong giới hạn từ.",
           "paraphrasePairs": [
-            { "questionPhrase": "depend on", "passagePhrase": "powered by" }
+            {
+              "questionPhrase": "depend on",
+              "passagePhrase": "powered by"
+            }
           ],
           "distractorNoteVi": "Cẩn thận đếm từ: 'natural language processing' có 3 từ, vượt quá giới hạn 2 từ.",
           "strategyTipVi": "Khi cụm kỹ thuật dài 3 từ mà giới hạn là 2 từ, giữ phần danh từ lõi ở cuối cụm."
@@ -1082,13 +1367,19 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Machine-learning hiring tools detect patterns in an employer's ______ rather than applying abstract fairness rules.",
         "wordLimit": 2,
-        "acceptedAnswers": ["hiring records", "historical records"],
+        "acceptedAnswers": [
+          "hiring records",
+          "historical records"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "instead, they identify statistical patterns in historical hiring records provided by the employer.",
           "explanationVi": "Đoạn B nói mô hình tìm quy luật thống kê trong hồ sơ tuyển dụng lịch sử (historical hiring records). Với giới hạn 2 từ, 'hiring records' là chính xác nhất.",
           "paraphrasePairs": [
-            { "questionPhrase": "detect patterns", "passagePhrase": "identify statistical patterns" }
+            {
+              "questionPhrase": "detect patterns",
+              "passagePhrase": "identify statistical patterns"
+            }
           ],
           "distractorNoteVi": "Tránh viết cả 3 từ 'historical hiring records'.",
           "strategyTipVi": "Xác định cụm danh từ đứng sau giới từ 'in' và giữ phần danh từ ghép 2 từ."
@@ -1101,14 +1392,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Software creators sometimes release ______ to clarify dataset limits and weak points.",
         "wordLimit": 2,
-        "acceptedAnswers": ["model cards"],
+        "acceptedAnswers": [
+          "model cards"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Software developers have also begun publishing model cards that document training data boundaries and known failure modes.",
           "explanationVi": "Đoạn D cho biết các nhà phát triển bắt đầu công bố 'model cards' (thẻ mô tả mô hình) để ghi nhận giới hạn dữ liệu và lỗi đã biết.",
           "paraphrasePairs": [
-            { "questionPhrase": "release", "passagePhrase": "publishing" },
-            { "questionPhrase": "dataset limits", "passagePhrase": "training data boundaries" }
+            {
+              "questionPhrase": "release",
+              "passagePhrase": "publishing"
+            },
+            {
+              "questionPhrase": "dataset limits",
+              "passagePhrase": "training data boundaries"
+            }
           ],
           "distractorNoteVi": "Không điền 'bias audits' vì đó là việc do bên thứ ba thực hiện.",
           "strategyTipVi": "Tìm tân ngữ trực tiếp của động từ 'publishing' trong đoạn D."
@@ -1121,13 +1420,18 @@
         "instructionVi": "Hoàn thành tóm tắt giải pháp cải thiện tuyển dụng (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Economists note that consistent hiring judgments require clear scoring rubrics, work-sample tests, and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["structured interviews"],
+        "acceptedAnswers": [
+          "structured interviews"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "When organizations adopt structured interviews, standardized work-sample tests, and clearly defined scoring rubrics, both human reviewers and supporting algorithms make more consistent judgments.",
           "explanationVi": "Đoạn E liệt kê 3 công cụ: phỏng vấn có cấu trúc (structured interviews), bài kiểm tra mẫu công việc chuẩn hóa và thang chấm rõ ràng.",
           "paraphrasePairs": [
-            { "questionPhrase": "clear scoring rubrics", "passagePhrase": "clearly defined scoring rubrics" }
+            {
+              "questionPhrase": "clear scoring rubrics",
+              "passagePhrase": "clearly defined scoring rubrics"
+            }
           ],
           "distractorNoteVi": "Hai mục còn lại đã xuất hiện trong câu hỏi nên mục thiếu là 'structured interviews'.",
           "strategyTipVi": "Đối chiếu danh sách liệt kê 3 yếu tố ở câu thứ hai đoạn E."
@@ -1140,13 +1444,18 @@
         "instructionVi": "Hoàn thành tóm tắt giải pháp cải thiện tuyển dụng (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Keeping final shortlisting under ______ protects applicants who took caregiving breaks or non-traditional paths.",
         "wordLimit": 2,
-        "acceptedAnswers": ["human oversight"],
+        "acceptedAnswers": [
+          "human oversight"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Final shortlisting remains under transparent human oversight, ensuring that unconventional career paths, career breaks for caregiving, and transferable skills receive fair consideration.",
           "explanationVi": "Đoạn E nhấn mạnh danh sách rút gọn cuối cùng nằm dưới sự giám sát minh bạch của con người (transparent human oversight). Với giới hạn 2 từ, 'human oversight' là chuẩn xác.",
           "paraphrasePairs": [
-            { "questionPhrase": "non-traditional paths", "passagePhrase": "unconventional career paths" }
+            {
+              "questionPhrase": "non-traditional paths",
+              "passagePhrase": "unconventional career paths"
+            }
           ],
           "distractorNoteVi": "Giới hạn tối đa 2 từ nên bỏ tính từ 'transparent'.",
           "strategyTipVi": "Tìm cụm danh từ sau giới từ 'under' ở câu cuối đoạn E."
@@ -1159,13 +1468,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Apart from facial expressions, what speech feature do automated video-interview tools evaluate?",
         "wordLimit": 3,
-        "acceptedAnswers": ["vocal cadence"],
+        "acceptedAnswers": [
+          "vocal cadence"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "automated video-interview analyzers that score facial expressions and vocal cadence risk disadvantaging applicants with speech impediments, regional accents, or neurodivergent communication styles.",
           "explanationVi": "Đoạn C nêu công cụ phân tích phỏng vấn video chấm điểm biểu cảm khuôn mặt và nhịp điệu giọng nói (vocal cadence).",
           "paraphrasePairs": [
-            { "questionPhrase": "evaluate", "passagePhrase": "score" }
+            {
+              "questionPhrase": "evaluate",
+              "passagePhrase": "score"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'regional accents' vì đó là nhóm ứng viên chịu bất lợi.",
           "strategyTipVi": "Tìm cặp song song 'facial expressions and ...' sau động từ 'score'."
@@ -1178,13 +1492,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "What kind of university-related phrases might cause an algorithm trained on male-dominated data to downgrade a CV?",
         "wordLimit": 3,
-        "acceptedAnswers": ["women's colleges"],
+        "acceptedAnswers": [
+          "women's colleges"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "an algorithm trained on those files may downgrade resumes containing words associated with women's colleges or female sports clubs.",
           "explanationVi": "Đoạn B đưa ví dụ từ ngữ liên quan đến các trường đại học dành cho nữ (women's colleges).",
           "paraphrasePairs": [
-            { "questionPhrase": "university-related phrases", "passagePhrase": "words associated with women's colleges" }
+            {
+              "questionPhrase": "university-related phrases",
+              "passagePhrase": "words associated with women's colleges"
+            }
           ],
           "distractorNoteVi": "Câu hỏi hỏi yếu tố liên quan đại học ('university-related'), nên chọn 'women's colleges' thay vì 'female sports clubs'.",
           "strategyTipVi": "Chú ý từ khóa định hướng 'university-related' để chọn đúng một trong hai ví dụ."
@@ -1238,13 +1557,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Forest kindergartens cancel all outdoor activities whenever rain or winter weather arrives.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Children aged three to six spend the majority of their school day outdoors in almost every season, wearing waterproof overalls during rain or insulated layers in winter.",
           "explanationVi": "Đoạn A nói trẻ dành phần lớn thời gian học ngoài trời gần như mọi mùa, mặc đồ chống thấm khi mưa và áo giữ nhiệt vào mùa đông, trái ngược với việc hủy hoạt động.",
           "paraphrasePairs": [
-            { "questionPhrase": "whenever rain or winter weather arrives", "passagePhrase": "during rain or insulated layers in winter" }
+            {
+              "questionPhrase": "whenever rain or winter weather arrives",
+              "passagePhrase": "during rain or insulated layers in winter"
+            }
           ],
           "distractorNoteVi": "Không nhầm với đoạn D nói về nắng nóng gay gắt và ô nhiễm không khí ở vùng cận nhiệt đới.",
           "strategyTipVi": "Đối chiếu hành động trong mưa và mùa đông ở câu thứ hai đoạn A."
@@ -1256,14 +1580,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "In the Munich comparative study, children in woodland preschools took fewer sick days during winter than indoor pupils.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "children enrolled in woodland programs scored significantly higher on obstacle-course coordination tests and recorded fewer minor sick days over winter than peers attending indoor centers.",
           "explanationVi": "Đoạn B nêu rõ trẻ tham gia chương trình trong rừng ghi nhận ít ngày nghỉ ốm nhẹ vào mùa đông hơn so với bạn học ở cơ sở trong nhà.",
           "paraphrasePairs": [
-            { "questionPhrase": "took fewer sick days", "passagePhrase": "recorded fewer minor sick days" },
-            { "questionPhrase": "indoor pupils", "passagePhrase": "peers attending indoor centers" }
+            {
+              "questionPhrase": "took fewer sick days",
+              "passagePhrase": "recorded fewer minor sick days"
+            },
+            {
+              "questionPhrase": "indoor pupils",
+              "passagePhrase": "peers attending indoor centers"
+            }
           ],
           "distractorNoteVi": "Cẩn thận đọc đủ cả hai vế của câu ghép có chữ 'and' ở đoạn B.",
           "strategyTipVi": "Tìm tên thành phố Munich để xác định đúng câu chứa kết quả so sánh."
@@ -1275,7 +1607,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "German federal law requires every public preschool to include at least two woodland mornings per week.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": null,
@@ -1291,13 +1625,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "In Seoul and Singapore, hybrid preschool pupils struggled with reading readiness when starting primary school.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Early evaluations show no disadvantage in reading readiness among hybrid pupils when entering primary school, alongside noticeable gains in sustained attention during group tasks.",
           "explanationVi": "Đoạn E khẳng định đánh giá ban đầu không cho thấy bất lợi nào về khả năng sẵn sàng đọc (no disadvantage in reading readiness) khi vào tiểu học, trái với 'struggled'.",
           "paraphrasePairs": [
-            { "questionPhrase": "starting primary school", "passagePhrase": "entering primary school" }
+            {
+              "questionPhrase": "starting primary school",
+              "passagePhrase": "entering primary school"
+            }
           ],
           "distractorNoteVi": "Đừng nhầm nỗi lo của phụ huynh ở đoạn D với kết quả đánh giá thực tế ở đoạn E.",
           "strategyTipVi": "Phân biệt nỗi lo dự đoán ('parents also worry') với kết quả thực nghiệm ('Early evaluations show')."
@@ -1313,16 +1652,24 @@
           "A. Natural materials require no maintenance budget from local municipalities.",
           "B. Plastic toys often contain chemicals banned in Scandinavian schools.",
           "C. Open-ended natural environments encourage more curiosity and joint problem-solving.",
-          "D. Fallen branches help young children learn to read alphabet letters faster."
+          "D. Fallen branches help young children learn to read alphabet letters faster than plastic toys do."
         ],
-        "acceptedAnswers": ["C. Open-ended natural environments encourage more curiosity and joint problem-solving."],
+        "acceptedAnswers": [
+          "C. Open-ended natural environments encourage more curiosity and joint problem-solving."
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Proponents contend that unscripted natural terrain stimulates curiosity and cooperative problem-solving more effectively than manufactured plastic toys designed for a single predictable function.",
           "explanationVi": "Đoạn A nêu người ủng hộ cho rằng địa hình tự nhiên không gò bó kích thích sự tò mò và giải quyết vấn đề hợp tác hiệu quả hơn đồ chơi nhựa thiết kế sẵn một chức năng.",
           "paraphrasePairs": [
-            { "questionPhrase": "supporters", "passagePhrase": "Proponents" },
-            { "questionPhrase": "joint problem-solving", "passagePhrase": "cooperative problem-solving" }
+            {
+              "questionPhrase": "supporters",
+              "passagePhrase": "Proponents"
+            },
+            {
+              "questionPhrase": "joint problem-solving",
+              "passagePhrase": "cooperative problem-solving"
+            }
           ],
           "distractorNoteVi": "Đáp án A, B, D đều đưa chi tiết không có trong đoạn A.",
           "strategyTipVi": "Đọc câu cuối đoạn A nơi xuất hiện động từ nêu quan điểm 'contend'."
@@ -1340,14 +1687,22 @@
           "C. Teachers refuse to supervise excursions during rainy seasons.",
           "D. Primary schools prohibit outdoor graduates from taking literacy exams."
         ],
-        "acceptedAnswers": ["B. Buying specialized outdoor weather clothing can be costly without shared gear."],
+        "acceptedAnswers": [
+          "B. Buying specialized outdoor weather clothing can be costly without shared gear."
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Furthermore, preparing young children for extreme weather imposes extra clothing costs on low-income households unless schools maintain shared gear libraries.",
           "explanationVi": "Đoạn D giải thích việc chuẩn bị trang phục cho thời tiết khắc nghiệt tạo thêm chi phí quần áo cho hộ thu nhập thấp nếu trường không có kho đồ dùng chung.",
           "paraphrasePairs": [
-            { "questionPhrase": "low-income families", "passagePhrase": "low-income households" },
-            { "questionPhrase": "shared gear", "passagePhrase": "shared gear libraries" }
+            {
+              "questionPhrase": "low-income families",
+              "passagePhrase": "low-income households"
+            },
+            {
+              "questionPhrase": "shared gear",
+              "passagePhrase": "shared gear libraries"
+            }
           ],
           "distractorNoteVi": "Chú ý từ 'unless' chỉ điều kiện miễn trừ chi phí nếu có kho đồ chung.",
           "strategyTipVi": "Quét từ khóa 'low-income' trong đoạn D để đọc đúng câu."
@@ -1360,13 +1715,20 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Walking on irregular woodland trails helps young children improve their coordination and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["core strength", "spatial awareness", "balance"],
+        "acceptedAnswers": [
+          "core strength",
+          "spatial awareness",
+          "balance"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Uneven forest paths, slippery tree roots, and rocky slopes continuously challenge young children's balance, core strength, and spatial awareness.",
           "explanationVi": "Đoạn B liệt kê ba yếu tố thể chất được rèn luyện qua đường rừng gồ ghề: balance, core strength và spatial awareness.",
           "paraphrasePairs": [
-            { "questionPhrase": "irregular woodland trails", "passagePhrase": "Uneven forest paths" }
+            {
+              "questionPhrase": "irregular woodland trails",
+              "passagePhrase": "Uneven forest paths"
+            }
           ],
           "distractorNoteVi": "Không điền 'sick days' vì đó là kết quả so sánh y tế ở câu sau.",
           "strategyTipVi": "Đọc danh sách các kỹ năng vận động ngay sau 'Uneven forest paths'."
@@ -1379,14 +1741,23 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Constant airflow outdoors reduces children's exposure to ______ compared with closed classrooms.",
         "wordLimit": 2,
-        "acceptedAnswers": ["respiratory viruses", "airborne viruses"],
+        "acceptedAnswers": [
+          "respiratory viruses",
+          "airborne viruses"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Researchers attribute lower seasonal illness rates partly to constant fresh-air circulation, which reduces the concentration of airborne respiratory viruses compared with crowded enclosed rooms.",
           "explanationVi": "Đoạn B giải thích lưu thông không khí tươi liên tục làm giảm nồng độ virus đường hô hấp trong không khí (airborne respiratory viruses). Giới hạn 2 từ nên 'respiratory viruses' là chuẩn xác.",
           "paraphrasePairs": [
-            { "questionPhrase": "Constant airflow", "passagePhrase": "constant fresh-air circulation" },
-            { "questionPhrase": "closed classrooms", "passagePhrase": "enclosed rooms" }
+            {
+              "questionPhrase": "Constant airflow",
+              "passagePhrase": "constant fresh-air circulation"
+            },
+            {
+              "questionPhrase": "closed classrooms",
+              "passagePhrase": "enclosed rooms"
+            }
           ],
           "distractorNoteVi": "Cẩn thận bỏ tính từ 'airborne' để không vượt giới hạn 2 từ.",
           "strategyTipVi": "Kiểm tra số từ và giữ danh từ ghép chính 'respiratory viruses'."
@@ -1399,14 +1770,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "To prevent parents from viewing outdoor risk as carelessness, educators must clarify ______ and supervision ratios.",
         "wordLimit": 2,
-        "acceptedAnswers": ["safety protocols"],
+        "acceptedAnswers": [
+          "safety protocols"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Critics nonetheless warn that urban families sometimes misinterpret risky play as negligence unless teachers clearly explain strict supervision ratios and safety protocols.",
           "explanationVi": "Đoạn C nêu giáo viên cần giải thích rõ tỷ lệ giám sát nghiêm ngặt và quy trình an toàn (safety protocols).",
           "paraphrasePairs": [
-            { "questionPhrase": "carelessness", "passagePhrase": "negligence" },
-            { "questionPhrase": "clarify", "passagePhrase": "clearly explain" }
+            {
+              "questionPhrase": "carelessness",
+              "passagePhrase": "negligence"
+            },
+            {
+              "questionPhrase": "clarify",
+              "passagePhrase": "clearly explain"
+            }
           ],
           "distractorNoteVi": "Cụm 'supervision ratios' đã được đưa vào câu hỏi nên phần còn thiếu là 'safety protocols'.",
           "strategyTipVi": "Tìm danh từ đi cặp cùng 'supervision ratios' ở cuối đoạn C."
@@ -1419,13 +1798,19 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt về mô hình kết hợp (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "In hybrid urban preschools, children spend three mornings on ______ in nearby parks.",
         "wordLimit": 2,
-        "acceptedAnswers": ["park excursions", "guided excursions"],
+        "acceptedAnswers": [
+          "park excursions",
+          "guided excursions"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "participating kindergartens reserve three mornings each week for guided park excursions while dedicating afternoon hours to phonics, storytelling, and quiet rest inside climate-controlled classrooms.",
           "explanationVi": "Đoạn E cho biết các trường dành ba buổi sáng mỗi tuần cho các chuyến tham quan công viên có hướng dẫn (guided park excursions). Với giới hạn 2 từ, 'park excursions' khớp ngữ pháp.",
           "paraphrasePairs": [
-            { "questionPhrase": "spend three mornings on", "passagePhrase": "reserve three mornings each week for" }
+            {
+              "questionPhrase": "spend three mornings on",
+              "passagePhrase": "reserve three mornings each week for"
+            }
           ],
           "distractorNoteVi": "Đáp án gốc 'guided park excursions' có 3 từ, vượt giới hạn 2 từ.",
           "strategyTipVi": "Loại bỏ tính từ mở đầu nếu cụm gốc dài 3 từ mà giới hạn là 2 từ."
@@ -1438,13 +1823,18 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt về mô hình kết hợp (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Afternoon sessions take place indoors for activities such as storytelling, rest, and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["phonics"],
+        "acceptedAnswers": [
+          "phonics"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "while dedicating afternoon hours to phonics, storytelling, and quiet rest inside climate-controlled classrooms.",
           "explanationVi": "Đoạn E liệt kê ba hoạt động buổi chiều: ngữ âm (phonics), kể chuyện và nghỉ ngơi yên tĩnh.",
           "paraphrasePairs": [
-            { "questionPhrase": "Afternoon sessions", "passagePhrase": "afternoon hours" }
+            {
+              "questionPhrase": "Afternoon sessions",
+              "passagePhrase": "afternoon hours"
+            }
           ],
           "distractorNoteVi": "Hai hoạt động 'storytelling' và 'rest' đã xuất hiện trong câu hỏi.",
           "strategyTipVi": "Khoanh tròn những mục đã có trong câu hỏi để tìm đúng mục còn lại trong danh sách."
@@ -1457,13 +1847,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "What natural items do forest kindergarten children count when practicing basic arithmetic?",
         "wordLimit": 3,
-        "acceptedAnswers": ["pinecones"],
+        "acceptedAnswers": [
+          "pinecones"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "pupils build shelters from fallen branches, observe insects beneath damp logs, and count pinecones for early arithmetic.",
           "explanationVi": "Đoạn A cho biết học sinh đếm quả thông (pinecones) để làm quen môn số học sớm.",
           "paraphrasePairs": [
-            { "questionPhrase": "basic arithmetic", "passagePhrase": "early arithmetic" }
+            {
+              "questionPhrase": "basic arithmetic",
+              "passagePhrase": "early arithmetic"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'fallen branches' (dùng dựng lều) hay 'insects' (để quan sát).",
           "strategyTipVi": "Quét từ khóa 'arithmetic' trong đoạn A để tìm tân ngữ của động từ 'count'."
@@ -1476,14 +1871,22 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Besides reading readiness, what skill showed clear improvement among hybrid preschool students in group work?",
         "wordLimit": 3,
-        "acceptedAnswers": ["sustained attention"],
+        "acceptedAnswers": [
+          "sustained attention"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Early evaluations show no disadvantage in reading readiness among hybrid pupils when entering primary school, alongside noticeable gains in sustained attention during group tasks.",
           "explanationVi": "Đoạn E ghi nhận sự tiến bộ rõ rệt ở khả năng duy trì tập trung (sustained attention) trong các nhiệm vụ nhóm.",
           "paraphrasePairs": [
-            { "questionPhrase": "clear improvement", "passagePhrase": "noticeable gains" },
-            { "questionPhrase": "group work", "passagePhrase": "group tasks" }
+            {
+              "questionPhrase": "clear improvement",
+              "passagePhrase": "noticeable gains"
+            },
+            {
+              "questionPhrase": "group work",
+              "passagePhrase": "group tasks"
+            }
           ],
           "distractorNoteVi": "Không lặp lại 'reading readiness' vì câu hỏi đã dùng 'Besides reading readiness'.",
           "strategyTipVi": "Tìm danh từ đứng sau cụm 'noticeable gains in' ở đoạn E."
@@ -1537,13 +1940,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "In regions with widespread solar power, electricity demand falls sharply as commuters arrive home in the late afternoon.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "solar generation drops sharply just as commuters return home and switch on cooking appliances and air conditioners.",
           "explanationVi": "Đoạn A nói sản lượng điện mặt trời (solar generation) giảm mạnh vào cuối buổi chiều đúng lúc nhu cầu tăng lên khi người dân về nhà bật bếp và điều hòa, chứ không phải nhu cầu giảm.",
           "paraphrasePairs": [
-            { "questionPhrase": "arrive home", "passagePhrase": "return home" }
+            {
+              "questionPhrase": "arrive home",
+              "passagePhrase": "return home"
+            }
           ],
           "distractorNoteVi": "Cẩn thận không nhầm 'solar generation drops' thành 'electricity demand falls'.",
           "strategyTipVi": "Xác định rõ chủ ngữ của động từ 'drops sharply' trong đoạn A."
@@ -1555,13 +1963,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "LFP batteries react more rapidly to sudden grid frequency drops than mechanical generators.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Because batteries respond within milliseconds to frequency drops, grid operators also value them for stabilizing voltage fluctuations faster than spinning mechanical generators.",
           "explanationVi": "Đoạn B khẳng định pin LFP phản hồi trong vài mili-giây và ổn định biến động nhanh hơn các máy phát điện cơ học đang quay.",
           "paraphrasePairs": [
-            { "questionPhrase": "react more rapidly", "passagePhrase": "respond within milliseconds ... faster than" }
+            {
+              "questionPhrase": "react more rapidly",
+              "passagePhrase": "respond within milliseconds ... faster than"
+            }
           ],
           "distractorNoteVi": "Đừng bỏ qua câu cuối đoạn B sau khi đã đọc về ưu điểm không chứa coban.",
           "strategyTipVi": "Tìm so sánh hơn với 'mechanical generators' ở cuối đoạn B."
@@ -1573,7 +1986,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "South Australia currently operates more LFP battery capacity than California and Texas combined.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": null,
@@ -1589,13 +2004,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Building new high-voltage transmission lines generally takes less time than assembling battery containers on site.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Upgrading aging substations and building high-voltage transmission corridors often takes far longer than assembling battery containers on site.",
           "explanationVi": "Đoạn E viết việc nâng cấp trạm biến áp và xây dựng hành lang truyền tải cao thế thường mất nhiều thời gian hơn hẳn (takes far longer than) so với lắp đặt container pin tại chỗ.",
           "paraphrasePairs": [
-            { "questionPhrase": "high-voltage transmission lines", "passagePhrase": "high-voltage transmission corridors" }
+            {
+              "questionPhrase": "high-voltage transmission lines",
+              "passagePhrase": "high-voltage transmission corridors"
+            }
           ],
           "distractorNoteVi": "Câu hỏi đảo ngược hướng so sánh từ 'far longer' thành 'less time'.",
           "strategyTipVi": "Gạch chân cụm so sánh 'longer than' hoặc 'less than' để tránh đọc ngược."
@@ -1611,16 +2031,24 @@
           "A. They generate zero heat while charging during summer afternoons.",
           "B. They possess higher thermal stability and lower fire risk in dense racks.",
           "C. They can be submerged underwater inside coastal shipping ports.",
-          "D. They automatically shut down regional substations before storms."
+          "D. They automatically shut down regional substations before storms can damage the battery racks."
         ],
-        "acceptedAnswers": ["B. They possess higher thermal stability and lower fire risk in dense racks."],
+        "acceptedAnswers": [
+          "B. They possess higher thermal stability and lower fire risk in dense racks."
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "LFP cells contain no scarce cobalt and exhibit far greater thermal stability, reducing the risk of runaway fires inside tightly packed shipping-container banks.",
           "explanationVi": "Đoạn B nêu pin LFP có độ ổn định nhiệt cao hơn nhiều, giúp giảm nguy cơ cháy lan trong các dãy container xếp sát nhau.",
           "paraphrasePairs": [
-            { "questionPhrase": "higher thermal stability", "passagePhrase": "far greater thermal stability" },
-            { "questionPhrase": "lower fire risk", "passagePhrase": "reducing the risk of runaway fires" }
+            {
+              "questionPhrase": "higher thermal stability",
+              "passagePhrase": "far greater thermal stability"
+            },
+            {
+              "questionPhrase": "lower fire risk",
+              "passagePhrase": "reducing the risk of runaway fires"
+            }
           ],
           "distractorNoteVi": "Đáp án C sai vì 'shipping-container banks' chỉ thùng container chứa pin chứ không phải cảng biển.",
           "strategyTipVi": "Đối chiếu cụm so sánh 'Unlike nickel-manganese-cobalt chemistries...' ở đoạn B."
@@ -1638,13 +2066,18 @@
           "C. Utility companies are legally prohibited from stacking racks more than two meters high.",
           "D. Wind turbines cannot recharge batteries during daylight hours."
         ],
-        "acceptedAnswers": ["B. Expanding battery capacity for multi-day output would be excessively expensive."],
+        "acceptedAnswers": [
+          "B. Expanding battery capacity for multi-day output would be excessively expensive."
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "However, stretching battery duration across an entire calm, overcast winter week would require multiplying the number of expensive battery racks, making electricity prohibitively costly.",
           "explanationVi": "Đoạn C giải thích việc kéo dài thời gian cấp điện qua cả tuần mùa đông ít gió và nhiều mây đòi hỏi nhân lên số lượng giá pin đắt đỏ, khiến giá điện quá cao.",
           "paraphrasePairs": [
-            { "questionPhrase": "excessively expensive", "passagePhrase": "prohibitively costly" }
+            {
+              "questionPhrase": "excessively expensive",
+              "passagePhrase": "prohibitively costly"
+            }
           ],
           "distractorNoteVi": "Đáp án A suy diễn từ chữ 'winter week' dù đoạn văn không nói pin bị đóng băng.",
           "strategyTipVi": "Tìm hậu quả kinh tế đi sau 'However, stretching battery duration...'."
@@ -1657,14 +2090,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Before batteries became widespread, power companies met sudden evening demand spikes using ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["gas turbines"],
+        "acceptedAnswers": [
+          "gas turbines"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Traditionally, utilities handled these steep evening ramps by firing up fast-starting natural gas turbines, which emit carbon dioxide and burn expensive fuel for only a few hours daily.",
           "explanationVi": "Đoạn A cho biết trước đây các công ty điện lực xử lý mức tăng đột ngột buổi tối bằng tua-bin khí tự nhiên khởi động nhanh. Giới hạn 2 từ nên 'gas turbines' là đáp án chính xác.",
           "paraphrasePairs": [
-            { "questionPhrase": "power companies", "passagePhrase": "utilities" },
-            { "questionPhrase": "sudden evening demand spikes", "passagePhrase": "steep evening ramps" }
+            {
+              "questionPhrase": "power companies",
+              "passagePhrase": "utilities"
+            },
+            {
+              "questionPhrase": "sudden evening demand spikes",
+              "passagePhrase": "steep evening ramps"
+            }
           ],
           "distractorNoteVi": "Không viết 'natural gas turbines' (3 từ) vì vượt quá giới hạn 2 từ.",
           "strategyTipVi": "Tìm cụm danh từ đứng sau 'firing up' ở câu thứ ba đoạn A."
@@ -1677,13 +2118,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Typical utility-scale lithium installations can deliver maximum output for two to ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["four hours"],
+        "acceptedAnswers": [
+          "four hours"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Most current utility installations store enough energy to discharge at full capacity for two to four hours, covering typical evening peaks effectively.",
           "explanationVi": "Đoạn C nêu hầu hết cơ sở lưu trữ hiện tại xả điện ở công suất tối đa trong hai đến bốn giờ (two to four hours).",
           "paraphrasePairs": [
-            { "questionPhrase": "deliver maximum output", "passagePhrase": "discharge at full capacity" }
+            {
+              "questionPhrase": "deliver maximum output",
+              "passagePhrase": "discharge at full capacity"
+            }
           ],
           "distractorNoteVi": "Câu hỏi đã có sẵn cụm 'two to' nên chỉ điền 'four hours'.",
           "strategyTipVi": "Kiểm tra các từ đứng ngay trước chỗ trống để không lặp từ."
@@ -1696,14 +2142,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Planned battery installations often face multi-year delays while waiting in ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["interconnection queues"],
+        "acceptedAnswers": [
+          "interconnection queues"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "hundreds of proposed battery and solar projects wait years in grid interconnection queues while regional transmission planners study whether local power lines can carry bidirectional flows safely.",
           "explanationVi": "Đoạn E nói hàng trăm dự án chờ nhiều năm trong hàng đợi đấu nối lưới điện (grid interconnection queues). Với giới hạn 2 từ, 'interconnection queues' là chuẩn xác.",
           "paraphrasePairs": [
-            { "questionPhrase": "Planned", "passagePhrase": "proposed" },
-            { "questionPhrase": "multi-year delays", "passagePhrase": "wait years" }
+            {
+              "questionPhrase": "Planned",
+              "passagePhrase": "proposed"
+            },
+            {
+              "questionPhrase": "multi-year delays",
+              "passagePhrase": "wait years"
+            }
           ],
           "distractorNoteVi": "Không chép cả 3 từ 'grid interconnection queues' vì giới hạn tối đa là 2 từ.",
           "strategyTipVi": "Tìm cụm danh từ đứng sau 'wait years in' ở đoạn E."
@@ -1716,14 +2170,22 @@
         "instructionVi": "Hoàn thành tóm tắt các giải pháp lưu trữ dài hạn (Đoạn D) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Pumped hydroelectricity uses surplus daytime power to move water up into an ______ before releasing it through turbines at night.",
         "wordLimit": 2,
-        "acceptedAnswers": ["elevated reservoir"],
+        "acceptedAnswers": [
+          "elevated reservoir"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "using excess midday power to pump water uphill into an elevated reservoir and releasing it through turbines overnight.",
           "explanationVi": "Đoạn D mô tả thủy điện tích năng bơm nước lên một hồ chứa trên cao (elevated reservoir) rồi xả qua tua-bin vào ban đêm.",
           "paraphrasePairs": [
-            { "questionPhrase": "surplus daytime power", "passagePhrase": "excess midday power" },
-            { "questionPhrase": "at night", "passagePhrase": "overnight" }
+            {
+              "questionPhrase": "surplus daytime power",
+              "passagePhrase": "excess midday power"
+            },
+            {
+              "questionPhrase": "at night",
+              "passagePhrase": "overnight"
+            }
           ],
           "distractorNoteVi": "Mạo từ 'an' gợi ý từ đầu tiên của đáp án bắt đầu bằng nguyên âm ('elevated').",
           "strategyTipVi": "Kết hợp ngữ pháp của mạo từ 'an' để kiểm chứng đáp án."
@@ -1736,14 +2198,22 @@
         "instructionVi": "Hoàn thành tóm tắt các giải pháp lưu trữ dài hạn (Đoạn D) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "In flat regions, thermal plants store intense heat inside insulated containers using molten salt or ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["refractory bricks"],
+        "acceptedAnswers": [
+          "refractory bricks"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Where mountainous terrain is unavailable, thermal storage facilities heat refractory bricks or molten salt inside insulated tanks to temperatures above five hundred degrees Celsius",
           "explanationVi": "Đoạn D nêu cơ sở lưu trữ nhiệt làm nóng gạch chịu lửa (refractory bricks) hoặc muối nóng chảy trong bồn cách nhiệt.",
           "paraphrasePairs": [
-            { "questionPhrase": "insulated containers", "passagePhrase": "insulated tanks" },
-            { "questionPhrase": "In flat regions", "passagePhrase": "Where mountainous terrain is unavailable" }
+            {
+              "questionPhrase": "insulated containers",
+              "passagePhrase": "insulated tanks"
+            },
+            {
+              "questionPhrase": "In flat regions",
+              "passagePhrase": "Where mountainous terrain is unavailable"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'iron pellets' vốn thuộc công nghệ pin sắt-không khí ở câu cuối đoạn D.",
           "strategyTipVi": "Tìm danh từ đi cùng 'molten salt' trong câu về 'thermal storage facilities'."
@@ -1756,13 +2226,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Which scarce metal is absent from lithium-iron-phosphate battery cells?",
         "wordLimit": 3,
-        "acceptedAnswers": ["cobalt"],
+        "acceptedAnswers": [
+          "cobalt"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "LFP cells contain no scarce cobalt and exhibit far greater thermal stability",
           "explanationVi": "Đoạn B viết pin LFP không chứa kim loại coban khan hiếm (no scarce cobalt).",
           "paraphrasePairs": [
-            { "questionPhrase": "is absent from", "passagePhrase": "contain no" }
+            {
+              "questionPhrase": "is absent from",
+              "passagePhrase": "contain no"
+            }
           ],
           "distractorNoteVi": "Không điền 'nickel' vì bài nói hợp chất kia dùng nickel-manganese-cobalt, còn từ đi liền với 'scarce' là 'cobalt'.",
           "strategyTipVi": "Quét từ khóa 'scarce' trong đoạn B để xác định chính xác tên kim loại."
@@ -1775,13 +2250,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Besides iron pellets, what gas is used by the multi-day batteries described in paragraph D?",
         "wordLimit": 3,
-        "acceptedAnswers": ["oxygen"],
+        "acceptedAnswers": [
+          "oxygen"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Iron-air batteries, which rely on abundant iron pellets and oxygen, also promise multi-day discharge at significantly lower material cost.",
           "explanationVi": "Đoạn D nêu pin sắt-không khí dựa vào viên sắt dồi dào và khí oxy (oxygen).",
           "paraphrasePairs": [
-            { "questionPhrase": "is used by", "passagePhrase": "rely on" }
+            {
+              "questionPhrase": "is used by",
+              "passagePhrase": "rely on"
+            }
           ],
           "distractorNoteVi": "Câu hỏi đã có sẵn cụm 'Besides iron pellets' nên chỉ cần điền 'oxygen'.",
           "strategyTipVi": "Tìm danh từ đứng sau 'iron pellets and' trong câu cuối đoạn D."
@@ -1835,13 +2315,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Modern beaver populations have avoided suburban parks and remained strictly inside remote wilderness areas.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Rather than confining themselves to remote wilderness, these semi-aquatic mammals have increasingly colonized suburban streams, golf course ponds, and metropolitan parks.",
           "explanationVi": "Đoạn A khẳng định hải ly không tự giới hạn ở vùng hoang dã xa xôi mà ngày càng sinh sống ở suối ngoại ô, ao sân golf và công viên đô thị.",
           "paraphrasePairs": [
-            { "questionPhrase": "remained strictly inside remote wilderness", "passagePhrase": "confining themselves to remote wilderness" }
+            {
+              "questionPhrase": "remained strictly inside remote wilderness",
+              "passagePhrase": "confining themselves to remote wilderness"
+            }
           ],
           "distractorNoteVi": "Cấu trúc 'Rather than...' phủ nhận hoàn toàn ý ở vế đầu.",
           "strategyTipVi": "Chú ý cụm tương phản 'Rather than' ở câu thứ ba đoạn A."
@@ -1853,14 +2338,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "In the Devon catchment study, peak storm flow downstream of beaver dams fell by an average of thirty percent.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "an experimental beaver enclosure reduced peak storm discharge below its dams by an average of thirty percent compared with an adjacent river branch without beavers.",
           "explanationVi": "Đoạn B nêu rõ khu vực có hải ly làm giảm lưu lượng đỉnh lũ phía hạ lưu đập trung bình 30% so với nhánh sông lân cận không có hải ly.",
           "paraphrasePairs": [
-            { "questionPhrase": "peak storm flow", "passagePhrase": "peak storm discharge" },
-            { "questionPhrase": "downstream of", "passagePhrase": "below" }
+            {
+              "questionPhrase": "peak storm flow",
+              "passagePhrase": "peak storm discharge"
+            },
+            {
+              "questionPhrase": "downstream of",
+              "passagePhrase": "below"
+            }
           ],
           "distractorNoteVi": "Kiểm tra cả con số (30%) lẫn đối tượng được so sánh (below its dams).",
           "strategyTipVi": "Đối chiếu số liệu phần trăm và hướng dòng chảy ('below its dams')."
@@ -1872,7 +2365,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Scottish river authorities paid commercial fishing clubs to restock trout in beaver-modified streams.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": null,
@@ -1888,13 +2383,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "When landowners break apart a beaver dam, the animals usually abandon that stretch of river permanently.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "frustrated farmers occasionally dismantle dams illegally, only to find that persistent beavers rebuild breached structures within forty-eight hours.",
           "explanationVi": "Đoạn D nêu khi nông dân phá dỡ đập, hải ly bền bỉ thường xây lại công trình bị phá trong vòng 48 giờ chứ không bỏ đi vĩnh viễn.",
           "paraphrasePairs": [
-            { "questionPhrase": "break apart a beaver dam", "passagePhrase": "dismantle dams" }
+            {
+              "questionPhrase": "break apart a beaver dam",
+              "passagePhrase": "dismantle dams"
+            }
           ],
           "distractorNoteVi": "Đọc kỹ kết quả đứng sau cụm 'only to find that...'.",
           "strategyTipVi": "Tìm động từ diễn tả phản ứng của hải ly sau khi đập bị phá ở cuối đoạn D."
@@ -1910,16 +2410,24 @@
           "A. Beavers chew open their dams in June to release water rapidly.",
           "B. Held-back pond water seeps into underground reserves that sustain small streams.",
           "C. Thick mud layers block evaporation completely from pond surfaces.",
-          "D. Floating branches shade fish by lowering air temperatures across the valley."
+          "D. Floating branches shade fish by lowering air temperatures across the whole valley in summer."
         ],
-        "acceptedAnswers": ["B. Held-back pond water seeps into underground reserves that sustain small streams."],
+        "acceptedAnswers": [
+          "B. Held-back pond water seeps into underground reserves that sustain small streams."
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Equally important, detained water percolates downward into groundwater tables, keeping small streams flowing during prolonged summer droughts.",
           "explanationVi": "Đoạn B giải thích lượng nước được giữ lại thấm xuống tầng nước ngầm (groundwater tables), giữ cho các dòng suối nhỏ vẫn chảy trong đợt hạn hán mùa hè kéo dài.",
           "paraphrasePairs": [
-            { "questionPhrase": "seeps into underground reserves", "passagePhrase": "percolates downward into groundwater tables" },
-            { "questionPhrase": "dry summer weather", "passagePhrase": "prolonged summer droughts" }
+            {
+              "questionPhrase": "seeps into underground reserves",
+              "passagePhrase": "percolates downward into groundwater tables"
+            },
+            {
+              "questionPhrase": "dry summer weather",
+              "passagePhrase": "prolonged summer droughts"
+            }
           ],
           "distractorNoteVi": "Các đáp án A, C, D không được đề cập trong đoạn B.",
           "strategyTipVi": "Tìm câu cuối đoạn B nói về tác dụng trong 'summer droughts'."
@@ -1934,17 +2442,25 @@
         "options": [
           "A. To stop competing birds from nesting inside the wooden dome.",
           "B. To keep the beavers comfortable so they stay rather than building a new dam elsewhere.",
-          "C. To raise water pressure enough to push mud out of clogged road culverts.",
+          "C. To raise water pressure enough to push mud and fallen leaves out of clogged road culverts.",
           "D. To prevent freezing temperatures from cracking the perforated pipe."
         ],
-        "acceptedAnswers": ["B. To keep the beavers comfortable so they stay rather than building a new dam elsewhere."],
+        "acceptedAnswers": [
+          "B. To keep the beavers comfortable so they stay rather than building a new dam elsewhere."
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "leaving the beavers' underwater lodge entrance submerged so they remain settled.",
           "explanationVi": "Đoạn E giải thích việc giữ lối vào hang dưới nước luôn ngập giúp hải ly tiếp tục ổn định tại chỗ (so they remain settled).",
           "paraphrasePairs": [
-            { "questionPhrase": "covered", "passagePhrase": "submerged" },
-            { "questionPhrase": "stay", "passagePhrase": "remain settled" }
+            {
+              "questionPhrase": "covered",
+              "passagePhrase": "submerged"
+            },
+            {
+              "questionPhrase": "stay",
+              "passagePhrase": "remain settled"
+            }
           ],
           "distractorNoteVi": "Đáp án A, C, D là các lý do giả tạo không có trong bài.",
           "strategyTipVi": "Đọc mệnh đề chỉ mục đích 'so they...' ngay sau 'underwater lodge entrance submerged'."
@@ -1957,13 +2473,19 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "In earlier centuries, beavers were heavily trapped for their scent glands and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["waterproof pelts", "pelts"],
+        "acceptedAnswers": [
+          "waterproof pelts",
+          "pelts"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Hunted nearly to extinction across Eurasia and North America for their dense waterproof pelts and scent glands",
           "explanationVi": "Đoạn A cho biết hải ly bị săn bắt vì bộ lông không thấm nước dày (dense waterproof pelts) và tuyến mùi. Với giới hạn 2 từ, 'waterproof pelts' là khớp nhất.",
           "paraphrasePairs": [
-            { "questionPhrase": "heavily trapped", "passagePhrase": "Hunted nearly to extinction" }
+            {
+              "questionPhrase": "heavily trapped",
+              "passagePhrase": "Hunted nearly to extinction"
+            }
           ],
           "distractorNoteVi": "Tránh viết cả 3 từ 'dense waterproof pelts' vì vượt giới hạn 2 từ.",
           "strategyTipVi": "Xem cụm song song đứng trước 'and scent glands' ở đầu đoạn A."
@@ -1976,13 +2498,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Beaver wetlands help clean water by capturing farm sediment and excess ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["nitrate fertilizers"],
+        "acceptedAnswers": [
+          "nitrate fertilizers"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Slow-moving ponds trap suspended agricultural silt and absorb excess nitrate fertilizers before nutrients trigger toxic algal blooms farther downstream.",
           "explanationVi": "Đoạn C nêu các ao chảy chậm giữ lại bùn nông nghiệp lơ lửng và hấp thụ phân bón nitrat dư thừa (excess nitrate fertilizers).",
           "paraphrasePairs": [
-            { "questionPhrase": "capturing farm sediment", "passagePhrase": "trap suspended agricultural silt" }
+            {
+              "questionPhrase": "capturing farm sediment",
+              "passagePhrase": "trap suspended agricultural silt"
+            }
           ],
           "distractorNoteVi": "Từ 'excess' đã có trong câu hỏi nên chỉ điền 'nitrate fertilizers'.",
           "strategyTipVi": "Tìm danh từ ghép đứng ngay sau 'absorb excess' trong đoạn C."
@@ -1995,15 +2522,26 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "When beavers block road drains with branches, rising water can weaken ______ and flood farm fields.",
         "wordLimit": 2,
-        "acceptedAnswers": ["railway embankments"],
+        "acceptedAnswers": [
+          "railway embankments"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "By blocking road culverts with branches, beavers can flood access tracks, undermine railway embankments, and inundate low-lying pastureland during planting season.",
           "explanationVi": "Đoạn D liệt kê ba tác động: làm ngập đường vào, làm suy yếu nền đường sắt (undermine railway embankments) và ngập đồng cỏ trũng.",
           "paraphrasePairs": [
-            { "questionPhrase": "road drains", "passagePhrase": "road culverts" },
-            { "questionPhrase": "weaken", "passagePhrase": "undermine" },
-            { "questionPhrase": "flood farm fields", "passagePhrase": "inundate low-lying pastureland" }
+            {
+              "questionPhrase": "road drains",
+              "passagePhrase": "road culverts"
+            },
+            {
+              "questionPhrase": "weaken",
+              "passagePhrase": "undermine"
+            },
+            {
+              "questionPhrase": "flood farm fields",
+              "passagePhrase": "inundate low-lying pastureland"
+            }
           ],
           "distractorNoteVi": "Không chọn 'access tracks' vì bài viết nói chúng bị 'flood' chứ không phải 'undermine'.",
           "strategyTipVi": "Đối chiếu đúng động từ 'undermine' (weaken) để chọn đúng tân ngữ."
@@ -2016,14 +2554,22 @@
         "instructionVi": "Hoàn thành tóm tắt các biện pháp sống chung (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "To keep beavers from stuffing branches into road drains, engineers place ______ around culvert openings.",
         "wordLimit": 2,
-        "acceptedAnswers": ["wire mesh"],
+        "acceptedAnswers": [
+          "wire mesh"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Installing heavy wire mesh around culvert mouths prevents animals from packing sticks into road drains",
           "explanationVi": "Đoạn E mô tả việc lắp đặt lưới thép dày (heavy wire mesh) quanh miệng cống để ngăn hải ly nhét cành cây vào rãnh thoát nước. Giới hạn 2 từ nên dùng 'wire mesh'.",
           "paraphrasePairs": [
-            { "questionPhrase": "culvert openings", "passagePhrase": "culvert mouths" },
-            { "questionPhrase": "stuffing branches", "passagePhrase": "packing sticks" }
+            {
+              "questionPhrase": "culvert openings",
+              "passagePhrase": "culvert mouths"
+            },
+            {
+              "questionPhrase": "stuffing branches",
+              "passagePhrase": "packing sticks"
+            }
           ],
           "distractorNoteVi": "Tránh viết cả 3 từ 'heavy wire mesh'.",
           "strategyTipVi": "Tìm danh từ vật liệu đứng sau 'Installing heavy' ở câu thứ hai đoạn E."
@@ -2036,13 +2582,18 @@
         "instructionVi": "Hoàn thành tóm tắt các biện pháp sống chung (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Important trees are protected from felling by covering their lower trunks in ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["galvanized fencing"],
+        "acceptedAnswers": [
+          "galvanized fencing"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "while wrapping valuable trunk bases in galvanized fencing deters tree felling.",
           "explanationVi": "Đoạn E cho biết việc quấn quanh gốc thân cây có giá trị bằng hàng rào mạ kẽm (galvanized fencing) giúp ngăn chặn hành vi đốn cây.",
           "paraphrasePairs": [
-            { "questionPhrase": "covering their lower trunks", "passagePhrase": "wrapping valuable trunk bases" }
+            {
+              "questionPhrase": "covering their lower trunks",
+              "passagePhrase": "wrapping valuable trunk bases"
+            }
           ],
           "distractorNoteVi": "Chú ý câu hỏi dùng giới từ 'in', khớp trực tiếp với 'in galvanized fencing'.",
           "strategyTipVi": "Tìm cụm danh từ nằm giữa 'in' và 'deters tree felling'."
@@ -2055,13 +2606,19 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Which group of small animals showed greater variety in beaver-altered Scottish streams?",
         "wordLimit": 3,
-        "acceptedAnswers": ["invertebrates", "invertebrate diversity"],
+        "acceptedAnswers": [
+          "invertebrates",
+          "invertebrate diversity"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Field surveys conducted across recolonized Scottish watersheds recorded higher invertebrate diversity in beaver-modified reaches than in neighboring engineered channels",
           "explanationVi": "Đoạn C nêu khảo sát ở Scotland ghi nhận độ đa dạng động vật không xương sống (invertebrate diversity) cao hơn ở các đoạn suối có hải ly.",
           "paraphrasePairs": [
-            { "questionPhrase": "greater variety", "passagePhrase": "higher ... diversity" }
+            {
+              "questionPhrase": "greater variety",
+              "passagePhrase": "higher ... diversity"
+            }
           ],
           "distractorNoteVi": "Không trả lời 'trout' hay 'amphibians' vì phần khảo sát ở Scotland đo riêng 'invertebrate'.",
           "strategyTipVi": "Định vị tên riêng 'Scottish' ở câu cuối đoạn C để đọc chính xác nhóm sinh vật."
@@ -2074,13 +2631,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Apart from physical devices, what financial measure helps ease landowner resistance to urban beavers?",
         "wordLimit": 3,
-        "acceptedAnswers": ["compensation funds"],
+        "acceptedAnswers": [
+          "compensation funds"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Paired with modest compensation funds for crop damage, these low-cost devices are turning former conflicts into practical urban watershed partnerships.",
           "explanationVi": "Đoạn E nhắc đến quỹ bồi thường khiêm tốn cho thiệt hại mùa màng (compensation funds) kết hợp cùng thiết bị chi phí thấp.",
           "paraphrasePairs": [
-            { "questionPhrase": "financial measure", "passagePhrase": "modest compensation funds" }
+            {
+              "questionPhrase": "financial measure",
+              "passagePhrase": "modest compensation funds"
+            }
           ],
           "distractorNoteVi": "Giới hạn 3 từ nên dùng 'compensation funds' hoặc 'modest compensation funds'.",
           "strategyTipVi": "Tìm cụm danh từ chỉ hỗ trợ tài chính ở câu cuối cùng đoạn E."
@@ -2134,13 +2696,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "In the California pilot study, patients gave significantly lower satisfaction ratings when doctors used ambient drafting tools.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Importantly, patient satisfaction scores remained stable or improved slightly when doctors explained that an automated assistant was recording only clinical summaries.",
           "explanationVi": "Đoạn B nêu điểm hài lòng của bệnh nhân giữ ổn định hoặc tăng nhẹ (remained stable or improved slightly), trái ngược với việc bị đánh giá thấp hơn rõ rệt.",
           "paraphrasePairs": [
-            { "questionPhrase": "patient satisfaction ratings", "passagePhrase": "patient satisfaction scores" }
+            {
+              "questionPhrase": "patient satisfaction ratings",
+              "passagePhrase": "patient satisfaction scores"
+            }
           ],
           "distractorNoteVi": "Cẩn thận đọc kỹ hai tính từ 'stable or improved slightly' thay vì tự suy đoán bệnh nhân khó chịu vì bị ghi âm.",
           "strategyTipVi": "Tìm cụm từ khóa 'patient satisfaction' trong đoạn B để kiểm tra kết quả thực tế."
@@ -2152,13 +2719,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Ambient scribing tools save equal amounts of editing time across all medical specialties.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Researchers nevertheless note that time savings vary sharply by medical specialty: routine follow-up visits translate smoothly into standardized templates, whereas complex oncology consultations with multiple family members often require heavy manual editing.",
           "explanationVi": "Đoạn B khẳng định mức tiết kiệm thời gian khác nhau rõ rệt theo từng chuyên khoa (vary sharply by medical specialty), mâu thuẫn với 'equal amounts'.",
           "paraphrasePairs": [
-            { "questionPhrase": "save equal amounts of editing time across all medical specialties", "passagePhrase": "time savings vary sharply by medical specialty" }
+            {
+              "questionPhrase": "save equal amounts of editing time across all medical specialties",
+              "passagePhrase": "time savings vary sharply by medical specialty"
+            }
           ],
           "distractorNoteVi": "Từ 'nevertheless' báo hiệu ngoại lệ hoặc giới hạn của kết quả tích cực vừa nêu.",
           "strategyTipVi": "Kiểm tra các câu bắt đầu hoặc chứa 'nevertheless' ở cuối đoạn."
@@ -2170,7 +2742,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Medical malpractice insurers charge higher annual premiums to hospitals that deploy AI scribing software.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": null,
@@ -2186,14 +2760,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Teaching hospitals are increasingly asking for prospective safety trials rather than trusting AI performance on benchmark exams alone.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Before wide deployment, teaching hospitals increasingly demand prospective clinical trials that track patient safety outcomes rather than relying solely on benchmark exam scores passed by AI systems.",
           "explanationVi": "Đoạn E viết các bệnh viện giảng dạy ngày càng yêu cầu thử nghiệm lâm sàng tiến cứu theo dõi an toàn bệnh nhân thay vì chỉ dựa vào điểm thi chuẩn của AI.",
           "paraphrasePairs": [
-            { "questionPhrase": "asking for", "passagePhrase": "demand" },
-            { "questionPhrase": "trusting AI performance on benchmark exams alone", "passagePhrase": "relying solely on benchmark exam scores passed by AI systems" }
+            {
+              "questionPhrase": "asking for",
+              "passagePhrase": "demand"
+            },
+            {
+              "questionPhrase": "trusting AI performance on benchmark exams alone",
+              "passagePhrase": "relying solely on benchmark exam scores passed by AI systems"
+            }
           ],
           "distractorNoteVi": "Cặp 'rather than relying solely on' khớp trực tiếp với 'rather than trusting ... alone'.",
           "strategyTipVi": "Quét cụm 'teaching hospitals' trong đoạn E để đối chiếu."
@@ -2211,14 +2793,22 @@
           "C. Hospital microphones distort numerical measurements such as blood pressure.",
           "D. Rule-based software deletes allergies before notes are saved."
         ],
-        "acceptedAnswers": ["B. The models estimate likely word patterns instead of checking biological facts."],
+        "acceptedAnswers": [
+          "B. The models estimate likely word patterns instead of checking biological facts."
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Because language models predict probable word sequences rather than verifying physiological facts, they occasionally fabricate plausible-sounding clinical details, a failure known as hallucination.",
           "explanationVi": "Đoạn C giải thích mô hình ngôn ngữ dự đoán chuỗi từ có xác suất cao thay vì kiểm chứng dữ kiện sinh lý học, nên đôi khi bịa ra chi tiết lâm sàng nghe có vẻ hợp lý.",
           "paraphrasePairs": [
-            { "questionPhrase": "estimate likely word patterns", "passagePhrase": "predict probable word sequences" },
-            { "questionPhrase": "checking biological facts", "passagePhrase": "verifying physiological facts" }
+            {
+              "questionPhrase": "estimate likely word patterns",
+              "passagePhrase": "predict probable word sequences"
+            },
+            {
+              "questionPhrase": "checking biological facts",
+              "passagePhrase": "verifying physiological facts"
+            }
           ],
           "distractorNoteVi": "Đáp án C sai vì huyết áp bịa là do mô hình tự sinh ra chứ không phải lỗi micro.",
           "strategyTipVi": "Tìm mệnh đề 'Because...' giải thích nguồn gốc hiện tượng 'hallucination'."
@@ -2236,13 +2826,18 @@
           "C. Translated notes automatically erase original English diagnostic codes.",
           "D. Patients stop attending follow-up appointments because of lengthy summaries."
         ],
-        "acceptedAnswers": ["A. Patients may misunderstand wording and take incorrect medicine doses at home."],
+        "acceptedAnswers": [
+          "A. Patients may misunderstand wording and take incorrect medicine doses at home."
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "In addition, non-native speakers may struggle to spot subtle phrasing errors inside translated after-visit instructions, turning minor linguistic mistranslations into hazardous dosing mistakes at home unless bilingual pharmacists or interpreters verify critical medication changes.",
           "explanationVi": "Đoạn D cảnh báo người không nói tiếng bản ngữ khó nhận ra lỗi diễn đạt tinh vi trong bản dịch, biến lỗi dịch nhỏ thành sai sót liều thuốc nguy hiểm tại nhà.",
           "paraphrasePairs": [
-            { "questionPhrase": "take incorrect medicine doses at home", "passagePhrase": "hazardous dosing mistakes at home" }
+            {
+              "questionPhrase": "take incorrect medicine doses at home",
+              "passagePhrase": "hazardous dosing mistakes at home"
+            }
           ],
           "distractorNoteVi": "Các đáp án B, C, D không được nhắc tới trong đoạn D.",
           "strategyTipVi": "Đọc câu cuối đoạn D để thấy hệ quả của lỗi dịch thuật không được kiểm tra."
@@ -2255,13 +2850,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Using ambient voice tools allows doctors to keep ______ with patients instead of looking at screens.",
         "wordLimit": 2,
-        "acceptedAnswers": ["eye contact"],
+        "acceptedAnswers": [
+          "eye contact"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "allowing clinicians to maintain eye contact rather than staring at a keyboard.",
           "explanationVi": "Đoạn A cho biết công cụ giúp bác sĩ duy trì giao tiếp bằng mắt (eye contact) thay vì nhìn chằm chằm vào bàn phím.",
           "paraphrasePairs": [
-            { "questionPhrase": "keep", "passagePhrase": "maintain" }
+            {
+              "questionPhrase": "keep",
+              "passagePhrase": "maintain"
+            }
           ],
           "distractorNoteVi": "Không điền 'keyboard' vì câu hỏi đã đối lập ở cụm 'instead of looking at screens'.",
           "strategyTipVi": "Tìm tân ngữ của động từ 'maintain' ở cuối đoạn A."
@@ -2274,14 +2874,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "In the California trial, primary care doctors saved around ______ of evening documentation time per week.",
         "wordLimit": 2,
-        "acceptedAnswers": ["ninety minutes"],
+        "acceptedAnswers": [
+          "ninety minutes"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "doctors using ambient drafting tools shaved roughly ninety minutes off evening charting each week and reported lower perceived mental exhaustion.",
           "explanationVi": "Đoạn B nêu các bác sĩ tiết kiệm khoảng chín mươi phút (ninety minutes) viết hồ sơ buổi tối mỗi tuần.",
           "paraphrasePairs": [
-            { "questionPhrase": "around", "passagePhrase": "roughly" },
-            { "questionPhrase": "saved", "passagePhrase": "shaved ... off" }
+            {
+              "questionPhrase": "around",
+              "passagePhrase": "roughly"
+            },
+            {
+              "questionPhrase": "saved",
+              "passagePhrase": "shaved ... off"
+            }
           ],
           "distractorNoteVi": "Chú ý từ 'ninety minutes' được viết bằng chữ trong đoạn B.",
           "strategyTipVi": "Quét tìm đơn vị thời gian đi cùng 'evening charting each week'."
@@ -2294,13 +2902,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Psychologists use the term ______ when overworked clinicians overlook AI errors inside lengthy notes.",
         "wordLimit": 2,
-        "acceptedAnswers": ["automation bias"],
+        "acceptedAnswers": [
+          "automation bias"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Even rare hallucinations pose severe liability hazards when busy doctors skim long notes too quickly, a cognitive vulnerability psychologists term automation bias.",
           "explanationVi": "Đoạn C gọi lỗ hổng nhận thức khi bác sĩ bận rộn đọc lướt quá nhanh và bỏ qua lỗi của AI là thiên vị tự động hóa (automation bias).",
           "paraphrasePairs": [
-            { "questionPhrase": "Psychologists use the term", "passagePhrase": "psychologists term" }
+            {
+              "questionPhrase": "Psychologists use the term",
+              "passagePhrase": "psychologists term"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'hallucination' vốn là lỗi do mô hình tự tạo ra, không phải lỗi nhận thức của bác sĩ.",
           "strategyTipVi": "Tìm thuật ngữ chuyên môn đứng ngay sau 'psychologists term'."
@@ -2313,14 +2926,22 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt quy định kiểm soát (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Regulators draw a clear boundary between basic ______ and independent medical diagnosis.",
         "wordLimit": 2,
-        "acceptedAnswers": ["administrative drafting"],
+        "acceptedAnswers": [
+          "administrative drafting"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Consequently, health regulators treat generative clinical tools cautiously, distinguishing low-risk administrative drafting from autonomous diagnostic decision-making.",
           "explanationVi": "Đoạn E phân biệt việc soạn thảo hành chính ít rủi ro (administrative drafting) với việc tự động ra quyết định chẩn đoán.",
           "paraphrasePairs": [
-            { "questionPhrase": "draw a clear boundary between", "passagePhrase": "distinguishing ... from" },
-            { "questionPhrase": "independent medical diagnosis", "passagePhrase": "autonomous diagnostic decision-making" }
+            {
+              "questionPhrase": "draw a clear boundary between",
+              "passagePhrase": "distinguishing ... from"
+            },
+            {
+              "questionPhrase": "independent medical diagnosis",
+              "passagePhrase": "autonomous diagnostic decision-making"
+            }
           ],
           "distractorNoteVi": "Tính từ 'basic' đã thay cho 'low-risk', nên điền cụm 2 từ 'administrative drafting'.",
           "strategyTipVi": "Tìm cụm đứng giữa 'distinguishing low-risk' và 'from autonomous'."
@@ -2333,14 +2954,22 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt quy định kiểm soát (Đoạn E) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Hospitals often require visual flags for uncertain text and mandatory ______ before records become permanent.",
         "wordLimit": 2,
-        "acceptedAnswers": ["clinician sign-off"],
+        "acceptedAnswers": [
+          "clinician sign-off"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Many institutions require clear visual highlighting of uncertain model outputs alongside mandatory clinician sign-off before any note enters a permanent chart.",
           "explanationVi": "Đoạn E nêu yêu cầu tô sáng phần đầu ra chưa chắc chắn cùng việc ký xác nhận bắt buộc của bác sĩ (mandatory clinician sign-off). Lưu ý từ gạch nối 'sign-off' tính là 1 từ trong IELTS.",
           "paraphrasePairs": [
-            { "questionPhrase": "visual flags", "passagePhrase": "clear visual highlighting" },
-            { "questionPhrase": "before records become permanent", "passagePhrase": "before any note enters a permanent chart" }
+            {
+              "questionPhrase": "visual flags",
+              "passagePhrase": "clear visual highlighting"
+            },
+            {
+              "questionPhrase": "before records become permanent",
+              "passagePhrase": "before any note enters a permanent chart"
+            }
           ],
           "distractorNoteVi": "Từ 'mandatory' đã có sẵn trước chỗ trống nên không lặp lại.",
           "strategyTipVi": "Nhớ rằng từ ghép có dấu gạch ngang như 'sign-off' được tính là một từ theo chuẩn IELTS."
@@ -2353,13 +2982,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Which type of complex medical appointment often needs substantial human editing of AI drafts?",
         "wordLimit": 3,
-        "acceptedAnswers": ["oncology consultations"],
+        "acceptedAnswers": [
+          "oncology consultations"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "whereas complex oncology consultations with multiple family members often require heavy manual editing.",
           "explanationVi": "Đoạn B đưa ví dụ các buổi tư vấn ung thư phức tạp (complex oncology consultations) có nhiều thành viên gia đình thường cần chỉnh sửa thủ công nhiều.",
           "paraphrasePairs": [
-            { "questionPhrase": "substantial human editing", "passagePhrase": "heavy manual editing" }
+            {
+              "questionPhrase": "substantial human editing",
+              "passagePhrase": "heavy manual editing"
+            }
           ],
           "distractorNoteVi": "Câu hỏi đã có chữ 'complex' nên 'oncology consultations' là đáp án gọn và vừa giới hạn.",
           "strategyTipVi": "Tìm danh từ đứng sau 'whereas complex' trong đoạn B."
@@ -2372,14 +3006,22 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Besides interpreters, which professionals should double-check vital medication updates for non-native patients?",
         "wordLimit": 3,
-        "acceptedAnswers": ["bilingual pharmacists"],
+        "acceptedAnswers": [
+          "bilingual pharmacists"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "unless bilingual pharmacists or interpreters verify critical medication changes.",
           "explanationVi": "Đoạn D nêu hai đối tượng cần xác minh thay đổi thuốc quan trọng là dược sĩ song ngữ (bilingual pharmacists) hoặc phiên dịch viên.",
           "paraphrasePairs": [
-            { "questionPhrase": "double-check", "passagePhrase": "verify" },
-            { "questionPhrase": "vital medication updates", "passagePhrase": "critical medication changes" }
+            {
+              "questionPhrase": "double-check",
+              "passagePhrase": "verify"
+            },
+            {
+              "questionPhrase": "vital medication updates",
+              "passagePhrase": "critical medication changes"
+            }
           ],
           "distractorNoteVi": "Không điền 'interpreters' vì câu hỏi đã nêu 'Besides interpreters'.",
           "strategyTipVi": "Tìm danh từ đứng trước 'or interpreters' ở câu cuối đoạn D."
@@ -2433,13 +3075,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Dual-language immersion restricts second-language use to short daily grammar lessons.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Unlike traditional world-language courses that focus on grammar drills for forty minutes a day, immersion classrooms use the second language as the daily medium for solving science problems and debating historical texts.",
           "explanationVi": "Đoạn A đối chiếu lớp học ngoại ngữ truyền thống (học ngữ pháp 40 phút mỗi ngày) với lớp hòa nhập song ngữ (dùng ngôn ngữ thứ hai làm phương tiện giảng dạy khoa học và lịch sử hàng ngày).",
           "paraphrasePairs": [
-            { "questionPhrase": "short daily grammar lessons", "passagePhrase": "grammar drills for forty minutes a day" }
+            {
+              "questionPhrase": "short daily grammar lessons",
+              "passagePhrase": "grammar drills for forty minutes a day"
+            }
           ],
           "distractorNoteVi": "Câu hỏi gán đặc điểm của 'traditional world-language courses' cho 'dual-language immersion'.",
           "strategyTipVi": "Chú ý từ tương phản 'Unlike' ở đầu câu thứ hai đoạn A."
@@ -2451,13 +3098,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "In a bilingual brain, only the language currently being spoken remains active while the other shuts off completely.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Because bilingual speakers keep both language systems simultaneously active in the brain, selecting the appropriate word requires inhibiting interference from the non-target language.",
           "explanationVi": "Đoạn B nói rõ người song ngữ giữ cả hai hệ thống ngôn ngữ hoạt động đồng thời (simultaneously active) trong não, trái với ý một ngôn ngữ tắt hoàn toàn.",
           "paraphrasePairs": [
-            { "questionPhrase": "shuts off completely", "passagePhrase": "simultaneously active" }
+            {
+              "questionPhrase": "shuts off completely",
+              "passagePhrase": "simultaneously active"
+            }
           ],
           "distractorNoteVi": "Cụm 'inhibiting interference' là ức chế sự nhiễu khi chọn từ chứ không phải hệ thống ngôn ngữ kia tắt hoàn toàn.",
           "strategyTipVi": "Đọc kỹ mệnh đề chỉ nguyên nhân đầu câu thứ hai đoạn B."
@@ -2469,7 +3121,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Canadian French immersion graduates earn higher average starting salaries than monolingual graduates.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": null,
@@ -2485,13 +3139,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "By age twelve or thirteen, immersion students catch up with monolingual peers in majority-language reading comprehension.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "By age twelve or thirteen, however, their conceptual vocabulary across both languages combined equals or exceeds that of monolingual classmates, and reading comprehension in the majority language catches up completely.",
           "explanationVi": "Đoạn D khẳng định đến 12 hoặc 13 tuổi, khả năng đọc hiểu bằng ngôn ngữ chính của học sinh song ngữ bắt kịp hoàn toàn (catches up completely) bạn học đơn ngữ.",
           "paraphrasePairs": [
-            { "questionPhrase": "catch up with monolingual peers", "passagePhrase": "catches up completely" }
+            {
+              "questionPhrase": "catch up with monolingual peers",
+              "passagePhrase": "catches up completely"
+            }
           ],
           "distractorNoteVi": "Đừng nhầm kết quả ở bậc tiểu học sớm (early primary grades) với mốc 12-13 tuổi.",
           "strategyTipVi": "Theo dõi trục thời gian từ 'early primary grades' đến 'By age twelve or thirteen'."
@@ -2507,15 +3166,20 @@
           "A. Researchers tested elderly adults rather than school-aged teenagers.",
           "B. Studies often used small samples and ignored differences in family wealth and education.",
           "C. Computerized card-sorting software failed to record reaction times accurately.",
-          "D. Participating schools refused to share standardized exam scores with psychologists."
+          "D. Participating schools refused to share standardized exam scores with the psychologists who ran the trials."
         ],
-        "acceptedAnswers": ["B. Studies often used small samples and ignored differences in family wealth and education."],
+        "acceptedAnswers": [
+          "B. Studies often used small samples and ignored differences in family wealth and education."
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "they discovered that earlier positive findings frequently relied on small samples or failed to control for socioeconomic status, parental education, and immigrant selection effects.",
           "explanationVi": "Đoạn C nêu các nghiên cứu tích cực trước đây thường dùng mẫu nhỏ hoặc không kiểm soát được tình trạng kinh tế xã hội, trình độ học vấn của phụ huynh và hiệu ứng chọn lọc nhập cư.",
           "paraphrasePairs": [
-            { "questionPhrase": "family wealth and education", "passagePhrase": "socioeconomic status, parental education" }
+            {
+              "questionPhrase": "family wealth and education",
+              "passagePhrase": "socioeconomic status, parental education"
+            }
           ],
           "distractorNoteVi": "Đáp án A, C, D không xuất hiện trong đoạn C.",
           "strategyTipVi": "Tìm danh sách lỗi phương pháp luận ngay sau động từ 'discovered that' ở đoạn C."
@@ -2533,13 +3197,18 @@
           "C. Delaying second-language instruction until students complete university.",
           "D. Requiring parents to hire private tutors for evening homework."
         ],
-        "acceptedAnswers": ["B. Pairing immersion lessons with visual supports and explicit cross-language vocabulary links."],
+        "acceptedAnswers": [
+          "B. Pairing immersion lessons with visual supports and explicit cross-language vocabulary links."
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Districts that achieve steady retention combine dual-language instruction with explicit academic vocabulary bridges, ensuring students grasp abstract scientific concepts in both languages without sacrificing content mastery.",
           "explanationVi": "Đoạn E chỉ ra việc thiếu hỗ trợ trực quan (visual scaffolding) dễ làm học sinh yếu nản lòng, và các học khu giữ chân học sinh tốt đều kết hợp giảng dạy song ngữ với cầu nối từ vựng học thuật rõ ràng (explicit academic vocabulary bridges).",
           "paraphrasePairs": [
-            { "questionPhrase": "explicit cross-language vocabulary links", "passagePhrase": "explicit academic vocabulary bridges" }
+            {
+              "questionPhrase": "explicit cross-language vocabulary links",
+              "passagePhrase": "explicit academic vocabulary bridges"
+            }
           ],
           "distractorNoteVi": "Đáp án A sai vì bài đọc nhắc việc tuyển giáo viên dạy vật lý và đại số chứ không bỏ các môn này.",
           "strategyTipVi": "Đọc hai câu cuối đoạn E để nối vấn đề ('without visual scaffolding') với giải pháp ('combine ... with')."
@@ -2552,13 +3221,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Advocates suggest that daily immersion trains mental control systems that carry over into ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["non-linguistic tasks"],
+        "acceptedAnswers": [
+          "non-linguistic tasks"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "but also exercises general mental control mechanisms that transfer to non-linguistic tasks.",
           "explanationVi": "Đoạn A viết cơ chế kiểm soát tinh thần chung chuyển giao sang các nhiệm vụ phi ngôn ngữ (non-linguistic tasks). Chú ý 'non-linguistic' có dấu gạch nối nên cụm này được tính là 2 từ.",
           "paraphrasePairs": [
-            { "questionPhrase": "carry over into", "passagePhrase": "transfer to" }
+            {
+              "questionPhrase": "carry over into",
+              "passagePhrase": "transfer to"
+            }
           ],
           "distractorNoteVi": "Trong IELTS, từ ghép có gạch nối như 'non-linguistic' được đếm là 1 từ.",
           "strategyTipVi": "Tìm cụm danh từ đứng sau 'transfer to' ở câu cuối đoạn A."
@@ -2571,14 +3245,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Brain scans showed increased coordination in ______ when participants switched between sorting rules.",
         "wordLimit": 2,
-        "acceptedAnswers": ["prefrontal regions"],
+        "acceptedAnswers": [
+          "prefrontal regions"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Functional brain imaging further revealed heightened coordination within prefrontal regions responsible for monitoring attention when subjects shifted unpredictably between sorting rules.",
           "explanationVi": "Đoạn B cho biết ảnh chụp chức năng não ghi nhận sự phối hợp tăng cao ở các vùng trước trán (prefrontal regions).",
           "paraphrasePairs": [
-            { "questionPhrase": "Brain scans", "passagePhrase": "Functional brain imaging" },
-            { "questionPhrase": "increased coordination", "passagePhrase": "heightened coordination" }
+            {
+              "questionPhrase": "Brain scans",
+              "passagePhrase": "Functional brain imaging"
+            },
+            {
+              "questionPhrase": "increased coordination",
+              "passagePhrase": "heightened coordination"
+            }
           ],
           "distractorNoteVi": "Không điền 'attention' vì câu hỏi hỏi vị trí trong não ('within ...').",
           "strategyTipVi": "Xác định danh từ chỉ vùng giải phẫu não sau giới từ 'within'."
@@ -2591,13 +3273,18 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "When researchers matched students on income and ______ ability, gaps on simple reaction tests shrank or vanished.",
         "wordLimit": 2,
-        "acceptedAnswers": ["nonverbal reasoning"],
+        "acceptedAnswers": [
+          "nonverbal reasoning"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Once researchers matched immersion and monolingual students strictly on household income and baseline nonverbal reasoning, executive-function differences narrowed substantially or disappeared on simple reaction tests.",
           "explanationVi": "Đoạn C viết các nhà nghiên cứu ghép cặp học sinh theo thu nhập hộ gia đình và năng lực suy luận phi ngôn ngữ nền tảng (baseline nonverbal reasoning). Với giới hạn 2 từ, 'nonverbal reasoning' vừa vặn trước danh từ 'ability'.",
           "paraphrasePairs": [
-            { "questionPhrase": "shrank or vanished", "passagePhrase": "narrowed substantially or disappeared" }
+            {
+              "questionPhrase": "shrank or vanished",
+              "passagePhrase": "narrowed substantially or disappeared"
+            }
           ],
           "distractorNoteVi": "Tránh viết cả 3 từ 'baseline nonverbal reasoning'.",
           "strategyTipVi": "Tìm danh từ ghép 2 từ đi sau 'household income and baseline'."
@@ -2610,13 +3297,19 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt về phát triển từ vựng (Đoạn D) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Because young immersion pupils split exposure between two languages, they may initially lag on ______ tests.",
         "wordLimit": 2,
-        "acceptedAnswers": ["standardized vocabulary", "single-language vocabulary"],
+        "acceptedAnswers": [
+          "standardized vocabulary",
+          "single-language vocabulary"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "During early primary grades, immersion students sometimes score slightly lower on single-language standardized vocabulary tests because their word exposure is divided across two linguistic systems.",
           "explanationVi": "Đoạn D giải thích ở các lớp tiểu học đầu cấp, học sinh đôi khi đạt điểm thấp hơn nhẹ ở bài kiểm tra từ vựng chuẩn hóa một ngôn ngữ. Với giới hạn 2 từ trước chữ 'tests', 'standardized vocabulary' khớp mượt mà.",
           "paraphrasePairs": [
-            { "questionPhrase": "split exposure", "passagePhrase": "word exposure is divided" }
+            {
+              "questionPhrase": "split exposure",
+              "passagePhrase": "word exposure is divided"
+            }
           ],
           "distractorNoteVi": "Cẩn thận đếm từ: 'single-language standardized vocabulary' là 3 từ.",
           "strategyTipVi": "Kiểm tra danh từ 'tests' đã nằm ngoài chỗ trống để tránh lặp lại."
@@ -2629,13 +3322,18 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt về phát triển từ vựng (Đoạn D) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "However, by early adolescence, their combined ______ across both languages matches or surpasses monolingual peers.",
         "wordLimit": 2,
-        "acceptedAnswers": ["conceptual vocabulary"],
+        "acceptedAnswers": [
+          "conceptual vocabulary"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "By age twelve or thirteen, however, their conceptual vocabulary across both languages combined equals or exceeds that of monolingual classmates",
           "explanationVi": "Đoạn D nêu vốn từ vựng khái niệm (conceptual vocabulary) cộng gộp cả hai ngôn ngữ của học sinh bằng hoặc vượt bạn đơn ngữ.",
           "paraphrasePairs": [
-            { "questionPhrase": "matches or surpasses", "passagePhrase": "equals or exceeds" }
+            {
+              "questionPhrase": "matches or surpasses",
+              "passagePhrase": "equals or exceeds"
+            }
           ],
           "distractorNoteVi": "Không điền 'reading comprehension' vì câu này nói riêng về 'across both languages combined'.",
           "strategyTipVi": "Tìm chủ ngữ của động từ 'equals or exceeds' ở câu cuối đoạn D."
@@ -2648,13 +3346,19 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Besides working memory and attentional control, what third skill is grouped under executive function in paragraph B?",
         "wordLimit": 3,
-        "acceptedAnswers": ["rapid task-switching", "task-switching"],
+        "acceptedAnswers": [
+          "rapid task-switching",
+          "task-switching"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Cognitive neuroscientists have tested this hypothesis by studying executive function, an umbrella term covering working memory, attentional control, and rapid task-switching.",
           "explanationVi": "Đoạn B liệt kê ba thành phần của chức năng điều hành: trí nhớ làm việc, kiểm soát chú ý và chuyển đổi nhiệm vụ nhanh (rapid task-switching).",
           "paraphrasePairs": [
-            { "questionPhrase": "grouped under", "passagePhrase": "an umbrella term covering" }
+            {
+              "questionPhrase": "grouped under",
+              "passagePhrase": "an umbrella term covering"
+            }
           ],
           "distractorNoteVi": "Hai kỹ năng đầu đã được nhắc trong câu hỏi nên chỉ điền kỹ năng thứ ba.",
           "strategyTipVi": "Tìm mục cuối cùng trong danh sách 3 kỹ năng ở câu đầu đoạn B."
@@ -2667,13 +3371,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "What kind of difficulty limits rural school districts from expanding advanced bilingual science and math classes?",
         "wordLimit": 3,
-        "acceptedAnswers": ["staffing bottleneck"],
+        "acceptedAnswers": [
+          "staffing bottleneck"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Recruiting subject-qualified teachers capable of explaining advanced physics or algebra in a second language remains an acute staffing bottleneck, especially in rural districts.",
           "explanationVi": "Đoạn E chỉ ra nút thắt nhân sự (staffing bottleneck) trong việc tuyển giáo viên đủ trình độ chuyên môn dạy môn tự nhiên bằng ngôn ngữ thứ hai.",
           "paraphrasePairs": [
-            { "questionPhrase": "advanced bilingual science and math classes", "passagePhrase": "advanced physics or algebra in a second language" }
+            {
+              "questionPhrase": "advanced bilingual science and math classes",
+              "passagePhrase": "advanced physics or algebra in a second language"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'visual scaffolding' ở câu tiếp theo.",
           "strategyTipVi": "Tìm cụm danh từ chỉ trở ngại đi kèm 'especially in rural districts'."
@@ -2727,13 +3436,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Polymetallic nodules in the Clarion-Clipperton Zone grow several centimeters thicker every century.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Polymetallic nodules form as dissolved metals precipitate around tiny shell fragments or shark teeth at rates measured in only a few millimeters per million years.",
           "explanationVi": "Đoạn B nêu tốc độ hình thành hạt đa kim chỉ tính bằng vài milimét trong hàng triệu năm (a few millimeters per million years), chậm hơn rất nhiều so với vài centimet mỗi thế kỷ.",
           "paraphrasePairs": [
-            { "questionPhrase": "grow several centimeters thicker every century", "passagePhrase": "rates measured in only a few millimeters per million years" }
+            {
+              "questionPhrase": "grow several centimeters thicker every century",
+              "passagePhrase": "rates measured in only a few millimeters per million years"
+            }
           ],
           "distractorNoteVi": "Cẩn thận so sánh đơn vị đo độ dài (millimeters vs centimeters) và đơn vị thời gian (million years vs century).",
           "strategyTipVi": "Khi câu hỏi chứa tốc độ hoặc con số định lượng, kiểm tra cả đơn vị thời gian đi kèm."
@@ -2745,14 +3459,22 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Sediment clouds stirred up by seabed harvesters can harm organisms located kilometers from the actual mining path.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "suspended sediment particles can clog their delicate feeding structures and smother organisms living kilometers away from the mining track.",
           "explanationVi": "Đoạn C khẳng định các hạt trầm tích lơ lửng có thể làm nghẽn bộ phận kiếm ăn và vùi lấp sinh vật sống cách vệt khai thác hàng kilômét.",
           "paraphrasePairs": [
-            { "questionPhrase": "Sediment clouds", "passagePhrase": "suspended sediment particles" },
-            { "questionPhrase": "actual mining path", "passagePhrase": "mining track" }
+            {
+              "questionPhrase": "Sediment clouds",
+              "passagePhrase": "suspended sediment particles"
+            },
+            {
+              "questionPhrase": "actual mining path",
+              "passagePhrase": "mining track"
+            }
           ],
           "distractorNoteVi": "Không nhầm phạm vi tác động chỉ gói gọn ở nơi xe gặt đi qua.",
           "strategyTipVi": "Tìm cụm chỉ khoảng cách 'kilometers away' trong đoạn C."
@@ -2764,13 +3486,18 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "All member nations of the International Seabed Authority have unanimously approved commercial mining regulations.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "While the ISA has granted dozens of exploration contracts to state-backed firms and private consortia, member nations remain deeply divided over whether to finalize commercial exploitation rules.",
           "explanationVi": "Đoạn D viết các quốc gia thành viên vẫn chia rẽ sâu sắc (remain deeply divided) về việc có hoàn tất quy định khai thác thương mại hay không, trái ngược với 'unanimously approved'.",
           "paraphrasePairs": [
-            { "questionPhrase": "commercial mining regulations", "passagePhrase": "commercial exploitation rules" }
+            {
+              "questionPhrase": "commercial mining regulations",
+              "passagePhrase": "commercial exploitation rules"
+            }
           ],
           "distractorNoteVi": "Không nhầm việc ISA đã cấp hợp đồng thăm dò ('exploration contracts') với việc phê duyệt quy định khai thác thương mại ('exploitation rules').",
           "strategyTipVi": "Phân biệt hai thuật ngữ 'exploration' (thăm dò) và 'exploitation' (khai thác thương mại)."
@@ -2782,7 +3509,9 @@
         "type": "tfng",
         "instructionVi": "Chọn TRUE, FALSE hoặc NOT GIVEN theo thông tin trong bài đọc.",
         "prompt": "Most prototype seafloor collector vehicles currently in testing are manufactured by European shipyards.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": null,
@@ -2802,16 +3531,24 @@
           "A. Seafloor nodules dissolve quickly in rainwater if left untouched.",
           "B. Ocean mining could lessen the need to destroy rainforests for land-based mines.",
           "C. Deep-sea mining requires fewer specialized ships than coastal fishing.",
-          "D. Nodules contain rare agricultural fertilizers needed for Pacific island crops."
+          "D. Nodules contain rare agricultural fertilizers that are urgently needed for Pacific island crops."
         ],
-        "acceptedAnswers": ["B. Ocean mining could lessen the need to destroy rainforests for land-based mines."],
+        "acceptedAnswers": [
+          "B. Ocean mining could lessen the need to destroy rainforests for land-based mines."
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "mining consortia argue that harvesting seafloor nodules could reduce pressure to clear tropical rainforests for terrestrial open-pit mines.",
           "explanationVi": "Đoạn A cho biết các tập đoàn khai mỏ lập luận việc thu hoạch hạt khoáng đáy biển có thể giảm áp lực chặt phá rừng mưa nhiệt đới để mở mỏ lộ thiên trên cạn.",
           "paraphrasePairs": [
-            { "questionPhrase": "lessen the need to destroy rainforests", "passagePhrase": "reduce pressure to clear tropical rainforests" },
-            { "questionPhrase": "land-based mines", "passagePhrase": "terrestrial open-pit mines" }
+            {
+              "questionPhrase": "lessen the need to destroy rainforests",
+              "passagePhrase": "reduce pressure to clear tropical rainforests"
+            },
+            {
+              "questionPhrase": "land-based mines",
+              "passagePhrase": "terrestrial open-pit mines"
+            }
           ],
           "distractorNoteVi": "Các đáp án A, C, D không có cơ sở trong đoạn A.",
           "strategyTipVi": "Tìm lập luận đi sau 'mining consortia argue that...' ở câu cuối đoạn A."
@@ -2826,17 +3563,25 @@
         "options": [
           "A. Electric vehicle sales have fallen steeply across all major global markets.",
           "B. Battery makers have adopted cobalt-free chemistries and expanded metal recycling.",
-          "C. Newly discovered Pacific islands contain larger cobalt reserves on dry land.",
+          "C. Newly discovered Pacific islands contain larger cobalt reserves that can be mined on dry land.",
           "D. International courts have permanently banned lithium-ion batteries in cars."
         ],
-        "acceptedAnswers": ["B. Battery makers have adopted cobalt-free chemistries and expanded metal recycling."],
+        "acceptedAnswers": [
+          "B. Battery makers have adopted cobalt-free chemistries and expanded metal recycling."
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Today, automakers have scaled cobalt-free lithium-iron-phosphate batteries and begun commercializing sodium-ion cells using abundant land-based minerals, curbing projected cobalt shortages. Coupled with expanding urban battery recycling plants that recover valuable metals from retired electronics, these technological pivots suggest that terrestrial supply chains and circular recovery may satisfy clean-energy targets without disturbing unexplored abyssal plains.",
           "explanationVi": "Đoạn E chỉ ra hai bước ngoặt: các hãng xe mở rộng pin không dùng coban (LFP và natri-ion) và các nhà máy tái chế pin đô thị thu hồi kim loại quý từ thiết bị điện tử cũ.",
           "paraphrasePairs": [
-            { "questionPhrase": "adopted cobalt-free chemistries", "passagePhrase": "scaled cobalt-free lithium-iron-phosphate batteries" },
-            { "questionPhrase": "expanded metal recycling", "passagePhrase": "expanding urban battery recycling plants that recover valuable metals" }
+            {
+              "questionPhrase": "adopted cobalt-free chemistries",
+              "passagePhrase": "scaled cobalt-free lithium-iron-phosphate batteries"
+            },
+            {
+              "questionPhrase": "expanded metal recycling",
+              "passagePhrase": "expanding urban battery recycling plants that recover valuable metals"
+            }
           ],
           "distractorNoteVi": "Đáp án A trái với bối cảnh chuyển dịch năng lượng sạch tiếp tục tăng.",
           "strategyTipVi": "Tổng hợp cả hai câu giữa và cuối đoạn E bắt đầu bằng 'Today' và 'Coupled with'."
@@ -2849,13 +3594,19 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Deep-sea sponges and stalked corals depend on the ______ of nodules as attachment surfaces.",
         "wordLimit": 2,
-        "acceptedAnswers": ["mineral surfaces", "hard surfaces"],
+        "acceptedAnswers": [
+          "mineral surfaces",
+          "hard surfaces"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Once robotic collector vehicles scoop nodules from the seabed, the hard mineral surfaces required by specialized deep-sea sponges and stalked corals disappear for millennia.",
           "explanationVi": "Đoạn B nêu bọt biển biển sâu và san hô có cuống cần bề mặt khoáng cứng (hard mineral surfaces) của các hạt đa kim. Với giới hạn 2 từ, 'mineral surfaces' là đáp án chính xác.",
           "paraphrasePairs": [
-            { "questionPhrase": "depend on", "passagePhrase": "required by" }
+            {
+              "questionPhrase": "depend on",
+              "passagePhrase": "required by"
+            }
           ],
           "distractorNoteVi": "Tránh viết cả 3 từ 'hard mineral surfaces' vì vượt giới hạn 2 từ.",
           "strategyTipVi": "Kiểm tra số từ tối đa và giữ danh từ ghép cốt lõi 'mineral surfaces'."
@@ -2868,13 +3619,19 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Because deep-ocean habitats have ______, abyssal creatures grow slowly and recover poorly from damage.",
         "wordLimit": 2,
-        "acceptedAnswers": ["sparse food", "food supplies"],
+        "acceptedAnswers": [
+          "sparse food",
+          "food supplies"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Furthermore, because frigid abyssal waters hold sparse food supplies, resident organisms grow slowly, reproduce infrequently, and show limited capacity to recover after physical disturbance.",
           "explanationVi": "Đoạn B giải thích vùng nước sâu lạnh giá có nguồn thức ăn khan hiếm (sparse food supplies). Giới hạn tối đa 2 từ nên 'sparse food' hoặc 'food supplies' đều đạt.",
           "paraphrasePairs": [
-            { "questionPhrase": "recover poorly from damage", "passagePhrase": "limited capacity to recover after physical disturbance" }
+            {
+              "questionPhrase": "recover poorly from damage",
+              "passagePhrase": "limited capacity to recover after physical disturbance"
+            }
           ],
           "distractorNoteVi": "Cụm gốc 'sparse food supplies' gồm 3 từ, cần rút còn 2 từ.",
           "strategyTipVi": "Tìm tân ngữ của động từ 'hold' ngay sau 'because frigid abyssal waters'."
@@ -2887,14 +3644,22 @@
         "instructionVi": "Hoàn thành câu sau bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Deep-diving whales and luminous squid may become disoriented by bright lights and ______ from mining ships.",
         "wordLimit": 2,
-        "acceptedAnswers": ["acoustic noise"],
+        "acceptedAnswers": [
+          "acoustic noise"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Acoustic noise and bright floodlights from surface support ships and mid-water pumps may also disorient deep-diving whales and bioluminescent squid.",
           "explanationVi": "Đoạn C nhắc tiếng ồn âm học (Acoustic noise) và đèn pha sáng từ tàu hỗ trợ và máy bơm có thể làm mất phương hướng cá voi và mực phát quang.",
           "paraphrasePairs": [
-            { "questionPhrase": "bright lights", "passagePhrase": "bright floodlights" },
-            { "questionPhrase": "luminous squid", "passagePhrase": "bioluminescent squid" }
+            {
+              "questionPhrase": "bright lights",
+              "passagePhrase": "bright floodlights"
+            },
+            {
+              "questionPhrase": "luminous squid",
+              "passagePhrase": "bioluminescent squid"
+            }
           ],
           "distractorNoteVi": "Không điền 'mid-water pumps' vì đó là nguồn phát tiếng ồn chứ không phải yếu tố song song với 'bright lights'.",
           "strategyTipVi": "Tìm danh từ ghép đứng cặp với 'bright floodlights' ở cuối đoạn C."
@@ -2907,14 +3672,22 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt về quản trị quốc tế (Đoạn D) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "The ISA has issued dozens of ______ to state-linked enterprises and private groups, though commercial mining rules remain undecided.",
         "wordLimit": 2,
-        "acceptedAnswers": ["exploration contracts"],
+        "acceptedAnswers": [
+          "exploration contracts"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "While the ISA has granted dozens of exploration contracts to state-backed firms and private consortia, member nations remain deeply divided over whether to finalize commercial exploitation rules.",
           "explanationVi": "Đoạn D nêu ISA đã cấp hàng chục hợp đồng thăm dò (exploration contracts) cho doanh nghiệp nhà nước và liên danh tư nhân.",
           "paraphrasePairs": [
-            { "questionPhrase": "issued", "passagePhrase": "granted" },
-            { "questionPhrase": "state-linked enterprises", "passagePhrase": "state-backed firms" }
+            {
+              "questionPhrase": "issued",
+              "passagePhrase": "granted"
+            },
+            {
+              "questionPhrase": "state-linked enterprises",
+              "passagePhrase": "state-backed firms"
+            }
           ],
           "distractorNoteVi": "Không điền 'exploitation rules' vì cụm đó xuất hiện ở vế sau về quy định khai thác thương mại chưa thống nhất.",
           "strategyTipVi": "Tìm cụm danh từ số nhiều đứng ngay sau 'dozens of' ở đoạn D."
@@ -2927,14 +3700,23 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt về quản trị quốc tế (Đoạn D) bằng TỐI ĐA HAI TỪ cho mỗi chỗ trống.",
         "prompt": "Several countries and scientific institutes have called for a ______ until further baseline research is completed.",
         "wordLimit": 2,
-        "acceptedAnswers": ["precautionary pause", "formal moratorium"],
+        "acceptedAnswers": [
+          "precautionary pause",
+          "formal moratorium"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "A growing coalition of Pacific island states, European governments, and marine research institutes has urged a precautionary pause or formal moratorium until independent baseline surveys clarify ecosystem thresholds and sediment-plume dispersion distances.",
           "explanationVi": "Đoạn D cho biết liên minh các quốc gia và viện nghiên cứu kêu gọi tạm dừng phòng ngừa (precautionary pause) hoặc lệnh đình chỉ chính thức (formal moratorium).",
           "paraphrasePairs": [
-            { "questionPhrase": "called for", "passagePhrase": "urged" },
-            { "questionPhrase": "scientific institutes", "passagePhrase": "marine research institutes" }
+            {
+              "questionPhrase": "called for",
+              "passagePhrase": "urged"
+            },
+            {
+              "questionPhrase": "scientific institutes",
+              "passagePhrase": "marine research institutes"
+            }
           ],
           "distractorNoteVi": "Cả 'precautionary pause' và 'formal moratorium' đều vừa đúng 2 từ và khớp mạo từ 'a'.",
           "strategyTipVi": "Tìm hai cụm danh từ song song sau động từ 'urged a'."
@@ -2947,13 +3729,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "Besides tiny shell fragments, what animal remains can serve as cores around which nodules form?",
         "wordLimit": 3,
-        "acceptedAnswers": ["shark teeth"],
+        "acceptedAnswers": [
+          "shark teeth"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Polymetallic nodules form as dissolved metals precipitate around tiny shell fragments or shark teeth at rates measured in only a few millimeters per million years.",
           "explanationVi": "Đoạn B nêu kim loại hòa tan kết tủa quanh các mảnh vỏ nhỏ hoặc răng cá mập (shark teeth).",
           "paraphrasePairs": [
-            { "questionPhrase": "serve as cores around which", "passagePhrase": "precipitate around" }
+            {
+              "questionPhrase": "serve as cores around which",
+              "passagePhrase": "precipitate around"
+            }
           ],
           "distractorNoteVi": "Câu hỏi đã nêu 'Besides tiny shell fragments' nên chỉ điền 'shark teeth'.",
           "strategyTipVi": "Tìm danh từ đứng sau 'tiny shell fragments or' trong đoạn B."
@@ -2966,13 +3753,18 @@
         "instructionVi": "Trả lời câu hỏi ngắn bằng TỐI ĐA BA TỪ lấy từ bài đọc.",
         "prompt": "In paragraph E, what new battery type relies on abundant land-based minerals alongside LFP cells?",
         "wordLimit": 3,
-        "acceptedAnswers": ["sodium-ion cells"],
+        "acceptedAnswers": [
+          "sodium-ion cells"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Today, automakers have scaled cobalt-free lithium-iron-phosphate batteries and begun commercializing sodium-ion cells using abundant land-based minerals, curbing projected cobalt shortages.",
           "explanationVi": "Đoạn E nêu bên cạnh pin LFP, các hãng xe đã bắt đầu thương mại hóa pin natri-ion (sodium-ion cells) sử dụng khoáng sản dồi dào trên cạn.",
           "paraphrasePairs": [
-            { "questionPhrase": "new battery type", "passagePhrase": "sodium-ion cells" }
+            {
+              "questionPhrase": "new battery type",
+              "passagePhrase": "sodium-ion cells"
+            }
           ],
           "distractorNoteVi": "Từ 'sodium-ion' có gạch nối nên 'sodium-ion cells' chỉ tính là 2 từ.",
           "strategyTipVi": "Tìm loại pin mới được nhắc ngay sau 'and begun commercializing'."

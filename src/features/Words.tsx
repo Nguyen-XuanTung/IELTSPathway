@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, NavLink, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { BookmarkCheck, BookmarkPlus, Repeat2 } from "lucide-react";
 import { findTarget } from "@shared/domain/morph";
 import { looksLikeSentence } from "@shared/domain/answers";
@@ -9,31 +9,15 @@ import { useData } from "@/lib/data";
 import { play } from "@/lib/player";
 import { usePrefs } from "@/lib/prefs";
 import { useRecord } from "@/lib/store";
-import { AutosaveText, Back, Choice, Head, LoadProblem, Page, PlayButton, Say, Tabs, useTitle } from "@/ui/kit";
+import { AutosaveText, Back, Choice, Head, LoadProblem, Page, PlayButton, Say, useTitle } from "@/ui/kit";
 import { En, POS_VI, useLookup } from "@/ui/Lookup";
 import { LanguageHints } from "./Hints";
-import { LEARN_TABS } from "./Learn";
 
 export const WORD_TOPICS: [string, string][] = [
   ["dong-tu", "Động từ dùng cả ngày"], ["con-nguoi", "Con người và cảm xúc"], ["hoc-lam", "Học và làm việc"],
   ["tien-nha", "Tiền bạc và nhà cửa"], ["di-lai", "Đi lại và thời gian"], ["suc-khoe", "Sức khỏe và thói quen"],
   ["y-kien", "Suy nghĩ và ý kiến"], ["the-gioi", "Thế giới quanh ta"],
 ];
-
-export function WordsNav() {
-  const items = [["/words", "Từ nên biết kỹ"], ["/words/thong-dung", "2.800 từ thông dụng"], ["/words/cum-tu", "Cụm từ"], ["/words/nang-cao", "Từ nâng cao"]] as const;
-  return (
-    <nav aria-label="Kho từ vựng" className="mb-6">
-      <ul className="flex flex-wrap gap-x-5 gap-y-1">
-        {items.map(([to, label]) => (
-          <li key={to}>
-            <NavLink to={to} end={to === "/words"} className={({ isActive }) => `inline-flex min-h-11 items-center font-semibold ${isActive ? "text-ink underline decoration-accent decoration-[3px] underline-offset-8" : "text-accent hover:underline"}`}>{label}</NavLink>
-          </li>
-        ))}
-      </ul>
-    </nav>
-  );
-}
 
 export function Words() {
   const state = useData<WordSummary[]>("words/index.json");
@@ -42,9 +26,8 @@ export function Words() {
   const topics = WORD_TOPICS.filter(([id]) => state.data?.some((w) => w.topic === id));
   return (
     <Page wide>
-      <Tabs items={LEARN_TABS} />
-      <Head title="Từ nên biết kỹ">Những từ người ta dùng cả ngày, mỗi từ có nhiều câu mẫu nghe được. Biết sâu một từ như vậy có ích hơn học lướt mười từ hiếm.</Head>
-      <WordsNav />
+      <Back to="/vocabulary">Từ vựng</Back>
+      <Head title="Từ quen mà khó dùng đúng">Những từ người ta dùng cả ngày, mỗi từ có nhiều câu mẫu nghe được. Biết sâu một từ như vậy có ích hơn học lướt mười từ hiếm.</Head>
       {!state.data ? <LoadProblem state={state} /> : (
         <>
           <Choice hideLabel label="Chủ đề" value={topic} onChange={setTopic} options={[{ value: "all", label: "Tất cả" }, ...topics.map(([value, label]) => ({ value, label }))]} />
@@ -54,7 +37,7 @@ export function Words() {
               <ul className="mt-2 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
                 {state.data!.filter((w) => w.topic === id).map((w) => (
                   <li key={w.id} className="border-b border-line">
-                    <Link to={`/words/${w.id}`} className="row-link">
+                    <Link to={`/vocabulary/${w.id}`} className="row-link">
                       <span className="min-w-0 flex-1"><span className="en row-title text-lg font-semibold" lang="en">{w.w}</span><span className="block truncate text-soft">{w.vi}</span></span>
                       {saved.has(wordCardId(w.w)) ? <BookmarkCheck size={18} className="shrink-0 text-good" aria-label="Đã lưu để ôn" /> : null}
                     </Link>
@@ -91,7 +74,7 @@ export function WordPage() {
   useTitle(state.data?.w);
   return (
     <Page>
-      <Back to="/words">Từ vựng</Back>
+      <Back to="/vocabulary">Từ vựng</Back>
       {state.data ? <WordView key={id} w={state.data} /> : <LoadProblem state={state} />}
     </Page>
   );
@@ -109,7 +92,7 @@ function WordView({ w }: { w: WordEntry }) {
   const save = () =>
     saveCard(id, {
       type: "item", en: w.w, vi: w.vi, ipa, note: w.pitfall ?? w.note,
-      examples: w.examples.map((e) => toExample(e, src)), link: `/words/${w.id}`,
+      examples: w.examples.map((e) => toExample(e, src)), link: `/vocabulary/${w.id}`,
     });
   return (
     <article>
@@ -222,12 +205,11 @@ export function CommonWords() {
   const saved = new Set(useCards().map((c) => c.id));
   return (
     <Page wide>
-      <Tabs items={LEARN_TABS} />
+      <Back to="/vocabulary">Từ vựng</Back>
       <Head title="2.800 từ thông dụng">Xếp theo tần suất trong tiếng Anh phổ thông. Che nghĩa lại, từ nào không nhớ thì chạm vào để xem và lưu.</Head>
-      <WordsNav />
       <nav aria-label="Nhóm 200 từ" className="mb-4 flex flex-wrap gap-1.5">
         {Array.from({ length: 15 }, (_, i) => (
-          <Link key={i} to={`/words/thong-dung/${i + 1}`} aria-current={i + 1 === n ? "page" : undefined} aria-label={`Từ thứ ${i * 200 + 1} trở đi`} className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-2 font-semibold ${i + 1 === n ? "bg-accent text-accent-ink" : "bg-surface text-soft hover:text-ink"}`}>{i * 200 + 1}</Link>
+          <Link key={i} to={`/vocabulary/thong-dung/${i + 1}`} aria-current={i + 1 === n ? "page" : undefined} aria-label={`Từ thứ ${i * 200 + 1} trở đi`} className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-2 font-semibold ${i + 1 === n ? "bg-accent text-accent-ink" : "bg-surface text-soft hover:text-ink"}`}>{i * 200 + 1}</Link>
         ))}
       </nav>
       <label className="mb-3 inline-flex min-h-11 items-center gap-2 font-semibold"><input type="checkbox" className="size-5 accent-(--accent)" checked={hide} onChange={(e) => setHide(e.target.checked)} /> Che nghĩa tiếng Việt</label>

@@ -1,12 +1,13 @@
 import fs from "node:fs";
 import { parseUnits, parseWords, readDir } from "./learn-parser.js";
 import { unitPlans, wordPlan, type AudioPlan } from "./audio-plan.js";
+import { listeningPlan, loadListening } from "./listening.js";
 
 export const loadUnits = () => readDir("content/learn/units").flatMap(parseUnits);
 export const loadWords = () => readDir("content/learn/words").flatMap(parseWords);
 
 export function collectPlans(): AudioPlan[] {
-  return [...loadUnits().flatMap(unitPlans), ...loadWords().map(wordPlan)];
+  return [...loadUnits().flatMap(unitPlans), ...loadWords().map(wordPlan), ...loadListening().map(listeningPlan)];
 }
 
 export interface DictWord {

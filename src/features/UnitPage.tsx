@@ -23,7 +23,7 @@ const SECTIONS = [
 
 export function phraseCard(u: Pick<Unit, "id" | "extraAudio">, p: Phrase) {
   return {
-    type: "item" as const, en: p.en, vi: p.vi, note: p.pitfall ?? p.note, link: `/learn/${u.id}#cum-tu`,
+    type: "item" as const, en: p.en, vi: p.vi, note: p.pitfall ?? p.note, link: `/explore/tinh-huong/${u.id}#cum-tu`,
     examples: p.examples.map((e) => toExample(e, u.extraAudio?.src)),
   };
 }
@@ -32,7 +32,7 @@ export function UnitPage() {
   const { id = "" } = useParams();
   const state = useData<Unit>(`units/${id}.json`);
   useTitle(state.data?.title);
-  if (!state.data) return <Page><Back to="/learn">Tất cả bài học</Back><LoadProblem state={state} /></Page>;
+  if (!state.data) return <Page><Back to="/explore/tinh-huong">Nghe tình huống</Back><LoadProblem state={state} /></Page>;
   return <UnitView key={id} u={state.data} />;
 }
 
@@ -49,7 +49,7 @@ function UnitView({ u }: { u: Unit }) {
   const unsaved = u.phrases.filter((p) => !cards.some((c) => c.id === `p:${p.id}`));
 
   useEffect(() => {
-    rememberVisit({ to: `/learn/${u.id}`, title: u.title, kind: "bài học" });
+    rememberVisit({ to: `/explore/tinh-huong/${u.id}`, title: u.title, kind: "nghe tình huống" });
   }, [u.id, u.title]);
 
   // Nhớ phần đang học dở, để lần sau mở ra đúng chỗ.
@@ -78,7 +78,7 @@ function UnitView({ u }: { u: Unit }) {
 
   return (
     <Page>
-      <Back to="/learn">Tất cả bài học</Back>
+      <Back to="/explore/tinh-huong">Nghe tình huống</Back>
       <header>
         <span className="plate">{themeName(u.theme)}</span>
         <h1 className="mt-3 text-4xl md:text-5xl">{u.title}</h1>
@@ -214,7 +214,7 @@ function NextUnit({ id }: { id: string }) {
   return (
     <div className="mt-4">
       <p className="font-semibold text-good" role="status">Bạn đã học xong bài này.</p>
-      {next ? <p className="mt-1 text-lg">Bài tiếp theo: <Link className="link font-semibold" to={`/learn/${next.id}`}>{next.title}</Link></p> : null}
+      {next ? <p className="mt-1 text-lg">Bài tiếp theo: <Link className="link font-semibold" to={`/explore/tinh-huong/${next.id}`}>{next.title}</Link></p> : null}
     </div>
   );
 }

@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from "react";
-import { Eye, EyeOff, Languages, Pause, Play, Repeat2 } from "lucide-react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Eye, EyeOff, Languages, Pause, Play, Repeat2, RotateCcw } from "lucide-react";
 import type { AudioRef, Cue, Line } from "@shared/schemas/learn";
 import { diffWords } from "@shared/domain/answers";
 import { pause, play, preload, setRate, speakWithDevice, stop, usePlayer } from "@/lib/player";
@@ -9,6 +9,66 @@ import { En } from "./Lookup";
 
 const RATES = [0.7, 0.85, 1, 1.15];
 export const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+
+/** Thanh nghe: phát, tua, đổi tốc độ, nghe và nhại từng câu. Dính ở đầu màn hình khi cuộn. */
+export function AudioBar({ audio, lines, onPlayed, children }: { audio: AudioRef; lines: Line[]; onPlayed?: () => void; children?: ReactNode }) {
+  const [prefs, setPrefs] = usePrefs();
+  const p = usePlayer();
+  const mine = p.src === audio.src && (p.tag ?? "").startsWith("scene");
+  const active = mine && p.status !== "idle" && p.status !== "error";
+  const running = active && p.status !== "paused";
+  const time = mine ? p.time : 0;
+  const cues = lines.map((l) => l.t).filter((t): t is Cue => !!t);
+  useEffect(() => () => stop(), [audio.src]);
+  const seek = (t: number) => {
+    onPlayed?.();
+    void play(audio.src, [[Math.max(0, Math.min(audio.dur - 0.2, t)), audio.dur]], { tag: "scene" });
+  };
+  const start = () => {
+    if (mine && p.status === "paused") seek(p.time);
+    else {
+      onPlayed?.();
+      void play(audio.src, [], { tag: "scene" });
+    }
+  };
+  return (
+    <div className="sticky top-14 z-20 -mx-4 border-y border-line bg-surface px-4 py-2.5 sm:mx-0 sm:rounded-xl sm:border">
+      <div className="flex items-center gap-3">
+        <button type="button" className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink" onPointerEnter={() => void preload(audio.src).catch(() => undefined)} onClick={() => (running ? (p.status === "waiting" ? stop() : pause()) : start())} aria-label={running ? "Dừng" : "Nghe cả bài"}>
+          {running ? <Pause size={22} aria-hidden /> : <Play size={22} className="ml-0.5" aria-hidden />}
+        </button>
+        <div className="min-w-0 flex-1">
+          <input
+            type="range" min={0} max={audio.dur} step={0.1} value={Math.min(time, audio.dur)}
+            aria-label="Vị trí trong bài nghe" aria-valuetext={`${clock(time)} trên ${clock(audio.dur)}`}
+            className="block h-6 w-full accent-(--accent)" onChange={(e) => seek(Number(e.target.value))}
+          />
+          <p className="flex justify-between text-sm text-soft">
+            <span>{clock(time)} / {clock(audio.dur)}</span>
+            <span role="status">{p.tag === "scene-echo" && active ? (p.status === "waiting" ? "Đến lượt bạn nói" : "Nghe…") : mine && p.status === "loading" ? "Đang tải…" : ""}</span>
+          </p>
+        </div>
+        <label className="shrink-0">
+          <span className="sr-only">Tốc độ</span>
+          <select className="field min-h-11 w-auto px-2 py-1" value={prefs.rate} onChange={(e) => { const r = Number(e.target.value); setPrefs({ rate: r }); setRate(r); }}>
+            {RATES.map((r) => <option key={r} value={r}>{String(r).replace(".", ",")}×</option>)}
+          </select>
+        </label>
+      </div>
+      <div className="mt-1 flex flex-wrap gap-x-1">
+        <button type="button" className="btn btn-text min-h-11 py-1" disabled={!active} onClick={() => seek(time - 5)}><RotateCcw size={17} aria-hidden /> Lùi 5 giây</button>
+        <button type="button" className="btn btn-text min-h-11 py-1" onClick={() => { onPlayed?.(); void play(audio.src, cues, { tag: "scene-echo", echo: 1.25 }); }}><Repeat2 size={17} aria-hidden /> Nghe và nhại</button>
+        {children}
+      </div>
+      {mine && p.status === "error" ? (
+        <p role="alert" className="mt-1 text-bad">
+          Không tải được bản ghi.{" "}
+          <button type="button" className="link" onClick={() => speakWithDevice(lines.map((l) => l.en).join(" "), "scene-tts")}>Nghe bằng giọng máy</button>
+        </p>
+      ) : null}
+    </div>
+  );
+}
 
 /**
  * Nghe một đoạn có lời: nghe cả bài, nghe từng câu, nhại theo, đổi tốc độ, ẩn hoặc hiện lời.
@@ -26,7 +86,6 @@ export function ListenBox({ audio, lines, hidden = true, onPlayed, prose = false
   const time = mine ? p.time : 0;
   const current = active ? lines.findIndex((l, i) => l.t && time >= l.t[0] - 0.1 && time < (lines[i + 1]?.t?.[0] ?? Infinity) - 0.1) : -1;
 
-  useEffect(() => () => stop(), [audio?.src]);
   useEffect(() => {
     if (current < 0 || !shown || !running) return;
     const el = box.current?.querySelector(`[data-line="${current}"]`);
@@ -42,61 +101,18 @@ export function ListenBox({ audio, lines, hidden = true, onPlayed, prose = false
       </div>
     );
   }
-  const cues = lines.map((l) => l.t).filter((t): t is Cue => !!t);
-  const start = () => {
-    onPlayed?.();
-    if (mine && p.status === "paused") void play(audio.src, [[p.time, audio.dur]], { tag: "scene" });
-    else void play(audio.src, [], { tag: "scene" });
-  };
-  const echo = () => {
-    onPlayed?.();
-    void play(audio.src, cues, { tag: "scene-echo", echo: 1.25 });
-  };
-
   return (
     <div ref={box}>
-      <div className="sticky top-14 z-20 -mx-4 border-y border-line bg-surface px-4 py-2.5 sm:mx-0 sm:rounded-xl sm:border">
-        <div className="flex items-center gap-3">
-          <button type="button" className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink" onPointerEnter={() => void preload(audio.src).catch(() => undefined)} onClick={() => (running ? (p.status === "waiting" ? stop() : pause()) : start())} aria-label={running ? "Dừng" : "Nghe cả bài"}>
-            {running ? <Pause size={22} aria-hidden /> : <Play size={22} className="ml-0.5" aria-hidden />}
+      <AudioBar audio={audio} lines={lines} onPlayed={onPlayed}>
+        <button type="button" className="btn btn-text min-h-11 py-1" aria-pressed={shown} onClick={() => setShown(!shown)}>
+          {shown ? <EyeOff size={17} aria-hidden /> : <Eye size={17} aria-hidden />} {shown ? "Ẩn lời" : "Hiện lời"}
+        </button>
+        {shown ? (
+          <button type="button" className="btn btn-text min-h-11 py-1" aria-pressed={vi} onClick={() => { setVi(!vi); setPrefs({ showVi: !vi }); }}>
+            <Languages size={17} aria-hidden /> {vi ? "Ẩn tiếng Việt" : "Hiện tiếng Việt"}
           </button>
-          <div className="min-w-0 flex-1">
-            <input
-              type="range" min={0} max={audio.dur} step={0.1} value={Math.min(time, audio.dur)}
-              aria-label="Vị trí trong bài nghe" aria-valuetext={`${clock(time)} trên ${clock(audio.dur)}`}
-              className="block h-6 w-full accent-(--accent)"
-              onChange={(e) => { onPlayed?.(); void play(audio.src, [[Number(e.target.value), audio.dur]], { tag: "scene" }); }}
-            />
-            <p className="flex justify-between text-sm text-soft">
-              <span>{clock(time)} / {clock(audio.dur)}</span>
-              <span role="status">{p.tag === "scene-echo" && active ? (p.status === "waiting" ? "Đến lượt bạn nói" : "Nghe…") : mine && p.status === "loading" ? "Đang tải…" : ""}</span>
-            </p>
-          </div>
-          <label className="shrink-0">
-            <span className="sr-only">Tốc độ</span>
-            <select className="field min-h-11 w-auto px-2 py-1" value={prefs.rate} onChange={(e) => { const r = Number(e.target.value); setPrefs({ rate: r }); setRate(r); }}>
-              {RATES.map((r) => <option key={r} value={r}>{String(r).replace(".", ",")}×</option>)}
-            </select>
-          </label>
-        </div>
-        <div className="mt-1 flex flex-wrap gap-x-1">
-          <button type="button" className="btn btn-text min-h-11 py-1" onClick={echo}><Repeat2 size={17} aria-hidden /> Nghe và nhại</button>
-          <button type="button" className="btn btn-text min-h-11 py-1" aria-pressed={shown} onClick={() => setShown(!shown)}>
-            {shown ? <EyeOff size={17} aria-hidden /> : <Eye size={17} aria-hidden />} {shown ? "Ẩn lời" : "Hiện lời"}
-          </button>
-          {shown ? (
-            <button type="button" className="btn btn-text min-h-11 py-1" aria-pressed={vi} onClick={() => { setVi(!vi); setPrefs({ showVi: !vi }); }}>
-              <Languages size={17} aria-hidden /> {vi ? "Ẩn tiếng Việt" : "Hiện tiếng Việt"}
-            </button>
-          ) : null}
-        </div>
-        {mine && p.status === "error" ? (
-          <p role="alert" className="mt-1 text-bad">
-            Không tải được bản ghi.{" "}
-            <button type="button" className="link" onClick={() => speakWithDevice(lines.map((l) => l.en).join(" "), "scene-tts")}>Nghe bằng giọng máy</button>
-          </p>
         ) : null}
-      </div>
+      </AudioBar>
       {shown ? (
         <div className="mt-4"><Transcript lines={lines} vi={vi} src={audio.src} current={current} prose={prose} /></div>
       ) : (
@@ -106,15 +122,15 @@ export function ListenBox({ audio, lines, hidden = true, onPlayed, prose = false
   );
 }
 
-export function Transcript({ lines, vi, src, current, prose }: { lines: Line[]; vi: boolean; src?: string; current: number; prose?: boolean }) {
+export function Transcript({ lines, vi, src, current, prose, marks }: { lines: Line[]; vi: boolean; src?: string; current: number; prose?: boolean; /** Câu thoại thứ mấy chứa đáp án của câu hỏi nào. */ marks?: Map<number, number> }) {
   return (
     <ol className={prose ? "space-y-4" : "space-y-1"}>
       {lines.map((l, i) => (
         <li key={i} data-line={i} className={`-mx-2 flex items-start gap-1 rounded-lg px-2 py-1.5 ${i === current ? "now" : ""}`}>
           <span className="mt-[-0.4rem]"><Say text={l.en} src={src} t={l.t} size="sm" label={`Nghe câu ${i + 1}`} /></span>
           <div className="min-w-0">
-            {l.who ? <p className="text-sm font-semibold text-soft">{l.who}</p> : null}
-            <p className="text-lg leading-relaxed"><En vi={l.vi} src={src} t={l.t}>{l.en}</En></p>
+            {l.who && l.who !== lines[i - 1]?.who ? <p className="text-sm font-semibold text-soft">{l.who}</p> : null}
+            <p className="text-lg leading-relaxed">{marks?.has(i) ? <span className="mr-1.5 inline-block rounded bg-mark px-1.5 text-sm font-bold leading-6 text-mark-ink" aria-label={`Đáp án câu ${marks.get(i)}`}>{marks.get(i)}</span> : null}<En vi={l.vi} src={src} t={l.t}>{l.en}</En></p>
             {vi ? <p className="text-soft">{l.vi}</p> : null}
           </div>
         </li>

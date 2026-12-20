@@ -6,7 +6,7 @@ import { OfflineError, type Loaded } from "@/lib/data";
 import { pause, play, speakWithDevice, stop, usePlayer } from "@/lib/player";
 
 export function Page({ children, wide = false }: { children: ReactNode; wide?: boolean }) {
-  return <main id="main" className={`mx-auto w-full px-4 pb-28 pt-5 sm:px-6 md:pb-16 md:pt-8 ${wide ? "max-w-6xl" : "max-w-3xl"}`}>{children}</main>;
+  return <main id="main" className={`mx-auto w-full px-4 pb-28 pt-5 sm:px-6 md:pt-8 lg:pb-16 ${wide ? "max-w-6xl" : "max-w-3xl"}`}>{children}</main>;
 }
 
 export function useTitle(title: string | undefined): void {
@@ -61,10 +61,10 @@ export function LoadProblem({ state }: { state: Loaded<unknown> }) {
 export function Tabs({ items }: { items: { to: string; label: string; end?: boolean }[] }) {
   return (
     <nav aria-label="Mục con" className="-mx-4 mb-6 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:px-0">
-      <ul className="flex w-max gap-1 border-b border-line sm:w-full">
+      <ul className="flex w-max gap-6 border-b border-line sm:w-full">
         {items.map((i) => (
           <li key={i.to}>
-            <NavLink to={i.to} end={i.end ?? false} className={({ isActive }) => `-mb-px block min-h-11 border-b-[3px] px-3 py-2.5 font-semibold ${isActive ? "border-accent text-accent" : "border-transparent text-soft hover:text-ink"}`}>
+            <NavLink to={i.to} end={i.end ?? false} className={({ isActive }) => `-mb-px block min-h-11 border-b-[3px] py-2.5 font-semibold ${isActive ? "border-accent text-accent" : "border-transparent text-soft hover:text-ink"}`}>
               {i.label}
             </NavLink>
           </li>

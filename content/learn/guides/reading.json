@@ -1,0 +1,247 @@
+{
+  "tfng": {
+    "ask": "So từng câu cho sẵn với thông tin trong bài. TRUE là bài nói đúng như vậy, FALSE là bài nói ngược lại, NOT GIVEN là bài không cho biết.",
+    "steps": [
+      "Đọc câu hỏi và tìm phần có thể đúng hoặc sai: con số, mức độ, so sánh, ai làm gì.",
+      "Tìm chỗ bài nói về đúng chuyện đó. Từ khóa thường được diễn đạt lại, nên tìm theo ý.",
+      "Tự hỏi: dựa vào câu này, mình chứng minh được câu hỏi đúng không? Chứng minh được nó sai không?",
+      "Không chứng minh được cả hai thì chọn NOT GIVEN, kể cả khi bạn biết điều đó đúng ngoài đời."
+    ],
+    "traps": [
+      "FALSE cần một thông tin trái ngược ở trong bài. Chỉ thấy bài không nhắc tới thì đó là NOT GIVEN.",
+      "Để ý những từ như all, only, most, always, first. Câu hỏi nói all mà bài nói most thì câu đó sai."
+    ],
+    "example": {
+      "text": "The library extended its opening hours in 2019. Visitor numbers rose by a third the following year, although managers also credit a new café.",
+      "q": "The longer opening hours were the only reason visitor numbers increased.",
+      "a": "FALSE",
+      "why": "Câu hỏi nói giờ mở cửa là lý do duy nhất (only). Bài nói người quản lý còn cho rằng nhờ quán cà phê mới. Hai ý trái nhau nên là FALSE. Nếu câu hỏi là “Most visitors came in the evening” thì bài không nói gì về buổi tối, đó mới là NOT GIVEN."
+    }
+  },
+  "ynng": {
+    "ask": "Giống True, False, Not Given nhưng hỏi về quan điểm của người viết. YES là khớp với ý tác giả, NO là trái với ý tác giả, NOT GIVEN là không biết tác giả nghĩ gì.",
+    "steps": [
+      "Tìm đoạn tác giả bày tỏ ý kiến: dấu hiệu là should, unfortunately, it is a mistake to, what is often overlooked.",
+      "Tách ý của tác giả khỏi ý của người khác mà bài chỉ thuật lại.",
+      "So câu hỏi với đúng ý kiến đó, để ý mức độ mạnh nhẹ."
+    ],
+    "traps": [
+      "Bài trích lời một nhóm người không có nghĩa là tác giả đồng ý với họ.",
+      "Tác giả nói may help không giống với câu hỏi nói will solve."
+    ],
+    "example": {
+      "text": "Supporters claim that free buses will empty the roads. That is wishful thinking: most drivers I interviewed would not give up their cars at any price.",
+      "q": "Free bus travel will persuade most drivers to leave their cars at home.",
+      "a": "NO",
+      "why": "Câu đầu chỉ là ý của những người ủng hộ. Ý của tác giả nằm ở “That is wishful thinking”, nghĩa là không tin điều đó xảy ra."
+    }
+  },
+  "multiple_choice": {
+    "ask": "Chọn một hoặc nhiều đáp án đúng trong các lựa chọn. Theo ielts.org, thứ tự câu hỏi đi theo thứ tự thông tin trong bài.",
+    "steps": [
+      "Đọc phần câu hỏi trước, chưa vội đọc các lựa chọn. Xem nó hỏi nguyên nhân, kết quả hay ý chính.",
+      "Tìm đoạn liên quan và tự trả lời bằng lời của mình.",
+      "So câu trả lời đó với các lựa chọn. Loại từng cái bằng một lý do cụ thể."
+    ],
+    "traps": [
+      "Lựa chọn lặp lại nguyên chữ trong bài thường là mồi nhử. Đáp án đúng hay nói cùng ý bằng chữ khác.",
+      "Một lựa chọn có thể đúng theo bài nhưng không trả lời câu đang hỏi."
+    ],
+    "example": {
+      "text": "Early electric cars sold poorly, not because they were expensive to run but because few drivers trusted the battery to get them home.",
+      "q": "Why did early electric cars sell poorly? A. Running them cost too much. B. Drivers feared running out of power. C. They were slower than petrol cars.",
+      "a": "B",
+      "why": "Bài phủ định thẳng lý do A (“not because they were expensive to run”). “Few drivers trusted the battery to get them home” chính là sợ hết điện giữa đường. Tốc độ ở C không hề được nhắc."
+    }
+  },
+  "matching_information": {
+    "ask": "Cho một mẩu thông tin, bạn tìm xem nó nằm ở đoạn nào. Thứ tự câu hỏi không theo thứ tự bài. Một đoạn có thể được dùng hơn một lần nếu đề ghi như vậy.",
+    "steps": [
+      "Để dành dạng này làm sau cùng, khi bạn đã đọc bài qua các câu khác.",
+      "Xác định loại thông tin cần tìm: một ví dụ, một nguyên nhân, một so sánh, một lời cảnh báo.",
+      "Lướt từng đoạn để tìm đúng loại thông tin đó, đừng chỉ tìm từ khóa."
+    ],
+    "traps": [
+      "Nhiều đoạn cùng nhắc một chủ đề, nhưng chỉ một đoạn có đúng loại thông tin mà đề hỏi."
+    ],
+    "example": {
+      "text": "B. Bees visit up to 5,000 flowers in a day. … D. When one orchard lost its bees, the owner had to hire forty people to pollinate the trees by hand.",
+      "q": "an example of human labour replacing insects",
+      "a": "D",
+      "why": "Cả hai đoạn đều nói về ong và hoa, nhưng đề hỏi một ví dụ về việc người làm thay côn trùng. Chỉ đoạn D kể chuyện thuê bốn mươi người thụ phấn bằng tay."
+    }
+  },
+  "matching_headings": {
+    "ask": "Chọn tiêu đề nói đúng ý chính của từng đoạn. Số tiêu đề luôn nhiều hơn số đoạn.",
+    "steps": [
+      "Đọc đoạn trước, đọc danh sách tiêu đề sau. Câu đầu và câu cuối đoạn thường cho biết ý chính.",
+      "Nói ý chính của đoạn bằng một câu tiếng Việt ngắn.",
+      "Chọn tiêu đề khớp với câu đó. Đoạn nào chắc thì làm trước để loại bớt lựa chọn."
+    ],
+    "traps": [
+      "Tiêu đề chỉ khớp một chi tiết trong đoạn là sai, dù chi tiết đó có thật.",
+      "Đoạn mở đầu bằng một ý rồi chuyển hướng ở However thì ý chính thường nằm sau However."
+    ],
+    "example": {
+      "text": "Street trees are usually praised for their beauty. Yet their real value shows on the electricity bill: shaded buildings in one study used 12 per cent less power for cooling.",
+      "q": "i. Why people find trees attractive   ii. An economic benefit of shade   iii. The cost of planting trees",
+      "a": "ii",
+      "why": "Vẻ đẹp chỉ là câu dẫn. Từ “Yet” đoạn chuyển sang ý chính: bóng cây giúp giảm tiền điện. Chi phí trồng cây không được nhắc."
+    }
+  },
+  "matching_features": {
+    "ask": "Nối từng ý với một người, một nơi hay một thời kỳ trong danh sách. Có tên được dùng nhiều lần, có tên không dùng tới.",
+    "steps": [
+      "Tìm tất cả chỗ xuất hiện của từng tên trong bài trước.",
+      "Đọc kỹ câu ngay quanh mỗi tên để biết người đó nói hoặc làm gì.",
+      "So từng ý trong câu hỏi với những gì vừa đọc."
+    ],
+    "traps": [
+      "Tên có thể được thay bằng she, the professor, the team. Đọc tiếp câu sau khi thấy tên.",
+      "Hai người nói về cùng một chuyện nhưng ý kiến khác nhau."
+    ],
+    "example": {
+      "text": "Ortega mapped the caves first. Two decades later, Lindqvist proved that the paintings inside were made by children.",
+      "q": "identified who created the artwork (A. Ortega  B. Lindqvist)",
+      "a": "B",
+      "why": "Ortega vẽ bản đồ hang. Người chứng minh ai vẽ tranh là Lindqvist: “proved that the paintings were made by children” được đổi thành “identified who created the artwork”."
+    }
+  },
+  "matching_sentence_endings": {
+    "ask": "Cho nửa đầu của câu, bạn chọn nửa sau để thành một câu đúng theo bài. Theo ielts.org, các nửa đầu đi theo thứ tự thông tin trong bài.",
+    "steps": [
+      "Đọc nửa đầu và đoán nửa sau nói về gì.",
+      "Tìm chỗ liên quan trong bài.",
+      "Chọn nửa sau khớp nghĩa, rồi đọc cả câu xem ngữ pháp có liền mạch không."
+    ],
+    "traps": [
+      "Nhiều nửa sau ghép vào vẫn đúng ngữ pháp. Nghĩa theo bài mới quyết định."
+    ],
+    "example": {
+      "text": "Unlike concrete, timber stores carbon for as long as the building stands.",
+      "q": "Wooden buildings differ from concrete ones because they … A. are cheaper to repair. B. keep carbon locked away.",
+      "a": "B",
+      "why": "“Stores carbon” được diễn đạt lại thành “keep carbon locked away”. Chi phí sửa chữa không có trong bài."
+    }
+  },
+  "sentence_completion": {
+    "ask": "Điền từ lấy nguyên trong bài vào chỗ trống, trong giới hạn số từ cho phép. Câu hỏi đi theo thứ tự thông tin trong bài.",
+    "steps": [
+      "Đoán loại từ cần điền: danh từ, số, tính từ. Nhìn mạo từ và động từ quanh chỗ trống.",
+      "Tìm câu trong bài có cùng ý.",
+      "Chép đúng từ trong bài, không đổi dạng, rồi đọc lại cả câu xem có đúng ngữ pháp và đúng số từ không."
+    ],
+    "traps": [
+      "Viết quá số từ là mất điểm dù đúng ý.",
+      "Sai chính tả hoặc thiếu s số nhiều cũng mất điểm."
+    ],
+    "example": {
+      "text": "To keep the parchment from cracking, monks stored it in cedar boxes.",
+      "q": "Monks used boxes made of ____ to protect the parchment. (ONE WORD ONLY)",
+      "a": "cedar",
+      "why": "“Made of” cho biết cần tên chất liệu. “Keep from cracking” là “protect”. Từ chỉ chất liệu trong câu là cedar."
+    }
+  },
+  "summary_completion": {
+    "ask": "Điền vào một đoạn tóm tắt, bằng từ lấy trong bài hoặc chọn từ danh sách. Thứ tự chỗ trống có thể không theo thứ tự bài.",
+    "steps": [
+      "Đọc lướt cả đoạn tóm tắt để biết nó tóm phần nào của bài.",
+      "Với mỗi chỗ trống, đoán loại từ và ý cần tìm.",
+      "Điền xong đọc lại cả đoạn. Đoạn tóm tắt phải hợp nghĩa khi đọc liền."
+    ],
+    "traps": [
+      "Từ đứng gần từ khóa trong bài chưa chắc là từ cần điền. Kiểm tra nghĩa của cả câu."
+    ],
+    "example": {
+      "text": "Salt was once so valuable that Roman soldiers are said to have received part of their wages in it.",
+      "q": "According to tradition, the Roman army paid soldiers partly in ____ .",
+      "a": "salt",
+      "why": "“Are said to have” đổi thành “according to tradition”, “part of their wages” đổi thành “paid partly”. “In it” chỉ muối."
+    }
+  },
+  "note_completion": {
+    "ask": "Điền vào bản ghi chú ngắn gọn bằng từ lấy trong bài. Ghi chú thường chia theo mục nhỏ.",
+    "steps": [
+      "Dùng tên mục để khoanh vùng phần cần đọc trong bài.",
+      "Ghi chú bỏ bớt từ nhỏ như the, is. Tự dựng lại thành câu đầy đủ trong đầu để đoán từ còn thiếu.",
+      "Chép đúng từ, đúng số lượng từ cho phép."
+    ],
+    "traps": [
+      "Ghi chú lược bỏ chủ ngữ nên dễ lấy nhầm thông tin của đối tượng khác."
+    ],
+    "example": {
+      "text": "The canal opened in 1825 and cut the price of moving a ton of grain from 100 dollars to less than ten.",
+      "q": "Canal: main effect – lower cost of transporting ____",
+      "a": "grain",
+      "why": "“Cut the price of moving” là “lower cost of transporting”. Thứ được chở là grain."
+    }
+  },
+  "table_completion": {
+    "ask": "Điền vào bảng. Hàng và cột cho biết chính xác bạn cần thông tin gì.",
+    "steps": [
+      "Đọc tên cột và tên hàng để biết ô trống hỏi gì.",
+      "Tìm phần của bài nói về hàng đó, thường gom ở một hai câu.",
+      "Kiểm tra ô bên cạnh đã điền sẵn để chắc mình đang ở đúng chỗ."
+    ],
+    "traps": [
+      "Hai hàng có thông tin gần giống nhau, rất dễ điền đảo."
+    ],
+    "example": {
+      "text": "Copper wires carry the signal cheaply, but glass fibre loses far less of it over distance.",
+      "q": "Material: glass fibre | Advantage: smaller loss of ____",
+      "a": "signal",
+      "why": "“It” trong “loses far less of it” chỉ “the signal” ở vế trước."
+    }
+  },
+  "flow_chart_completion": {
+    "ask": "Điền vào các bước của một quy trình. Mũi tên cho biết thứ tự trước sau.",
+    "steps": [
+      "Đọc cả sơ đồ để nắm quy trình từ đầu tới cuối.",
+      "Tìm trong bài các từ chỉ thứ tự: first, then, once, after, finally.",
+      "Điền từng bước, kiểm tra bước trước và bước sau có khớp không."
+    ],
+    "traps": [
+      "Bài có thể kể bước sau trước, ví dụ “Before drying, the leaves are rolled”. Sơ đồ thì xếp đúng trình tự thật."
+    ],
+    "example": {
+      "text": "Before the leaves are dried, they are rolled by hand to release their oils.",
+      "q": "Leaves picked → leaves ____ by hand → leaves dried",
+      "a": "rolled",
+      "why": "“Before … dried” cho biết bước vò xảy ra trước bước sấy, đúng vào ô giữa."
+    }
+  },
+  "diagram_label_completion": {
+    "ask": "Điền tên các bộ phận trên hình vẽ bằng từ lấy trong bài.",
+    "steps": [
+      "Nhìn hình để biết từng nhãn nằm ở đâu: trên, dưới, bên trong, nối với gì.",
+      "Tìm đoạn mô tả cấu tạo. Chú ý above, beneath, attached to, surrounded by.",
+      "Đi theo mô tả để đặt từng bộ phận vào đúng vị trí."
+    ],
+    "traps": [
+      "Đừng điền theo hiểu biết riêng về đồ vật. Chỉ dùng từ có trong bài."
+    ],
+    "example": {
+      "text": "Beneath the glass cover lies a thin absorber plate, which passes heat to copper pipes attached to its underside.",
+      "q": "Layer directly under the glass: ____",
+      "a": "absorber plate",
+      "why": "“Beneath the glass cover lies” chỉ ngay lớp dưới kính. Ống đồng nằm thấp hơn một tầng."
+    }
+  },
+  "short_answer": {
+    "ask": "Trả lời câu hỏi bằng vài từ lấy trong bài. Câu hỏi đi theo thứ tự thông tin trong bài.",
+    "steps": [
+      "Nhìn từ để hỏi: what, who, when, how many. Nó cho biết loại câu trả lời.",
+      "Tìm chỗ có ý đó trong bài.",
+      "Chép phần ngắn nhất đủ trả lời, trong giới hạn số từ. Không cần viết thành câu."
+    ],
+    "traps": [
+      "Chép cả cụm dài cho chắc sẽ vượt số từ và mất điểm."
+    ],
+    "example": {
+      "text": "The bridge was paid for not by the city but by a tax on salt, which every household had to buy.",
+      "q": "What was taxed to raise money for the bridge? (ONE WORD ONLY)",
+      "a": "salt",
+      "why": "What hỏi một thứ bị đánh thuế. “Paid for by a tax on salt” là “taxed to raise money”. Viết “a tax on salt” thì vượt quá một từ."
+    }
+  }
+}

@@ -4,11 +4,12 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { findTarget } from "../shared/domain/morph.js";
+import { findTarget, lemmaCandidates } from "../shared/domain/morph.js";
 import type { AudioRef, Cue } from "../shared/schemas/learn.js";
 import { planHash, unitPlans, wordPlan, type AudioPlan } from "./lib/audio-plan.js";
 import { loadCommon, loadDictWords, loadGlossary, loadUnits, loadWords } from "./lib/collect.js";
-import { buildLegacy } from "./lib/legacy.js";
+import { buildLibrary } from "./lib/library.js";
+import { convertListening } from "./lib/listening.js";
 import { createWriter, readJson } from "./lib/io.js";
 
 const OUT = "public/data";
@@ -79,6 +80,17 @@ if (dup.length) throw new Error(`Từ bị soạn hai lần: ${dup.join(", ")}`)
 for (const w of words) write(`words/${w.id}.json`, w);
 write("words/index.json", words.map(({ id, w, pos, vi, level, topic }) => ({ id, w, pos, vi, level, topic })));
 
+/* --------------------------- Kho luyện IELTS --------------------------- */
+const rankOf = (w: string): number => {
+  for (const c of lemmaCandidates(w)) {
+    const r = rank.get(c);
+    if (r) return r;
+  }
+  return 9999;
+};
+const listening = convertListening(write, attach, problems);
+const library = buildLibrary({ write, problems, ipa, rankOf });
+
 /* ------------------------------- Từ điển ------------------------------- */
 interface Pair {
   en: string;
@@ -134,7 +146,7 @@ for (const d of loadDictWords()) {
     p: d.pos, v: d.vi,
     ...(p ? { u: p[0], k: p[1] } : old ? { k: old } : {}),
     ...(x.length ? { x } : {}),
-    ...(full ? { l: `/words/${full.id}` } : g?.vocabId ? { l: `/words/nang-cao/${g.vocabId}` } : {}),
+    ...(full ? { l: `/vocabulary/${full.id}` } : library.vocabLink.get(key) ? { l: library.vocabLink.get(key)! } : {}),
     ...(r ? { r } : {}),
   };
 }
@@ -153,13 +165,27 @@ function OLD(pos: string): string {
 }
 for (let i = 0; i < byRank.length; i += 200) write(`words/common-${i / 200 + 1}.json`, byRank.slice(i, i + 200));
 
-/* --------------------------- Học liệu có sẵn --------------------------- */
 const search = [
-  ...units.map((u) => ({ t: u.title, s: u.en, k: "Bài học", to: `/learn/${u.id}` })),
-  ...words.map((w) => ({ t: w.w, s: w.vi, k: "Từ vựng", to: `/words/${w.id}` })),
-  ...buildLegacy({ write, attach, problems, photoOf }),
+  ...units.map((u) => ({ t: u.title, s: u.en, k: "Nghe tình huống", to: `/explore/tinh-huong/${u.id}` })),
+  ...words.map((w) => ({ t: w.w, s: w.vi, k: "Từ vựng", to: `/vocabulary/${w.id}` })),
+  ...listening.search,
+  ...library.search,
 ];
 write("search.json", search);
+
+/* Danh sách file cho phần "Học khi mất mạng", kèm dung lượng để hiện trước khi tải. */
+const PACKS: Record<string, RegExp> = {
+  core: /^(dict|words|grammar|drills|topics|search|version)/, listening: /^(listening|units)\//, reading: /^reading\//, writing: /^(writing|express|ideas)\//,
+  speaking: /^speaking\//, vocab: /^(vocab|phrases)\//, explore: /^explore\//,
+};
+const audioFiles = (dir: string): [string, number][] => (fs.existsSync(`public/audio/${dir}`) ? fs.readdirSync(`public/audio/${dir}`).filter((f) => f.endsWith(".mp3")).flatMap((f): [string, number][] => {
+  const t = timings[`${dir}/${f.slice(0, -4)}`];
+  return t ? [[`/audio/${dir}/${f}?v=${t.hash.slice(0, 6)}`, fs.statSync(`public/audio/${dir}/${f}`).size]] : [];
+}) : []);
+write("offline.json", Object.fromEntries(Object.entries(PACKS).map(([id, re]) => [id, [
+  ...[...sizes.entries()].filter(([f]) => re.test(f)).map(([f, n]): [string, number] => [`/data/${f}`, n]),
+  ...(id === "listening" ? [...audioFiles("l"), ...audioFiles("u")] : id === "core" ? audioFiles("w") : []),
+]])));
 
 const total = [...sizes.values()].reduce((a, b) => a + b, 0);
 const biggest = [...sizes.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([f, n]) => `${f} ${Math.round(n / 1024)}KB`);
@@ -167,7 +193,7 @@ console.log(`public/data: ${sizes.size} file, ${(total / 1048576).toFixed(1)} MB
 if (problems.length) {
   const missingAudio = problems.filter((p) => p.startsWith("thiếu âm thanh"));
   console.warn(`${missingAudio.length} file âm thanh thiếu hoặc đã cũ (npm run audio:plan)`);
-  problems.filter((p) => !p.startsWith("thiếu âm thanh")).slice(0, 30).forEach((p) => console.warn(`- ${p}`));
+  problems.filter((p) => !p.startsWith("thiếu âm thanh")).slice(0, process.argv.includes("--all") ? 9999 : 30).forEach((p) => console.warn(`- ${p}`));
 }
 if (process.argv.includes("--strict") && problems.length) process.exit(1);
 fs.writeFileSync(path.join(OUT, "version.json"), JSON.stringify({ units: units.length, words: words.length }));

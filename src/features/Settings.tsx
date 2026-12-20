@@ -1,0 +1,116 @@
+import { useEffect, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
+import { Download, Upload } from "lucide-react";
+import { exportBackup, importRecords, isBackupFile, storageBackend, useList } from "@/lib/store";
+import { usePrefs, type Prefs } from "@/lib/prefs";
+import { convertOldBackup, isOldBackup } from "@/lib/oldData";
+import { offlineSize, removeOffline, saveOffline, OFFLINE_PACKS, type PackId } from "@/lib/offline";
+import { speakWithDevice } from "@/lib/player";
+import { Choice, Head, Page } from "@/ui/kit";
+import { Block } from "@/ui/list";
+
+const mb = (bytes: number) => `${(bytes / 1048576).toFixed(bytes < 10485760 ? 1 : 0).replace(".", ",")} MB`;
+
+export function Settings() {
+  const [prefs, set] = usePrefs();
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [hash]);
+  return (
+    <Page>
+      <Head title="Cài đặt" />
+      <div className="space-y-6">
+        <Choice label="Giao diện" value={prefs.theme} onChange={(theme: Prefs["theme"]) => set({ theme })} options={[{ value: "auto", label: "Theo thiết bị" }, { value: "light", label: "Sáng" }, { value: "dark", label: "Tối" }]} />
+        <Choice label="Cỡ chữ" value={prefs.textSize} onChange={(textSize: Prefs["textSize"]) => set({ textSize })} options={[{ value: "m", label: "Vừa" }, { value: "l", label: "Lớn" }]} />
+        <Choice label="Giọng đọc" value={prefs.accent} onChange={(accent: Prefs["accent"]) => { set({ accent }); speakWithDevice(accent === "uk" ? "This is a British voice." : "This is an American voice.", "accent"); }} options={[{ value: "us", label: "Anh Mỹ" }, { value: "uk", label: "Anh Anh" }]} />
+        <Choice label="Tốc độ nghe" value={String(prefs.rate)} onChange={(r) => set({ rate: Number(r) })} options={["0.7", "0.85", "1", "1.15"].map((r) => ({ value: r, label: `${r.replace(".", ",")}×` }))} />
+      </div>
+      <p className="mt-4 text-soft">Các bài nghe dùng giọng tổng hợp được thu sẵn và kiểm tra lại với lời thoại. Những chỗ chưa thu sẵn sẽ dùng giọng máy của thiết bị, nên nghe khác nhau tùy điện thoại hay máy tính.</p>
+      <Backup />
+      <Offline />
+    </Page>
+  );
+}
+
+function Backup() {
+  const file = useRef<HTMLInputElement>(null);
+  const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
+  const total = useList("card").length + useList("draft").length + useList("attempt").length + useList("mistake").length;
+  const save = () => {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(exportBackup())], { type: "application/json" }));
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `ieltspathway-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+    setMessage({ ok: true, text: "Đã tạo file sao lưu. Cất file này ở nơi an toàn, ví dụ Google Drive." });
+  };
+  const open = async (f: File) => {
+    try {
+      const data = JSON.parse(await f.text()) as unknown;
+      if (isBackupFile(data)) {
+        const r = await importRecords(data.records);
+        setMessage({ ok: true, text: `Đã khôi phục: thêm ${r.added} mục, cập nhật ${r.updated} mục, giữ nguyên ${r.kept} mục đang mới hơn trên máy.` });
+      } else if (isOldBackup(data)) {
+        const { records, counts } = await convertOldBackup(data);
+        await importRecords(records);
+        setMessage({ ok: true, text: `Đã chuyển dữ liệu bản cũ: ${counts.cards} từ đang ôn, ${counts.essays} bài viết, ${counts.mistakes} lỗi trong sổ, ${counts.attempts} lần làm bài đọc. Phần còn lại được giữ nguyên trong file sao lưu mới.` });
+      } else setMessage({ ok: false, text: "Đây không phải file sao lưu của IELTSPathway. Dữ liệu trên máy không thay đổi." });
+    } catch {
+      setMessage({ ok: false, text: "Không đọc được file này. Dữ liệu trên máy không thay đổi." });
+    }
+  };
+  return (
+    <Block id="backup" title="Sao lưu và khôi phục" note={storageBackend() === "memory" ? "Trình duyệt đang chặn lưu trữ, nên mọi thứ sẽ mất khi đóng trang. Hãy xuất file trước khi rời đi." : `Tiến độ chỉ nằm trên trình duyệt này, hiện có ${total} mục. Xuất một file để chuyển sang máy khác hoặc phòng khi xóa dữ liệu trình duyệt.`}>
+      <div className="flex flex-wrap gap-2">
+        <button type="button" className="btn btn-main" onClick={save}><Download size={18} aria-hidden /> Xuất file sao lưu</button>
+        <button type="button" className="btn btn-line" onClick={() => file.current?.click()}><Upload size={18} aria-hidden /> Khôi phục từ file</button>
+        <input ref={file} type="file" accept="application/json,.json" className="sr-only" tabIndex={-1} aria-label="Chọn file sao lưu" onChange={(e) => { const f = e.target.files?.[0]; if (f) void open(f); e.target.value = ""; }} />
+      </div>
+      {message ? <p role="status" className={`mt-3 ${message.ok ? "text-good" : "text-bad"}`}>{message.text}</p> : null}
+      <p className="mt-3 text-soft">Khôi phục là gộp vào, không ghi đè: mục nào mới hơn thì được giữ. File xuất từ phiên bản cũ (1.x) cũng dùng được ở đây. Bản ghi âm không nằm trong file sao lưu.</p>
+    </Block>
+  );
+}
+
+function Offline() {
+  const [sizes, setSizes] = useState<Partial<Record<PackId, number>>>({});
+  const [busy, setBusy] = useState<{ id: PackId; done: number; total: number } | null>(null);
+  const [error, setError] = useState("");
+  const supported = "caches" in window;
+  useEffect(() => {
+    if (supported) void offlineSize().then(setSizes);
+  }, [supported, busy]);
+  const load = async (id: PackId) => {
+    setError("");
+    setBusy({ id, done: 0, total: 1 });
+    try {
+      await saveOffline(id, (done, total) => setBusy({ id, done, total }));
+    } catch {
+      setError("Chưa tải xong. Kiểm tra mạng hoặc dung lượng máy rồi bấm tải lại, phần đã tải vẫn được giữ.");
+    }
+    setBusy(null);
+  };
+  return (
+    <Block id="offline" title="Học khi mất mạng" note="Trang nào đã mở thì lần sau mở được cả khi mất mạng. Muốn chắc chắn, hãy tải sẵn cả phần bạn cần.">
+      {!supported ? <p>Trình duyệt này không hỗ trợ lưu để học khi mất mạng.</p> : (
+        <ul className="rows">
+          {OFFLINE_PACKS.map((p) => {
+            const have = sizes[p.id];
+            const mine = busy?.id === p.id;
+            return (
+              <li key={p.id} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 py-3">
+                <span><strong>{p.name}</strong><span className="block text-soft">{p.about}</span></span>
+                {mine ? <span role="status" className="text-accent">Đang tải {Math.round((busy.done / busy.total) * 100)}%</span> : have ? (
+                  <span className="flex items-center gap-1"><span className="font-semibold text-good">Đã tải, {mb(have)}</span><button type="button" className="btn btn-text" onClick={() => void removeOffline(p.id).then(offlineSize).then(setSizes)}>Xóa</button></span>
+                ) : <button type="button" className="btn btn-line" disabled={!!busy} onClick={() => void load(p.id)}>Tải về</button>}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      {error ? <p role="alert" className="mt-2 text-bad">{error}</p> : null}
+    </Block>
+  );
+}

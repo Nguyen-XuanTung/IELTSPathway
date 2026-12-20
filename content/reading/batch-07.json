@@ -505,30 +505,23 @@
         "number": 3,
         "type": "tfng",
         "instructionVi": "Xác định thông tin sau là đúng (TRUE), sai (FALSE) hay không được đề cập (NOT GIVEN).",
-        "prompt": "Rather than painting directly over fragile Renaissance panels, conservation museums increasingly show digital color [ ____ ] alongside the originals.",
+        "prompt": "Conservation museums increasingly repaint fragile Renaissance panels so that visitors can see the original colours.",
         "acceptedAnswers": [
-          "visualizations",
-          "reconstructions",
-          "color visualizations"
+          "FALSE"
         ],
         "evidence": {
           "paragraphLabel": "G",
           "exactQuote": "Rather than repainting original panels, museums increasingly display virtual visualizations alongside aging masterpieces to convey their lost chromatic splendor.",
-          "explanationVi": "Đoạn G nêu thay vì tô vẽ đè lên tranh gốc, bảo tàng ngày càng trưng bày bản tái hiện màu sắc ảo (virtual visualizations / color reconstructions) đặt cạnh tác phẩm.",
+          "explanationVi": "Đoạn G nói ngược lại: thay vì tô lại tranh gốc, bảo tàng ngày càng trưng bày bản tái hiện màu bằng hình ảnh ảo đặt cạnh tác phẩm.",
           "paraphrasePairs": [
             {
-              "questionPhrase": "painting directly over",
-              "passagePhrase": "repainting"
-            },
-            {
-              "questionPhrase": "alongside the originals",
-              "passagePhrase": "alongside aging masterpieces"
+              "questionPhrase": "repaint fragile Renaissance panels",
+              "passagePhrase": "Rather than repainting original panels"
             }
           ],
-          "distractorNoteVi": "Hyperspectral reflectance imaging là kỹ thuật chụp phân tích chứ không phải sản phẩm trưng bày cho khách xem.",
-          "strategyTipVi": "Xem câu cuối đoạn G để điền danh từ số nhiều sau color."
-        },
-        "wordLimit": 2
+          "distractorNoteVi": "Câu hỏi nhắc đúng chủ đề tranh cổ và màu gốc nên dễ chọn TRUE nếu bỏ qua cụm 'Rather than'.",
+          "strategyTipVi": "Gặp 'rather than' hoặc 'instead of', đọc kỹ xem phần nào bị phủ định."
+        }
       },
       {
         "id": "rd-062-q4",

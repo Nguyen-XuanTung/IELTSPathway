@@ -14,7 +14,6 @@ export const REVIEW_TABS = [
   { to: "/review", label: "Ôn tập", end: true },
   { to: "/saved", label: "Đã lưu", end: true },
   { to: "/saved/so-loi", label: "Sổ lỗi" },
-  { to: "/saved/bai-viet", label: "Bài viết" },
 ];
 
 const daysUntil = (iso: string) => Math.max(1, Math.ceil((new Date(iso).getTime() - Date.now()) / 86400000));
@@ -31,8 +30,8 @@ export function ReviewHome() {
       <Head title="Ôn tập" />
       {cards.length === 0 ? (
         <div className="text-lg">
-          <p>Chưa có gì để ôn. Khi học, chạm vào một từ hoặc bấm “Lưu” ở cụm từ bạn thích. Ứng dụng sẽ hỏi lại đúng lúc bạn sắp quên.</p>
-          <Link className="btn btn-main mt-4" to="/">Học bài hôm nay</Link>
+          <p>Chưa có gì để ôn. Khi luyện, chạm vào một từ rồi chọn “Lưu để ôn”, hoặc bấm dấu trang cạnh cụm từ bạn thích. Ứng dụng sẽ hỏi lại đúng lúc bạn sắp quên.</p>
+          <Link className="btn btn-main mt-4" to="/">Chọn phần để luyện</Link>
         </div>
       ) : due.length ? (
         <div>
@@ -96,7 +95,7 @@ export function ReviewSession() {
         </ul>
         <div className="mt-6 flex flex-wrap gap-2">
           {all.some((c) => isDue(c.value)) ? <button type="button" className="btn btn-main" onClick={restart}>Ôn tiếp</button> : null}
-          <Link className="btn btn-line" to="/">Về trang Hôm nay</Link>
+          <Link className="btn btn-line" to="/">Về trang chủ</Link>
         </div>
       </Page>
     );
