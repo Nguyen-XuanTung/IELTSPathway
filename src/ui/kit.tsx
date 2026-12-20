@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { ArrowLeft, Pause, Play, Volume2, X } from "lucide-react";
 import type { Cue } from "@shared/schemas/learn";
@@ -179,14 +179,14 @@ export function AutosaveText({ value, onSave, rows = 4, label, placeholder, engl
       setText(value);
     }
   }, [value]);
+  const save = useCallback(() => {
+    const l = latest.current;
+    if (l.text !== l.saved) {
+      l.saved = l.text;
+      l.onSave(l.text);
+    }
+  }, []);
   useEffect(() => {
-    const save = () => {
-      const l = latest.current;
-      if (l.text !== l.saved) {
-        l.saved = l.text;
-        l.onSave(l.text);
-      }
-    };
     const timer = window.setTimeout(save, 500);
     const hide = () => document.visibilityState === "hidden" && save();
     document.addEventListener("visibilitychange", hide);
@@ -194,15 +194,8 @@ export function AutosaveText({ value, onSave, rows = 4, label, placeholder, engl
       clearTimeout(timer);
       document.removeEventListener("visibilitychange", hide);
     };
-  }, [text]);
-  useEffect(
-    () => () => {
-      // eslint-disable-next-line react-hooks/exhaustive-deps
-      const l = latest.current;
-      if (l.text !== l.saved) l.onSave(l.text);
-    },
-    [],
-  );
+  }, [text, save]);
+  useEffect(() => save, [save]);
   return (
     <textarea
       className={`field resize-y ${english ? "en" : ""}`}
@@ -213,6 +206,7 @@ export function AutosaveText({ value, onSave, rows = 4, label, placeholder, engl
       spellCheck={english}
       lang={english ? "en" : "vi"}
       onChange={(e) => setText(e.target.value)}
+      onBlur={save}
     />
   );
 }

@@ -162,7 +162,7 @@ export function En({ children, vi, src, t, className = "" }: { children: string;
   const open = useLookup();
   const parts = useMemo(() => children.split(TOKEN), [children]);
   return (
-    // eslint-disable-next-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-noninteractive-element-interactions
+    // eslint-disable-next-line jsx-a11y/click-events-have-key-events, jsx-a11y/no-static-element-interactions
     <span
       lang="en"
       className={`en ${className}`}

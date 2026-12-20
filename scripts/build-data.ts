@@ -48,7 +48,8 @@ const units = loadUnits().map((u) => {
   const [scene, extra] = unitPlans(u);
   const sceneAudio = attach(scene!);
   const extraAudio = attach(extra!);
-  const { voices: _voices, ...rest } = u;
+  const { voices, ...rest } = u;
+  void voices;
   return { ...rest, dur: Math.round(sceneAudio?.dur ?? 0), ...(sceneAudio ? { sceneAudio } : {}), ...(extraAudio ? { extraAudio } : {}), ...photoOf(u.id) };
 });
 for (const u of units) write(`units/${u.id}.json`, u);

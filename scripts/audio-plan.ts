@@ -13,8 +13,8 @@ type Timing = { hash: string; dur: number; cues: [number, number][] };
 const timings: Record<string, Timing> = fs.existsSync(TIMINGS) ? JSON.parse(fs.readFileSync(TIMINGS, "utf8")) : {};
 
 if (mode === "plan" && file) {
-  const all = collectPlans().filter((p) => !only || p.id.startsWith(only));
-  const todo = all.filter((p) => {
+  const all = collectPlans().filter((p) => !only || only === "--all" || p.id.startsWith(only));
+  const todo = only === "--all" ? all : all.filter((p) => {
     const t = timings[p.id];
     return !t || t.hash !== planHash(p) || !fs.existsSync(path.join("public/audio", `${p.id}.mp3`));
   });
@@ -38,6 +38,6 @@ if (mode === "plan" && file) {
   fs.writeFileSync(TIMINGS, `{\n${Object.entries(sorted).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(",\n")}\n}\n`);
   console.log(`${Object.keys(sorted).length} file âm thanh có mốc thời gian`);
 } else {
-  console.error("Dùng: audio-plan.ts plan <file.json> [tiền tố] | merge <a.jsonl,b.jsonl>");
+  console.error("Dùng: audio-plan.ts plan <file.json> [tiền tố hoặc --all] | merge <a.jsonl,b.jsonl>");
   process.exit(1);
 }
