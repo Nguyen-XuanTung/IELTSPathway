@@ -7,7 +7,9 @@ import { useData } from "@/lib/data";
 import { useList, useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Page, Say, Tabs } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
+import { TaskGlyph } from "@/ui/Glyph";
 import { Block, Long, Pick, Row } from "@/ui/list";
+import { FixOne } from "./Openers";
 import { LanguageHints, type Mistake } from "./Hints";
 import { T1_KINDS, T2_KINDS } from "./writingKinds";
 
@@ -29,18 +31,22 @@ export function Writing() {
     <Page wide>
       <Head title="Writing" />
       <Tabs items={WRITING_TABS} />
-      <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
+      <div className="grid gap-x-12 gap-y-10 md:grid-cols-2">
         <section aria-labelledby="exam">
-          <h2 id="exam" className="text-xl">Viết theo đề</h2>
+          <h2 id="exam" className="text-2xl">Viết theo đề</h2>
           <ul className="rows mt-1">
-            <Row to="/writing/task-1" title="Task 1 Academic" sub="Mô tả biểu đồ, bảng, bản đồ, quy trình. Ít nhất 150 từ, khoảng 20 phút" side={index.data ? `${index.data.t1.length} đề` : null} />
-            <Row to="/writing/task-2" title="Task 2" sub="Viết luận. Ít nhất 250 từ, khoảng 40 phút, tính điểm gấp đôi Task 1" side={index.data ? `${index.data.t2.length} đề` : null} />
-            <Row to="/writing/thu" title="Task 1 General Training" sub="Viết thư thân mật, nửa trang trọng và trang trọng" side="6 đề" />
+            <Row pic={<TaskGlyph kind="chart" />} to="/writing/task-1" title="Task 1 Academic" sub="Mô tả biểu đồ, bảng, bản đồ, quy trình. Ít nhất 150 từ, khoảng 20 phút" side={index.data ? `${index.data.t1.length} đề` : null} />
+            <Row pic={<TaskGlyph kind="essay" />} to="/writing/task-2" title="Task 2" sub="Viết luận. Ít nhất 250 từ, khoảng 40 phút, tính điểm gấp đôi Task 1" side={index.data ? `${index.data.t2.length} đề` : null} />
+            <Row pic={<TaskGlyph kind="letter" />} to="/writing/thu" title="Task 1 General Training" sub="Viết thư thân mật, nửa trang trọng và trang trọng" side="6 đề" />
           </ul>
         </section>
-        <section aria-labelledby="parts">
-          <h2 id="parts" className="text-xl">Tập từng phần của bài viết</h2>
-          <ul className="rows mt-1">
+        <section aria-labelledby="try" className="oly -mx-4 border-y border-line p-5 sm:mx-0 sm:rounded-xl sm:border sm:p-7">
+          <h2 id="try" className="mb-2 text-2xl">Sửa thử một câu</h2>
+          <FixOne />
+        </section>
+        <section aria-labelledby="parts" className="border-t border-line pt-8 md:col-span-2">
+          <h2 id="parts" className="text-2xl">Tập từng phần của bài viết</h2>
+          <ul className="mt-1 grid gap-x-12 md:grid-cols-2 [&>li]:border-b [&>li]:border-line">
             <Row to="/writing/y-tuong" title="Tìm ý theo chủ đề" sub="Ý chính, giải thích, ví dụ và ý phản biện" />
             <Row to="/writing/bo-cuc" title="Dựng bố cục" sub="Từng đoạn cần làm gì, cho mỗi dạng đề" />
             <Row to="/writing/cau" title="Viết câu và nối câu" sub="Sửa câu gượng thành câu rõ, rồi thành câu hay" />

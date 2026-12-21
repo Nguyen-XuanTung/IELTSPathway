@@ -39,9 +39,9 @@ const SOURCES: { what: string; by: string; href?: string; license: string; licen
   { what: "Bài đọc, bài nghe, đề, từ vựng, ngữ pháp", by: "IELTSPathway tự soạn, không phải đề IELTS chính thức", license: "" },
   { what: "Giọng đọc thu sẵn", by: "Kokoro-82M, giọng tổng hợp", href: "https://huggingface.co/hexgrad/Kokoro-82M", license: "Apache 2.0", licenseHref: "https://www.apache.org/licenses/LICENSE-2.0" },
   { what: "Phiên âm", by: "misaki, đã chỉnh cách ghi và sửa một số từ", href: "https://github.com/hexgrad/misaki", license: "Apache 2.0", licenseHref: "https://www.apache.org/licenses/LICENSE-2.0" },
-  { what: "Thứ tự từ thông dụng", by: "New General Service List 1.2 của Browne, Culligan và Phillips, đã thêm nghĩa tiếng Việt", href: "https://www.newgeneralservicelist.com/", license: "CC BY-SA 4.0", licenseHref: ccLink("CC BY-SA 4.0") },
-  { what: "Ảnh chụp", by: "Wikimedia Commons, đã cắt và thu nhỏ. Tên tác giả nằm dưới từng ảnh", license: "CC BY và CC BY-SA" },
-  { what: "Phông chữ", by: "Source Sans 3, Literata, Barlow Semi Condensed", license: "OFL 1.1", licenseHref: "https://openfontlicense.org/" },
+  { what: "Thứ tự từ thông dụng", by: "New General Service List 1.2 của Browne, Culligan và Phillips, đã thêm nghĩa tiếng Việt", href: "https://www.newgeneralservicelist.com/", license: "CC BY-SA 4.0", licenseHref: ccLink("CC BY-SA 4.0") ?? undefined },
+  { what: "Ảnh chụp", by: "Wikimedia Commons, đã cắt và thu nhỏ. Tên tác giả và giấy phép nằm dưới từng ảnh", href: "https://commons.wikimedia.org/", license: "CC0, CC BY, CC BY-SA hoặc thuộc phạm vi công cộng" },
+  { what: "Phông chữ", by: "Source Sans 3, Literata, Alegreya Sans, Playwrite VN (đã cắt bớt ký tự)", license: "OFL 1.1", licenseHref: "https://openfontlicense.org/" },
   { what: "Biểu tượng", by: "Lucide", href: "https://lucide.dev/", license: "ISC", licenseHref: "https://lucide.dev/license" },
 ];
 

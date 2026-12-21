@@ -3,16 +3,17 @@ import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 
 /** Một hàng dẫn tới nội dung. Cả hàng là vùng bấm. `line`: tự kẻ viền dưới khi xếp trong lưới nhiều cột. */
-export function Row({ to, title, sub, side, en = false, line = false }: { to: string; title: ReactNode; sub?: ReactNode; side?: ReactNode; en?: boolean; line?: boolean }) {
+export function Row({ to, title, sub, side, en = false, line = false, pic }: { to: string; title: ReactNode; sub?: ReactNode; side?: ReactNode; en?: boolean; line?: boolean; /** Hình nhỏ đứng đầu hàng. */ pic?: ReactNode }) {
   return (
     <li className={line ? "border-b border-line" : undefined}>
       <Link to={to} className="row-link">
+        {pic}
         <span className="min-w-0 flex-1">
           <span className={`row-title block text-[1.08rem] font-semibold leading-snug ${en ? "en" : ""}`} {...(en ? { lang: "en" } : {})}>{title}</span>
           {sub ? <span className="mt-0.5 block text-soft">{sub}</span> : null}
         </span>
         {side ? <span className="shrink-0 text-right text-soft">{side}</span> : null}
-        <ChevronRight size={18} aria-hidden className="shrink-0 text-soft" />
+        <ChevronRight size={18} aria-hidden className="row-go shrink-0 text-soft" />
       </Link>
     </li>
   );
@@ -38,6 +39,22 @@ export function Long<T>({ items, step = 24, children, className = "rows", empty 
       <ul className={className}>{items.slice(0, n).map(children)}</ul>
       {items.length > n ? <button type="button" className="btn btn-line mt-5" onClick={() => setN(n + step * 2)}>Xem thêm ({items.length - n})</button> : null}
     </>
+  );
+}
+
+/** Một phần thi có số thứ tự: số lớn, tên, một dòng mô tả. */
+export function Part({ to, n, title, sub, side }: { to: string; n: number; title: string; sub: string; side?: ReactNode }) {
+  return (
+    <li className="border-t border-line first:border-t-0 md:border-t-0 md:border-l md:pl-5 md:first:border-l-0 md:first:pl-0">
+      <Link to={to} className="row-link h-full items-start gap-4 md:flex-col md:gap-2.5">
+        <span className="numeral w-9 shrink-0 md:w-auto" aria-hidden>{n}</span>
+        <span className="min-w-0 flex-1">
+          <span className="row-title block text-[1.15rem] font-semibold leading-snug">{title}</span>
+          <span className="mt-0.5 block text-soft">{sub}</span>
+          {side ? <span className="mt-1 block font-semibold text-soft">{side}</span> : null}
+        </span>
+      </Link>
+    </li>
   );
 }
 

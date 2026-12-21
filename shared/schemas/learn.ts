@@ -16,6 +16,8 @@ export interface Line {
 export interface AudioRef {
   src: string;
   dur: number;
+  /** Độ lớn âm thanh theo thời gian, mỗi ký tự một cột, hệ 36. */
+  wave?: string;
 }
 
 export interface Check {

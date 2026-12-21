@@ -23,7 +23,7 @@ export function Learn() {
             if (!list.length) return null;
             return (
               <section key={t.id} aria-labelledby={`t-${t.id}`} className="mt-10">
-                <h2 id={`t-${t.id}`}><span className="plate text-lg">{t.name}</span></h2>
+                <h2 id={`t-${t.id}`} className="text-2xl">{t.name}</h2>
                 <ul className="mt-4 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-4">
                   {list.map((u) => {
                     const p = done.get(`unit/${u.id}`);

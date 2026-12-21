@@ -6,6 +6,7 @@ import { seededHash } from "../learn-parser.js";
 import type { SearchItem } from "../library.js";
 import { loadGrammarNotes } from "../grammar-notes.js";
 import { shuffled } from "./reading.js";
+import fs from "node:fs";
 
 type Any = Record<string, unknown>;
 type Pair = { en: string; vi: string };
@@ -134,6 +135,15 @@ export function convertVocab(write: Write, ipa: Record<string, [string, string]>
   const hooks = new Map<string, string>();
   const count = makeCounter(texts);
   for (let i = 1; i <= 8; i++) for (const v of readJson<Any[]>(`content/visuals/vocab-visuals-0${i}.json`)) hooks.set(v.vocabId as string, v.memoryHookVi as string);
+  // Ảnh chụp cho từ cụ thể, chọn tay từ Wikimedia Commons. Nguồn và giấy phép đi kèm từng ảnh.
+  const photos = readJson<Record<string, { f: string; alt: string; author: string; license: string; url: string }>>("content/learn/word-photos.json");
+  const used = new Set<string>();
+  const photoOf = (word: string) => {
+    const p = photos[word.toLowerCase()];
+    if (!p || !fs.existsSync(`public/photos/w/${p.f}.webp`)) return {};
+    used.add(word.toLowerCase());
+    return { photo: { src: `/photos/w/${p.f}.webp`, alt: p.alt, credit: { author: p.author, license: p.license, url: p.url } } };
+  };
   for (const w of readBatches<Any>("content/vocabulary")) {
     const raw = w.topic as string;
     const topic = VOCAB_TOPIC[raw] ?? (/^task1/.test(raw) ? "task1" : raw);
@@ -146,10 +156,12 @@ export function convertVocab(write: Write, ipa: Record<string, [string, string]>
       ex: [{ en: w.exampleEn, vi: w.exampleVi }, ...(ex?.expectedEnglish && ex.translationPromptVi ? [{ en: ex.expectedEnglish, vi: ex.translationPromptVi }] : [])],
       col: w.collocations, fam: w.wordFamily, near: (w.nearSynonyms as Any[]).map((n) => ({ en: n.word, vi: n.nuanceVi })), para: w.paraphraseOptions, err: w.commonErrorVi,
       ...(hooks.get(w.id as string) ? { hook: hooks.get(w.id as string) } : {}), ...(ex?.gapSentence ? { gap: ex.gapSentence, gapA: ex.answer } : {}),
+      ...photoOf(w.word as string),
     });
     byTopic.set(topic, list);
     link.set((w.word as string).toLowerCase(), `/vocabulary/chu-de/${topic}/${w.id as string}`);
   }
+  for (const k of Object.keys(photos)) if (!used.has(k)) problems.push(`ảnh từ vựng không khớp từ nào: ${k}`);
   const topics = [...byTopic].map(([topic, l]) => ({ topic, name: topic === "task1" ? "Số liệu và xu hướng" : topicName(topic), n: l.length }));
   for (const [topic, l] of byTopic) {
     write(`vocab/${topic}.json`, l.sort((a, b) => (a.lv as number) - (b.lv as number) || (b.seen as number) - (a.seen as number) || seededHash(a.id as string) - seededHash(b.id as string)));

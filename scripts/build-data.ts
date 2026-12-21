@@ -12,6 +12,7 @@ import { loadCommon, loadDictWords, loadGlossary, loadUnits, loadWords } from ".
 import { buildLibrary } from "./lib/library.js";
 import { convertListening } from "./lib/listening.js";
 import { createWriter, readJson } from "./lib/io.js";
+import { buildDaily, shrink } from "./lib/home.js";
 
 const OUT = "public/data";
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -23,6 +24,9 @@ const timings = fs.existsSync("content/learn/audio.json")
   ? readJson<Record<string, { hash: string; dur: number; cues: Cue[] }>>("content/learn/audio.json")
   : {};
 
+/** Độ lớn âm thanh, tám mẫu mỗi giây, từ scripts/audio/peaks.py. */
+const peaks = fs.existsSync("content/learn/peaks.json") ? readJson<Record<string, string>>("content/learn/peaks.json") : {};
+
 /** Gắn mốc giây vào từng câu. File lệch với lời hiện tại thì bỏ, để không phát nhầm câu. */
 export function attach(plan: AudioPlan): AudioRef | undefined {
   const t = timings[plan.id];
@@ -32,7 +36,7 @@ export function attach(plan: AudioPlan): AudioRef | undefined {
     return undefined;
   }
   plan.segments.forEach((s, i) => s.set(t.cues[i]!));
-  return { src: `/audio/${plan.id}.mp3?v=${t.hash.slice(0, 6)}`, dur: t.dur };
+  return { src: `/audio/${plan.id}.mp3?v=${t.hash.slice(0, 6)}`, dur: t.dur, ...(peaks[plan.id] ? { wave: shrink(peaks[plan.id]!, 150) } : {}) };
 }
 
 /* ------------------------------- Bài học ------------------------------- */
@@ -91,6 +95,8 @@ const rankOf = (w: string): number => {
 };
 const listening = convertListening(write, attach, problems);
 const library = buildLibrary({ write, problems, ipa, rankOf });
+
+buildDaily(write, peaks, problems);
 
 /* ------------------------------- Từ điển ------------------------------- */
 interface Pair {
@@ -176,7 +182,7 @@ write("search.json", search);
 
 /* Danh sách file cho phần "Học khi mất mạng", kèm dung lượng để hiện trước khi tải. */
 const PACKS: Record<string, RegExp> = {
-  core: /^(dict|words|grammar|drills|topics|search|version)/, listening: /^(listening|units)\//, reading: /^reading\//, writing: /^(writing|express|ideas)\//,
+  core: /^(daily|dict|words|grammar|drills|topics|search|version)/, listening: /^(listening|units)\//, reading: /^reading\//, writing: /^(writing|express|ideas)\//,
   speaking: /^speaking\//, vocab: /^(vocab|phrases)\//, explore: /^explore\//,
 };
 const audioFiles = (dir: string): [string, number][] => (fs.existsSync(`public/audio/${dir}`) ? fs.readdirSync(`public/audio/${dir}`).filter((f) => f.endsWith(".mp3")).flatMap((f): [string, number][] => {

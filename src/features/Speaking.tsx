@@ -7,7 +7,8 @@ import { speakWithDevice } from "@/lib/player";
 import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Page, Say, Tabs, useTitle } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
-import { Block, Long, Pick, Row } from "@/ui/list";
+import { Block, Long, Part, Pick, Row } from "@/ui/list";
+import { CueOne } from "./Openers";
 import { Recorder } from "@/ui/Recorder";
 import { LanguageHints } from "./Hints";
 import { Phrases, type PhraseItem } from "./practice/Phrases";
@@ -66,17 +67,21 @@ export function Speaking() {
     <Page wide>
       <Head title="Speaking" />
       <Tabs items={TABS} />
-      <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
-        <section aria-labelledby="exam">
-          <h2 id="exam" className="text-xl">Theo phần thi</h2>
-          <ul className="rows mt-1">
-            <Row to="/speaking/part-1" title="Part 1: chuyện quen thuộc" sub="Câu hỏi ngắn về bản thân, 4 đến 5 phút" side={d ? `${d.p1.reduce((a, x) => a + x.n, 0)} câu` : null} />
-            <Row to="/speaking/part-2" title="Part 2: nói một mình" sub="1 phút chuẩn bị, nói tối đa 2 phút" side={d ? `${d.p2.length} đề` : null} />
-            <Row to="/speaking/part-3" title="Part 3: thảo luận" sub="Câu hỏi sâu hơn về xã hội, 4 đến 5 phút" side={d ? `${d.p3.reduce((a, x) => a + x.n, 0)} câu` : null} />
-          </ul>
+      <section aria-labelledby="exam">
+        <h2 id="exam" className="text-2xl">Luyện theo phần thi</h2>
+        <ul className="mt-2 md:mt-4 md:grid md:grid-cols-3 md:gap-x-6">
+            <Part n={1} to="/speaking/part-1" title="Chuyện quen thuộc" sub="Câu hỏi ngắn về bản thân, 4 đến 5 phút" side={d ? `${d.p1.reduce((a, x) => a + x.n, 0)} câu` : null} />
+            <Part n={2} to="/speaking/part-2" title="Nói một mình" sub="1 phút chuẩn bị, nói tối đa 2 phút" side={d ? `${d.p2.length} đề` : null} />
+            <Part n={3} to="/speaking/part-3" title="Thảo luận" sub="Câu hỏi sâu hơn về xã hội, 4 đến 5 phút" side={d ? `${d.p3.reduce((a, x) => a + x.n, 0)} câu` : null} />
+        </ul>
+      </section>
+      <div className="mt-10 grid gap-x-12 gap-y-10 border-t border-line pt-8 md:grid-cols-2">
+        <section aria-labelledby="try">
+          <h2 id="try" className="text-2xl">Đề của hôm nay</h2>
+          <div className="mt-3 rounded-lg bg-surface p-5 shadow-lift sm:p-6"><CueOne /></div>
         </section>
         <section aria-labelledby="skills">
-          <h2 id="skills" className="text-xl">Tập cho miệng quen</h2>
+          <h2 id="skills" className="text-2xl">Tập cho miệng quen</h2>
           <ul className="rows mt-1">
             <Row to="/speaking/phan-xa" title="Phản xạ" sub="Hiện một câu hỏi, vài giây nghĩ, rồi nói ngay" />
             <Row to="/speaking/nhai-cau" title="Nhại câu" sub="Nghe, ngắt hơi và nhấn giọng theo từng câu" />
@@ -258,7 +263,7 @@ export function Talk({ id, notes }: { id: string; notes: React.ReactNode }) {
   return (
     <section aria-label="Tập nói" className="mt-6">
       {phase === "idle" ? <button type="button" className="btn btn-main text-lg" onClick={() => setPhase("prep")}><Timer size={19} aria-hidden /> Bắt đầu 1 phút chuẩn bị</button> : (
-        <p role="status" className="text-2xl font-bold tabular-nums" style={{ fontFamily: "var(--font-head)" }}>
+        <p role="status" className="text-2xl font-bold tabular-nums" style={{ fontFamily: "var(--font-head)", fontWeight: 800 }}>
           {phase === "prep" ? `Chuẩn bị: còn ${left} giây` : phase === "talk" ? `Nói: còn ${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}` : "Hết 2 phút"}
         </p>
       )}
@@ -299,7 +304,7 @@ function Flash({ q, next, packId }: { q: Question; next: () => void; packId: str
   return (
     <section className="mt-8" aria-live="polite">
       <p className="en text-3xl leading-snug" lang="en"><En vi={q.vi}>{q.q}</En></p>
-      <p className="mt-4 text-xl font-bold text-accent" style={{ fontFamily: "var(--font-head)" }}>{left ? `Nghĩ: ${left}` : "Nói đi!"}</p>
+      <p className="mt-4 text-xl font-bold text-accent" style={{ fontFamily: "var(--font-head)", fontWeight: 800 }}>{left ? `Nghĩ: ${left}` : "Nói đi!"}</p>
       <div className="mt-5"><Recorder id="reflex" maxSeconds={60} /></div>
       <div className="mt-6 flex flex-wrap gap-2">
         <button type="button" className="btn btn-main" onClick={next}>Câu khác</button>

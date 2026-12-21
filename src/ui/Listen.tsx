@@ -6,6 +6,7 @@ import { pause, play, preload, setRate, speakWithDevice, stop, usePlayer } from 
 import { usePrefs } from "@/lib/prefs";
 import { Eq, Say } from "./kit";
 import { En } from "./Lookup";
+import { Wave } from "./Wave";
 
 const RATES = [0.7, 0.85, 1, 1.15];
 export const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
@@ -32,18 +33,21 @@ export function AudioBar({ audio, lines, onPlayed, children, className = "" }: {
     }
   };
   return (
-    <div className={`sticky top-14 z-20 -mx-4 border-y border-line bg-surface px-4 py-2.5 sm:mx-0 sm:rounded-xl sm:border ${className}`}>
+    <div className={`board sticky top-14 z-20 -mx-4 px-4 py-3 shadow-lift sm:mx-0 sm:rounded-xl sm:px-6 ${className}`}>
       <div className="flex items-center gap-3">
         <button type="button" className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink" onPointerEnter={() => void preload(audio.src).catch(() => undefined)} onClick={() => (running ? (p.status === "waiting" ? stop() : pause()) : start())} aria-label={running ? "Dừng" : "Nghe cả bài"}>
           {running ? <Pause size={22} aria-hidden /> : <Play size={22} className="ml-0.5" aria-hidden />}
         </button>
         <div className="min-w-0 flex-1">
+          <div className="relative has-focus-visible:outline-3 has-focus-visible:outline-offset-4 has-focus-visible:outline-accent">
+          {audio.wave ? <Wave bars={audio.wave} at={time / audio.dur} className="pointer-events-none h-10 sm:h-12" /> : null}
           <input
             type="range" min={0} max={audio.dur} step={0.1} value={Math.min(time, audio.dur)}
             aria-label="Vị trí trong bài nghe" aria-valuetext={`${clock(time)} trên ${clock(audio.dur)}`}
-            className="block h-6 w-full accent-(--accent)" onChange={(e) => seek(Number(e.target.value))}
+            className={audio.wave ? "absolute inset-0 m-0 size-full cursor-pointer opacity-0" : "block h-6 w-full accent-(--accent)"} onChange={(e) => seek(Number(e.target.value))}
           />
-          <p className="flex justify-between text-sm text-soft">
+          </div>
+          <p className="mt-1 flex justify-between text-sm text-soft">
             <span>{clock(time)} / {clock(audio.dur)}</span>
             <span role="status">{p.tag === "scene-echo" && active ? (p.status === "waiting" ? "Đến lượt bạn nói" : "Nghe…") : mine && p.status === "loading" ? "Đang tải…" : ""}</span>
           </p>

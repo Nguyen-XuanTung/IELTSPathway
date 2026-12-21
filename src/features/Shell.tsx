@@ -50,12 +50,12 @@ export function Shell({ children }: { children: ReactNode }) {
       <a href="#main" className="btn btn-main sr-only z-50 focus:not-sr-only focus:fixed focus:left-3 focus:top-3">Tới nội dung chính</a>
       <header className="sticky top-0 z-30 border-b border-line bg-page">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-1 px-4 sm:px-6">
-          <Link to="/" aria-label="IELTSPathway, về trang chủ" className="mr-auto shrink-0 lg:mr-5"><span className="plate text-lg">IELTSPathway</span></Link>
+          <Link to="/" aria-label="IELTSPathway, về trang chủ" className="mr-auto shrink-0 lg:mr-5"><span aria-hidden className="flex items-baseline"><span className="font-head text-[1.45rem] font-extrabold tracking-tight">IELTS</span><span className="hand -ml-0.5 text-[1.12rem] leading-none text-accent">pathway</span></span></Link>
           <nav aria-label="Chính" className="mr-auto hidden h-full lg:block">
             <ul className="flex h-full">
               {NAV.map((n) => (
                 <li key={n.to}>
-                  <NavLink to={n.to} aria-current={n.match.test(pathname) ? "page" : undefined} className={`flex h-full items-center border-b-[3px] px-2.5 font-semibold xl:px-3.5 ${n.match.test(pathname) ? "border-accent text-accent" : "border-transparent text-soft hover:text-ink"}`}>
+                  <NavLink to={n.to} aria-current={n.match.test(pathname) ? "page" : undefined} className={`flex h-full items-center border-b-[3px] px-2.5 font-semibold xl:px-3.5 ${n.match.test(pathname) ? "border-accent text-accent" : "border-transparent text-soft hover:border-line hover:text-ink"}`}>
                     {n.label}{n.to === "/review" ? badge : null}
                   </NavLink>
                 </li>

@@ -26,8 +26,8 @@ export function Back({ to, children }: { to: string; children: ReactNode }) {
 export function Head({ title, children }: { title: string; children?: ReactNode }) {
   useTitle(title);
   return (
-    <header className="mb-7">
-      <h1 className="text-3xl md:text-4xl">{title}</h1>
+    <header className="mb-6">
+      <h1 className="text-4xl md:text-5xl">{title}</h1>
       {children ? <div className="mt-2 max-w-2xl text-soft">{children}</div> : null}
     </header>
   );
@@ -70,11 +70,11 @@ export function LoadProblem({ state }: { state: Loaded<unknown> }) {
 
 export function Tabs({ items }: { items: { to: string; label: string; end?: boolean }[] }) {
   return (
-    <nav aria-label="Mục con" className="-mx-4 mb-6 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:px-0">
-      <ul className="flex w-max gap-6 border-b border-line sm:w-full">
+    <nav aria-label="Mục con" className="-mx-4 mb-7 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:px-0">
+      <ul className="tabs w-max sm:w-full">
         {items.map((i) => (
           <li key={i.to}>
-            <NavLink to={i.to} end={i.end ?? false} className={({ isActive }) => `-mb-px block min-h-11 border-b-[3px] py-2.5 font-semibold ${isActive ? "border-accent text-accent" : "border-transparent text-soft hover:text-ink"}`}>
+            <NavLink to={i.to} end={i.end ?? false} className="tab">
               {i.label}
             </NavLink>
           </li>

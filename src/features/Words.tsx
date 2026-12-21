@@ -98,7 +98,7 @@ function WordView({ w }: { w: WordEntry }) {
     <article>
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h1 className="en text-5xl font-semibold" lang="en">{w.w}</h1>
+          <h1 className="hand text-[2.6rem] text-accent sm:text-[3.4rem]" lang="en">{w.w}</h1>
           <p className="mt-2 text-soft">{POS_VI[w.pos] ?? w.pos}, mức {w.level}{w.rank ? `. Nằm trong nhóm ${bandOf(w.rank)} từ thông dụng nhất` : ""}</p>
           <div className="mt-2 flex flex-wrap gap-x-5">
             {w.us ? <span className="inline-flex items-center">Mỹ /{w.us}/ <Say text={w.w} src={src} t={w.usT} size="sm" label="Nghe giọng Mỹ" /></span> : null}

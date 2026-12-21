@@ -8,7 +8,9 @@ import { useAttempts, type Attempt } from "@/lib/attempts";
 import { useData } from "@/lib/data";
 import { Back, Head, LoadProblem, Missing, Page, Tabs } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
+import { QGlyph } from "@/ui/Glyph";
 import { Long, Pick, Row } from "@/ui/list";
+import { JudgeOne } from "./Openers";
 
 export const READING_TABS = [
   { to: "/reading", label: "Theo dạng câu hỏi", end: true },
@@ -35,7 +37,13 @@ export function Reading() {
     <Page wide>
       <Head title="Reading" />
       <Tabs items={READING_TABS} />
-      {!index.data ? <LoadProblem state={index} /> : <TypeList skill="reading" counts={countTypes(index.data)} unit="bài" />}
+      <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_21rem]">
+        {!index.data ? <LoadProblem state={index} /> : <TypeList skill="reading" counts={countTypes(index.data)} unit="bài" />}
+        <section aria-labelledby="try" className="border-t border-line pt-6 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+          <h2 id="try" className="mb-3 text-2xl">Thử một câu</h2>
+          <JudgeOne />
+        </section>
+      </div>
       <p className="mt-8 text-soft">Muốn làm đủ ba bài, 40 câu trong 60 phút? <Link className="link" to="/tests">Vào phần thi thử</Link></p>
     </Page>
   );
@@ -69,14 +77,14 @@ function useTypeRecord(skill: Attempt["skill"]): Record<string, { seen: number; 
 export function TypeList({ skill, counts, unit }: { skill: "reading" | "listening"; counts: Partial<Record<QType, number>>; unit: string }) {
   const record = useTypeRecord(skill);
   return (
-    <div className="grid gap-x-14 gap-y-9 md:grid-cols-2">
+    <div className="grid content-start gap-x-10 gap-y-9 sm:grid-cols-2">
       {GROUPS.map(([name, types]) => (
         <section key={name} aria-label={name}>
-          <h2 className="text-xl">{name}</h2>
+          <h2 className="text-2xl">{name}</h2>
           <ul className="rows mt-1">
             {types.filter((t) => counts[t]).map((t) => {
               const r = record[t];
-              return <Row key={t} to={`/${skill}/dang/${t}`} title={QTYPES[t].en} sub={QTYPES[t].vi} side={r && r.seen >= 4 ? `đúng ${Math.round((1 - r.wrong / r.seen) * 100)}%` : `${counts[t]} ${unit}`} />;
+              return <Row key={t} pic={<QGlyph type={t} />} to={`/${skill}/dang/${t}`} title={QTYPES[t].en} sub={QTYPES[t].vi} side={r && r.seen >= 4 ? `đúng ${Math.round((1 - r.wrong / r.seen) * 100)}%` : `${counts[t]} ${unit}`} />;
             })}
           </ul>
         </section>
@@ -126,6 +134,7 @@ export function ReadingType() {
   return (
     <Page>
       <Back to="/reading">Các dạng câu hỏi</Back>
+      <div className="float-right ml-4 hidden origin-top-right scale-[2] pl-2 sm:block"><QGlyph type={type as QType} /></div>
       <Head title={info.en}>{info.vi}</Head>
       {!guides.data ? <LoadProblem state={guides} /> : g ? <GuideView g={g} /> : null}
       <section aria-labelledby="do" className="mt-10">

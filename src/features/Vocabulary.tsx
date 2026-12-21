@@ -6,6 +6,7 @@ import { looksLikeSentence } from "@shared/domain/answers";
 import { markAnswer } from "@shared/domain/practice";
 import type { WordSummary } from "@shared/schemas/learn";
 import { saveCard, useCard, useCards, wordCardId } from "@/lib/cards";
+import type { Credit } from "@/lib/cc";
 import { useData } from "@/lib/data";
 import { usePrefs } from "@/lib/prefs";
 import { rememberVisit } from "@/lib/progress";
@@ -13,7 +14,9 @@ import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, useTitle } from "@/ui/kit";
 import { En, POS_VI, useLookup } from "@/ui/Lookup";
 import { Block, Long, Pick, Row } from "@/ui/list";
+import { PhotoCredit } from "@/ui/Credit";
 import { LanguageHints } from "./Hints";
+import { WordOne } from "./Openers";
 import { Phrases } from "./practice/Phrases";
 
 interface TopicIndex {
@@ -44,6 +47,8 @@ interface Word {
   hook?: string;
   gap?: string;
   gapA?: string;
+  /** Ảnh chụp cho từ cụ thể, có ghi nguồn. */
+  photo?: { src: string; alt: string; credit: Credit };
 }
 const FUNCTION_TOPICS = ["task1", "linking_cohesion", "hedging_modality", "academic_paraphrasing", "speaking_phrasal_verbs"];
 
@@ -56,13 +61,17 @@ export function Vocabulary() {
   return (
     <Page wide>
       <Head title="Từ vựng" />
-      <form className="flex max-w-xl gap-2" role="search" onSubmit={(e) => { e.preventDefault(); const w = q.trim().toLowerCase(); if (w) open({ word: lemmaCandidates(w)[0] ?? w }); }}>
+      <form className="flex max-w-2xl gap-2" role="search" onSubmit={(e) => { e.preventDefault(); const w = q.trim().toLowerCase(); if (w) open({ word: lemmaCandidates(w)[0] ?? w }); }}>
         <input type="search" className="field en text-lg" lang="en" autoCapitalize="off" aria-label="Tra một từ tiếng Anh" placeholder="Tra một từ" value={q} onChange={(e) => setQ(e.target.value)} />
         <button type="submit" className="btn btn-main" aria-label="Tra từ"><Search size={19} aria-hidden /></button>
       </form>
-      <div className="mt-9 grid gap-x-14 gap-y-10 md:grid-cols-2">
+      <section aria-labelledby="today" className="oly -mx-4 mt-7 border-y border-line p-5 sm:mx-0 sm:rounded-xl sm:border sm:p-7">
+        <h2 id="today" className="sr-only">Từ của hôm nay</h2>
+        <WordOne />
+      </section>
+      <div className="mt-10 grid gap-x-14 gap-y-10 md:grid-cols-2">
         <section aria-labelledby="freq">
-          <h2 id="freq" className="text-xl">Học theo độ thông dụng</h2>
+          <h2 id="freq" className="text-2xl">Học theo độ thông dụng</h2>
           <ul className="rows mt-1">
             <Row to="/vocabulary/thong-dung/1" title="1.000 từ gặp nhiều nhất" sub="Nền của mọi câu tiếng Anh, nên chắc trước tiên" />
             <Row to="/vocabulary/thong-dung/6" title="Từ 1.001 đến 2.000" sub="Đủ để hiểu phần lớn chuyện hằng ngày" />
@@ -71,7 +80,7 @@ export function Vocabulary() {
           </ul>
         </section>
         <section aria-labelledby="use">
-          <h2 id="use" className="text-xl">Học để dùng ngay</h2>
+          <h2 id="use" className="text-2xl">Học để dùng ngay</h2>
           <ul className="rows mt-1">
             <Row to="/vocabulary/cum-tu" title="Cụm từ hay dùng" sub="Cụm động từ, kết hợp từ và thành ngữ phổ biến" />
             {(topics.data ?? []).filter((t) => FUNCTION_TOPICS.includes(t.topic)).map((t) => <Row key={t.topic} to={`/vocabulary/chu-de/${t.topic}`} title={t.name} side={`${t.n} từ`} />)}
@@ -168,13 +177,23 @@ function WordView({ w, link }: { w: Word; link: string }) {
     <article>
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div className="min-w-0">
-          <h1 className="en text-4xl font-semibold sm:text-5xl" lang="en">{w.w}</h1>
+          <h1 className="hand text-[2.6rem] text-accent sm:text-[3.4rem]" lang="en">{w.w}</h1>
           <p className="mt-1.5 flex flex-wrap items-center gap-x-1 text-soft">{POS_VI[w.pos] ?? w.pos}{REG[w.reg] ? `, ${REG[w.reg]}` : ""} {ipa ? <span className="ml-2 text-ink">/{ipa}/</span> : null}<Say text={w.w} size="sm" /></p>
         </div>
         <button type="button" className={`btn ${card ? "btn-line text-good" : "btn-main"}`} aria-pressed={!!card} onClick={() => (card ? drop() : save())}>{card ? <BookmarkCheck size={18} aria-hidden /> : <BookmarkPlus size={18} aria-hidden />} {card ? "Đã lưu để ôn" : "Lưu để ôn"}</button>
       </header>
-      <p className="mt-4 text-2xl font-semibold leading-snug">{w.vi}</p>
-      {w.hook ? <p className="mt-2 text-soft">Hình dung: {w.hook.replace(/^./, (c) => c.toLowerCase())}</p> : null}
+      <div className="mt-4 sm:flex sm:items-start sm:gap-7">
+        <div className="min-w-0 flex-1">
+          <p className="text-2xl font-semibold leading-snug">{w.vi}</p>
+          {w.hook ? <p className="mt-2 text-soft">Hình dung: {w.hook.replace(/^./, (c) => c.toLowerCase())}</p> : null}
+        </div>
+        {w.photo ? (
+          <figure className="mt-5 shrink-0 sm:mt-1 sm:w-72">
+            <img src={w.photo.src} alt={w.photo.alt} width={640} height={427} loading="lazy" decoding="async" className="aspect-[3/2] w-full rounded-lg bg-sunken object-cover" />
+            <PhotoCredit credit={w.photo.credit} />
+          </figure>
+        ) : null}
+      </div>
       <Block id="ex" title="Trong câu" className="mt-8">
         <ul className="space-y-4">
           {w.ex.map((e) => (
