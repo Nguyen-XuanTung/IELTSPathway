@@ -32,7 +32,7 @@
       {
         "correct": "Among the five cities surveyed, Zurich recorded the lowest unemployment rate, at just 2.1%.",
         "incorrect": "Among the five cities surveyed, Zurich recorded lowest unemployment rate, at just 2.1%.",
-        "analysisVi": "Cấu trúc so sánh nhất luôn bắt buộc có mạo từ the đứng trước tính từ (the lowest) vì đối tượng đó là duy nhất đứng đầu hoặc đứng cuối nhóm."
+        "analysisVi": "So sánh nhất chỉ một đối tượng duy nhất đứng đầu hoặc đứng cuối nhóm, nên trước nó dùng the (the lowest) hoặc một từ sở hữu như its, my."
       }
     ],
     "guidedExercises": [
@@ -346,11 +346,11 @@
         "questionVi": "Từ nào dưới đây vừa là tính từ vừa giữ nguyên hình thức khi làm trạng từ (không thêm -ly)?",
         "options": [
           "fast",
-          "quick",
+          "careful",
           "rapid"
         ],
         "correctAnswer": "fast",
-        "explanationVi": "Fast có dạng tính từ và trạng từ giống hệt nhau (không tồn tại từ fastly). Quick và rapid đều phải thêm -ly thành quickly, rapidly."
+        "explanationVi": "Fast có dạng tính từ và trạng từ giống hệt nhau (không tồn tại từ fastly). Careful và rapid đều phải thêm -ly thành carefully, rapidly."
       }
     ],
     "errorFixes": [
@@ -548,7 +548,7 @@
     "version": 1,
     "category": "modals",
     "estimatedMinutes": 20,
-    "explanationVi": "Người mới luyện IELTS thường mắc lỗi khẳng định quá chắc nịch mọi hệ quả xã hội, ví dụ viết 'Trí tuệ nhân tạo sẽ xóa sổ toàn bộ việc làm' (AI will destroy all jobs). Trong tư duy học thuật phương Tây, hiếm có điều gì xảy ra 100% ở mọi hoàn cảnh, nên người viết band 7.0+ luôn dùng kỹ thuật giảm nhẹ lập luận (hedging). Thay vì dùng will hay must, bạn hãy dùng may, might, hoặc could để diễn tả khả năng có thể xảy ra (có xác suất nhưng không khẳng định tuyệt đối). Cấu trúc cực kỳ đơn giản: Chủ ngữ + may/might/could + động từ nguyên mẫu (hoặc thêm trạng từ như potentially ở giữa: could potentially lead to). Nếu muốn nói về một khả năng đã không xảy ra hoặc có thể đã xảy ra trong quá khứ, bạn dùng may/might/could + have + V3/ed.",
+    "explanationVi": "Người mới luyện IELTS thường mắc lỗi khẳng định quá chắc nịch mọi hệ quả xã hội, ví dụ viết 'Trí tuệ nhân tạo sẽ xóa sổ toàn bộ việc làm' (AI will destroy all jobs). Trong văn học thuật, hiếm có điều gì đúng 100% ở mọi hoàn cảnh, nên người viết thường giảm nhẹ khẳng định (hedging) khi bằng chứng chưa đủ chắc. Lúc đó, thay will hay must bằng may, might hoặc could để nói điều có thể xảy ra. Khi bằng chứng đã rõ, will vẫn dùng bình thường. Cấu trúc cực kỳ đơn giản: Chủ ngữ + may/might/could + động từ nguyên mẫu (hoặc thêm trạng từ như potentially ở giữa: could potentially lead to). Nếu muốn nói về một khả năng đã không xảy ra hoặc có thể đã xảy ra trong quá khứ, bạn dùng may/might/could + have + V3/ed.",
     "usageContextVi": "Không thể thiếu trong phần lập luận hệ quả của Writing Task 2 (đặc biệt ở thân bài nêu tác động) và khi phỏng đoán câu trả lời Speaking Part 3.",
     "vietnameseTrapsVi": [
       "Dùng 'will' hoặc 'definitely' quá nhiều khi nói về hệ quả xã hội, khiến lập luận dễ bị phản bác vì thiếu tính khách quan.",
@@ -559,6 +559,7 @@
       {
         "correct": "Excessive reliance on automation could widen the income gap between skilled and unskilled workers.",
         "incorrect": "Excessive reliance on automation will definitely widen the income gap for every single worker.",
+        "soft": true,
         "analysisVi": "Dùng could giúp lập luận thận trọng, mang tính học thuật và khó bị bắt bẻ hơn so với khẳng định cực đoan will definitely... every single."
       },
       {
@@ -584,7 +585,7 @@
       {
         "id": "ge-2",
         "promptVi": "Chọn cấu trúc đúng về mặt ngữ pháp khi dùng động từ khuyết thiếu để phỏng đoán.",
-        "sentenceEn": "Without adequate green spaces, densely populated neighborhoods ___ suffer from higher urban temperatures.",
+        "sentenceEn": "Without adequate green spaces, densely populated neighborhoods ___ from higher urban temperatures.",
         "hintVi": "Chú ý dạng động từ đi sau may/might.",
         "options": [
           "may suffers",
@@ -681,7 +682,7 @@
     "version": 1,
     "category": "passive_voice",
     "estimatedMinutes": 20,
-    "explanationVi": "Khi gặp bài thi IELTS Task 1 dạng quy trình sản xuất (như làm gạch, tái chế thủy tinh, sản xuất sô cô la), điều quan trọng nhất không phải là ai làm mà là nguyên liệu được xử lý thế nào. Vì vậy, câu bị động thì hiện tại đơn (am, is hoặc are đi với động từ cột 3 hoặc thêm -ed) là xương sống của dạng bài này. Thay vì viết Workers wash the bottles (Công nhân rửa chai), ta viết The bottles are washed (Những chiếc chai được rửa sạch). Ngược lại, với quy trình tự nhiên như vòng đời của ếch hay sự bốc hơi, các động từ tự xảy ra mà không có người tác động (như hatch là nở, grow là lớn lên, evaporate là bốc hơi) luôn chia ở dạng chủ động bình thường, tuyệt đối không viết is hatched hay is evaporated.",
+    "explanationVi": "Khi gặp bài thi IELTS Task 1 dạng quy trình sản xuất (như làm gạch, tái chế thủy tinh, sản xuất sô cô la), điều quan trọng nhất không phải là ai làm mà là nguyên liệu được xử lý thế nào. Vì vậy, câu bị động thì hiện tại đơn (am, is hoặc are đi với động từ cột 3 hoặc thêm -ed) là xương sống của dạng bài này. Thay vì viết Workers wash the bottles (Công nhân rửa chai), ta viết The bottles are washed (Những chiếc chai được rửa sạch). Ngược lại, với quy trình tự nhiên như vòng đời của ếch hay sự bốc hơi, việc tự xảy ra mà không có người tác động (trứng nở, nòng nọc lớn lên, nước bốc hơi) dùng chủ động: the eggs hatch, water evaporates. Một số động từ dùng được cả hai cách: trong quy trình do người làm, vẫn viết the seawater is evaporated (người ta làm cho nước bay hơi) hay the eggs are hatched in incubators. Hãy hỏi: có ai tác động vào không?",
     "usageContextVi": "Bắt buộc phải có trong Writing Task 1 dạng biểu đồ quy trình sản xuất (manufacturing process) hoặc mô tả cách hoạt động của thiết bị.",
     "vietnameseTrapsVi": [
       "Quên chia 'be' theo số ít hoặc số nhiều của chủ ngữ, ví dụ viết 'the glass bottles is crushed' thay vì 'are crushed'.",
@@ -697,7 +698,7 @@
       {
         "correct": "During the next stage, water evaporates from the ocean surface and rises into the atmosphere.",
         "incorrect": "During the next stage, water is evaporated from the ocean surface and is risen into the atmosphere.",
-        "analysisVi": "Evaporate và rise là quá trình vật lý tự nhiên (nội động từ, không có tân ngữ), nên luôn chia ở thể chủ động."
+        "analysisVi": "Trong vòng tuần hoàn nước, không ai tác động vào nước nên evaporate dùng chủ động. Rise là nội động từ (không có tân ngữ) nên không có dạng bị động."
       }
     ],
     "guidedExercises": [
@@ -814,7 +815,7 @@
     "version": 1,
     "category": "passive_voice",
     "estimatedMinutes": 20,
-    "explanationVi": "Trong bài viết học thuật IELTS Task 2, nếu cứ lặp đi lặp lại 'I think', 'In my opinion' hay 'Many people say', văn phong của bạn sẽ thiếu tính trang trọng và khó đạt điểm cao ở tiêu chí từ vựng, ngữ pháp. Giải pháp hiệu quả là dùng câu bị động tường thuật (impersonal passive reporting) với các động từ nhận thức như believe, argue, claim, expect, estimate. Bạn có hai mẫu câu chủ lực. Mẫu thứ nhất dùng chủ ngữ giả It: 'It is widely believed that + mệnh đề' (Người ta tin rộng rãi rằng...). Mẫu thứ hai đưa thẳng đối tượng chính lên làm chủ ngữ: 'Early education is thought to improve...' (Giáo dục sớm được cho là giúp cải thiện...). Mẫu thứ hai còn có thể chia ở dạng hoàn thành (to have + V3/ed) nếu hành động đã xảy ra trước thời điểm nói.",
+    "explanationVi": "Trong bài viết học thuật IELTS Task 2, nếu cứ lặp đi lặp lại 'I think', 'In my opinion' hay 'Many people say', văn phong của bạn sẽ thiếu tính trang trọng và khó làm tốt tiêu chí từ vựng, ngữ pháp. Giải pháp hiệu quả là dùng câu bị động tường thuật (impersonal passive reporting) với các động từ nhận thức như believe, argue, claim, expect, estimate. Bạn có hai mẫu câu chủ lực. Mẫu thứ nhất dùng chủ ngữ giả It: 'It is widely believed that + mệnh đề' (Người ta tin rộng rãi rằng...). Mẫu thứ hai đưa thẳng đối tượng chính lên làm chủ ngữ: 'Early education is thought to improve...' (Giáo dục sớm được cho là giúp cải thiện...). Mẫu thứ hai còn có thể chia ở dạng hoàn thành (to have + V3/ed) nếu hành động đã xảy ra trước thời điểm nói.",
     "usageContextVi": "Rất hiệu quả cho câu mở bài (paraphrase đề bài), câu chủ đề thân bài Writing Task 2, và câu tổng quan hoặc dự đoán trong Task 1 (It is projected that...).",
     "vietnameseTrapsVi": [
       "Viết thừa 'that' sau cấu trúc đưa đối tượng lên đầu, kiểu 'It is argued' lại trộn thành 'Urbanization is argued that it causes pollution'.",
@@ -825,6 +826,7 @@
       {
         "correct": "It is widely acknowledged that early childhood education plays a vital role in cognitive development.",
         "incorrect": "People widely acknowledge that early childhood education plays a vital role, which I strongly believe.",
+        "soft": true,
         "analysisVi": "Cấu trúc 'It is widely acknowledged that...' tạo giọng văn học thuật khách quan, gọn gàng hơn hẳn cách diễn đạt chủ quan kiểu 'People... which I believe'."
       },
       {
@@ -1213,7 +1215,7 @@
     "version": 1,
     "category": "cohesion",
     "estimatedMinutes": 20,
-    "explanationVi": "Trong tiếng Việt, chúng ta có thể viết hai ý trọn vẹn cạnh nhau chỉ ngăn bằng một dấu phẩy, ví dụ: 'Giá nhà ngày càng tăng, nhiều bạn trẻ phải đi thuê'. Khi chuyển sang tiếng Anh, cách viết này tạo thành lỗi nghiêm trọng gọi là comma splice (nối sai hai mệnh đề độc lập chỉ bằng dấu phẩy), khiến điểm ngữ pháp của bài Writing bị kẹt ở band 5.5 hoặc 6.0. Để nối hai mệnh đề độc lập (mỗi mệnh đề đều có chủ ngữ và động từ chia thì đầy đủ), bạn có ba cách chuẩn xác: (1) Tách thành hai câu bằng dấu chấm; (2) Dùng dấu phẩy kèm một liên từ kết hợp FANBOYS (for, and, nor, but, or, yet, so); (3) Dùng dấu chấm phẩy (;) nếu hai ý gắn kết chặt chẽ. Đặc biệt lưu ý: các từ như however, therefore, moreover KHÔNG phải liên từ kết hợp, nên trước chúng bắt buộc phải là dấu chấm hoặc dấu chấm phẩy, không được đặt dấu phẩy phía trước.",
+    "explanationVi": "Trong tiếng Việt, chúng ta có thể viết hai ý trọn vẹn cạnh nhau chỉ ngăn bằng một dấu phẩy, ví dụ: 'Giá nhà ngày càng tăng, nhiều bạn trẻ phải đi thuê'. Khi chuyển sang tiếng Anh, cách viết này tạo thành lỗi nghiêm trọng gọi là comma splice (nối sai hai mệnh đề độc lập chỉ bằng dấu phẩy), khiến điểm ngữ pháp của bài Writing bị kẹt ở band 5.5 hoặc 6.0. Để nối hai mệnh đề độc lập (mỗi mệnh đề đều có chủ ngữ và động từ chia thì đầy đủ), bạn có ba cách chuẩn xác: (1) Tách thành hai câu bằng dấu chấm; (2) Dùng dấu phẩy kèm một liên từ kết hợp FANBOYS (for, and, nor, but, or, yet, so); (3) Dùng dấu chấm phẩy (;) nếu hai ý gắn kết chặt chẽ. Đặc biệt lưu ý: however, therefore, moreover không phải liên từ kết hợp. Khi chúng nối hai mệnh đề độc lập, trước chúng phải là dấu chấm hoặc dấu chấm phẩy, không phải dấu phẩy. Khi chúng chen vào giữa một câu (The plan, however, was rejected.) thì đặt giữa hai dấu phẩy như thường.",
     "usageContextVi": "Áp dụng xuyên suốt toàn bộ bài thi Writing Task 1 và Task 2 để bảo đảm điểm tiêu chí Grammatical Range and Accuracy và tránh mất điểm dấu câu.",
     "vietnameseTrapsVi": [
       "Dùng một dấu phẩy đơn độc để nối hai câu hoàn chỉnh theo thói quen tiếng Việt, tạo ra lỗi comma splice.",

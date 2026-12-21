@@ -1,0 +1,363 @@
+{
+  "fenwick": {
+    "title": "Fenwick Nature Reserve",
+    "alt": "Map of the reserve. You are here: outside the visitor centre at the bottom. The main path runs north to a crossroads and on to the lake at the top. A path on the left runs past a wood. A path on the right runs towards a meadow. A is on the left of the main path, low down. B is on the right of the main path, just before the crossroads. C is on the north side of the left path, about halfway along. D is at the far end of the left path. E is at the lake on the left. F is at the lake on the right. G is on the north side of the right path, about halfway along. H is at the far end of the right path.",
+    "areas": [
+      {
+        "x": 34,
+        "y": 4,
+        "w": 32,
+        "h": 13,
+        "label": "Lake",
+        "kind": "water"
+      },
+      {
+        "x": 6,
+        "y": 5,
+        "w": 23,
+        "h": 20,
+        "label": "Wood",
+        "kind": "green"
+      },
+      {
+        "x": 72,
+        "y": 5,
+        "w": 22,
+        "h": 20,
+        "label": "Meadow",
+        "kind": "green"
+      },
+      {
+        "x": 60,
+        "y": 65,
+        "w": 25,
+        "h": 9,
+        "label": "Visitor centre",
+        "kind": "building"
+      }
+    ],
+    "paths": [
+      {
+        "d": [
+          [
+            50,
+            68
+          ],
+          [
+            50,
+            40
+          ],
+          [
+            50,
+            22
+          ]
+        ],
+        "w": 3
+      },
+      {
+        "d": [
+          [
+            50,
+            40
+          ],
+          [
+            14,
+            40
+          ]
+        ],
+        "w": 3
+      },
+      {
+        "d": [
+          [
+            50,
+            40
+          ],
+          [
+            86,
+            40
+          ]
+        ],
+        "w": 3
+      }
+    ],
+    "labels": [],
+    "spots": [
+      {
+        "x": 42,
+        "y": 59,
+        "k": "A"
+      },
+      {
+        "x": 58,
+        "y": 48,
+        "k": "B"
+      },
+      {
+        "x": 31,
+        "y": 32,
+        "k": "C"
+      },
+      {
+        "x": 9,
+        "y": 40,
+        "k": "D"
+      },
+      {
+        "x": 42,
+        "y": 23,
+        "k": "E"
+      },
+      {
+        "x": 58,
+        "y": 23,
+        "k": "F"
+      },
+      {
+        "x": 69,
+        "y": 32,
+        "k": "G"
+      },
+      {
+        "x": 91,
+        "y": 40,
+        "k": "H"
+      }
+    ],
+    "start": {
+      "x": 50,
+      "y": 68,
+      "t": "You are here"
+    }
+  },
+  "riverside": {
+    "title": "Riverside Weekend Market",
+    "alt": "Plan of the market hall. The main entrance is at the bottom, on the south side. An old clock stands in the centre of the hall. At the far end there is a door in the left corner and stairs in the right corner. The river runs along the top, outside the building. A is in the corner on the right of the entrance. B is in the corner on the left of the entrance. C is against the left wall, level with the clock. D is against the right wall, opposite the clock. E is outside, beyond the left door, by the river. F is at the far end, between the door and the stairs. G is at the stairs in the far right corner.",
+    "areas": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 8,
+        "label": "River",
+        "kind": "water"
+      },
+      {
+        "x": 16,
+        "y": 20,
+        "w": 68,
+        "h": 50,
+        "kind": "building"
+      }
+    ],
+    "paths": [
+      {
+        "d": [
+          [
+            50,
+            70
+          ],
+          [
+            50,
+            52
+          ]
+        ],
+        "w": 5
+      },
+      {
+        "d": [
+          [
+            29,
+            22
+          ],
+          [
+            29,
+            16
+          ]
+        ],
+        "w": 4
+      }
+    ],
+    "labels": [
+      {
+        "x": 50,
+        "y": 47.5,
+        "t": "Clock"
+      },
+      {
+        "x": 29,
+        "y": 26,
+        "t": "Door"
+      },
+      {
+        "x": 75,
+        "y": 34,
+        "t": "Stairs"
+      }
+    ],
+    "spots": [
+      {
+        "x": 76,
+        "y": 64,
+        "k": "A"
+      },
+      {
+        "x": 24,
+        "y": 64,
+        "k": "B"
+      },
+      {
+        "x": 22,
+        "y": 46.5,
+        "k": "C"
+      },
+      {
+        "x": 78,
+        "y": 46.5,
+        "k": "D"
+      },
+      {
+        "x": 29,
+        "y": 13,
+        "k": "E"
+      },
+      {
+        "x": 50,
+        "y": 25.5,
+        "k": "F"
+      },
+      {
+        "x": 75,
+        "y": 25.5,
+        "k": "G"
+      }
+    ],
+    "start": {
+      "x": 50,
+      "y": 70,
+      "t": "Main entrance"
+    }
+  },
+  "ashton": {
+    "title": "Ashton Lake charity walk",
+    "alt": "Map of the walk around Ashton Lake. North is at the top. The car park is at the bottom, below the middle of the south shore. A path goes all the way round the lake. A river flows into the lake in the middle of the north shore, and the path crosses it there. A is at the south-west corner. B is outside the path, halfway along the west shore. C is at the north-west corner. G is on the north shore, between C and the river. D is where the path crosses the river. E is at the north-east corner. F is halfway along the east shore, outside the path, away from the water. H is halfway along the east shore, between the path and the water.",
+    "areas": [
+      {
+        "x": 24,
+        "y": 17,
+        "w": 50,
+        "h": 42,
+        "label": "Ashton Lake",
+        "kind": "water"
+      }
+    ],
+    "paths": [
+      {
+        "d": [
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            18
+          ]
+        ],
+        "w": 4,
+        "kind": "water"
+      },
+      {
+        "d": [
+          [
+            50,
+            69
+          ],
+          [
+            50,
+            65
+          ],
+          [
+            16,
+            65
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            84,
+            10
+          ],
+          [
+            84,
+            65
+          ],
+          [
+            50,
+            65
+          ]
+        ],
+        "w": 2.2
+      }
+    ],
+    "labels": [
+      {
+        "x": 58,
+        "y": 4,
+        "t": "River"
+      },
+      {
+        "x": 93,
+        "y": 75,
+        "t": "N ↑"
+      }
+    ],
+    "spots": [
+      {
+        "x": 10,
+        "y": 70,
+        "k": "A"
+      },
+      {
+        "x": 8,
+        "y": 38,
+        "k": "B"
+      },
+      {
+        "x": 9,
+        "y": 5,
+        "k": "C"
+      },
+      {
+        "x": 50,
+        "y": 10,
+        "k": "D"
+      },
+      {
+        "x": 91,
+        "y": 5,
+        "k": "E"
+      },
+      {
+        "x": 92,
+        "y": 38,
+        "k": "F"
+      },
+      {
+        "x": 32,
+        "y": 5,
+        "k": "G"
+      },
+      {
+        "x": 79,
+        "y": 38,
+        "k": "H"
+      }
+    ],
+    "start": {
+      "x": 50,
+      "y": 69,
+      "t": "Car park"
+    }
+  }
+}

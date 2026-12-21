@@ -45,13 +45,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Historical evidence confirms that standardized units of account always developed after metal coins became common.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Across ancient Mesopotamia and medieval Europe, complex credit ledgers and tax assessments frequently preceded widespread coinage.",
           "explanationVi": "Đoạn A khẳng định sổ ghi nợ và đánh thuế phức tạp thường xuất hiện trước khi tiền xu phổ biến, trái ngược với 'always developed after' trong câu hỏi.",
           "paraphrasePairs": [
-            { "questionPhrase": "developed after metal coins became common", "passagePhrase": "preceded widespread coinage" }
+            {
+              "questionPhrase": "developed after metal coins became common",
+              "passagePhrase": "preceded widespread coinage"
+            }
           ],
           "distractorNoteVi": "Đừng đọc lướt câu mở đầu nói về sách giáo khoa kinh tế vì tác giả ngay sau đó phản bác quan điểm đó.",
           "strategyTipVi": "Chú ý các từ chuyển ý như 'Yet' để nhận ra lập luận thực sự của bài viết."
@@ -63,13 +68,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "English tally sticks circulated among merchants even though the wood itself had almost no material value.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Although hazelwood possessed negligible intrinsic worth, the matching grain patterns prevented forgery and anchored public confidence in royal accounting.",
           "explanationVi": "Đoạn B nêu rõ thương nhân dùng thẻ gỗ làm phương tiện thanh toán hằng ngày dù gỗ cây phỉ có giá trị nội tại không đáng kể.",
           "paraphrasePairs": [
-            { "questionPhrase": "almost no material value", "passagePhrase": "negligible intrinsic worth" }
+            {
+              "questionPhrase": "almost no material value",
+              "passagePhrase": "negligible intrinsic worth"
+            }
           ],
           "distractorNoteVi": "Cụm 'negligible intrinsic worth' tương đương hoàn toàn với 'almost no material value', không phải FALSE.",
           "strategyTipVi": "Đối chiếu cặp từ đồng nghĩa học thuật giữa câu hỏi và đoạn B."
@@ -81,7 +91,9 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Twelfth-century English sheriffs faced severe prison sentences if they lost their half of a tally stick.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": null,
@@ -97,13 +109,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "London goldsmiths issued more written receipts than the actual amount of gold stored in their vaults.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "allowing issuers to lend out receipts exceeding the gold physically on hand",
           "explanationVi": "Đoạn C cho biết thợ kim hoàn phát hiện người gửi ít khi rút hết kim loại cùng lúc nên đã cho vay biên lai vượt quá lượng vàng thực giữ.",
           "paraphrasePairs": [
-            { "questionPhrase": "more written receipts than the actual amount of gold", "passagePhrase": "receipts exceeding the gold physically on hand" }
+            {
+              "questionPhrase": "more written receipts than the actual amount of gold",
+              "passagePhrase": "receipts exceeding the gold physically on hand"
+            }
           ],
           "distractorNoteVi": "Chú ý động từ 'exceeding' xác nhận lượng biên lai lớn hơn lượng vàng hiện có.",
           "strategyTipVi": "Tìm các động từ chỉ sự so sánh định lượng như 'exceeding'."
@@ -115,13 +132,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Nations that remained on the gold standard throughout the Great Depression recovered more rapidly than those that left it early.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "During the Great Depression, countries that abandoned gold convertibility earlier generally recovered faster than nations that clung to fixed metallic parities.",
           "explanationVi": "Đoạn D nêu ngược lại: các nước rời bỏ bản vị vàng sớm hơn thường phục hồi nhanh hơn những nước bám giữ tỷ giá kim loại cố định.",
           "paraphrasePairs": [
-            { "questionPhrase": "remained on the gold standard", "passagePhrase": "clung to fixed metallic parities" }
+            {
+              "questionPhrase": "remained on the gold standard",
+              "passagePhrase": "clung to fixed metallic parities"
+            }
           ],
           "distractorNoteVi": "Câu hỏi đảo ngược chủ ngữ của hành động 'recovered faster', tạo bẫy sai trực tiếp.",
           "strategyTipVi": "Kiểm tra kỹ nhóm quốc gia nào phục hồi nhanh hơn khi gặp câu so sánh."
@@ -149,7 +171,10 @@
           "exactQuote": "standardized units of account often originated with temples and royal treasuries seeking to measure tribute, record grain debts, and coordinate seasonal labour obligations",
           "explanationVi": "Đoạn A cho biết các đền thờ và kho bạc hoàng gia tạo ra đơn vị kế toán để đo cống nạp, ghi nợ ngũ cốc và điều phối lao động thời vụ.",
           "paraphrasePairs": [
-            { "questionPhrase": "public work schedules", "passagePhrase": "coordinate seasonal labour obligations" }
+            {
+              "questionPhrase": "public work schedules",
+              "passagePhrase": "coordinate seasonal labour obligations"
+            }
           ],
           "distractorNoteVi": "Phương án A và D lấy chi tiết từ các giai đoạn lịch sử muộn hơn ở đoạn C và D.",
           "strategyTipVi": "Xác định đúng đoạn chứa mốc lịch sử Lưỡng Hà cổ đại trước khi đối chiếu danh sách lựa chọn."
@@ -177,7 +202,10 @@
           "exactQuote": "sudden panics could trigger bank runs when skeptical note holders demanded immediate metallic redemption that vault reserves could not fully satisfy.",
           "explanationVi": "Đoạn C giải thích khi hoảng loạn xảy ra, người giữ giấy biên nhận đòi đổi kim loại ngay lập tức vượt quá lượng dự trữ trong hầm.",
           "paraphrasePairs": [
-            { "questionPhrase": "cover simultaneous demands for metal", "passagePhrase": "satisfy... immediate metallic redemption" }
+            {
+              "questionPhrase": "cover simultaneous demands for metal",
+              "passagePhrase": "satisfy... immediate metallic redemption"
+            }
           ],
           "distractorNoteVi": "Phương án A lẫn lộn với thẻ gỗ ở đoạn B; phương án D thuộc đoạn E.",
           "strategyTipVi": "Tìm từ khóa 'panics' ở đoạn C để kiểm tra quan hệ nhân quả."
@@ -205,7 +233,10 @@
           "exactQuote": "Because governments could not easily expand the domestic money supply without losing gold reserves abroad, policymakers struggled to stimulate employment when demand collapsed.",
           "explanationVi": "Đoạn D chỉ rõ chính phủ không thể dễ dàng mở rộng cung tiền trong nước nếu không muốn mất dự trữ vàng ra nước ngoài.",
           "paraphrasePairs": [
-            { "questionPhrase": "draining gold reserves", "passagePhrase": "losing gold reserves abroad" }
+            {
+              "questionPhrase": "draining gold reserves",
+              "passagePhrase": "losing gold reserves abroad"
+            }
           ],
           "distractorNoteVi": "Các lựa chọn còn lại thuộc về các thời kỳ hoặc nội dung không nằm trong đoạn D.",
           "strategyTipVi": "Đọc kỹ câu có từ nối tương phản 'However' ở đoạn D vì đó là nơi nêu nhược điểm của bản vị vàng."
@@ -233,7 +264,10 @@
           "exactQuote": "transparent inflation targets, independent central banks, and broad taxation capacity provide a far steadier anchor than fluctuating gold discoveries, ensuring that modern money functions effectively so long as citizens trust institutional discipline.",
           "explanationVi": "Đoạn E nêu rõ tiền pháp định vận hành hiệu quả chừng nào người dân còn tin vào kỷ luật thể chế, ngân hàng trung ương độc lập và năng lực thu thuế.",
           "paraphrasePairs": [
-            { "questionPhrase": "retain confidence in central bank discipline", "passagePhrase": "trust institutional discipline" }
+            {
+              "questionPhrase": "retain confidence in central bank discipline",
+              "passagePhrase": "trust institutional discipline"
+            }
           ],
           "distractorNoteVi": "Phương án A mô tả bản vị vàng ở đoạn D, ngược hẳn với hệ thống tiền pháp định.",
           "strategyTipVi": "Chú ý cụm điều kiện 'provided that' tương ứng với 'so long as' ở cuối đoạn E."
@@ -246,13 +280,18 @@
         "instructionVi": "Hoàn thành câu dưới đây bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "On a medieval tally stick, the natural ______ of the wood helped clerks detect counterfeits.",
         "wordLimit": 2,
-        "acceptedAnswers": ["grain patterns"],
+        "acceptedAnswers": [
+          "grain patterns"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "the matching grain patterns prevented forgery",
           "explanationVi": "Đoạn B viết chính xác 'the matching grain patterns prevented forgery', tức vân gỗ tự nhiên giúp ngăn chặn làm giả.",
           "paraphrasePairs": [
-            { "questionPhrase": "detect counterfeits", "passagePhrase": "prevented forgery" }
+            {
+              "questionPhrase": "detect counterfeits",
+              "passagePhrase": "prevented forgery"
+            }
           ],
           "distractorNoteVi": "Không điền 'matching grain' vì cần danh từ chính 'patterns' đứng sau 'natural'.",
           "strategyTipVi": "Xác định từ loại cần điền là cụm danh từ tối đa 2 từ mô tả đặc điểm của gỗ."
@@ -265,13 +304,18 @@
         "instructionVi": "Hoàn thành câu dưới đây bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Allowing goldsmiths to lend out more receipts than their stored metal is known as a ______ system.",
         "wordLimit": 2,
-        "acceptedAnswers": ["fractional reserve"],
+        "acceptedAnswers": [
+          "fractional reserve"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "While this fractional reserve practice expanded commercial credit",
           "explanationVi": "Đoạn C gọi trực tiếp cơ chế cho vay vượt mức dự trữ kim loại này là 'fractional reserve practice'.",
           "paraphrasePairs": [
-            { "questionPhrase": "system", "passagePhrase": "practice" }
+            {
+              "questionPhrase": "system",
+              "passagePhrase": "practice"
+            }
           ],
           "distractorNoteVi": "Không thêm từ 'practice' vào đáp án vì câu hỏi đã có chữ 'system' phía sau chỗ trống.",
           "strategyTipVi": "Kiểm tra từ đứng ngay sau chỗ trống để tránh lặp danh từ."
@@ -284,13 +328,18 @@
         "instructionVi": "Hoàn thành câu dưới đây bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Following the end of Bretton Woods in 1971, policymakers gained flexibility to fight downturns using ______ adjustments.",
         "wordLimit": 2,
-        "acceptedAnswers": ["interest rate"],
+        "acceptedAnswers": [
+          "interest rate"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "granting monetary authorities greater flexibility to counter recessions through interest rate adjustments.",
           "explanationVi": "Đoạn E viết cơ quan tiền tệ đối phó suy thoái thông qua 'interest rate adjustments'.",
           "paraphrasePairs": [
-            { "questionPhrase": "fight downturns", "passagePhrase": "counter recessions" }
+            {
+              "questionPhrase": "fight downturns",
+              "passagePhrase": "counter recessions"
+            }
           ],
           "distractorNoteVi": "Chữ 'adjustments' đã có trong câu hỏi nên chỉ điền 'interest rate'.",
           "strategyTipVi": "Tìm mốc năm 1971 ở đoạn E để định vị nhanh cụm danh từ cần điền."
@@ -303,13 +352,18 @@
         "instructionVi": "Hoàn thành câu dưới đây bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Skeptics fear that governments using unbacked money might fund ______ by creating currency, fueling inflation.",
         "wordLimit": 2,
-        "acceptedAnswers": ["fiscal deficits"],
+        "acceptedAnswers": [
+          "fiscal deficits"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Critics warn that unbacked currencies tempt governments to monetize fiscal deficits and erode household savings through inflation.",
           "explanationVi": "Đoạn E nêu cảnh báo của giới phê bình rằng tiền không bảo chứng có thể khiến chính phủ tiền tệ hóa thâm hụt ngân sách ('fiscal deficits').",
           "paraphrasePairs": [
-            { "questionPhrase": "Skeptics fear", "passagePhrase": "Critics warn" }
+            {
+              "questionPhrase": "Skeptics fear",
+              "passagePhrase": "Critics warn"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'household savings' vì thứ bị tiền tệ hóa là thâm hụt ngân sách.",
           "strategyTipVi": "Tìm động từ tương ứng với 'fund by creating currency' chính là 'monetize'."
@@ -339,16 +393,60 @@
       "title": "Municipal Participatory Budgeting Cycle",
       "cycleType": "cyclic",
       "steps": [
-        { "id": "s1", "stepNumber": 1, "label": "District Assemblies", "detail": "Q1: Collect ____", "x": 16, "y": 24 },
-        { "id": "s2", "stepNumber": 2, "label": "Technical Review", "detail": "Q2: Check ____", "x": 50, "y": 24 },
-        { "id": "s3", "stepNumber": 3, "label": "Public Ballot", "detail": "Q3: Cast ____", "x": 84, "y": 24 },
-        { "id": "s4", "stepNumber": 4, "label": "Public Works", "detail": "Q4: Track ____", "x": 50, "y": 76 }
+        {
+          "id": "s1",
+          "stepNumber": 1,
+          "label": "District Assemblies",
+          "detail": "Q1: Collect ____",
+          "x": 16,
+          "y": 24
+        },
+        {
+          "id": "s2",
+          "stepNumber": 2,
+          "label": "Technical Review",
+          "detail": "Q2: Check ____",
+          "x": 50,
+          "y": 24
+        },
+        {
+          "id": "s3",
+          "stepNumber": 3,
+          "label": "Public Ballot",
+          "detail": "Q3: Cast ____",
+          "x": 84,
+          "y": 24
+        },
+        {
+          "id": "s4",
+          "stepNumber": 4,
+          "label": "Public Works",
+          "detail": "Q4: Track ____",
+          "x": 50,
+          "y": 76
+        }
       ],
       "edges": [
-        { "from": "s1", "to": "s2", "label": "Draft ideas" },
-        { "from": "s2", "to": "s3", "label": "Vetted list" },
-        { "from": "s3", "to": "s4", "label": "Funded projects" },
-        { "from": "s4", "to": "s1", "label": "Annual audit" }
+        {
+          "from": "s1",
+          "to": "s2",
+          "label": "Draft ideas"
+        },
+        {
+          "from": "s2",
+          "to": "s3",
+          "label": "Vetted list"
+        },
+        {
+          "from": "s3",
+          "to": "s4",
+          "label": "Funded projects"
+        },
+        {
+          "from": "s4",
+          "to": "s1",
+          "label": "Annual audit"
+        }
       ]
     },
     "paragraphs": [
@@ -381,13 +479,18 @@
         "instructionVi": "Hoàn thành nhãn cho giai đoạn 1 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Stage 1 (District Assemblies): Facilitators meet residents to collect ______ from the community.",
         "wordLimit": 2,
-        "acceptedAnswers": ["spending proposals"],
+        "acceptedAnswers": [
+          "spending proposals"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "During the opening stage, local facilitators convene district assemblies to gather spending proposals directly from neighborhood residents",
           "explanationVi": "Đoạn B mô tả giai đoạn mở đầu họp hội đồng khu vực để thu thập các đề xuất chi tiêu ('spending proposals').",
           "paraphrasePairs": [
-            { "questionPhrase": "collect", "passagePhrase": "gather" }
+            {
+              "questionPhrase": "collect",
+              "passagePhrase": "gather"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'local priorities' ở đoạn A vì câu hỏi hỏi đúng bước 1 trong chu trình ở đoạn B.",
           "strategyTipVi": "Đối chiếu tên bước trên sơ đồ ('District Assemblies') với đoạn mô tả quy trình (đoạn B)."
@@ -400,13 +503,18 @@
         "instructionVi": "Hoàn thành nhãn cho giai đoạn 2 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Stage 2 (Technical Review): Engineers and analysts check legal feasibility, land ownership, and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["cost estimates"],
+        "acceptedAnswers": [
+          "cost estimates"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "municipal engineers and budget analysts conduct a technical review to verify cost estimates, land ownership, and legal feasibility",
           "explanationVi": "Đoạn B liệt kê ba nội dung thẩm định kỹ thuật gồm 'cost estimates', 'land ownership' và 'legal feasibility'.",
           "paraphrasePairs": [
-            { "questionPhrase": "check", "passagePhrase": "verify" }
+            {
+              "questionPhrase": "check",
+              "passagePhrase": "verify"
+            }
           ],
           "distractorNoteVi": "Hai yếu tố còn lại đã được nêu sẵn trong câu hỏi nên chỉ điền 'cost estimates'.",
           "strategyTipVi": "Quan sát cấu trúc liệt kê song song để tìm phần còn thiếu."
@@ -419,13 +527,18 @@
         "instructionVi": "Hoàn thành nhãn cho giai đoạn 3 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Stage 3 (Public Ballot): Citizens cast ______ in person or via online portals.",
         "wordLimit": 2,
-        "acceptedAnswers": ["ranked votes"],
+        "acceptedAnswers": [
+          "ranked votes"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Residents then cast ranked votes at community centers or through secure online portals.",
           "explanationVi": "Đoạn B ghi rõ cư dân bỏ phiếu xếp hạng ('ranked votes') tại trung tâm cộng đồng hoặc cổng trực tuyến.",
           "paraphrasePairs": [
-            { "questionPhrase": "in person", "passagePhrase": "at community centers" }
+            {
+              "questionPhrase": "in person",
+              "passagePhrase": "at community centers"
+            }
           ],
           "distractorNoteVi": "Không chỉ viết 'votes' nếu muốn giữ trọn cụm danh từ chính xác; tuy nhiên 'ranked votes' gồm đúng 2 từ.",
           "strategyTipVi": "Chú ý động từ 'cast' thường đi trực tiếp với cụm danh từ chỉ loại phiếu."
@@ -438,13 +551,18 @@
         "instructionVi": "Hoàn thành nhãn cho giai đoạn 4 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Stage 4 (Public Works): Citizen committees track contractor schedules and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["expenditure reports"],
+        "acceptedAnswers": [
+          "expenditure reports"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "citizen oversight committees monitor contractor schedules and expenditure reports to ensure accountability",
           "explanationVi": "Đoạn B cho biết ủy ban giám sát của người dân theo dõi tiến độ nhà thầu và báo cáo chi tiêu ('expenditure reports').",
           "paraphrasePairs": [
-            { "questionPhrase": "track", "passagePhrase": "monitor" }
+            {
+              "questionPhrase": "track",
+              "passagePhrase": "monitor"
+            }
           ],
           "distractorNoteVi": "Không dùng từ 'accountability' vì đó là mục đích, không phải đối tượng song song với 'contractor schedules'.",
           "strategyTipVi": "Kiểm tra cặp danh từ nối bằng 'and' trong đoạn B."
@@ -456,13 +574,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "In Porto Alegre, residents gained authority over the entire annual municipal budget in 1989.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "a civic mechanism that invites inhabitants to decide how a designated portion of public capital funds is spent.",
           "explanationVi": "Đoạn A nói cư dân chỉ quyết định một phần ngân sách vốn công được chỉ định ('a designated portion'), không phải toàn bộ ngân sách thành phố.",
           "paraphrasePairs": [
-            { "questionPhrase": "entire annual municipal budget", "passagePhrase": "designated portion of public capital funds" }
+            {
+              "questionPhrase": "entire annual municipal budget",
+              "passagePhrase": "designated portion of public capital funds"
+            }
           ],
           "distractorNoteVi": "Các từ tuyệt đối như 'entire' thường là dấu hiệu đối lập với cụm giới hạn như 'designated portion'.",
           "strategyTipVi": "Luôn cảnh giác với các từ chỉ phạm vi toàn bộ như 'entire' hoặc 'all'."
@@ -474,7 +597,9 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Porto Alegre was forced to adopt participatory budgeting by Brazil's federal treasury.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": null,
@@ -490,13 +615,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "In Porto Alegre, underdeveloped districts received extra weighting when infrastructure investments were allocated.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "neighborhoods lacking paved roads and clean water gained priority points under an equity formula, narrowing service gaps between affluent central districts and outlying settlements",
           "explanationVi": "Đoạn C xác nhận các khu vực thiếu đường trải nhựa và nước sạch được cộng điểm ưu tiên theo công thức công bằng.",
           "paraphrasePairs": [
-            { "questionPhrase": "extra weighting", "passagePhrase": "priority points" }
+            {
+              "questionPhrase": "extra weighting",
+              "passagePhrase": "priority points"
+            }
           ],
           "distractorNoteVi": "Cụm 'priority points' là cách diễn đạt khác của 'extra weighting'.",
           "strategyTipVi": "Tìm thông tin về phân bổ công bằng ở đoạn C."
@@ -508,13 +638,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Online voting ensures that citizen participants engage in deeper mutual compromise than in-person assemblies.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "critics caution that clicking options on a screen lacks the deliberative persuasion and mutual compromise fostered during face-to-face neighborhood debates.",
           "explanationVi": "Đoạn D nêu ngược lại: việc bấm chọn trên màn hình thiếu sự thuyết phục thảo luận và thỏa hiệp lẫn nhau có ở các buổi họp trực tiếp.",
           "paraphrasePairs": [
-            { "questionPhrase": "in-person assemblies", "passagePhrase": "face-to-face neighborhood debates" }
+            {
+              "questionPhrase": "in-person assemblies",
+              "passagePhrase": "face-to-face neighborhood debates"
+            }
           ],
           "distractorNoteVi": "Câu đầu câu đó nói bỏ phiếu số giúp tăng số lượng tham gia ('raw participation numbers'), dễ gây nhầm với chất lượng thảo luận.",
           "strategyTipVi": "Tách biệt giữa số lượng người tham gia và chất lượng tương tác trong câu trả lời."
@@ -526,13 +661,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Delays in building voted projects can reduce voter turnout in future participatory budgeting cycles.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "When promised playgrounds or crosswalks remain unbuilt two years after a ballot, turnout in subsequent cycles drops sharply.",
           "explanationVi": "Đoạn E khẳng định khi sân chơi hoặc vạch qua đường vẫn chưa được xây sau hai năm, tỷ lệ tham gia ở các chu kỳ tiếp theo giảm mạnh.",
           "paraphrasePairs": [
-            { "questionPhrase": "Delays in building", "passagePhrase": "remain unbuilt two years after a ballot" }
+            {
+              "questionPhrase": "Delays in building",
+              "passagePhrase": "remain unbuilt two years after a ballot"
+            }
           ],
           "distractorNoteVi": "Cụm 'drops sharply' khớp rõ ràng với 'reduce voter turnout'.",
           "strategyTipVi": "Tìm các ví dụ cụ thể như 'playgrounds or crosswalks' ở đoạn E để xác nhận quy luật chung."
@@ -558,7 +698,10 @@
           "exactQuote": "reductions in infant mortality, largely attributable to expanded sanitation and neighborhood health posts.",
           "explanationVi": "Đoạn C nêu mức giảm tử vong ở trẻ sơ sinh chủ yếu nhờ mở rộng hệ thống vệ sinh môi trường và các trạm y tế khu phố.",
           "paraphrasePairs": [
-            { "questionPhrase": "local clinics", "passagePhrase": "neighborhood health posts" }
+            {
+              "questionPhrase": "local clinics",
+              "passagePhrase": "neighborhood health posts"
+            }
           ],
           "distractorNoteVi": "Phương án A lấy chi tiết 'stipends' từ đoạn E về tổ chức cộng đồng chứ không phải nguyên nhân giảm tử vong trẻ sơ sinh.",
           "strategyTipVi": "Đọc kỹ cụm nguyên nhân đứng sau 'attributable to' trong đoạn C."
@@ -574,7 +717,7 @@
           "A. By allowing residents to check official unit prices against actual street work",
           "B. By banning municipal engineers from evaluating infrastructure proposals",
           "C. By requiring every contractor to submit sealed digital bids online",
-          "D. By transferring legal auditing powers from city councils to national courts"
+          "D. By transferring legal auditing powers from elected city councils to national courts"
         ],
         "acceptedAnswers": [
           "A. By allowing residents to check official unit prices against actual street work"
@@ -584,7 +727,10 @@
           "exactQuote": "open budget hearings reduced opportunities for hidden patronage contracts, as residents could directly compare official unit prices against finished construction work in their own streets.",
           "explanationVi": "Đoạn C chỉ ra người dân có thể đối chiếu trực tiếp đơn giá công bố với công trình hoàn thành ngay trên tuyến phố của mình.",
           "paraphrasePairs": [
-            { "questionPhrase": "curb corruption", "passagePhrase": "reduced opportunities for hidden patronage contracts" }
+            {
+              "questionPhrase": "curb corruption",
+              "passagePhrase": "reduced opportunities for hidden patronage contracts"
+            }
           ],
           "distractorNoteVi": "Phương án B sai vì kỹ sư vẫn thẩm định ở đoạn B; C và D không có trong bài.",
           "strategyTipVi": "Tìm cụm 'hidden patronage contracts' để xác định cơ chế chống tham nhũng."
@@ -595,12 +741,12 @@
         "number": 12,
         "type": "multiple_choice",
         "instructionVi": "Chọn đáp án đúng nhất A, B, C hoặc D.",
-        "prompt": "Why does Paragraph D suggest evening assemblies in Western cities can be unrepresentative?",
+        "prompt": "Why can evening assemblies in Western cities be unrepresentative?",
         "options": [
           "A. City councillors prohibit renters from entering public halls.",
           "B. Certain groups such as shift workers and migrants find it harder to attend.",
           "C. Retired homeowners refuse to vote on transit and housing budgets.",
-          "D. Online portals block submissions written in minority languages."
+          "D. Online portals block submissions that have been written in minority languages."
         ],
         "acceptedAnswers": [
           "B. Certain groups such as shift workers and migrants find it harder to attend."
@@ -610,7 +756,10 @@
           "exactQuote": "Evening assemblies frequently overrepresent retired homeowners and fluent native speakers while excluding shift workers, renters, and recent migrants.",
           "explanationVi": "Đoạn D nêu các buổi họp buổi tối thường tập trung nhiều chủ nhà nghỉ hưu và người nói tiếng bản địa trôi chảy, đồng thời gạt ra ngoài công nhân làm ca, người thuê nhà và người mới nhập cư.",
           "paraphrasePairs": [
-            { "questionPhrase": "unrepresentative", "passagePhrase": "overrepresent... while excluding" }
+            {
+              "questionPhrase": "unrepresentative",
+              "passagePhrase": "overrepresent... while excluding"
+            }
           ],
           "distractorNoteVi": "Không có lệnh cấm hợp pháp nào đối với người thuê nhà (loại A), mà do bất tiện về thời gian và ngôn ngữ.",
           "strategyTipVi": "Chú ý cặp động từ đối lập 'overrepresent' và 'excluding'."
@@ -626,7 +775,7 @@
           "A. Participatory budgeting should replace elected city councils entirely.",
           "B. Civil servants are deliberately sabotaging neighborhood playgrounds.",
           "C. Citizen voting requires operational support from city halls to remain meaningful.",
-          "D. Multilingual outreach is unnecessary once digital dashboards are launched."
+          "D. Multilingual outreach becomes unnecessary as soon as digital dashboards have been launched."
         ],
         "acceptedAnswers": [
           "C. Citizen voting requires operational support from city halls to remain meaningful."
@@ -636,7 +785,10 @@
           "exactQuote": "Without sustained operational backing, participatory budgeting risks functioning as a symbolic consultation exercise rather than genuine power sharing.",
           "explanationVi": "Câu cuối đoạn E kết luận nếu thiếu hậu thuẫn vận hành bền vững, ngân sách có sự tham gia dễ trở thành hình thức tham vấn mang tính biểu tượng.",
           "paraphrasePairs": [
-            { "questionPhrase": "operational support", "passagePhrase": "operational backing" }
+            {
+              "questionPhrase": "operational support",
+              "passagePhrase": "operational backing"
+            }
           ],
           "distractorNoteVi": "Phương án B quá cực đoan vì bài viết chỉ nói 'sometimes resist rewriting procurement plans', không phải cố tình phá hoại.",
           "strategyTipVi": "Câu kết đoạn cuối thường chứa kết luận tổng quát của tác giả."
@@ -666,15 +818,55 @@
       "title": "Youth restorative justice conference model",
       "cycleType": "linear",
       "steps": [
-        { "id": "r1", "stepNumber": 1, "label": "Pre-Conference", "detail": "Q6: Confirm ____", "x": 14, "y": 48 },
-        { "id": "r2", "stepNumber": 2, "label": "Impact Sharing", "detail": "Q7: Explain ____", "x": 38, "y": 48 },
-        { "id": "r3", "stepNumber": 3, "label": "Reparation Plan", "detail": "Q8: Draft ____", "x": 62, "y": 48 },
-        { "id": "r4", "stepNumber": 4, "label": "Follow-Up Check", "detail": "Q9: Verify ____", "x": 86, "y": 48 }
+        {
+          "id": "r1",
+          "stepNumber": 1,
+          "label": "Pre-Conference",
+          "detail": "Q6: Confirm ____",
+          "x": 14,
+          "y": 48
+        },
+        {
+          "id": "r2",
+          "stepNumber": 2,
+          "label": "Impact Sharing",
+          "detail": "Q7: Explain ____",
+          "x": 38,
+          "y": 48
+        },
+        {
+          "id": "r3",
+          "stepNumber": 3,
+          "label": "Reparation Plan",
+          "detail": "Q8: Draft ____",
+          "x": 62,
+          "y": 48
+        },
+        {
+          "id": "r4",
+          "stepNumber": 4,
+          "label": "Follow-Up Check",
+          "detail": "Q9: Verify ____",
+          "x": 86,
+          "y": 48
+        }
       ],
       "edges": [
-        { "from": "r1", "to": "r2", "label": "Consent" },
-        { "from": "r2", "to": "r3", "label": "Dialogue" },
-        { "from": "r3", "to": "r4", "label": "Signed terms" }
+        {
+          "from": "r1",
+          "to": "r2",
+          "label": "Consent"
+        },
+        {
+          "from": "r2",
+          "to": "r3",
+          "label": "Dialogue"
+        },
+        {
+          "from": "r3",
+          "to": "r4",
+          "label": "Signed terms"
+        }
       ]
     },
     "paragraphs": [
@@ -723,7 +915,10 @@
           "exactQuote": "In that adversarial setting, defense lawyers speak on behalf of young defendants, while harmed citizens rarely voice more than a brief written impact statement.",
           "explanationVi": "Đoạn A cho biết trong bối cảnh đối tụng tại tòa, luật sư bào chữa nói thay bị cáo trẻ tuổi còn người bị hại chỉ nêu ngắn gọn bằng văn bản.",
           "paraphrasePairs": [
-            { "questionPhrase": "defense attorneys normally speak for them", "passagePhrase": "defense lawyers speak on behalf of young defendants" }
+            {
+              "questionPhrase": "defense attorneys normally speak for them",
+              "passagePhrase": "defense lawyers speak on behalf of young defendants"
+            }
           ],
           "distractorNoteVi": "Phương án B sai vì New Zealand tiên phong hội nghị nhóm gia đình chứ không xóa bỏ hoàn toàn tòa án đối tụng.",
           "strategyTipVi": "Đối chiếu đặc điểm tòa án truyền thống ở nửa đầu đoạn A."
@@ -752,7 +947,10 @@
           "exactQuote": "offenders who listened to victims in facilitated meetings expressed greater empathy and lower resentment toward police than peers processed in magistrates' courts.",
           "explanationVi": "Đoạn C nêu nghiên cứu của Lawrence Sherman cho thấy người phạm tội bày tỏ sự đồng cảm cao hơn và ít oán giận cảnh sát hơn.",
           "paraphrasePairs": [
-            { "questionPhrase": "less bitterness toward law enforcement", "passagePhrase": "lower resentment toward police" }
+            {
+              "questionPhrase": "less bitterness toward law enforcement",
+              "passagePhrase": "lower resentment toward police"
+            }
           ],
           "distractorNoteVi": "Phương án B đảo lộn chủ thể: nạn nhân (chứ không phải người phạm tội) giảm sang chấn tâm lý.",
           "strategyTipVi": "Tìm tên nhà nghiên cứu 'Lawrence Sherman' ở đoạn C để khoanh vùng chính xác."
@@ -781,7 +979,10 @@
           "exactQuote": "legal scholars warn that anxious teenagers lacking independent counsel might accept responsibility prematurely simply to avoid formal prosecution.",
           "explanationVi": "Đoạn D giải thích học giả pháp lý lo ngại thanh thiếu niên lo âu không có luật sư độc lập có thể nhận trách nhiệm quá sớm chỉ để né bị truy tố chính thức.",
           "paraphrasePairs": [
-            { "questionPhrase": "without legal advice", "passagePhrase": "lacking independent counsel" }
+            {
+              "questionPhrase": "without legal advice",
+              "passagePhrase": "lacking independent counsel"
+            }
           ],
           "distractorNoteVi": "Phương án B và D đề cập chi tiết của đoạn E, không phải lý do học giả pháp lý lo ngại việc nhận tội trước hội nghị.",
           "strategyTipVi": "Tìm cụm 'admitting guilt beforehand' và 'legal scholars warn' ở đoạn D."
@@ -810,7 +1011,10 @@
           "exactQuote": "Severe violent felonies, ongoing domestic abuse, and cases involving unequal power dynamics generally require judicial safeguards that informal circles cannot provide.",
           "explanationVi": "Đoạn D nêu trọng tội bạo lực, bạo hành gia đình và bất cân xứng quyền lực cần các biện pháp bảo vệ tư pháp mà vòng đối thoại không đáp ứng được.",
           "paraphrasePairs": [
-            { "questionPhrase": "formal court protections", "passagePhrase": "judicial safeguards" }
+            {
+              "questionPhrase": "formal court protections",
+              "passagePhrase": "judicial safeguards"
+            }
           ],
           "distractorNoteVi": "Phương án D trái ngược với đoạn C (nạn nhân hài lòng cao hơn về công bằng thủ tục).",
           "strategyTipVi": "Tìm câu đứng ngay trước từ nối 'Consequently' ở cuối đoạn D."
@@ -839,7 +1043,10 @@
           "exactQuote": "youth offenders facing housing instability or untreated substance dependence seldom succeed through dialogue alone unless social agencies supply steady mentoring afterward.",
           "explanationVi": "Đoạn E khẳng định thanh thiếu niên gặp bất ổn nhà ở hoặc lệ thuộc chất gây nghiện hiếm khi thành công chỉ bằng đối thoại nếu thiếu các cơ quan xã hội kèm cặp sau đó.",
           "paraphrasePairs": [
-            { "questionPhrase": "social welfare bodies continue providing support", "passagePhrase": "social agencies supply steady mentoring afterward" }
+            {
+              "questionPhrase": "social welfare bodies continue providing support",
+              "passagePhrase": "social agencies supply steady mentoring afterward"
+            }
           ],
           "distractorNoteVi": "Phương án A và E thực tế làm giảm chất lượng hội nghị theo đoạn E.",
           "strategyTipVi": "Chú ý từ khóa 'housing instability' và mệnh đề điều kiện 'unless' trong đoạn E."
@@ -852,13 +1059,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 1 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 1 (Pre-Conference): A facilitator meets participants separately to confirm ______ from both sides.",
         "wordLimit": 2,
-        "acceptedAnswers": ["voluntary participation"],
+        "acceptedAnswers": [
+          "voluntary participation"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "a trained facilitator conducts separate preparation meetings to confirm voluntary participation from both the victim and the young offender",
           "explanationVi": "Đoạn B viết người điều phối gặp riêng để xác nhận sự tham gia tự nguyện ('voluntary participation') từ cả nạn nhân và người trẻ gây hại.",
           "paraphrasePairs": [
-            { "questionPhrase": "both sides", "passagePhrase": "both the victim and the young offender" }
+            {
+              "questionPhrase": "both sides",
+              "passagePhrase": "both the victim and the young offender"
+            }
           ],
           "distractorNoteVi": "Không điền 'responsibility' vì đó là điều kiện của riêng người gây hại ở mệnh đề sau.",
           "strategyTipVi": "Tìm động từ 'confirm' ở câu đầu đoạn B."
@@ -871,13 +1083,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 2 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 2 (Impact Sharing): Victims and family supporters explain their financial losses and ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["emotional distress"],
+        "acceptedAnswers": [
+          "emotional distress"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "victims and support relatives describe the emotional distress and financial losses caused by the incident.",
           "explanationVi": "Đoạn B cho biết nạn nhân và người thân mô tả tổn thương tinh thần ('emotional distress') cùng thiệt hại tài chính.",
           "paraphrasePairs": [
-            { "questionPhrase": "explain", "passagePhrase": "describe" }
+            {
+              "questionPhrase": "explain",
+              "passagePhrase": "describe"
+            }
           ],
           "distractorNoteVi": "Thứ tự liệt kê bị đảo nhẹ ('financial losses and ...'), cần giữ đúng 'emotional distress'.",
           "strategyTipVi": "Kiểm tra cặp danh từ song song trong câu thứ hai đoạn B."
@@ -890,13 +1107,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 3 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 3 (Reparation Plan): Participants collaboratively draft an ______ detailing restitution or repair tasks.",
         "wordLimit": 2,
-        "acceptedAnswers": ["outcome agreement"],
+        "acceptedAnswers": [
+          "outcome agreement"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Together, participants then draft an outcome agreement specifying restitution, written apologies, or neighborhood repair hours.",
           "explanationVi": "Đoạn B viết các bên cùng soạn thảo bản thỏa thuận kết quả ('outcome agreement') nêu rõ bồi thường, xin lỗi hoặc giờ lao động khắc phục.",
           "paraphrasePairs": [
-            { "questionPhrase": "collaboratively", "passagePhrase": "Together" }
+            {
+              "questionPhrase": "collaboratively",
+              "passagePhrase": "Together"
+            }
           ],
           "distractorNoteVi": "Mạo từ 'an' đã có trước chỗ trống nên đáp án chính xác là 'outcome agreement'.",
           "strategyTipVi": "Mạo từ 'an' giúp xác nhận danh từ đứng đầu bắt đầu bằng nguyên âm."
@@ -909,13 +1131,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 4 trên sơ đồ bằng MỘT TỪ lấy từ bài đọc.",
         "prompt": "Step 4 (Follow-Up Check): Coordinators verify ______ within a set deadline before closing the case.",
         "wordLimit": 1,
-        "acceptedAnswers": ["compliance"],
+        "acceptedAnswers": [
+          "compliance"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Finally, case coordinators verify compliance within an agreed timeframe before closing the diversion file.",
           "explanationVi": "Đoạn B ghi điều phối viên hồ sơ xác minh việc tuân thủ ('compliance') trong thời hạn đã thống nhất.",
           "paraphrasePairs": [
-            { "questionPhrase": "within a set deadline", "passagePhrase": "within an agreed timeframe" }
+            {
+              "questionPhrase": "within a set deadline",
+              "passagePhrase": "within an agreed timeframe"
+            }
           ],
           "distractorNoteVi": "Giới hạn là 1 từ và từ cần điền là danh từ trừu tượng chỉ việc thực hiện cam kết.",
           "strategyTipVi": "Tìm câu cuối cùng của đoạn B tương ứng với bước cuối sơ đồ."
@@ -927,13 +1154,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Modern statutory family group conferences originated in New Zealand in 1989.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Pioneered in modern statutory form in New Zealand during 1989 through family group conferences",
           "explanationVi": "Đoạn A xác nhận mô hình này được tiên phong dưới dạng luật định hiện đại tại New Zealand năm 1989 thông qua hội nghị nhóm gia đình.",
           "paraphrasePairs": [
-            { "questionPhrase": "originated", "passagePhrase": "Pioneered" }
+            {
+              "questionPhrase": "originated",
+              "passagePhrase": "Pioneered"
+            }
           ],
           "distractorNoteVi": "Thông tin khớp trực tiếp về quốc gia, năm và hình thức luật định.",
           "strategyTipVi": "Quét nhanh con số 1989 trong đoạn A."
@@ -944,15 +1176,17 @@
         "number": 11,
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
-        "prompt": "In Australia, restorative conferences have completely eliminated juvenile detention centers.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "prompt": "Australia began using restorative conferences before the United Kingdom did.",
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": null,
-          "explanationVi": "Đoạn C chỉ nhắc đến đánh giá dài hạn tại Úc và việc thanh thiếu niên thực hiện nhiệm vụ khắc phục thay vì ngồi thụ động ở trại giam, không nói Úc đã xóa bỏ hoàn toàn trại giam.",
+          "explanationVi": "Đoạn C nhắc tới các đánh giá dài hạn ở Úc, New Zealand và Vương quốc Anh, nhưng không nói nước nào trong hai nước Úc và Anh làm trước.",
           "paraphrasePairs": [],
-          "distractorNoteVi": "Đừng suy diễn việc nhắc tên Úc và trại giam cùng một đoạn nghĩa là trại giam bị xóa bỏ.",
-          "strategyTipVi": "Kiểm tra xem từ 'completely eliminated' có bằng chứng trong bài hay không."
+          "distractorNoteVi": "Bài có nêu năm 1989, nhưng đó là mốc của New Zealand.",
+          "strategyTipVi": "Với câu hỏi về thứ tự thời gian, tìm mốc năm của cả hai bên."
         }
       },
       {
@@ -961,13 +1195,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Cutting spending on mediator training preserves the same reductions in reoffending as fully funded programs.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "When governments cut facilitator training to save money, conference quality deteriorates and repeat offending gains disappear.",
           "explanationVi": "Đoạn E nêu rõ khi chính phủ cắt giảm đào tạo điều phối viên để tiết kiệm tiền, chất lượng giảm sút và lợi ích giảm tái phạm biến mất.",
           "paraphrasePairs": [
-            { "questionPhrase": "mediator training", "passagePhrase": "facilitator training" }
+            {
+              "questionPhrase": "mediator training",
+              "passagePhrase": "facilitator training"
+            }
           ],
           "distractorNoteVi": "Động từ 'preserves' trái ngược trực tiếp với 'disappear' trong bài.",
           "strategyTipVi": "Đối chiếu kết quả sau mệnh đề 'When governments cut...' ở đoạn E."
@@ -979,13 +1218,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Preparation before a restorative conference takes more resources than a typical ten-minute magistrates' hearing.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Unlike rapid ten-minute magistrates' hearings, thorough pre-conference preparation demands skilled mediators, private meeting venues, and interpreter services that strain local court funding.",
           "explanationVi": "Đoạn E đối chiếu phiên tòa 10 phút với khâu chuẩn bị đòi hỏi hòa giải viên lành nghề, phòng họp riêng và phiên dịch viên làm căng ngân sách tòa địa phương.",
           "paraphrasePairs": [
-            { "questionPhrase": "takes more resources", "passagePhrase": "demands skilled mediators, private meeting venues, and interpreter services that strain local court funding" }
+            {
+              "questionPhrase": "takes more resources",
+              "passagePhrase": "demands skilled mediators, private meeting venues, and interpreter services that strain local court funding"
+            }
           ],
           "distractorNoteVi": "Cụm 'Unlike rapid ten-minute magistrates' hearings' xác nhận sự chênh lệch về nguồn lực.",
           "strategyTipVi": "Tìm mốc thời gian 'ten-minute' ở đoạn E để đối chiếu."
@@ -1042,7 +1286,7 @@
         "options": [
           "A. To eliminate the need for defense attorneys in minor arrests",
           "B. To reduce inconsistent judicial decisions and unnecessary pretrial detention",
-          "C. To increase the financial bail amounts charged to repeat offenders",
+          "C. To increase the financial bail amounts that courts charge to repeat offenders",
           "D. To replace written presentence reports with oral interviews"
         ],
         "acceptedAnswers": [
@@ -1053,7 +1297,10 @@
           "exactQuote": "Seeking greater consistency, numerous jurisdictions adopted algorithmic pretrial risk assessments.",
           "explanationVi": "Đoạn A nêu thuật toán được áp dụng để tăng tính nhất quán giữa các phòng xử án và giảm giam giữ trước xét xử không cần thiết.",
           "paraphrasePairs": [
-            { "questionPhrase": "inconsistent judicial decisions", "passagePhrase": "wide disparities between courtrooms" }
+            {
+              "questionPhrase": "inconsistent judicial decisions",
+              "passagePhrase": "wide disparities between courtrooms"
+            }
           ],
           "distractorNoteVi": "Phương án C ngược hoàn toàn với mục tiêu giải phóng bị cáo rủi ro thấp không cần tiền bảo lãnh.",
           "strategyTipVi": "Kết hợp mục tiêu ở câu thứ ba và câu cuối đoạn A."
@@ -1079,7 +1326,10 @@
           "exactQuote": "when base arrest rates differ between populations, no scoring formula can satisfy both fairness definitions simultaneously.",
           "explanationVi": "Đoạn B chỉ ra khi tỷ lệ bắt giữ nền khác nhau giữa các nhóm dân cư, không công thức chấm điểm nào thỏa mãn đồng thời cả hai định nghĩa công bằng.",
           "paraphrasePairs": [
-            { "questionPhrase": "baseline arrest rates", "passagePhrase": "base arrest rates" }
+            {
+              "questionPhrase": "baseline arrest rates",
+              "passagePhrase": "base arrest rates"
+            }
           ],
           "distractorNoteVi": "Không nhầm lập luận của nhà phát triển phần mềm với kết luận toán học của các nhà thống kê pháp lý ở câu cuối đoạn B.",
           "strategyTipVi": "Đọc kỹ câu kết của đoạn B nói về giới hạn bất khả thi về mặt toán học."
@@ -1094,7 +1344,7 @@
         "options": [
           "A. Vendors had to publish their full source code before trials began.",
           "B. Judges could not treat the score as the only basis for a sentencing decision.",
-          "C. Defendants gained the right to recalculate their own numerical points.",
+          "C. Defendants gained the legal right to recalculate their own numerical risk points.",
           "D. Presentence reports could no longer mention prior convictions."
         ],
         "acceptedAnswers": [
@@ -1105,7 +1355,10 @@
           "exactQuote": "the Wisconsin Supreme Court upheld a judge's use of a proprietary risk score at sentencing, provided the score was not the sole determinant and carried written cautionary warnings.",
           "explanationVi": "Đoạn C nêu Tòa án Tối cao Wisconsin cho phép dùng điểm rủi ro với điều kiện nó không phải yếu tố quyết định duy nhất và phải kèm cảnh báo bằng văn bản.",
           "paraphrasePairs": [
-            { "questionPhrase": "the only basis", "passagePhrase": "the sole determinant" }
+            {
+              "questionPhrase": "the only basis",
+              "passagePhrase": "the sole determinant"
+            }
           ],
           "distractorNoteVi": "Phương án A mô tả cải cách sau này ở California và New Jersey (đoạn E), không phải phán quyết State v. Loomis.",
           "strategyTipVi": "Tìm điều kiện đứng sau từ nối 'provided' trong câu về State v. Loomis."
@@ -1131,7 +1384,10 @@
           "exactQuote": "Legal scholars increasingly advocate limiting algorithmic tools to screening out clearly low-risk individuals for automatic release, while prohibiting automated scores from justifying harsher detention or longer sentences.",
           "explanationVi": "Đoạn E viết các học giả pháp lý ngày càng ủng hộ việc giới hạn thuật toán vào sàng lọc người rủi ro thấp để thả tự động, cấm dùng để tăng nặng giam giữ hoặc bản án.",
           "paraphrasePairs": [
-            { "questionPhrase": "flag low-risk defendants for automatic release", "passagePhrase": "screening out clearly low-risk individuals for automatic release" }
+            {
+              "questionPhrase": "flag low-risk defendants for automatic release",
+              "passagePhrase": "screening out clearly low-risk individuals for automatic release"
+            }
           ],
           "distractorNoteVi": "Phương án B ngược hoàn toàn vì California và New Jersey cấm dùng mã bưu chính và học giả cấm dùng điểm để tăng nặng án.",
           "strategyTipVi": "Chú ý cặp đối lập 'limiting... to...' và 'prohibiting...' ở đoạn E."
@@ -1143,13 +1399,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Prior to risk software, pretrial bail decisions across different courtrooms were highly uniform.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "an informal process critics faulted for wide disparities between courtrooms.",
           "explanationVi": "Đoạn A cho biết quy trình dựa vào trực giác trước đây bị chỉ trích vì tạo ra sự chênh lệch lớn giữa các phòng xử án, trái với 'highly uniform'.",
           "paraphrasePairs": [
-            { "questionPhrase": "highly uniform", "passagePhrase": "wide disparities" }
+            {
+              "questionPhrase": "highly uniform",
+              "passagePhrase": "wide disparities"
+            }
           ],
           "distractorNoteVi": "Đừng bỏ qua cụm 'wide disparities' nằm ở phần giải thích lý do trước khi nhắc đến phần mềm.",
           "strategyTipVi": "Kiểm tra từ trái nghĩa giữa 'uniform' và 'disparities'."
@@ -1161,13 +1422,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "In the 2016 Florida audit, white defendants who later reoffended were classified as low risk more frequently than Black reoffenders.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "while white defendants who subsequently reoffended were more often labeled low risk.",
           "explanationVi": "Đoạn B ghi rõ các bị cáo da trắng sau đó tái phạm thường bị gắn nhãn rủi ro thấp hơn.",
           "paraphrasePairs": [
-            { "questionPhrase": "classified as low risk more frequently", "passagePhrase": "more often labeled low risk" }
+            {
+              "questionPhrase": "classified as low risk more frequently",
+              "passagePhrase": "more often labeled low risk"
+            }
           ],
           "distractorNoteVi": "Chú ý phân biệt giữa nhóm không tái phạm bị xếp rủi ro cao và nhóm tái phạm bị xếp rủi ro thấp.",
           "strategyTipVi": "Đọc trọn vẹn câu mô tả cuộc điều tra tại Florida năm 2016."
@@ -1179,7 +1445,9 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "The Wisconsin Supreme Court fined commercial software vendors for refusing to disclose their weighting formulas.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": null,
@@ -1195,13 +1463,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Civil liberties groups doubt that overworked trial judges can properly evaluate numerical scores on their own.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "civil liberties advocates maintain that busy trial judges rarely possess the statistical training to discount an apparently objective numerical score",
           "explanationVi": "Đoạn C nêu những người bảo vệ quyền tự do dân sự cho rằng các thẩm phán bận rộn hiếm khi được đào tạo thống kê để tự cân nhắc giảm trừ một con số trông có vẻ khách quan.",
           "paraphrasePairs": [
-            { "questionPhrase": "overworked trial judges", "passagePhrase": "busy trial judges" }
+            {
+              "questionPhrase": "overworked trial judges",
+              "passagePhrase": "busy trial judges"
+            }
           ],
           "distractorNoteVi": "Động từ 'discount' ở đây mang nghĩa không quá lệ thuộc vào con số, phù hợp với 'properly evaluate'.",
           "strategyTipVi": "Xác định quan điểm của 'civil liberties advocates' ở cuối đoạn C."
@@ -1213,13 +1486,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Judges in field studies always followed algorithmic bail recommendations without making exceptions.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "judges frequently override automated recommendations selectively, detaining minority defendants scored as moderate risk more often than comparable white peers",
           "explanationVi": "Đoạn D khẳng định thẩm phán thường xuyên gạt bỏ có chọn lọc các khuyến nghị tự động, trái ngược hoàn toàn với 'always followed... without making exceptions'.",
           "paraphrasePairs": [
-            { "questionPhrase": "without making exceptions", "passagePhrase": "override automated recommendations selectively" }
+            {
+              "questionPhrase": "without making exceptions",
+              "passagePhrase": "override automated recommendations selectively"
+            }
           ],
           "distractorNoteVi": "Chữ 'always' trong câu hỏi mâu thuẫn trực tiếp với 'frequently override'.",
           "strategyTipVi": "Tìm các trạng từ tần suất ở đoạn D để kiểm tra mức độ tuân thủ của thẩm phán."
@@ -1230,15 +1508,20 @@
         "number": 10,
         "type": "summary_completion",
         "instructionVi": "Hoàn thành đoạn tóm tắt bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
-        "prompt": "Summary (Paragraphs C to E): Many vendors withhold their scoring formulas by claiming they are ______.",
+        "prompt": "Many vendors withhold their scoring formulas by claiming they are ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["trade secrets"],
+        "acceptedAnswers": [
+          "trade secrets"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Many commercial vendors guard their weighting formulas as trade secrets",
           "explanationVi": "Đoạn C viết các nhà cung cấp thương mại bảo vệ công thức gán trọng số như bí mật thương mại ('trade secrets').",
           "paraphrasePairs": [
-            { "questionPhrase": "withhold", "passagePhrase": "guard" }
+            {
+              "questionPhrase": "withhold",
+              "passagePhrase": "guard"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'weighting formulas' vì cụm đó đã được thay bằng 'scoring formulas' trong câu hỏi.",
           "strategyTipVi": "Đọc kỹ câu có từ 'vendors' trong đoạn C."
@@ -1251,13 +1534,18 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Meanwhile, jurisdictions that combined transparent checklists with ______ reminders and pretrial support saw fewer people jailed.",
         "wordLimit": 2,
-        "acceptedAnswers": ["text"],
+        "acceptedAnswers": [
+          "text"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "paired simplified, transparent risk checklists with mandatory court-date text reminders and expanded pretrial support services",
           "explanationVi": "Đoạn D nhắc đến việc kết hợp bảng kiểm minh bạch với tin nhắn nhắc lịch ra tòa bắt buộc ('court-date text reminders'). Vì câu hỏi đã có 'reminders' và giới hạn 2 từ, từ 'text' (hoặc 'court-date text' là 2 từ vì gạch nối tính 1 từ, nhưng 'text' là gọn và tự nhiên nhất trước 'reminders') là đáp án chuẩn.",
           "paraphrasePairs": [
-            { "questionPhrase": "combined", "passagePhrase": "paired" }
+            {
+              "questionPhrase": "combined",
+              "passagePhrase": "paired"
+            }
           ],
           "distractorNoteVi": "Cẩn thận đếm từ: 'mandatory court-date text' là 3 từ theo quy tắc IELTS (mandatory + court-date + text), sẽ vượt giới hạn 2 từ.",
           "strategyTipVi": "Ưu tiên từ bổ nghĩa sát nhất ngay trước 'reminders' để bảo đảm đúng ngữ pháp và giới hạn từ."
@@ -1270,13 +1558,18 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "To strengthen oversight, California and New Jersey banned using ______ or family arrest records as indirect indicators.",
         "wordLimit": 2,
-        "acceptedAnswers": ["zip codes"],
+        "acceptedAnswers": [
+          "zip codes"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "explicit bans on using zip codes or family arrest histories as proxy inputs.",
           "explanationVi": "Đoạn E nêu rõ lệnh cấm dùng mã bưu chính ('zip codes') hoặc lịch sử bắt giữ gia đình làm biến thay thế.",
           "paraphrasePairs": [
-            { "questionPhrase": "indirect indicators", "passagePhrase": "proxy inputs" }
+            {
+              "questionPhrase": "indirect indicators",
+              "passagePhrase": "proxy inputs"
+            }
           ],
           "distractorNoteVi": "Không thêm chữ 'or' vào đáp án vì 'or' đã xuất hiện sau chỗ trống.",
           "strategyTipVi": "Tìm hai bang California và New Jersey ở đoạn E để định vị danh sách bị cấm."
@@ -1289,13 +1582,18 @@
         "instructionVi": "Hoàn thành đoạn tóm tắt bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Even with better software, courts still face ______ questions about acceptable uncertainty prior to conviction.",
         "wordLimit": 2,
-        "acceptedAnswers": ["normative legal"],
+        "acceptedAnswers": [
+          "normative legal"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Ultimately, courtroom technology cannot resolve normative legal questions about how much uncertainty a free society should tolerate before conviction.",
           "explanationVi": "Câu cuối đoạn E nói công nghệ phòng xử án không thể giải quyết các câu hỏi pháp lý mang tính chuẩn mực ('normative legal questions').",
           "paraphrasePairs": [
-            { "questionPhrase": "prior to conviction", "passagePhrase": "before conviction" }
+            {
+              "questionPhrase": "prior to conviction",
+              "passagePhrase": "before conviction"
+            }
           ],
           "distractorNoteVi": "Chữ 'questions' đã nằm sau chỗ trống nên không lặp lại.",
           "strategyTipVi": "Xem hai tính từ đứng ngay trước 'questions' trong câu kết đoạn E."
@@ -1325,16 +1623,60 @@
       "title": "Joint-Liability Microfinance Lending Cycle",
       "cycleType": "cyclic",
       "steps": [
-        { "id": "m1", "stepNumber": 1, "label": "Self-Selection", "detail": "Q6: Form ____", "x": 16, "y": 24 },
-        { "id": "m2", "stepNumber": 2, "label": "Staggered Loans", "detail": "Q7: Verify ____", "x": 50, "y": 24 },
-        { "id": "m3", "stepNumber": 3, "label": "Peer Meetings", "detail": "Q8: Collect ____", "x": 84, "y": 24 },
-        { "id": "m4", "stepNumber": 4, "label": "Credit Renewal", "detail": "Q9: Unlock ____", "x": 50, "y": 76 }
+        {
+          "id": "m1",
+          "stepNumber": 1,
+          "label": "Self-Selection",
+          "detail": "Q6: Form ____",
+          "x": 16,
+          "y": 24
+        },
+        {
+          "id": "m2",
+          "stepNumber": 2,
+          "label": "Staggered Loans",
+          "detail": "Q7: Verify ____",
+          "x": 50,
+          "y": 24
+        },
+        {
+          "id": "m3",
+          "stepNumber": 3,
+          "label": "Peer Meetings",
+          "detail": "Q8: Collect ____",
+          "x": 84,
+          "y": 24
+        },
+        {
+          "id": "m4",
+          "stepNumber": 4,
+          "label": "Credit Renewal",
+          "detail": "Q9: Unlock ____",
+          "x": 50,
+          "y": 76
+        }
       ],
       "edges": [
-        { "from": "m1", "to": "m2", "label": "Group pledge" },
-        { "from": "m2", "to": "m3", "label": "Weekly schedule" },
-        { "from": "m3", "to": "m4", "label": "Full repayment" },
-        { "from": "m4", "to": "m1", "label": "Next round" }
+        {
+          "from": "m1",
+          "to": "m2",
+          "label": "Group pledge"
+        },
+        {
+          "from": "m2",
+          "to": "m3",
+          "label": "Weekly schedule"
+        },
+        {
+          "from": "m3",
+          "to": "m4",
+          "label": "Full repayment"
+        },
+        {
+          "from": "m4",
+          "to": "m1",
+          "label": "Next round"
+        }
       ]
     },
     "paragraphs": [
@@ -1366,13 +1708,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Traditional commercial banks avoided small rural loans partly because administrative expenses eroded their profits.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "borrowers lack formal title deeds to pledge as collateral and transaction costs consume narrow profit margins.",
           "explanationVi": "Đoạn A giải thích ngân hàng thương mại tránh cho vay nhỏ ở nông thôn vì thiếu tài sản thế chấp và chi phí giao dịch ăn mòn biên lợi nhuận mỏng.",
           "paraphrasePairs": [
-            { "questionPhrase": "administrative expenses eroded their profits", "passagePhrase": "transaction costs consume narrow profit margins" }
+            {
+              "questionPhrase": "administrative expenses eroded their profits",
+              "passagePhrase": "transaction costs consume narrow profit margins"
+            }
           ],
           "distractorNoteVi": "Cả hai lý do đều được nối bằng 'and', nên 'partly because' là chính xác.",
           "strategyTipVi": "Kiểm tra câu mở đầu đoạn A để xác nhận hai nguyên nhân ngân hàng né tránh vay vi mô."
@@ -1384,13 +1731,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "In classic group lending, all five members receive their first loan on the exact same day.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Rather than releasing capital to everyone simultaneously, field staff often disburse initial loans to two members first and verify timely repayment before extending funds to the remaining three.",
           "explanationVi": "Đoạn B nói rõ thay vì giải ngân cho tất cả cùng lúc, nhân viên thường giải ngân cho hai người trước rồi mới đến ba người còn lại.",
           "paraphrasePairs": [
-            { "questionPhrase": "on the exact same day", "passagePhrase": "simultaneously" }
+            {
+              "questionPhrase": "on the exact same day",
+              "passagePhrase": "simultaneously"
+            }
           ],
           "distractorNoteVi": "Cụm 'Rather than releasing capital to everyone simultaneously' bác bỏ trực tiếp câu hỏi.",
           "strategyTipVi": "Chú ý cụm tương phản 'Rather than...' ở đầu câu thứ hai đoạn B."
@@ -1402,7 +1754,9 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Grameen Bank charged lower interest rates than every commercial bank operating in Bangladesh during the 1970s.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": null,
@@ -1418,13 +1772,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Multi-country randomized trials confirmed that microcredit access caused sharp drops in overall poverty rates.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "average household consumption and poverty headcounts rarely fell dramatically.",
           "explanationVi": "Đoạn C khẳng định mức tiêu dùng hộ gia đình bình quân và tỷ lệ nghèo hiếm khi giảm mạnh, trái ngược với 'caused sharp drops'.",
           "paraphrasePairs": [
-            { "questionPhrase": "sharp drops", "passagePhrase": "fell dramatically" }
+            {
+              "questionPhrase": "sharp drops",
+              "passagePhrase": "fell dramatically"
+            }
           ],
           "distractorNoteVi": "Chủ cửa hàng có mua được hàng tồn kho giá sỉ nhưng tác động giảm nghèo chung lại không đáng kể.",
           "strategyTipVi": "Chú ý từ phủ định nhẹ 'rarely' làm đảo chiều nghĩa của 'fell dramatically'."
@@ -1436,13 +1795,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Some microfinance providers have moved away from strict collective penalties toward individual liability loans.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "several large microfinance institutions gradually shifted away from rigid group penalties toward individual liability loans paired with flexible grace periods.",
           "explanationVi": "Câu cuối đoạn D xác nhận một số tổ chức tài chính vi mô lớn đã chuyển dần từ phạt nhóm cứng nhắc sang khoản vay trách nhiệm cá nhân.",
           "paraphrasePairs": [
-            { "questionPhrase": "strict collective penalties", "passagePhrase": "rigid group penalties" }
+            {
+              "questionPhrase": "strict collective penalties",
+              "passagePhrase": "rigid group penalties"
+            }
           ],
           "distractorNoteVi": "Thông tin khớp hoàn toàn với câu kết đoạn D.",
           "strategyTipVi": "Tìm cụm 'shifted away from' ở đoạn D."
@@ -1455,13 +1819,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 1 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 1 (Self-Selection): Five local residents voluntarily form a ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["borrowing circle"],
+        "acceptedAnswers": [
+          "borrowing circle"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "five neighbors voluntarily form a borrowing circle",
           "explanationVi": "Đoạn B viết năm người hàng xóm tự nguyện lập thành một nhóm vay ('borrowing circle').",
           "paraphrasePairs": [
-            { "questionPhrase": "local residents", "passagePhrase": "neighbors" }
+            {
+              "questionPhrase": "local residents",
+              "passagePhrase": "neighbors"
+            }
           ],
           "distractorNoteVi": "Không dùng 'joint-liability group' vì quá 2 từ khi tách hoặc không xuất hiện sau 'form a' ở đoạn B.",
           "strategyTipVi": "Chú ý mạo từ 'a' và động từ 'form' trong câu mở đầu đoạn B."
@@ -1474,13 +1843,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 2 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 2 (Staggered Loans): Staff lend to two members first and verify ______ before funding the other three.",
         "wordLimit": 2,
-        "acceptedAnswers": ["timely repayment"],
+        "acceptedAnswers": [
+          "timely repayment"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "disburse initial loans to two members first and verify timely repayment before extending funds to the remaining three.",
           "explanationVi": "Đoạn B cho biết nhân viên xác minh việc trả nợ đúng hạn ('timely repayment') trước khi cấp vốn cho ba thành viên còn lại.",
           "paraphrasePairs": [
-            { "questionPhrase": "funding", "passagePhrase": "extending funds to" }
+            {
+              "questionPhrase": "funding",
+              "passagePhrase": "extending funds to"
+            }
           ],
           "distractorNoteVi": "Không điền 'initial loans' vì đó là thứ được giải ngân, không phải đối tượng của động từ 'verify'.",
           "strategyTipVi": "Định vị động từ 'verify' ở câu thứ hai đoạn B."
@@ -1493,13 +1867,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 3 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 3 (Peer Meetings): Members meet weekly to pay ______ openly before a loan officer.",
         "wordLimit": 2,
-        "acceptedAnswers": ["small installments"],
+        "acceptedAnswers": [
+          "small installments"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Borrowers assemble at weekly village meetings to hand over small installments publicly in front of a loan officer",
           "explanationVi": "Đoạn B mô tả người vay họp hằng tuần để nộp các khoản trả góp nhỏ ('small installments') công khai trước cán bộ tín dụng.",
           "paraphrasePairs": [
-            { "questionPhrase": "openly", "passagePhrase": "publicly" }
+            {
+              "questionPhrase": "openly",
+              "passagePhrase": "publicly"
+            }
           ],
           "distractorNoteVi": "Từ 'installments' số nhiều phù hợp với các kỳ trả hằng tuần; cần điền cả cụm 'small installments'.",
           "strategyTipVi": "Tìm cụm 'hand over' tương ứng với 'pay' ở đoạn B."
@@ -1512,13 +1891,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 4 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 4 (Credit Renewal): Clearing the group debt unlocks ______ in the following round.",
         "wordLimit": 2,
-        "acceptedAnswers": ["larger loans"],
+        "acceptedAnswers": [
+          "larger loans"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "Only when the entire circle clears its balance does the group unlock larger loans for the subsequent cycle",
           "explanationVi": "Câu cuối đoạn B nêu khi cả nhóm trả hết số dư thì mới mở khóa được các khoản vay lớn hơn ('larger loans') ở chu kỳ tiếp theo.",
           "paraphrasePairs": [
-            { "questionPhrase": "the following round", "passagePhrase": "the subsequent cycle" }
+            {
+              "questionPhrase": "the following round",
+              "passagePhrase": "the subsequent cycle"
+            }
           ],
           "distractorNoteVi": "Động từ 'unlock' nằm nguyên văn trong cả sơ đồ và đoạn B, rất dễ đối chiếu.",
           "strategyTipVi": "Đọc câu cuối đoạn B để chốt bước 4."
@@ -1544,7 +1928,10 @@
           "exactQuote": "high annual interest rates, typically twenty-five to forty percent to cover labor-intensive door-to-door collection, absorb modest business profits.",
           "explanationVi": "Đoạn C giải thích lãi suất cao 25-40% nhằm bù đắp chi phí nhân công lớn cho việc thu tiền tận nơi.",
           "paraphrasePairs": [
-            { "questionPhrase": "high staff cost", "passagePhrase": "labor-intensive" }
+            {
+              "questionPhrase": "high staff cost",
+              "passagePhrase": "labor-intensive"
+            }
           ],
           "distractorNoteVi": "Phương án C trộn lẫn chi tiết 'mobile savings accounts' từ đoạn E không liên quan đến lý do lãi suất cao.",
           "strategyTipVi": "Tìm con số 'twenty-five to forty percent' ở đoạn C."
@@ -1570,7 +1957,10 @@
           "exactQuote": "small vegetable stalls and tailoring workshops seldom expand into job-creating firms when local village purchasing power remains stagnant.",
           "explanationVi": "Câu cuối đoạn C chỉ ra các sạp rau và tiệm may nhỏ khó mở rộng thành doanh nghiệp tạo việc làm khi sức mua tại làng còn trì trệ.",
           "paraphrasePairs": [
-            { "questionPhrase": "Limited local consumer spending power", "passagePhrase": "local village purchasing power remains stagnant" }
+            {
+              "questionPhrase": "Limited local consumer spending power",
+              "passagePhrase": "local village purchasing power remains stagnant"
+            }
           ],
           "distractorNoteVi": "Phương án C nhắc đến quần áo may đo và rau quả nhưng hiểu sai thành tình trạng thiếu nguồn cung.",
           "strategyTipVi": "Đọc mệnh đề sau 'when' ở cuối đoạn C."
@@ -1586,7 +1976,7 @@
           "A. Loan officers cancel all village meetings during rainy seasons.",
           "B. Borrowers suffer income losses together and cannot rescue one another.",
           "C. Informal moneylenders refuse to lend to families with children.",
-          "D. National banks seize land title deeds across the flooded district."
+          "D. National banks seize land title deeds from families across the flooded district."
         ],
         "acceptedAnswers": [
           "B. Borrowers suffer income losses together and cannot rescue one another."
@@ -1596,7 +1986,10 @@
           "exactQuote": "When monsoon floods or crop blights strike an entire village simultaneously, every member of a borrowing group loses income at the same moment, making mutual bailouts impossible.",
           "explanationVi": "Đoạn D giải thích khi lũ lụt hoặc mất mùa ảnh hưởng cả làng cùng lúc, mọi thành viên đều mất thu nhập đồng thời nên không thể hỗ trợ trả nợ thay nhau.",
           "paraphrasePairs": [
-            { "questionPhrase": "cannot rescue one another", "passagePhrase": "making mutual bailouts impossible" }
+            {
+              "questionPhrase": "cannot rescue one another",
+              "passagePhrase": "making mutual bailouts impossible"
+            }
           ],
           "distractorNoteVi": "Phương án D sai vì ngay từ đoạn A bài đã nói người vay nghèo không có giấy tờ đất để thế chấp.",
           "strategyTipVi": "Tìm từ khóa 'synchronized shocks' và 'monsoon floods' ở đoạn D."
@@ -1610,7 +2003,7 @@
         "prompt": "According to Paragraph E, what helps very poor households without regular cash income build resilience best?",
         "options": [
           "A. Direct asset transfers, affordable health coverage, and safe savings accounts",
-          "B. Higher-interest short-term loans with weekly public meetings",
+          "B. Higher-interest short-term loans combined with compulsory weekly public meetings",
           "C. Abolishing consumer protection and fee disclosure rules",
           "D. Replacing rural road networks with regional urban credit bureaus"
         ],
@@ -1622,7 +2015,10 @@
           "exactQuote": "For the poorest households without steady cash flow, direct asset grants, subsidized health insurance, and secure mobile savings accounts frequently improve long-term resilience more reliably than high-interest debt.",
           "explanationVi": "Đoạn E liệt kê ba công cụ hiệu quả hơn nợ lãi suất cao đối với hộ nghèo nhất: cấp tài sản trực tiếp, bảo hiểm y tế trợ giá và tài khoản tiết kiệm di động an toàn.",
           "paraphrasePairs": [
-            { "questionPhrase": "affordable health coverage", "passagePhrase": "subsidized health insurance" }
+            {
+              "questionPhrase": "affordable health coverage",
+              "passagePhrase": "subsidized health insurance"
+            }
           ],
           "distractorNoteVi": "Phương án B nêu đúng thứ mà đoạn E cho là kém tin cậy hơn so với cấp tài sản và tiết kiệm.",
           "strategyTipVi": "Đọc câu thứ hai đoạn E bắt đầu bằng 'For the poorest households'."
@@ -1693,7 +2089,10 @@
           "exactQuote": "Countries endowed with abundant oil, natural gas, or mineral deposits often experience a paradoxical macroeconomic vulnerability known as the resource curse.",
           "explanationVi": "Đoạn A trình bày ba rủi ro từ nguồn tài nguyên dồi dào: bệnh Hà Lan làm giảm sức cạnh tranh xuất khẩu, biến động ngân sách và sự hữu hạn của trữ lượng.",
           "paraphrasePairs": [
-            { "questionPhrase": "Economic hazards", "passagePhrase": "macroeconomic vulnerability" }
+            {
+              "questionPhrase": "Economic hazards",
+              "passagePhrase": "macroeconomic vulnerability"
+            }
           ],
           "distractorNoteVi": "Tiêu đề iv và ii thuộc về các đoạn C và B, chưa xuất hiện ở đoạn A.",
           "strategyTipVi": "Xác định ý bao trùm toàn đoạn A chứ không chọn một chi tiết nhỏ."
@@ -1722,7 +2121,10 @@
           "exactQuote": "a stabilization fund parks excess revenues in liquid overseas bonds during price peaks and transfers money back to the treasury only when commodity earnings fall below a multi-year benchmark.",
           "explanationVi": "Đoạn B giải thích cơ chế hoạt động của hai loại quỹ: quỹ bình ổn (stabilization fund) và quỹ tiết kiệm cho thế hệ tương lai (savings-oriented funds).",
           "paraphrasePairs": [
-            { "questionPhrase": "operate", "passagePhrase": "parks excess revenues... and transfers money back" }
+            {
+              "questionPhrase": "operate",
+              "passagePhrase": "parks excess revenues... and transfers money back"
+            }
           ],
           "distractorNoteVi": "Đoạn B chỉ mô tả nguyên lý chung, chưa đi vào trường hợp Na Uy ở đoạn C.",
           "strategyTipVi": "Gạch chân hai loại quỹ được phân biệt trong đoạn B."
@@ -1751,7 +2153,10 @@
           "exactQuote": "limiting annual budget withdrawals under a strict fiscal rule to roughly the expected three-percent real return on the portfolio.",
           "explanationVi": "Toàn bộ đoạn C tập trung vào mô hình quỹ của Na Uy, quy tắc tài khóa giới hạn rút 3% mỗi năm và tính minh bạch trước nghị viện.",
           "paraphrasePairs": [
-            { "questionPhrase": "rules for limiting annual budget withdrawals", "passagePhrase": "limiting annual budget withdrawals under a strict fiscal rule" }
+            {
+              "questionPhrase": "rules for limiting annual budget withdrawals",
+              "passagePhrase": "limiting annual budget withdrawals under a strict fiscal rule"
+            }
           ],
           "distractorNoteVi": "Không nhầm với tiêu đề vi vì đoạn C nhấn mạnh việc đưa toàn bộ doanh thu dầu khí ra nước ngoài chứ không đầu tư trong nước.",
           "strategyTipVi": "Tìm tên quốc gia và quy tắc rút vốn đặc trưng của đoạn C."
@@ -1780,7 +2185,10 @@
           "exactQuote": "a low-income country lacking paved highways, electrical grids, or secondary schools may earn higher social returns by investing resource revenues directly into domestic physical and human capital",
           "explanationVi": "Đoạn D phân tích hai thách thức ở nước đang phát triển: nhu cầu đầu tư hạ tầng thiết yếu trong nước và nguy cơ lạm dụng quỹ khi thiếu giám sát độc lập.",
           "paraphrasePairs": [
-            { "questionPhrase": "domestic infrastructure needs", "passagePhrase": "lacking paved highways, electrical grids, or secondary schools" }
+            {
+              "questionPhrase": "domestic infrastructure needs",
+              "passagePhrase": "lacking paved highways, electrical grids, or secondary schools"
+            }
           ],
           "distractorNoteVi": "Đoạn D nêu vấn đề và rủi ro, còn đoạn E mới đưa ra khung giải pháp kết hợp (tiêu đề vi).",
           "strategyTipVi": "Phân biệt giữa đoạn nêu trở ngại (D) và đoạn đề xuất khung chính sách mới (E)."
@@ -1809,7 +2217,10 @@
           "exactQuote": "keeping stabilization buffers strictly offshore while channeling a capped share of resource receipts through competitive, audited public investment boards.",
           "explanationVi": "Đoạn E đề xuất giữ quỹ bình ổn ở nước ngoài đồng thời phân bổ phần có trần qua các hội đồng đầu tư công được kiểm toán minh bạch.",
           "paraphrasePairs": [
-            { "questionPhrase": "overseas reserves", "passagePhrase": "stabilization buffers strictly offshore" }
+            {
+              "questionPhrase": "overseas reserves",
+              "passagePhrase": "stabilization buffers strictly offshore"
+            }
           ],
           "distractorNoteVi": "Tiêu đề v và vii hoàn toàn là thông tin nhiễu không phải trọng tâm của bất kỳ đoạn nào.",
           "strategyTipVi": "Tìm cụm 'reconcile saving abroad with productive domestic development' ở câu đầu đoạn E."
@@ -1837,7 +2248,10 @@
           "exactQuote": "rapid inflows of foreign currency can drive up the domestic exchange rate, making local manufacturing and agricultural exports uncompetitive abroad, a pattern economists term Dutch disease.",
           "explanationVi": "Đoạn A giải thích dòng ngoại tệ ồ ạt đẩy tỷ giá nội địa tăng, khiến hàng sản xuất và nông sản mất sức cạnh tranh ở nước ngoài.",
           "paraphrasePairs": [
-            { "questionPhrase": "push up the currency", "passagePhrase": "drive up the domestic exchange rate" }
+            {
+              "questionPhrase": "push up the currency",
+              "passagePhrase": "drive up the domestic exchange rate"
+            }
           ],
           "distractorNoteVi": "Các lựa chọn B đến F không xuất hiện trong định nghĩa về 'Dutch disease' ở đoạn A.",
           "strategyTipVi": "Định vị thuật ngữ 'Dutch disease' ở câu thứ hai đoạn A."
@@ -1865,7 +2279,10 @@
           "exactQuote": "transfers money back to the treasury only when commodity earnings fall below a multi-year benchmark.",
           "explanationVi": "Đoạn B nói rõ quỹ bình ổn chỉ chuyển tiền lại cho kho bạc khi thu nhập từ hàng hóa giảm xuống dưới mức chuẩn nhiều năm.",
           "paraphrasePairs": [
-            { "questionPhrase": "a long-term reference level", "passagePhrase": "a multi-year benchmark" }
+            {
+              "questionPhrase": "a long-term reference level",
+              "passagePhrase": "a multi-year benchmark"
+            }
           ],
           "distractorNoteVi": "Phương án C mô tả mục đích của quỹ tiết kiệm (savings-oriented funds), không phải điều kiện giải ngân của quỹ bình ổn.",
           "strategyTipVi": "Tách biệt cơ chế của quỹ bình ổn và quỹ tiết kiệm trong đoạn B."
@@ -1893,7 +2310,10 @@
           "exactQuote": "When ruling coalitions rewrite withdrawal rules during election cycles, formal fund charters offer little protection against premature depletion.",
           "explanationVi": "Câu cuối đoạn D chỉ ra khi liên minh cầm quyền viết lại quy tắc rút tiền trong mùa bầu cử, điều lệ quỹ chính thức khó ngăn được việc cạn kiệt sớm.",
           "paraphrasePairs": [
-            { "questionPhrase": "alter withdrawal limits", "passagePhrase": "rewrite withdrawal rules" }
+            {
+              "questionPhrase": "alter withdrawal limits",
+              "passagePhrase": "rewrite withdrawal rules"
+            }
           ],
           "distractorNoteVi": "Phương án C mô tả cơ chế minh bạch tích cực ở Na Uy, không phải nguyên nhân thất bại.",
           "strategyTipVi": "Tìm từ khóa 'charters' ở cuối đoạn D."
@@ -1921,7 +2341,10 @@
           "exactQuote": "International initiatives such as the Santiago Principles encourage sovereign funds to disclose governance structures, risk limits, and conflict-of-interest safeguards without dictating identical investment mixes.",
           "explanationVi": "Đoạn E nêu Nguyên tắc Santiago khuyến khích các quỹ công khai cấu trúc quản trị, giới hạn rủi ro và cơ chế phòng ngừa xung đột lợi ích mà không áp đặt danh mục đầu tư giống hệt nhau.",
           "paraphrasePairs": [
-            { "questionPhrase": "reveal their governance arrangements", "passagePhrase": "disclose governance structures" }
+            {
+              "questionPhrase": "reveal their governance arrangements",
+              "passagePhrase": "disclose governance structures"
+            }
           ],
           "distractorNoteVi": "Phương án B sai trực tiếp vì bài viết nhấn mạnh 'without dictating identical investment mixes'.",
           "strategyTipVi": "Tìm tên riêng 'Santiago Principles' ở đoạn E."
@@ -1934,13 +2357,19 @@
         "instructionVi": "Trả lời câu hỏi bằng TỐI ĐA BA TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Where are the surplus revenues of a stabilization fund placed during commodity booms?",
         "wordLimit": 3,
-        "acceptedAnswers": ["liquid overseas bonds", "overseas bonds"],
+        "acceptedAnswers": [
+          "liquid overseas bonds",
+          "overseas bonds"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "a stabilization fund parks excess revenues in liquid overseas bonds during price peaks",
           "explanationVi": "Đoạn B cho biết quỹ bình ổn gửi phần doanh thu dư thừa vào trái phiếu nước ngoài có tính thanh khoản cao ('liquid overseas bonds').",
           "paraphrasePairs": [
-            { "questionPhrase": "during commodity booms", "passagePhrase": "during price peaks" }
+            {
+              "questionPhrase": "during commodity booms",
+              "passagePhrase": "during price peaks"
+            }
           ],
           "distractorNoteVi": "Không nhầm với 'global equities' vì danh mục rộng đó thuộc quỹ tiết kiệm ở câu tiếp theo.",
           "strategyTipVi": "Kiểm tra đúng câu mô tả quỹ bình ổn và đếm tối đa 3 từ."
@@ -1953,13 +2382,18 @@
         "instructionVi": "Trả lời câu hỏi bằng TỐI ĐA BA TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "In what year was Norway's Government Pension Fund Global founded?",
         "wordLimit": 3,
-        "acceptedAnswers": ["1990"],
+        "acceptedAnswers": [
+          "1990"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Created in 1990, the fund channels all central government petroleum revenues offshore",
           "explanationVi": "Đoạn C nêu rõ quỹ này được thành lập vào năm 1990 ('Created in 1990').",
           "paraphrasePairs": [
-            { "questionPhrase": "founded", "passagePhrase": "Created" }
+            {
+              "questionPhrase": "founded",
+              "passagePhrase": "Created"
+            }
           ],
           "distractorNoteVi": "Chỉ cần ghi con số '1990', không cần thêm giới từ 'in'.",
           "strategyTipVi": "Quét mốc năm có 4 chữ số trong đoạn C."
@@ -1972,13 +2406,18 @@
         "instructionVi": "Trả lời câu hỏi bằng TỐI ĐA BA TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Apart from quarterly holdings and external audit reports, what specific lists does Norway's fund post online?",
         "wordLimit": 3,
-        "acceptedAnswers": ["ethical exclusion lists"],
+        "acceptedAnswers": [
+          "ethical exclusion lists"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "quarterly holdings, ethical exclusion lists, and external audit reports are published online for public scrutiny.",
           "explanationVi": "Đoạn C liệt kê ba tài liệu công bố trực tuyến, trong đó mục thứ hai là danh sách loại trừ đạo đức ('ethical exclusion lists').",
           "paraphrasePairs": [
-            { "questionPhrase": "post online", "passagePhrase": "published online" }
+            {
+              "questionPhrase": "post online",
+              "passagePhrase": "published online"
+            }
           ],
           "distractorNoteVi": "Chép đủ cả 3 từ 'ethical exclusion lists' để giữ nguyên nghĩa cụm danh từ.",
           "strategyTipVi": "Đối chiếu danh sách ba thành phần liệt kê ở câu thứ ba đoạn C."
@@ -1991,13 +2430,19 @@
         "instructionVi": "Trả lời câu hỏi bằng TỐI ĐA BA TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Besides independent legislative oversight, what public institution helps prevent opaque sovereign funds from suffering elite capture?",
         "wordLimit": 3,
-        "acceptedAnswers": ["a free press", "free press"],
+        "acceptedAnswers": [
+          "a free press",
+          "free press"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "without independent legislative oversight and a free press, sovereign funds can become opaque slush funds vulnerable to politically directed lending or elite capture.",
           "explanationVi": "Đoạn D nêu rõ thiếu giám sát lập pháp độc lập và báo chí tự do ('a free press') thì quỹ dễ bị nhóm lợi ích thâu tóm.",
           "paraphrasePairs": [
-            { "questionPhrase": "Besides", "passagePhrase": "without... and" }
+            {
+              "questionPhrase": "Besides",
+              "passagePhrase": "without... and"
+            }
           ],
           "distractorNoteVi": "Không điền 'slush funds' vì đó là biến tướng tiêu cực chứ không phải thiết chế ngăn chặn.",
           "strategyTipVi": "Tìm cụm 'independent legislative oversight' ở đoạn D rồi xem thành phần đi cùng."
@@ -2051,13 +2496,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Routine activity theory explains crime primarily through deep psychological disorders in individual offenders.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Rather than treating every criminal act as the outcome of deep-seated pathology, environmental criminologists examine how street layouts, transit schedules, and dark alleyways create or restrict everyday opportunities",
           "explanationVi": "Đoạn A nói lý thuyết hoạt động thường nhật chuyển trọng tâm sang bối cảnh vật lý và cơ hội, thay vì quy mọi hành vi phạm tội cho bệnh lý tâm lý sâu xa.",
           "paraphrasePairs": [
-            { "questionPhrase": "deep psychological disorders", "passagePhrase": "deep-seated pathology" }
+            {
+              "questionPhrase": "deep psychological disorders",
+              "passagePhrase": "deep-seated pathology"
+            }
           ],
           "distractorNoteVi": "Đầu đoạn A nhắc tới tâm lý cá nhân là hướng tiếp cận đầu thế kỷ 20, không phải của lý thuyết hoạt động thường nhật.",
           "strategyTipVi": "Chú ý cụm tương phản 'Rather than...' để phân biệt lý thuyết cũ và mới."
@@ -2069,13 +2519,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "The 2019 New York City floodlight trial showed no evidence that crime simply shifted to neighboring streets.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "surrounding blocks did not suffer a corresponding surge in offenses, challenging the assumption that illumination merely pushes offenders around the corner.",
           "explanationVi": "Đoạn B khẳng định các khu phố xung quanh không ghi nhận làn sóng tội phạm tăng bù, phản bác giả định đèn chỉ đẩy tội phạm sang góc phố bên cạnh.",
           "paraphrasePairs": [
-            { "questionPhrase": "shifted to neighboring streets", "passagePhrase": "pushes offenders around the corner" }
+            {
+              "questionPhrase": "shifted to neighboring streets",
+              "passagePhrase": "pushes offenders around the corner"
+            }
           ],
           "distractorNoteVi": "Không nhầm với thí nghiệm trộm thương mại ở đoạn E, vốn không thuộc thử nghiệm đèn ở New York.",
           "strategyTipVi": "Đối chiếu số liệu thử nghiệm tại New York năm 2019 trong đoạn B."
@@ -2087,7 +2542,9 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "New York City permanently kept all the portable floodlights in place after the six-month experiment ended.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": null,
@@ -2103,13 +2560,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Farrington and Welsh found places where better street lighting coincided with daytime crime reductions.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "David Farrington and Brandon Welsh noted that crime actually declined during both daytime and nighttime hours in several neighborhoods.",
           "explanationVi": "Đoạn C viết rõ Farrington và Welsh ghi nhận tội phạm giảm trong cả giờ ban ngày lẫn ban đêm ở một số khu dân cư.",
           "paraphrasePairs": [
-            { "questionPhrase": "daytime crime reductions", "passagePhrase": "crime actually declined during both daytime and nighttime hours" }
+            {
+              "questionPhrase": "daytime crime reductions",
+              "passagePhrase": "crime actually declined during both daytime and nighttime hours"
+            }
           ],
           "distractorNoteVi": "Dù đèn chỉ bật ban đêm, hiện tượng giảm cả ban ngày vẫn được tác giả nêu rõ như bằng chứng cho gắn kết cộng đồng.",
           "strategyTipVi": "Tìm hai tên tác giả 'Farrington' và 'Welsh' ở đoạn C."
@@ -2121,13 +2583,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Brighter white LEDs always give pedestrians better facial recognition than shielded warm-amber lights.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "dark-sky advocates demonstrate that downward-shielded warm-amber fixtures preserve pedestrian facial recognition at lower wattage while avoiding skyglow, proving that brightness alone is a clumsy proxy for street safety.",
           "explanationVi": "Đoạn D nêu đèn hổ phách ấm có chụp hướng xuống vẫn giữ khả năng nhận diện khuôn mặt người đi bộ ở công suất thấp hơn, bác bỏ khẳng định đèn trắng sáng hơn luôn vượt trội.",
           "paraphrasePairs": [
-            { "questionPhrase": "always give pedestrians better facial recognition", "passagePhrase": "preserve pedestrian facial recognition at lower wattage... proving that brightness alone is a clumsy proxy" }
+            {
+              "questionPhrase": "always give pedestrians better facial recognition",
+              "passagePhrase": "preserve pedestrian facial recognition at lower wattage... proving that brightness alone is a clumsy proxy"
+            }
           ],
           "distractorNoteVi": "Cảnh giác với từ tuyệt đối 'always' khi bài viết khẳng định độ sáng đơn thuần là thước đo vụng về.",
           "strategyTipVi": "Đọc câu cuối đoạn D để thấy so sánh giữa hai loại đèn."
@@ -2143,7 +2610,7 @@
           "A. By helping traffic cameras capture license plates at noon",
           "B. By prompting residents to use streets more and watch over their area",
           "C. By forcing robbers to relocate to adjacent vacant lots",
-          "D. By enabling police cars to patrol twice as fast during daylight"
+          "D. By enabling police cars to patrol the area twice as fast during daylight hours"
         ],
         "acceptedAnswers": [
           "B. By prompting residents to use streets more and watch over their area"
@@ -2153,7 +2620,10 @@
           "exactQuote": "signaling municipal care and encouraging law-abiding residents to spend more evenings outdoors, strengthening informal community guardianship.",
           "explanationVi": "Đoạn C giải thích đèn mới phát tín hiệu quan tâm của chính quyền và khuyến khích cư dân ra ngoài nhiều hơn, củng cố sự giám sát tự nhiên của cộng đồng.",
           "paraphrasePairs": [
-            { "questionPhrase": "watch over their area", "passagePhrase": "informal community guardianship" }
+            {
+              "questionPhrase": "watch over their area",
+              "passagePhrase": "informal community guardianship"
+            }
           ],
           "distractorNoteVi": "Phương án C là tác dụng ngược ở ban đêm cạnh bãi đất trống, không phải lý do giảm tội phạm ban ngày.",
           "strategyTipVi": "Tìm câu bắt đầu bằng 'They proposed that' ngay sau chi tiết giảm tội phạm cả ngày lẫn đêm."
@@ -2169,7 +2639,7 @@
           "A. When streetlights near lonely ATMs illuminate victims for approaching thieves",
           "B. When city planners install amber bulbs inside busy transit stations",
           "C. When residents complain about high electricity maintenance bills",
-          "D. When police officers turn off floodlights at public housing complexes"
+          "D. When police officers turn off floodlights around public housing complexes at midnight"
         ],
         "acceptedAnswers": [
           "A. When streetlights near lonely ATMs illuminate victims for approaching thieves"
@@ -2179,7 +2649,10 @@
           "exactQuote": "bright lights near isolated ATMs occasionally make targets easier for robbers to spot.",
           "explanationVi": "Câu cuối đoạn C nêu ánh sáng mạnh gần các cây ATM biệt lập đôi khi khiến kẻ cướp dễ phát hiện mục tiêu hơn.",
           "paraphrasePairs": [
-            { "questionPhrase": "lonely ATMs", "passagePhrase": "isolated ATMs" }
+            {
+              "questionPhrase": "lonely ATMs",
+              "passagePhrase": "isolated ATMs"
+            }
           ],
           "distractorNoteVi": "Phương án C thuộc nội dung đoạn D chứ không phải tình huống hỗ trợ tội phạm ở đoạn C.",
           "strategyTipVi": "Đọc câu cuối cùng của đoạn C sau từ nối 'Conversely'."
@@ -2192,7 +2665,7 @@
         "instructionVi": "Chọn đáp án đúng nhất A, B, C hoặc D.",
         "prompt": "Why do cash-strapped city councils favor switching from sodium-vapor lamps to LEDs?",
         "options": [
-          "A. LEDs boost melatonin production for nearby apartment residents.",
+          "A. LEDs boost melatonin production for residents who live in nearby apartment buildings.",
           "B. LEDs attract fewer nocturnal insects to urban parks.",
           "C. LEDs use roughly 50 percent less power and require less frequent replacement.",
           "D. LEDs completely eliminate skyglow above metropolitan airports."
@@ -2205,7 +2678,10 @@
           "exactQuote": "Because LEDs consume roughly half the electricity of older fixtures and last far longer, cash-strapped councils eagerly adopt them to trim street maintenance bills.",
           "explanationVi": "Đoạn D nêu đèn LED tiêu thụ khoảng một nửa điện năng và bền hơn nhiều nên giúp hội đồng thành phố cắt giảm hóa đơn bảo trì đường phố.",
           "paraphrasePairs": [
-            { "questionPhrase": "roughly 50 percent less power", "passagePhrase": "roughly half the electricity" }
+            {
+              "questionPhrase": "roughly 50 percent less power",
+              "passagePhrase": "roughly half the electricity"
+            }
           ],
           "distractorNoteVi": "Phương án A và B trái ngược hoàn toàn vì đèn LED trắng giàu ánh sáng xanh thực chất ức chế melatonin và làm rối loạn côn trùng thụ phấn.",
           "strategyTipVi": "Đối chiếu lợi ích tài chính với tác hại sinh học trong đoạn D."
@@ -2231,7 +2707,10 @@
           "exactQuote": "Installing lamps along a deserted industrial corridor without improving bus frequency or late-evening foot traffic leaves streets empty regardless of visibility.",
           "explanationVi": "Đoạn E chỉ ra lắp đèn dọc hành lang công nghiệp vắng vẻ mà không cải thiện tần suất xe buýt hay lưu lượng người đi bộ buổi tối thì đường phố vẫn vắng.",
           "paraphrasePairs": [
-            { "questionPhrase": "empty industrial streets", "passagePhrase": "deserted industrial corridor" }
+            {
+              "questionPhrase": "empty industrial streets",
+              "passagePhrase": "deserted industrial corridor"
+            }
           ],
           "distractorNoteVi": "Phương án C sai vì bài viết khuyên kết hợp chứ không thay thế cảnh sát cộng đồng.",
           "strategyTipVi": "Xem ví dụ minh họa ở câu thứ hai đoạn E."
@@ -2244,13 +2723,18 @@
         "instructionVi": "Hoàn thành ghi chú bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Routine activity theory needs three things to coincide: a motivated offender, a suitable target, and no ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["capable guardian"],
+        "acceptedAnswers": [
+          "capable guardian"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "a motivated offender, a suitable target, and the absence of a capable guardian.",
           "explanationVi": "Đoạn A liệt kê yếu tố thứ ba là sự vắng mặt của người giám sát có khả năng ngăn chặn ('capable guardian').",
           "paraphrasePairs": [
-            { "questionPhrase": "no", "passagePhrase": "the absence of a" }
+            {
+              "questionPhrase": "no",
+              "passagePhrase": "the absence of a"
+            }
           ],
           "distractorNoteVi": "Không cần thêm mạo từ 'a' vì sau chữ 'no' đi thẳng vào cụm danh từ 'capable guardian'.",
           "strategyTipVi": "Đối chiếu ba yếu tố trong lý thuyết hoạt động thường nhật ở đoạn A."
@@ -2263,13 +2747,18 @@
         "instructionVi": "Hoàn thành ghi chú bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "In New York, treated complexes saw a 36 percent drop in serious outdoor ______ crimes after dark.",
         "wordLimit": 2,
-        "acceptedAnswers": ["index"],
+        "acceptedAnswers": [
+          "index"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "thirty-six percent decline in serious nighttime outdoor index crimes at treated complexes",
           "explanationVi": "Đoạn B viết cụ thể là 'serious nighttime outdoor index crimes', nên từ còn thiếu đứng trước 'crimes' là 'index'.",
           "paraphrasePairs": [
-            { "questionPhrase": "after dark", "passagePhrase": "nighttime" }
+            {
+              "questionPhrase": "after dark",
+              "passagePhrase": "nighttime"
+            }
           ],
           "distractorNoteVi": "Không lặp lại 'outdoor' hoặc 'nighttime' vì cả hai ý đã có trong câu ghi chú.",
           "strategyTipVi": "Chú ý vị trí chỗ trống đứng ngay trước từ 'crimes'."
@@ -2282,13 +2771,18 @@
         "instructionVi": "Hoàn thành ghi chú bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Biologists warn that blue-rich LED glare entering bedroom windows lowers human ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["melatonin production"],
+        "acceptedAnswers": [
+          "melatonin production"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "suppresses human melatonin production when glare enters bedroom windows.",
           "explanationVi": "Đoạn D cảnh báo ánh sáng trắng giàu bước sóng xanh làm ức chế quá trình sản sinh melatonin ('melatonin production') ở người.",
           "paraphrasePairs": [
-            { "questionPhrase": "lowers", "passagePhrase": "suppresses" }
+            {
+              "questionPhrase": "lowers",
+              "passagePhrase": "suppresses"
+            }
           ],
           "distractorNoteVi": "Không dùng 'nocturnal pollinators' vì câu hỏi nói cụ thể về 'human' và 'bedroom windows'.",
           "strategyTipVi": "Tìm từ khóa 'bedroom windows' trong đoạn D."
@@ -2301,13 +2795,18 @@
         "instructionVi": "Hoàn thành ghi chú bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Physical design measures mainly curb ______ crimes rather than changing deeper criminal motives.",
         "wordLimit": 2,
-        "acceptedAnswers": ["impulsive opportunity"],
+        "acceptedAnswers": [
+          "impulsive opportunity"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Environmental design therefore works best as a modest, cost-effective layer that reduces impulsive opportunity crimes",
           "explanationVi": "Câu cuối đoạn E khẳng định thiết kế môi trường phát huy tác dụng nhất trong việc giảm các tội phạm cơ hội bộc phát ('impulsive opportunity crimes').",
           "paraphrasePairs": [
-            { "questionPhrase": "curb", "passagePhrase": "reduces" }
+            {
+              "questionPhrase": "curb",
+              "passagePhrase": "reduces"
+            }
           ],
           "distractorNoteVi": "Từ 'crimes' đã có sẵn sau chỗ trống nên chỉ điền 'impulsive opportunity'.",
           "strategyTipVi": "Kiểm tra cụm bổ nghĩa đứng trước 'crimes' ở câu cuối đoạn E."
@@ -2378,7 +2877,10 @@
           "exactQuote": "Judges in Frankfurt or Paris may invoke this overarching clause to restrain a party that insists on literal contract wording in an abusive or commercially opportunistic manner.",
           "explanationVi": "Đoạn A cho biết thẩm phán ở Frankfurt hoặc Paris có thể viện dẫn điều khoản thiện chí bao quát để kiềm chế bên cố bám vào câu chữ nguyên văn một cách lạm dụng hoặc cơ hội.",
           "paraphrasePairs": [
-            { "questionPhrase": "exploiting strict wording in an unfair way", "passagePhrase": "insists on literal contract wording in an abusive or commercially opportunistic manner" }
+            {
+              "questionPhrase": "exploiting strict wording in an unfair way",
+              "passagePhrase": "insists on literal contract wording in an abusive or commercially opportunistic manner"
+            }
           ],
           "distractorNoteVi": "Phương án C mô tả lập trường truyền thống của thông luật Anh ở đoạn B, không phải luật dân sự châu Âu lục địa.",
           "strategyTipVi": "Tìm hai thành phố 'Frankfurt or Paris' ở cuối đoạn A."
@@ -2407,7 +2909,10 @@
           "exactQuote": "arguing that self-interested bargaining is inherently adversarial and that courts lack workable criteria to police negotiators' inner motives.",
           "explanationVi": "Đoạn B nêu Lord Ackner lập luận thương lượng vì lợi ích riêng vốn mang tính đối kháng và tòa án thiếu tiêu chí khả thi để giám sát động cơ bên trong của người đàm phán.",
           "paraphrasePairs": [
-            { "questionPhrase": "reliable standards to evaluate negotiators' private intentions", "passagePhrase": "workable criteria to police negotiators' inner motives" }
+            {
+              "questionPhrase": "reliable standards to evaluate negotiators' private intentions",
+              "passagePhrase": "workable criteria to police negotiators' inner motives"
+            }
           ],
           "distractorNoteVi": "Phương án C sai niên đại và nội dung (tòa Canada năm 2014 công nhận nghĩa vụ thực hiện trung thực).",
           "strategyTipVi": "Tìm tên 'Lord Ackner' và mốc năm 1992 ở đoạn B."
@@ -2436,7 +2941,10 @@
           "exactQuote": "established a distinct duty of honest performance, prohibiting parties from actively misleading counterparties about contractual obligations.",
           "explanationVi": "Đoạn C nêu án lệ Bhasin v Hrynew xác lập nghĩa vụ thực hiện trung thực, cấm các bên chủ động đánh lừa đối tác về nghĩa vụ hợp đồng.",
           "paraphrasePairs": [
-            { "questionPhrase": "intentionally deceive one another", "passagePhrase": "actively misleading counterparties" }
+            {
+              "questionPhrase": "intentionally deceive one another",
+              "passagePhrase": "actively misleading counterparties"
+            }
           ],
           "distractorNoteVi": "Phương án C trái với giải thích ở đoạn D rằng quyền chấm dứt theo đúng thông báo vẫn được tôn trọng.",
           "strategyTipVi": "Đọc câu cuối đoạn C về án lệ Canada."
@@ -2465,7 +2973,10 @@
           "exactQuote": "Australian and Singaporean courts generally decline to override an explicit termination clause merely because its exercise appears harsh, provided the terminating party acted within the contract's stated notice period and did not fabricate reasons.",
           "explanationVi": "Đoạn D nêu tòa án Úc và Singapore từ chối gạt bỏ điều khoản chấm dứt rõ ràng miễn là bên chấm dứt tuân thủ thời hạn thông báo ghi trong hợp đồng và không bịa đặt lý do.",
           "paraphrasePairs": [
-            { "questionPhrase": "without inventing false grounds", "passagePhrase": "did not fabricate reasons" }
+            {
+              "questionPhrase": "without inventing false grounds",
+              "passagePhrase": "did not fabricate reasons"
+            }
           ],
           "distractorNoteVi": "Phương án G trái ngược trực tiếp với câu cuối đoạn D.",
           "strategyTipVi": "Chú ý điều kiện đứng sau 'provided' trong câu về Úc và Singapore."
@@ -2494,7 +3005,10 @@
           "exactQuote": "sophisticated corporate lawyers now draft bespoke clauses defining precise cooperation metrics, information-sharing timelines, and termination triggers rather than leaving fairness open to judicial interpretation.",
           "explanationVi": "Đoạn E viết luật sư doanh nghiệp ngày nay soạn các điều khoản thiết kế riêng quy định rõ thước đo hợp tác, mốc chia sẻ thông tin và điều kiện kích hoạt chấm dứt hợp đồng.",
           "paraphrasePairs": [
-            { "questionPhrase": "exit conditions", "passagePhrase": "termination triggers" }
+            {
+              "questionPhrase": "exit conditions",
+              "passagePhrase": "termination triggers"
+            }
           ],
           "distractorNoteVi": "Phương án G ngược hoàn toàn vì luật sư đưa điều kiện kích hoạt chấm dứt vào hợp đồng chứ không bỏ đi.",
           "strategyTipVi": "Đọc câu áp chót đoạn E bắt đầu bằng 'In response'."
@@ -2506,7 +3020,9 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "German courts apply good-faith duties more frequently in consumer disputes than in commercial agreements.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": null,
@@ -2522,13 +3038,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Historically, English courts worried that broad good-faith rules could undermine London's appeal as a commercial center.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "fearing that vague good-faith standards would invite speculative lawsuits and unsettle London's standing as a predictable hub for international shipping, finance, and commodity trading.",
           "explanationVi": "Đoạn B xác nhận tòa án thương mại Anh lo ngại các chuẩn thiện chí mơ hồ sẽ kích thích kiện tụng suy đoán và làm lung lay vị thế trung tâm dễ đoán định của London.",
           "paraphrasePairs": [
-            { "questionPhrase": "undermine London's appeal", "passagePhrase": "unsettle London's standing" }
+            {
+              "questionPhrase": "undermine London's appeal",
+              "passagePhrase": "unsettle London's standing"
+            }
           ],
           "distractorNoteVi": "Khớp trực tiếp với lập luận về sự chắc chắn pháp lý ở đoạn B.",
           "strategyTipVi": "Tìm tên thành phố 'London' ở đoạn B."
@@ -2540,13 +3061,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "Recent English decisions apply implied duties of good faith equally to single spot sales and long-term franchises.",
-        "acceptedAnswers": ["FALSE"],
+        "acceptedAnswers": [
+          "FALSE"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Subsequent English rulings emphasized that relational contracts such as franchises or joint ventures require intense ongoing communication, whereas one-off spot sales of standardized goods leave little room for implied cooperative duties.",
           "explanationVi": "Đoạn D phân biệt rõ hợp đồng quan hệ như nhượng quyền đòi hỏi giao tiếp liên tục, trong khi giao dịch giao ngay một lần ít có chỗ cho nghĩa vụ hợp tác ngầm định.",
           "paraphrasePairs": [
-            { "questionPhrase": "single spot sales", "passagePhrase": "one-off spot sales" }
+            {
+              "questionPhrase": "single spot sales",
+              "passagePhrase": "one-off spot sales"
+            }
           ],
           "distractorNoteVi": "Từ 'equally' mâu thuẫn trực tiếp với liên từ đối lập 'whereas' trong đoạn D.",
           "strategyTipVi": "Chú ý sự đối lập giữa 'franchises' và 'one-off spot sales'."
@@ -2558,13 +3084,18 @@
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau đúng (TRUE), sai (FALSE) hay không có thông tin (NOT GIVEN) dựa trên bài đọc.",
         "prompt": "The UNIDROIT Principles explicitly include mandatory obligations of good faith and fair dealing.",
-        "acceptedAnswers": ["TRUE"],
+        "acceptedAnswers": [
+          "TRUE"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "the UNIDROIT Principles of International Commercial Contracts, which explicitly affirm mandatory good faith and fair dealing.",
           "explanationVi": "Đoạn E nêu rõ Bộ nguyên tắc UNIDROIT khẳng định minh thị nghĩa vụ thiện chí và giao dịch công bằng mang tính bắt buộc.",
           "paraphrasePairs": [
-            { "questionPhrase": "explicitly include", "passagePhrase": "explicitly affirm" }
+            {
+              "questionPhrase": "explicitly include",
+              "passagePhrase": "explicitly affirm"
+            }
           ],
           "distractorNoteVi": "Thông tin khớp trực tiếp từng chi tiết với đoạn E.",
           "strategyTipVi": "Tìm tên viết hoa 'UNIDROIT' ở đoạn E."
@@ -2577,13 +3108,18 @@
         "instructionVi": "Hoàn thành câu dưới đây bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "European civil codes treat good faith as a wide-ranging ______ covering all stages of a contract.",
         "wordLimit": 2,
-        "acceptedAnswers": ["statutory duty"],
+        "acceptedAnswers": [
+          "statutory duty"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "embed good faith as a sweeping statutory duty spanning contract negotiation, performance, and termination.",
           "explanationVi": "Đoạn A gọi nguyên tắc thiện chí trong luật dân sự châu Âu là 'a sweeping statutory duty' bao trùm đàm phán, thực hiện và chấm dứt hợp đồng.",
           "paraphrasePairs": [
-            { "questionPhrase": "wide-ranging", "passagePhrase": "sweeping" }
+            {
+              "questionPhrase": "wide-ranging",
+              "passagePhrase": "sweeping"
+            }
           ],
           "distractorNoteVi": "Chữ 'wide-ranging' đã thay thế 'sweeping' nên chỉ cần điền 'statutory duty'.",
           "strategyTipVi": "Kiểm tra tính từ và danh từ đứng sau 'sweeping' ở đoạn A."
@@ -2596,13 +3132,18 @@
         "instructionVi": "Hoàn thành câu dưới đây bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "English commercial law traditionally valued ______ above flexible notions of fairness.",
         "wordLimit": 2,
-        "acceptedAnswers": ["legal certainty"],
+        "acceptedAnswers": [
+          "legal certainty"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "English commercial judges have historically prized legal certainty above flexible fairness",
           "explanationVi": "Đoạn B viết thẩm phán thương mại Anh từ lâu coi trọng sự chắc chắn pháp lý ('legal certainty') hơn sự công bằng linh hoạt.",
           "paraphrasePairs": [
-            { "questionPhrase": "valued", "passagePhrase": "prized" }
+            {
+              "questionPhrase": "valued",
+              "passagePhrase": "prized"
+            }
           ],
           "distractorNoteVi": "Đáp án cần đúng cụm danh từ 2 từ là đối tượng được đặt cao hơn 'flexible fairness'.",
           "strategyTipVi": "Tìm cấu trúc 'above flexible fairness' ở đoạn B."
@@ -2615,13 +3156,18 @@
         "instructionVi": "Hoàn thành câu dưới đây bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "In Yam Seng Pte Ltd v International Trade Corp, Justice Leggatt added an implied good-faith obligation to a ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["distribution agreement"],
+        "acceptedAnswers": [
+          "distribution agreement"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "Justice Leggatt implied a duty of good faith into a multi-year distribution agreement",
           "explanationVi": "Đoạn C viết Thẩm phán Leggatt đã ngầm định nghĩa vụ thiện chí vào một thỏa thuận phân phối nhiều năm ('distribution agreement').",
           "paraphrasePairs": [
-            { "questionPhrase": "added an implied good-faith obligation", "passagePhrase": "implied a duty of good faith" }
+            {
+              "questionPhrase": "added an implied good-faith obligation",
+              "passagePhrase": "implied a duty of good faith"
+            }
           ],
           "distractorNoteVi": "Lưu ý giới hạn 2 từ: bỏ 'multi-year' để giữ cụm danh từ cốt lõi 'distribution agreement'.",
           "strategyTipVi": "Đọc đúng vế mô tả tên vụ án Yam Seng ở đoạn C."
@@ -2634,13 +3180,18 @@
         "instructionVi": "Hoàn thành câu dưới đây bằng TỐI ĐA HAI TỪ lấy nguyên văn từ bài đọc.",
         "prompt": "Judges maintain that good faith reinforces written bargains without turning courts into ______.",
         "wordLimit": 2,
-        "acceptedAnswers": ["renegotiation boards"],
+        "acceptedAnswers": [
+          "renegotiation boards"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "Judges repeatedly stress that good faith supplements express bargains rather than transforming courts into commercial renegotiation boards.",
           "explanationVi": "Câu cuối đoạn D nêu thẩm phán nhấn mạnh thiện chí chỉ bổ sung cho thỏa thuận rõ ràng chứ không biến tòa án thành hội đồng tái đàm phán thương mại ('commercial renegotiation boards'). Giới hạn 2 từ yêu cầu chọn 'renegotiation boards'.",
           "paraphrasePairs": [
-            { "questionPhrase": "turning courts into", "passagePhrase": "transforming courts into" }
+            {
+              "questionPhrase": "turning courts into",
+              "passagePhrase": "transforming courts into"
+            }
           ],
           "distractorNoteVi": "Cẩn thận đếm từ: 'commercial renegotiation boards' là 3 từ, vượt quá giới hạn 2 từ.",
           "strategyTipVi": "Luôn kiểm tra lại số từ của đáp án với `wordLimit`."
@@ -2670,15 +3221,55 @@
       "title": "Two-Tier Retail CBDC Architecture",
       "cycleType": "linear",
       "steps": [
-        { "id": "c1", "stepNumber": 1, "label": "Central Mint", "detail": "Q1: Issue ____", "x": 14, "y": 48 },
-        { "id": "c2", "stepNumber": 2, "label": "Licensed Banks", "detail": "Q2: Conduct ____", "x": 38, "y": 48 },
-        { "id": "c3", "stepNumber": 3, "label": "Retail Wallets", "detail": "Q3: Enforce ____", "x": 62, "y": 48 },
-        { "id": "c4", "stepNumber": 4, "label": "Ledger Core", "detail": "Q4: Settle ____", "x": 86, "y": 48 }
+        {
+          "id": "c1",
+          "stepNumber": 1,
+          "label": "Central Mint",
+          "detail": "Q1: Issue ____",
+          "x": 14,
+          "y": 48
+        },
+        {
+          "id": "c2",
+          "stepNumber": 2,
+          "label": "Licensed Banks",
+          "detail": "Q2: Conduct ____",
+          "x": 38,
+          "y": 48
+        },
+        {
+          "id": "c3",
+          "stepNumber": 3,
+          "label": "Retail Wallets",
+          "detail": "Q3: Enforce ____",
+          "x": 62,
+          "y": 48
+        },
+        {
+          "id": "c4",
+          "stepNumber": 4,
+          "label": "Ledger Core",
+          "detail": "Q4: Settle ____",
+          "x": 86,
+          "y": 48
+        }
       ],
       "edges": [
-        { "from": "c1", "to": "c2", "label": "Wholesale link" },
-        { "from": "c2", "to": "c3", "label": "User apps" },
-        { "from": "c3", "to": "c4", "label": "Final sync" }
+        {
+          "from": "c1",
+          "to": "c2",
+          "label": "Wholesale link"
+        },
+        {
+          "from": "c2",
+          "to": "c3",
+          "label": "User apps"
+        },
+        {
+          "from": "c3",
+          "to": "c4",
+          "label": "Final sync"
+        }
       ]
     },
     "paragraphs": [
@@ -2711,13 +3302,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 1 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 1 (Central Mint): The central bank issues wholesale ______ to regulated financial firms.",
         "wordLimit": 2,
-        "acceptedAnswers": ["digital tokens"],
+        "acceptedAnswers": [
+          "digital tokens"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "the central bank mints wholesale digital tokens and distributes them exclusively to regulated commercial banks",
           "explanationVi": "Đoạn B viết ngân hàng trung ương phát hành các token kỹ thuật số bán buôn ('wholesale digital tokens') cho các ngân hàng thương mại được quản lý.",
           "paraphrasePairs": [
-            { "questionPhrase": "issues", "passagePhrase": "mints" }
+            {
+              "questionPhrase": "issues",
+              "passagePhrase": "mints"
+            }
           ],
           "distractorNoteVi": "Chữ 'wholesale' đã có trong câu hỏi nên điền 'digital tokens'.",
           "strategyTipVi": "Đối chiếu tên bước 'Central Mint' với động từ 'mints' ở đoạn B."
@@ -2730,13 +3326,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 2 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 2 (Licensed Banks): Commercial intermediaries conduct ______ to block illegal transactions.",
         "wordLimit": 2,
-        "acceptedAnswers": ["identity screening"],
+        "acceptedAnswers": [
+          "identity screening"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "These licensed intermediaries then conduct identity screening to prevent illicit transfers",
           "explanationVi": "Đoạn B ghi rõ các trung gian được cấp phép thực hiện sàng lọc danh tính ('identity screening') để ngăn chuyển tiền phi pháp.",
           "paraphrasePairs": [
-            { "questionPhrase": "block illegal transactions", "passagePhrase": "prevent illicit transfers" }
+            {
+              "questionPhrase": "block illegal transactions",
+              "passagePhrase": "prevent illicit transfers"
+            }
           ],
           "distractorNoteVi": "Cụm động từ 'conduct' đi thẳng với 'identity screening' trong văn bản gốc.",
           "strategyTipVi": "Tìm cụm 'licensed intermediaries' ở câu thứ ba đoạn B."
@@ -2749,13 +3350,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 3 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 3 (Retail Wallets): Consumer apps enforce ______ and tiered interest ceilings on accounts.",
         "wordLimit": 2,
-        "acceptedAnswers": ["holding caps"],
+        "acceptedAnswers": [
+          "holding caps"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "wallet software typically enforces holding caps and tiered interest ceilings on individual balances.",
           "explanationVi": "Đoạn B cho biết phần mềm ví điện tử áp dụng giới hạn nắm giữ ('holding caps') và trần lãi suất theo bậc đối với số dư cá nhân.",
           "paraphrasePairs": [
-            { "questionPhrase": "Consumer apps", "passagePhrase": "wallet software" }
+            {
+              "questionPhrase": "Consumer apps",
+              "passagePhrase": "wallet software"
+            }
           ],
           "distractorNoteVi": "Thành phần sau 'and' là 'tiered interest ceilings' đã được nêu sẵn trong câu hỏi.",
           "strategyTipVi": "Kiểm tra cặp danh từ song song sau động từ 'enforces' ở đoạn B."
@@ -2768,13 +3374,18 @@
         "instructionVi": "Hoàn thành nhãn cho bước 4 trên sơ đồ bằng TỐI ĐA HAI TỪ lấy từ bài đọc.",
         "prompt": "Step 4 (Ledger Core): Every verified ______ is finalized on the central bank's core ledger.",
         "wordLimit": 2,
-        "acceptedAnswers": ["retail payment"],
+        "acceptedAnswers": [
+          "retail payment"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "every verified retail payment is settled across a core ledger maintained by the central bank",
           "explanationVi": "Câu cuối đoạn B nêu mọi giao dịch thanh toán bán lẻ đã xác minh ('retail payment') được tất toán trên sổ cái cốt lõi của ngân hàng trung ương.",
           "paraphrasePairs": [
-            { "questionPhrase": "finalized", "passagePhrase": "settled" }
+            {
+              "questionPhrase": "finalized",
+              "passagePhrase": "settled"
+            }
           ],
           "distractorNoteVi": "Chữ 'verified' đã có sẵn trước chỗ trống nên không lặp lại.",
           "strategyTipVi": "Đọc câu kết đoạn B để khớp bước 4 trên sơ đồ."
@@ -2800,7 +3411,10 @@
           "exactQuote": "Economist Eswar Prasad points out that in countries like India and Brazil, instant interbank platforms such as UPI and Pix already deliver free, real-time transfers without requiring a new central bank token.",
           "explanationVi": "Đoạn E trích dẫn nhà kinh tế Eswar Prasad nhận định nền tảng liên ngân hàng tức thời như UPI ở Ấn Độ và Pix ở Brazil đã chuyển tiền miễn phí theo thời gian thực mà không cần token mới.",
           "paraphrasePairs": [
-            { "questionPhrase": "real-time interbank tools", "passagePhrase": "instant interbank platforms" }
+            {
+              "questionPhrase": "real-time interbank tools",
+              "passagePhrase": "instant interbank platforms"
+            }
           ],
           "distractorNoteVi": "Cẩn thận không nhầm với các nhà lập kế hoạch Ngân hàng Trung ương châu Âu ở câu kế tiếp.",
           "strategyTipVi": "Quét tên quốc gia India và hệ thống thanh toán ở đoạn E."
@@ -2826,7 +3440,10 @@
           "exactQuote": "Technical teams at the Bank for International Settlements therefore test cryptographic zero-knowledge proofs and offline smartcards.",
           "explanationVi": "Câu cuối đoạn D viết các nhóm kỹ thuật tại Ngân hàng Thanh toán Quốc tế (BIS) thử nghiệm bằng chứng không tiết lộ thông tin và thẻ thông minh ngoại tuyến.",
           "paraphrasePairs": [
-            { "questionPhrase": "without internet access", "passagePhrase": "offline smartcards" }
+            {
+              "questionPhrase": "without internet access",
+              "passagePhrase": "offline smartcards"
+            }
           ],
           "distractorNoteVi": "Tobias Adrian nêu mâu thuẫn quyền riêng tư ở đầu đoạn D, nhưng đơn vị thử nghiệm giải pháp kỹ thuật là BIS.",
           "strategyTipVi": "Phân biệt người đặt vấn đề (Tobias Adrian) với tổ chức thử nghiệm công nghệ (BIS) trong cùng đoạn D."
@@ -2852,7 +3469,10 @@
           "exactQuote": "Monetary economist Tobias Adrian emphasizes that completely anonymous digital tokens invite tax evasion and money laundering, whereas centralized transaction histories risk eroding citizens' expectations of routine payment privacy.",
           "explanationVi": "Đoạn D nêu Tobias Adrian nhấn mạnh tính ẩn danh hoàn toàn dễ kéo theo trốn thuế và rửa tiền, còn lưu lịch sử tập trung lại đe dọa kỳ vọng riêng tư thanh toán thường nhật.",
           "paraphrasePairs": [
-            { "questionPhrase": "stopping illicit cash flows", "passagePhrase": "tax evasion and money laundering" }
+            {
+              "questionPhrase": "stopping illicit cash flows",
+              "passagePhrase": "tax evasion and money laundering"
+            }
           ],
           "distractorNoteVi": "Lựa chọn C chỉ thử nghiệm công nghệ khắc phục, còn phân tích thế lưỡng nan thuộc về Tobias Adrian.",
           "strategyTipVi": "Tìm câu bắt đầu bằng tên 'Tobias Adrian' trong đoạn D."
@@ -2878,7 +3498,10 @@
           "exactQuote": "Economist Markus Brunnermeier and co-authors note that in calm times holding caps preserve normal lending, yet during acute banking panics depositors might swiftly shift funds into public digital wallets. Unless central banks recycle those inflows back to viable commercial lenders via liquidity facilities, local credit supply could contract abruptly.",
           "explanationVi": "Đoạn C trình bày phân tích của Markus Brunnermeier và cộng sự về nguy cơ rút tiền ồ ạt sang ví CBDC khi khủng hoảng khiến nguồn cung tín dụng bị thu hẹp nếu ngân hàng trung ương không tái cấp thanh khoản.",
           "paraphrasePairs": [
-            { "questionPhrase": "shrink bank lending", "passagePhrase": "local credit supply could contract abruptly" }
+            {
+              "questionPhrase": "shrink bank lending",
+              "passagePhrase": "local credit supply could contract abruptly"
+            }
           ],
           "distractorNoteVi": "Đầu đoạn C nhắc tới hiệp hội ngân hàng thương mại nói chung, nhưng mô hình khủng hoảng và tái cấp vốn thuộc về Brunnermeier.",
           "strategyTipVi": "Tìm tên 'Markus Brunnermeier' ở đoạn C."
@@ -2904,7 +3527,10 @@
           "exactQuote": "Economist Markus Brunnermeier and co-authors note that in calm times holding caps preserve normal lending",
           "explanationVi": "Ngay trong đoạn C, Brunnermeier và đồng tác giả lưu ý rằng trong thời kỳ bình ổn, giới hạn nắm giữ ('holding caps') giúp duy trì hoạt động cho vay bình thường.",
           "paraphrasePairs": [
-            { "questionPhrase": "ordinary economic conditions", "passagePhrase": "calm times" }
+            {
+              "questionPhrase": "ordinary economic conditions",
+              "passagePhrase": "calm times"
+            }
           ],
           "distractorNoteVi": "Dạng Matching Features trong IELTS cho phép một nhà nghiên cứu được chọn nhiều hơn một lần.",
           "strategyTipVi": "Đọc kỹ mệnh đề đầu của nhận định từ Brunnermeier ở đoạn C."
@@ -2930,7 +3556,10 @@
           "exactQuote": "a retail CBDC represents a direct digital liability of the national monetary authority, carrying zero default risk.",
           "explanationVi": "Đoạn A phân biệt CBDC bán lẻ là nghĩa vụ nợ kỹ thuật số trực tiếp của cơ quan tiền tệ quốc gia, không có rủi ro vỡ nợ.",
           "paraphrasePairs": [
-            { "questionPhrase": "central bank", "passagePhrase": "national monetary authority" }
+            {
+              "questionPhrase": "central bank",
+              "passagePhrase": "national monetary authority"
+            }
           ],
           "distractorNoteVi": "Phương án B ngược trực tiếp với 'Unlike volatile cryptocurrencies'.",
           "strategyTipVi": "Tìm câu so sánh ở giữa đoạn A."
@@ -2945,7 +3574,7 @@
         "options": [
           "A. Central bank ledgers cannot process mortgage payments quickly.",
           "B. Losing cheap household deposits could force banks to borrow at higher cost.",
-          "C. Small businesses prefer volatile cryptocurrencies over checking accounts.",
+          "C. Small businesses prefer volatile cryptocurrencies over ordinary checking accounts at banks.",
           "D. Retail consumers refuse to pay interest on digital wallets."
         ],
         "acceptedAnswers": [
@@ -2956,7 +3585,10 @@
           "exactQuote": "Because banks rely on sticky household checking deposits as a cheap, stable funding base for mortgages and small-business loans, large conversions into risk-free digital central bank money could raise banks' wholesale borrowing costs.",
           "explanationVi": "Đoạn C giải thích ngân hàng dựa vào tiền gửi hộ gia đình rẻ và ổn định để cho vay; nếu dòng tiền chuyển mạnh sang CBDC, chi phí vay bán buôn của ngân hàng sẽ tăng lên.",
           "paraphrasePairs": [
-            { "questionPhrase": "borrow at higher cost", "passagePhrase": "raise banks' wholesale borrowing costs" }
+            {
+              "questionPhrase": "borrow at higher cost",
+              "passagePhrase": "raise banks' wholesale borrowing costs"
+            }
           ],
           "distractorNoteVi": "Phương án D đảo ngược vấn đề lãi suất áp lên số dư ví (tiered interest ceilings ở đoạn B).",
           "strategyTipVi": "Đọc câu thứ hai đoạn C bắt đầu bằng 'Because banks rely on...'."
@@ -2982,7 +3614,10 @@
           "exactQuote": "usage lagged initial projections because small merchants feared higher tax visibility and unreliable rural telecom coverage interrupted offline transactions.",
           "explanationVi": "Đoạn D nêu hai nguyên nhân khiến mức sử dụng ở Bahamas và Nigeria thấp hơn dự báo: tiểu thương ngại lộ doanh thu chịu thuế và sóng viễn thông nông thôn kém ổn định.",
           "paraphrasePairs": [
-            { "questionPhrase": "weak rural telecom signals", "passagePhrase": "unreliable rural telecom coverage" }
+            {
+              "questionPhrase": "weak rural telecom signals",
+              "passagePhrase": "unreliable rural telecom coverage"
+            }
           ],
           "distractorNoteVi": "Phương án B là ví dụ ở Ấn Độ và Brazil trong đoạn E, không phải nguyên nhân ở Bahamas và Nigeria.",
           "strategyTipVi": "Tìm hai tên riêng 'Bahamas' và 'Nigeria' ở đoạn D."
@@ -2997,7 +3632,7 @@
         "options": [
           "A. As a complete replacement for private commercial bank deposits",
           "B. As backup protection against foreign card dominance and network blackouts",
-          "C. As a tool to eliminate cash and rural offline smartcards",
+          "C. As a tool to eliminate banknotes, coins and the smartcards used offline in rural areas",
           "D. As an investment vehicle modeled on Brazil's Pix platform"
         ],
         "acceptedAnswers": [
@@ -3008,7 +3643,10 @@
           "exactQuote": "European Central Bank planners frame the digital euro primarily as strategic insurance against foreign card monopolies and offline power outages rather than a substitute for commercial bank deposits.",
           "explanationVi": "Đoạn E viết các nhà hoạch định ECB coi đồng euro kỹ thuật số chủ yếu là lớp bảo hiểm chiến lược trước thế độc quyền thẻ nước ngoài và sự cố mất điện ngoại tuyến.",
           "paraphrasePairs": [
-            { "questionPhrase": "network blackouts", "passagePhrase": "offline power outages" }
+            {
+              "questionPhrase": "network blackouts",
+              "passagePhrase": "offline power outages"
+            }
           ],
           "distractorNoteVi": "Phương án A bị bác bỏ trực tiếp bởi cụm 'rather than a substitute for commercial bank deposits'.",
           "strategyTipVi": "Đọc câu thứ ba của đoạn E nói về 'digital euro'."
@@ -3062,14 +3700,25 @@
         "type": "matching_information",
         "instructionVi": "Xác định đoạn văn (A, B, C, D hoặc E) chứa thông tin dưới đây.",
         "prompt": "A description of financial safeguards required from participating companies in case an experimental product malfunctions.",
-        "options": ["A", "B", "C", "D", "E"],
-        "acceptedAnswers": ["B"],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "acceptedAnswers": [
+          "B"
+        ],
         "evidence": {
           "paragraphLabel": "B",
           "exactQuote": "maintaining ring-fenced compensation pools in case a prototype fails.",
           "explanationVi": "Đoạn B mô tả các doanh nghiệp tham gia phải duy trì quỹ bồi thường tách biệt ('ring-fenced compensation pools') phòng trường hợp nguyên mẫu thất bại.",
           "paraphrasePairs": [
-            { "questionPhrase": "financial safeguards", "passagePhrase": "ring-fenced compensation pools" }
+            {
+              "questionPhrase": "financial safeguards",
+              "passagePhrase": "ring-fenced compensation pools"
+            }
           ],
           "distractorNoteVi": "Đoạn A chỉ nhắc chung về rủi ro cho người tiêu dùng, chưa nêu cơ chế quỹ bồi thường cụ thể ở đoạn B.",
           "strategyTipVi": "Tìm thông tin về giới hạn và biện pháp bảo vệ người dùng khi thử nghiệm trong đoạn B."
@@ -3081,14 +3730,25 @@
         "type": "matching_information",
         "instructionVi": "Xác định đoạn văn (A, B, C, D hoặc E) chứa thông tin dưới đây.",
         "prompt": "An explanation of why participating in a sandbox helped startups attract private funding.",
-        "options": ["A", "B", "C", "D", "E"],
-        "acceptedAnswers": ["C"],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "acceptedAnswers": [
+          "C"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "participating startups raised external venture capital more easily and reached market authorization faster than comparable non-sandbox applicants, largely because close supervisory feedback signaled institutional credibility to skeptical investors.",
           "explanationVi": "Đoạn C giải thích startup tham gia sandbox gọi vốn đầu tư mạo hiểm dễ hơn vì phản hồi giám sát sát sao tạo tín hiệu uy tín thể chế với nhà đầu tư.",
           "paraphrasePairs": [
-            { "questionPhrase": "attract private funding", "passagePhrase": "raised external venture capital" }
+            {
+              "questionPhrase": "attract private funding",
+              "passagePhrase": "raised external venture capital"
+            }
           ],
           "distractorNoteVi": "Đừng nhầm với đoạn D nói về lợi thế cạnh tranh gây tranh cãi trước đối thủ không được chọn.",
           "strategyTipVi": "Quét cụm 'venture capital' hoặc 'investors' trong đoạn C."
@@ -3100,14 +3760,25 @@
         "type": "matching_information",
         "instructionVi": "Xác định đoạn văn (A, B, C, D hoặc E) chứa thông tin dưới đây.",
         "prompt": "A concern that confidential negotiations inside sandboxes could escape legislative scrutiny.",
-        "options": ["A", "B", "C", "D", "E"],
-        "acceptedAnswers": ["D"],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "acceptedAnswers": [
+          "D"
+        ],
         "evidence": {
           "paragraphLabel": "D",
           "exactQuote": "unless waiver terms, exit evaluations, and consumer complaint statistics are published openly, sandbox negotiations can resemble closed-door bargaining shielded from parliamentary accountability.",
           "explanationVi": "Đoạn D cảnh báo nếu điều khoản miễn trừ và đánh giá đầu ra không công khai, thương lượng sandbox dễ trở thành mặc cả sau cánh cửa đóng kín tránh giám sát nghị viện.",
           "paraphrasePairs": [
-            { "questionPhrase": "escape legislative scrutiny", "passagePhrase": "shielded from parliamentary accountability" }
+            {
+              "questionPhrase": "escape legislative scrutiny",
+              "passagePhrase": "shielded from parliamentary accountability"
+            }
           ],
           "distractorNoteVi": "Phương án E đề xuất cách khắc phục bằng tính minh bạch, còn mối lo ngại được trình bày ở đoạn D.",
           "strategyTipVi": "Tìm từ khóa 'parliamentary accountability' ở đoạn D."
@@ -3119,14 +3790,25 @@
         "type": "matching_information",
         "instructionVi": "Xác định đoạn văn (A, B, C, D hoặc E) chứa thông tin dưới đây.",
         "prompt": "A proposal to replace individual company waivers with uniform guidance available to all qualified firms.",
-        "options": ["A", "B", "C", "D", "E"],
-        "acceptedAnswers": ["E"],
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "acceptedAnswers": [
+          "E"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Rather than tailoring bespoke exemptions indefinitely for individual companies, agencies can publish generic no-action guidance whenever a sandbox trial proves a business model safe, extending identical compliance pathways to every qualified competitor.",
           "explanationVi": "Đoạn E đề xuất thay vì cấp miễn trừ riêng kéo dài cho từng công ty, cơ quan quản lý nên công bố hướng dẫn chung cho mọi đối thủ đủ điều kiện.",
           "paraphrasePairs": [
-            { "questionPhrase": "uniform guidance", "passagePhrase": "generic no-action guidance" }
+            {
+              "questionPhrase": "uniform guidance",
+              "passagePhrase": "generic no-action guidance"
+            }
           ],
           "distractorNoteVi": "Đoạn B nói về miễn trừ tùy chỉnh trong thời gian thử nghiệm; đoạn E nói về bước mở rộng áp dụng chung sau thử nghiệm.",
           "strategyTipVi": "Tìm các đề xuất cải cách hướng tới tương lai ở đoạn E."
@@ -3138,13 +3820,18 @@
         "type": "ynng",
         "instructionVi": "Xác định nhận định sau phù hợp với quan điểm trong bài (YES), trái ngược (NO) hay không được đề cập (NOT GIVEN).",
         "prompt": "Delaying regulatory updates until every risk is understood can push emerging companies toward less transparent countries.",
-        "acceptedAnswers": ["YES"],
+        "acceptedAnswers": [
+          "YES"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": "Waiting years to gather complete risk evidence before rewriting statutory rules can stifle beneficial startups and drive innovation into less transparent jurisdictions.",
           "explanationVi": "Đoạn A khẳng định chờ nhiều năm để thu thập đủ bằng chứng rủi ro có thể bóp nghẹt startup hữu ích và đẩy đổi mới sang các vùng tài phán kém minh bạch hơn.",
           "paraphrasePairs": [
-            { "questionPhrase": "less transparent countries", "passagePhrase": "less transparent jurisdictions" }
+            {
+              "questionPhrase": "less transparent countries",
+              "passagePhrase": "less transparent jurisdictions"
+            }
           ],
           "distractorNoteVi": "Quan điểm khớp hoàn toàn với câu thứ hai của đoạn A.",
           "strategyTipVi": "Chú ý cặp đối lập giữa việc chờ đợi quá lâu và nới lỏng vội vàng trong đoạn A."
@@ -3156,13 +3843,18 @@
         "type": "ynng",
         "instructionVi": "Xác định nhận định sau phù hợp với quan điểm trong bài (YES), trái ngược (NO) hay không được đề cập (NOT GIVEN).",
         "prompt": "Under-resourced local agencies with few technical specialists are especially well suited to run machine-learning sandboxes.",
-        "acceptedAnswers": ["NO"],
+        "acceptedAnswers": [
+          "NO"
+        ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": "sandboxes work poorly for tiny agencies lacking specialized engineering staff: evaluating complex machine-learning models or peer-to-peer electricity grids demands technical expertise that cash-constrained municipal departments seldom possess.",
           "explanationVi": "Đoạn C nêu rõ sandbox hoạt động kém hiệu quả ở các cơ quan nhỏ thiếu kỹ sư chuyên môn vì đánh giá mô hình học máy đòi hỏi năng lực kỹ thuật mà chính quyền thiếu kinh phí hiếm khi có.",
           "paraphrasePairs": [
-            { "questionPhrase": "especially well suited", "passagePhrase": "work poorly" }
+            {
+              "questionPhrase": "especially well suited",
+              "passagePhrase": "work poorly"
+            }
           ],
           "distractorNoteVi": "Cụm 'work poorly' mâu thuẫn trực tiếp với 'especially well suited'.",
           "strategyTipVi": "Tìm thông tin về 'machine-learning models' ở đoạn C."
@@ -3174,7 +3866,9 @@
         "type": "ynng",
         "instructionVi": "Xác định nhận định sau phù hợp với quan điểm trong bài (YES), trái ngược (NO) hay không được đề cập (NOT GIVEN).",
         "prompt": "The United Kingdom's Financial Conduct Authority charged higher application fees than any other European regulator in 2016.",
-        "acceptedAnswers": ["NOT GIVEN"],
+        "acceptedAnswers": [
+          "NOT GIVEN"
+        ],
         "evidence": {
           "paragraphLabel": "A",
           "exactQuote": null,
@@ -3190,13 +3884,18 @@
         "type": "ynng",
         "instructionVi": "Xác định nhận định sau phù hợp với quan điểm trong bài (YES), trái ngược (NO) hay không được đề cập (NOT GIVEN).",
         "prompt": "Regulatory sandboxes must uphold public transparency so they do not weaken hard-won consumer protections.",
-        "acceptedAnswers": ["YES"],
+        "acceptedAnswers": [
+          "YES"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Used judiciously, regulatory sandboxes offer a valuable empirical bridge between static lawbooks and technological change, provided public transparency remains non-negotiable.",
           "explanationVi": "Đoạn D cảnh báo sandbox không được làm suy yếu các biện pháp bảo vệ an toàn và đoạn E chốt lại điều kiện không thể thương lượng là tính minh bạch công khai.",
           "paraphrasePairs": [
-            { "questionPhrase": "must uphold public transparency", "passagePhrase": "provided public transparency remains non-negotiable" }
+            {
+              "questionPhrase": "must uphold public transparency",
+              "passagePhrase": "provided public transparency remains non-negotiable"
+            }
           ],
           "distractorNoteVi": "Cụm 'non-negotiable' xác nhận tính bắt buộc mà tác giả nhấn mạnh.",
           "strategyTipVi": "Đọc câu kết của đoạn D và câu kết của đoạn E để thấy quan điểm nhất quán của tác giả."
@@ -3208,13 +3907,18 @@
         "type": "ynng",
         "instructionVi": "Xác định nhận định sau phù hợp với quan điểm trong bài (YES), trái ngược (NO) hay không được đề cập (NOT GIVEN).",
         "prompt": "Cooperative multi-country networks force startups to repeat identical safety audits in five capitals before launching.",
-        "acceptedAnswers": ["NO"],
+        "acceptedAnswers": [
+          "NO"
+        ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Cross-border networks such as the Global Financial Innovation Network now coordinate multi-jurisdiction testing so startups need not repeat identical safety audits in five capitals simultaneously.",
           "explanationVi": "Đoạn E viết các mạng lưới xuyên biên giới điều phối thử nghiệm đa khu vực tài phán để startup KHÔNG phải lặp lại cùng một quy trình kiểm định an toàn tại năm thủ đô cùng lúc.",
           "paraphrasePairs": [
-            { "questionPhrase": "force startups to repeat", "passagePhrase": "so startups need not repeat" }
+            {
+              "questionPhrase": "force startups to repeat",
+              "passagePhrase": "so startups need not repeat"
+            }
           ],
           "distractorNoteVi": "Chú ý cụm phủ định 'need not repeat' bị đảo ngược thành 'force startups to repeat' trong câu hỏi.",
           "strategyTipVi": "Kiểm tra kỹ động từ khuyết thiếu 'need not' ở đoạn E."
@@ -3242,7 +3946,10 @@
           "exactQuote": "observing live system behavior reveals practical failure modes that theoretical policy memos overlook, allowing officials to draft evidence-based legislation",
           "explanationVi": "Đoạn B giải thích việc quan sát hệ thống chạy thực tế giúp cơ quan quản lý phát hiện những lỗi vận hành thực tiễn mà các bản ghi nhớ chính sách lý thuyết bỏ sót.",
           "paraphrasePairs": [
-            { "questionPhrase": "practical flaws that abstract policy papers miss", "passagePhrase": "practical failure modes that theoretical policy memos overlook" }
+            {
+              "questionPhrase": "practical flaws that abstract policy papers miss",
+              "passagePhrase": "practical failure modes that theoretical policy memos overlook"
+            }
           ],
           "distractorNoteVi": "Các lựa chọn còn lại không phản ánh lợi ích thực nghiệm dành cho cơ quan quản lý ở đoạn B.",
           "strategyTipVi": "Tìm câu cuối của đoạn B bắt đầu bằng 'For regulators themselves'."
@@ -3270,7 +3977,10 @@
           "exactQuote": "poorly resourced sandboxes risk rubber-stamping glossy startup pitches rather than testing operational safety.",
           "explanationVi": "Câu cuối đoạn C cảnh báo các sandbox thiếu nguồn lực có nguy cơ đóng dấu thông qua dễ dãi cho các bài thuyết trình bóng bẩy thay vì kiểm thử an toàn vận hành.",
           "paraphrasePairs": [
-            { "questionPhrase": "approving polished startup proposals", "passagePhrase": "rubber-stamping glossy startup pitches" }
+            {
+              "questionPhrase": "approving polished startup proposals",
+              "passagePhrase": "rubber-stamping glossy startup pitches"
+            }
           ],
           "distractorNoteVi": "Thành ngữ 'rubber-stamping' mang nghĩa phê duyệt qua loa hình thức.",
           "strategyTipVi": "Đọc câu kết đoạn C để hiểu nghĩa của cụm 'rubber-stamping glossy startup pitches'."
@@ -3298,7 +4008,10 @@
           "exactQuote": "agencies inadvertently pick market winners, handing privileged access and public endorsement to well-connected firms while leaving smaller rivals burdened by full statutory compliance.",
           "explanationVi": "Đoạn D nêu giới phê bình lo ngại ủy ban chọn lọc vô tình chọn ra kẻ thắng trên thị trường, trao đặc quyền cho công ty có quan hệ tốt trong khi đối thủ nhỏ vẫn gánh toàn bộ nghĩa vụ luật định.",
           "paraphrasePairs": [
-            { "questionPhrase": "shoulder full legal compliance", "passagePhrase": "burdened by full statutory compliance" }
+            {
+              "questionPhrase": "shoulder full legal compliance",
+              "passagePhrase": "burdened by full statutory compliance"
+            }
           ],
           "distractorNoteVi": "Phương án C ngược với đoạn C (nhà đầu tư tin tưởng hơn nhờ giám sát cơ quan nhà nước).",
           "strategyTipVi": "Tìm cụm 'pick market winners' ở đoạn D."
@@ -3326,7 +4039,10 @@
           "exactQuote": "Cross-border networks such as the Global Financial Innovation Network now coordinate multi-jurisdiction testing so startups need not repeat identical safety audits in five capitals simultaneously.",
           "explanationVi": "Đoạn E nêu Mạng lưới Đổi mới Tài chính Toàn cầu (GFIN) điều phối thử nghiệm đa khu vực pháp lý để tránh lặp lại kiểm định an toàn giống nhau ở nhiều thủ đô.",
           "paraphrasePairs": [
-            { "questionPhrase": "avoid duplicate audits", "passagePhrase": "need not repeat identical safety audits" }
+            {
+              "questionPhrase": "avoid duplicate audits",
+              "passagePhrase": "need not repeat identical safety audits"
+            }
           ],
           "distractorNoteVi": "Phương án A mô tả biện pháp bảo vệ người dùng bên trong từng sandbox ở đoạn B.",
           "strategyTipVi": "Định vị tên 'Global Financial Innovation Network' ở đoạn E."

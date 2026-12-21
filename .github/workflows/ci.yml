@@ -46,6 +46,9 @@ jobs:
       - name: Lint source code
         run: npm run lint
 
+      - name: Build learning data used by content tests
+        run: npm run build:data -- --strict
+
       - name: Run unit, integration, D1 adapter and auth tests
         run: npm test
 

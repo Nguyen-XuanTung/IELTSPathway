@@ -802,7 +802,7 @@
         "number": 12,
         "type": "short_answer",
         "instructionVi": "Trả lời câu hỏi ngắn bằng tối đa 2 từ lấy từ bài đọc.",
-        "prompt": "What pests can poorly maintained bioswales accidentally encourage?",
+        "prompt": "Which pest may breed in poorly maintained bioswales?",
         "wordLimit": 2,
         "acceptedAnswers": [
           "mosquito",
@@ -827,11 +827,12 @@
         "number": 13,
         "type": "short_answer",
         "instructionVi": "Trả lời câu hỏi ngắn bằng tối đa 3 từ lấy từ bài đọc.",
-        "prompt": "What two financial advantages do commercial property owners gain when they add permeable features or rain cisterns?",
+        "prompt": "Besides lower flood-insurance premiums, what financial benefit do commercial property owners receive for adding permeable features?",
         "wordLimit": 3,
         "acceptedAnswers": [
-          "rebates and premiums",
-          "fee rebates"
+          "municipal fee rebates",
+          "fee rebates",
+          "rebates"
         ],
         "evidence": {
           "paragraphLabel": "G",
@@ -847,7 +848,7 @@
               "passagePhrase": "fee rebates alongside lower flood-insurance premiums"
             }
           ],
-          "distractorNoteVi": "Cẩn thận giới hạn tối đa 3 từ: nếu chép nguyên cụm longer có thể vượt quá số từ cho phép.",
+          "distractorNoteVi": "Câu hỏi đã nêu sẵn phí bảo hiểm (premiums), nên đáp án là khoản còn lại.",
           "strategyTipVi": "Tìm cụm verb receive ở câu cuối đoạn G để lấy danh từ ngắn gọn đúng giới hạn 3 từ."
         }
       }
@@ -1501,17 +1502,17 @@
         "number": 7,
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau là TRUE, FALSE hay NOT GIVEN.",
-        "prompt": "Singapore has already retrofitted every hillside apartment block in the city with exterior elevators.",
+        "prompt": "Singapore has spent more than Tokyo on barrier-free subway stations.",
         "acceptedAnswers": [
           "NOT GIVEN"
         ],
         "evidence": {
           "paragraphLabel": "C",
           "exactQuote": null,
-          "explanationVi": "Đoạn C có nhắc Singapore đầu tư vào ga tàu điện ngầm không rào cản và nêu khó khăn khi cải tạo khu đồi dốc cũ, nhưng không hề nói Singapore đã lắp thang máy ngoài trời cho toàn bộ chung cư trên đồi.",
+          "explanationVi": "Đoạn C nói cả Tokyo và Singapore đều đầu tư mạnh vào ga tàu điện ngầm không rào cản, nhưng không so nơi nào chi nhiều hơn.",
           "paraphrasePairs": [],
-          "distractorNoteVi": "Cụm steep hillside districts và Singapore đều xuất hiện ở đoạn C nhưng không gắn với chi tiết exterior elevators.",
-          "strategyTipVi": "Chú ý từ tuyệt đối every và danh từ cụ thể exterior elevators không có trong văn bản."
+          "distractorNoteVi": "Hai thành phố được nhắc cạnh nhau với cùng một việc, bài không hề so sánh mức chi.",
+          "strategyTipVi": "Cụm have invested heavily nói về cả hai nơi, không phải so sánh."
         }
       },
       {
@@ -1519,14 +1520,14 @@
         "number": 8,
         "type": "tfng",
         "instructionVi": "Xác định nhận định sau là TRUE, FALSE hay NOT GIVEN.",
-        "prompt": "Suburban councils wait until residents lose their driver's licences before offering any alternative transport.",
+        "prompt": "Older suburban residents can use on-demand neighbourhood shuttles free of charge.",
         "acceptedAnswers": [
           "NOT GIVEN"
         ],
         "evidence": {
           "paragraphLabel": "F",
           "exactQuote": "Older homeowners who surrender driving licences in car-oriented suburbs suddenly face steep barriers reaching hospital appointments or fresh food markets, prompting planners to deploy on-demand neighbourhood shuttles",
-          "explanationVi": "Đoạn F chỉ nói thực tế người cao tuổi bỏ bằng lái gặp khó khăn nên nhà quy hoạch triển khai xe trung chuyển, bài không nói hội đồng cố ý chờ đợi đến lúc đó mới hành động.",
+          "explanationVi": "Đoạn F nói nhà quy hoạch triển khai xe trung chuyển gọi theo yêu cầu cho người cao tuổi không còn lái xe, nhưng không nói có thu tiền hay không.",
           "paraphrasePairs": [
             {
               "questionPhrase": "lose their driver's licences",
@@ -1537,8 +1538,8 @@
               "passagePhrase": "on-demand neighbourhood shuttles"
             }
           ],
-          "distractorNoteVi": "Không suy diễn prompting planners thành chính sách trì hoãn có chủ đích.",
-          "strategyTipVi": "Kiểm tra xem bài có nói về thời điểm hoặc ý định trì hoãn của hội đồng địa phương hay không."
+          "distractorNoteVi": "Xe trung chuyển có thật trong bài, nhưng giá vé thì không được nhắc.",
+          "strategyTipVi": "Tìm riêng thông tin về tiền vé trước khi chọn."
         }
       },
       {
@@ -2038,7 +2039,7 @@
         "number": 12,
         "type": "short_answer",
         "instructionVi": "Trả lời câu hỏi ngắn bằng tối đa 3 từ lấy từ bài đọc.",
-        "prompt": "What urban project in Seoul is cited in paragraph G as evidence that removing highways cuts vehicle counts?",
+        "prompt": "Which urban project in Seoul provides evidence that removing highways cuts vehicle counts?",
         "wordLimit": 3,
         "acceptedAnswers": [
           "Cheonggyecheon restoration",
@@ -2444,11 +2445,11 @@
         "number": 12,
         "type": "short_answer",
         "instructionVi": "Trả lời câu hỏi ngắn bằng tối đa 3 từ lấy từ bài đọc.",
-        "prompt": "Why do municipal land trusts sometimes help pay for early dockland decontamination?",
+        "prompt": "What do municipal land trusts hope to gain by helping to pay for early dockland decontamination?",
         "wordLimit": 3,
         "acceptedAnswers": [
           "property tax revenues",
-          "long-term tax revenues"
+          "tax revenues"
         ],
         "evidence": {
           "paragraphLabel": "B",
@@ -2461,7 +2462,7 @@
             }
           ],
           "distractorNoteVi": "Không chép cụm upfront land preparation costs vì đó là trở ngại ở vế trước.",
-          "strategyTipVi": "Cấu trúc to unlock... trả lời trực tiếp cho câu hỏi mục đích Why."
+          "strategyTipVi": "Cụm to unlock nêu thẳng mục đích, tức điều họ muốn đạt được."
         }
       },
       {
@@ -3298,24 +3299,25 @@
         "number": 13,
         "type": "short_answer",
         "instructionVi": "Trả lời câu hỏi ngắn bằng tối đa 3 từ lấy từ bài đọc.",
-        "prompt": "What two higher-skilled factory roles can vocational colleges prepare rural youth to enter?",
+        "prompt": "Besides maintenance, what higher-skilled factory role can vocational colleges prepare rural youth for?",
         "wordLimit": 3,
         "acceptedAnswers": [
-          "maintenance and quality-control",
-          "maintenance, quality-control roles"
+          "quality control",
+          "quality-control",
+          "quality-control roles"
         ],
         "evidence": {
           "paragraphLabel": "E",
           "exactQuote": "Coordinating provincial vocational colleges with local manufacturers equips incoming rural youth for higher-skilled maintenance and quality-control roles rather than dead-end manual shifts.",
-          "explanationVi": "Đoạn E cho biết trường nghề địa phương giúp thanh niên nông thôn chuẩn bị cho các vị trí bảo trì và kiểm soát chất lượng (maintenance and quality-control).",
+          "explanationVi": "Đoạn E cho biết trường nghề địa phương giúp thanh niên nông thôn chuẩn bị cho vị trí bảo trì và kiểm soát chất lượng (maintenance and quality-control roles).",
           "paraphrasePairs": [
             {
               "questionPhrase": "prepare rural youth",
               "passagePhrase": "equips incoming rural youth"
             }
           ],
-          "distractorNoteVi": "Không trả lời manual shifts vì đó là công việc giản đơn ít cơ hội phát triển được đặt sau rather than.",
-          "strategyTipVi": "Nhờ dấu gạch nối trong quality-control, cụm maintenance and quality-control vừa đúng 3 từ."
+          "distractorNoteVi": "Không trả lời manual shifts, vì đó là việc tay chân ít cơ hội, đứng sau rather than.",
+          "strategyTipVi": "Câu hỏi đã nêu sẵn maintenance, nên tìm từ nối với nó bằng and."
         }
       }
     ]
@@ -3688,11 +3690,11 @@
         "number": 12,
         "type": "short_answer",
         "instructionVi": "Trả lời câu hỏi ngắn bằng tối đa 2 từ lấy từ bài đọc.",
-        "prompt": "What two spent parts from shared e-scooters must companies recycle under new city tender rules in paragraph G?",
+        "prompt": "Which used part of shared e-scooters must companies recycle under new city tender rules?",
         "wordLimit": 2,
         "acceptedAnswers": [
           "lithium-ion cells",
-          "batteries"
+          "cells"
         ],
         "evidence": {
           "paragraphLabel": "G",

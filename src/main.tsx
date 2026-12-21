@@ -1,19 +1,24 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import "./styles/theme.css";
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "@fontsource-variable/source-sans-3/wght.css";
+import "@fontsource-variable/literata/wght.css";
+import "@fontsource/alegreya-sans/latin-800.css";
+import "@fontsource/alegreya-sans/vietnamese-800.css";
+import "./styles/app.css";
 import { App } from "./App";
+import { applyAppearance } from "./lib/prefs";
+import { initStore } from "./lib/store";
 
-ReactDOM.createRoot(document.getElementById("root")!).render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>,
-);
+void initStore().then(() => {
+  applyAppearance();
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyAppearance);
+  createRoot(document.getElementById("root")!).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  );
+});
 
-if (
-  "serviceWorker" in navigator &&
-  (import.meta as unknown as { env?: { PROD?: boolean } }).env?.PROD
-) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("/sw.js").catch(() => undefined);
-  });
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  addEventListener("load", () => void navigator.serviceWorker.register("/sw.js").catch(() => undefined));
 }

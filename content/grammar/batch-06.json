@@ -469,7 +469,7 @@
     "version": 1,
     "category": "vietnamese_traps",
     "estimatedMinutes": 20,
-    "explanationVi": "Khi muốn nâng band điểm Grammatical Range lên 6.5 hoặc 7.0, nhiều bạn rất thích dùng cụm rút gọn ở đầu câu như 'Looking at the chart, ...', 'By investing in schools, ...', hoặc 'Faced with rising costs, ...'. Tuy nhiên, một lỗi rất phổ biến là chủ ngữ đứng ngay sau dấu phẩy lại KHÔNG phải là đối tượng thực hiện hành động ở cụm đầu câu. Ví dụ, nếu bạn viết 'Looking at the graph, car sales doubled in 2015', câu này vô tình nói rằng 'doanh số xe hơi tự nhìn vào biểu đồ'! Lỗi này gọi là bổ ngữ lơ lửng (dangling modifier). Quy tắc vàng rất đơn giản: bất kỳ cụm rút gọn nào đứng đầu câu (V-ing, V-ed/V3, Having + V3, After/By + V-ing) đều mặc định chia sẻ chung chủ ngữ với mệnh đề chính ngay sau dấu phẩy. Để sửa, bạn có hai cách: (1) Đổi chủ ngữ sau dấu phẩy thành đúng đối tượng thực hiện hành động ('Looking at the graph, we can see that...'), hoặc (2) Chuyển cụm đầu câu thành mệnh đề đầy đủ có chủ ngữ riêng ('When one examines the graph, it is clear that...').",
+    "explanationVi": "Khi muốn câu văn đa dạng hơn, nhiều bạn rất thích dùng cụm rút gọn ở đầu câu như 'Looking at the chart, ...', 'By investing in schools, ...', hoặc 'Faced with rising costs, ...'. Tuy nhiên, một lỗi rất phổ biến là chủ ngữ đứng ngay sau dấu phẩy lại KHÔNG phải là đối tượng thực hiện hành động ở cụm đầu câu. Ví dụ, nếu bạn viết 'Looking at the graph, car sales doubled in 2015', câu này vô tình nói rằng 'doanh số xe hơi tự nhìn vào biểu đồ'! Lỗi này gọi là bổ ngữ lơ lửng (dangling modifier). Quy tắc vàng rất đơn giản: bất kỳ cụm rút gọn nào đứng đầu câu (V-ing, V-ed/V3, Having + V3, After/By + V-ing) đều mặc định chia sẻ chung chủ ngữ với mệnh đề chính ngay sau dấu phẩy. Để sửa, bạn có hai cách: (1) Đổi chủ ngữ sau dấu phẩy thành đúng đối tượng thực hiện hành động ('Looking at the graph, we can see that...'), hoặc (2) Chuyển cụm đầu câu thành mệnh đề đầy đủ có chủ ngữ riêng ('When one examines the graph, it is clear that...').",
     "usageContextVi": "Cực kỳ hữu ích khi viết câu phức rút gọn mệnh đề trong IELTS Writing Task 1 (mở bài hoặc chuyển đoạn) và Task 2 (nêu giải pháp, nguyên nhân, điều kiện).",
     "vietnameseTrapsVi": [
       "Viết 'Looking at the table, the number of tourists increased' khiến chủ ngữ 'number of tourists' bị gắn với hành động 'looking'.",
@@ -786,6 +786,7 @@
       {
         "correct": "Governments frequently invest in highways. Such infrastructure, however, rarely solves inner-city gridlock.",
         "incorrect": "Governments frequently invest in highways. Inner-city gridlock is rarely solved by such infrastructure, however.",
+        "soft": true,
         "analysisVi": "Câu đúng đưa 'Such infrastructure' (nối tiếp 'highways' ở câu trước) lên đầu câu giúp mạch đọc trôi chảy hơn hẳn so với việc đẩy nó xuống cuối câu."
       }
     ],
@@ -1078,7 +1079,8 @@
       {
         "correct": "The more affordable childcare becomes, the more likely parents are to remain in the workforce.",
         "incorrect": "The more childcare becomes affordable, the more parents are likely to remain in the workforce.",
-        "analysisVi": "Tính từ 'affordable' và 'likely' phải được kéo lên đứng ngay sau 'The more' ở đầu mỗi vế, không để rớt lại cuối mệnh đề."
+        "soft": true,
+        "analysisVi": "Cách viết rõ nhất là kéo tính từ affordable và likely lên ngay sau The more. Câu dưới không sai hẳn, nhưng the more parents dễ bị hiểu thành càng nhiều phụ huynh."
       },
       {
         "correct": "The longer students spend on passive scrolling, the lower their attention spans tend to be.",
@@ -1125,7 +1127,7 @@
         "hintVi": "'Automated' là tính từ dài, cần kéo lên đứng ngay sau 'The more'.",
         "options": [
           "The more automated customer services become",
-          "The more customer services become automated",
+          "The more automated become customer services",
           "More automated customer services become"
         ],
         "correctAnswer": "The more automated customer services become",
@@ -1149,7 +1151,7 @@
         "questionVi": "Khi tính từ là 'reliant' (phụ thuộc), ta đặt nó ở vị trí nào trong mệnh đề so sánh kép?",
         "options": [
           "Ngay sau 'The more' (The more reliant young people become on GPS...)",
-          "Ở cuối mệnh đề (The more young people become reliant on GPS...)",
+          "Ở cuối mệnh đề (The more young people become on GPS reliant...)",
           "Sau chủ ngữ (Young people the more reliant become on GPS...)"
         ],
         "correctAnswer": "Ngay sau 'The more' (The more reliant young people become on GPS...)",
@@ -1229,11 +1231,13 @@
       {
         "correct": "Writing: Moreover, subsidizing rail travel encourages commuters to abandon private vehicles.",
         "incorrect": "Writing: Plus, subsidizing rail travel is awesome because it makes people stop driving.",
+        "soft": true,
         "analysisVi": "'Plus,' và tính từ 'awesome' mang văn phong hội thoại thân mật, không phù hợp với bài luận IELTS Task 2. Phải đổi sang 'Moreover,' và từ ngữ học thuật."
       },
       {
         "correct": "Speaking Part 3: Public libraries are definitely still useful. Having said that, they do need more modern study spaces.",
         "incorrect": "Speaking Part 3: Public libraries remain beneficial. Nevertheless, it is imperative that they modernize their facilities. In conclusion, they are vital.",
+        "soft": true,
         "analysisVi": "Câu trả lời Speaking nếu nhồi 'Nevertheless', 'it is imperative' và 'In conclusion' sẽ nghe gượng gạo như đọc diễn văn; dùng 'Having said that,' tự nhiên và trôi chảy hơn nhiều."
       }
     ],
@@ -1262,7 +1266,7 @@
           "Conversely, it is evident that"
         ],
         "correctAnswer": "Having said that",
-        "explanationVi": "'Having said that' là cụm nối chuyển ý tự nhiên, đạt điểm cao trong Speaking để chỉ sự tương phản nhẹ nhàng."
+        "explanationVi": "'Having said that' là cụm nối chuyển ý tự nhiên, hợp dùng trong Speaking để chỉ sự tương phản nhẹ nhàng."
       },
       {
         "id": "ge-3",

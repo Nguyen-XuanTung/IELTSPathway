@@ -33,7 +33,12 @@ export default tseslint.config(
         caches: "readonly",
         URL: "readonly",
         fetch: "readonly",
+        setTimeout: "readonly",
       },
     },
+  },
+  {
+    files: ["public/theme.js"],
+    languageOptions: { globals: { localStorage: "readonly", matchMedia: "readonly", document: "readonly" } },
   },
 );

@@ -1,204 +1,155 @@
-import { lazy, Suspense } from "react";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
-import { AppProvider, useAppContext } from "./context/AppContext";
-import { AppShell } from "./components/layout/AppShell";
-import { LoginView } from "./components/auth/LoginView";
-import { DashboardPage } from "./pages/DashboardPage";
-import { StudyPlanPage } from "./pages/StudyPlanPage";
-import { DiagnosticPage } from "./pages/DiagnosticPage";
+import { lazy, Suspense, type ComponentType } from "react";
+import { BrowserRouter, Navigate, Route, Routes, useParams } from "react-router-dom";
+import { Home } from "./features/Home";
+import { Shell } from "./features/Shell";
+import { Head, Loading, Page } from "./ui/kit";
+import { Guard } from "./ui/Guard";
+import { LookupProvider } from "./ui/Lookup";
 
-const SmartPracticePage = lazy(() =>
-  import("./pages/SmartPracticePage").then((m) => ({ default: m.SmartPracticePage })),
-);
-const BandBoosterPage = lazy(() =>
-  import("./pages/BandBoosterPage").then((m) => ({ default: m.BandBoosterPage })),
-);
-const MyPlaybookPage = lazy(() =>
-  import("./pages/MyPlaybookPage").then((m) => ({ default: m.MyPlaybookPage })),
-);
-const ExamPrepHubPage = lazy(() =>
-  import("./pages/ExamPrepHubPage").then((m) => ({ default: m.ExamPrepHubPage })),
-);
-const MySpacePage = lazy(() =>
-  import("./pages/MySpacePage").then((m) => ({ default: m.MySpacePage })),
-);
-const EnglishDiscoveryPages = lazy(() =>
-  import("./pages/EnglishDiscoveryPages").then((m) => ({ default: m.EnglishDiscoveryPages })),
-);
+const page = <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) =>
+  lazy(() => load().then((m) => ({ default: m[name] })));
 
-const GrammarAcademyPage = lazy(() =>
-  import("./pages/GrammarAcademyPage").then((m) => ({ default: m.GrammarAcademyPage })),
-);
-const GrammarLessonPage = lazy(() =>
-  import("./pages/GrammarLessonPage").then((m) => ({ default: m.GrammarLessonPage })),
-);
-const VocabularyAcademyPage = lazy(() =>
-  import("./pages/VocabularyAcademyPage").then((m) => ({ default: m.VocabularyAcademyPage })),
-);
-const FlashcardsPage = lazy(() =>
-  import("./pages/FlashcardsPage").then((m) => ({ default: m.FlashcardsPage })),
-);
-const WritingTask1Page = lazy(() =>
-  import("./pages/WritingPages").then((m) => ({ default: m.WritingTask1Page })),
-);
-const WritingTask2Page = lazy(() =>
-  import("./pages/WritingPages").then((m) => ({ default: m.WritingTask2Page })),
-);
-const WritingWorkspacePage = lazy(() =>
-  import("./pages/WritingPages").then((m) => ({ default: m.WritingWorkspacePage })),
-);
-const WritingReviewPage = lazy(() =>
-  import("./pages/WritingPages").then((m) => ({ default: m.WritingReviewPage })),
-);
-const SentenceParagraphLabPage = lazy(() =>
-  import("./pages/SentenceParagraphLabPage").then((m) => ({
-    default: m.SentenceParagraphLabPage,
-  })),
-);
-const ReadingAcademyPage = lazy(() =>
-  import("./pages/ReadingPages").then((m) => ({ default: m.ReadingAcademyPage })),
-);
-const ReadingWorkspacePage = lazy(() =>
-  import("./pages/ReadingPages").then((m) => ({ default: m.ReadingWorkspacePage })),
-);
-const SpeakingPart1Page = lazy(() =>
-  import("./pages/SpeakingPages").then((m) => ({ default: m.SpeakingPart1Page })),
-);
-const SpeakingPart2Page = lazy(() =>
-  import("./pages/SpeakingPages").then((m) => ({ default: m.SpeakingPart2Page })),
-);
-const SpeakingPart3Page = lazy(() =>
-  import("./pages/SpeakingPages").then((m) => ({ default: m.SpeakingPart3Page })),
-);
-const SpeakingStudioPage = lazy(() =>
-  import("./pages/SpeakingPages").then((m) => ({ default: m.SpeakingStudioPage })),
-);
-const PronunciationLabPage = lazy(() =>
-  import("./pages/SpeakingPages").then((m) => ({ default: m.PronunciationLabPage })),
-);
-const TopicEncyclopediaPage = lazy(() =>
-  import("./pages/TopicAndPracticePages").then((m) => ({ default: m.TopicEncyclopediaPage })),
-);
-const TopicDetailPage = lazy(() =>
-  import("./pages/TopicAndPracticePages").then((m) => ({ default: m.TopicDetailPage })),
-);
-const PracticeBankPage = lazy(() =>
-  import("./pages/TopicAndPracticePages").then((m) => ({ default: m.PracticeBankPage })),
-);
-const MockTestsPage = lazy(() =>
-  import("./pages/ReviewAndMockPages").then((m) => ({ default: m.MockTestsPage })),
-);
-const AiTutorPage = lazy(() =>
-  import("./pages/ReviewAndMockPages").then((m) => ({ default: m.AiTutorPage })),
-);
-const ErrorNotebookPage = lazy(() =>
-  import("./pages/ReviewAndMockPages").then((m) => ({ default: m.ErrorNotebookPage })),
-);
-const ProgressAnalyticsPage = lazy(() =>
-  import("./pages/ReviewAndMockPages").then((m) => ({ default: m.ProgressAnalyticsPage })),
-);
-const StudyHistoryPage = lazy(() =>
-  import("./pages/UtilityPages").then((m) => ({ default: m.StudyHistoryPage })),
-);
-const BookmarksPage = lazy(() =>
-  import("./pages/UtilityPages").then((m) => ({ default: m.BookmarksPage })),
-);
-const PersonalNotesPage = lazy(() =>
-  import("./pages/UtilityPages").then((m) => ({ default: m.PersonalNotesPage })),
-);
-const SearchPage = lazy(() =>
-  import("./pages/UtilityPages").then((m) => ({ default: m.SearchPage })),
-);
-const SettingsPage = lazy(() =>
-  import("./pages/UtilityPages").then((m) => ({ default: m.SettingsPage })),
-);
+const listening = () => import("./features/Listening");
+const reading = () => import("./features/Reading");
+const readingWork = () => import("./features/ReadingWork");
+const writing = () => import("./features/Writing");
+const writingWork = () => import("./features/WritingWork");
+const speaking = () => import("./features/Speaking");
+const vocabulary = () => import("./features/Vocabulary");
+const words = () => import("./features/Words");
+const grammar = () => import("./features/Grammar");
+const drills = () => import("./features/practice/Mcqs");
+const tests = () => import("./features/Tests");
+const topics = () => import("./features/Topics");
+const explore = () => import("./features/Explore");
+const review = () => import("./features/Review");
 
-function AuthGate({ children }: { children: React.ReactNode }) {
-  const { authStatus } = useAppContext();
+const WritingTasks = lazy(() => writing().then((m) => ({ default: m.WritingTasks })));
+const SpeakingPart = lazy(() => speaking().then((m) => ({ default: m.SpeakingPart })));
 
-  if (authStatus.loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-[var(--bg-canvas)] text-sm text-[var(--ink-secondary)]">
-        Đang kiểm tra phiên đăng nhập...
-      </div>
-    );
-  }
+const ROUTES: [path: string, Component: ComponentType][] = [
+  ["/listening", page(listening, "Listening")],
+  ["/listening/dang", page(listening, "ListeningTypes")],
+  ["/listening/dang/:type", page(listening, "ListeningType")],
+  ["/listening/bai", page(listening, "ListeningParts")],
+  ["/listening/chinh-ta", page(listening, "DictationHome")],
+  ["/listening/:id", page(listening, "ListeningPage")],
 
-  if (authStatus.authRequired && !authStatus.authenticated) {
-    return <LoginView configured={authStatus.configured} />;
-  }
+  ["/reading", page(reading, "Reading")],
+  ["/reading/dang/:type", page(reading, "ReadingType")],
+  ["/reading/bai", page(reading, "Passages")],
+  ["/reading/ky-nang", page(reading, "ReadingSkills")],
+  ["/reading/:id", page(readingWork, "ReadingPassage")],
 
-  return <AppShell>{children}</AppShell>;
+  ["/writing", page(writing, "Writing")],
+  ["/writing/bai-cua-toi", page(writing, "MyWriting")],
+  ["/writing/y-tuong", page(writing, "Ideas")],
+  ["/writing/y-tuong/:id", page(writing, "IdeaTopic")],
+  ["/writing/bo-cuc", page(writing, "Frames")],
+  ["/writing/cau", page(writing, "SentenceLab")],
+  ["/writing/dien-dat", page(writing, "Expressions")],
+  ["/writing/dien-dat/:id", page(writing, "ExpressionGroup")],
+  ["/writing/loi-thuong-gap", page(writing, "CommonMistakes")],
+  ["/writing/lap-luan", page(writingWork, "Argue")],
+  ["/writing/thu", page(writingWork, "Letters")],
+  ["/writing/thu/:id", page(writingWork, "LetterPage")],
+  ["/writing/:id", page(writingWork, "WritingPage")],
+
+  ["/speaking", page(speaking, "Speaking")],
+  ["/speaking/phan-xa", page(speaking, "Reflex")],
+  ["/speaking/nhai-cau", page(speaking, "Shadowing")],
+  ["/speaking/phat-am", page(speaking, "Pronunciation")],
+  ["/speaking/go-bi", page(speaking, "RescueKit")],
+  ["/speaking/chuyen-cua-minh", page(speaking, "MyStories")],
+  ["/speaking/mo-rong", page(speaking, "BuildAnswer")],
+  ["/speaking/cach-noi", page(speaking, "Ways")],
+  ["/speaking/:id", page(speaking, "SpeakingPage")],
+
+  ["/vocabulary", page(vocabulary, "Vocabulary")],
+  ["/vocabulary/hoc-ky", page(words, "Words")],
+  ["/vocabulary/thong-dung", page(words, "CommonWords")],
+  ["/vocabulary/thong-dung/:band", page(words, "CommonWords")],
+  ["/vocabulary/chu-de/:topic", page(vocabulary, "VocabTopic")],
+  ["/vocabulary/chu-de/:topic/:id", page(vocabulary, "VocabWord")],
+  ["/vocabulary/cum-tu", page(vocabulary, "PhraseTopics")],
+  ["/vocabulary/cum-tu/:topic", page(vocabulary, "PhraseTopic")],
+  ["/vocabulary/:id", page(words, "WordPage")],
+
+  ["/grammar", page(grammar, "Grammar")],
+  ["/grammar/:id", page(grammar, "GrammarPage")],
+  ["/bai-tap/:skill", page(drills, "DrillSets")],
+  ["/bai-tap/:skill/:n", page(drills, "DrillPage")],
+
+  ["/tests", page(tests, "Tests")],
+  ["/tests/dinh-dang", page(tests, "TestFormat")],
+  ["/tests/ket-qua", page(tests, "Results")],
+  ["/tests/reading/:id", page(readingWork, "ReadingTest")],
+  ["/tests/listening/:id", page(listening, "ListeningTest")],
+  ["/tests/writing/:n", page(tests, "WritingTest")],
+  ["/tests/speaking/:n", page(tests, "SpeakingTest")],
+
+  ["/topics", page(topics, "Topics")],
+  ["/topics/:id", page(topics, "TopicPage")],
+  ["/explore", page(explore, "Explore")],
+  ["/explore/tinh-huong", page(() => import("./features/Learn"), "Learn")],
+  ["/explore/tinh-huong/:id", page(() => import("./features/UnitPage"), "UnitPage")],
+  ["/explore/kho/:kind", page(explore, "ExploreList")],
+  ["/explore/truyen-dai", page(explore, "Serials")],
+  ["/explore/video", page(explore, "Videos")],
+  ["/explore/:id", page(explore, "ArticlePage")],
+
+  ["/review", page(review, "ReviewHome")],
+  ["/review/session", page(review, "ReviewSession")],
+  ["/saved", page(review, "Saved")],
+  ["/saved/so-loi", page(review, "Mistakes")],
+  ["/settings", page(() => import("./features/Settings"), "Settings")],
+];
+
+/** Đường dẫn của phiên bản cũ, giữ lại để liên kết từ LifeHub và dấu trang không bị hỏng. */
+const MOVED: [from: string, to: string][] = [
+  ["/today", "/"], ["/me", "/"], ["/train", "/"], ["/practice", "/"], ["/playbook", "/writing"], ["/playbook/:section", "/writing"], ["/exam-prep", "/tests"], ["/mock-tests", "/tests"], ["/diagnostic", "/tests"], ["/band-booster", "/tests"],
+  ["/analytics", "/tests/ket-qua"], ["/history", "/tests/ket-qua"], ["/study-plan", "/"], ["/search", "/"], ["/ielts", "/tests"], ["/ai-tutor", "/writing"], ["/bookmarks", "/saved"], ["/notes", "/saved"], ["/errors", "/saved/so-loi"], ["/saved/bai-viet", "/writing/bai-cua-toi"], ["/flashcards", "/review"],
+  ["/learn", "/explore/tinh-huong"], ["/learn/:id", "/explore/tinh-huong/:id"], ["/words", "/vocabulary"], ["/words/thong-dung", "/vocabulary/thong-dung"], ["/words/:id", "/vocabulary/:id"], ["/listen", "/listening"], ["/read", "/explore"], ["/speak", "/speaking"], ["/write", "/writing"],
+  ["/reading/workspace/:id", "/reading/:id"], ["/writing/workspace", "/writing"], ["/writing/workspace/:kind/:id", "/writing/:id"], ["/writing/review", "/writing/bai-cua-toi"], ["/writing/review/:x", "/writing/bai-cua-toi"], ["/writing/sentence-lab", "/writing/cau"],
+  ["/speaking/studio", "/speaking"], ["/speaking/pronunciation", "/speaking/phat-am"],
+  ["/discover", "/explore"], ["/discover/stories", "/explore/kho/story"], ["/discover/story/:id", "/explore/:id"], ["/discover/serials", "/explore/truyen-dai"], ["/discover/serial/:id/:n", "/explore/truyen-dai"], ["/discover/world", "/explore/kho/world"], ["/discover/world/:id", "/explore/:id"], ["/discover/what-if", "/explore/kho/whatif"], ["/discover/what-if/:id", "/explore/:id"], ["/discover/videos", "/explore/video"], ["/discover/video/:id", "/explore/video"], ["/discover/phrases", "/vocabulary/cum-tu"], ["/discover/shadowing", "/speaking/nhai-cau"], ["/discover/retell", "/speaking/phan-xa"], ["/discover/think", "/speaking/phan-xa"], ["/discover/exercises", "/bai-tap/vocabulary"], ["/discover/collections", "/saved"],
+];
+
+function Moved({ to }: { to: string }) {
+  const params = useParams();
+  return <Navigate replace to={to.replace(/:(\w+)/g, (_, k: string) => params[k] ?? "")} />;
+}
+
+function NotFound() {
+  return (
+    <Page>
+      <Head title="Không có trang này">Đường dẫn có thể đã đổi trong bản mới. <a className="link" href="/">Về trang chủ</a></Head>
+    </Page>
+  );
 }
 
 export function App() {
   return (
     <BrowserRouter>
-      <AppProvider>
-        <AuthGate>
-          <Suspense fallback={<div className="p-6 text-sm text-[var(--ink-secondary)]">Đang tải trang học...</div>}>
-            <Routes>
-              <Route path="/" element={<DashboardPage />} />
-              <Route path="/exam-prep" element={<ExamPrepHubPage />} />
-              <Route path="/me" element={<MySpacePage />} />
-              <Route path="/discover" element={<EnglishDiscoveryPages viewMode="hub" />} />
-              <Route path="/discover/videos" element={<EnglishDiscoveryPages viewMode="videos" />} />
-              <Route path="/discover/video/:id" element={<EnglishDiscoveryPages viewMode="video_detail" />} />
-              <Route path="/discover/stories" element={<EnglishDiscoveryPages viewMode="stories" />} />
-              <Route path="/discover/story/:id" element={<EnglishDiscoveryPages viewMode="story_detail" />} />
-              <Route path="/discover/serials" element={<EnglishDiscoveryPages viewMode="serials" />} />
-              <Route path="/discover/serial/:seriesId/:chapterNumber" element={<EnglishDiscoveryPages viewMode="serial_detail" />} />
-              <Route path="/discover/world" element={<EnglishDiscoveryPages viewMode="world" />} />
-              <Route path="/discover/world/:id" element={<EnglishDiscoveryPages viewMode="world_detail" />} />
-              <Route path="/discover/what-if" element={<EnglishDiscoveryPages viewMode="what_if" />} />
-              <Route path="/discover/what-if/:id" element={<EnglishDiscoveryPages viewMode="what_if_detail" />} />
-              <Route path="/discover/think" element={<EnglishDiscoveryPages viewMode="think" />} />
-              <Route path="/discover/shadowing" element={<EnglishDiscoveryPages viewMode="shadowing" />} />
-              <Route path="/discover/retell" element={<EnglishDiscoveryPages viewMode="retell" />} />
-              <Route path="/discover/phrases" element={<EnglishDiscoveryPages viewMode="phrases" />} />
-              <Route path="/discover/exercises" element={<EnglishDiscoveryPages viewMode="exercises" />} />
-              <Route path="/discover/collections" element={<EnglishDiscoveryPages viewMode="collections" />} />
-              <Route path="/playbook" element={<MyPlaybookPage />} />
-              <Route path="/playbook/:section" element={<MyPlaybookPage />} />
-              <Route path="/train" element={<SmartPracticePage />} />
-              <Route path="/band-booster" element={<BandBoosterPage />} />
-              <Route path="/study-plan" element={<StudyPlanPage />} />
-              <Route path="/diagnostic" element={<DiagnosticPage />} />
-              <Route path="/grammar" element={<GrammarAcademyPage />} />
-              <Route path="/grammar/:id" element={<GrammarLessonPage />} />
-              <Route path="/vocabulary" element={<VocabularyAcademyPage />} />
-              <Route path="/flashcards" element={<FlashcardsPage />} />
-              <Route path="/writing/task-1" element={<WritingTask1Page />} />
-              <Route path="/writing/task-2" element={<WritingTask2Page />} />
-              <Route path="/writing/sentence-lab" element={<SentenceParagraphLabPage />} />
-              <Route path="/writing/workspace" element={<WritingTask1Page />} />
-              <Route path="/writing/workspace/:taskType/:id" element={<WritingWorkspacePage />} />
-              <Route path="/writing/review" element={<WritingReviewPage />} />
-              <Route path="/writing/review/:attemptId" element={<WritingReviewPage />} />
-              <Route path="/reading" element={<ReadingAcademyPage />} />
-              <Route path="/reading/workspace/:id" element={<ReadingWorkspacePage />} />
-              <Route path="/speaking/part-1" element={<SpeakingPart1Page />} />
-              <Route path="/speaking/part-2" element={<SpeakingPart2Page />} />
-              <Route path="/speaking/part-3" element={<SpeakingPart3Page />} />
-              <Route path="/speaking/studio" element={<SpeakingStudioPage />} />
-              <Route path="/speaking/pronunciation" element={<PronunciationLabPage />} />
-              <Route path="/topics" element={<TopicEncyclopediaPage />} />
-              <Route path="/topics/:id" element={<TopicDetailPage />} />
-              <Route path="/practice" element={<PracticeBankPage />} />
-              <Route path="/mock-tests" element={<MockTestsPage />} />
-              <Route path="/ai-tutor" element={<AiTutorPage />} />
-              <Route path="/errors" element={<ErrorNotebookPage />} />
-              <Route path="/analytics" element={<ProgressAnalyticsPage />} />
-              <Route path="/history" element={<StudyHistoryPage />} />
-              <Route path="/bookmarks" element={<BookmarksPage />} />
-              <Route path="/notes" element={<PersonalNotesPage />} />
-              <Route path="/search" element={<SearchPage />} />
-              <Route path="/settings" element={<SettingsPage />} />
-            </Routes>
-          </Suspense>
-        </AuthGate>
-      </AppProvider>
+      <Guard>
+        <LookupProvider>
+          <Shell>
+            <Guard>
+              <Suspense fallback={<Page><Loading /></Page>}>
+                <Routes>
+                  <Route path="/" element={<Home />} />
+                  <Route path="/writing/task-1" element={<WritingTasks key={1} task={1} />} />
+                  <Route path="/writing/task-2" element={<WritingTasks key={2} task={2} />} />
+                  {([1, 2, 3] as const).map((n) => <Route key={n} path={`/speaking/part-${n}`} element={<SpeakingPart key={n} part={n} />} />)}
+                  {ROUTES.map(([path, C]) => <Route key={path} path={path} element={<C />} />)}
+                  {MOVED.map(([from, to]) => <Route key={from} path={from} element={<Moved to={to} />} />)}
+                  <Route path="*" element={<NotFound />} />
+                </Routes>
+              </Suspense>
+            </Guard>
+          </Shell>
+        </LookupProvider>
+      </Guard>
     </BrowserRouter>
   );
 }
-export default App;

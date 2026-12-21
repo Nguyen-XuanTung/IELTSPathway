@@ -1332,7 +1332,7 @@
     ],
     "exampleEn": "There was a steady decline in newspaper sales.",
     "contrastErrorEn": "There was a steadily decline in newspaper sales.",
-    "explanationVi": "Decline ở đây là danh từ đứng sau mạo từ a, vì vậy trước nó phải là tính từ steady. Trạng từ steadily chỉ dùng cho động từ, không đứng trước danh từ.",
+    "explanationVi": "Decline ở đây là danh từ đứng sau mạo từ a, vì vậy trước nó phải là tính từ steady. Trạng từ steadily bổ nghĩa cho động từ (fell steadily), không đứng trước danh từ.",
     "miniCheck": {
       "questionVi": "Chọn cụm đúng để điền sau The city saw a:",
       "options": [
@@ -1496,6 +1496,7 @@
     ],
     "exampleEn": "Higher fuel taxes could discourage car use.",
     "contrastErrorEn": "Higher fuel taxes will definitely stop car use.",
+    "contrastSoft": true,
     "explanationVi": "Trong Task 2, tác động xã hội hiếm khi chắc chắn hoàn toàn nên dùng could để nêu dự đoán thận trọng. Khẳng định tuyệt đối dễ bị xem là thiếu căn cứ.",
     "miniCheck": {
       "questionVi": "Câu nào diễn đạt dự đoán thận trọng phù hợp bài luận học thuật?",
@@ -2803,10 +2804,10 @@
       "options": [
         "such a serious",
         "so a serious",
-        "so serious a"
+        "such serious a"
       ],
       "correctAnswer": "such a serious",
-      "explanationVi": "Phía sau có mạo từ 'a', tính từ 'serious' và danh từ 'problem', nên cụm chuẩn nhất là 'such a serious'."
+      "explanationVi": "Phía sau có mạo từ 'a', tính từ 'serious' và danh từ 'problem', nên dùng 'such a serious'. (Cách viết trang trọng 'so serious a problem' cũng đúng, nhưng ít gặp.)"
     },
     "provenance": "original_practice",
     "validationStatus": "validated"
@@ -3594,9 +3595,9 @@
         "highlight": false
       }
     ],
-    "exampleEn": "Not only do trees cool streets, but they clean air.",
-    "contrastErrorEn": "Not only trees cool streets, but they clean air.",
-    "explanationVi": "Khi trạng từ phủ định 'Not only' đứng đầu câu, ngữ pháp tiếng Anh bắt buộc đảo trợ động từ lên trước chủ ngữ giống cấu trúc câu hỏi. Câu trên mượn đúng 'do' trước 'trees', còn câu dưới thiếu trợ động từ nên không hợp lệ.",
+    "exampleEn": "Not only do trees cool streets, but they also clean the air.",
+    "contrastErrorEn": "Not only trees cool streets, but they also clean the air.",
+    "explanationVi": "Khi 'Not only' đứng đầu câu và nói về cả mệnh đề, phải đảo trợ động từ lên trước chủ ngữ giống câu hỏi. Nếu nó chỉ đi với một danh từ (Not only students but also teachers were invited) thì không đảo. Câu trên mượn đúng 'do' trước 'trees', còn câu dưới thiếu trợ động từ nên không hợp lệ.",
     "miniCheck": {
       "questionVi": "Chọn vế đầu đúng cho câu nhấn mạnh vai trò của thư viện: '_____, but they also offer free internet.'",
       "options": [
@@ -3635,8 +3636,8 @@
         "highlight": true
       }
     ],
-    "exampleEn": "Not only can trains cut smog, but they save time.",
-    "contrastErrorEn": "Not only can trains cut smog, but also can they save.",
+    "exampleEn": "Not only can trains cut smog, but they can also save time.",
+    "contrastErrorEn": "Not only can trains cut smog, but also can they save time.",
     "explanationVi": "Nhiều bạn thấy vế đầu đảo 'can' lên trước 'trains' nên tiện tay đảo luôn 'can' lên trước 'they' ở vế hai. Thực tế chỉ mệnh đề đứng ngay sau 'Not only' mới chịu tác động đảo ngữ, còn sau 'but' vẫn dùng trật tự thông thường.",
     "miniCheck": {
       "questionVi": "Sửa vế thứ hai cho đúng trong câu 'Not only can cycling ease traffic, but also can it boost health.'",
@@ -3814,8 +3815,8 @@
         "highlight": true
       }
     ],
-    "exampleEn": "Reading builds focus, expands words, and lowers stress.",
-    "contrastErrorEn": "Reading builds focus, expands words, and lowering stress.",
+    "exampleEn": "Reading builds focus, expands vocabulary, and lowers stress.",
+    "contrastErrorEn": "Reading builds focus, expands vocabulary, and lowering stress.",
     "explanationVi": "Cả ba hành động đều chung chủ ngữ 'Reading' nên phải cùng chia động từ hiện tại đơn số ít là 'builds', 'expands' và 'lowers'. Câu dưới tự nhiên chuyển mục cuối sang 'lowering' khiến cấu trúc câu bị gãy nhịp.",
     "miniCheck": {
       "questionVi": "Hoàn thành câu đảm bảo cấu trúc song song: 'Urban planning requires expanding transit, preserving parks, and _____.'",
@@ -3942,9 +3943,9 @@
         "highlight": false
       }
     ],
-    "exampleEn": "Rail needs funds; however, it cuts traffic jams.",
-    "contrastErrorEn": "Rail needs funds; while cutting traffic jams.",
-    "explanationVi": "Dấu chấm phẩy chỉ dùng để nối hai câu hoàn chỉnh ngang hàng nhau. Câu dưới sai vì 'while cutting traffic jams' chỉ là cụm phân từ phụ thuộc, thiếu chủ ngữ và động từ chia thì nên không thể đứng sau dấu chấm phẩy.",
+    "exampleEn": "Rail is expensive; however, it cuts traffic jams.",
+    "contrastErrorEn": "Rail is expensive; while cutting traffic jams.",
+    "explanationVi": "Khi nối hai vế, dấu chấm phẩy cần một câu hoàn chỉnh ở mỗi bên. Câu dưới sai vì 'while cutting traffic jams' chỉ là cụm phân từ phụ thuộc, thiếu chủ ngữ và động từ chia thì nên không thể đứng sau dấu chấm phẩy.",
     "miniCheck": {
       "questionVi": "Trường hợp nào được phép dùng dấu chấm phẩy giữa hai phần của câu?",
       "options": [
@@ -4072,6 +4073,7 @@
     ],
     "exampleEn": "Cities banned old vans. These steps cut smog fast.",
     "contrastErrorEn": "Cities banned old vans. This cut smog fast.",
+    "contrastSoft": true,
     "explanationVi": "Dùng 'This' đứng một mình như ở câu dưới không sai hoàn toàn về ngữ pháp cơ bản, nhưng trong bài viết học thuật dễ làm người đọc băn khoăn 'this' chỉ cả hành động hay chỉ xe tải cũ. Ghép thêm danh từ tóm tắt như 'These steps' hay 'This measure' giúp mạch liên kết rõ ràng hơn hẳn.",
     "miniCheck": {
       "questionVi": "Chọn cụm mở đầu câu thứ hai: 'Cities introduced bike lanes and bus subsidies. _____ have eased traffic.'",
@@ -4902,7 +4904,7 @@
     ],
     "exampleEn": "Nearly two-thirds of respondents prefer online courses.",
     "contrastErrorEn": "Nearly two-third of respondents prefers online courses.",
-    "explanationVi": "Phân số có tử số từ 2 trở lên như 'two-thirds' hay 'three-fifths' bắt buộc có 's' ở mẫu số và dấu gạch nối ở giữa. Khác với 'the percentage of', động từ sau phân số phải chia theo danh từ đứng sau 'of': 'respondents' số nhiều đi với 'prefer', còn danh từ không đếm được mới chia số ít.",
+    "explanationVi": "Phân số có tử số từ 2 trở lên như 'two-thirds' hay 'three-fifths' cần 's' ở mẫu số. Dấu gạch nối thường được dùng, nhưng 'two thirds' cũng được chấp nhận. Khác với 'the percentage of', động từ sau phân số phải chia theo danh từ đứng sau 'of': 'respondents' số nhiều đi với 'prefer', còn danh từ không đếm được mới chia số ít.",
     "miniCheck": {
       "questionVi": "Câu nào viết phân số và chia động từ đều đúng?",
       "options": [
@@ -5777,8 +5779,8 @@
       }
     ],
     "exampleEn": "In addition, green parks help lower summer city heat.",
-    "contrastErrorEn": "Besides, green parks lower heat beside tall offices.",
-    "explanationVi": "Hai lỗi phổ biến là nhầm chữ s ở cuối beside với besides, và dùng Besides ở đầu câu đoạn thân bài Task 2 như kiểu văn nói. Khi muốn bổ sung luận điểm trang trọng trong bài viết học thuật, In addition hoặc Furthermore nghe tự nhiên và chuẩn mực hơn nhiều.",
+    "contrastErrorEn": "Beside, green parks help lower summer city heat.",
+    "explanationVi": "Beside (không có s) nghĩa là bên cạnh về vị trí (a park beside the river), không dùng để nối ý. Besides (có s) nối ý được nhưng nghe giống văn nói. Trong bài viết, In addition hoặc Furthermore hợp hơn.",
     "miniCheck": {
       "questionVi": "Từ nối nào phù hợp nhất để bổ sung ý thứ hai trong đoạn thân bài Task 2?",
       "options": [
@@ -5906,6 +5908,7 @@
     ],
     "exampleEn": "Schools need funding. This investment improves literacy.",
     "contrastErrorEn": "Schools need funding. Literacy is important for kids.",
+    "contrastSoft": true,
     "explanationVi": "Trong cặp câu lỗi, câu sau nhảy sang chủ đề mới là literacy mà không nối với funding vừa nhắc ở câu trước. Khi lấy This investment để tóm lại chữ funding rồi mới dẫn ra hệ quả improves literacy, người đọc bám theo mạch ý rất dễ dàng.",
     "miniCheck": {
       "questionVi": "Câu tiếp theo nào nối mạch chủ đề tốt nhất cho câu: Cities are expanding bike-sharing schemes.",
@@ -6162,6 +6165,7 @@
     ],
     "exampleEn": "Moreover, rail subsidies reduce urban air pollution.",
     "contrastErrorEn": "Plus, rail subsidies reduce urban air pollution a lot.",
+    "contrastSoft": true,
     "explanationVi": "Từ nối Plus hay cụm To be honest rất hợp khi trò chuyện trực tiếp, nhưng trong bài viết học thuật Task 2 chúng làm văn phong bị suồng sã. Chuyển sang dùng Moreover, Furthermore hay Consequently giúp bài luận giữ được sắc thái khách quan và mạch lạc.",
     "miniCheck": {
       "questionVi": "Cụm chuyển ý nào phù hợp với bài luận IELTS Writing Task 2?",
@@ -6203,6 +6207,7 @@
     ],
     "exampleEn": "On top of that, cycling saves me time every morning.",
     "contrastErrorEn": "Furthermore, cycling saves me time every morning, sir.",
+    "contrastSoft": true,
     "explanationVi": "Ngược lại với bài viết, nếu khi trả lời Speaking bạn cứ lặp đi lặp lại Furthermore hay In conclusion như đọc văn mẫu thì câu trả lời nghe rất cứng. Dùng On top of that để thêm ý và That being said để chuyển hướng nhẹ nhàng sẽ giúp giọng nói tự nhiên hơn.",
     "miniCheck": {
       "questionVi": "Cụm nào thích hợp nhất khi trả lời câu hỏi Speaking Part 1 về thói quen đọc sách?",

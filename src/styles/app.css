@@ -1,0 +1,289 @@
+@import "tailwindcss";
+
+@source "../**/*.{ts,tsx}";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Bản sắc: quyển vở và tấm bảng của học sinh Việt Nam. Nền sáng là trang giấy với mực tím,
+ * giấy ô ly cho chỗ viết, bảng xanh cho chỗ nghe. Nền tối là chính tấm bảng, chữ phấn.
+ * Tiếng Anh dùng Literata, tiếng Việt và giao diện dùng Source Sans, nên mắt luôn biết
+ * mình đang đọc ngôn ngữ nào. Chữ viết tay (Playwrite VN) chỉ dành cho từ đang học.
+ */
+@font-face {
+  font-family: "Playwrite VN";
+  src: url("../assets/playwrite-vn.woff2") format("woff2");
+  font-display: swap;
+}
+:root {
+  --page: #fbfbfe;
+  --surface: #ffffff;
+  --sunken: #f0eef8;
+  --ink: #22183a;
+  --soft: #585070;
+  --line: #dbd7ea;
+  --accent: #55308d;
+  --accent-ink: #ffffff;
+  --accent-soft: #ece6f8;
+  --mark: #ffe07a;
+  --mark-ink: #33260a;
+  --good: #17684a;
+  --good-soft: #dff2e7;
+  --bad: #b12a38;
+  --bad-soft: #fce7e8;
+  --board: #173b31;
+  --board-line: rgb(243 245 234 / 0.2);
+  --chalk: #f3f5ea;
+  --chalk-soft: #b9cdc0;
+  --chalk-hot: #ffe07a;
+  --oly: #f3f1fa;
+  --oly-strong: #e0dbf0;
+  --shadow: 0 1px 2px rgb(34 24 58 / 0.06), 0 8px 24px -12px rgb(34 24 58 / 0.18);
+  /* Màu biểu đồ: thứ tự cố định, đã kiểm tra phân biệt được khi mù màu. */
+  --c1: #257de0; --c2: #f47230; --c3: #00b894; --c4: #f2a600; --c5: #ee7fac; --c6: #008a17;
+  --m-building: #ece2cf; --m-road: #d9dde3; --m-water: #cfe4f3; --m-green: #d3e9d2; --m-facility: #e6dcef; --m-landmark: #f6dcd1;
+  /* Màu nhận diện của từng phần. Chỉ dùng cho vạch, chấm, chữ nhỏ; đủ tương phản để làm chữ trên nền trang. */
+  --sk-listen: #1d6a52; --sk-read: #2b5795; --sk-write: #55308d; --sk-speak: #a8441f; --sk-vocab: #87570a; --sk-gram: #9b2f5c;
+}
+[data-theme="dark"] {
+  --page: #11221c;
+  --surface: #182d26;
+  --sunken: #0c1914;
+  --ink: #eef1e6;
+  --soft: #adc1b5;
+  --line: #2f483f;
+  --accent: #f4d776;
+  --accent-ink: #1d2817;
+  --accent-soft: #2d4234;
+  --mark: #66571c;
+  --mark-ink: #fff2bd;
+  --good: #8fdcb0;
+  --good-soft: #1c4231;
+  --bad: #f6a69f;
+  --bad-soft: #4a2624;
+  --board: #0a1511;
+  --board-line: rgb(243 245 234 / 0.16);
+  --oly: #1b3029;
+  --oly-strong: #243d34;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 10px 28px -12px rgb(0 0 0 / 0.6);
+  --c1: #338ced; --c2: #e76624; --c3: #00a888; --c4: #d28e05; --c5: #e24d8b; --c6: #0aac23;
+  --m-building: #453c2c; --m-road: #394452; --m-water: #1d4159; --m-green: #24452c; --m-facility: #41344f; --m-landmark: #573529;
+  --sk-listen: #8fd9b8; --sk-read: #a9c6f5; --sk-write: #f4d776; --sk-speak: #f5ab8a; --sk-vocab: #f1c96f; --sk-gram: #f2a7c6;
+  color-scheme: dark;
+}
+.sk-listen { --sk: var(--sk-listen); }
+.sk-read { --sk: var(--sk-read); }
+.sk-write { --sk: var(--sk-write); }
+.sk-speak { --sk: var(--sk-speak); }
+.sk-vocab { --sk: var(--sk-vocab); }
+.sk-gram { --sk: var(--sk-gram); }
+.sk-test, .sk-more { --sk: var(--ink); }
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-board: var(--board);
+  --color-chalk: var(--chalk);
+  --color-chalk-soft: var(--chalk-soft);
+  --color-chalk-hot: var(--chalk-hot);
+  --color-mark: var(--mark);
+  --color-mark-ink: var(--mark-ink);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --font-sans: "Source Sans 3 Variable", "Segoe UI", system-ui, sans-serif;
+  --font-en: "Literata Variable", Georgia, "Times New Roman", serif;
+  --font-head: "Alegreya Sans", "Source Sans 3 Variable", system-ui, sans-serif;
+  --font-hand: "Playwrite VN", "Segoe Script", cursive;
+  --shadow-lift: var(--shadow);
+}
+
+@layer base {
+  html {
+    font-size: 106.25%;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 8.5rem;
+  }
+  html[data-text="l"] { font-size: 118%; }
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+  h1, h2, h3 { font-family: var(--font-head); font-weight: 800; line-height: 1.12; text-wrap: balance; }
+  button, summary, [role="button"] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  ::selection { background: var(--mark); color: var(--mark-ink); }
+  ::placeholder { color: var(--soft); opacity: 1; }
+  img { max-width: 100%; }
+}
+
+@layer components {
+  .en { font-family: var(--font-en); font-optical-sizing: auto; }
+
+  /* Chữ viết tay: chỉ cho từ đang học và câu tự viết. Nét nối cần dòng cao hơn. */
+  .hand { font-family: var(--font-hand); font-weight: 400; line-height: 1.7; }
+
+  /* Giấy ô ly: nơi để viết. Năm ô nhỏ thành một ô lớn như vở học sinh. */
+  .oly {
+    background-color: var(--surface);
+    background-image: linear-gradient(var(--oly-strong) 1px, transparent 1px), linear-gradient(90deg, var(--oly-strong) 1px, transparent 1px), linear-gradient(var(--oly) 1px, transparent 1px), linear-gradient(90deg, var(--oly) 1px, transparent 1px);
+    background-size: 60px 60px, 60px 60px, 12px 12px, 12px 12px;
+    background-position: -1px -1px;
+  }
+
+  .oly .hand { line-height: 36px; }
+
+  /* Số thứ tự lớn cho những thứ thật sự có thứ tự: Part 1 đến Part 4. */
+  .numeral { font-family: var(--font-head); font-weight: 800; font-size: 3.4rem; line-height: 0.85; color: var(--sk, var(--accent)); font-variant-numeric: lining-nums; }
+
+  /* Tấm bảng: nơi để nghe. Các biến màu đổi theo để nút và liên kết bên trong tự đúng màu phấn. */
+  .board {
+    --ink: var(--chalk);
+    --soft: var(--chalk-soft);
+    --accent: var(--chalk-hot);
+    --accent-ink: #33260a;
+    --accent-soft: rgb(255 255 255 / 0.12);
+    --line: var(--board-line);
+    --surface: rgb(255 255 255 / 0.07);
+    --sunken: rgb(255 255 255 / 0.14);
+    --bad: #ffb4ad;
+    --mark: #6d5d1d;
+    --mark-ink: #fff2bd;
+    background: var(--board);
+    color: var(--ink);
+  }
+  [data-theme="dark"] .board { box-shadow: inset 0 0 0 1px var(--board-line); }
+  .board option { color: #22183a; background: #fff; }
+
+  /* Sóng âm: mỗi cột một đoạn ngắn của chính file đang nghe. */
+  .wave { display: block; width: 100%; }
+  .wave rect { fill: color-mix(in srgb, var(--ink) 34%, transparent); }
+  .wave rect[data-on] { fill: var(--accent); }
+
+  .tabs { display: flex; gap: 1.6rem; border-bottom: 1px solid var(--line); }
+  .tab { display: block; margin-bottom: -1px; min-height: 2.75rem; padding-block: 0.6rem; border-bottom: 3px solid transparent; font-weight: 600; white-space: nowrap; color: var(--soft); }
+  .tab:hover { color: var(--ink); }
+  .tab[aria-current="page"], .tab[aria-selected="true"] { border-color: var(--sk, var(--accent)); color: var(--sk, var(--accent)); }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0.5rem 1.1rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .btn-main { background: var(--accent); color: var(--accent-ink); }
+  .btn-main:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 86%, var(--ink)); }
+  .btn:active:not(:disabled) { transform: translateY(1px); }
+  .btn-line { border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); }
+  .btn-line:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+  .btn-text { color: var(--accent); padding-inline: 0.5rem; }
+  .btn-text:hover:not(:disabled) { text-decoration: underline; text-underline-offset: 3px; }
+  .btn:disabled { opacity: 0.5; }
+
+  /* Vạch tiến độ: tự vẽ vì mỗi trình duyệt tô một kiểu, nền tối nhìn rất xám. */
+  .bar { appearance: none; height: 0.5rem; border: 0; border-radius: 99px; overflow: hidden; background: var(--sunken); }
+  .bar::-webkit-progress-bar { background: var(--sunken); }
+  .bar::-webkit-progress-value { background: var(--accent); border-radius: 99px; }
+  .bar::-moz-progress-bar { background: var(--accent); border-radius: 99px; }
+
+  .link { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .link:hover { text-decoration-thickness: 2px; }
+
+  .field {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.55rem 0.8rem;
+    border: 1.5px solid var(--line);
+    border-radius: 0.5rem;
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .field:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+  /* Danh sách có thể chạm: cả hàng là vùng bấm, ngăn nhau bằng một nét mảnh. */
+  .rows > * + * { border-top: 1px solid var(--line); }
+  .row-link { display: flex; align-items: center; gap: 0.9rem; padding-block: 0.85rem; min-height: 3.25rem; }
+  .row-link:hover .row-title { color: var(--accent); }
+  .row-go { transition: transform 0.15s; }
+  .row-link:hover .row-go { transform: translateX(3px); color: var(--accent); }
+
+  mark, .mark { background: var(--mark); color: var(--mark-ink); padding: 0.05em 0.15em; border-radius: 0.2em; }
+
+  /* Từ tra được trong câu tiếng Anh. */
+  .w { border-radius: 0.2em; cursor: pointer; }
+  @media (hover: hover) { .w:hover { background: var(--mark); color: var(--mark-ink); } }
+  .w[data-on="true"] { background: var(--mark); color: var(--mark-ink); }
+
+  .now { background: color-mix(in srgb, var(--sk, var(--accent)) 13%, transparent); }
+  .now.border-l-\[3px\] { border-color: var(--sk); }
+
+  /* Trang viết: chữ to, dòng thưa, lề rộng như viết trên giấy. */
+  .paper { font-size: 1.14rem; line-height: 1.85; }
+
+  /* Chỗ trong bài trả lời cho câu đã chấm: gạch chân màu bút dạ, chưa tô hẳn. */
+  .proof { text-decoration: underline; text-decoration-color: var(--mark); text-decoration-thickness: 0.28em; text-underline-offset: 0.12em; text-decoration-skip-ink: none; }
+
+  /* Cột câu hỏi có nền khác trang đọc để mắt phân biệt ngay hai phần. */
+  .ask { background: color-mix(in srgb, var(--sunken) 50%, var(--page)); }
+
+  /* Từ đầu mục: chữ in rõ mặt chữ, to như trang từ điển. Chữ viết tay chỉ còn ở logo và giấy ô ly. */
+  .headword { font-family: var(--font-en); font-optical-sizing: auto; font-weight: 600; letter-spacing: -0.025em; line-height: 1.02; color: var(--ink); }
+
+  /* Vạch màu nhỏ của từng phần, đứng trên tiêu đề trang. */
+  .kicker { display: flex; align-items: center; gap: 0.5rem; font-size: 0.86rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sk, var(--accent)); }
+  .kicker::before { content: ""; width: 1.6rem; height: 3px; border-radius: 2px; background: currentColor; }
+  .sk-rule { border-top: 3px solid var(--sk, var(--accent)); }
+
+  /* Danh sách có dấu chấm, như gạch đầu dòng của thẻ đề thi. */
+  .dots > li { position: relative; padding-left: 1.15em; }
+  .dots > li::before { content: ""; position: absolute; left: 0.2em; top: 0.68em; width: 0.32em; height: 0.32em; border-radius: 50%; background: var(--soft); }
+
+  /* Ô chọn đáp án: đổi màu theo đúng sai, có dấu và chữ đi kèm, không chỉ dựa vào màu. */
+  .choice { transition: border-color 0.15s, background-color 0.15s; }
+  .choice:active:not(:disabled) { transform: translateY(1px); }
+  .btn-line:active:not(:disabled) { background: var(--sunken); }
+  .btn-main:active:not(:disabled) { background: color-mix(in srgb, var(--accent) 76%, var(--ink)); }
+
+  /* Khung chờ tải: nhấp nháy rất nhẹ, tắt khi người dùng giảm chuyển động. */
+  .skeleton { background: linear-gradient(90deg, var(--sunken) 0%, color-mix(in srgb, var(--sunken) 55%, var(--page)) 50%, var(--sunken) 100%); background-size: 200% 100%; animation: shimmer 1.4s ease-in-out infinite; }
+}
+
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@keyframes rise { from { transform: translateY(6px); opacity: 0; } }
+@keyframes nod { 30% { transform: scale(1.025); } }
+/* Mở phần thu gọn và hiện kết quả: trượt nhẹ lên, không làm người học chờ. */
+details[open] > :not(summary) { animation: rise 0.2s ease-out; }
+.rise { animation: rise 0.2s ease-out; }
+@keyframes live { from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--bad) 55%, transparent); } to { box-shadow: 0 0 0 14px transparent; } }
+.live { animation: live 1.4s ease-out infinite; }
+.nod { animation: nod 0.28s ease-out; }
+
+@keyframes sheet-up { from { transform: translateY(16px); opacity: 0; } }
+@keyframes eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+.sheet-in { animation: sheet-up 0.18s ease-out; }
+.eq i { display: inline-block; width: 3px; height: 14px; margin-inline: 1px; background: currentColor; border-radius: 1px; transform-origin: bottom; animation: eq 0.8s ease-in-out infinite; }
+.eq i:nth-child(2) { animation-delay: 0.18s; }
+.eq i:nth-child(3) { animation-delay: 0.36s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media print { header, nav, .no-print { display: none !important; } }

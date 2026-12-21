@@ -1,0 +1,206 @@
+# Speaking: từ một câu thành câu trả lời, và một ý nhiều cách nói. Soạn tay.
+# Cú pháp (đọc bằng scripts/lib/guide-text.ts):
+#   ## id | Tiêu đề | Lời dẫn
+# Phần "xay":
+#   @ id | 1 hoặc 3 (Part) | chủ đề
+#   ? Câu hỏi | Bản dịch
+#   x Câu trả lời cụt | Bản dịch
+#   + Tên lớp | Câu tiếng Anh | Bản dịch      (các lớp thêm dần, theo thứ tự)
+#   ! Ghi chú
+# Phần "cach-noi":
+#   @ Việc muốn làm | ghi chú ngắn
+#   = Câu tiếng Anh | Bản dịch | sắc thái
+# Ví dụ là chuyện đời thường do người soạn đặt ra, không phải số liệu.
+
+## xay | Từ một câu thành câu trả lời | Câu trả lời một câu không sai, nhưng người nghe không biết thêm gì về bạn. Mỗi lần bấm "Thêm một ý", câu trả lời có thêm một lớp: lý do, ví dụ của chính mình, mặt khác. Part 1 thường chỉ cần hai ba lớp. Part 3 cần thêm lý do và ví dụ.
+
+@ hoc | 1 | Học tập
+? Do you work or are you a student? | Bạn đi làm hay đi học?
+x I'm a student. | Mình là sinh viên.
++ Trả lời thẳng | I'm a second-year student at a university in Hanoi. | Mình là sinh viên năm hai một trường đại học ở Hà Nội.
++ Nói rõ hơn | I'm studying computer science, which I chose mainly because I've always liked fixing things on my laptop. | Mình học ngành khoa học máy tính, chủ yếu vì từ trước tới giờ mình vẫn thích tự mày mò sửa máy tính.
++ Một chi tiết thật | To be honest, the first year was tough, but now I'm starting to enjoy the coding projects. | Thật ra năm đầu khá vất vả, nhưng giờ mình bắt đầu thấy thích các dự án lập trình.
+! Part 1 chỉ cần chừng này. Không cần mở bài, không cần kết luận.
+
+@ que | 1 | Quê hương
+? Where is your hometown? | Quê bạn ở đâu?
+x Nam Dinh. | Nam Định.
++ Trả lời thẳng | I'm from Nam Dinh, a small city about two hours south of Hanoi. | Mình quê ở Nam Định, một thành phố nhỏ cách Hà Nội khoảng hai tiếng về phía nam.
++ Điều đáng nói | It's quite peaceful, and it's well known for its beef pho, which tastes a bit different from the Hanoi version. | Ở đó khá yên bình, và nổi tiếng với phở bò, vị hơi khác phở Hà Nội.
++ Cảm nghĩ của mình | I only go back during Tet now, so every visit feels a bit special. | Giờ mình chỉ về vào dịp Tết, nên lần nào về cũng thấy có gì đó đặc biệt.
+! Câu thứ hai trả lời câu hỏi người nghe đang nghĩ trong đầu: "ở đó có gì?".
+
+@ dien-thoai | 1 | Công nghệ
+? How often do you use your phone? | Bạn dùng điện thoại thường xuyên không?
+x Every day. | Hằng ngày.
++ Trả lời thẳng | Honestly, almost all the time, probably more than I'd like to admit. | Thật lòng là gần như lúc nào cũng dùng, chắc nhiều hơn mức mình muốn thừa nhận.
++ Dùng vào việc gì | I use it for everything, from checking my class schedule to ordering food. | Mình dùng nó cho mọi việc, từ xem lịch học tới đặt đồ ăn.
++ Một chi tiết thật | Last month I turned on screen-time tracking, and I was shocked to see I was spending six hours a day on it. | Tháng trước mình bật tính năng theo dõi thời gian dùng máy, và giật mình khi thấy mỗi ngày mình dùng tới sáu tiếng.
+! Một con số của chính bạn ("sáu tiếng") làm câu trả lời sống động hơn mọi tính từ.
+
+@ do-an | 1 | Ăn uống
+? What kind of food do you like? | Bạn thích loại đồ ăn nào?
+x I like Vietnamese food. | Mình thích đồ ăn Việt Nam.
++ Trả lời thẳng | I'm a big fan of street food, especially anything with noodles. | Mình mê đồ ăn đường phố, nhất là món gì có bún hay mì.
++ Ví dụ cụ thể | My go-to is bun cha, because it's cheap and filling, and there's a great place right next to my dorm. | Món ruột của mình là bún chả, vì rẻ mà no, lại có một quán rất ngon ngay cạnh ký túc xá.
++ Một chút ngược lại | That said, I've been trying to cook at home more lately to save money. | Dù vậy, dạo này mình cố nấu ở nhà nhiều hơn để tiết kiệm.
+
+@ cuoi-tuan | 1 | Thời gian rảnh
+? What do you usually do at weekends? | Cuối tuần bạn thường làm gì?
+x I rest. | Mình nghỉ ngơi.
++ Trả lời thẳng | It depends on the week, but I usually try to have one lazy day and one busy day. | Còn tùy tuần, nhưng thường mình cố có một ngày nghỉ ngơi và một ngày bận rộn.
++ Nói rõ | On Saturdays I catch up on sleep and maybe watch a film, and on Sundays I go to a café with friends to study. | Thứ Bảy mình ngủ bù và có khi xem một bộ phim, còn Chủ nhật mình ra quán cà phê học với bạn.
++ Lý do | Studying with friends sounds boring, but it actually stops me from wasting the whole day on my phone. | Học với bạn nghe thì chán, nhưng thật ra nhờ vậy mình không phí cả ngày vào điện thoại.
+
+@ ai | 1 | Trí tuệ nhân tạo
+? Do you use AI tools in your daily life? | Bạn có dùng công cụ AI trong cuộc sống hằng ngày không?
+x Yes, I do. | Có.
++ Trả lời thẳng | Yes, quite a lot, mainly for my studies. | Có, khá nhiều, chủ yếu cho việc học.
++ Dùng thế nào | I ask AI chatbots to explain things I didn't understand in lectures, a bit like having a patient tutor. | Mình nhờ chatbot AI giải thích những chỗ không hiểu trên lớp, giống như có một gia sư kiên nhẫn.
++ Giới hạn | But I've learned not to trust everything it says, because it sometimes gives answers that sound right but aren't. | Nhưng mình rút ra là không nên tin mọi thứ nó nói, vì đôi khi nó đưa ra câu trả lời nghe thì đúng nhưng thật ra sai.
+! Lớp cuối cho thấy bạn có suy nghĩ riêng, không chỉ kể việc mình làm.
+
+@ gia-dinh | 1 | Gia đình
+? Do you spend much time with your family? | Bạn có dành nhiều thời gian cho gia đình không?
+x Not much. | Không nhiều.
++ Trả lời thẳng | Not as much as I used to, since I moved to the city for university. | Không nhiều như trước, từ khi mình lên thành phố học đại học.
++ Nói rõ | I video-call my parents a couple of times a week, usually while they're having dinner. | Mỗi tuần mình gọi video cho bố mẹ vài lần, thường là lúc bố mẹ đang ăn tối.
++ Cảm nghĩ | It's not the same as being there, but it does make home feel a bit closer. | Không giống như ở nhà, nhưng cũng làm mình thấy nhà gần hơn một chút.
+
+@ hoc-phi | 3 | Giáo dục
+? Should university education be free for everyone? | Đại học có nên miễn phí cho tất cả mọi người không?
+x Yes, because education is important. | Có, vì giáo dục quan trọng.
++ Nêu ý chính | I think it should be much cheaper, but I'm not sure it should be completely free. | Mình nghĩ nó nên rẻ hơn nhiều, nhưng không chắc là nên miễn phí hoàn toàn.
++ Vì sao | The main reason is that high fees stop talented students from poorer families from even applying. | Lý do chính là học phí cao khiến những bạn giỏi nhà nghèo thậm chí không dám nộp hồ sơ.
++ Ví dụ | I have friends from the countryside who chose a cheaper course rather than the one they really wanted. | Mình có mấy người bạn ở quê đã chọn ngành rẻ hơn chứ không phải ngành mình thật sự muốn.
++ Mặt khác | On the other hand, if it's totally free, the government has to pay for it through taxes, and quality might suffer. | Mặt khác, nếu miễn phí hoàn toàn thì nhà nước phải chi bằng tiền thuế, và chất lượng có thể đi xuống.
++ Chốt lại | So I'd say low fees plus scholarships for those who need them is probably the fairest option. | Nên mình cho rằng học phí thấp kèm học bổng cho người cần có lẽ là cách công bằng nhất.
+! Không cần đủ năm lớp mỗi lần. Ý chính, lý do và một ví dụ đã là một câu trả lời Part 3 đầy đủ.
+
+@ ai-viec-lam | 3 | Công nghệ và việc làm
+? Will artificial intelligence take away people's jobs? | Trí tuệ nhân tạo có lấy mất việc làm của con người không?
+x Yes, AI will replace many jobs. | Có, AI sẽ thay thế nhiều công việc.
++ Nêu ý chính | I think it will change a lot of jobs rather than remove them, at least in the near future. | Mình nghĩ ít nhất trong tương lai gần, AI sẽ làm thay đổi nhiều công việc hơn là xóa bỏ chúng.
++ Vì sao | AI is good at repetitive tasks, like summarising documents, but most jobs also involve judgement and dealing with people. | AI giỏi những việc lặp đi lặp lại, như tóm tắt tài liệu, nhưng phần lớn công việc còn cần sự phán đoán và làm việc với con người.
++ Ví dụ | My cousin works in marketing, and she now uses AI to write first drafts, but she still spends most of her time talking to clients. | Chị họ mình làm marketing, giờ chị dùng AI để viết bản nháp đầu, nhưng phần lớn thời gian chị vẫn phải nói chuyện với khách hàng.
++ Mặt khác | Having said that, some jobs, like basic data entry, could shrink quite quickly. | Dù vậy, một số việc như nhập liệu đơn giản có thể bị thu hẹp khá nhanh.
++ Chốt lại | So the people who learn to use these tools well will probably be in a much safer position. | Nên những người học cách dùng tốt các công cụ này có lẽ sẽ ở vị trí an toàn hơn nhiều.
+
+@ ong-ba | 3 | Gia đình
+? Do young people spend less time with their grandparents than in the past? | Người trẻ có dành ít thời gian cho ông bà hơn trước không?
+x Yes, because they are busy. | Có, vì họ bận.
++ Nêu ý chính | Yes, I think so, mostly because families live further apart now. | Có, mình nghĩ vậy, chủ yếu vì giờ các gia đình sống xa nhau hơn.
++ Vì sao | In the past, three generations often lived under one roof, so children saw their grandparents every day. | Ngày trước ba thế hệ thường sống chung một nhà, nên ngày nào trẻ con cũng gặp ông bà.
++ Ví dụ | Now a lot of young people move to big cities for work and only go home once or twice a year. | Giờ nhiều người trẻ lên thành phố lớn làm việc và mỗi năm chỉ về nhà một hai lần.
++ Mặt khác | Still, technology helps a bit. My grandmother learned to make video calls just so she could see her grandchildren. | Dù vậy công nghệ cũng giúp phần nào. Bà mình học gọi video chỉ để được nhìn thấy các cháu.
++ Chốt lại | So the contact hasn't disappeared; it has just changed shape. | Nên sự gắn bó không mất đi, chỉ là đổi hình thức.
+
+@ giao-thong | 3 | Thành phố
+? What can be done to reduce traffic in big cities? | Có thể làm gì để giảm ùn tắc ở các thành phố lớn?
+x The government should build more roads. | Nhà nước nên làm thêm đường.
++ Nêu ý chính | I think the most effective step is to make public transport genuinely convenient. | Mình nghĩ bước hiệu quả nhất là làm cho giao thông công cộng thật sự tiện lợi.
++ Vì sao | People won't give up their motorbikes unless the bus or metro is almost as fast and flexible. | Người ta sẽ không bỏ xe máy trừ khi xe buýt hay tàu điện nhanh và linh hoạt gần bằng.
++ Ví dụ | When the first metro line opened in Hanoi, some of my friends started using it simply because it was on time every day. | Khi tuyến tàu điện đầu tiên ở Hà Nội đi vào hoạt động, vài người bạn mình bắt đầu đi chỉ vì ngày nào nó cũng đúng giờ.
++ Mặt khác | But one line isn't enough. Without a proper network, most people will keep riding motorbikes. | Nhưng một tuyến thì chưa đủ. Không có cả mạng lưới thì phần lớn người dân vẫn đi xe máy.
++ Chốt lại | So it's a long-term project, not something that can be fixed overnight. | Nên đây là việc lâu dài, không giải quyết được trong một sớm một chiều.
+
+@ hoc-online | 3 | Giáo dục
+? Is online learning as effective as learning in a classroom? | Học trực tuyến có hiệu quả bằng học trên lớp không?
+x No, it is not effective. | Không, nó không hiệu quả.
++ Nêu ý chính | It depends a lot on the learner and the subject. | Còn tùy rất nhiều vào người học và môn học.
++ Vì sao | For self-motivated people, online courses are flexible, and they can replay lessons as many times as they need. | Với người tự giác, học trực tuyến linh hoạt, và họ có thể xem lại bài bao nhiêu lần cũng được.
++ Ví dụ | During the pandemic, though, many of my classmates just logged in, switched off their cameras and learned very little. | Nhưng hồi dịch, nhiều bạn cùng lớp mình chỉ đăng nhập, tắt camera và gần như chẳng học được gì.
++ Mặt khác | Practical subjects, like lab work or speaking skills, are also much harder to learn through a screen. | Những môn thực hành như làm thí nghiệm hay luyện nói thì học qua màn hình cũng khó hơn nhiều.
++ Chốt lại | So I'd say a mix of both usually works best. | Nên mình nghĩ kết hợp cả hai thường là tốt nhất.
+! "It depends" chỉ là câu mở. Phải nói ngay nó tùy vào điều gì, nếu không thì nghe như né câu hỏi.
+
+@ mang-xa-hoi | 3 | Truyền thông
+? How has social media changed the way young people communicate? | Mạng xã hội đã thay đổi cách người trẻ giao tiếp ra sao?
+x Social media is bad. | Mạng xã hội không tốt.
++ Nêu ý chính | It has made communication faster, but in some ways shallower. | Nó làm việc giao tiếp nhanh hơn, nhưng ở một số mặt lại hời hợt hơn.
++ Vì sao | It's very easy to send a quick reaction or a sticker instead of having a real conversation. | Gửi một biểu tượng cảm xúc hay một cái sticker thì quá dễ, thay vì nói chuyện thật sự.
++ Ví dụ | In my class group chat, people reply within seconds, but we rarely talk about anything important. | Trong nhóm chat của lớp mình, mọi người trả lời trong vài giây, nhưng hiếm khi nói chuyện gì quan trọng.
++ Mặt khác | On the positive side, shy people who find it hard to speak up in person can sometimes express themselves better online. | Mặt tích cực là những người nhút nhát, khó lên tiếng khi gặp trực tiếp, đôi khi lại diễn đạt tốt hơn trên mạng.
++ Chốt lại | So it's not simply good or bad; it depends on how people use it. | Nên nó không đơn giản là tốt hay xấu; còn tùy cách người ta dùng.
+! Câu cụt "Social media is bad" không trả lời câu hỏi. Đề hỏi giao tiếp thay đổi thế nào, không hỏi tốt hay xấu.
+
+@ cong-ty | 3 | Công việc
+? Is it better to work for a big company or a small one? | Làm cho công ty lớn hay công ty nhỏ thì tốt hơn?
+x A big company, because the salary is high. | Công ty lớn, vì lương cao.
++ Nêu ý chính | For a young graduate, I think a big company has some clear advantages at the start. | Với người mới ra trường, mình nghĩ công ty lớn có vài lợi thế rõ ràng lúc đầu.
++ Vì sao | They usually offer proper training and a clear career path, which matters when you have little experience. | Họ thường có đào tạo bài bản và lộ trình thăng tiến rõ ràng, điều quan trọng khi mình còn ít kinh nghiệm.
++ Ví dụ | A friend of mine joined a large bank after graduating and had six months of training before doing any real work. | Một người bạn của mình vào làm ở một ngân hàng lớn sau khi tốt nghiệp và được đào tạo sáu tháng trước khi làm việc thật.
++ Mặt khác | In a small company, however, you often get more responsibility early on and pick up a wider range of skills. | Tuy nhiên ở công ty nhỏ, bạn thường được giao nhiều trách nhiệm sớm hơn và học được nhiều kỹ năng hơn.
++ Chốt lại | So it really depends on whether you value stability or variety more. | Nên còn tùy bạn coi trọng sự ổn định hay sự đa dạng hơn.
+
+## cach-noi | Một ý, nhiều cách nói | Không cần nhớ hết. Mỗi nhóm chọn hai ba cách bạn thấy tự nhiên nhất, dùng tới khi quen miệng. Đổi cách nói giúp câu trả lời đỡ lặp, nhưng nói rõ ý quan trọng hơn dùng cụm lạ.
+
+@ Nói mình thích | đừng lúc nào cũng "I like"
+= I really enjoy cooking for my friends. | Mình rất thích nấu ăn cho bạn bè. | trung tính
+= I'm a big fan of street food. | Mình mê đồ ăn đường phố. | thân mật
+= I'm really into photography at the moment. | Dạo này mình đang mê chụp ảnh. | thân mật, nói về giai đoạn hiện tại
+= Reading is one of my favourite ways to relax. | Đọc sách là một trong những cách thư giãn mình thích nhất. | trung tính
+= I could listen to that kind of music all day. | Nhạc kiểu đó mình nghe cả ngày cũng được. | thân mật, nhấn mạnh
+
+@ Nói mình không thích lắm | nhẹ nhàng hơn "I hate"
+= It's not really my thing. | Nó không hợp với mình lắm. | thân mật
+= I'm not a huge fan of crowded places. | Mình không mê chỗ đông người lắm. | nhẹ nhàng
+= I can take it or leave it. | Có cũng được, không có cũng chẳng sao. | thân mật
+= To be honest, I'd rather stay at home. | Thật ra mình thích ở nhà hơn. | trung tính
+= Loud music gets on my nerves after a while. | Nhạc to một lúc là mình thấy bực. | thân mật
+
+@ Nêu ý kiến | Part 3 cần nhiều nhất
+= I think schools should start a bit later. | Mình nghĩ trường học nên vào học muộn hơn một chút. | trung tính
+= Personally, I'd say it's worth the money. | Riêng mình thì thấy nó đáng tiền. | trung tính
+= In my view, the government should do more. | Theo mình, nhà nước nên làm nhiều hơn. | trang trọng hơn một chút
+= As far as I'm concerned, health comes first. | Với mình thì sức khỏe là trên hết. | trung tính
+= I'm fairly sure most people would agree. | Mình khá chắc là đa số sẽ đồng ý. | có mức độ chắc chắn
+
+@ Nói "còn tùy" | rồi phải nói ngay tùy vào gì
+= It depends on the situation. | Còn tùy tình huống. | trung tính
+= It really depends on who you ask. | Còn tùy bạn hỏi ai. | thân mật
+= That varies a lot from person to person. | Điều đó khác nhau nhiều tùy từng người. | trung tính
+= It's hard to say, because every family is different. | Khó nói lắm, vì mỗi nhà một khác. | trung tính
+= It's not really black and white. | Chuyện này không trắng đen rõ ràng. | thân mật
+
+@ Đưa lý do | thay cho "because" ở đầu mọi câu
+= The main reason is that it saves time. | Lý do chính là nó tiết kiệm thời gian. | trung tính
+= That's mainly because rent is so high. | Chủ yếu là vì tiền thuê nhà quá cao. | trung tính
+= Part of the reason is that people work longer hours now. | Một phần lý do là giờ người ta làm việc nhiều giờ hơn. | trung tính
+= I think it comes down to money, really. | Mình nghĩ suy cho cùng là chuyện tiền. | thân mật
+= One thing is that it's cheaper; another is that it's faster. | Một là nó rẻ hơn, hai là nó nhanh hơn. | trung tính
+
+@ Đưa ví dụ | ví dụ của chính bạn là tốt nhất
+= For example, my sister spends hours on her phone every night. | Ví dụ, em gái mình tối nào cũng dùng điện thoại hàng giờ. | trung tính
+= Take my dad, for instance. He still prefers paper maps. | Lấy bố mình làm ví dụ. Bố vẫn thích bản đồ giấy hơn. | thân mật
+= A good example is the way people pay for things now. | Một ví dụ rõ là cách người ta trả tiền bây giờ. | trung tính
+= Just last week, I tried a cooking class for the first time. | Mới tuần trước, mình thử đi học nấu ăn lần đầu. | kể chuyện
+= In my case, I learned more from part-time jobs than from lectures. | Với mình, mình học được từ việc làm thêm nhiều hơn từ bài giảng. | trung tính
+
+@ Thêm mặt ngược lại | làm câu trả lời có chiều sâu
+= That said, it can be quite expensive. | Dù vậy, nó có thể khá đắt. | trung tính
+= Having said that, not everyone can afford it. | Nói vậy chứ không phải ai cũng có tiền làm thế. | trung tính
+= On the other hand, it's not good for your eyes. | Mặt khác, nó không tốt cho mắt. | trung tính
+= Then again, my parents managed fine without it. | Nhưng nghĩ lại thì bố mẹ mình không có nó vẫn ổn. | thân mật
+= But to be fair, the service has improved a lot. | Nhưng nói cho công bằng thì dịch vụ đã khá hơn nhiều. | thân mật
+
+@ So với trước đây | rất hợp câu hỏi Part 3 về thay đổi
+= People used to write letters, but now everyone just sends messages. | Ngày trước người ta viết thư, giờ ai cũng chỉ nhắn tin. | trung tính
+= Compared to ten years ago, food delivery is much more common. | So với mười năm trước, giao đồ ăn phổ biến hơn nhiều. | trung tính
+= These days, hardly anyone carries cash. | Bây giờ hầu như chẳng ai mang tiền mặt. | trung tính
+= Back when I was a kid, we played outside until dark. | Hồi mình còn nhỏ, tụi mình chơi ngoài trời tới tối mịt. | kể chuyện
+= Things have changed a lot since smartphones became cheap. | Mọi thứ đã thay đổi nhiều từ khi điện thoại thông minh trở nên rẻ. | trung tính
+
+@ Khi chưa chắc | thật thà và vẫn nói tiếp được
+= I'm not entirely sure, but I'd guess it's about cost. | Mình không chắc lắm, nhưng đoán là do chi phí. | trung tính
+= I imagine it's quite stressful for them. | Mình nghĩ chắc việc đó khá căng thẳng với họ. | trung tính
+= It might be because people have less free time. | Có thể là vì người ta ít thời gian rảnh hơn. | trung tính
+= If I had to guess, I'd say most people prefer online shopping. | Nếu phải đoán, mình nghĩ đa số thích mua sắm trực tuyến hơn. | trung tính
+= I've never really thought about it, but probably not. | Mình chưa nghĩ về chuyện này bao giờ, nhưng chắc là không. | thân mật
+
+@ Chốt lại | câu cuối ngắn, không cần "In conclusion"
+= So overall, I think it's a positive change. | Nên nhìn chung, mình nghĩ đó là thay đổi tích cực. | trung tính
+= So I guess it depends on the person. | Nên chắc là còn tùy từng người. | thân mật
+= That's why I'd rather live in a smaller city. | Vì thế mình thích sống ở thành phố nhỏ hơn. | trung tính
+= All in all, the benefits outweigh the costs. | Tóm lại, lợi nhiều hơn hại. | trang trọng hơn một chút
+= So, yeah, that's basically how I see it. | Nên là, đại khái mình nghĩ vậy. | thân mật, chỉ dùng khi nói

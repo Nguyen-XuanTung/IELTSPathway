@@ -35,3 +35,10 @@ screenshots/prod-tmp/
 .DS_Store
 Thumbs.db
 *.log
+
+# Học liệu đã đóng gói, sinh lại bằng npm run build:data
+public/data/
+!public/audio/**/*.mp3
+
+# Ghi chép làm việc trên máy, không đưa lên GitHub
+.ai-local/

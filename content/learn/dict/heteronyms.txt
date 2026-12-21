@@ -1,0 +1,70 @@
+# Từ viết giống nhau nhưng đọc khác theo từ loại. scripts/build-ipa.ts lấy phiên âm từng cách đọc từ misaki
+# rồi ghi ra ipa-pos.json. Mỗi dòng: từ | KHÓA=nhãn; KHÓA=nhãn. KHÓA là nhãn trong từ điển misaki:
+# DEFAULT, VERB, NOUN, ADJ, VBD. Chỉ giữ cách đọc người học IELTS thật sự gặp, bỏ nghĩa hiếm.
+increase | NOUN=danh từ; DEFAULT=động từ
+decrease | DEFAULT=danh từ; VERB=động từ
+use | NOUN=danh từ; DEFAULT=động từ
+live | DEFAULT=tính từ (trực tiếp, đang diễn ra); VERB=động từ (sống)
+house | DEFAULT=danh từ; VERB=động từ (cung cấp chỗ ở)
+close | DEFAULT=tính từ (gần, thân); VERB=động từ (đóng)
+read | DEFAULT=hiện tại; VBD=quá khứ và quá khứ phân từ
+present | DEFAULT=danh từ, tính từ; VERB=động từ
+record | DEFAULT=danh từ; VERB=động từ
+subject | DEFAULT=danh từ, tính từ; VERB=động từ
+minute | DEFAULT=danh từ (phút); ADJ=tính từ (rất nhỏ)
+produce | DEFAULT=động từ; NOUN=danh từ (nông sản)
+project | DEFAULT=danh từ; VERB=động từ
+associate | DEFAULT=danh từ, tính từ; VERB=động từ
+document | DEFAULT=danh từ; VERB=động từ
+separate | DEFAULT=tính từ; VERB=động từ
+object | DEFAULT=danh từ; VERB=động từ (phản đối)
+estimate | NOUN=danh từ; DEFAULT=động từ
+survey | DEFAULT=danh từ; VERB=động từ
+wind | DEFAULT=danh từ (gió); VERB=động từ (quấn, uốn khúc)
+appropriate | DEFAULT=tính từ (phù hợp); VERB=động từ (chiếm dụng)
+content | NOUN=danh từ (nội dung); DEFAULT=tính từ (hài lòng)
+conduct | DEFAULT=danh từ; VERB=động từ
+progress | DEFAULT=danh từ; VERB=động từ
+perfect | DEFAULT=tính từ; VERB=động từ
+contrast | DEFAULT=danh từ; VERB=động từ
+conflict | DEFAULT=danh từ; VERB=động từ
+refuse | DEFAULT=động từ (từ chối); NOUN=danh từ (rác thải)
+transport | DEFAULT=danh từ; VERB=động từ
+recall | NOUN=danh từ; DEFAULT=động từ
+tear | DEFAULT=danh từ (nước mắt); VERB=động từ (xé)
+suspect | DEFAULT=danh từ; VERB=động từ
+abuse | NOUN=danh từ; DEFAULT=động từ
+excuse | NOUN=danh từ; DEFAULT=động từ
+discount | DEFAULT=danh từ; VERB=động từ
+reject | NOUN=danh từ; DEFAULT=động từ
+upset | NOUN=danh từ; DEFAULT=tính từ, động từ
+entrance | DEFAULT=danh từ (lối vào); VERB=động từ (mê hoặc)
+desert | DEFAULT=danh từ (sa mạc); VERB=động từ (bỏ rơi)
+attribute | DEFAULT=danh từ; VERB=động từ
+advocate | DEFAULT=danh từ; VERB=động từ
+segment | DEFAULT=danh từ; VERB=động từ
+fragment | DEFAULT=danh từ; VERB=động từ
+supplement | DEFAULT=danh từ; VERB=động từ
+graduate | DEFAULT=danh từ, tính từ; VERB=động từ
+articulate | DEFAULT=tính từ; VERB=động từ
+overhaul | NOUN=danh từ; DEFAULT=động từ
+delegate | DEFAULT=danh từ; VERB=động từ
+exploit | NOUN=danh từ (chiến công); DEFAULT=động từ
+offset | DEFAULT=danh từ; VERB=động từ
+discharge | NOUN=danh từ; DEFAULT=động từ
+extract | NOUN=danh từ; DEFAULT=động từ
+contract | DEFAULT=danh từ; VERB=động từ
+relapse | NOUN=danh từ; DEFAULT=động từ
+transplant | NOUN=danh từ; DEFAULT=động từ
+digest | NOUN=danh từ (bản tóm tắt); DEFAULT=động từ
+ferment | NOUN=danh từ; DEFAULT=động từ
+overhead | NOUN=danh từ (chi phí chung); DEFAULT=tính từ, trạng từ (trên đầu)
+import | NOUN=danh từ; DEFAULT=động từ
+permit | DEFAULT=danh từ; VERB=động từ
+implement | DEFAULT=danh từ (dụng cụ); VERB=động từ
+interchange | NOUN=danh từ (nút giao); DEFAULT=động từ
+abstract | DEFAULT=tính từ, danh từ; VERB=động từ
+moderate | DEFAULT=tính từ; VERB=động từ
+convert | NOUN=danh từ; DEFAULT=động từ
+compound | DEFAULT=danh từ, tính từ; VERB=động từ
+mouth | DEFAULT=danh từ; VERB=động từ (mấp máy môi)

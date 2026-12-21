@@ -1,0 +1,105 @@
+{
+  "form_completion": {
+    "ask": "Nghe một cuộc trao đổi thông tin và điền vào biểu mẫu: tên, số điện thoại, địa chỉ, ngày giờ. Hay gặp ở Part 1.",
+    "steps": [
+      "Đọc biểu mẫu trước và đoán loại thông tin của từng ô: tên người, con số, ngày, đồ vật.",
+      "Nghe cho hết câu rồi mới chốt. Người nói hay sửa lại thông tin vừa nói.",
+      "Khi người ta đánh vần hoặc đọc số, viết ngay từng ký tự, đừng đợi hết."
+    ],
+    "traps": [
+      "“It’s on the 14th. Oh no, sorry, the 15th.” Thông tin đúng là cái nói sau.",
+      "Dễ nhầm khi đánh vần: A với E, E với I, G với J, M với N. Và thirteen với thirty.",
+      "Double L nghĩa là viết hai chữ l."
+    ]
+  },
+  "note_completion": {
+    "ask": "Điền từ nghe được vào bản ghi chú. Ghi chú đi theo thứ tự bài nói.",
+    "steps": [
+      "Đọc tiêu đề các mục để biết bài nói sẽ đi qua những ý nào.",
+      "Đoán loại từ cho từng chỗ trống: danh từ, số, tính từ.",
+      "Nghe cụm diễn đạt lại của chữ đứng ngay trước chỗ trống. Đó là tín hiệu đáp án sắp tới."
+    ],
+    "traps": [
+      "Viết đúng số từ cho phép. ONE WORD ONLY thì “wooden box” là sai.",
+      "Đừng quên s số nhiều. Nhìn lại xem câu có cần số nhiều không."
+    ]
+  },
+  "table_completion": {
+    "ask": "Điền vào bảng. Người nói thường đi hết một hàng rồi mới sang hàng khác.",
+    "steps": [
+      "Nhìn tên cột để biết mỗi ô cần gì.",
+      "Theo dõi người nói đang ở hàng nào nhờ các ô đã điền sẵn.",
+      "Lỡ một ô thì bỏ qua, nhìn ngay ô kế tiếp để không mất luôn cả hàng sau."
+    ],
+    "traps": ["Hai hàng có số liệu gần giống nhau. Để ý câu chuyển như “as for the second one”."]
+  },
+  "flow_chart_completion": {
+    "ask": "Điền vào các bước của một quy trình theo đúng thứ tự người nói kể.",
+    "steps": [
+      "Đọc hết các bước để hình dung quy trình.",
+      "Nghe từ chỉ thứ tự: to begin with, once that’s done, after that, the final stage.",
+      "Mỗi lần nghe một từ như vậy, chuyển mắt sang ô tiếp theo."
+    ],
+    "traps": ["Người nói có thể nhắc một bước họ đã bỏ đi. “We used to test it twice, but now we go straight to recording.”"]
+  },
+  "summary_completion": {
+    "ask": "Điền vào đoạn tóm tắt phần vừa nghe.",
+    "steps": [
+      "Đọc cả đoạn để biết mạch ý.",
+      "Đoán loại từ, rồi nghe phần bài nói có cùng ý.",
+      "Kiểm tra câu hoàn chỉnh có đúng ngữ pháp không."
+    ],
+    "traps": ["Đoạn tóm tắt dùng chữ khác với bài nói, nhưng từ cần điền thì phải đúng như từ nghe được."]
+  },
+  "sentence_completion": {
+    "ask": "Hoàn thành câu bằng từ nghe được, trong giới hạn số từ.",
+    "steps": [
+      "Chọn chữ quan trọng trong câu và nghĩ xem nó có thể được nói bằng cách nào khác.",
+      "Nghe ý đó, rồi viết từ nghe được.",
+      "Đọc lại cả câu xem có đúng ngữ pháp không."
+    ],
+    "traps": ["Từ giống y câu hỏi vang lên sớm thường là mồi nhử."]
+  },
+  "short_answer": {
+    "ask": "Trả lời câu hỏi ngắn bằng vài từ nghe được.",
+    "steps": [
+      "Nhìn từ để hỏi để biết cần người, nơi, số hay lý do.",
+      "Viết phần ngắn nhất đủ trả lời, trong giới hạn số từ.",
+      "Câu hỏi đòi hai thứ thì mỗi thứ viết trên một dòng."
+    ],
+    "traps": ["Viết cả câu sẽ vượt số từ."]
+  },
+  "multiple_choice": {
+    "ask": "Chọn đáp án đúng trong ba lựa chọn, hoặc chọn hai trong năm. Câu hỏi đi theo thứ tự bài nghe.",
+    "steps": [
+      "Đọc câu hỏi trước khi bài nói bắt đầu. Với mỗi lựa chọn, nghĩ một từ khóa ngắn.",
+      "Thường cả ba lựa chọn đều được nhắc tới. Nghe xem cái nào bị loại và vì sao.",
+      "Chú ý but, actually, in the end, to be honest. Đáp án hay nằm ngay sau đó."
+    ],
+    "traps": [
+      "Nghe thấy đúng chữ trong lựa chọn chưa có nghĩa là lựa chọn đó đúng.",
+      "Hai người nói chuyện có thể bất đồng. Xem câu hỏi hỏi ý của ai."
+    ]
+  },
+  "matching": {
+    "ask": "Nối các mục với một danh sách lựa chọn, ví dụ nối từng câu lạc bộ với một nhận xét.",
+    "steps": [
+      "Đọc danh sách lựa chọn thật kỹ trước, vì bạn sẽ phải tìm ý tương đương khi nghe.",
+      "Các mục cần nối được nhắc theo đúng thứ tự. Nghe tên từng mục làm mốc.",
+      "Gạch lựa chọn đã dùng, trừ khi đề cho phép dùng lại."
+    ],
+    "traps": ["Nhận xét hiếm khi được nói bằng đúng chữ trong danh sách. “It didn’t cost a thing” là “free of charge”."]
+  },
+  "map_labelling": {
+    "ask": "Nghe chỉ đường và tìm vị trí của từng nơi trên bản đồ hoặc sơ đồ.",
+    "steps": [
+      "Tìm điểm xuất phát (You are here, entrance) và hướng bạn đang nhìn.",
+      "Đặt ngón tay lên bản đồ và di chuyển theo lời nói.",
+      "Dùng các mốc đã có tên để kiểm tra: opposite the café, just past the bridge."
+    ],
+    "traps": [
+      "Left và right tính theo hướng người đi, không theo hướng bạn nhìn tờ giấy.",
+      "Nghe cho ra các cụm: go past, at the far end of, next to, opposite, on the corner of, turn left at."
+    ]
+  }
+}

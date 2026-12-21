@@ -26,6 +26,7 @@
       {
         "correct": "Many urban residents tend to rely heavily on private vehicles during rush hours.",
         "incorrect": "All urban residents always rely on private vehicles during rush hours.",
+        "soft": true,
         "analysisVi": "Câu đúng dùng 'many' và 'tend to' để nêu xu hướng phổ biến mà không vơ đũa cả nắm. Câu sai dùng 'all' và 'always', khẳng định 100% phi thực tế."
       },
       {
@@ -162,7 +163,8 @@
       {
         "correct": "A 2020 survey revealed that nearly half of respondents worked overtime.",
         "incorrect": "A 2020 survey reveals that nearly half of respondents work overtime.",
-        "analysisVi": "Vì khảo sát gắn với mốc năm quá khứ cụ thể '2020', dùng 'revealed' và 'worked' cho kết quả thu được tại thời điểm khảo sát đó."
+        "soft": true,
+        "analysisVi": "Khi có năm cụ thể (2020), dùng quá khứ revealed, worked để rõ đây là kết quả lúc khảo sát. Thì hiện tại (reveals) vẫn gặp trong văn học thuật, nhưng dễ khiến người đọc hiểu là bây giờ vẫn đúng."
       }
     ],
     "guidedExercises": [
@@ -186,7 +188,7 @@
         "hintVi": "Chú ý cụm thời gian quá khứ 'conducted in 2019'.",
         "options": [
           "demonstrated",
-          "demonstrates",
+          "will demonstrate",
           "is demonstrating"
         ],
         "correctAnswer": "demonstrated",
@@ -458,14 +460,14 @@
     "conceptChecks": [
       {
         "id": "cc-1",
-        "questionVi": "Trong cụm 'A wide range of courses designed for working adults', đâu là danh từ trung tâm quyết định việc chia động từ?",
+        "questionVi": "Trong cụm 'The range of courses designed for working adults', đâu là danh từ trung tâm quyết định việc chia động từ?",
         "options": [
           "range",
           "courses",
           "adults"
         ],
         "correctAnswer": "range",
-        "explanationVi": "Cụm danh từ có cấu trúc 'A + wide range + of courses...'. 'Range' là danh từ trung tâm số ít (tuy nhiên lưu ý 'a wide range of + N số nhiều' thường đi với động từ số nhiều trong văn phong hiện đại; còn nếu là 'The range of...' thì bắt buộc chia số ít)."
+        "explanationVi": "Danh từ trung tâm là 'range' (số ít), nên viết The range of courses designed for working adults is growing. Riêng 'a wide range of + danh từ số nhiều' thường được chia số nhiều theo nghĩa: A wide range of courses are available."
       },
       {
         "id": "cc-2",
@@ -973,7 +975,7 @@
         "options": [
           "is forecast to have reached",
           "has reached",
-          "was forecast to reach"
+          "is forecast reaching"
         ],
         "correctAnswer": "is forecast to have reached",
         "explanationVi": "'Is forecast to have reached' (hoặc 'will have reached') diễn đạt chính xác mức dự báo tính đến mốc năm 2040 trong biểu đồ tương lai."
