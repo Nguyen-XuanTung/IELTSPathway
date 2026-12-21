@@ -120,3 +120,17 @@ export interface WordEntry extends WordSummary {
   usT?: Cue;
   ukT?: Cue;
 }
+
+/** Hình minh họa cho một mục ngữ pháp, soạn bằng dòng "%" trong content/learn/grammar/*.txt. */
+export type GrammarFig =
+  | {
+      kind: "time";
+      /** Câu ví dụ đi kèm trục thời gian. */
+      en: string;
+      vi: string;
+      now?: number;
+      marks: { at: number; en: string; tone?: "a" | "b"; times?: number }[];
+      spans: { from: number; to: number; en: string; tone?: "a" | "b"; open?: boolean }[];
+    }
+  | { kind: "scale"; caption: string; left: string; right: string; steps: { en: string; vi: string }[] }
+  | { kind: "nest"; caption: string; boxes: { en: string; vi: string; ex: string }[] };

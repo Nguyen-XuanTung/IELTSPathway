@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { diffWords } from "@shared/domain/answers";
+import type { GrammarFig } from "@shared/schemas/learn";
 import { stripVietnameseDiacritics } from "@shared/utils/vietnameseSearch";
 import { useData } from "@/lib/data";
 import { rememberVisit, useProgress, useProgressMap } from "@/lib/progress";
 import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Page, Say, useTitle } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
+import { GrammarFigure } from "@/ui/Figure";
 import { Block, Row } from "@/ui/list";
 import { LanguageHints } from "./Hints";
 import { Mcqs, type Mcq } from "./practice/Mcqs";
@@ -27,13 +29,14 @@ interface Lesson {
   title: string;
   group: string;
   hook: string;
+  figs?: GrammarFig[];
   rules: { form: string; ex: Pair[] }[];
   vs: string[];
   say: Pair[];
   write: Pair[];
   detail: string;
   traps: string[];
-  examples: { ok: string; no: string; why: string; vi: string }[];
+  examples: { ok: string; no: string; why: string; vi: string; soft?: boolean }[];
   quiz: Mcq[];
   fixes: { no: string; ok: string; why: string; vi: string }[];
   drills: { vi: string; en: string; more: string[]; note: string }[];
@@ -88,6 +91,7 @@ function LessonView({ g }: { g: Lesson }) {
       <Back to="/grammar">Ngữ pháp</Back>
       <h1 className="text-3xl md:text-4xl">{g.title}</h1>
       <p className="mt-3 text-lg">{g.hook}</p>
+      {g.figs?.length ? <div className="mt-6 space-y-8 rounded-xl border border-line px-4 py-5 sm:px-6">{g.figs.map((f, i) => <GrammarFigure key={i} fig={f} />)}</div> : null}
 
       {g.rules.length ? (
         <Block id="rules" title="Cách dùng" className="mt-8">
@@ -107,8 +111,10 @@ function LessonView({ g }: { g: Lesson }) {
         <ul className="space-y-6">
           {g.examples.map((e) => (
             <li key={e.ok}>
-              <p className="en text-lg text-bad" lang="en"><span className="sr-only">Sai: </span><del>{e.no}</del></p>
-              <p className="flex items-start gap-1 text-lg"><span className="sr-only">Đúng: </span><En className="font-semibold" vi={e.vi}>{e.ok}</En><span className="-mt-1.5"><Say text={e.ok} size="sm" /></span></p>
+              {e.soft
+                ? <p className="text-lg"><span className="mr-2 text-sm font-semibold text-soft">Chưa hay</span><span className="en text-soft" lang="en">{e.no}</span></p>
+                : <p className="en text-lg text-bad" lang="en"><span className="sr-only">Sai: </span><del>{e.no}</del></p>}
+              <p className="flex items-start gap-1 text-lg"><span className="sr-only">{e.soft ? "Tốt hơn: " : "Đúng: "}</span><En className="font-semibold" vi={e.vi}>{e.ok}</En><span className="-mt-1.5"><Say text={e.ok} size="sm" /></span></p>
               {e.vi ? <p className="text-soft">{e.vi}</p> : null}
               <p className="mt-1">{e.why}</p>
             </li>
