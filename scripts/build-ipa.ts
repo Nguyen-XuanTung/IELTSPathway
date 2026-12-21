@@ -87,4 +87,21 @@ if (usFile && gbFile) {
   const body = Object.entries(out).sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`);
   fs.writeFileSync("content/learn/dict/ipa.json", `{\n${body.join(",\n")}\n}\n`);
   console.log(`${body.length} từ có phiên âm, thiếu ${missing.length}: ${missing.slice(0, 80).join(", ")}`);
+
+  // Từ đọc khác theo từ loại (record, graduate): heteronyms.txt chọn tay cách đọc và nhãn, misaki cho phiên âm.
+  const het: Record<string, [label: string, us: string, uk: string][]> = {};
+  const byPos = (g: Gold, w: string) => (typeof g[w] === "object" ? (g[w] as Record<string, string | null>) : {});
+  for (const line of fs.readFileSync("content/learn/dict/heteronyms.txt", "utf8").split(/\r?\n/)) {
+    const m = /^([a-z]+)\s*\|\s*(.+)$/.exec(line.trim());
+    if (!m) continue;
+    const w = m[1]!;
+    het[w] = m[2]!.split(";").map((part) => {
+      const [key = "", label = ""] = part.split("=").map((x) => x.trim());
+      const u = byPos(us, w)[key] ?? byPos(gb, w)[key];
+      if (!u) throw new Error(`${w}: misaki không có cách đọc ${key}`);
+      return [label, toIpa(u, false), toIpa(byPos(gb, w)[key] ?? u, true)];
+    });
+  }
+  fs.writeFileSync("content/learn/dict/ipa-pos.json", `${JSON.stringify(het, null, 1)}\n`);
+  console.log(`${Object.keys(het).length} từ đọc khác theo từ loại`);
 }

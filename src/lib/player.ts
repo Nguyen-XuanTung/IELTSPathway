@@ -183,17 +183,51 @@ export function usePlayer(): PlayerState {
 }
 
 /** Giọng máy của thiết bị, chỉ dùng khi câu đó chưa có file âm thanh. */
-export function speakWithDevice(text: string, tag: string): void {
+export function speakWithDevice(text: string, tag: string, voice?: "uk" | "us"): void {
   stop();
   if (typeof speechSynthesis === "undefined") return;
   const id = run;
   const { accent, rate } = getPrefs();
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = accent === "uk" ? "en-GB" : "en-US";
+  u.lang = (voice ?? accent) === "uk" ? "en-GB" : "en-US";
   u.rate = rate * 0.95;
   u.onend = u.onerror = () => {
     if (id === run) set(IDLE);
   };
   set({ ...IDLE, tag, status: "playing" });
   speechSynthesis.speak(u);
+}
+
+/**
+ * Đọc lần lượt nhiều câu bằng giọng thiết bị, cho từ chưa có âm thanh thu sẵn.
+ * echo > 0 là chế độ nhại: sau mỗi câu ngừng một quãng bằng echo lần thời gian đọc câu đó để người học nói theo.
+ */
+export function speakAll(texts: string[], tag: string, echo = 0): void {
+  stop();
+  if (typeof speechSynthesis === "undefined" || !texts.length) return;
+  const id = run;
+  const { accent, rate } = getPrefs();
+  let i = 0;
+  const next = () => {
+    if (id !== run) return;
+    if (i >= texts.length) {
+      set(IDLE);
+      return;
+    }
+    set({ ...IDLE, tag, status: "playing", index: i });
+    const u = new SpeechSynthesisUtterance(texts[i++]!);
+    u.lang = accent === "uk" ? "en-GB" : "en-US";
+    u.rate = rate * 0.95;
+    const began = Date.now();
+    u.onend = () => {
+      if (id !== run) return;
+      if (echo) set({ status: "waiting" });
+      waitTimer = window.setTimeout(next, echo ? (Date.now() - began) * echo + 600 : 350);
+    };
+    u.onerror = () => {
+      if (id === run) set({ ...IDLE, tag, status: "error" });
+    };
+    speechSynthesis.speak(u);
+  };
+  next();
 }

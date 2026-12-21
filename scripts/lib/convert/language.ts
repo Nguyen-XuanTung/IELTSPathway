@@ -7,6 +7,7 @@ import type { SearchItem } from "../library.js";
 import { loadGrammarNotes } from "../grammar-notes.js";
 import { shuffled } from "./reading.js";
 import fs from "node:fs";
+import { pronFor } from "../pron.js";
 
 type Any = Record<string, unknown>;
 type Pair = { en: string; vi: string };
@@ -157,6 +158,7 @@ export function convertVocab(write: Write, ipa: Record<string, [string, string]>
       col: w.collocations, fam: w.wordFamily, near: (w.nearSynonyms as Any[]).map((n) => ({ en: n.word, vi: n.nuanceVi })), para: w.paraphraseOptions, err: w.commonErrorVi,
       ...(hooks.get(w.id as string) ? { hook: hooks.get(w.id as string) } : {}), ...(ex?.gapSentence ? { gap: ex.gapSentence, gapA: ex.answer } : {}),
       ...photoOf(w.word as string),
+      ...pronFor(w.word as string, w.partOfSpeech as string),
     });
     byTopic.set(topic, list);
     link.set((w.word as string).toLowerCase(), `/vocabulary/chu-de/${topic}/${w.id as string}`);

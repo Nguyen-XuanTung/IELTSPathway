@@ -106,6 +106,8 @@ export interface WordEntry extends WordSummary {
   us: string;
   uk: string;
   rank?: number;
+  /** Từ đọc khác theo từ loại: nhãn, giọng Mỹ, giọng Anh. */
+  pron?: [label: string, us: string, uk: string][];
   note: string;
   form?: string;
   collocations: { en: string; vi: string }[];

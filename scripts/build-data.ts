@@ -13,6 +13,8 @@ import { buildLibrary } from "./lib/library.js";
 import { convertListening } from "./lib/listening.js";
 import { createWriter, readJson } from "./lib/io.js";
 import { buildDaily, shrink } from "./lib/home.js";
+import { buildExamples } from "./lib/examples.js";
+import { pronFor } from "./lib/pron.js";
 
 const OUT = "public/data";
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -78,7 +80,7 @@ const words = loadWords().map((w) => {
   const p = ipa[w.w.toLowerCase()];
   if (!p) problems.push(`thiếu phiên âm: ${w.w}`);
   const r = rank.get(w.w) ?? rank.get(US[w.w] ?? "");
-  return { ...w, us: p?.[0] ?? "", uk: p?.[1] ?? "", ...(r ? { rank: r } : {}), ...(audio ? { audio } : {}) };
+  return { ...w, us: p?.[0] ?? "", uk: p?.[1] ?? "", ...pronFor(w.w, w.pos), ...(r ? { rank: r } : {}), ...(audio ? { audio } : {}) };
 });
 const dup = words.map((w) => w.id).filter((id, i, a) => a.indexOf(id) !== i);
 if (dup.length) throw new Error(`Từ bị soạn hai lần: ${dup.join(", ")}`);
@@ -97,6 +99,9 @@ const listening = convertListening(write, attach, problems);
 const library = buildLibrary({ write, problems, ipa, rankOf });
 
 buildDaily(write, peaks, problems);
+const ex = buildExamples(write, problems);
+console.log(`Ví dụ từ kho câu: ${ex.words} từ, ${ex.withSix} từ đủ 6 câu, ${ex.none} từ chưa có câu nào, bỏ ${ex.wrongPos} chỗ sai từ loại`);
+if (ex.untagged) console.log(`  ${ex.untagged} câu chưa gắn từ loại nên chưa lọc được, xem đầu scripts/lib/examples.ts`);
 
 /* ------------------------------- Từ điển ------------------------------- */
 interface Pair {

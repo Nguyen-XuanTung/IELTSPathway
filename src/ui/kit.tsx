@@ -109,9 +109,10 @@ export function Eq() {
 }
 
 /** Nút nghe một câu. Không có file âm thanh thì dùng giọng máy và nói rõ điều đó. */
-export function Say({ text, src, t, label, size = "md" }: { text: string; src?: string; t?: Cue; label?: string; size?: "sm" | "md" }) {
+/** Nút nghe một từ hoặc câu. Có âm thanh thu sẵn thì phát đoạn đó, không thì dùng giọng thiết bị, theo accent nếu có. */
+export function Say({ text, src, t, label, size = "md", accent }: { text: string; src?: string; t?: Cue; label?: string; size?: "sm" | "md"; accent?: "uk" | "us" }) {
   const p = usePlayer();
-  const tag = `${src ?? "tts"}#${t?.[0] ?? ""}${t ? "" : text}`;
+  const tag = `${src ?? `tts${accent ?? ""}`}#${t?.[0] ?? ""}${t ? "" : text}`;
   const on = p.tag === tag && playing(p.status);
   const failed = p.tag === tag && p.status === "error";
   const dim = size === "sm" ? "size-9" : "size-11";
@@ -124,7 +125,7 @@ export function Say({ text, src, t, label, size = "md" }: { text: string; src?: 
       onClick={() => {
         if (on) stop();
         else if (src && t && !failed) void play(src, [t], { tag });
-        else speakWithDevice(text, tag);
+        else speakWithDevice(text, tag, accent);
       }}
     >
       {on ? <Eq /> : <Volume2 size={size === "sm" ? 18 : 20} aria-hidden />}

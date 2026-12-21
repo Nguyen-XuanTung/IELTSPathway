@@ -17,6 +17,7 @@ import { Block, Long, Pick, Row } from "@/ui/list";
 import { PhotoCredit } from "@/ui/Credit";
 import { LanguageHints } from "./Hints";
 import { WordOne } from "./Openers";
+import { DeviceGroup, Family, Highlighted, MoreExamples, PronByPos, useFound, type Found } from "./WordParts";
 import { Phrases } from "./practice/Phrases";
 
 interface TopicIndex {
@@ -49,6 +50,7 @@ interface Word {
   gapA?: string;
   /** Ảnh chụp cho từ cụ thể, có ghi nguồn. */
   photo?: { src: string; alt: string; credit: Credit };
+  pron?: [label: string, us: string, uk: string][];
 }
 const FUNCTION_TOPICS = ["task1", "linking_cohesion", "hedging_modality", "academic_paraphrasing", "speaking_phrasal_verbs"];
 
@@ -143,6 +145,7 @@ const REG: Record<string, string> = { both: "", writing: "hay dùng khi viết",
 
 export function VocabWord() {
   const { topic = "", id = "" } = useParams();
+  const found = useFound(topic, id);
   const state = useData<Word[]>(`vocab/${topic}.json`);
   const at = state.data?.findIndex((w) => w.id === id) ?? -1;
   const w = state.data?.[at];
@@ -153,7 +156,7 @@ export function VocabWord() {
   return (
     <Page>
       <Back to={`/vocabulary/chu-de/${topic}`}>Danh sách từ</Back>
-      <WordView key={w.id} w={w} link={`/vocabulary/chu-de/${topic}/${w.id}`} />
+      <WordView key={w.id} w={w} link={`/vocabulary/chu-de/${topic}/${w.id}`} found={found} />
       <nav aria-label="Từ khác" className="mt-10 flex justify-between gap-3 border-t border-line pt-4">
         {prev ? <Link className="btn btn-text -ml-2" to={`/vocabulary/chu-de/${topic}/${prev.id}`}>← <span className="en" lang="en">{prev.w}</span></Link> : <span />}
         {next ? <Link className="btn btn-text" to={`/vocabulary/chu-de/${topic}/${next.id}`}><span className="en" lang="en">{next.w}</span> →</Link> : null}
@@ -162,7 +165,7 @@ export function VocabWord() {
   );
 }
 
-function WordView({ w, link }: { w: Word; link: string }) {
+function WordView({ w, link, found }: { w: Word; link: string; found: Found[] }) {
   const [prefs] = usePrefs();
   const id = wordCardId(w.w);
   const { card, drop } = useCard(id);
@@ -177,11 +180,16 @@ function WordView({ w, link }: { w: Word; link: string }) {
     <article>
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div className="min-w-0">
-          <h1 className="hand text-[2.6rem] text-accent sm:text-[3.4rem]" lang="en">{w.w}</h1>
-          <p className="mt-1.5 flex flex-wrap items-center gap-x-1 text-soft">{POS_VI[w.pos] ?? w.pos}{REG[w.reg] ? `, ${REG[w.reg]}` : ""} {ipa ? <span className="ml-2 text-ink">/{ipa}/</span> : null}<Say text={w.w} size="sm" /></p>
+          <h1 className="hand pb-3 text-[2.6rem] text-accent sm:text-[3.4rem]" lang="en">{w.w}</h1>
+          <p className="mt-1.5 text-soft">{POS_VI[w.pos] ?? w.pos}{REG[w.reg] ? `, ${REG[w.reg]}` : ""}</p>
+          <div className="mt-1 flex flex-wrap gap-x-5">
+            {w.us ? <span className="inline-flex items-center">Mỹ /{w.us}/ <Say text={w.w} accent="us" size="sm" label="Nghe giọng Mỹ" /></span> : null}
+            {w.uk ? <span className="inline-flex items-center">Anh /{w.uk}/ <Say text={w.w} accent="uk" size="sm" label="Nghe giọng Anh" /></span> : null}
+          </div>
         </div>
         <button type="button" className={`btn ${card ? "btn-line text-good" : "btn-main"}`} aria-pressed={!!card} onClick={() => (card ? drop() : save())}>{card ? <BookmarkCheck size={18} aria-hidden /> : <BookmarkPlus size={18} aria-hidden />} {card ? "Đã lưu để ôn" : "Lưu để ôn"}</button>
       </header>
+      <PronByPos pron={w.pron} />
       <div className="mt-4 sm:flex sm:items-start sm:gap-7">
         <div className="min-w-0 flex-1">
           <p className="text-2xl font-semibold leading-snug">{w.vi}</p>
@@ -194,19 +202,24 @@ function WordView({ w, link }: { w: Word; link: string }) {
           </figure>
         ) : null}
       </div>
-      <Block id="ex" title="Trong câu" className="mt-8">
-        <ul className="space-y-4">
+      <section className="mt-8" aria-labelledby="ex">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 id="ex" className="text-2xl">Trong câu</h2>
+          <DeviceGroup texts={w.ex.map((e) => e.en)} tag={`ex:${w.id}`} />
+        </div>
+        <ul className="mt-2 space-y-4">
           {w.ex.map((e) => (
-            <li key={e.en} className="flex items-start gap-1"><span className="-ml-2 -mt-1.5"><Say text={e.en} size="sm" /></span><p className="text-lg leading-snug"><En vi={e.vi}>{e.en}</En><span className="block text-base text-soft">{e.vi}</span></p></li>
+            <li key={e.en} className="flex items-start gap-1"><span className="-ml-2 -mt-1.5"><Say text={e.en} size="sm" /></span><p className="text-lg leading-snug"><Highlighted en={e.en} target={w.w} vi={e.vi} /><span className="block text-base text-soft">{e.vi}</span></p></li>
           ))}
         </ul>
-      </Block>
+      </section>
+      <MoreExamples items={found} target={w.w} />
       <div className="mt-8 grid gap-8 sm:grid-cols-2">
         {w.col.length ? <Mini title="Hay đi cùng nhau" items={w.col} /> : null}
-        {w.fam.length ? <Mini title="Cùng họ từ" items={w.fam} /> : null}
         {w.para.length ? <Mini title="Nói cách khác" items={w.para} /> : null}
         {w.near.length ? <section><h2 className="text-xl">Dễ lẫn với</h2><ul className="rows mt-1">{w.near.map((n) => <li key={n.en} className="py-2"><En className="font-semibold">{n.en}</En><span className="block text-soft">{n.vi}</span></li>)}</ul></section> : null}
       </div>
+      <Family items={w.fam.map((en) => ({ en }))} />
       {w.err ? <p className="mt-8 rounded-lg bg-bad-soft px-4 py-3 text-lg"><strong>Dễ sai:</strong> {w.err}</p> : null}
       {w.gap && w.gapA ? (
         <form className="mt-9" onSubmit={(e) => { e.preventDefault(); if (gap.trim()) setChecked(true); }}>

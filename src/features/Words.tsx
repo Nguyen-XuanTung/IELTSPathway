@@ -12,6 +12,7 @@ import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Choice, Head, LoadProblem, Missing, Page, PlayButton, Say, useTitle } from "@/ui/kit";
 import { En, POS_VI, useLookup } from "@/ui/Lookup";
 import { LanguageHints } from "./Hints";
+import { Family, Highlighted, MoreExamples, PronByPos, useFound } from "./WordParts";
 
 export const WORD_TOPICS: [string, string][] = [
   ["dong-tu", "Động từ dùng cả ngày"], ["con-nguoi", "Con người và cảm xúc"], ["hoc-lam", "Học và làm việc"],
@@ -54,20 +55,6 @@ export function Words() {
 
 const TAG = { noi: "Khi nói chuyện", ielts: "Trong IELTS" } as const;
 
-/** Tô đậm từ đang học trong câu ví dụ, vẫn chạm được từng chữ để tra. */
-function Highlighted({ en, target, vi, src, t }: { en: string; target: string; vi: string; src?: string; t?: Cue }) {
-  const open = useLookup();
-  const r = findTarget(en, target);
-  if (!r) return <En vi={vi} src={src} t={t}>{en}</En>;
-  return (
-    <>
-      <En vi={vi}>{en.slice(0, r[0])}</En>
-      <button type="button" lang="en" className="en mark font-semibold" onClick={(e) => open({ word: en.slice(...r).split(" ")[0]!, el: e.currentTarget })}>{en.slice(...r)}</button>
-      <En vi={vi}>{en.slice(r[1])}</En>
-    </>
-  );
-}
-
 export function WordPage() {
   const { id = "" } = useParams();
   const state = useData<WordEntry>(`words/${id}.json`);
@@ -89,6 +76,7 @@ function WordView({ w }: { w: WordEntry }) {
   const src = w.audio?.src;
   const cues = w.examples.map((e) => e.t).filter((t): t is Cue => !!t);
   const ipa = prefs.accent === "uk" ? w.uk : w.us;
+  const found = useFound("deep", w.id);
   const save = () =>
     saveCard(id, {
       type: "item", en: w.w, vi: w.vi, ipa, note: w.pitfall ?? w.note,
@@ -98,7 +86,7 @@ function WordView({ w }: { w: WordEntry }) {
     <article>
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h1 className="hand text-[2.6rem] text-accent sm:text-[3.4rem]" lang="en">{w.w}</h1>
+          <h1 className="hand pb-3 text-[2.6rem] text-accent sm:text-[3.4rem]" lang="en">{w.w}</h1>
           <p className="mt-2 text-soft">{POS_VI[w.pos] ?? w.pos}, mức {w.level}{w.rank ? `. Nằm trong nhóm ${bandOf(w.rank)} từ thông dụng nhất` : ""}</p>
           <div className="mt-2 flex flex-wrap gap-x-5">
             {w.us ? <span className="inline-flex items-center">Mỹ /{w.us}/ <Say text={w.w} src={src} t={w.usT} size="sm" label="Nghe giọng Mỹ" /></span> : null}
@@ -109,6 +97,7 @@ function WordView({ w }: { w: WordEntry }) {
           {card ? <BookmarkCheck size={18} aria-hidden /> : <BookmarkPlus size={18} aria-hidden />} {card ? "Đã lưu để ôn" : "Lưu để ôn"}
         </button>
       </header>
+      <PronByPos pron={w.pron} />
       <p className="mt-5 text-2xl font-semibold">{w.vi}</p>
       <p className="mt-1.5 text-lg">{w.note}</p>
       {w.form ? <p className="mt-2 text-soft"><strong className="text-ink">Cấu tạo:</strong> {w.form}</p> : null}
@@ -150,14 +139,12 @@ function WordView({ w }: { w: WordEntry }) {
         </ul>
       </section>
 
+      <MoreExamples items={found} target={w.w} />
+
       {w.pitfall ? <p className="mt-8 rounded-lg bg-bad-soft px-4 py-3 text-lg"><strong>Dễ nhầm:</strong> {w.pitfall}</p> : null}
 
-      {w.family.length || w.near.length ? (
-        <div className="mt-8 grid gap-8 sm:grid-cols-2">
-          {w.family.length ? <WordList id="fam" title="Cùng họ" items={w.family} /> : null}
-          {w.near.length ? <WordList id="near" title="Gần nghĩa, khác cách dùng" items={w.near} /> : null}
-        </div>
-      ) : null}
+      {w.near.length ? <div className="mt-8"><WordList id="near" title="Gần nghĩa, khác cách dùng" items={w.near} /></div> : null}
+      <Family items={w.family} />
       <OwnSentence w={w} />
     </article>
   );
