@@ -153,7 +153,9 @@ export function buildExamples(write: Write, problems: string[]): { words: number
       if (l.to === self || mine.has(l.en.toLowerCase())) return false;
       const r = findTarget(l.en, w);
       // findTarget chấp nhận từ nằm trong từ ghép (undergraduate, well-known) để tô đậm; ví dụ thì không lấy.
-      if (!r || (r[0] > 0 && /[\p{L}-]/u.test(l.en[r[0] - 1]!))) return false;
+      if (!r || (r[0] > 0 && /[\p{L}-]/u.test(l.en[r[0] - 1]!)) || /^-\p{L}/u.test(l.en.slice(r[1]))) return false;
+      // "warm up to", "make up for", "get away with" là cụm động từ khác, không phải "warm up", "make up", "get away".
+      if (/\s/.test(w.trim()) && /\b(?:up|out|away|off|down|over|back|in|on|through|around)$/i.test(w.trim()) && /^\s+(?:to|for|with)\b/i.test(l.en.slice(r[1]))) return false;
       // Chỗ khớp phải có chính chữ đầu: "do up" không được khớp mỗi chữ "up".
       if (!tokens(l.en.slice(r[0], r[1])).some((t) => heads.has(t))) return false;
       if (rejected(w, l.en)) return false;

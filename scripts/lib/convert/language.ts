@@ -8,6 +8,7 @@ import { loadGrammarNotes } from "../grammar-notes.js";
 import { shuffled } from "./reading.js";
 import fs from "node:fs";
 import { pronFor } from "../pron.js";
+import { hasWord, readExtraExamples } from "../extra-examples.js";
 
 type Any = Record<string, unknown>;
 type Pair = { en: string; vi: string };
@@ -145,6 +146,7 @@ export function convertVocab(write: Write, ipa: Record<string, [string, string]>
     used.add(word.toLowerCase());
     return { photo: { src: `/photos/w/${p.f}.webp`, alt: p.alt, credit: { author: p.author, license: p.license, url: p.url } } };
   };
+  const extra = readExtraExamples(problems);
   for (const w of readBatches<Any>("content/vocabulary")) {
     const raw = w.topic as string;
     const topic = VOCAB_TOPIC[raw] ?? (/^task1/.test(raw) ? "task1" : raw);
@@ -152,9 +154,20 @@ export function convertVocab(write: Write, ipa: Record<string, [string, string]>
     const list = byTopic.get(topic) ?? [];
     const seen = count(w.word as string);
     const ex = w.exercise as Record<string, string> | undefined;
+    const own = [{ en: w.exampleEn as string, vi: w.exampleVi as string }, ...(ex?.expectedEnglish && ex.translationPromptVi ? [{ en: ex.expectedEnglish, vi: ex.translationPromptVi }] : [])];
+    const more = extra.get(w.id as string);
+    if (more) {
+      extra.delete(w.id as string);
+      if (more.word.toLowerCase() !== (w.word as string).toLowerCase()) problems.push(`vocab-ex: ${w.id as string} là "${w.word as string}", không phải "${more.word}"`);
+      for (const e of more.ex) {
+        if (!hasWord(e.en, w.word as string)) problems.push(`vocab-ex: câu của "${w.word as string}" không có từ này: ${e.en}`);
+        if (own.some((o) => o.en.toLowerCase() === e.en.toLowerCase())) problems.push(`vocab-ex: câu trùng: ${e.en}`);
+        else own.push(e);
+      }
+    }
     list.push({
       id: w.id, w: w.word, pos: w.partOfSpeech, vi: w.viMeaning, lv: wordLevel(w.word as string, seen), seen, reg: w.register, us: p?.[0] ?? "", uk: p?.[1] ?? (w.ipa as string).replace(/[/.]/g, ""),
-      ex: [{ en: w.exampleEn, vi: w.exampleVi }, ...(ex?.expectedEnglish && ex.translationPromptVi ? [{ en: ex.expectedEnglish, vi: ex.translationPromptVi }] : [])],
+      ex: own,
       col: w.collocations, fam: w.wordFamily, near: (w.nearSynonyms as Any[]).map((n) => ({ en: n.word, vi: n.nuanceVi })), para: w.paraphraseOptions, err: w.commonErrorVi,
       ...(hooks.get(w.id as string) ? { hook: hooks.get(w.id as string) } : {}), ...(ex?.gapSentence ? { gap: ex.gapSentence, gapA: ex.answer } : {}),
       ...photoOf(w.word as string),
@@ -164,6 +177,7 @@ export function convertVocab(write: Write, ipa: Record<string, [string, string]>
     link.set((w.word as string).toLowerCase(), `/vocabulary/chu-de/${topic}/${w.id as string}`);
   }
   for (const k of Object.keys(photos)) if (!used.has(k)) problems.push(`ảnh từ vựng không khớp từ nào: ${k}`);
+  for (const id of extra.keys()) problems.push(`vocab-ex: không có từ mã ${id}`);
   const topics = [...byTopic].map(([topic, l]) => ({ topic, name: topic === "task1" ? "Số liệu và xu hướng" : topicName(topic), n: l.length }));
   for (const [topic, l] of byTopic) {
     write(`vocab/${topic}.json`, l.sort((a, b) => (a.lv as number) - (b.lv as number) || (b.seen as number) - (a.seen as number) || seededHash(a.id as string) - seededHash(b.id as string)));

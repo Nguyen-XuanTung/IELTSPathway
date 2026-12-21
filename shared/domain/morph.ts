@@ -68,6 +68,63 @@ hide hides hid hidden hiding
 steal steals stole stolen
 stick sticks stuck
 wake wakes woke woken waking
+spin spins spun spinning
+swing swings swung
+sting stings stung
+cling clings clung
+creep creeps crept
+dwell dwells dwelt dwelled
+weep weeps wept
+sweep sweeps swept
+slide slides slid sliding
+sling slings slung
+spit spits spat spitting
+stride strides strode stridden striding
+strike strikes struck striking
+string strings strung
+strive strives strove striven striving
+swear swears swore sworn
+tear tears tore torn
+weave weaves wove woven weaving
+wind winds wound
+wring wrings wrung
+arise arises arose arisen arising
+bind binds bound
+bleed bleeds bled
+breed breeds bred
+flee flees fled fleeing
+forbid forbids forbade forbidden forbidding
+foresee foresees foresaw foreseen foreseeing
+grind grinds ground
+kneel kneels knelt kneeled
+lay lays laid laying
+lean leans leant leaned
+leap leaps leapt leaped
+mislead misleads misled
+overtake overtakes overtook overtaken overtaking
+overthrow overthrows overthrew overthrown
+rid rids ridding
+shed sheds shedding
+shine shines shone shining
+shrink shrinks shrank shrunk
+slay slays slew slain
+sow sows sowed sown
+speed speeds sped speeding
+spill spills spilt spilled
+spoil spoils spoilt spoiled
+stink stinks stank stunk
+tread treads trod trodden
+undergo undergoes underwent undergone undergoing
+undertake undertakes undertook undertaken undertaking
+upset upsets upsetting
+withdraw withdraws withdrew withdrawn withdrawing
+withstand withstands withstood
+bid bids bidding
+burst bursts bursting
+cast casts casting
+thrust thrusts thrusting
+bear bears bore borne bearing
+spring springs sprang sprung springing
 feed feeds fed
 lend lends lent
 hit hits hitting
@@ -155,6 +212,9 @@ const VOWEL = /[aeiou]/;
 /** Các dạng có thể gặp của một từ gốc. Có thể dư vài dạng không tồn tại, không ảnh hưởng khi tìm. */
 export function inflections(lemma: string): string[] {
   const w = lemma.toLowerCase();
+  // Từ ghép có gạch nối chia ở phần cuối: fine-tune, fine-tuned; pop-up, pop-ups.
+  const hy = /^([a-z]+(?:-[a-z]+)*-)([a-z]{2,})$/.exec(w);
+  if (hy) return [...new Set([w, ...inflections(hy[2]!).map((f) => hy[1] + f)])];
   const out = new Set<string>([w, ...(LEMMA_TO_FORMS.get(w) ?? [])]);
   if (!/^[a-z]+$/.test(w) || w.length < 2) return [...out];
   const last = w.at(-1)!;
@@ -223,7 +283,8 @@ export function findTarget(sentence: string, target: string): [number, number] |
     .split(/\s+/)
     .filter(Boolean);
   while (tokens.length > 1 && PLACEHOLDER.test(tokens.at(-1)!)) tokens.pop();
-  while (tokens.length > 1 && PLACEHOLDER.test(tokens[0]!)) tokens.shift();
+  // "do" đứng đầu là động từ thật (do up, do without), không phải chỗ trống như "doing" ở cuối.
+  while (tokens.length > 1 && PLACEHOLDER.test(tokens[0]!) && !/^do$/i.test(tokens[0]!)) tokens.shift();
   if (tokens.length === 0) return null;
   const parts = tokens.map((t, i) => {
     if (PLACEHOLDER.test(t) && i > 0) return "[\\w']+(?: [\\w']+)?";
