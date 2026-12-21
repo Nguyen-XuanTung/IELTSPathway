@@ -27,8 +27,21 @@ const serviceWorker = (): Plugin => ({
   },
 });
 
+/** Tải sẵn mấy bộ chữ dùng ở mọi trang. Không có dòng này thì chữ hiện bằng phông máy rồi đổi phông, cả trang bị xô lệch. */
+const preloadFonts = (): Plugin => ({
+  name: "tai-san-phong-chu",
+  apply: "build",
+  transformIndexHtml: {
+    order: "post",
+    handler: (_html, { bundle }) =>
+      Object.keys(bundle ?? {})
+        .filter((f) => /(source-sans-3-(latin|vietnamese)-wght|alegreya-sans-(latin|vietnamese)-800|literata-latin-wght)-normal-[\w-]+\.woff2$/.test(f))
+        .map((f) => ({ tag: "link", attrs: { rel: "preload", as: "font", type: "font/woff2", crossorigin: true, href: `/${f}` }, injectTo: "head" as const })),
+  },
+});
+
 export default defineConfig({
-  plugins: [react(), tailwindcss(), serviceWorker()],
+  plugins: [react(), tailwindcss(), preloadFonts(), serviceWorker()],
   define: { __DATA_VERSION__: JSON.stringify(dataVersion()) },
   resolve: {
     alias: {

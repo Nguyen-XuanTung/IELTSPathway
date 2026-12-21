@@ -8,15 +8,19 @@ import { SearchDialog } from "./Search";
 
 /** Máy tính thấy hết sáu kỹ năng. Điện thoại có bốn ô, ô đầu mở trang chủ với sáu kỹ năng. */
 const NAV = [
-  { to: "/listening", label: "Listening" },
-  { to: "/reading", label: "Reading" },
-  { to: "/writing", label: "Writing" },
-  { to: "/speaking", label: "Speaking" },
-  { to: "/vocabulary", label: "Từ vựng" },
-  { to: "/grammar", label: "Ngữ pháp" },
-  { to: "/tests", label: "Thi thử" },
-  { to: "/review", label: "Ôn tập" },
+  { to: "/listening", label: "Listening", sk: "sk-listen" },
+  { to: "/reading", label: "Reading", sk: "sk-read" },
+  { to: "/writing", label: "Writing", sk: "sk-write" },
+  { to: "/speaking", label: "Speaking", sk: "sk-speak" },
+  { to: "/vocabulary", label: "Từ vựng", sk: "sk-vocab" },
+  { to: "/grammar", label: "Ngữ pháp", sk: "sk-gram" },
+  { to: "/tests", label: "Thi thử", sk: "" },
+  { to: "/review", label: "Ôn tập", sk: "" },
 ].map((n) => ({ ...n, match: new RegExp(`^${n.to}(/|$)${n.to === "/review" ? "|^/saved" : ""}`) }));
+
+/** Mỗi phần có một màu nhận diện nhẹ. Đặt ở đây để mọi trang con tự nhận, không phải sửa từng trang. */
+const SKILL: [RegExp, string][] = [[/^\/(listening|bai-tap\/listening)/, "sk-listen"], [/^\/(reading|bai-tap\/reading)/, "sk-read"], [/^\/(writing|bai-tap\/writing)/, "sk-write"], [/^\/(speaking|bai-tap\/speaking)/, "sk-speak"], [/^\/(vocabulary|words|bai-tap\/vocab)/, "sk-vocab"], [/^\/(grammar|bai-tap\/grammar)/, "sk-gram"]];
+export const skillOf = (path: string): string => SKILL.find(([re]) => re.test(path))?.[1] ?? "";
 const PHONE = [
   { to: "/", label: "Luyện tập", icon: Compass, match: /^\/($|listening|reading|writing|speaking|grammar|topics|explore)/ },
   { to: "/vocabulary", label: "Từ vựng", icon: BookA, match: /^\/vocabulary/ },
@@ -55,7 +59,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <ul className="flex h-full">
               {NAV.map((n) => (
                 <li key={n.to}>
-                  <NavLink to={n.to} aria-current={n.match.test(pathname) ? "page" : undefined} className={`flex h-full items-center border-b-[3px] px-2.5 font-semibold xl:px-3.5 ${n.match.test(pathname) ? "border-accent text-accent" : "border-transparent text-soft hover:border-line hover:text-ink"}`}>
+                  <NavLink to={n.to} aria-current={n.match.test(pathname) ? "page" : undefined} className={`${n.sk} flex h-full items-center border-b-[3px] px-2.5 font-semibold xl:px-3.5 ${n.match.test(pathname) ? "border-[var(--sk,var(--accent))] text-[var(--sk,var(--accent))]" : "border-transparent text-soft hover:border-[var(--sk,var(--line))] hover:text-ink"}`}>
                     {n.label}{n.to === "/review" ? badge : null}
                   </NavLink>
                 </li>
@@ -74,7 +78,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <Link className="link text-bad" to="/settings#backup">Xuất bản sao lưu</Link>
         </p>
       ) : null}
-      {children}
+      <div className={skillOf(pathname)}>{children}</div>
       <nav aria-label="Chính" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden">
         <ul className="mx-auto flex max-w-lg">
           {PHONE.map((n) => {

@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
-import { Languages, Timer } from "lucide-react";
+import { Languages, Pause, Play, Timer } from "lucide-react";
 import type { GuideItem, GuideSection } from "@shared/schemas/learn";
 import { useData } from "@/lib/data";
 import { rememberVisit } from "@/lib/progress";
-import { speakWithDevice } from "@/lib/player";
+import { speakAll, speakWithDevice, stop, usePlayer } from "@/lib/player";
 import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Page, Say, Tabs, useTitle } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
-import { Block, Long, Part, Pick, Row } from "@/ui/list";
+import { Block, Fold, Long, Part, Pick, Row } from "@/ui/list";
 import { CueOne } from "./Openers";
 import { Recorder } from "@/ui/Recorder";
 import { LanguageHints } from "./Hints";
@@ -150,9 +150,9 @@ function QuestionPack({ p }: { p: Pack }) {
   return (
     <Page>
       <Back to={`/speaking/part-${p.part}`}>Speaking Part {p.part}</Back>
-      <h1 ref={top} className="scroll-mt-20 text-3xl">{p.title}</h1>
+      <h1 ref={top} className="kicker scroll-mt-20 font-sans">{p.title}</h1>
       <nav aria-label="Câu hỏi" className="mt-4 flex flex-wrap gap-1.5">
-        {p.qs.map((x, i) => <button key={x.id} type="button" aria-label={`Câu ${i + 1}`} aria-current={i === at ? "true" : undefined} onClick={() => setAt(i)} className={`size-11 rounded-lg font-semibold ${i === at ? "bg-accent text-accent-ink" : "bg-surface text-soft hover:text-ink"}`}>{i + 1}</button>)}
+        {p.qs.map((x, i) => <button key={x.id} type="button" aria-label={`Câu ${i + 1}`} aria-current={i === at ? "true" : undefined} onClick={() => setAt(i)} className={`size-11 rounded-full border-[1.5px] font-semibold ${i === at ? "border-[var(--sk)] bg-[var(--sk)] text-page" : "border-line bg-surface text-soft hover:border-[var(--sk)] hover:text-ink"}`}>{i + 1}</button>)}
       </nav>
       <Ask key={q.id} q={q} part={p.part} from={p.title} link={`/speaking/${p.id}`} />
       <div className="mt-10 flex gap-2 border-t border-line pt-5">
@@ -168,46 +168,54 @@ function Ask({ q, part, from, link }: { q: Question; part: 1 | 3; from: string; 
   const [note, setNote] = useRecord<{ text: string }>("draft", `say/${q.id}`);
   const text = note?.text ?? "";
   return (
-    <article className="mt-6">
-      <div className="flex items-start gap-2">
-        <span className="-ml-2 mt-0.5"><Say text={q.q} label="Nghe câu hỏi" /></span>
-        <div><h2 className="en text-2xl leading-snug" lang="en" style={{ fontFamily: "var(--font-en)", fontWeight: 600 }}><En vi={q.vi}>{q.q}</En></h2><p className="mt-1 text-soft">{q.vi}</p></div>
+    <article className="mt-7">
+      <Prompt q={q.q} vi={q.vi} />
+      <div className="mt-6"><Recorder id={`say-${q.id}`} maxSeconds={part === 1 ? 60 : 120} /></div>
+      <div className="mt-7 border-b border-line">
+        {q.how || q.ideas.length ? (
+          <Fold title="Gợi ý cách trả lời">
+            {q.how ? <p>{q.how}</p> : null}
+            {q.ideas.length ? <><p className="mt-3 font-semibold">Vài hướng để nói</p><ul className="dots mt-1 space-y-1.5">{q.ideas.map((i) => <li key={i}>{i}</li>)}</ul></> : null}
+          </Fold>
+        ) : null}
+        <Fold title="Một câu trả lời tham khảo">
+          <Answer lines={q.model} tag={`ans-${q.id}`} />
+          {q.follow ? <p className="mt-4"><span className="font-semibold">Có thể bị hỏi tiếp: </span><En>{q.follow}</En></p> : null}
+        </Fold>
+        <Fold title="Viết lại điều mình vừa nói">
+          <p className="mb-2 text-soft">Nói trước, viết sau. Viết ra giúp bạn thấy chỗ mình còn lúng túng.</p>
+          <AutosaveText label="Câu trả lời của bạn" rows={4} value={text} onSave={(t) => setNote({ text: t })} placeholder="Write what you said" />
+          <div className="mt-3"><LanguageHints text={text} from={from} /></div>
+        </Fold>
       </div>
-      <div className="mt-5"><Recorder id={`say-${q.id}`} maxSeconds={part === 1 ? 60 : 120} /></div>
-      {q.how || q.ideas.length ? (
-        <details className="mt-6 border-t border-line pt-2">
-          <summary className="min-h-11 content-center text-[1.08rem] font-semibold">Gợi ý cách trả lời</summary>
-          {q.how ? <p className="mt-1">{q.how}</p> : null}
-          {q.ideas.length ? <><p className="mt-3 font-semibold">Vài hướng để nói</p><ul className="mt-1 space-y-1.5">{q.ideas.map((i) => <li key={i} className="flex gap-2.5"><span aria-hidden className="text-accent">•</span>{i}</li>)}</ul></> : null}
-        </details>
-      ) : null}
-      <details className="mt-2 border-t border-line pt-2">
-        <summary className="min-h-11 content-center text-[1.08rem] font-semibold">Một câu trả lời tham khảo</summary>
-        <Answer lines={q.model} />
-        {q.follow ? <p className="mt-4"><span className="font-semibold">Có thể bị hỏi tiếp: </span><En>{q.follow}</En></p> : null}
-      </details>
-      {q.phrases.length ? <Block id="phr" title="Cụm nên giữ lại" className="mt-8"><Phrases items={q.phrases} link={link} /></Block> : null}
-      <details className="mt-6 border-t border-line pt-2">
-        <summary className="min-h-11 content-center text-[1.08rem] font-semibold">Viết lại điều mình vừa nói</summary>
-        <p className="mb-2 text-soft">Nói trước, viết sau. Viết ra giúp bạn thấy chỗ mình còn lúng túng.</p>
-        <AutosaveText label="Câu trả lời của bạn" rows={4} value={text} onSave={(t) => setNote({ text: t })} placeholder="Write what you said" />
-        <div className="mt-3"><LanguageHints text={text} from={from} /></div>
-      </details>
+      {q.phrases.length ? <Block id="phr" title="Cụm nên giữ lại" className="mt-9"><Phrases items={q.phrases} link={link} /></Block> : null}
     </article>
   );
 }
 
-/** Câu trả lời tham khảo chia theo câu, mỗi câu nghe và nhại được. */
-function Answer({ lines }: { lines: Line2[] }) {
+/** Câu hỏi của giám khảo: to, nghe được, nghĩa tiếng Việt nằm dưới. */
+function Prompt({ q, vi }: { q: string; vi: string }) {
+  return (
+    <div className="flex items-start gap-2">
+      <span className="-ml-2 mt-1"><Say text={q} label="Nghe câu hỏi" /></span>
+      <div><h2 className="text-[1.7rem] leading-[1.25] sm:text-[2rem]" lang="en" style={{ fontFamily: "var(--font-en)", fontWeight: 600 }}><En vi={vi}>{q}</En></h2><p className="mt-2 text-soft">{vi}</p></div>
+    </div>
+  );
+}
+
+/** Câu trả lời tham khảo chia theo câu, nghe từng câu hoặc nghe liền, câu đang đọc được tô nền. */
+function Answer({ lines, tag }: { lines: Line2[]; tag: string }) {
   const [vi, setVi] = useState(false);
+  const p = usePlayer();
+  const on = p.tag === tag && p.status === "playing";
   return (
     <div>
-      <div className="flex flex-wrap gap-x-2">
-        <button type="button" className="btn btn-text -ml-2" onClick={() => speakWithDevice(lines.map((l) => l.en).join(" "), "answer")}>Nghe cả câu trả lời</button>
+      <div className="flex flex-wrap gap-x-2 gap-y-1">
+        <button type="button" className="btn btn-line" onClick={() => (on ? stop() : speakAll(lines.map((l) => l.en), tag))}>{on ? <Pause size={18} aria-hidden /> : <Play size={18} aria-hidden />} {on ? "Dừng" : "Nghe cả câu trả lời"}</button>
         <button type="button" className="btn btn-text" aria-pressed={vi} onClick={() => setVi(!vi)}><Languages size={18} aria-hidden /> {vi ? "Ẩn bản dịch" : "Hiện bản dịch"}</button>
       </div>
-      <ul className="space-y-2">
-        {lines.map((l) => <li key={l.en} className="flex items-start gap-1"><span className="-ml-2 -mt-1.5"><Say text={l.en} size="sm" /></span><p className="text-lg leading-relaxed"><En vi={l.vi}>{l.en}</En>{vi ? <span className="block text-base text-soft">{l.vi}</span> : null}</p></li>)}
+      <ul className="mt-3 space-y-1">
+        {lines.map((l, i) => <li key={l.en} className={`-mx-2 flex items-start gap-1 rounded-lg px-2 py-1.5 ${on && p.index === i ? "now" : ""}`}><span className="-ml-1 -mt-1"><Say text={l.en} size="sm" /></span><p className="text-[1.15rem] leading-relaxed"><En vi={l.vi}>{l.en}</En>{vi ? <span className="block text-base text-soft">{l.vi}</span> : null}</p></li>)}
       </ul>
       <p className="mt-3 text-sm text-soft">Đây là ý của người khác. Giữ lại cách diễn đạt bạn thích, thay bằng chuyện của chính bạn.</p>
     </div>
@@ -224,25 +232,24 @@ function CueCard({ c }: { c: Cue }) {
   return (
     <Page>
       <Back to="/speaking/part-2">Speaking Part 2</Back>
-      <section aria-label="Đề bài" className="rounded-2xl bg-surface p-5 shadow-lift sm:p-7">
-        <h1 className="text-2xl leading-snug" style={{ fontFamily: "var(--font-en)", fontWeight: 600 }}><En vi={c.promptVi}>{c.prompt}</En></h1>
-        <p className="en mt-3" lang="en">You should say:</p>
-        <ul className="mt-1 space-y-1">{c.bullets.map((b, i) => <li key={b} className="flex gap-2.5"><span aria-hidden>•</span><span><En vi={c.bulletsVi[i] ?? ""}>{b}</En>{vi ? <span className="block text-soft">{c.bulletsVi[i]}</span> : null}</span></li>)}</ul>
+      <section aria-label="Đề bài" className="rounded-2xl border border-line bg-surface p-5 sm:p-7">
+        <p className="kicker mb-3">Thẻ đề Part 2</p>
+        <h1 className="text-[1.6rem] leading-snug sm:text-[1.9rem]" style={{ fontFamily: "var(--font-en)", fontWeight: 600 }}><En vi={c.promptVi}>{c.prompt}</En></h1>
+        <p className="en mt-4 text-soft" lang="en">You should say:</p>
+        <ul className="dots mt-1.5 space-y-1.5 text-lg">{c.bullets.map((b, i) => <li key={b}><En vi={c.bulletsVi[i] ?? ""}>{b}</En>{vi ? <span className="block text-soft">{c.bulletsVi[i]}</span> : null}</li>)}</ul>
         <div className="mt-3 flex items-center gap-2"><button type="button" className="btn btn-text -ml-2" aria-pressed={vi} onClick={() => setVi(!vi)}><Languages size={18} aria-hidden /> {vi ? "Ẩn bản dịch" : "Dịch đề"}</button></div>
         {vi ? <p className="text-soft">{c.promptVi}</p> : null}
       </section>
       <Talk id={c.id} notes={<AutosaveText label="Ghi ý nhanh" rows={4} english={false} value={notes?.text ?? ""} onSave={(t) => setNotes({ text: t })} placeholder="Ghi vài từ khóa, đừng viết cả câu" />} />
-      <details className="mt-8 border-t border-line pt-2">
-        <summary className="min-h-11 content-center text-[1.08rem] font-semibold">Gợi ý cách kể</summary>
-        <p className="mt-1">{c.how}</p>
-        <p className="mt-3 font-semibold">Ví dụ một bản ghi ý</p>
-        <ul className="mt-1 space-y-1">{c.notes.map((n) => <li key={n} className="flex gap-2.5"><span aria-hidden className="text-accent">•</span>{n}</li>)}</ul>
-        {c.reuse.length ? <><p className="mt-4 font-semibold">Câu chuyện này dùng lại được cho</p><ul className="mt-1 space-y-1.5">{c.reuse.map((n) => <li key={n}>{n}</li>)}</ul></> : null}
-      </details>
-      <details className="mt-2 border-y border-line py-2">
-        <summary className="min-h-11 content-center text-[1.08rem] font-semibold">Một bài nói tham khảo</summary>
-        <Answer lines={c.model} />
-      </details>
+      <div className="mt-8 border-b border-line">
+        <Fold title="Gợi ý cách kể">
+          <p>{c.how}</p>
+          <p className="mt-3 font-semibold">Ví dụ một bản ghi ý</p>
+          <ul className="dots mt-1 space-y-1">{c.notes.map((n) => <li key={n}>{n}</li>)}</ul>
+          {c.reuse.length ? <><p className="mt-4 font-semibold">Câu chuyện này dùng lại được cho</p><ul className="dots mt-1 space-y-1.5">{c.reuse.map((n) => <li key={n}>{n}</li>)}</ul></> : null}
+        </Fold>
+        <Fold title="Một bài nói tham khảo"><Answer lines={c.model} tag={`ans-${c.id}`} /></Fold>
+      </div>
       <Block id="phr" title="Cụm nên giữ lại" className="mt-9"><Phrases items={c.phrases} link={`/speaking/${c.id}`} /></Block>
     </Page>
   );
@@ -264,16 +271,23 @@ export function Talk({ id, notes }: { id: string; notes: React.ReactNode }) {
     return () => clearInterval(t);
   }, [phase]);
   return (
-    <section aria-label="Tập nói" className="mt-6">
-      {phase === "idle" ? <button type="button" className="btn btn-main text-lg" onClick={() => setPhase("prep")}><Timer size={19} aria-hidden /> Bắt đầu 1 phút chuẩn bị</button> : (
-        <p role="status" className="text-2xl font-bold tabular-nums" style={{ fontFamily: "var(--font-head)", fontWeight: 800 }}>
-          {phase === "prep" ? `Chuẩn bị: còn ${left} giây` : phase === "talk" ? `Nói: còn ${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}` : "Hết 2 phút"}
-        </p>
-      )}
-      {phase === "prep" ? <button type="button" className="btn btn-text -ml-2" onClick={() => setPhase("talk")}>Xong rồi, nói luôn</button> : null}
-      {phase === "over" ? <button type="button" className="btn btn-text -ml-2" onClick={() => setPhase("prep")}>Làm lại</button> : null}
+    <section aria-label="Tập nói" className="mt-5 rounded-2xl border border-line bg-surface p-5 sm:p-6">
+      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
+        <div className="min-w-0 flex-1 basis-64">
+          {phase === "idle" ? <button type="button" className="btn btn-main text-lg" onClick={() => setPhase("prep")}><Timer size={19} aria-hidden /> Bắt đầu 1 phút chuẩn bị</button> : (
+            <>
+              <p role="status" className="font-head text-3xl font-extrabold tabular-nums">
+                {phase === "prep" ? `Chuẩn bị: còn ${left} giây` : phase === "talk" ? `Nói: còn ${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}` : "Hết 2 phút"}
+              </p>
+              <progress className="bar mt-2 block w-full max-w-sm" max={phase === "prep" ? 60 : 120} value={phase === "over" ? 120 : (phase === "prep" ? 60 : 120) - left} aria-label="Thời gian đã qua" />
+              {phase === "prep" ? <button type="button" className="btn btn-text -ml-2 mt-1" onClick={() => setPhase("talk")}>Xong rồi, nói luôn</button> : null}
+              {phase === "over" ? <button type="button" className="btn btn-text -ml-2 mt-1" onClick={() => setPhase("prep")}>Làm lại</button> : null}
+            </>
+          )}
+        </div>
+        <Recorder id={`cue-${id}`} maxSeconds={125} />
+      </div>
       <div className="mt-4">{notes}</div>
-      <div className="mt-4"><Recorder id={`cue-${id}`} maxSeconds={125} /></div>
     </section>
   );
 }
@@ -306,14 +320,14 @@ function Flash({ q, next, packId }: { q: Question; next: () => void; packId: str
   }, []);
   return (
     <section className="mt-8" aria-live="polite">
-      <p className="en text-3xl leading-snug" lang="en"><En vi={q.vi}>{q.q}</En></p>
-      <p className="mt-4 text-xl font-bold text-accent" style={{ fontFamily: "var(--font-head)", fontWeight: 800 }}>{left ? `Nghĩ: ${left}` : "Nói đi!"}</p>
+      <p className="en text-3xl leading-snug font-semibold sm:text-4xl" lang="en"><En vi={q.vi}>{q.q}</En></p>
+      <p className="mt-4 text-2xl font-bold text-[var(--sk)]" style={{ fontFamily: "var(--font-head)", fontWeight: 800 }}>{left ? `Nghĩ: ${left}` : "Nói đi!"}</p>
       <div className="mt-5"><Recorder id="reflex" maxSeconds={60} /></div>
       <div className="mt-6 flex flex-wrap gap-2">
         <button type="button" className="btn btn-main" onClick={next}>Câu khác</button>
         <button type="button" className="btn btn-line" onClick={() => setOpen(!open)}>{open ? "Ẩn câu tham khảo" : "Xem câu tham khảo"}</button>
       </div>
-      {open ? <div className="mt-5"><p className="mb-2 text-soft">{q.vi}</p><Answer lines={q.model} /><Link className="link" to={`/speaking/${packId}`}>Luyện kỹ chủ đề này</Link></div> : null}
+      {open ? <div className="mt-5"><p className="mb-2 text-soft">{q.vi}</p><Answer lines={q.model} tag="ans-flash" /><Link className="link" to={`/speaking/${packId}`}>Luyện kỹ chủ đề này</Link></div> : null}
     </section>
   );
 }
@@ -517,7 +531,7 @@ export function BuildAnswer() {
             {(["1", "3"] as const).map((p) => <button key={p} type="button" aria-pressed={part === p} onClick={() => { setPart(p); setAt(0); }} className={`min-h-11 font-semibold ${part === p ? "text-accent underline decoration-2 underline-offset-8" : "text-soft hover:text-ink"}`}>Part {p}</button>)}
           </div>
           <nav aria-label="Câu hỏi" className="mt-4 flex flex-wrap gap-1.5">
-            {items.map((x, i) => <button key={x.head[0]} type="button" aria-current={x === it ? "true" : undefined} onClick={() => setAt(i)} className={`min-h-11 rounded-lg px-3.5 text-[0.95rem] font-semibold ${x === it ? "bg-accent text-accent-ink" : "bg-surface text-soft hover:text-ink"}`}>{x.head[2]}</button>)}
+            {items.map((x, i) => <button key={x.head[0]} type="button" aria-current={x === it ? "true" : undefined} onClick={() => setAt(i)} className={`min-h-11 rounded-full border-[1.5px] px-4 text-[0.95rem] font-semibold ${x === it ? "border-[var(--sk)] bg-[var(--sk)] text-page" : "border-line bg-surface text-soft hover:border-[var(--sk)] hover:text-ink"}`}>{x.head[2]}</button>)}
           </nav>
           <Build key={it.head[0]} it={it} part={part} />
         </>
@@ -535,27 +549,37 @@ function Build({ it, part }: { it: GuideItem; part: "1" | "3" }) {
   const next = layers[n];
   return (
     <article className="mt-7">
-      <div className="flex items-start gap-2">
-        <span className="-ml-2 mt-0.5"><Say text={q} label="Nghe câu hỏi" /></span>
-        <div><h2 className="en text-2xl leading-snug" lang="en" style={{ fontFamily: "var(--font-en)", fontWeight: 600 }}><En vi={qVi}>{q}</En></h2><p className="mt-1 text-soft">{qVi}</p></div>
+      <Prompt q={q} vi={qVi} />
+      <div className="mt-6 rounded-lg bg-sunken px-4 py-3">
+        <p className="text-sm font-semibold text-soft">Câu trả lời cụt</p>
+        <p className="en text-lg" lang="en">{short}</p>
+        <p className="text-soft">{shortVi}</p>
+        <p className="mt-1">Đúng, nhưng người nghe không biết thêm gì về bạn.</p>
       </div>
-      <p className="mt-6 text-sm font-semibold text-soft">Câu trả lời cụt</p>
-      <p className="en mt-0.5 text-lg text-soft" lang="en">{short}</p>
-      <p className="text-soft">{shortVi}</p>
-      <p className="mt-1">Đúng, nhưng người nghe không biết thêm gì về bạn.</p>
-      <ol className="mt-6 space-y-4">
-        {layers.slice(0, n).map(([label = "", en = "", vi = ""], i) => (
-          <li key={en} className="border-l-2 border-accent/60 pl-4">
-            <p className="text-sm font-semibold text-accent">{i + 1}. {label}</p>
-            <p className="flex items-start gap-1 text-lg"><En vi={vi}>{en}</En><span className="-mt-1.5"><Say text={en} size="sm" /></span></p>
-            <p className="text-soft">{vi}</p>
-          </li>
-        ))}
+      <ol className="mt-6">
+        {layers.map(([label = "", en = "", vi = ""], i) => {
+          const on = i < n;
+          return (
+            <li key={en} className="relative flex gap-4 pb-5 last:pb-0">
+              {i < layers.length - 1 ? <span aria-hidden className={`absolute top-8 bottom-0 left-[0.95rem] w-0.5 ${i < n - 1 ? "bg-[var(--sk)]" : "bg-line"}`} /> : null}
+              <span aria-hidden className={`relative inline-flex size-8 shrink-0 items-center justify-center rounded-full border-2 text-sm font-bold ${on ? "border-[var(--sk)] bg-[var(--sk)] text-page" : "border-line bg-page text-soft"}`}>{i + 1}</span>
+              <div className={`min-w-0 flex-1 pt-1 ${on ? "rise" : ""}`}>
+                <p className={`text-sm font-bold ${on ? "text-[var(--sk)]" : "text-soft"}`}>{label}</p>
+                {on ? (
+                  <>
+                    <p className="flex items-start gap-1 text-[1.15rem] leading-relaxed"><En vi={vi}>{en}</En><span className="-mt-1"><Say text={en} size="sm" /></span></p>
+                    <p className="text-soft">{vi}</p>
+                  </>
+                ) : null}
+              </div>
+            </li>
+          );
+        })}
       </ol>
       <div className="mt-5 flex flex-wrap gap-2">
         {next ? <button type="button" className="btn btn-main" onClick={() => setN(n + 1)}>Thêm một ý: {next[0]?.toLowerCase()}</button> : null}
         {next ? <button type="button" className="btn btn-line" onClick={() => setN(layers.length)}>Hiện hết</button> : null}
-        <button type="button" className="btn btn-line" onClick={() => speakWithDevice(layers.slice(0, n).map((l) => l[1]).join(" "), "build")}>{n === 1 ? "Nghe câu này" : `Nghe ${n} câu liền`}</button>
+        <button type="button" className="btn btn-line" onClick={() => speakWithDevice(layers.slice(0, n).map((l) => l[1]).join(" "), "build")}><Play size={17} aria-hidden /> {n === 1 ? "Nghe câu này" : `Nghe ${n} câu liền`}</button>
       </div>
       {!next && note ? <p className="mt-5">{note}</p> : null}
       <section aria-labelledby={`you-${it.head[0]}`} className="mt-9 border-t border-line pt-6">

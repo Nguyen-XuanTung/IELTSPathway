@@ -20,10 +20,10 @@ function useDaily<K extends keyof Daily>(kind: K): [Daily[K][number] | undefined
   return [list?.length ? list[(dayNumber() * 5 + more) % list.length] : undefined, () => setMore(more + 1)];
 }
 
-export function Photo({ src, alt, className = "", credit }: { src: string; alt: string; className?: string; credit?: Credit }) {
+export function Photo({ src, alt, className = "", credit, now = false }: { src: string; alt: string; className?: string; credit?: Credit; now?: boolean }) {
   return (
     <figure className={className}>
-      <img src={src} alt={alt} loading="lazy" decoding="async" className="aspect-[3/2] w-full rounded-lg bg-sunken object-cover" />
+      <img src={src} alt={alt} loading={now ? "eager" : "lazy"} decoding="async" className="aspect-[3/2] w-full rounded-lg bg-sunken object-cover" />
       {credit ? <PhotoCredit credit={credit} /> : null}
     </figure>
   );
@@ -31,8 +31,8 @@ export function Photo({ src, alt, className = "", credit }: { src: string; alt: 
 
 const Other = ({ onClick, children = "Câu khác" }: { onClick: () => void; children?: ReactNode }) => <button type="button" className="btn btn-text min-h-11 px-0" onClick={onClick}>{children}</button>;
 
-/** Nghe một câu trước, tự đoán, rồi mới mở lời. */
-export function ListenOne() {
+/** Nghe một câu trước, tự đoán, rồi mới mở lời. wide: đặt sóng âm và lời cạnh nhau khi màn hình rộng. */
+export function ListenOne({ wide = false }: { wide?: boolean }) {
   const [d, next] = useDaily("listen");
   const [open, setOpen] = useState("");
   const p = usePlayer();
@@ -42,20 +42,22 @@ export function ListenOne() {
   const at = on ? (p.time - d.t[0]) / (d.t[1] - d.t[0]) : 0;
   const shown = open === tag;
   return (
-    <div>
+    <div className={wide ? "lg:grid lg:grid-cols-2 lg:items-center lg:gap-x-12" : ""}>
       <div className="flex items-center gap-4">
         <button type="button" className="inline-flex size-14 shrink-0 items-center justify-center rounded-full bg-accent text-accent-ink" aria-label={on ? "Dừng" : "Nghe câu hôm nay"} onClick={() => (on ? stop() : void play(d.src, [d.t], { tag }))}>
           {on ? <Pause size={24} aria-hidden /> : <Play size={24} className="ml-0.5" aria-hidden />}
         </button>
         <Wave bars={d.wave} at={at} className="h-16 min-w-0 flex-1" />
       </div>
-      <div className="mt-3 min-h-20" aria-live="polite">
-        {shown ? <><p className="text-xl leading-snug"><En vi={d.vi}>{d.en}</En></p><p className="mt-1 text-soft">{d.vi}</p></> : <p className="text-soft">Nghe một câu, nói lại điều bạn nghe được, rồi mới mở lời.</p>}
+      <div>
+        <div className={`mt-3 min-h-20 ${wide ? "lg:mt-0 lg:min-h-16" : ""}`} aria-live="polite">
+          {shown ? <><p className="text-xl leading-snug"><En vi={d.vi}>{d.en}</En></p><p className="mt-1 text-soft">{d.vi}</p></> : <p className="text-soft">Nghe một câu, nói lại điều bạn nghe được, rồi mới mở lời.</p>}
+        </div>
+        <p className="flex flex-wrap gap-x-5">
+          {shown ? <Link className="btn btn-text min-h-11 px-0" to={`/listening/${d.id}`}>Nghe cả bài</Link> : <button type="button" className="btn btn-text min-h-11 px-0" onClick={() => setOpen(tag)}>Hiện lời</button>}
+          <Other onClick={() => { stop(); next(); }} />
+        </p>
       </div>
-      <p className="flex flex-wrap gap-x-5">
-        {shown ? <Link className="btn btn-text min-h-11 px-0" to={`/listening/${d.id}`}>Nghe cả bài</Link> : <button type="button" className="btn btn-text min-h-11 px-0" onClick={() => setOpen(tag)}>Hiện lời</button>}
-        <Other onClick={() => { stop(); next(); }} />
-      </p>
     </div>
   );
 }
@@ -88,7 +90,7 @@ export function FixOne() {
   const shown = open === d.no;
   return (
     <div>
-      <p className="hand text-[1.18rem] text-accent" lang="en" aria-live="polite">
+      <p className="en text-xl leading-snug" lang="en" aria-live="polite">
         {shown ? d.ok.map(([t, s], i) => (s === "same" ? `${t} ` : s === "out" ? <span key={i}><del className="text-bad decoration-2">{t}</del> </span> : <span key={i}><ins className="text-bad no-underline">{t}</ins> </span>)) : d.no}
       </p>
       <p className="mt-2 text-soft">{shown ? d.why : `Câu này có lỗi. Ý muốn nói: ${d.vi}`}</p>
@@ -104,27 +106,53 @@ export function CueOne() {
   return (
     <div>
       <p className="en text-xl font-semibold leading-snug" lang="en"><En>{d.en}</En></p>
-      <ul className="en mt-2 space-y-0.5" lang="en">{d.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
+      <p className="en mt-2 text-soft" lang="en">You should say:</p>
+      <ul className="dots en mt-1 space-y-0.5" lang="en">{d.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
       <p className="mt-1 flex flex-wrap gap-x-5"><Link className="btn btn-text min-h-11 px-0" to={`/speaking/${d.id}`}>Nói thử 2 phút</Link><Other onClick={next}>Đề khác</Other></p>
     </div>
   );
 }
 
-/** Một từ có ảnh thật. */
-export function WordOne() {
+/** Một từ có ảnh thật. `wide`: chữ bên trái, ảnh bên phải, cho khung rộng. */
+export function WordOne({ wide = false }: { wide?: boolean }) {
   const [prefs] = usePrefs();
   const [d, next] = useDaily("word");
-  if (!d) return <div className="min-h-40" aria-hidden />;
+  const grid = `grid gap-y-3 sm:gap-x-7 ${wide ? "sm:grid-cols-[minmax(0,1fr)_17rem] lg:grid-cols-[minmax(0,1fr)_21rem]" : "sm:grid-cols-2 lg:grid-cols-1"}`;
+  // Giữ sẵn chỗ đúng bằng nội dung thật, để phần bên dưới không bị đẩy xuống khi tải xong.
+  if (!d) return <div className={grid} aria-hidden><div className="min-h-60" /><div className={`order-first sm:order-none ${wide ? "" : "lg:order-first"}`}><div className="skeleton aspect-[3/2] rounded-lg" /><div className="h-12" /></div></div>;
   const to = `/vocabulary/chu-de/${d.topic}/${d.id}`;
   return (
-    <div className="grid gap-x-7 gap-y-3 sm:grid-cols-[minmax(0,1fr)_15rem]">
+    <div className={grid}>
       <div>
-        <p className="flex items-center gap-1"><Link to={to} className="hand text-[2rem] text-accent" lang="en">{d.w}</Link><Say text={d.w} size="sm" /></p>
-        <p className="text-soft">/{prefs.accent === "uk" ? d.uk : d.us}/ <span className="text-ink">{d.vi}</span></p>
+        <p className="flex items-center gap-1.5"><Link to={to} className={`headword hover:text-[var(--sk)] ${wide ? "text-[2.6rem] sm:text-[3.4rem]" : "text-[2.1rem]"}`} lang="en">{d.w}</Link><Say text={d.w} size="sm" /></p>
+        <p className="mt-1 text-soft">/{prefs.accent === "uk" ? d.uk : d.us}/</p>
+        <p className="text-[1.08rem] font-semibold">{d.vi}</p>
         <p className="mt-2 text-[1.08rem] leading-snug"><En vi={d.exVi}>{d.en}</En></p>
         <p className="flex flex-wrap gap-x-5"><Link className="btn btn-text min-h-11 px-0" to={to}>Học từ này</Link><Other onClick={next}>Từ khác</Other></p>
       </div>
-      <Photo src={d.photo} alt={d.alt} credit={d.credit} className="order-first sm:order-none" />
+      <Photo src={d.photo} alt={d.alt} credit={d.credit} now={wide} className={`order-first sm:order-none ${wide ? "" : "lg:order-first"}`} />
     </div>
+  );
+}
+
+/** Bốn từ có ảnh, mỗi ngày bốn từ khác. Chạm vào ảnh để mở trang của từ. */
+export function PhotoWords() {
+  const { data } = useData<Daily>("daily.json");
+  const all = data?.word ?? [];
+  if (all.length < 5) return data ? null : <div className="mt-4 grid grid-cols-2 gap-x-4 gap-y-6 lg:grid-cols-4 lg:gap-x-6" aria-hidden>{[0, 1, 2, 3].map((i) => <div key={i} className="pb-32"><div className="skeleton aspect-[3/2] rounded-lg" /></div>)}</div>;
+  const from = dayNumber() * 5 + 1;
+  return (
+    <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-6 lg:grid-cols-4 lg:gap-x-6">
+      {[0, 1, 2, 3].map((i) => all[(from + i) % all.length]!).map((d) => (
+        <li key={d.id}>
+          <Link to={`/vocabulary/chu-de/${d.topic}/${d.id}`} className="group block" aria-label={`${d.w}: ${d.vi}`}>
+            <img src={d.photo} alt="" loading="lazy" decoding="async" className="aspect-[3/2] w-full rounded-lg bg-sunken object-cover" />
+            <span className="headword mt-2.5 block text-[1.45rem] group-hover:text-[var(--sk)]" lang="en">{d.w}</span>
+            <span className="mt-1 line-clamp-2 block text-soft">{d.vi}</span>
+          </Link>
+          {d.credit ? <PhotoCredit credit={d.credit} className="line-clamp-1" /> : null}
+        </li>
+      ))}
+    </ul>
   );
 }

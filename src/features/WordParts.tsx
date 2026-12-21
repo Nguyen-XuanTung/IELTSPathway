@@ -2,8 +2,11 @@
  * Các khối dùng chung cho mọi trang một từ: từ soạn sâu (/vocabulary/get) và từ theo chủ đề.
  * Hai loại dữ liệu khác nhau nhưng người học gặp cùng một cách trình bày.
  */
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Pause, Play, Repeat2 } from "lucide-react";
+import type { Credit } from "@/lib/cc";
+import { PhotoCredit } from "@/ui/Credit";
 import { findTarget } from "@shared/domain/morph";
 import type { Cue } from "@shared/schemas/learn";
 import { useData } from "@/lib/data";
@@ -42,12 +45,15 @@ export function PronByPos({ pron }: { pron?: [label: string, us: string, uk: str
 }
 
 /** Nghe lần lượt cả nhóm câu bằng giọng thiết bị, hoặc nghe rồi ngừng để nói theo. */
-export function DeviceGroup({ texts, tag }: { texts: string[]; tag: string }) {
+export function DeviceGroup({ texts, tag, compact = false }: { texts: string[]; tag: string; compact?: boolean }) {
   const p = usePlayer();
   const on = p.tag === tag && (p.status === "playing" || p.status === "waiting");
   const echo = `${tag}~echo`;
   const echoOn = p.tag === echo && (p.status === "playing" || p.status === "waiting");
   if (texts.length < 2) return null;
+  if (compact) {
+    return <button type="button" className="inline-flex size-10 items-center justify-center rounded-full text-accent hover:bg-accent-soft" aria-label={on ? "Dừng" : "Nghe cả nhóm câu"} onClick={() => (on ? stop() : speakAll(texts, tag))}>{on ? <Pause size={18} aria-hidden /> : <Play size={18} aria-hidden />}</button>;
+  }
   return (
     <div className="flex flex-wrap gap-1">
       <button type="button" className="btn btn-text" onClick={() => (on ? stop() : speakAll(texts, tag))}>{on ? <Pause size={18} aria-hidden /> : <Play size={18} aria-hidden />} {on ? "Dừng" : "Nghe cả nhóm"}</button>
@@ -94,16 +100,135 @@ export function MoreExamples({ items, target }: { items: Found[]; target: string
   );
 }
 
-/** Họ từ thu gọn, mở ra khi cần. */
-export function Family({ items }: { items: { en: string; vi?: string }[] }) {
+export interface FamilyItem {
+  en: string;
+  pos?: string;
+  vi?: string;
+  ipa?: string;
+  /** Trang riêng của từ này nếu có. */
+  to?: string;
+}
+
+/** Họ từ: mỗi từ có từ loại, nghĩa, phiên âm nếu có, và dẫn sang trang riêng. Mở sẵn khi ngắn. */
+export function Family({ items }: { items: FamilyItem[] }) {
   if (!items.length) return null;
   return (
-    <details className="group mt-8 border-y border-line">
+    <details className="group mt-9 border-y border-line" open={items.length <= 6}>
       <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 font-semibold">
         <span className="text-xl">Cùng họ từ <span className="font-normal text-soft">({items.length})</span></span>
         <span aria-hidden className="text-soft transition-transform group-open:rotate-90">›</span>
       </summary>
-      <ul className="rows pb-2">{items.map((f) => <li key={f.en} className="py-2"><En className="font-semibold">{f.en}</En>{f.vi ? <span className="block text-soft">{f.vi}</span> : null}</li>)}</ul>
+      <ul className="grid gap-x-8 pb-3 sm:grid-cols-2">
+        {items.map((f) => (
+          <li key={`${f.en}-${f.pos ?? ""}`} className="border-t border-line py-2.5">
+            <p className="flex flex-wrap items-baseline gap-x-2">
+              {f.to ? <Link to={f.to} className="en text-lg font-semibold text-[var(--sk,var(--accent))] underline decoration-1 underline-offset-4 hover:decoration-2" lang="en">{f.en}</Link> : <En className="text-lg font-semibold">{f.en}</En>}
+              {f.pos ? <span className="text-sm italic text-soft">{f.pos}</span> : null}
+              {f.ipa ? <span className="text-sm text-soft">/{f.ipa}/</span> : null}
+            </p>
+            {f.vi ? <p className="text-soft">{f.vi}</p> : null}
+          </li>
+        ))}
+      </ul>
     </details>
+  );
+}
+
+/** Cụm đi kèm: tô đậm phần đi cùng, từ đang học để nhạt, nhìn là thấy khuôn. */
+export function Collocations({ title, items, target, id, wide }: { title: string; items: { en: string; vi?: string }[]; target: string; id: string; /** Đứng một mình thì xếp hai cột. */ wide?: boolean }) {
+  if (!items.length) return null;
+  return (
+    <section aria-labelledby={id}>
+      <h2 id={id} className="text-xl">{title}</h2>
+      <ul className={`mt-1 ${wide ? "grid gap-x-10 sm:grid-cols-2" : ""}`}>
+        {items.map((c) => {
+          const r = findTarget(c.en, target);
+          return (
+            <li key={c.en} className="flex items-center justify-between gap-3 border-b border-line py-1.5">
+              <span className="min-w-0">
+                <span className="en text-[1.08rem]" lang="en">{r ? <><b>{c.en.slice(0, r[0])}</b><span className="text-soft">{c.en.slice(...r)}</span><b>{c.en.slice(r[1])}</b></> : <b>{c.en}</b>}</span>
+                {c.vi ? <span className="block text-soft">{c.vi}</span> : null}
+              </span>
+              <Say text={c.en.replace(/\s*\(.*\)$/, "")} size="sm" />
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
+/** Cặp dễ lẫn: đặt hai từ cạnh nhau, ghi chỗ khác. */
+export function Contrast({ word, vi, items, title = "Phân biệt với" }: { word: string; vi: string; items: { en: string; vi: string }[]; title?: string }) {
+  if (!items.length) return null;
+  return (
+    <section className="mt-9" aria-labelledby="contrast">
+      <h2 id="contrast" className="text-xl">{title}</h2>
+      <ul className="mt-2 space-y-3">
+        {items.map((n) => (
+          <li key={n.en} className="grid overflow-hidden rounded-lg border border-line sm:grid-cols-2">
+            <div className="bg-surface px-4 py-3"><p className="en font-semibold" lang="en">{word}</p><p className="text-soft">{vi}</p></div>
+            <div className="border-t border-line bg-sunken px-4 py-3 sm:border-l sm:border-t-0"><En className="font-semibold">{n.en}</En><p className="text-soft">{n.vi}</p></div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/**
+ * Đầu trang một từ, dùng chung cho từ soạn sâu và từ theo chủ đề: từ in to, từ loại và phiên âm, nghĩa chính ngay bên dưới,
+ * ảnh đặt cạnh. Cuộn qua rồi thì một thanh mảnh giữ lại từ, nút nghe và nút lưu.
+ */
+export function WordHead({ word, kicker, pos, ipa, vi, note, photo, actions }: {
+  word: string;
+  kicker?: ReactNode;
+  pos: ReactNode;
+  ipa: { label: string; text: string; say: ReactNode }[];
+  vi: string;
+  note?: ReactNode;
+  photo?: { src: string; alt: string; credit: Credit };
+  actions: (compact: boolean) => ReactNode;
+}) {
+  const ref = useRef<HTMLElement>(null);
+  const [past, setPast] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(([e]) => setPast(!!e && !e.isIntersecting && e.boundingClientRect.top < 0), { rootMargin: "-56px 0px 0px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return (
+    <>
+      <header ref={ref} className={`grid gap-x-9 gap-y-5 ${photo ? "sm:grid-cols-[minmax(0,1fr)_15rem]" : ""}`}>
+        <div className="min-w-0">
+          {kicker ? <p className="kicker">{kicker}</p> : null}
+          <h1 className="headword mt-3 text-[2.75rem] sm:text-[3.5rem]" lang="en">{word}</h1>
+          <p className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-0.5">
+            <span className="italic text-soft">{pos}</span>
+            {ipa.map((i) => <span key={i.label} className="inline-flex items-center whitespace-nowrap"><span className="mr-1.5 text-sm font-semibold text-soft">{i.label}</span>/{i.text}/{i.say}</span>)}
+          </p>
+          <p className="mt-4 text-[1.5rem] font-semibold leading-snug sm:text-[1.7rem]">{vi}</p>
+          {note}
+          <div className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1">{actions(false)}</div>
+        </div>
+        {photo ? (
+          <figure className="sm:mt-9">
+            <img src={photo.src} alt={photo.alt} width={640} height={427} loading="lazy" decoding="async" className="aspect-[3/2] w-full rounded-lg bg-sunken object-cover" />
+            <PhotoCredit credit={photo.credit} />
+          </figure>
+        ) : null}
+      </header>
+      {past ? (
+        <div className="rise fixed inset-x-0 top-14 z-20 border-b border-line bg-page shadow-[0_6px_16px_-14px_rgb(0_0_0/0.5)]">
+          <div className="mx-auto flex max-w-3xl items-center gap-3 px-4 py-1 sm:px-6">
+            <span className="headword truncate text-xl" lang="en">{word}</span>
+            <span className="hidden min-w-0 truncate text-soft sm:inline">{vi}</span>
+            <div className="ml-auto flex shrink-0 items-center gap-1">{actions(true)}</div>
+          </div>
+        </div>
+      ) : null}
+    </>
   );
 }

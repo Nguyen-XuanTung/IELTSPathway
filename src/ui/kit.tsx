@@ -27,6 +27,7 @@ export function Head({ title, children }: { title: string; children?: ReactNode 
   useTitle(title);
   return (
     <header className="mb-6">
+      <span aria-hidden className="mb-4 block h-1 w-10 rounded-full bg-[var(--sk,var(--accent))]" />
       <h1 className="text-4xl md:text-5xl">{title}</h1>
       {children ? <div className="mt-2 max-w-2xl text-soft">{children}</div> : null}
     </header>
@@ -36,9 +37,10 @@ export function Head({ title, children }: { title: string; children?: ReactNode 
 export function Loading() {
   return (
     <div role="status" className="space-y-3 py-6" aria-label="Đang tải">
-      <div className="h-7 w-2/3 rounded bg-sunken" />
-      <div className="h-4 w-full rounded bg-sunken" />
-      <div className="h-4 w-5/6 rounded bg-sunken" />
+      <div className="skeleton h-8 w-2/3 rounded-md" />
+      <div className="skeleton h-4 w-full rounded" />
+      <div className="skeleton h-4 w-11/12 rounded" />
+      <div className="skeleton h-4 w-4/5 rounded" />
     </div>
   );
 }
@@ -133,14 +135,14 @@ export function Say({ text, src, t, label, size = "md", accent }: { text: string
   );
 }
 
-export function PlayButton({ tag, onPlay, label, className = "btn btn-main" }: { tag: string; onPlay: () => void; label: string; className?: string }) {
+export function PlayButton({ tag, onPlay, label, className = "btn btn-main", ariaLabel }: { tag: string; onPlay: () => void; label: string; className?: string; ariaLabel?: string }) {
   const p = usePlayer();
   const mine = p.tag === tag;
   const on = mine && playing(p.status);
   return (
-    <button type="button" className={className} onClick={() => (on ? (p.status === "waiting" ? stop() : pause()) : onPlay())}>
+    <button type="button" className={className} aria-label={ariaLabel ? (on ? "Dừng" : ariaLabel) : undefined} onClick={() => (on ? (p.status === "waiting" ? stop() : pause()) : onPlay())}>
       {on ? <Pause size={18} aria-hidden /> : <Play size={18} aria-hidden />}
-      {on ? "Dừng" : label}
+      {ariaLabel ? null : on ? "Dừng" : label}
     </button>
   );
 }
@@ -179,7 +181,7 @@ export function Sheet({ title, onClose, children, label }: { title?: ReactNode; 
 }
 
 /** Ô nhập tự lưu: gõ tới đâu lưu tới đó, rời trang cũng không mất. */
-export function AutosaveText({ value, onSave, rows = 4, label, placeholder, english = true }: { value: string; onSave: (v: string) => void; rows?: number; label: string; placeholder?: string; english?: boolean }) {
+export function AutosaveText({ value, onSave, rows = 4, label, placeholder, english = true, className = "" }: { className?: string; value: string; onSave: (v: string) => void; rows?: number; label: string; placeholder?: string; english?: boolean }) {
   const [text, setText] = useState(value);
   const latest = useRef({ text, saved: value, onSave });
   latest.current.text = text;
@@ -209,7 +211,7 @@ export function AutosaveText({ value, onSave, rows = 4, label, placeholder, engl
   useEffect(() => save, [save]);
   return (
     <textarea
-      className={`field resize-y ${english ? "en" : ""}`}
+      className={`field resize-y ${english ? "en" : ""} ${className}`}
       rows={rows}
       aria-label={label}
       placeholder={placeholder}

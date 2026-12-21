@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import { Check, X } from "lucide-react";
 import { diffWords } from "@shared/domain/answers";
 import type { GrammarFig } from "@shared/schemas/learn";
 import { stripVietnameseDiacritics } from "@shared/utils/vietnameseSearch";
@@ -8,8 +9,8 @@ import { rememberVisit, useProgress, useProgressMap } from "@/lib/progress";
 import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Page, Say, useTitle } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
-import { GrammarFigure } from "@/ui/Figure";
-import { Block, Row } from "@/ui/list";
+import { GrammarFigure, Timeline } from "@/ui/Figure";
+import { Block, Fold, Row } from "@/ui/list";
 import { LanguageHints } from "./Hints";
 import { Mcqs, type Mcq } from "./practice/Mcqs";
 
@@ -42,6 +43,24 @@ interface Lesson {
   drills: { vi: string; en: string; more: string[]; note: string }[];
   own: { task: string; en: string } | null;
 }
+/** Ba bài có trục thời gian, đưa lên đầu trang tra cứu vì nhìn hình là nắm được ý chính. */
+const SEEN = ["gram-06", "gram-07", "gram-72"];
+
+function BigPicture({ id }: { id: string }) {
+  const g = useData<Lesson>(`grammar/${id}.json`).data;
+  const fig = g?.figs?.find((f) => f.kind === "time");
+  if (!g || !fig) return <li aria-hidden className="skeleton min-h-52 rounded-xl" />;
+  return (
+    <li>
+      <Link to={`/grammar/${id}`} className="group block h-full rounded-xl border border-line bg-surface p-4 hover:border-[var(--sk)]">
+        <Timeline label={`Trục thời gian cho câu: ${fig.vi}`} spec={fig} />
+        <span className="mt-1 block text-lg font-semibold group-hover:text-[var(--sk)]">{g.title}</span>
+        <span className="en mt-0.5 block text-soft" lang="en">{fig.en}</span>
+      </Link>
+    </li>
+  );
+}
+
 const fold = (s: string) => stripVietnameseDiacritics(s).toLowerCase();
 
 export function Grammar() {
@@ -56,14 +75,17 @@ export function Grammar() {
       <Head title="Ngữ pháp">Tra khi cần, không phải học theo thứ tự. Mỗi mục trả lời: dùng để làm gì, viết thế nào, hay sai ở đâu.</Head>
       <input type="search" className="field max-w-xl text-lg" aria-label="Tìm mục ngữ pháp" placeholder="Tìm: mạo từ, câu bị động, used to…" value={q} onChange={(e) => setQ(e.target.value)} />
       {!d ? <LoadProblem state={index} /> : list.length === 0 ? <p className="mt-6 text-soft">Không có mục nào khớp với “{q}”.</p> : (
-        <div className="mt-8 gap-x-14 lg:columns-2">
+        <>
+        {q.trim() ? null : <section aria-labelledby="seen" className="mt-8"><h2 id="seen" className="text-2xl">Nhìn hình là hiểu</h2><ul className="mt-3 grid gap-4 md:grid-cols-3">{SEEN.map((id) => <BigPicture key={id} id={id} />)}</ul></section>}
+        <div className="mt-10 gap-x-14 lg:columns-2">
           {d.groups.filter((g) => list.some((i) => i.group === g.id)).map((g) => (
             <section key={g.id} aria-labelledby={`g-${g.id}`} className="mb-10 break-inside-avoid">
-              <h2 id={`g-${g.id}`} className="text-xl">{g.name}</h2>
+              <h2 id={`g-${g.id}`} className="text-2xl">{g.name}</h2>
               <ul className="rows mt-1">{list.filter((i) => i.group === g.id).map((i) => <Row key={i.id} to={`/grammar/${i.id}`} title={i.title} side={done.has(`grammar/${i.id}`) ? <span className="text-good">Đã xem</span> : null} />)}</ul>
             </section>
           ))}
         </div>
+        </>
       )}
       <p className="mt-2"><Link className="link" to="/bai-tap/grammar">Làm bài tập ngữ pháp tổng hợp</Link></p>
     </Page>
@@ -89,39 +111,42 @@ function LessonView({ g }: { g: Lesson }) {
   return (
     <Page>
       <Back to="/grammar">Ngữ pháp</Back>
+      <p className="kicker mb-2">Ngữ pháp</p>
       <h1 className="text-3xl md:text-4xl">{g.title}</h1>
       <p className="mt-3 text-lg">{g.hook}</p>
-      {g.figs?.length ? <div className="mt-6 space-y-8 rounded-xl border border-line px-4 py-5 sm:px-6">{g.figs.map((f, i) => <GrammarFigure key={i} fig={f} />)}</div> : null}
+      {g.figs?.length ? <div className="mt-6 space-y-8 rounded-xl border border-line bg-surface px-4 py-5 sm:px-6">{g.figs.map((f, i) => <GrammarFigure key={i} fig={f} />)}</div> : null}
 
       {g.rules.length ? (
         <Block id="rules" title="Cách dùng" className="mt-8">
           <ul className="space-y-5">
             {g.rules.map((r) => (
               <li key={r.form}>
-                <p className="font-semibold">{r.form}</p>
+                <p className="font-semibold text-[var(--sk)]">{r.form}</p>
                 {r.ex.map((x) => <div key={x.en} className="mt-1 flex items-start gap-1"><span className="-ml-2 -mt-1.5"><Say text={x.en} size="sm" /></span><p className="text-lg"><En vi={x.vi}>{x.en}</En><span className="block text-base text-soft">{x.vi}</span></p></div>)}
               </li>
             ))}
           </ul>
         </Block>
       ) : null}
-      {g.vs.length ? <Block id="vs" title="Khác gì với cách nói gần giống" className="mt-9"><ul className="space-y-2.5">{g.vs.map((v) => <li key={v}>{v}</li>)}</ul></Block> : null}
+      {g.vs.length ? <Block id="vs" title="Khác gì với cách nói gần giống" className="mt-9"><ul className="dots space-y-2.5">{g.vs.map((v) => <li key={v}>{v}</li>)}</ul></Block> : null}
 
       <Block id="ok" title="Đúng và sai" className="mt-9">
-        <ul className="space-y-6">
+        <ul className="rows">
           {g.examples.map((e) => (
-            <li key={e.ok}>
+            <li key={e.ok} className="py-5 first:pt-1">
               {e.soft
                 ? <p className="text-lg"><span className="mr-2 text-sm font-semibold text-soft">Chưa hay</span><span className="en text-soft" lang="en">{e.no}</span></p>
-                : <p className="en text-lg text-bad" lang="en"><span className="sr-only">Sai: </span><del>{e.no}</del></p>}
-              <p className="flex items-start gap-1 text-lg"><span className="sr-only">{e.soft ? "Tốt hơn: " : "Đúng: "}</span><En className="font-semibold" vi={e.vi}>{e.ok}</En><span className="-mt-1.5"><Say text={e.ok} size="sm" /></span></p>
-              {e.vi ? <p className="text-soft">{e.vi}</p> : null}
-              <p className="mt-1">{e.why}</p>
+                : <p className="flex gap-2.5 text-lg text-bad"><X size={20} aria-hidden className="mt-1 shrink-0" /><span className="en" lang="en"><span className="sr-only">Sai: </span><del className="decoration-1">{e.no}</del></span></p>}
+              <p className="mt-1 flex items-start gap-2.5 text-lg">{e.soft ? null : <Check size={20} aria-hidden className="mt-1 shrink-0 text-good" />}<span className="flex items-start gap-1"><span className="sr-only">{e.soft ? "Tốt hơn: " : "Đúng: "}</span><En className="font-semibold" vi={e.vi}>{e.ok}</En><span className="-mt-1.5"><Say text={e.ok} size="sm" /></span></span></p>
+              <div className={e.soft ? "" : "pl-[1.9rem]"}>
+                {e.vi ? <p className="text-soft">{e.vi}</p> : null}
+                <p className="mt-1">{e.why}</p>
+              </div>
             </li>
           ))}
         </ul>
       </Block>
-      {g.traps.length ? <Block id="traps" title="Người Việt hay sai ở đâu" className="mt-9"><ul className="space-y-2.5">{g.traps.map((t) => <li key={t} className="flex gap-2.5"><span aria-hidden className="text-accent">•</span><span>{t}</span></li>)}</ul></Block> : null}
+      {g.traps.length ? <Block id="traps" title="Người Việt hay sai ở đâu" className="mt-9"><ul className="dots space-y-2.5">{g.traps.map((t) => <li key={t}>{t}</li>)}</ul></Block> : null}
       {g.say.length || g.write.length ? (
         <div className="mt-9 grid gap-8 sm:grid-cols-2">
           {([["Khi nói", g.say], ["Khi viết", g.write]] as const).map(([name, items]) => items.length ? (
@@ -129,7 +154,7 @@ function LessonView({ g }: { g: Lesson }) {
           ) : null)}
         </div>
       ) : null}
-      {g.detail ? <details className="mt-9 border-y border-line py-2"><summary className="min-h-11 content-center text-[1.08rem] font-semibold">Giải thích đầy đủ</summary><div className="space-y-3 pb-4 pt-1">{g.detail.split(/\n+/).map((p) => <p key={p}>{p}</p>)}</div></details> : null}
+      {g.detail ? <div className="mt-9 border-b border-line"><Fold title="Giải thích đầy đủ"><div className="space-y-3">{g.detail.split(/\n+/).map((p) => <p key={p}>{p}</p>)}</div></Fold></div> : null}
 
       {g.quiz.length ? <Block id="quiz" title="Thử ngay" className="mt-10"><Mcqs items={g.quiz} from={{ key: g.id, group: "Ngữ pháp", title: g.title, to: `/grammar/${g.id}` }} /></Block> : null}
       {g.drills.length ? <Block id="say" title="Nói câu này bằng tiếng Anh" className="mt-10"><ul className="space-y-6">{g.drills.map((d) => <Translate key={d.vi} d={d} />)}</ul></Block> : null}

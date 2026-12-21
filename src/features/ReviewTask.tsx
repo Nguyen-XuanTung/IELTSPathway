@@ -16,6 +16,9 @@ const ASK: Record<TaskKind, string> = {
   use: "Tự đặt một câu",
 };
 const FILLER = ["đổi ý vào phút cuối", "chờ lâu hơn dự kiến", "để dành cho lần sau", "nói chuyện với người lạ", "làm cho xong việc", "quên mang theo", "đi đường vòng"];
+/** Đáp án sai cho từ đơn, viết theo lối giải nghĩa từ điển để không lộ đáp án đúng. */
+const WORD_FILLER = ["khoản tiền phải trả đều hằng tháng", "làm cho nhỏ lại hoặc ít đi", "xảy ra cùng một lúc với việc khác", "nơi có nhiều người qua lại", "kế hoạch đã thống nhất từ trước", "giữ lại để dùng về sau", "khác hẳn so với bình thường"];
+const isWord = (s: string) => !/\s/.test(s.trim());
 const firstLetters = (s: string) => s.split(" ").map((w) => w[0] + "·".repeat(Math.max(0, w.length - 1))).join("  ");
 
 /** Một câu hỏi ôn. Điểm ghi vào lịch ôn luôn đến từ câu trả lời, không từ một nút tự khai. */
@@ -35,11 +38,13 @@ export function ReviewTask({ card, task, others, onGrade }: { card: ReviewCard; 
   const gapStart = cloze ? cloze.range[1] - gap.length : 0;
 
   const options = useMemo(() => {
-    const pool = [...new Set([...others.filter((o) => o.type === "item").map((o) => o.vi), ...FILLER])].filter((v) => v !== card.vi);
-    const wrong = [...new Set([0, 1, 2].map((i) => pool[(seed * 7 + i * 3) % pool.length]!))];
+    // Ưu tiên nghĩa của mục khác cùng loại (từ đơn với từ đơn, cụm với cụm), thiếu mới lấy thêm câu soạn sẵn.
+    const saved = [...new Set(others.filter((o) => o.type === "item" && isWord(o.en) === isWord(card.en)).map((o) => o.vi))].filter((v) => v !== card.vi);
+    const pool = saved.length >= 3 ? saved : [...new Set([...saved, ...(isWord(card.en) ? WORD_FILLER : FILLER)])];
+    const wrong = [...new Set([0, 1, 2].map((i) => pool[(seed + i) % pool.length]!))];
     wrong.splice(seed % (wrong.length + 1), 0, card.vi);
     return wrong;
-  }, [others, card.vi, seed]);
+  }, [others, card.vi, card.en, seed]);
 
   useEffect(() => {
     if (result) next.current?.focus();
@@ -73,7 +78,7 @@ export function ReviewTask({ card, task, others, onGrade }: { card: ReviewCard; 
 
   return (
     <section aria-labelledby="ask">
-      <h1 id="ask" className="text-xl text-soft">{ASK[task]}</h1>
+      <h1 id="ask" className="text-xl text-soft">{task === "meaning" && isWord(card.en) ? "Từ này nghĩa là gì?" : ASK[task]}</h1>
 
       {task === "meaning" ? (
         <>
@@ -99,7 +104,7 @@ export function ReviewTask({ card, task, others, onGrade }: { card: ReviewCard; 
                 {result ? <mark className="font-semibold">{gap}</mark> : <span className="border-b-[3px] border-accent px-1 text-accent"><span className="sr-only">chỗ trống</span>{hinted ? firstLetters(gap) : "\u2003\u2003\u2003\u2003"}</span>}
                 {cloze.example.en.slice(cloze.range[1])}
               </p>
-              {task === "cloze" || result ? <p className="mb-4 text-lg text-soft">{cloze.example.vi}</p> : null}
+              {task === "cloze" || result ? <p className="mb-4 text-lg text-soft">{cloze.example.vi || card.vi}</p> : null}
             </>
           ) : null}
           {task === "recall" ? (

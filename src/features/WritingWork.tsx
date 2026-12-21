@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, ChevronDown, Clock, Copy, Languages } from "lucide-react";
+import { ArrowLeft, Clock, Copy, Languages, Maximize2, Minimize2 } from "lucide-react";
 import type { Task1VisualSpec } from "@shared/schemas/content";
 import type { GuideItem, GuideSection } from "@shared/schemas/learn";
 import { countIeltsWords } from "@shared/utils/text";
@@ -9,7 +9,7 @@ import { useData } from "@/lib/data";
 import { rememberVisit } from "@/lib/progress";
 import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, useTitle } from "@/ui/kit";
-import { Block, Row } from "@/ui/list";
+import { Block, Fold, Row } from "@/ui/list";
 import { En } from "@/ui/Lookup";
 import { TaskVisual } from "@/ui/Chart";
 import { LanguageHints } from "./Hints";
@@ -79,7 +79,7 @@ export function WritingPage() {
   const t = state.data;
   const kind = KINDS[t.kind];
   return (
-    <Desk key={id} id={id} title={t.title} to={`/writing/${id}`} back={`/writing/task-${t.task}`} prompt={t.prompt} promptVi={t.promptVi} min={t.task === 1 ? 150 : 250} minutes={t.task === 1 ? 20 : 40} check={kind?.check ?? []} taskName={t.task === 1 ? "IELTS Academic Writing Task 1" : "IELTS Writing Task 2"}>
+    <Desk key={id} id={id} title={t.title} to={`/writing/${id}`} back={`/writing/task-${t.task}`} prompt={t.prompt} promptVi={t.promptVi} min={t.task === 1 ? 150 : 250} minutes={t.task === 1 ? 20 : 40} check={kind?.check ?? []} taskName={t.task === 1 ? "IELTS Academic Writing Task 1" : "IELTS Writing Task 2"} kicker={`Writing Task ${t.task}`}>
       {t.visual ? <TaskVisual spec={t.visual} /> : null}
       <Help t={t} how={kind?.how} />
     </Desk>
@@ -87,10 +87,11 @@ export function WritingPage() {
 }
 
 /** Bàn viết: đề và trợ giúp ở một bên, trang viết ở bên kia. Điện thoại chuyển qua lại giữa hai phần. */
-export function Desk({ id, title, to, back, prompt, promptVi, min, minutes, check, taskName, children }: { id: string; title: string; to: string; back: string; prompt: ReactNode; promptVi?: string; min: number; minutes: number; check: string[]; taskName: string; children: ReactNode }) {
+export function Desk({ id, title, to, back, prompt, promptVi, min, minutes, check, taskName, kicker = "Viết thư", children }: { kicker?: string; id: string; title: string; to: string; back: string; prompt: ReactNode; promptVi?: string; min: number; minutes: number; check: string[]; taskName: string; children: ReactNode }) {
   const [draft, setDraft] = useRecord<{ text: string; secs?: number; checked?: string[] }>("draft", `essay/${id}`);
   const [pane, setPane] = useState<"task" | "write">("task");
   const [timing, setTiming] = useState(false);
+  const [wide, setWide] = useState(false);
   const [vi, setVi] = useState(false);
   const [copied, setCopied] = useState("");
   const text = draft?.text ?? "";
@@ -111,21 +112,23 @@ export function Desk({ id, title, to, back, prompt, promptVi, min, minutes, chec
   };
 
   return (
-    <main id="main" className="work lg:grid lg:h-[calc(100dvh-3.5rem)] lg:grid-cols-2">
-      <div className="sticky top-14 z-20 border-b border-line bg-page px-4 py-2 lg:static lg:col-span-2 lg:px-6">
+    <main id="main" className={`work lg:grid lg:h-[calc(100dvh-3.5rem)] lg:grid-rows-[auto_minmax(0,1fr)] ${wide ? "lg:grid-cols-1" : "lg:grid-cols-2"}`}>
+      <div className="sticky top-14 z-20 border-b border-line bg-page px-4 py-2 lg:static lg:col-span-full lg:px-6">
         <div className="flex items-center gap-3">
           <Link to={back} className="inline-flex size-11 shrink-0 items-center justify-center rounded-lg text-soft hover:bg-sunken" aria-label="Quay lại"><ArrowLeft size={20} aria-hidden /></Link>
           <h1 className="min-w-0 flex-1 truncate text-lg" title={title}>{title}</h1>
+          <button type="button" className="btn btn-text hidden shrink-0 text-soft lg:inline-flex" aria-pressed={wide} onClick={() => setWide(!wide)}>{wide ? <Minimize2 size={17} aria-hidden /> : <Maximize2 size={17} aria-hidden />} {wide ? "Hiện gợi ý" : "Viết toàn trang"}</button>
           <button type="button" className={`btn btn-text shrink-0 tabular-nums ${timing ? "" : "text-soft"}`} aria-pressed={timing} onClick={() => { if (timing) setDraft({ text, ...draft, secs }); setTiming(!timing); }}><Clock size={17} aria-hidden /> {timing || secs ? hms(secs) : "Bấm giờ"}</button>
         </div>
-        <div className="mt-1 flex gap-1 lg:hidden" role="tablist" aria-label="Phần đang xem">
-          {(["task", "write"] as const).map((x) => <button key={x} type="button" role="tab" aria-selected={pane === x} onClick={() => setPane(x)} className={`min-h-11 flex-1 rounded-lg font-semibold ${pane === x ? "bg-accent-soft text-accent" : "text-soft"}`}>{x === "task" ? "Đề và gợi ý" : `Bài viết${words ? ` (${words} từ)` : ""}`}</button>)}
+        <div className="mt-1.5 flex gap-1 rounded-xl bg-sunken p-1 lg:hidden" role="tablist" aria-label="Phần đang xem">
+          {(["task", "write"] as const).map((x) => <button key={x} type="button" role="tab" aria-selected={pane === x} onClick={() => setPane(x)} className={`min-h-11 flex-1 rounded-lg font-semibold ${pane === x ? "bg-surface text-ink shadow-sm" : "text-soft"}`}>{x === "task" ? "Đề và gợi ý" : `Bài viết${words ? ` (${words} từ)` : ""}`}</button>)}
         </div>
       </div>
 
-      <div className={`px-4 py-6 pb-24 sm:px-8 lg:block lg:min-h-0 lg:overflow-y-auto lg:border-r lg:border-line lg:px-10 ${pane === "task" ? "" : "hidden"}`}>
+      <div className={`px-4 py-6 pb-24 sm:px-8 lg:block lg:min-h-0 lg:overflow-y-auto lg:border-r lg:border-line lg:px-10 ${pane === "task" ? "" : "hidden"} ${wide ? "lg:hidden" : ""}`}>
         <div className="mx-auto max-w-2xl">
-          <div className="whitespace-pre-line text-lg leading-relaxed">{typeof prompt === "string" ? <En>{prompt}</En> : prompt}</div>
+          <p className="kicker mb-3">{kicker}</p>
+          <div className="whitespace-pre-line text-xl leading-relaxed">{typeof prompt === "string" ? <En>{prompt}</En> : prompt}</div>
           {promptVi ? <><button type="button" className="btn btn-text -ml-2 mt-1" aria-pressed={vi} onClick={() => setVi(!vi)}><Languages size={18} aria-hidden /> {vi ? "Ẩn bản dịch" : "Dịch đề"}</button>{vi ? <p className="text-soft">{promptVi}</p> : null}</> : null}
           {children}
           <button type="button" className="btn btn-main mt-8 lg:hidden" onClick={() => { setPane("write"); window.scrollTo({ top: 0 }); }}>Viết bài</button>
@@ -133,8 +136,13 @@ export function Desk({ id, title, to, back, prompt, promptVi, min, minutes, chec
       </div>
 
       <div className={`px-4 py-6 pb-24 sm:px-8 lg:block lg:min-h-0 lg:overflow-y-auto lg:px-10 ${pane === "write" ? "" : "hidden"}`}>
-        <div className="mx-auto max-w-2xl">
-          <AutosaveText label="Bài viết của bạn" rows={17} value={text} onSave={(t) => setDraft({ ...draft, text: t })} placeholder="Start writing here" />
+        <div className={`mx-auto ${wide ? "max-w-4xl" : "max-w-2xl"}`}>
+          <details className={`mb-3 rounded-lg border-l-4 border-[var(--sk)] bg-surface px-4 py-1 ${wide ? "" : "lg:hidden"}`} open={wide}>
+            <summary className="min-h-10 content-center font-semibold">Xem lại đề</summary>
+            <div className="en whitespace-pre-line pb-3 text-lg leading-relaxed" lang="en">{prompt}</div>
+          </details>
+          <AutosaveText label="Bài viết của bạn" rows={17} className={`paper px-5 py-4 lg:min-h-88 ${wide ? "lg:h-[calc(100dvh-23rem)]" : "lg:h-[calc(100dvh-15rem)]"}`} value={text} onSave={(t) => setDraft({ ...draft, text: t })} placeholder="Start writing here" />
+          <progress className="bar mt-2.5 block h-1.5 w-full" max={min} value={Math.min(words, min)} aria-label={`Số từ đã viết, cần ít nhất ${min}`} />
           <p className="mt-1.5 flex flex-wrap justify-between gap-x-4 text-soft"><span className={words >= min ? "font-semibold text-good" : ""}>{words} từ{words < min ? `, cần ít nhất ${min}` : ""}</span><span>Tự lưu trên máy này. Nên dành khoảng {minutes} phút</span></p>
           <div className="mt-5"><LanguageHints text={text} from={title} /></div>
           <section className="mt-8 border-t border-line pt-5" aria-labelledby="self">
@@ -155,15 +163,6 @@ export function Desk({ id, title, to, back, prompt, promptVi, min, minutes, chec
         </div>
       </div>
     </main>
-  );
-}
-
-function Fold({ title, children, open = false }: { title: string; children: ReactNode; open?: boolean }) {
-  return (
-    <details className="group border-t border-line" open={open}>
-      <summary className="flex min-h-13 list-none items-center justify-between gap-3 py-3 text-[1.08rem] font-semibold hover:text-accent [&::-webkit-details-marker]:hidden">{title}<ChevronDown size={19} aria-hidden className="shrink-0 text-soft transition-transform group-open:rotate-180" /></summary>
-      <div className="pb-6">{children}</div>
-    </details>
   );
 }
 
@@ -255,28 +254,40 @@ function Micro({ m }: { m: Mcq }) {
   );
 }
 
-/** Bài tham khảo chia theo đoạn. Câu nào cũng có bản dịch và nút nghe để đọc theo. */
-export function Model({ t }: { t: Pick<Task, "model" | "note" | "task" | "paras"> }) {
+/** Tên và màu của từng đoạn, suy từ cấu trúc bài: Task 1 có đoạn tổng quan, Task 2 có mở, thân, kết. */
+function paraName(paras: Sentence[][], i: number, task: 1 | 2): [name: string, sk: string] {
+  const overview = (p: Sentence[] | undefined) => !!p?.some((s) => /^(Overall|In general),/.test(s.en));
+  if (task === 1) {
+    if (i === 0) return [overview(paras[0]) ? "Mở bài và tổng quan" : "Mở bài", "sk-read"];
+    if (overview(paras[i])) return ["Tổng quan", "sk-vocab"];
+    return [`Chi tiết ${i - (paras.slice(1).some(overview) ? 1 : 0)}`, "sk-listen"];
+  }
+  return i === 0 ? ["Mở bài", "sk-read"] : i === paras.length - 1 ? ["Kết bài", "sk-gram"] : [`Thân bài ${i}`, "sk-listen"];
+}
+
+/** Bài tham khảo trình bày như một bài báo đã biên tập: tên đoạn ở lề, chữ in, ghi chú nhẹ bên dưới. */
+export function Model({ t, named = true, open = false }: { t: Pick<Task, "model" | "note" | "task" | "paras">; /** Thư không chia mở, thân, kết như bài luận. */ named?: boolean; /** Mở sẵn ghi chú từng đoạn. */ open?: boolean }) {
   const [vi, setVi] = useState(false);
   const paras = [...new Set(t.model.map((s) => s.p))].map((p) => t.model.filter((s) => s.p === p));
   return (
     <div>
-      <p className="text-soft">Nên viết xong bài của mình rồi mới đọc. Đây là một cách trả lời, không phải bài để học thuộc.</p>
+      {open ? null : <p className="text-soft">Nên viết xong bài của mình rồi mới đọc. Đây là một cách trả lời, không phải bài để học thuộc.</p>}
       <button type="button" className="btn btn-text -ml-2" aria-pressed={vi} onClick={() => setVi(!vi)}><Languages size={18} aria-hidden /> {vi ? "Ẩn bản dịch" : "Hiện bản dịch"}</button>
-      <div className="space-y-5">
-        {paras.map((p, i) => (
-          <div key={i} className="flex items-start gap-1">
-            <span className="-ml-2 -mt-1.5"><Say text={p.map((s) => s.en).join(" ")} size="sm" label={`Nghe đoạn ${i + 1}`} /></span>
-            <div className="min-w-0">
-              <p className="text-[1.06rem] leading-[1.75]">{p.map((s, k) => <span key={k}><En vi={s.vi}>{s.en}</En> </span>)}</p>
+      <div className="mt-1 space-y-6">
+        {paras.map((p, i) => {
+          const [name, sk] = named ? paraName(paras, i, t.task) : ["", "sk-write"];
+          return (
+            <section key={i} className={`${sk} border-l-[3px] border-[color-mix(in_srgb,var(--sk)_55%,transparent)] pl-4`} aria-label={name || `Đoạn ${i + 1}`}>
+              <p className="flex items-center gap-1 text-sm font-bold text-[var(--sk)]">{name}<Say text={p.map((s) => s.en).join(" ")} size="sm" label={`Nghe đoạn ${i + 1}`} /></p>
+              <p className="text-[1.1rem] leading-[1.8]">{p.map((s, k) => <span key={k}><En vi={s.vi}>{s.en}</En> </span>)}</p>
               {vi ? <p className="mt-1.5 text-soft">{p.map((s) => s.vi).join(" ")}</p> : null}
-              {t.paras?.[i] ? <ParaNoteView n={t.paras[i]} /> : null}
+              {t.paras?.[i] ? <ParaNoteView n={t.paras[i]} open={open} /> : null}
               {p.some((s) => s.role) ? <details className="mt-1"><summary className="link inline-block min-h-9 content-center">Từng câu làm việc gì</summary><ol className="mt-1 space-y-1.5">{p.map((s, k) => s.role ? <li key={k} className="text-soft"><span className="en text-ink" lang="en">“{s.en.split(" ").slice(0, 5).join(" ")}…”</span> {s.role}</li> : null)}</ol></details> : null}
-            </div>
-          </div>
-        ))}
+            </section>
+          );
+        })}
       </div>
-      {t.note ? <p className="mt-5"><strong>Vì sao viết như vậy:</strong> {t.note}</p> : null}
+      {t.note ? <p className="mt-6 border-t border-line pt-4"><strong>Vì sao viết như vậy:</strong> {t.note}</p> : null}
     </div>
   );
 }
@@ -319,7 +330,7 @@ export function LetterPage() {
     >
       <section aria-label="Gợi ý" className="mt-7 border-b border-line">
         <Fold title={`Giọng văn: ${TONE[l.tone].toLowerCase()}`} open><ul className="space-y-2">{l.tips.map((t) => <li key={t}>{t}</li>)}</ul></Fold>
-        <Fold title="Thư tham khảo"><Model t={{ task: 1, model: l.model }} /></Fold>
+        <Fold title="Thư tham khảo"><Model t={{ task: 1, model: l.model }} named={false} /></Fold>
       </section>
     </Desk>
   );
@@ -330,10 +341,10 @@ function ParaNoteView({ n, open = false }: { n: ParaNote; open?: boolean }) {
   return (
     <details className="mt-1" open={open}>
       <summary className="link inline-block min-h-9 content-center">Đoạn này làm gì</summary>
-      <dl className="mt-1 space-y-1.5 border-l-2 border-accent/50 pl-3.5">
-        <div><dt className="inline font-semibold">Làm gì: </dt><dd className="inline">{n.does}</dd></div>
-        <div><dt className="inline font-semibold">Vì sao thuyết phục: </dt><dd className="inline">{n.strong}</dd></div>
-        <div><dt className="inline font-semibold">Có thể chặt hơn: </dt><dd className="inline">{n.better}</dd></div>
+      <dl className="mt-1.5 space-y-2.5 rounded-lg bg-sunken px-4 py-3">
+        <div><dt className="text-sm font-bold text-accent">Làm gì</dt><dd>{n.does}</dd></div>
+        <div><dt className="text-sm font-bold text-good">Vì sao thuyết phục</dt><dd>{n.strong}</dd></div>
+        <div><dt className="text-sm font-bold text-[var(--sk-speak)]">Có thể chặt hơn</dt><dd>{n.better}</dd></div>
       </dl>
     </details>
   );
@@ -394,15 +405,7 @@ function ModelRead({ id, title }: { id: string; title: string }) {
       {!t ? <LoadProblem state={state} /> : (
         <>
           <p className="en mt-2 border-l-4 border-line pl-3.5" lang="en"><En vi={t.promptVi}>{t.prompt}</En></p>
-          <ol className="mt-4 space-y-5">
-            {[...new Set(t.model.map((s) => s.p))].map((p, i) => (
-              <li key={p}>
-                <p className="text-sm font-semibold text-soft">Đoạn {i + 1}</p>
-                <p className="text-[1.06rem] leading-[1.75]">{t.model.filter((s) => s.p === p).map((s, k) => <span key={k}><En vi={s.vi}>{s.en}</En> </span>)}</p>
-                {t.paras?.[i] ? <ParaNoteView n={t.paras[i]} open /> : null}
-              </li>
-            ))}
-          </ol>
+          <div className="mt-3"><Model t={t} open /></div>
         </>
       )}
     </li>

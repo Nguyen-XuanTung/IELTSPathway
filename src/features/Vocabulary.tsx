@@ -12,12 +12,11 @@ import { usePrefs } from "@/lib/prefs";
 import { rememberVisit } from "@/lib/progress";
 import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, useTitle } from "@/ui/kit";
-import { En, POS_VI, useLookup } from "@/ui/Lookup";
+import { POS_VI, useLookup } from "@/ui/Lookup";
 import { Block, Long, Pick, Row } from "@/ui/list";
-import { PhotoCredit } from "@/ui/Credit";
 import { LanguageHints } from "./Hints";
-import { WordOne } from "./Openers";
-import { DeviceGroup, Family, Highlighted, MoreExamples, PronByPos, useFound, type Found } from "./WordParts";
+import { PhotoWords, WordOne } from "./Openers";
+import { Collocations, Contrast, DeviceGroup, Family, Highlighted, MoreExamples, PronByPos, useFound, WordHead, type FamilyItem, type Found } from "./WordParts";
 import { Phrases } from "./practice/Phrases";
 
 interface TopicIndex {
@@ -41,7 +40,7 @@ interface Word {
   uk: string;
   ex: { en: string; vi: string }[];
   col: string[];
-  fam: string[];
+  fam: FamilyItem[];
   near: { en: string; vi: string }[];
   para: string[];
   err: string;
@@ -67,9 +66,9 @@ export function Vocabulary() {
         <input type="search" className="field en text-lg" lang="en" autoCapitalize="off" aria-label="Tra một từ tiếng Anh" placeholder="Tra một từ" value={q} onChange={(e) => setQ(e.target.value)} />
         <button type="submit" className="btn btn-main" aria-label="Tra từ"><Search size={19} aria-hidden /></button>
       </form>
-      <section aria-labelledby="today" className="oly -mx-4 mt-7 border-y border-line p-5 sm:mx-0 sm:rounded-xl sm:border sm:p-7">
+      <section aria-labelledby="today" className="mt-8 border-t-[3px] border-[var(--sk)] pt-6">
         <h2 id="today" className="sr-only">Từ của hôm nay</h2>
-        <WordOne />
+        <WordOne wide />
       </section>
       <div className="mt-10 grid gap-x-14 gap-y-10 md:grid-cols-2">
         <section aria-labelledby="freq">
@@ -79,6 +78,8 @@ export function Vocabulary() {
             <Row to="/vocabulary/thong-dung/6" title="Từ 1.001 đến 2.000" sub="Đủ để hiểu phần lớn chuyện hằng ngày" />
             <Row to="/vocabulary/thong-dung/11" title="Từ 2.001 đến 2.800" sub="Gặp nhiều khi đọc báo và nghe tin" />
             <Row to="/vocabulary/hoc-ky" title="Từ quen mà khó dùng đúng" sub={deep.data ? <span className="en" lang="en">{deep.data.slice(0, 5).map((w) => w.w).join(", ")}</span> : "Mỗi từ có nhiều câu mẫu nghe được"} side={deep.data ? `${deep.data.length} từ` : null} />
+            <Row to="/bai-tap/vocabulary" title="Bài tập từ vựng" sub="Chọn từ đúng ngữ cảnh, từng lượt 20 câu" />
+            <Row to="/review" title="Ôn từ đã lưu" side={`${saved} mục`} />
           </ul>
         </section>
         <section aria-labelledby="use">
@@ -86,11 +87,10 @@ export function Vocabulary() {
           <ul className="rows mt-1">
             <Row to="/vocabulary/cum-tu" title="Cụm từ hay dùng" sub="Cụm động từ, kết hợp từ và thành ngữ phổ biến" />
             {(topics.data ?? []).filter((t) => FUNCTION_TOPICS.includes(t.topic)).map((t) => <Row key={t.topic} to={`/vocabulary/chu-de/${t.topic}`} title={t.name} side={`${t.n} từ`} />)}
-            <Row to="/bai-tap/vocabulary" title="Bài tập từ vựng" sub="Chọn từ đúng ngữ cảnh, từng lượt 20 câu" />
-            <Row to="/review" title="Ôn từ đã lưu" side={`${saved} mục`} />
           </ul>
         </section>
       </div>
+      <Block id="photo" title="Nhớ bằng hình" note="Từ chỉ thứ nhìn thấy được thì nhớ bằng ảnh nhanh hơn. Mỗi ngày bốn từ."><PhotoWords /></Block>
       <Block id="topics" title="Theo chủ đề IELTS" note="Mỗi từ có phát âm, câu ví dụ, kết hợp từ, từ gần nghĩa và lỗi hay gặp.">
         {!topics.data ? <LoadProblem state={topics} /> : (
           <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -147,6 +147,7 @@ export function VocabWord() {
   const { topic = "", id = "" } = useParams();
   const found = useFound(topic, id);
   const state = useData<Word[]>(`vocab/${topic}.json`);
+  const topicName = useData<TopicIndex[]>("vocab/index.json").data?.find((t) => t.topic === topic)?.name;
   const at = state.data?.findIndex((w) => w.id === id) ?? -1;
   const w = state.data?.[at];
   useTitle(w?.w);
@@ -156,7 +157,7 @@ export function VocabWord() {
   return (
     <Page>
       <Back to={`/vocabulary/chu-de/${topic}`}>Danh sách từ</Back>
-      <WordView key={w.id} w={w} link={`/vocabulary/chu-de/${topic}/${w.id}`} found={found} />
+      <WordView key={w.id} w={w} link={`/vocabulary/chu-de/${topic}/${w.id}`} found={found} {...(topicName ? { topicName } : {})} />
       <nav aria-label="Từ khác" className="mt-10 flex justify-between gap-3 border-t border-line pt-4">
         {prev ? <Link className="btn btn-text -ml-2" to={`/vocabulary/chu-de/${topic}/${prev.id}`}>← <span className="en" lang="en">{prev.w}</span></Link> : <span />}
         {next ? <Link className="btn btn-text" to={`/vocabulary/chu-de/${topic}/${next.id}`}><span className="en" lang="en">{next.w}</span> →</Link> : null}
@@ -165,7 +166,7 @@ export function VocabWord() {
   );
 }
 
-function WordView({ w, link, found }: { w: Word; link: string; found: Found[] }) {
+function WordView({ w, link, found, topicName }: { w: Word; link: string; found: Found[]; topicName?: string }) {
   const [prefs] = usePrefs();
   const id = wordCardId(w.w);
   const { card, drop } = useCard(id);
@@ -176,33 +177,26 @@ function WordView({ w, link, found }: { w: Word; link: string; found: Found[] })
   const text = mine?.text ?? "";
   const ok = checked && w.gapA ? markAnswer({ type: "sentence_completion" }, { accepted: [w.gapA] }, gap) === "right" : false;
   const save = () => saveCard(id, { type: "item", en: w.w, vi: w.vi, ...(ipa ? { ipa } : {}), ...(w.err ? { note: w.err } : {}), examples: w.ex, link });
+  const texts = [...w.ex, ...found].map((e) => e.en);
+  const saveButton = (compact: boolean) => (
+    <button type="button" className={compact ? `inline-flex size-10 items-center justify-center rounded-full hover:bg-accent-soft ${card ? "text-good" : "text-accent"}` : `btn ${card ? "btn-line text-good" : "btn-main"}`} aria-pressed={!!card} aria-label={compact ? (card ? "Đã lưu để ôn" : "Lưu để ôn") : undefined} onClick={() => (card ? drop() : save())}>
+      {card ? <BookmarkCheck size={18} aria-hidden /> : <BookmarkPlus size={18} aria-hidden />}{compact ? null : card ? " Đã lưu để ôn" : " Lưu để ôn"}
+    </button>
+  );
   return (
     <article>
-      <header className="flex flex-wrap items-start justify-between gap-4">
-        <div className="min-w-0">
-          <h1 className="hand pb-3 text-[2.6rem] text-accent sm:text-[3.4rem]" lang="en">{w.w}</h1>
-          <p className="mt-1.5 text-soft">{POS_VI[w.pos] ?? w.pos}{REG[w.reg] ? `, ${REG[w.reg]}` : ""}</p>
-          <div className="mt-1 flex flex-wrap gap-x-5">
-            {w.us ? <span className="inline-flex items-center">Mỹ /{w.us}/ <Say text={w.w} accent="us" size="sm" label="Nghe giọng Mỹ" /></span> : null}
-            {w.uk ? <span className="inline-flex items-center">Anh /{w.uk}/ <Say text={w.w} accent="uk" size="sm" label="Nghe giọng Anh" /></span> : null}
-          </div>
-        </div>
-        <button type="button" className={`btn ${card ? "btn-line text-good" : "btn-main"}`} aria-pressed={!!card} onClick={() => (card ? drop() : save())}>{card ? <BookmarkCheck size={18} aria-hidden /> : <BookmarkPlus size={18} aria-hidden />} {card ? "Đã lưu để ôn" : "Lưu để ôn"}</button>
-      </header>
+      <WordHead
+        word={w.w}
+        kicker={topicName ? <>Từ vựng · {topicName}</> : "Từ vựng"}
+        pos={<>{POS_VI[w.pos] ?? w.pos}{REG[w.reg] ? `, ${REG[w.reg]}` : ""}</>}
+        ipa={[...(w.us ? [{ label: "Mỹ", text: w.us, say: <Say text={w.w} accent="us" size="sm" label="Nghe giọng Mỹ" /> }] : []), ...(w.uk ? [{ label: "Anh", text: w.uk, say: <Say text={w.w} accent="uk" size="sm" label="Nghe giọng Anh" /> }] : [])]}
+        vi={w.vi}
+        note={w.hook ? <p className="mt-2 text-soft">Hình dung: {w.hook.replace(/^./, (c) => c.toLowerCase())}</p> : null}
+        {...(w.photo ? { photo: w.photo } : {})}
+        actions={(compact) => <>{saveButton(compact)}{compact ? <><Say text={w.w} size="sm" /><DeviceGroup compact texts={texts} tag={`ex:${w.id}`} /></> : null}</>}
+      />
       <PronByPos pron={w.pron} />
-      <div className="mt-4 sm:flex sm:items-start sm:gap-7">
-        <div className="min-w-0 flex-1">
-          <p className="text-2xl font-semibold leading-snug">{w.vi}</p>
-          {w.hook ? <p className="mt-2 text-soft">Hình dung: {w.hook.replace(/^./, (c) => c.toLowerCase())}</p> : null}
-        </div>
-        {w.photo ? (
-          <figure className="mt-5 shrink-0 sm:mt-1 sm:w-72">
-            <img src={w.photo.src} alt={w.photo.alt} width={640} height={427} loading="lazy" decoding="async" className="aspect-[3/2] w-full rounded-lg bg-sunken object-cover" />
-            <PhotoCredit credit={w.photo.credit} />
-          </figure>
-        ) : null}
-      </div>
-      <section className="mt-8" aria-labelledby="ex">
+      <section className="mt-9" aria-labelledby="ex">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 id="ex" className="text-2xl">Trong câu</h2>
           <DeviceGroup texts={w.ex.map((e) => e.en)} tag={`ex:${w.id}`} />
@@ -214,12 +208,12 @@ function WordView({ w, link, found }: { w: Word; link: string; found: Found[] })
         </ul>
       </section>
       <MoreExamples items={found} target={w.w} />
-      <div className="mt-8 grid gap-8 sm:grid-cols-2">
-        {w.col.length ? <Mini title="Hay đi cùng nhau" items={w.col} /> : null}
-        {w.para.length ? <Mini title="Nói cách khác" items={w.para} /> : null}
-        {w.near.length ? <section><h2 className="text-xl">Dễ lẫn với</h2><ul className="rows mt-1">{w.near.map((n) => <li key={n.en} className="py-2"><En className="font-semibold">{n.en}</En><span className="block text-soft">{n.vi}</span></li>)}</ul></section> : null}
+      <div className="mt-9 grid gap-x-10 gap-y-8 sm:grid-cols-2">
+        <Collocations id="col" title="Hay đi cùng nhau" items={w.col.map((en) => ({ en }))} target={w.w} />
+        <Collocations id="para" title="Nói cách khác" items={w.para.map((en) => ({ en }))} target={w.w} />
       </div>
-      <Family items={w.fam.map((en) => ({ en }))} />
+      <Contrast word={w.w} vi={w.vi} items={w.near} />
+      <Family items={w.fam} />
       {w.err ? <p className="mt-8 rounded-lg bg-bad-soft px-4 py-3 text-lg"><strong>Dễ sai:</strong> {w.err}</p> : null}
       {w.gap && w.gapA ? (
         <form className="mt-9" onSubmit={(e) => { e.preventDefault(); if (gap.trim()) setChecked(true); }}>
@@ -241,9 +235,6 @@ function WordView({ w, link, found }: { w: Word; link: string; found: Found[] })
   );
 }
 
-function Mini({ title, items }: { title: string; items: string[] }) {
-  return <section><h2 className="text-xl">{title}</h2><ul className="rows mt-1">{items.map((c) => <li key={c} className="flex items-center justify-between gap-2 py-1"><En className="font-semibold">{c}</En><Say text={c.replace(/\s*\(.*\)$/, "")} size="sm" /></li>)}</ul></section>;
-}
 
 /* ------------------------------ Cụm từ ------------------------------ */
 

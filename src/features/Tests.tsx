@@ -11,7 +11,7 @@ import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, Tabs, useTit
 import { TaskVisual } from "@/ui/Chart";
 import { Block, Row } from "@/ui/list";
 import { Recorder } from "@/ui/Recorder";
-import { testNote } from "./Listening";
+import { SHORT_TEST, testNote } from "./Listening";
 import { Done, lastOf } from "./Reading";
 import { Talk, type Question } from "./Speaking";
 
@@ -36,11 +36,12 @@ export function Tests() {
   const tests = [...(reading.data ?? [])].sort((a, b) => Number(!!b.heldOut) - Number(!!a.heldOut));
   return (
     <Page wide>
-      <Head title="Thi thử">Mỗi đề làm theo đúng thứ tự và thời gian của bài thi. Đây là đề tự soạn, không phải đề chính thức của IELTS.</Head>
+      <Head title="Thi thử">Reading, Writing và Speaking đi đúng thứ tự và thời gian của bài thi. Listening hiện chỉ có đề rút gọn. Đề tự soạn, không phải đề chính thức của IELTS.</Head>
       <Tabs items={TABS} />
       <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
         <section aria-labelledby="listening">
-          <h2 id="listening" className="scroll-mt-24 text-xl">Listening, 40 câu</h2>
+          <h2 id="listening" className="scroll-mt-24 text-xl">Listening rút gọn, khoảng 20 phút</h2>
+          <p className="mt-1 text-soft">{SHORT_TEST}</p>
           {!listening.data ? <LoadProblem state={listening} /> : <ul className="rows mt-1">{listening.data.map((t) => <Row key={t.id} to={`/tests/listening/${t.id}`} title={t.title} sub={testNote(t, parts.data)} side={<Done a={lastOf(attempts, t.id)} />} />)}</ul>}
         </section>
         <section aria-labelledby="reading">
@@ -279,7 +280,7 @@ function SpeakingSit({ n, part1, cue, part3 }: { n: number; part1: Question[]; c
         </section>
       ) : (
         <section className="mt-3">
-          <div className="rounded-2xl bg-surface p-5 shadow-lift sm:p-7"><h1 className="en text-2xl leading-snug" lang="en" style={{ fontFamily: "var(--font-en)", fontWeight: 600 }}>{cue.prompt}</h1><p className="en mt-3" lang="en">You should say:</p><ul className="en mt-1 space-y-1" lang="en">{cue.bullets.map((b) => <li key={b}>• {b}</li>)}</ul></div>
+          <div className="rounded-2xl bg-surface p-5 shadow-lift sm:p-7"><h1 className="en text-2xl leading-snug" lang="en" style={{ fontFamily: "var(--font-en)", fontWeight: 600 }}>{cue.prompt}</h1><p className="en mt-3" lang="en">You should say:</p><ul className="dots en mt-1 space-y-1" lang="en">{cue.bullets.map((b) => <li key={b}>{b}</li>)}</ul></div>
           <Talk id={`exam-${cue.id}`} notes={<CueNotes />} />
         </section>
       )}

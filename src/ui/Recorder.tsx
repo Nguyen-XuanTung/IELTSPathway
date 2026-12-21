@@ -82,16 +82,16 @@ export function Recorder({ id, maxSeconds = 180, onSaved }: { id: string; maxSec
     <div>
       <div className="flex flex-wrap items-center gap-2">
         {state === "recording" ? (
-          <button type="button" className="btn bg-bad text-page" onClick={() => rec.current?.stop()}>
-            <Square size={16} aria-hidden /> Dừng ghi ({mmss})
+          <button type="button" className="group flex min-h-14 items-center gap-3 rounded-full pr-5 text-lg font-semibold text-bad tabular-nums" onClick={() => rec.current?.stop()}>
+            <span aria-hidden className="live relative inline-flex size-14 items-center justify-center rounded-full bg-bad text-page"><Square size={20} fill="currentColor" /></span> Dừng ghi ({mmss})
           </button>
         ) : (
-          <button type="button" className="btn btn-line" disabled={state === "asking"} onClick={() => void start()}>
-            <Mic size={18} aria-hidden /> {url ? "Ghi lại" : "Ghi âm giọng mình"}
+          <button type="button" className="group flex min-h-14 items-center gap-3 rounded-full pr-5 text-lg font-semibold hover:text-[var(--sk,var(--accent))] disabled:opacity-60" disabled={state === "asking"} onClick={() => void start()}>
+            <span aria-hidden className="inline-flex size-14 items-center justify-center rounded-full bg-[var(--sk,var(--accent))] text-page transition-transform group-hover:scale-105 group-active:scale-95"><Mic size={24} /></span> {url ? "Ghi lại" : "Ghi âm giọng mình"}
           </button>
         )}
         {url && state !== "recording" ? (
-          <button type="button" className="btn btn-text" onClick={() => { stopPlayer(); void el.current?.play(); }}>
+          <button type="button" className="btn btn-line" onClick={() => { stopPlayer(); void el.current?.play(); }}>
             <Play size={17} aria-hidden /> Nghe lại giọng mình
           </button>
         ) : null}

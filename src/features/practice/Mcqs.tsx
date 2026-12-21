@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { markAnswer } from "@shared/domain/practice";
 import { saveShortMiss } from "@/lib/attempts";
@@ -42,6 +42,7 @@ export function Mcqs({ items, onScore, from }: { items: Mcq[]; onScore?: (right:
 }
 
 function One({ m, n, onDone }: { m: Mcq; n: number; onDone: (ok: boolean, given: string) => void }) {
+  const letters = useId();
   const [pick, setPick] = useState<number | null>(null);
   const [text, setText] = useState("");
   const [sent, setSent] = useState(false);
@@ -60,7 +61,10 @@ function One({ m, n, onDone }: { m: Mcq; n: number; onDone: (ok: boolean, given:
       ) : (
         <div className="mt-2 space-y-2">
           {m.options!.map((o, i) => (
-            <button key={o} type="button" disabled={done} onClick={() => { setPick(i); onDone(i === m.answer, o); }} className={`en block min-h-11 w-full rounded-lg border-[1.5px] px-3.5 py-2 text-left ${done && i === m.answer ? "border-good bg-good-soft" : pick === i ? "border-bad bg-bad-soft" : "border-line bg-surface"} ${done ? "" : "hover:border-accent"}`} lang="en">{o}</button>
+            <button key={o} type="button" aria-describedby={`${letters}-${i}`} disabled={done} onClick={() => { setPick(i); onDone(i === m.answer, o); }} className={`choice flex min-h-11 w-full items-baseline gap-3 rounded-lg border-[1.5px] px-3.5 py-2 text-left ${done && i === m.answer ? "border-good bg-good-soft" : pick === i ? "border-bad bg-bad-soft" : "border-line bg-surface"} ${done ? "" : "hover:border-accent"}`}>
+              <span aria-hidden id={`${letters}-${i}`} className="w-4 shrink-0 font-semibold text-soft">{String.fromCharCode(65 + i)}</span>
+              <span className="en" lang="en">{o}</span>
+            </button>
           ))}
         </div>
       )}

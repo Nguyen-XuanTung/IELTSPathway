@@ -92,7 +92,9 @@ test("ôn tập hỏi lại mục đã lưu và ghi lịch từ câu trả lời
   await settled(page);
   await page.goto("/review");
   await page.getByRole("link", { name: /Ôn 1 mục/ }).click();
-  await expect(page.getByRole("heading", { name: "Cụm này nghĩa là gì?" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Từ này nghĩa là gì?" })).toBeVisible();
+  // Từ đơn thì đáp án sai cũng phải viết theo lối giải nghĩa từ, không phải nghĩa của một cụm.
+  await expect(page.getByRole("button", { name: /quên mang theo|đổi ý vào phút cuối|nói chuyện với người lạ/ })).toHaveCount(0);
   await page.getByRole("button", { name: /đạt được/ }).click();
   await page.getByRole("button", { name: "Tiếp tục" }).click();
   await expect(page.getByRole("heading", { name: "Xong lượt này" })).toBeVisible();

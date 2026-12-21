@@ -1,7 +1,11 @@
 import { useId, type ReactNode } from "react";
+import { BookmarkCheck, BookmarkPlus, Check, Highlighter, Play, X } from "lucide-react";
 import type { Question, QuestionGroup } from "@shared/schemas/practice";
 import { markAnswer, type Mark } from "@shared/domain/practice";
 import { QTYPES } from "@shared/domain/qtypes";
+import { useCard, wordCardId } from "@/lib/cards";
+import { usePlayer } from "@/lib/player";
+import { Eq } from "@/ui/kit";
 import { En } from "@/ui/Lookup";
 
 export type Answers = Record<string, string>;
@@ -42,7 +46,7 @@ function Group({ g, i, answers, onAnswer, checked, onCheck, onEvidence, evidence
   const answered = g.qs.filter((q) => answers[q.id]?.trim()).length;
   return (
     <section aria-label={`Câu ${first} đến ${last}`}>
-      <h3 className="text-xl">Questions {first}{last > first ? `–${last}` : ""}</h3>
+      <h3 className="text-2xl">Questions {first}{last > first ? `–${last}` : ""}</h3>
       <p className="en mt-1 font-semibold" lang="en">{g.en}</p>
       <p className="text-soft">{g.viNote}</p>
       {g.title ? <p className="en mt-4 text-lg font-semibold" lang="en">{g.title}</p> : null}
@@ -60,7 +64,7 @@ function Group({ g, i, answers, onAnswer, checked, onCheck, onEvidence, evidence
             <li key={q.id} id={`q-${q.id}`} className="scroll-mt-32">
               {q.ctx && !same ? <p className="en mb-1 text-soft" lang="en">{q.ctx.join(" · ")}</p> : null}
               <div className="flex gap-3">
-                <span className={`mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded px-1 font-semibold ${mark === "right" ? "bg-good text-page" : mark ? "bg-bad text-page" : "bg-sunken"}`}>{q.n}</span>
+                <span className={`mt-0.5 inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded px-1 font-semibold ${mark === "right" ? "bg-good text-page" : mark ? "bg-bad text-page" : "bg-[color-mix(in_srgb,var(--sk,var(--accent))_13%,var(--page))] text-[var(--sk,var(--accent))]"}`}>{q.n}</span>
                 <div className="min-w-0 flex-1">
                   <Field g={g} q={q} name={`${name}-${k}`} value={answers[q.id] ?? ""} disabled={done} onChange={(v) => onAnswer(q.id, v)} />
                   {mark ? <Feedback g={g} q={q} mark={mark} given={answers[q.id]} onEvidence={onEvidence} evidenceLabel={evidenceLabel} reason={reasons?.[q.id]} onReason={onReason} list={reasonList} /> : null}
@@ -111,9 +115,10 @@ function Field({ g, q, name, value, disabled, onChange }: { g: QuestionGroup; q:
           const on = value === o.k;
           const right = disabled && q.accepted.includes(o.k);
           return (
-            <label key={o.k} className={`flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border-[1.5px] px-3.5 py-2 has-focus-visible:outline-3 has-focus-visible:outline-accent ${right ? "border-good bg-good-soft" : on && disabled ? "border-bad bg-bad-soft" : on ? "border-accent bg-accent-soft" : "border-line bg-surface"} ${disabled ? "cursor-default" : "hover:border-accent"}`}>
+            <label key={o.k} className={`choice flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border-[1.5px] px-3.5 py-2 has-focus-visible:outline-3 has-focus-visible:outline-accent ${right ? "border-good bg-good-soft" : on && disabled ? "border-bad bg-bad-soft" : on ? "border-accent bg-accent-soft" : "border-line bg-surface"} ${disabled ? "cursor-default" : "hover:border-accent"}`}>
               <input type="radio" className="sr-only" name={name} value={o.k} checked={on} onChange={() => onChange(o.k)} />
               <strong className={compact ? "text-[0.95rem]" : "w-4"}>{o.k}</strong>{o.t ? <span className="en" lang="en">{o.t}</span> : null}
+              {right ? <Check size={18} aria-hidden className="ml-auto shrink-0 text-good" /> : on && disabled ? <X size={18} aria-hidden className="ml-auto shrink-0 text-bad" /> : null}
             </label>
           );
         })}
@@ -125,26 +130,23 @@ function Field({ g, q, name, value, disabled, onChange }: { g: QuestionGroup; q:
 function Feedback({ g, q, mark, given, onEvidence, evidenceLabel, reason, onReason, list }: { g: QuestionGroup; q: Question; mark: Mark; given?: string; onEvidence?: (q: Question) => void; evidenceLabel?: string; reason?: string; onReason?: (id: string, r: string) => void; list: readonly string[] }) {
   const opt = (q.options ?? g.options)?.find((o) => o.k === q.accepted[0]);
   const answer = QTYPES[g.type].kind === "text" ? q.accepted.join(" hoặc ") : `${q.accepted[0]}${opt?.t ? `. ${opt.t}` : ""}`;
+  const listen = q.line !== undefined && !q.quote && !q.para;
   return (
-    <div className="mt-2.5 border-l-4 border-mark pl-3.5">
+    <div className={`rise mt-3 border-l-4 pl-4 max-sm:-ml-10 ${mark === "right" ? "border-good" : "border-bad"}`}>
       <p>
-        <strong className={mark === "right" ? "text-good" : "text-bad"}>{STATE[mark]}.</strong>{" "}
+        <strong className={`inline-flex items-center gap-1 ${mark === "right" ? "text-good" : "text-bad"}`}>{mark === "right" ? <Check size={18} aria-hidden /> : <X size={18} aria-hidden />}{STATE[mark]}.</strong>{" "}
         {mark === "right" ? null : <>Đáp án: <strong className="en" lang="en">{answer}</strong>.{mark === "spelling" ? ` Bạn viết “${given}”, trong thi thật câu này mất điểm.` : mark === "limit" ? " Thừa một từ cũng mất điểm." : ""}</>}
       </p>
       <p className="mt-1">{q.why}</p>
-      {q.pairs?.length ? (
-        <ul className="mt-2 space-y-1">
-          {q.pairs.map(([a, b]) => <li key={a + b}><span className="text-soft">Diễn đạt lại:</span> <En className="font-semibold">{a}</En> <span aria-label="trong bài là">↔</span> <En className="font-semibold">{b}</En></li>)}
-        </ul>
-      ) : null}
-      {q.trap ? <p className="mt-2"><span className="font-semibold">Chỗ dễ nhầm:</span> {q.trap}</p> : null}
+      {q.pairs?.length ? <Pairs items={q.pairs} from={listen ? "Trong bài nghe" : "Trong bài đọc"} quote={q.quote} /> : null}
+      {q.trap ? <p className="mt-2.5"><span className="font-semibold">Chỗ dễ nhầm:</span> {q.trap}</p> : null}
       {q.vi ? <p className="mt-1 text-soft">Câu hỏi: {q.vi}</p> : null}
-      <div className="mt-1 flex flex-wrap items-center gap-x-4">
-        {onEvidence && (q.quote || q.para || q.line !== undefined) ? <button type="button" className="btn btn-text -ml-2" onClick={() => onEvidence(q)}>{evidenceLabel ?? `Xem trong đoạn ${q.para ?? ""}`}</button> : null}
+      <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-2">
+        {onEvidence && (q.quote || q.para || q.line !== undefined) ? <Evidence q={q} listen={listen} label={evidenceLabel ?? `Xem trong đoạn ${q.para ?? ""}`} onClick={() => onEvidence(q)} /> : null}
         {mark !== "right" && onReason ? (
           <label className="text-soft">
             <span className="sr-only">Vì sao sai câu {q.n}</span>
-            <select className="field min-h-10 w-auto py-1" value={reason ?? ""} onChange={(e) => onReason(q.id, e.target.value)}>
+            <select className="field min-h-11 w-auto py-1" value={reason ?? ""} onChange={(e) => onReason(q.id, e.target.value)}>
               <option value="">Mình sai vì…</option>
               {list.map((r) => <option key={r}>{r}</option>)}
             </select>
@@ -152,5 +154,36 @@ function Feedback({ g, q, mark, given, onEvidence, evidenceLabel, reason, onReas
         ) : null}
       </div>
     </div>
+  );
+}
+
+function Evidence({ q, listen, label, onClick }: { q: Question; listen: boolean; label: string; onClick: () => void }) {
+  const p = usePlayer();
+  const on = p.tag === `ev-${q.id}` && p.status === "playing";
+  return <button type="button" className="btn btn-line" onClick={onClick}>{on ? <Eq /> : listen ? <Play size={17} aria-hidden /> : <Highlighter size={17} aria-hidden />} {label}</button>;
+}
+
+/** Cách đề viết lại lời trong bài, đặt hai bên cạnh nhau. Cụm trong bài lưu được để ôn. */
+function Pairs({ items, from, quote }: { items: [string, string][]; from: string; quote?: string }) {
+  return (
+    <div className="mt-3 overflow-hidden rounded-lg border border-line bg-surface">
+      <p className="flex gap-1.5 border-b border-line px-3 py-1.5 text-sm text-soft sm:grid sm:grid-cols-2 sm:gap-3"><span>Trong câu hỏi</span><span aria-hidden className="sm:hidden">→</span><span className="max-sm:lowercase">{from}</span></p>
+      <ul className="rows">{items.map(([a, b]) => <Pair key={a + b} a={a} b={b} quote={quote} />)}</ul>
+    </div>
+  );
+}
+
+function Pair({ a, b, quote }: { a: string; b: string; quote?: string }) {
+  const { card, save } = useCard(wordCardId(b));
+  return (
+    <li className="px-3 py-1 sm:grid sm:grid-cols-2 sm:items-center sm:gap-3">
+      <span className="block pt-1.5 sm:pb-1.5"><En>{a}</En></span>
+      <span className="flex items-center gap-1">
+        <span className="min-w-0 flex-1 py-1.5"><mark><En>{b}</En></mark></span>
+        <button type="button" aria-pressed={!!card} aria-label={card ? `Đã lưu ${b}` : `Lưu ${b} để ôn`} className={`inline-flex size-11 shrink-0 items-center justify-center rounded-lg hover:bg-sunken ${card ? "text-good" : "text-accent"}`} onClick={() => save({ type: "item", en: b, vi: `cách nói khác của “${a}”`, examples: quote ? [{ en: quote, vi: "" }] : [] })}>
+          {card ? <BookmarkCheck size={19} aria-hidden /> : <BookmarkPlus size={19} aria-hidden />}
+        </button>
+      </span>
+    </li>
   );
 }

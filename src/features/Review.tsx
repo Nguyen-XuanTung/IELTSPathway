@@ -30,17 +30,18 @@ export function ReviewHome() {
   const n = Math.min(SESSION, due.length);
   return (
     <Page>
-      <Tabs items={REVIEW_TABS} />
       <Head title="Ôn tập" />
+      <Tabs items={REVIEW_TABS} />
       {cards.length === 0 ? (
         <div className="text-lg">
           <p>Chưa có gì để ôn. Khi luyện, chạm vào một từ rồi chọn “Lưu để ôn”, hoặc bấm dấu trang cạnh cụm từ bạn thích. Ứng dụng sẽ hỏi lại đúng lúc bạn sắp quên.</p>
           <Link className="btn btn-main mt-4" to="/">Chọn phần để luyện</Link>
         </div>
       ) : due.length ? (
-        <div>
+        <div className="rounded-2xl border border-line bg-surface p-5 sm:p-7">
           <p className="text-lg"><strong>{due.length} mục</strong> đến lúc ôn. Mỗi lượt tối đa {SESSION} mục.</p>
-          <Link className="btn btn-main mt-4 text-lg" to="/review/session">Ôn {n} mục</Link>
+          <p className="en mt-2 text-xl leading-relaxed text-soft" lang="en">{[...due].sort(byDue).slice(0, 8).map((c) => c.value.type === "sentence" ? `${c.value.en.split(" ").slice(0, 4).join(" ")}…` : c.value.en).join(" · ")}{due.length > 8 ? " …" : ""}</p>
+          <Link className="btn btn-main mt-5 text-lg" to="/review/session">Ôn {n} mục</Link>
         </div>
       ) : (
         <p className="text-lg">
@@ -48,13 +49,30 @@ export function ReviewHome() {
           {next ? <> Mục gần nhất là <span className="en font-semibold" lang="en">{next.value.en}</span>, {daysUntil(next.value.memory.dueAt) === 1 ? "vào ngày mai" : `sau ${daysUntil(next.value.memory.dueAt)} ngày nữa`}.</> : null}
         </p>
       )}
-      <section className="mt-10" aria-labelledby="how">
+      <section className="mt-11" aria-labelledby="how">
         <h2 id="how" className="text-xl">Cách ôn ở đây</h2>
-        <p className="mt-1 text-soft">Lần đầu bạn chỉ cần nhận ra nghĩa. Những lần sau khó dần: điền vào câu, nghe ra, tự nhớ lại, rồi tự đặt câu. Nhớ được thì lần ôn tiếp theo xa hơn, quên thì gặp lại vào ngày mai.</p>
+        <p className="mt-1 text-soft">Cùng một từ, mỗi lần gặp lại khó hơn một chút. Nhớ được thì lần sau xa hơn, quên thì gặp lại vào ngày mai.</p>
+        <ol className="mt-5 grid gap-x-6 gap-y-5 sm:grid-cols-2 lg:grid-cols-4">
+          {STEPS.map(([name, en, note], i) => (
+            <li key={name} className="border-t-2 pt-3" style={{ borderColor: `color-mix(in srgb, var(--accent) ${40 + i * 20}%, var(--line))` }}>
+              <p className="font-semibold">{i + 1}. {name}</p>
+              <p className="en mt-1.5 text-lg" lang="en">{en}</p>
+              <p className="mt-0.5 text-soft">{note}</p>
+            </li>
+          ))}
+        </ol>
       </section>
     </Page>
   );
 }
+
+/** Bốn mức hỏi của phần ôn, minh họa bằng cùng một từ. */
+const STEPS: [name: string, en: string, note: string][] = [
+  ["Nhận ra nghĩa", "borrow", "chọn nghĩa: mượn"],
+  ["Điền vào câu", "Can I ____ your pen?", "nhìn câu, nhớ ra từ"],
+  ["Nghe ra", "“Can I borrow your pen?”", "nghe câu, gõ từ bị che"],
+  ["Tự dùng", "I borrowed my sister's bike.", "đặt một câu của mình"],
+];
 
 interface Item {
   id: string;
@@ -133,8 +151,8 @@ export function Saved() {
   const shown = cards.filter((c) => `${c.value.en} ${c.value.vi}`.toLowerCase().includes(needle)).sort((a, b) => b.value.addedAt.localeCompare(a.value.addedAt));
   return (
     <Page>
-      <Tabs items={REVIEW_TABS} />
       <Head title="Đã lưu">{cards.length ? `${cards.length} mục.` : "Chưa lưu mục nào."}</Head>
+      <Tabs items={REVIEW_TABS} />
       {cards.length > 8 ? <input type="search" className="field mb-3" aria-label="Lọc mục đã lưu" placeholder="Lọc theo từ hoặc nghĩa" value={q} onChange={(e) => setQ(e.target.value)} /> : null}
       <ul className="rows">
         {shown.slice(0, 300).map(({ id, value: c }) => (
@@ -160,8 +178,8 @@ export function Mistakes() {
   const none = !list.length && !misses.length;
   return (
     <Page>
-      <Tabs items={REVIEW_TABS} />
       <Head title="Sổ lỗi">{none ? "Chưa có lỗi nào. Câu làm sai ở Reading, Listening, Ngữ pháp và lỗi viết bạn tự xác nhận sẽ nằm ở đây." : "Đọc lại vì sao mình sai, rồi làm lại. Câu nào làm đúng sẽ tự rời khỏi sổ."}</Head>
+      <Tabs items={REVIEW_TABS} />
       {none ? <Link className="btn btn-main" to="/">Chọn phần để luyện</Link> : (
         <>
           <Choice hideLabel label="Loại lỗi" value={tab} onChange={setTab} options={[{ value: "bai", label: `Câu làm sai (${misses.length})` }, { value: "viet", label: `Lỗi viết (${list.length})` }]} />

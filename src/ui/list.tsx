@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import { ChevronDown, ChevronRight } from "lucide-react";
 
 /** Một hàng dẫn tới nội dung. Cả hàng là vùng bấm. `line`: tự kẻ viền dưới khi xếp trong lưới nhiều cột. */
 export function Row({ to, title, sub, side, en = false, line = false, pic }: { to: string; title: ReactNode; sub?: ReactNode; side?: ReactNode; en?: boolean; line?: boolean; /** Hình nhỏ đứng đầu hàng. */ pic?: ReactNode }) {
@@ -66,5 +66,15 @@ export function Block({ title, note, children, id, className = "mt-11" }: { titl
       {note ? <p className="mt-1 max-w-2xl text-soft">{note}</p> : null}
       <div className="mt-3">{children}</div>
     </section>
+  );
+}
+
+/** Phần gập lại, mở khi cần. Xếp liền nhau thành một danh sách. */
+export function Fold({ title, children, open = false }: { title: string; children: ReactNode; open?: boolean }) {
+  return (
+    <details className="group border-t border-line" open={open}>
+      <summary className="flex min-h-13 list-none items-center justify-between gap-3 py-3 text-[1.08rem] font-semibold hover:text-accent [&::-webkit-details-marker]:hidden">{title}<ChevronDown size={19} aria-hidden className="shrink-0 text-soft transition-transform group-open:rotate-180" /></summary>
+      <div className="pb-6">{children}</div>
+    </details>
   );
 }

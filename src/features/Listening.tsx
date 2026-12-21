@@ -10,7 +10,7 @@ import { loadData, useData } from "@/lib/data";
 import { play, preload, stop, unlock, usePlayer } from "@/lib/player";
 import { rememberVisit } from "@/lib/progress";
 import { Back, Head, LoadProblem, Missing, Page, Say, Tabs, useTitle } from "@/ui/kit";
-import { AudioBar, clock, Dictation, Transcript } from "@/ui/Listen";
+import { AudioBar, clock, Dictation, Transcript, useFollow } from "@/ui/Listen";
 import { En } from "@/ui/Lookup";
 import { SiteMap, type SiteMapSpec } from "@/ui/SiteMap";
 import { Long, Part as PartLink, Pick, Row } from "@/ui/list";
@@ -30,12 +30,14 @@ export const SECTIONS: Record<number, [name: string, about: string]> = {
   3: ["Part 3", "Vài người bàn chuyện học, như sinh viên với giảng viên"],
   4: ["Part 4", "Bài giảng ngắn về một chủ đề học thuật"],
 };
+/** Nói rõ đề nghe ở đây khác bài thi thật chỗ nào. */
+export const SHORT_TEST = "Đủ bốn phần và 40 câu, nhưng lời thoại chỉ khoảng 13 phút, còn bài thi thật khoảng 30 phút. Đề đủ độ dài chưa có.";
 const useIndex = () => useData<ListeningSummary[]>("listening/index.json");
 
 /** Số câu và độ dài lời thoại của cả đề, tính từ âm thanh thật. */
 export function testNote(t: TestSummary, index: ListeningSummary[] | null): string {
   const secs = index ? t.parts.reduce((a, id) => a + (index.find((p) => p.id === id)?.dur ?? 0), 0) : 0;
-  return secs ? `40 câu, ${Math.round(secs / 60)} phút lời thoại` : "40 câu, bốn phần";
+  return secs ? `Rút gọn: 40 câu, ${Math.round(secs / 60)} phút lời thoại` : "Rút gọn: 40 câu, bốn phần";
 }
 
 export function Listening() {
@@ -47,7 +49,7 @@ export function Listening() {
       <Tabs items={TABS} />
       <section aria-labelledby="warm" className="board -mx-4 p-5 sm:mx-0 sm:rounded-xl sm:p-8">
         <h2 id="warm" className="mb-4 text-2xl">Khởi động bằng một câu</h2>
-        <ListenOne />
+        <ListenOne wide />
       </section>
       <section aria-labelledby="exam" className="mt-10">
         <h2 id="exam" className="text-2xl">Luyện từng phần</h2>
@@ -57,7 +59,8 @@ export function Listening() {
       </section>
       <div className="mt-10 grid gap-x-14 gap-y-10 border-t border-line pt-8 md:grid-cols-2">
         <section aria-labelledby="full">
-          <h2 id="full" className="text-2xl">Làm cả đề</h2>
+          <h2 id="full" className="text-2xl">Đề nghe rút gọn</h2>
+          <p className="mt-1 text-soft">{SHORT_TEST}</p>
           <ul className="rows mt-1">
             {(tests.data ?? []).map((t) => <Row key={t.id} to={`/tests/listening/${t.id}`} title={t.title} sub={testNote(t, index.data)} />)}
           </ul>
@@ -181,16 +184,19 @@ function Work({ p, ref1, to, back }: { p: Part; ref1: string; to: string; back: 
     const to = p.lines[q.line ?? 0]?.t?.[1];
     if (src && from !== undefined && to !== undefined) void play(src, [[from, to]], { tag: `ev-${q.id}` });
   };
+  const box = useRef<HTMLDivElement>(null);
+  useFollow(box, current, view === "script" && player.status === "playing");
   const script = <Transcript lines={p.lines} vi={vi} src={src} current={current} marks={done ? new Map(p.groups.flatMap((g) => g.qs.map((q): [number, number] => [q.line ?? -1, q.n]))) : undefined} />;
   return (
     <Page wide>
       <Back to={back}>Bài nghe</Back>
-      <h1 className="text-3xl">{p.title}</h1>
-      <p className="mt-1 text-soft">Part {p.section}. {p.setting}</p>
-      {p.audio ? <AudioBar className="mt-4" audio={p.audio} lines={p.lines} /> : <p role="alert" className="mt-4 rounded-lg bg-bad-soft px-4 py-3">Bài này chưa có âm thanh.</p>}
+      <p className="kicker">Listening · Part {p.section}</p>
+      <h1 className="mt-2 text-3xl md:text-4xl">{p.title}</h1>
+      <p className="mt-1.5 text-soft">{p.setting}</p>
       <div className="tabs mt-5 overflow-x-auto" role="tablist" aria-label="Cách luyện">
         {([["questions", "Câu hỏi"], ["script", "Lời thoại"], ["dictation", "Chép chính tả"]] as const).map(([k, label]) => <button key={k} type="button" role="tab" aria-selected={view === k} onClick={() => setView(k)} className="tab shrink-0">{label}</button>)}
       </div>
+      {!p.audio ? <p role="alert" className="mt-5 rounded-lg bg-bad-soft px-4 py-3">Bài này chưa có âm thanh.</p> : view === "dictation" ? null : <AudioBar className="mt-5" audio={p.audio} lines={p.lines} />}
       <div className="mt-6">
         {view === "questions" ? (
           <div className={done ? "grid gap-x-12 lg:grid-cols-2" : "max-w-3xl"}>
@@ -213,7 +219,7 @@ function Work({ p, ref1, to, back }: { p: Part; ref1: string; to: string; back: 
             ) : null}
           </div>
         ) : view === "script" ? (
-          <div className="max-w-3xl">
+          <div ref={box} className="max-w-3xl">
             <p className="mb-2"><button type="button" className="link" aria-pressed={vi} onClick={() => setVi(!vi)}>{vi ? "Ẩn bản dịch" : "Hiện bản dịch"}</button></p>
             {script}
             {p.signals.length ? <Signals p={p} /> : null}
@@ -366,10 +372,10 @@ function TestWork({ id, title, parts }: { id: string; title: string; parts: Part
       <Page>
         <Back to="/tests">Thi thử</Back>
         <h1 className="text-4xl">{title}</h1>
-        <p className="mt-3 text-lg">Bốn phần, 40 câu, khoảng {Math.round((parts.reduce((a, x) => a + x.dur, 0) + 4 * READ + 3 * CHECK + FINAL) / 60)} phút. Mỗi phần có {READ} giây đọc câu hỏi, phát đúng một lần, rồi {CHECK} giây soát lại.</p>
+        <p className="mt-3 text-lg"><strong>Đề rút gọn.</strong> Bốn phần, 40 câu, khoảng {Math.round((parts.reduce((a, x) => a + x.dur, 0) + 4 * READ + 3 * CHECK + FINAL) / 60)} phút. Mỗi phần có {READ} giây đọc câu hỏi, phát đúng một lần, rồi {CHECK} giây soát lại.</p>
         <ul className="rows mt-4">{parts.map((x, i) => <li key={x.id} className="py-2.5"><span className="text-soft">Part {i + 1}:</span> {x.title}</li>)}</ul>
         {work.part ? <p className="mt-4">Lần trước bạn đang ở Part {at + 1}. Phần đó sẽ phát lại từ đầu, câu trả lời cũ vẫn còn.</p> : null}
-        <p className="mt-4 text-soft">Đề tự soạn, giọng tổng hợp, không phải đề chính thức. Nên đeo tai nghe.</p>
+        <p className="mt-4 text-soft">Bài thi thật có khoảng 30 phút lời thoại, nên câu hỏi ở đây đến dồn dập hơn và band ước lượng chỉ để tham khảo. Đề tự soạn, giọng tổng hợp, không phải đề chính thức. Nên đeo tai nghe.</p>
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <Say text="Can you hear this clearly?" label="Thử âm thanh" /><span className="text-soft">Thử loa</span>
           <button type="button" className="btn btn-main text-lg" onClick={() => { unlock(); setStage("read"); }}>{work.part ? "Làm tiếp" : "Bắt đầu nghe"}</button>
@@ -403,7 +409,7 @@ function TestWork({ id, title, parts }: { id: string; title: string; parts: Part
         <div key={x.id} className="mb-11">
           <Questions
             groups={x.groups} answers={work.answers} onAnswer={(k, v) => update({ answers: { ...work.answers, [k]: v } })} checked={() => done} evidenceLabel="Nghe lại đoạn này"
-            {...(done ? { onEvidence: (q: Question) => { const a = x.lines[Math.max(0, (q.line ?? 0) - 1)]?.t?.[0]; const b = x.lines[q.line ?? 0]?.t?.[1]; if (x.audio && a !== undefined && b !== undefined) void play(x.audio.src, [[a, b] as Cue], { tag: q.id }); } } : {})}
+            {...(done ? { onEvidence: (q: Question) => { const a = x.lines[Math.max(0, (q.line ?? 0) - 1)]?.t?.[0]; const b = x.lines[q.line ?? 0]?.t?.[1]; if (x.audio && a !== undefined && b !== undefined) void play(x.audio.src, [[a, b] as Cue], { tag: `ev-${q.id}` }); } } : {})}
             reasons={work.reasons ?? {}} onReason={(k, r) => { update({ reasons: { ...work.reasons, [k]: r } }); setMissReason(k, r); }} reasonList={LISTEN_REASONS} renderMap={(m) => (maps.data?.[m] ? <SiteMap spec={maps.data[m]!} /> : null)}
           />
         </div>

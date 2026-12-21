@@ -12,7 +12,7 @@ import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Choice, Head, LoadProblem, Missing, Page, PlayButton, Say, useTitle } from "@/ui/kit";
 import { En, POS_VI, useLookup } from "@/ui/Lookup";
 import { LanguageHints } from "./Hints";
-import { Family, Highlighted, MoreExamples, PronByPos, useFound } from "./WordParts";
+import { Collocations, Contrast, Family, Highlighted, MoreExamples, PronByPos, useFound, WordHead } from "./WordParts";
 
 export const WORD_TOPICS: [string, string][] = [
   ["dong-tu", "Động từ dùng cả ngày"], ["con-nguoi", "Con người và cảm xúc"], ["hoc-lam", "Học và làm việc"],
@@ -82,45 +82,34 @@ function WordView({ w }: { w: WordEntry }) {
       type: "item", en: w.w, vi: w.vi, ipa, note: w.pitfall ?? w.note,
       examples: w.examples.map((e) => toExample(e, src)), link: `/vocabulary/${w.id}`,
     });
+  const playAll = () => void play(src!, cues, { tag: "word-all" });
+  const group = !!src && cues.length === w.examples.length;
+  const saveButton = (compact: boolean) => (
+    <button type="button" className={compact ? `inline-flex size-10 items-center justify-center rounded-full hover:bg-accent-soft ${card ? "text-good" : "text-accent"}` : `btn ${card ? "btn-line text-good" : "btn-main"}`} onClick={() => (card ? drop() : save())} aria-pressed={!!card} aria-label={compact ? (card ? "Đã lưu để ôn" : "Lưu để ôn") : undefined}>
+      {card ? <BookmarkCheck size={18} aria-hidden /> : <BookmarkPlus size={18} aria-hidden />}{compact ? null : card ? " Đã lưu để ôn" : " Lưu để ôn"}
+    </button>
+  );
   return (
     <article>
-      <header className="flex flex-wrap items-start justify-between gap-4">
-        <div>
-          <h1 className="hand pb-3 text-[2.6rem] text-accent sm:text-[3.4rem]" lang="en">{w.w}</h1>
-          <p className="mt-2 text-soft">{POS_VI[w.pos] ?? w.pos}, mức {w.level}{w.rank ? `. Nằm trong nhóm ${bandOf(w.rank)} từ thông dụng nhất` : ""}</p>
-          <div className="mt-2 flex flex-wrap gap-x-5">
-            {w.us ? <span className="inline-flex items-center">Mỹ /{w.us}/ <Say text={w.w} src={src} t={w.usT} size="sm" label="Nghe giọng Mỹ" /></span> : null}
-            {w.uk ? <span className="inline-flex items-center">Anh /{w.uk}/ <Say text={w.w} src={src} t={w.ukT} size="sm" label="Nghe giọng Anh" /></span> : null}
-          </div>
-        </div>
-        <button type="button" className={`btn ${card ? "btn-line text-good" : "btn-main"}`} onClick={() => (card ? drop() : save())} aria-pressed={!!card}>
-          {card ? <BookmarkCheck size={18} aria-hidden /> : <BookmarkPlus size={18} aria-hidden />} {card ? "Đã lưu để ôn" : "Lưu để ôn"}
-        </button>
-      </header>
+      <WordHead
+        word={w.w}
+        kicker={<>Từ vựng · mức {w.level}</>}
+        pos={<>{POS_VI[w.pos] ?? w.pos}{w.rank ? `, trong nhóm ${bandOf(w.rank)} từ thông dụng nhất` : ""}</>}
+        ipa={[...(w.us ? [{ label: "Mỹ", text: w.us, say: <Say text={w.w} src={src} t={w.usT} size="sm" label="Nghe giọng Mỹ" /> }] : []), ...(w.uk ? [{ label: "Anh", text: w.uk, say: <Say text={w.w} src={src} t={w.ukT} size="sm" label="Nghe giọng Anh" /> }] : [])]}
+        vi={w.vi}
+        note={<>{w.note ? <p className="mt-2 text-lg">{w.note}</p> : null}{w.form ? <p className="mt-2 text-soft"><strong className="text-ink">Cấu tạo:</strong> {w.form}</p> : null}</>}
+        actions={(compact) => <>{saveButton(compact)}{compact ? <><Say text={w.w} src={src} t={prefs.accent === "uk" ? w.ukT : w.usT} size="sm" />{group ? <PlayButton tag="word-all" label="" ariaLabel="Nghe cả nhóm câu" className="inline-flex size-10 items-center justify-center rounded-full text-accent hover:bg-accent-soft" onPlay={playAll} /> : null}</> : null}</>}
+      />
       <PronByPos pron={w.pron} />
-      <p className="mt-5 text-2xl font-semibold">{w.vi}</p>
-      <p className="mt-1.5 text-lg">{w.note}</p>
-      {w.form ? <p className="mt-2 text-soft"><strong className="text-ink">Cấu tạo:</strong> {w.form}</p> : null}
 
-      {w.collocations.length ? (
-        <section className="mt-8" aria-labelledby="col">
-          <h2 id="col" className="text-2xl">Hay đi cùng nhau</h2>
-          <ul className="mt-2 grid gap-x-8 sm:grid-cols-2">
-            {w.collocations.map((c) => (
-              <li key={c.en} className="flex items-baseline justify-between gap-3 border-b border-line py-2">
-                <En vi={c.vi} className="font-semibold">{c.en}</En><span className="text-right text-soft">{c.vi}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ) : null}
+      {w.collocations.length ? <div className="mt-9"><Collocations id="col" title="Hay đi cùng nhau" items={w.collocations} target={w.w} wide /></div> : null}
 
       <section className="mt-9" aria-labelledby="ex">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 id="ex" className="text-2xl">Trong câu</h2>
           {src && cues.length === w.examples.length ? (
             <div className="flex flex-wrap gap-1">
-              <PlayButton tag="word-all" label="Nghe cả nhóm" className="btn btn-text" onPlay={() => void play(src, cues, { tag: "word-all" })} />
+              <PlayButton tag="word-all" label="Nghe cả nhóm" className="btn btn-text" onPlay={playAll} />
               <button type="button" className="btn btn-text" onClick={() => void play(src, cues, { tag: "word-all", echo: 1.25 })}><Repeat2 size={17} aria-hidden /> Nghe và nhại</button>
             </div>
           ) : null}
@@ -143,7 +132,7 @@ function WordView({ w }: { w: WordEntry }) {
 
       {w.pitfall ? <p className="mt-8 rounded-lg bg-bad-soft px-4 py-3 text-lg"><strong>Dễ nhầm:</strong> {w.pitfall}</p> : null}
 
-      {w.near.length ? <div className="mt-8"><WordList id="near" title="Gần nghĩa, khác cách dùng" items={w.near} /></div> : null}
+      <Contrast title="Gần nghĩa, khác cách dùng" word={w.w} vi={w.vi} items={w.near} />
       <Family items={w.family} />
       <OwnSentence w={w} />
     </article>
@@ -173,14 +162,6 @@ function OwnSentence({ w }: { w: WordEntry }) {
   );
 }
 
-function WordList({ id, title, items }: { id: string; title: string; items: { en: string; vi: string }[] }) {
-  return (
-    <section aria-labelledby={id}>
-      <h2 id={id} className="text-xl">{title}</h2>
-      <ul className="rows mt-1">{items.map((f) => <li key={f.en} className="py-2"><En className="font-semibold">{f.en}</En><span className="block text-soft">{f.vi}</span></li>)}</ul>
-    </section>
-  );
-}
 
 /** Lộ trình từ thông dụng theo tần suất, mỗi trang 200 từ. */
 export function CommonWords() {

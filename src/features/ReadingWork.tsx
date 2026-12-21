@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { ArrowLeft, Languages } from "lucide-react";
 import type { Passage, Question, TestSummary } from "@shared/schemas/practice";
@@ -13,6 +13,23 @@ import { En } from "@/ui/Lookup";
 import { Phrases } from "./practice/Phrases";
 import { Questions } from "./practice/Questions";
 import { Result, tally } from "./practice/Result";
+
+interface Quote { from: number; to: number; ns: number[]; ids: string[] }
+
+/** Các chỗ trong đoạn trả lời cho câu đã chấm. Câu dùng chung một chỗ thì gộp lại. */
+function quotesIn(text: string, qs: Question[]): Quote[] {
+  const out: Quote[] = [];
+  const found = qs.flatMap((q) => { const at = q.quote ? text.indexOf(q.quote) : -1; return at < 0 ? [] : [{ q, from: at, to: at + q.quote!.length }]; }).sort((a, b) => a.from - b.from);
+  for (const { q, from, to } of found) {
+    const last = out.at(-1);
+    if (last && from < last.to) {
+      last.to = Math.max(last.to, to);
+      last.ns.push(q.n);
+      last.ids.push(q.id);
+    } else out.push({ from, to, ns: [q.n], ids: [q.id] });
+  }
+  return out;
+}
 
 export function ReadingPassage() {
   const { id = "" } = useParams();
@@ -87,14 +104,36 @@ function Work({ id, title, passages, back, to, minutes }: { id: string; title: s
     if (exam && started && !done && left <= 0) submitRef.current();
   }, [exam, started, done, left]);
 
+  // Điện thoại: hai phần dùng chung một thanh cuộn, nên nhớ chỗ đang đọc của từng phần khi chuyển qua lại.
+  const spot = useRef({ text: 0, questions: 0 });
+  const jump = useRef<number | null>(null);
+  const swap = (x: "text" | "questions") => {
+    if (x === pane) return;
+    spot.current[pane] = window.scrollY;
+    jump.current = spot.current[x];
+    setPane(x);
+  };
+  useLayoutEffect(() => {
+    if (jump.current !== null) window.scrollTo({ top: jump.current });
+    jump.current = null;
+  }, [pane]);
+  const back1 = () => {
+    if (!focus) return;
+    const id = `q-${focus.id}`;
+    setPane("questions");
+    requestAnimationFrame(() => requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: "start" })));
+  };
+
   const show = (q: Question) => {
+    if (pane === "questions") spot.current.questions = window.scrollY;
     setFocus(q);
     setPane("text");
-    requestAnimationFrame(() => requestAnimationFrame(() => textRef.current?.querySelector("mark, [data-hit]")?.scrollIntoView({ block: "center", behavior: "smooth" })));
+    requestAnimationFrame(() => requestAnimationFrame(() => textRef.current?.querySelector("mark[data-hit], [data-hit]")?.scrollIntoView({ block: "center", behavior: "smooth" })));
   };
   const go = (n: number) => {
     update({ part: n });
     setFocus(null);
+    spot.current = { text: 0, questions: 0 };
     textRef.current?.scrollTo({ top: 0 });
     qRef.current?.scrollTo({ top: 0 });
     window.scrollTo({ top: 0 });
@@ -134,14 +173,14 @@ function Work({ id, title, passages, back, to, minutes }: { id: string; title: s
           <p className={`ml-auto shrink-0 font-semibold tabular-nums ${exam && left < 300 && !done ? "text-bad" : "text-soft"}`} aria-label={exam ? "Thời gian còn lại" : "Thời gian đã dùng"}>{exam && !done ? hms(left) : hms(done ? work.secs : secs)}</p>
           {done ? null : <button type="button" className="btn btn-main shrink-0 px-3 sm:px-[1.1rem]" onClick={() => { if (!blank || confirm(`Còn ${blank} câu trống. Nộp bài luôn?`)) submit(); }}>Nộp bài</button>}
         </div>
-        <div className="mt-1 flex gap-1 lg:hidden" role="tablist" aria-label="Phần đang xem">
+        <div className="mt-1.5 flex gap-1 rounded-xl bg-sunken p-1 lg:hidden" role="tablist" aria-label="Phần đang xem">
           {(["text", "questions"] as const).map((x) => (
-            <button key={x} type="button" role="tab" aria-selected={pane === x} onClick={() => setPane(x)} className={`min-h-11 flex-1 rounded-lg font-semibold ${pane === x ? "bg-accent-soft text-accent" : "text-soft"}`}>{x === "text" ? "Bài đọc" : "Câu hỏi"}</button>
+            <button key={x} type="button" role="tab" aria-selected={pane === x} onClick={() => swap(x)} className={`min-h-11 flex-1 rounded-lg font-semibold ${pane === x ? "bg-surface text-ink shadow-sm" : "text-soft"}`}>{x === "text" ? "Bài đọc" : <>Câu hỏi{done ? null : <span className="font-normal text-soft"> {p.groups.reduce((a, g) => a + g.qs.filter((q) => work.answers[q.id]?.trim()).length, 0)}/{p.groups.reduce((a, g) => a + g.qs.length, 0)}</span>}</>}</button>
           ))}
         </div>
       </div>
 
-      <article ref={textRef} className={`px-4 py-6 sm:px-8 lg:block lg:min-h-0 lg:overflow-y-auto lg:border-r lg:border-line lg:px-10 ${pane === "text" ? "" : "hidden"}`}>
+      <article ref={textRef} className={`px-4 py-6 pb-24 sm:px-8 lg:block lg:min-h-0 lg:overflow-y-auto lg:border-r lg:border-line lg:px-10 ${pane === "text" ? "" : "hidden"}`}>
         <div className="mx-auto max-w-2xl">
           <h1 className="en text-3xl font-semibold leading-tight" lang="en" style={{ fontFamily: "var(--font-en)" }}>{p.title}</h1>
           <p className="en mt-2 text-soft" lang="en">{p.subtitle}</p>
@@ -152,28 +191,42 @@ function Work({ id, title, passages, back, to, minutes }: { id: string; title: s
               <span className="text-soft">Chạm vào từ để tra nghĩa</span>
             </div>
           )}
-          <div className="mt-5 space-y-6">
+          <div className="mt-6 space-y-6">
             {p.paras.map((x) => {
               const hit = focus && focus.para === x.label;
-              const at = hit && focus.quote ? x.text.indexOf(focus.quote) : -1;
               const plain = exam && !done;
+              const spots = quotesIn(x.text, p.groups.flatMap((g, i) => (done || work.checked.includes(part * 100 + i) ? g.qs.filter((q) => q.para === x.label) : [])));
+              const whole = hit && !spots.some((s) => s.ids.includes(focus.id));
               const T = ({ children }: { children: string }) => (plain ? <span className="en" lang="en">{children}</span> : <En>{children}</En>);
+              const body: ReactNode[] = [];
+              let at = 0;
+              for (const s of spots) {
+                const on = !!focus && s.ids.includes(focus.id);
+                if (s.from > at) body.push(<T key={at}>{x.text.slice(at, s.from)}</T>);
+                body.push(
+                  <span key={`q${s.from}`}>
+                    <span className="mr-1 inline-block rounded bg-[var(--sk)] px-1.5 align-[0.12em] font-sans text-xs font-bold leading-5 text-page" aria-label={`Chỗ trả lời câu ${s.ns.join(", ")}`}>{s.ns.join(", ")}</span>
+                    {on ? <mark data-hit=""><T>{x.text.slice(s.from, s.to)}</T></mark> : <span className="proof"><T>{x.text.slice(s.from, s.to)}</T></span>}
+                  </span>,
+                );
+                at = s.to;
+              }
+              if (at < x.text.length) body.push(<T key={at}>{x.text.slice(at)}</T>);
               return (
-                <section key={x.label} aria-label={`Đoạn ${x.label}`} data-hit={hit && at < 0 ? "" : undefined} className={hit && at < 0 ? "rounded-lg bg-accent-soft p-3" : ""}>
-                  <p className="text-[1.06rem] leading-[1.75]">
-                    <strong className="mr-2">{x.label}</strong>
-                    {at >= 0 ? <><T>{x.text.slice(0, at)}</T><mark><T>{focus!.quote!}</T></mark><T>{x.text.slice(at + focus!.quote!.length)}</T></> : <T>{x.text}</T>}
-                  </p>
-                  {vi && !plain ? <p className="mt-2 text-soft">{x.vi}</p> : null}
+                <section key={x.label} aria-label={`Đoạn ${x.label}`} data-hit={whole ? "" : undefined} className={`relative pl-7 sm:pl-9 ${whole ? "rounded-lg bg-accent-soft py-2 pr-2" : ""}`}>
+                  <strong className="absolute left-0 font-head text-xl leading-[1.9rem] text-[var(--sk)] sm:left-1">{x.label}</strong>
+                  <p className="text-[1.08rem] leading-[1.8]">{body}</p>
+                  {vi && !plain ? <p className="mt-2 border-l-2 border-line pl-3 text-soft">{x.vi}</p> : null}
                 </section>
               );
             })}
           </div>
           {done && p.phrases.length ? <div className="mt-12"><h2 className="text-2xl">Từ và cụm đáng giữ trong bài</h2><Phrases items={p.phrases.map((x) => ({ en: x.en, vi: x.vi, note: x.note, ex: x.ex, exVi: x.exVi }))} link={`/reading/${p.id}`} /></div> : null}
         </div>
+        {focus && pane === "text" ? <button type="button" className="btn btn-main fixed bottom-20 left-1/2 z-30 -translate-x-1/2 shadow-lift lg:hidden" onClick={back1}><ArrowLeft size={18} aria-hidden /> Về câu {focus.n}</button> : null}
       </article>
 
-      <div ref={qRef} className={`px-4 py-6 pb-24 sm:px-8 lg:block lg:min-h-0 lg:overflow-y-auto lg:px-10 ${pane === "questions" ? "" : "hidden"}`}>
+      <div ref={qRef} className={`ask px-4 py-6 pb-24 sm:px-8 lg:block lg:min-h-0 lg:overflow-y-auto lg:px-10 ${pane === "questions" ? "" : "hidden"}`}>
         <div className="mx-auto max-w-2xl">
           {done ? <div className="mb-10"><Result skill="reading" groups={groups} answers={work.answers} secs={work.secs} retry={again} /></div> : null}
           <Questions

@@ -36,7 +36,7 @@ export function Result({ skill, groups, answers, secs, retry }: { skill: "readin
             band === null ? (
               <p className="mt-3">Chưa đủ câu trả lời để ước lượng band. Cần làm ít nhất 30 câu và đúng từ 10 câu.</p>
             ) : (
-              <p className="mt-3 text-lg">Nếu đây là đề thật, số câu này ứng với khoảng <strong>band {band.toFixed(1)}</strong>. <span className="text-soft">Đề tự soạn chưa được chuẩn hóa độ khó, nên chỉ xem như mốc tham khảo.</span></p>
+              <p className="mt-3 text-lg">Nếu đây là đề thật, số câu này ứng với khoảng <strong>band {band.toFixed(1)}</strong>. <span className="text-soft">Đề tự soạn chưa được chuẩn hóa độ khó{skill === "listening" ? ", lời thoại lại ngắn hơn bài thi thật" : ""}, nên chỉ xem như mốc tham khảo.</span></p>
             )
           ) : null}
           {weak.length ? (
