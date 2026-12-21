@@ -13,7 +13,8 @@ import { Back, Head, LoadProblem, Missing, Page, Say, Tabs, useTitle } from "@/u
 import { AudioBar, clock, Dictation, Transcript } from "@/ui/Listen";
 import { En } from "@/ui/Lookup";
 import { SiteMap, type SiteMapSpec } from "@/ui/SiteMap";
-import { Long, Pick, Row } from "@/ui/list";
+import { Long, Part as PartLink, Pick, Row } from "@/ui/list";
+import { ListenOne } from "./Openers";
 import { LISTEN_REASONS, Questions } from "./practice/Questions";
 import { Result, tally } from "./practice/Result";
 import { countTypes, Done, GuideView, lastOf, TypeList, type Guide } from "./Reading";
@@ -31,6 +32,12 @@ export const SECTIONS: Record<number, [name: string, about: string]> = {
 };
 const useIndex = () => useData<ListeningSummary[]>("listening/index.json");
 
+/** Số câu và độ dài lời thoại của cả đề, tính từ âm thanh thật. */
+export function testNote(t: TestSummary, index: ListeningSummary[] | null): string {
+  const secs = index ? t.parts.reduce((a, id) => a + (index.find((p) => p.id === id)?.dur ?? 0), 0) : 0;
+  return secs ? `40 câu, ${Math.round(secs / 60)} phút lời thoại` : "40 câu, bốn phần";
+}
+
 export function Listening() {
   const index = useIndex();
   const tests = useData<TestSummary[]>("listening/tests.json");
@@ -38,16 +45,25 @@ export function Listening() {
     <Page wide>
       <Head title="Listening" />
       <Tabs items={TABS} />
-      <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
-        <section aria-labelledby="exam">
-          <h2 id="exam" className="text-xl">Theo phần thi</h2>
+      <section aria-labelledby="warm" className="board -mx-4 p-5 sm:mx-0 sm:rounded-xl sm:p-8">
+        <h2 id="warm" className="mb-4 text-2xl">Khởi động bằng một câu</h2>
+        <ListenOne />
+      </section>
+      <section aria-labelledby="exam" className="mt-10">
+        <h2 id="exam" className="text-2xl">Luyện từng phần</h2>
+        <ul className="mt-2 md:mt-4 md:grid md:grid-cols-4 md:gap-x-5">
+          {Object.entries(SECTIONS).map(([n, [name, about]]) => <PartLink key={n} n={Number(n)} to={`/listening/bai?phan=${n}`} title={name} sub={about} side={index.data ? `${index.data.filter((x) => x.section === Number(n)).length} bài` : null} />)}
+        </ul>
+      </section>
+      <div className="mt-10 grid gap-x-14 gap-y-10 border-t border-line pt-8 md:grid-cols-2">
+        <section aria-labelledby="full">
+          <h2 id="full" className="text-2xl">Làm cả đề</h2>
           <ul className="rows mt-1">
-            {Object.entries(SECTIONS).map(([n, [name, about]]) => <Row key={n} to={`/listening/bai?phan=${n}`} title={name} sub={about} side={index.data ? `${index.data.filter((x) => x.section === Number(n)).length} bài` : null} />)}
-            {tests.data?.length ? <Row to="/tests#listening" title="Đề đủ bốn phần" sub="40 câu, mỗi phần chỉ phát một lần" side={`${tests.data.length} đề`} /> : null}
+            {(tests.data ?? []).map((t) => <Row key={t.id} to={`/tests/listening/${t.id}`} title={t.title} sub={testNote(t, index.data)} />)}
           </ul>
         </section>
         <section aria-labelledby="ear">
-          <h2 id="ear" className="text-xl">Tập tai</h2>
+          <h2 id="ear" className="text-2xl">Tập tai</h2>
           <ul className="rows mt-1">
             <Row to="/listening/chinh-ta" title="Chép chính tả" sub="Nghe từng câu, gõ lại, xem mình hụt chữ nào" />
             <Row to="/explore/tinh-huong" title="Nghe chuyện hằng ngày" sub="Hội thoại ngắn, chậm hơn bài thi, có lời và bản dịch" side="12 bài" />
@@ -100,20 +116,27 @@ export function ListeningParts() {
   const [q, setQ] = useSearchParams();
   const part = q.get("phan") ?? "";
   const topic = q.get("chu-de") ?? "";
+  const type = q.get("dang") ?? "";
+  const level = q.get("do-kho") ?? "";
   const set = (k: string, v: string) => setQ((old) => { if (v) old.set(k, v); else old.delete(k); return old; }, { replace: true });
   const all = index.data ?? [];
-  const list = all.filter((p) => (!part || p.section === Number(part)) && (!topic || p.topic === topic)).sort((a, b) => a.level - b.level);
+  const types = [...new Set(all.flatMap((p) => p.types))].sort((a, b) => QTYPES[a].en.localeCompare(QTYPES[b].en));
+  const topics = [...new Set(all.map((p) => p.topic))].sort((a, b) => topicName(a).localeCompare(topicName(b), "vi"));
+  const list = all.filter((p) => (!part || p.section === Number(part)) && (!topic || p.topic === topic) && (!type || p.types.includes(type as QType)) && (!level || p.level === Number(level))).sort((a, b) => a.section - b.section || a.level - b.level);
   return (
     <Page wide>
       <Head title="Listening" />
       <Tabs items={TABS} />
       {!index.data ? <LoadProblem state={index} /> : (
         <>
-          <div className="mb-2 flex gap-2">
+          <div className="mb-2 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
             <Pick label="Phần thi" value={part} onChange={(v) => set("phan", v)} options={[["", "Cả bốn phần"], ...Object.keys(SECTIONS).map((n): [string, string] => [n, `Part ${n}`])]} />
-            <Pick label="Chủ đề" value={topic} onChange={(v) => set("chu-de", v)} options={[["", "Mọi chủ đề"], ...[...new Set(all.map((p) => p.topic))].map((t): [string, string] => [t, topicName(t)])]} />
+            <Pick label="Dạng câu hỏi" value={type} onChange={(v) => set("dang", v)} options={[["", "Mọi dạng câu"], ...types.map((t): [string, string] => [t, QTYPES[t].en])]} />
+            <Pick label="Độ khó" value={level} onChange={(v) => set("do-kho", v)} options={[["", "Mọi độ khó"], ...Object.entries(LEVEL_NAME)]} />
+            <Pick label="Chủ đề" value={topic} onChange={(v) => set("chu-de", v)} options={[["", "Mọi chủ đề"], ...topics.map((t): [string, string] => [t, topicName(t)])]} />
           </div>
-          <Long key={part + topic} items={list}>{(p) => <Row key={p.id} to={`/listening/${p.id}`} title={p.title} sub={`Part ${p.section}, ${clock(p.dur)}. ${p.types.map((t) => QTYPES[t].en).join(", ")}`} side={<>{LEVEL_NAME[p.level]}<br /><Done a={lastOf(attempts, p.id)} /></>} />}</Long>
+          <p className="mb-1 text-sm text-soft" aria-live="polite">{list.length} bài</p>
+          <Long key={part + topic + type + level} items={list}>{(p) => <Row key={p.id} to={type ? `/listening/${p.id}?dang=${type}` : `/listening/${p.id}`} title={p.title} sub={`Part ${p.section}, ${clock(p.dur)}. ${p.types.map((t) => QTYPES[t].en).join(", ")}`} side={<>{LEVEL_NAME[p.level]}<br /><Done a={lastOf(attempts, p.id)} /></>} />}</Long>
         </>
       )}
     </Page>
@@ -165,8 +188,8 @@ function Work({ p, ref1, to, back }: { p: Part; ref1: string; to: string; back: 
       <h1 className="text-3xl">{p.title}</h1>
       <p className="mt-1 text-soft">Part {p.section}. {p.setting}</p>
       {p.audio ? <AudioBar className="mt-4" audio={p.audio} lines={p.lines} /> : <p role="alert" className="mt-4 rounded-lg bg-bad-soft px-4 py-3">Bài này chưa có âm thanh.</p>}
-      <div className="mt-4 flex gap-6 overflow-x-auto border-b border-line" role="tablist" aria-label="Cách luyện">
-        {([["questions", "Câu hỏi"], ["script", "Lời thoại"], ["dictation", "Chép chính tả"]] as const).map(([k, label]) => <button key={k} type="button" role="tab" aria-selected={view === k} onClick={() => setView(k)} className={`-mb-px min-h-11 shrink-0 border-b-[3px] font-semibold ${view === k ? "border-accent text-accent" : "border-transparent text-soft hover:text-ink"}`}>{label}</button>)}
+      <div className="tabs mt-5 overflow-x-auto" role="tablist" aria-label="Cách luyện">
+        {([["questions", "Câu hỏi"], ["script", "Lời thoại"], ["dictation", "Chép chính tả"]] as const).map(([k, label]) => <button key={k} type="button" role="tab" aria-selected={view === k} onClick={() => setView(k)} className="tab shrink-0">{label}</button>)}
       </div>
       <div className="mt-6">
         {view === "questions" ? (

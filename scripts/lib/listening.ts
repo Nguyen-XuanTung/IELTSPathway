@@ -2,7 +2,8 @@
  * Đọc bài nghe soạn tay trong content/learn/listening/*.txt.
  *
  *   @id ls-01            mỗi bài một @id, kết thúc bằng @end
- *   --- script           Tên: [3] câu tiếng Anh | bản dịch      [3] = đáp án câu 3 nằm ở đây
+ *   --- script           Tên: [3] câu tiếng Anh | bản dịch      [3] = đáp án câu 3 nằm ở câu này
+ *                        dấu có thể đứng giữa câu, ngay trước chỗ nói ra đáp án
  *   --- questions <dạng> | <giới hạn từ> | <tiêu đề>      thêm "map:<tên>" nếu có bản đồ
  *   > Tiêu đề nhỏ        đứng trên các câu sau nó
  *   1. Surname: ____ = Hartley / Hartly :: giải thích       bảng: "1. Hàng | nội dung ____ = …"
@@ -103,11 +104,18 @@ export function parseListening(file: string): ParsedListening[] {
       return;
     }
     if (section === "script") {
-      const m = /^([^:|]{1,24}):\s+(?:\[([\d,]+)\]\s+)?(.+?)\s+\|\s+(.+)$/.exec(l);
+      const m = /^([^:|]{1,24}):\s+(.+?)\s+\|\s+(.+)$/.exec(l);
       if (!m) return fail("câu thoại cần dạng Tên: EN | VI");
-      for (const n of m[2]?.split(",") ?? []) where.set(Number(n), cur.lines.length);
+      const en = m[2]!.replace(/\[([\d,]+)\]\s*/g, (_, ns: string) => {
+        for (const n of ns.split(",")) {
+          if (where.has(Number(n))) fail(`dấu [${n}] lặp lại`);
+          where.set(Number(n), cur.lines.length);
+        }
+        return "";
+      }).trim();
+      if (/[[\]]/.test(en)) fail("ngoặc vuông lạ trong lời thoại");
       if (!cur.voices[m[1]!]) fail("chưa khai báo giọng");
-      cur.lines.push({ who: m[1]!, en: m[3]!, vi: m[4]! });
+      cur.lines.push({ who: m[1]!, en, vi: m[3]! });
       return;
     }
     if (section === "signals") {
@@ -208,7 +216,8 @@ export function convertListening(write: Write, attach: (p: AudioPlan) => AudioRe
       for (const x of g.qs) {
         if (!x.accepted.length) problems.push(`${x.id}: thiếu đáp án`);
         // Từ phải điền có thật trong lời thoại ở quanh câu dẫn chứng.
-        const near = u.lines.slice(Math.max(0, x.line! - 1), x.line! + 2).map((l) => l.en.toLowerCase()).join(" ");
+        // Tên được đánh vần "B, R, A, N, D, T" thì ghép lại thành "brandt" rồi mới so.
+        const near = u.lines.slice(Math.max(0, x.line! - 1), x.line! + 2).map((l) => l.en.toLowerCase()).join(" ").replace(/\b[a-z](?:, [a-z]\b)+/g, (s) => s.replace(/, /g, ""));
         if (QTYPES[g.type].kind === "text" && !x.accepted.some((a) => near.includes(a.toLowerCase())) && !/\d/.test(x.accepted[0]!)) problems.push(`${x.id}: "${x.accepted[0]}" không có trong lời thoại`);
       }
       const order = g.qs.map((x) => x.line!);

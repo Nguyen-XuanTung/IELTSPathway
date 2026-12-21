@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import type { Task1VisualSpec } from "@shared/schemas/content";
-import type { TestSummary } from "@shared/schemas/practice";
+import type { ListeningSummary, TestSummary } from "@shared/schemas/practice";
 import { countIeltsWords } from "@shared/utils/text";
 import { hms, saveAttempt, useAttempts, useClock } from "@/lib/attempts";
 import { useData } from "@/lib/data";
@@ -11,6 +11,7 @@ import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, Tabs, useTit
 import { TaskVisual } from "@/ui/Chart";
 import { Block, Row } from "@/ui/list";
 import { Recorder } from "@/ui/Recorder";
+import { testNote } from "./Listening";
 import { Done, lastOf } from "./Reading";
 import { Talk, type Question } from "./Speaking";
 
@@ -25,6 +26,7 @@ const SPEAKING_SETS = 20;
 export function Tests() {
   const reading = useData<TestSummary[]>("reading/tests.json");
   const listening = useData<TestSummary[]>("listening/tests.json");
+  const parts = useData<ListeningSummary[]>("listening/index.json");
   const attempts = useAttempts();
   const [all, setAll] = useState(false);
   const { hash } = useLocation();
@@ -39,7 +41,7 @@ export function Tests() {
       <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
         <section aria-labelledby="listening">
           <h2 id="listening" className="scroll-mt-24 text-xl">Listening, 40 câu</h2>
-          {!listening.data ? <LoadProblem state={listening} /> : <ul className="rows mt-1">{listening.data.map((t) => <Row key={t.id} to={`/tests/listening/${t.id}`} title={t.title} sub="Bốn phần, mỗi phần phát một lần" side={<Done a={lastOf(attempts, t.id)} />} />)}</ul>}
+          {!listening.data ? <LoadProblem state={listening} /> : <ul className="rows mt-1">{listening.data.map((t) => <Row key={t.id} to={`/tests/listening/${t.id}`} title={t.title} sub={testNote(t, parts.data)} side={<Done a={lastOf(attempts, t.id)} />} />)}</ul>}
         </section>
         <section aria-labelledby="reading">
           <h2 id="reading" className="scroll-mt-24 text-xl">Reading Academic, 40 câu, 60 phút</h2>
@@ -311,7 +313,8 @@ export function TestFormat() {
       <Tabs items={TABS} />
       <p className="text-lg">IELTS có hai loại. <strong>Academic</strong> để học đại học và sau đại học, <strong>General Training</strong> để đi làm, học nghề hoặc định cư. Listening và Speaking giống nhau, Reading và Writing khác nhau. Trang này tóm tắt theo ielts.org, kiểm tra lại ngày 19/12/2026.</p>
       <Block id="l" title="Listening, khoảng 30 phút">
-        <p>Bốn phần, mỗi phần 10 câu, chỉ nghe một lần. Câu hỏi đi theo thứ tự bài nghe. Part 1 là hội thoại đời thường, Part 2 một người nói về chuyện xã hội, Part 3 thảo luận về học tập, Part 4 là bài giảng. Có giọng Anh, Úc, New Zealand và Bắc Mỹ.</p>
+        <p>Bốn phần, mỗi phần 10 câu, chỉ nghe một lần. Câu hỏi đi theo thứ tự bài nghe. Part 1 là hội thoại đời thường, Part 2 một người nói về chuyện xã hội, Part 3 thảo luận về học tập, Part 4 là bài giảng. Có giọng Anh, Úc, New Zealand và Bắc Mỹ. Thi trên giấy có thêm 10 phút chép đáp án, thi trên máy có 2 phút soát lại.</p>
+        <p className="mt-2">Đề nghe ở đây làm theo kiểu thi trên máy: đọc trước câu hỏi, nghe một lần, cuối đề có 2 phút soát. Mỗi phần dài khoảng 450 đến 630 từ, cả đề có 11 đến 13 phút lời thoại. Tính cả lúc đọc câu hỏi và soát lại thì mất chừng 20 phút, ngắn hơn đề thật vì ít quãng nghỉ và lời dẫn hơn. Đề thật còn có quãng nghỉ giữa phần để đọc nhóm câu tiếp theo, ở đây bạn đọc trước cả phần một lần. Giọng đọc là giọng tổng hợp Anh và Mỹ, chưa có giọng Úc.</p>
         <p className="mt-2 text-soft"><Src to={`${A}/ielts-academic-format-listening`}>Nguồn: định dạng Listening</Src></p>
       </Block>
       <Block id="r" title="Reading, 60 phút">
