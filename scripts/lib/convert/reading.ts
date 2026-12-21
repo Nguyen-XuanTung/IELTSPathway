@@ -122,11 +122,25 @@ const parseOption = (o: string): Option => {
   return m ? { k: m[1]!, t: squash(m[2]!) } : /^([ivx]+|[A-Z])$/.test(o) ? { k: o } : { k: "", t: squash(o) };
 };
 
-/** Đổi ký hiệu cho lời giải khớp với thứ tự lựa chọn mới: "Đáp án D" thành "Đáp án B". */
-function relabel(text: string | undefined, map: Map<string, string>): string {
-  return (text ?? "").replace(/\b(đáp án|phương án|lựa chọn|tiêu đề|heading|option|ending)(\s+(?:đúng là\s+)?\(?)([A-H]|[ivx]+)\b(?![\w'])/giu, (all, word: string, mid: string, k: string) => {
-    const to = map.get(k);
-    return to ? `${word}${mid}${to}` : all;
+/**
+ * Đổi chữ cái trong lời giải cho khớp thứ tự phương án mới: "Đáp án D" thành "Đáp án B". Không dùng \b: với cờ u, \b chỉ hiểu chữ ASCII,
+ * nên "đáp án D" (chữ đ) từng không bao giờ được đổi. Một cụm có thể nêu nhiều chữ: "phương án B và D".
+ */
+const LABELLED = /(?<![\p{L}\p{N}])(đáp án|phương án|lựa chọn|tiêu đề|headings?|options?|endings?)(\s+(?:đúng là\s+)?\(?)((?:[A-H]|[ivx]+)(?:\s*(?:,|và|hoặc|or|and|\/)\s*(?:[A-H]|[ivx]+))*)(?![\p{L}\p{N}'])/giu;
+const KEY = /(?<!\p{L})([A-H]|[ivx]+)(?!\p{L})/gu;
+export function relabel(text: string | undefined, map: Map<string, string>, bare = false): string {
+  const swap = (run: string) => run.replace(KEY, (k) => map.get(k) ?? k);
+  const out = (text ?? "").replace(LABELLED, (_all, word: string, mid: string, run: string) => `${word}${mid}${swap(run)}`);
+  if (!bare) return out;
+  /* Câu trắc nghiệm còn nhắc phương án bằng chữ trần: "(A)", "nên D sai", "C và D không có". Không đụng "đoạn D", "18 độ C". */
+  const head = /(?:đoạn|paragraph|độ|đáp án|phương án|lựa chọn|options?)\s+(?:đúng là\s+)?\(?$/iu;
+  return out.replace(/(?<![\p{L}\p{N}-])([A-D](?:\s*(?:,|và|hoặc)\s*[A-D])*)(?![\p{L}\p{N}'’-])/gu, (run: string, _r: string, at: number, all: string) => {
+    const before = all.slice(Math.max(0, at - 16), at);
+    const after = all.slice(at + run.length, at + run.length + 5);
+    if (head.test(before)) return run;
+    const listed = run.length > 1;
+    const inParens = before.endsWith("(") && after.startsWith(")");
+    return listed || inParens || /^\s+sai\b/u.test(after) ? swap(run) : run;
   });
 }
 
@@ -223,15 +237,16 @@ export function convertPassage(p: RawPassage, vi: RawVi | undefined, problems: s
     // Chỉ giữ cặp diễn đạt lại khi vế bên câu hỏi còn thấy trên màn hình.
     const shown = [body.prompt, ...body.ctx, ...(options ?? group.options ?? []).map((o) => o.t ?? "")].join(" ").toLowerCase();
     const pairs = (e.paraphrasePairs ?? []).filter((x) => x.questionPhrase.toLowerCase().split(/\s*(?:\.\.\.|…)\s*/).every((part) => shown.includes(part))).map((x) => [x.questionPhrase, x.passagePhrase] as [string, string]);
+    const mc = q.type === "multiple_choice";
     const out: Question = {
-      id: q.id, n: 0, prompt: body.prompt, accepted, para: e.paragraphLabel, why: relabel(e.explanationVi, map),
+      id: q.id, n: 0, prompt: body.prompt, accepted, para: e.paragraphLabel, why: relabel(e.explanationVi, map, mc),
       ...(body.ctx.length ? { ctx: body.ctx } : {}),
       ...(options ? { options } : {}),
       ...(viQ.get(q.id)?.promptVi ? { vi: hideViLocation(viQ.get(q.id)!.promptVi) } : {}),
       ...(e.exactQuote ? { quote: squash(e.exactQuote) } : {}),
       ...(pairs.length ? { pairs } : {}),
-      ...(e.distractorNoteVi ? { trap: relabel(e.distractorNoteVi, map) } : {}),
-      ...(e.strategyTipVi ? { tip: relabel(e.strategyTipVi, map) } : {}),
+      ...(e.distractorNoteVi ? { trap: relabel(e.distractorNoteVi, map, mc) } : {}),
+      ...(e.strategyTipVi ? { tip: relabel(e.strategyTipVi, map, mc) } : {}),
     };
     if (q.type !== "matching_headings" && brokenPrompt(out.prompt)) say(q, `câu hỏi bị gãy: "${out.prompt}"`);
     if (markAnswer(group, out, accepted[0]) !== "right") say(q, `bộ chấm không nhận chính đáp án "${accepted[0]}"`);

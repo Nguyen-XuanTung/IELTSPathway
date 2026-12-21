@@ -35,13 +35,24 @@ const tokens = (s: string) => s.toLowerCase().replace(/[’]/g, "'").match(/[a-z
 const MAX = 6;
 const PER_SOURCE = 2;
 
-/** Câu đúng chữ mà sai nghĩa, đọc tay rồi loại. Xem đầu file content/learn/dict/ex-reject.txt. */
+/**
+ * Câu đúng chữ mà sai nghĩa, đọc tay rồi loại. Khóa là từ, hoặc mã từ khi hai mục cùng chữ khác nghĩa.
+ * Cú pháp ở đầu file content/learn/dict/ex-reject.txt.
+ */
 const reject = new Map<string, string[]>();
+/** Từ có dòng "= đầu câu" thì chỉ nhận những câu đó. */
+const only = new Map<string, string[]>();
 for (const line of fs.readFileSync("content/learn/dict/ex-reject.txt", "utf8").split("\n")) {
-  const m = /^([^#|][^|]*?)\s*\|\s*(.+?)\s*$/.exec(line);
-  if (m) reject.set(m[1]!, [...(reject.get(m[1]!) ?? []), m[2]!]);
+  const m = /^([^#|][^|]*?)\s*\|\s*(=\s*)?(.+?)\s*$/.exec(line);
+  if (!m) continue;
+  const list = m[2] ? only : reject;
+  list.set(m[1]!, [...(list.get(m[1]!) ?? []), m[3]!]);
 }
-const rejected = (w: string, en: string) => (reject.get(w) ?? []).some((p) => p === "*" || en.startsWith(p));
+function rejected(w: string, id: string, en: string): boolean {
+  const starts = (list: string[] | undefined) => (list ?? []).some((p) => p === "*" || en.startsWith(p));
+  const keep = only.get(id) ?? only.get(w);
+  return keep ? !starts(keep) : starts(reject.get(id)) || starts(reject.get(w));
+}
 
 const TAGS_FILE = "content/learn/dict/sent-pos.json";
 const tagsOf: Record<string, string> = fs.existsSync(TAGS_FILE) ? readJson<Record<string, string>>(TAGS_FILE) : {};
@@ -143,7 +154,7 @@ export function buildExamples(write: Write, problems: string[]): { words: number
   const index = new Map<string, number[]>();
   lines.forEach((l, i) => new Set(tokens(l.en)).forEach((t) => index.set(t, [...(index.get(t) ?? []), i])));
 
-  const pick = (w: string, pos: string, own: Ex[], self: string): Found[] => {
+  const pick = (id: string, w: string, pos: string, own: Ex[], self: string): Found[] => {
     const h = head(w);
     if (!h) return [];
     const mine = new Set(own.map((e) => e.en.toLowerCase()));
@@ -158,7 +169,9 @@ export function buildExamples(write: Write, problems: string[]): { words: number
       if (/\s/.test(w.trim()) && /\b(?:up|out|away|off|down|over|back|in|on|through|around)$/i.test(w.trim()) && /^\s+(?:to|for|with)\b/i.test(l.en.slice(r[1]))) return false;
       // Chỗ khớp phải có chính chữ đầu: "do up" không được khớp mỗi chữ "up".
       if (!tokens(l.en.slice(r[0], r[1])).some((t) => heads.has(t))) return false;
-      if (rejected(w, l.en)) return false;
+      // "customer" không phải dạng của danh từ "custom". Đuôi -er, -est chỉ hợp với tính từ và trạng từ.
+      if (!/^ad[jv]/.test(pos) && !/(?:er|est)$/i.test(w) && /(?:er|ers|est)$/i.test(l.en.slice(r[0], r[1]))) return false;
+      if (rejected(w, id, l.en)) return false;
       if (rightPos(l.en, r[0], w, pos) === false) {
         wrongPos++;
         return false;
@@ -191,7 +204,7 @@ export function buildExamples(write: Write, problems: string[]): { words: number
   for (const topic of topics) {
     const out: Record<string, Found[]> = {};
     for (const w of read<VocabItem[]>(`vocab/${topic}.json`)) {
-      const found = pick(w.w, w.pos, w.ex, `/vocabulary/chu-de/${topic}/${w.id}`);
+      const found = pick(w.id, w.w, w.pos, w.ex, `/vocabulary/chu-de/${topic}/${w.id}`);
       count(found.length);
       if (found.length) out[w.id] = found;
     }
@@ -199,13 +212,13 @@ export function buildExamples(write: Write, problems: string[]): { words: number
   }
   const deepOut: Record<string, Found[]> = {};
   for (const w of deep) {
-    const found = pick(w.w, w.pos, w.examples, `/vocabulary/${w.id}`);
+    const found = pick(w.id, w.w, w.pos, w.examples, `/vocabulary/${w.id}`);
     count(found.length);
     if (found.length) deepOut[w.id] = found;
   }
   write("vocab/ex/deep.json", deepOut);
   if (!lines.length) problems.push("kho câu ví dụ trống");
-  for (const [w, list] of reject) for (const p of list) if (p !== "*" && !lines.some((l) => l.en.startsWith(p))) problems.push(`ex-reject.txt: "${w} | ${p}" không còn câu nào trong kho`);
+  for (const [w, list] of [...reject, ...only]) for (const p of list) if (p !== "*" && !lines.some((l) => l.en.startsWith(p))) problems.push(`ex-reject.txt: "${w} | ${p}" không còn câu nào trong kho`);
   return { words: total, withSix, none, wrongPos, untagged };
 }
 

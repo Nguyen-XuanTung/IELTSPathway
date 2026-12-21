@@ -5,10 +5,11 @@ import { topicName, VOCAB_TOPIC } from "../../../shared/domain/topics.js";
 import { seededHash } from "../learn-parser.js";
 import type { SearchItem } from "../library.js";
 import { loadGrammarNotes } from "../grammar-notes.js";
-import { shuffled } from "./reading.js";
+import { relabel, shuffled } from "./reading.js";
 import fs from "node:fs";
 import { pronFor } from "../pron.js";
 import { hasWord, readExtraExamples } from "../extra-examples.js";
+import { loadDictWords } from "../collect.js";
 
 type Any = Record<string, unknown>;
 type Pair = { en: string; vi: string };
@@ -26,7 +27,10 @@ export function mcq(key: string, ask: string, options: string[], right: string, 
   const uniq = [...new Set(options)];
   if (!uniq.includes(right) || uniq.length < 2) return null;
   const list = shuffled(uniq, key);
-  return { ask, options: list, answer: list.indexOf(right), why, ...(s ? { s } : {}), ...(vi ? { vi } : {}) };
+  /* Lời giải gọi phương án theo chữ cái gốc ("Phương án B đảo ngược..."), đổi theo thứ tự mới. Giao diện hiện chữ A, B, C, D. */
+  const map = new Map(uniq.map((o) => [String.fromCharCode(65 + options.indexOf(o)), String.fromCharCode(65 + list.indexOf(o))]));
+  const said = /phương án|đáp án/iu.test(why) ? relabel(why, map, true) : why;
+  return { ask, options: list, answer: list.indexOf(right), why: said, ...(s ? { s } : {}), ...(vi ? { vi } : {}) };
 }
 
 export const GRAMMAR_GROUPS: [string, string, string[]][] = [
@@ -49,6 +53,12 @@ interface GrammarItem {
   keys: string;
 }
 type Fix = { no: string; ok: string; vi: string; why: string };
+
+/** Bản cũ đặt câu đúng ở trên, câu sai ở dưới. Trang mới đặt ngược lại, nên lời giải phải gọi theo cách trình bày chứ không theo vị trí. */
+export const pointAt = (why: string, soft: boolean): string =>
+  why
+    .replace(/(c)âu trên(?! đây)/giu, (_, c: string) => `${c}âu in đậm`)
+    .replace(/(c)âu dưới(?! đây)/giu, (_, c: string) => `${c}âu ${soft ? "chưa hay" : "bị gạch"}`);
 
 export function convertGrammar(write: Write, problems: string[]): { search: SearchItem[]; index: GrammarItem[]; mistakes: { group: string; items: Fix[] }[] } {
   const mistakes = new Map<string, Fix[]>();
@@ -81,8 +91,8 @@ export function convertGrammar(write: Write, problems: string[]): { search: Sear
       rules: n?.rules ?? [], vs: n?.vs ?? [], say: n?.say ?? [], write: n?.write ?? [], detail: [g.explanationVi, ...(n?.traps.length ? (g.vietnameseTrapsVi as string[]) : [])].join("\n"), traps: n?.traps.length ? n.traps : g.vietnameseTrapsVi,
       examples: [
         // soft: câu bên trái đúng ngữ pháp nhưng chưa hay (văn phong, nói quá), giao diện không gạch là sai.
-        ...(g.examples as Any[]).map((e) => ({ ok: e.correct, no: e.incorrect, why: e.analysisVi, vi: v.examples?.find((x) => x.en === e.correct)?.vi ?? "", ...(e.soft ? { soft: true } : {}) })),
-        ...cards.map((c) => ({ ok: c.exampleEn, no: c.contrastErrorEn, why: c.explanationVi, vi: "", ...(c.contrastSoft ? { soft: true } : {}) })),
+        ...(g.examples as Any[]).map((e) => ({ ok: e.correct, no: e.incorrect, why: pointAt(e.analysisVi as string, !!e.soft), vi: v.examples?.find((x) => x.en === e.correct)?.vi ?? "", ...(e.soft ? { soft: true } : {}) })),
+        ...cards.map((c) => ({ ok: c.exampleEn, no: c.contrastErrorEn, why: pointAt(c.explanationVi, !!c.contrastSoft), vi: "", ...(c.contrastSoft ? { soft: true } : {}) })),
       ],
       quiz,
       fixes,
@@ -132,6 +142,55 @@ export function convertExercises(write: Write, problems: string[]): void {
   write("drills/index.json", index);
 }
 
+/** Từ loại trong học liệu viết nhiều kiểu (n, noun, n/adj, phr v). Quy về nhãn tiếng Việt. */
+const POS_VI: [RegExp, string][] = [[/^phr|phrasal|phr\.?\s*v/i, "cụm động từ"], [/^adv/i, "trạng từ"], [/^adj/i, "tính từ"], [/^n\b|^noun/i, "danh từ"], [/^v\b|^verb/i, "động từ"], [/^prep/i, "giới từ"]];
+const posVi = (pos: string) =>
+  [...new Set(pos.split(/\s*[/,]\s*/).map((p) => POS_VI.find(([re]) => re.test(p.trim()))?.[1]).filter(Boolean))].join(", ");
+
+export interface FamilyItem {
+  en: string;
+  pos?: string;
+  vi?: string;
+  ipa?: string;
+  to?: string;
+}
+
+/**
+ * Nghĩa cho mục "Cùng họ từ": trước hết lấy dòng soạn tay trong content/learn/dict/family-vi.txt (khớp nguyên mục, vì
+ * graduate (n) và graduate (v) nghĩa khác, đọc khác), rồi đến từ điển của trang nếu cùng từ loại. Không đoán nghĩa khác từ loại.
+ */
+function familyMeanings(byTopic: Map<string, Any[]>, link: Map<string, string>, ipa: Record<string, [string, string]>, problems: string[]): { out: (s: string) => FamilyItem; unused: () => void } {
+  const file = "content/learn/dict/family-vi.txt";
+  const hand = new Map<string, string>();
+  for (const [i, line] of fs.readFileSync(file, "utf8").split(/\r?\n/).entries()) {
+    if (!line.trim() || line.startsWith("#")) continue;
+    const at = line.indexOf(" = ");
+    if (at < 0) problems.push(`${file}:${i + 1}: thiếu " = "`);
+    else hand.set(line.slice(0, at).trim(), line.slice(at + 3).trim());
+  }
+  const known = new Map<string, { pos: string; vi: string }[]>();
+  const add = (w: string, pos: string, vi: string) => w && vi && (known.get(w.toLowerCase()) ?? known.set(w.toLowerCase(), []).get(w.toLowerCase())!).push({ pos: posVi(pos), vi });
+  for (const l of byTopic.values()) for (const w of l) add(w.w as string, w.pos as string, w.vi as string);
+  for (const d of loadDictWords()) add(d.w, d.pos, d.vi);
+  const used = new Set<string>();
+  const out = (s: string): FamilyItem => {
+    const m = /^(.+?)\s*\(([^)]*)\)\s*$/.exec(s);
+    const en = (m?.[1] ?? s).trim();
+    const pos = posVi(m?.[2] ?? "");
+    const mine = hand.get(s.trim());
+    if (mine) used.add(s.trim());
+    const vi = mine ?? (pos ? known.get(en.toLowerCase())?.find((k) => k.pos && pos.split(", ").includes(k.pos.split(", ")[0]!))?.vi : undefined);
+    const one = (m?.[2] ?? "").split(/[/,]/)[0] ?? "";
+    const heard = pronFor(en, one).us ?? (pronFor(en, one).pron ? undefined : ipa[en.toLowerCase()]?.[0]);
+    const to = link.get(en.toLowerCase());
+    return { en, ...(pos ? { pos } : {}), ...(vi ? { vi } : {}), ...(heard ? { ipa: heard } : {}), ...(to ? { to } : {}) };
+  };
+  const unused = () => {
+    for (const k of hand.keys()) if (!used.has(k)) problems.push(`${file}: dòng "${k}" không khớp mục họ từ nào`);
+  };
+  return { out, unused };
+}
+
 export function convertVocab(write: Write, ipa: Record<string, [string, string]>, texts: string[], problems: string[]): { search: SearchItem[]; topics: { topic: string; n: number }[]; link: Map<string, string> } {
   const byTopic = new Map<string, Any[]>();
   const link = new Map<string, string>();
@@ -179,6 +238,9 @@ export function convertVocab(write: Write, ipa: Record<string, [string, string]>
   }
   for (const k of Object.keys(photos)) if (!used.has(k)) problems.push(`ảnh từ vựng không khớp từ nào: ${k}`);
   for (const id of extra.keys()) problems.push(`vocab-ex: không có từ mã ${id}`);
+  const family = familyMeanings(byTopic, link, ipa, problems);
+  for (const l of byTopic.values()) for (const w of l) w.fam = ((w.fam ?? []) as string[]).map(family.out).map((f) => (f.en.toLowerCase() === (w.w as string).toLowerCase() ? { ...f, to: undefined } : f));
+  family.unused();
   const topics = [...byTopic].map(([topic, l]) => ({ topic, name: topic === "task1" ? "Số liệu và xu hướng" : topicName(topic), n: l.length }));
   for (const [topic, l] of byTopic) {
     write(`vocab/${topic}.json`, l.sort((a, b) => (a.lv as number) - (b.lv as number) || (b.seen as number) - (a.seen as number) || seededHash(a.id as string) - seededHash(b.id as string)));
