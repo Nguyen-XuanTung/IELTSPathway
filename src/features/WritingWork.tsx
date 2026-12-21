@@ -2,13 +2,14 @@ import { useEffect, useState, type ReactNode } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ChevronDown, Clock, Copy, Languages } from "lucide-react";
 import type { Task1VisualSpec } from "@shared/schemas/content";
+import type { GuideItem, GuideSection } from "@shared/schemas/learn";
 import { countIeltsWords } from "@shared/utils/text";
 import { hms, useClock } from "@/lib/attempts";
 import { useData } from "@/lib/data";
 import { rememberVisit } from "@/lib/progress";
 import { useRecord } from "@/lib/store";
 import { AutosaveText, Back, Head, LoadProblem, Missing, Page, Say, useTitle } from "@/ui/kit";
-import { Row } from "@/ui/list";
+import { Block, Row } from "@/ui/list";
 import { En } from "@/ui/Lookup";
 import { TaskVisual } from "@/ui/Chart";
 import { LanguageHints } from "./Hints";
@@ -40,6 +41,7 @@ interface IdeaLine {
   result?: string;
   counter?: string;
 }
+interface ParaNote { does: string; strong: string; better: string }
 export interface Task {
   id: string;
   task: 1 | 2;
@@ -62,6 +64,8 @@ export interface Task {
   hints: string[];
   traps: string[];
   model: Sentence[];
+  /** Ghi chú từng đoạn (content/learn/writing/lap-luan.txt), chỉ vài bài có. */
+  paras?: ParaNote[];
   note?: string;
   expr: { en: string; vi: string; note?: string }[];
   micro?: Mcq[];
@@ -252,7 +256,7 @@ function Micro({ m }: { m: Mcq }) {
 }
 
 /** Bài tham khảo chia theo đoạn. Câu nào cũng có bản dịch và nút nghe để đọc theo. */
-export function Model({ t }: { t: Pick<Task, "model" | "note" | "task"> }) {
+export function Model({ t }: { t: Pick<Task, "model" | "note" | "task" | "paras"> }) {
   const [vi, setVi] = useState(false);
   const paras = [...new Set(t.model.map((s) => s.p))].map((p) => t.model.filter((s) => s.p === p));
   return (
@@ -266,6 +270,7 @@ export function Model({ t }: { t: Pick<Task, "model" | "note" | "task"> }) {
             <div className="min-w-0">
               <p className="text-[1.06rem] leading-[1.75]">{p.map((s, k) => <span key={k}><En vi={s.vi}>{s.en}</En> </span>)}</p>
               {vi ? <p className="mt-1.5 text-soft">{p.map((s) => s.vi).join(" ")}</p> : null}
+              {t.paras?.[i] ? <ParaNoteView n={t.paras[i]} /> : null}
               {p.some((s) => s.role) ? <details className="mt-1"><summary className="link inline-block min-h-9 content-center">Từng câu làm việc gì</summary><ol className="mt-1 space-y-1.5">{p.map((s, k) => s.role ? <li key={k} className="text-soft"><span className="en text-ink" lang="en">“{s.en.split(" ").slice(0, 5).join(" ")}…”</span> {s.role}</li> : null)}</ol></details> : null}
             </div>
           </div>
@@ -317,5 +322,161 @@ export function LetterPage() {
         <Fold title="Thư tham khảo"><Model t={{ task: 1, model: l.model }} /></Fold>
       </section>
     </Desk>
+  );
+}
+
+/** Ghi chú một đoạn của bài tham khảo: làm gì, vì sao thuyết phục, chỗ nào còn chặt hơn được. */
+function ParaNoteView({ n, open = false }: { n: ParaNote; open?: boolean }) {
+  return (
+    <details className="mt-1" open={open}>
+      <summary className="link inline-block min-h-9 content-center">Đoạn này làm gì</summary>
+      <dl className="mt-1 space-y-1.5 border-l-2 border-accent/50 pl-3.5">
+        <div><dt className="inline font-semibold">Làm gì: </dt><dd className="inline">{n.does}</dd></div>
+        <div><dt className="inline font-semibold">Vì sao thuyết phục: </dt><dd className="inline">{n.strong}</dd></div>
+        <div><dt className="inline font-semibold">Có thể chặt hơn: </dt><dd className="inline">{n.better}</dd></div>
+      </dl>
+    </details>
+  );
+}
+
+/* ------------------------------ Lập luận cho thuyết phục ------------------------------ */
+
+const rows = (it: GuideItem, k: string) => it.lines.filter((l) => l.k === k).map((l) => l.parts);
+
+/** Một câu tiếng Anh kèm nút nghe và bản dịch. */
+function Said({ en, vi, className = "" }: { en: string; vi: string; className?: string }) {
+  return (
+    <div className={`flex items-start gap-1 ${className}`}>
+      <span className="-ml-2 -mt-1.5"><Say text={en} size="sm" /></span>
+      <div className="min-w-0"><p className="text-lg"><En vi={vi}>{en}</En></p><p className="text-soft">{vi}</p></div>
+    </div>
+  );
+}
+
+/** Câu yếu: không gạch là sai, vì phần lớn đúng ngữ pháp, chỉ là chưa thuyết phục. */
+function Weak({ en, vi, label = "Yếu" }: { en: string; vi: string; label?: string }) {
+  return (
+    <div>
+      <p className="text-sm font-semibold text-soft">{label}</p>
+      <p className="en text-lg text-soft" lang="en">{en}</p>
+      <p className="text-soft">{vi}</p>
+    </div>
+  );
+}
+
+function Chain({ it }: { it: GuideItem }) {
+  const steps = rows(it, "+");
+  const [n, setN] = useState(0);
+  const [wl = "", wen = "", wvi = ""] = rows(it, "x")[0] ?? [];
+  const why = rows(it, "!")[0]?.[0];
+  return (
+    <li className="py-5">
+      <p className="text-sm font-semibold text-accent">Ý chính</p>
+      <Said en={it.head[0] ?? ""} vi={it.head[1] ?? ""} />
+      <ol className="mt-3 space-y-3">
+        {steps.slice(0, n).map(([label = "", en = "", vi = ""]) => (
+          <li key={en} className="border-l-2 border-accent/60 pl-4"><p className="text-sm font-semibold text-accent">{label}</p><Said en={en} vi={vi} /></li>
+        ))}
+      </ol>
+      {n < steps.length
+        ? <button type="button" className="btn btn-line mt-3" onClick={() => setN(n + 1)}>Bước tiếp: {steps[n]?.[0]?.toLowerCase()}</button>
+        : <div className="mt-5 rounded-lg bg-sunken p-4"><Weak label={wl} en={wen} vi={wvi} />{why ? <p className="mt-2">{why}</p> : null}</div>}
+    </li>
+  );
+}
+
+function ModelRead({ id, title }: { id: string; title: string }) {
+  const state = useData<Task>(`writing/${id}.json`);
+  const t = state.data;
+  return (
+    <li className="py-5">
+      <h3 className="text-xl"><Link className="link" to={`/writing/${id}`}>{title}</Link></h3>
+      {!t ? <LoadProblem state={state} /> : (
+        <>
+          <p className="en mt-2 border-l-4 border-line pl-3.5" lang="en"><En vi={t.promptVi}>{t.prompt}</En></p>
+          <ol className="mt-4 space-y-5">
+            {[...new Set(t.model.map((s) => s.p))].map((p, i) => (
+              <li key={p}>
+                <p className="text-sm font-semibold text-soft">Đoạn {i + 1}</p>
+                <p className="text-[1.06rem] leading-[1.75]">{t.model.filter((s) => s.p === p).map((s, k) => <span key={k}><En vi={s.vi}>{s.en}</En> </span>)}</p>
+                {t.paras?.[i] ? <ParaNoteView n={t.paras[i]} open /> : null}
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+    </li>
+  );
+}
+
+export function Argue() {
+  const state = useData<GuideSection[]>("writing/argue.json");
+  const secs = state.data ?? [];
+  const sec = (id: string) => secs.find((s) => s.id === id);
+  return (
+    <Page>
+      <Back to="/writing">Writing</Back>
+      <Head title="Lập luận cho thuyết phục">Ở Task 2, bài thuyết phục là bài trả lời đúng điều đề hỏi, giữ một lập trường rõ, và mỗi ý được giải thích rồi chứng minh. Năm phần dưới đây đi lần lượt từng việc.</Head>
+      {!state.data ? <LoadProblem state={state} /> : (
+        <>
+          <nav aria-label="Các phần" className="flex flex-wrap gap-x-5 gap-y-1">{secs.map((s) => <a key={s.id} className="link min-h-11 content-center" href={`#${s.id}`}>{s.title}</a>)}</nav>
+          {sec("doc-de") ? (
+            <Block id="doc-de" title={sec("doc-de")!.title} note={sec("doc-de")!.note} className="mt-9">
+              <ul className="rows">{sec("doc-de")!.items.map((it) => (
+                <li key={it.head[0]} className="py-5">
+                  <p className="en border-l-4 border-line pl-3.5 text-lg" lang="en"><En vi={it.head[1]}>{it.head[0] ?? ""}</En></p>
+                  <p className="mt-1 text-soft">{it.head[1]}</p>
+                  <dl className="mt-3 space-y-2">{rows(it, "-").map(([k = "", v = ""]) => <div key={k}><dt className="font-semibold">{k}</dt><dd>{v}</dd></div>)}</dl>
+                </li>
+              ))}</ul>
+            </Block>
+          ) : null}
+          {sec("cau-chu-de") ? (
+            <Block id="cau-chu-de" title={sec("cau-chu-de")!.title} note={sec("cau-chu-de")!.note} className="mt-11">
+              <ul className="rows">{sec("cau-chu-de")!.items.map((it) => {
+                const [xen = "", xvi = ""] = rows(it, "x")[0] ?? [];
+                const [ven = "", vvi = ""] = rows(it, "v")[0] ?? [];
+                return (
+                  <li key={it.head[0]} className="py-5">
+                    <h3 className="text-lg">{it.head[0]}</h3>
+                    <div className="mt-2"><Weak en={xen} vi={xvi} /></div>
+                    <p className="mt-3 text-sm font-semibold text-accent">Tốt hơn</p>
+                    <Said en={ven} vi={vvi} />
+                    <p className="mt-2">{rows(it, "!")[0]?.[0]}</p>
+                  </li>
+                );
+              })}</ul>
+            </Block>
+          ) : null}
+          {sec("giai-thich") ? (
+            <Block id="giai-thich" title={sec("giai-thich")!.title} note={sec("giai-thich")!.note} className="mt-11">
+              <ul className="rows">{sec("giai-thich")!.items.map((it) => <Chain key={it.head[0]} it={it} />)}</ul>
+            </Block>
+          ) : null}
+          {sec("lap-luan-yeu") ? (
+            <Block id="lap-luan-yeu" title={sec("lap-luan-yeu")!.title} note={sec("lap-luan-yeu")!.note} className="mt-11">
+              <ul className="grid gap-x-12 md:grid-cols-2">{sec("lap-luan-yeu")!.items.map((it) => {
+                const [xen = "", xvi = ""] = rows(it, "x")[0] ?? [];
+                const [ven = "", vvi = ""] = rows(it, "v")[0] ?? [];
+                return (
+                  <li key={it.head[0]} className="border-t border-line py-5">
+                    <h3 className="text-lg">{it.head[0]}</h3>
+                    <div className="mt-2"><Weak en={xen} vi={xvi} /></div>
+                    <p className="mt-2">{rows(it, "!")[0]?.[0]}</p>
+                    <p className="mt-3 text-sm font-semibold text-accent">Sửa lại</p>
+                    <Said en={ven} vi={vvi} />
+                  </li>
+                );
+              })}</ul>
+            </Block>
+          ) : null}
+          {sec("bai-mau") ? (
+            <Block id="bai-mau" title={sec("bai-mau")!.title} note={sec("bai-mau")!.note} className="mt-11">
+              <ul className="rows">{sec("bai-mau")!.items.map((it) => <ModelRead key={it.head[0]} id={it.head[0] ?? ""} title={it.head[1] ?? ""} />)}</ul>
+            </Block>
+          ) : null}
+        </>
+      )}
+    </Page>
   );
 }

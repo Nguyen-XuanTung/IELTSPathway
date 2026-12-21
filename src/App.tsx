@@ -50,6 +50,7 @@ const ROUTES: [path: string, Component: ComponentType][] = [
   ["/writing/dien-dat", page(writing, "Expressions")],
   ["/writing/dien-dat/:id", page(writing, "ExpressionGroup")],
   ["/writing/loi-thuong-gap", page(writing, "CommonMistakes")],
+  ["/writing/lap-luan", page(writingWork, "Argue")],
   ["/writing/thu", page(writingWork, "Letters")],
   ["/writing/thu/:id", page(writingWork, "LetterPage")],
   ["/writing/:id", page(writingWork, "WritingPage")],
@@ -60,6 +61,8 @@ const ROUTES: [path: string, Component: ComponentType][] = [
   ["/speaking/phat-am", page(speaking, "Pronunciation")],
   ["/speaking/go-bi", page(speaking, "RescueKit")],
   ["/speaking/chuyen-cua-minh", page(speaking, "MyStories")],
+  ["/speaking/mo-rong", page(speaking, "BuildAnswer")],
+  ["/speaking/cach-noi", page(speaking, "Ways")],
   ["/speaking/:id", page(speaking, "SpeakingPage")],
 
   ["/vocabulary", page(vocabulary, "Vocabulary")],

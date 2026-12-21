@@ -134,3 +134,8 @@ export type GrammarFig =
     }
   | { kind: "scale"; caption: string; left: string; right: string; steps: { en: string; vi: string }[] }
   | { kind: "nest"; caption: string; boxes: { en: string; vi: string; ex: string }[] };
+
+/** Trang hướng dẫn soạn tay (content/learn/speaking/mo-rong.txt, content/learn/writing/lap-luan.txt). */
+export interface GuideLine { k: string; parts: string[] }
+export interface GuideItem { head: string[]; lines: GuideLine[] }
+export interface GuideSection { id: string; title: string; note: string; items: GuideItem[] }

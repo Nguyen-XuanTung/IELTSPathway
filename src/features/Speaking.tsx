@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { Languages, Timer } from "lucide-react";
+import type { GuideItem, GuideSection } from "@shared/schemas/learn";
 import { useData } from "@/lib/data";
 import { rememberVisit } from "@/lib/progress";
 import { speakWithDevice } from "@/lib/player";
@@ -83,6 +84,8 @@ export function Speaking() {
         <section aria-labelledby="skills">
           <h2 id="skills" className="text-2xl">Tập cho miệng quen</h2>
           <ul className="rows mt-1">
+            <Row to="/speaking/mo-rong" title="Từ một câu thành câu trả lời" sub="Thêm dần lý do, ví dụ của mình, mặt khác" />
+            <Row to="/speaking/cach-noi" title="Một ý, nhiều cách nói" sub="Thích, không thích, nêu ý kiến, còn tùy, đưa ví dụ" />
             <Row to="/speaking/phan-xa" title="Phản xạ" sub="Hiện một câu hỏi, vài giây nghĩ, rồi nói ngay" />
             <Row to="/speaking/nhai-cau" title="Nhại câu" sub="Nghe, ngắt hơi và nhấn giọng theo từng câu" />
             <Row to="/speaking/phat-am" title="Phát âm" sub="Những âm người Việt hay nuốt hoặc đọc lẫn" />
@@ -489,5 +492,105 @@ function StoryRow({ s }: { s: Story }) {
         </div>
       ) : null}
     </li>
+  );
+}
+
+/* ------------------------------ Dựng câu trả lời ------------------------------ */
+
+const cells = (it: GuideItem, k: string) => it.lines.filter((l) => l.k === k).map((l) => l.parts);
+
+/** Từ một câu cụt, thêm dần từng lớp: lý do, ví dụ của mình, mặt khác. */
+export function BuildAnswer() {
+  const state = useData<GuideSection[]>("speaking/build.json");
+  const [part, setPart] = useState<"1" | "3">("1");
+  const [at, setAt] = useState(0);
+  const sec = state.data?.find((s) => s.id === "xay");
+  const items = sec?.items.filter((i) => i.head[1] === part) ?? [];
+  const it = items[at] ?? items[0];
+  return (
+    <Page>
+      <Back to="/speaking">Luyện nói</Back>
+      <Head title="Từ một câu thành câu trả lời">{sec?.note}</Head>
+      {!sec || !it ? <LoadProblem state={state} /> : (
+        <>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2" role="group" aria-label="Phần thi">
+            {(["1", "3"] as const).map((p) => <button key={p} type="button" aria-pressed={part === p} onClick={() => { setPart(p); setAt(0); }} className={`min-h-11 font-semibold ${part === p ? "text-accent underline decoration-2 underline-offset-8" : "text-soft hover:text-ink"}`}>Part {p}</button>)}
+          </div>
+          <nav aria-label="Câu hỏi" className="mt-4 flex flex-wrap gap-1.5">
+            {items.map((x, i) => <button key={x.head[0]} type="button" aria-current={x === it ? "true" : undefined} onClick={() => setAt(i)} className={`min-h-11 rounded-lg px-3.5 text-[0.95rem] font-semibold ${x === it ? "bg-accent text-accent-ink" : "bg-surface text-soft hover:text-ink"}`}>{x.head[2]}</button>)}
+          </nav>
+          <Build key={it.head[0]} it={it} part={part} />
+        </>
+      )}
+    </Page>
+  );
+}
+
+function Build({ it, part }: { it: GuideItem; part: "1" | "3" }) {
+  const [q = "", qVi = ""] = cells(it, "?")[0] ?? [];
+  const [short = "", shortVi = ""] = cells(it, "x")[0] ?? [];
+  const layers = cells(it, "+");
+  const note = cells(it, "!")[0]?.[0];
+  const [n, setN] = useState(1);
+  const next = layers[n];
+  return (
+    <article className="mt-7">
+      <div className="flex items-start gap-2">
+        <span className="-ml-2 mt-0.5"><Say text={q} label="Nghe câu hỏi" /></span>
+        <div><h2 className="en text-2xl leading-snug" lang="en" style={{ fontFamily: "var(--font-en)", fontWeight: 600 }}><En vi={qVi}>{q}</En></h2><p className="mt-1 text-soft">{qVi}</p></div>
+      </div>
+      <p className="mt-6 text-sm font-semibold text-soft">Câu trả lời cụt</p>
+      <p className="en mt-0.5 text-lg text-soft" lang="en">{short}</p>
+      <p className="text-soft">{shortVi}</p>
+      <p className="mt-1">Đúng, nhưng người nghe không biết thêm gì về bạn.</p>
+      <ol className="mt-6 space-y-4">
+        {layers.slice(0, n).map(([label = "", en = "", vi = ""], i) => (
+          <li key={en} className="border-l-2 border-accent/60 pl-4">
+            <p className="text-sm font-semibold text-accent">{i + 1}. {label}</p>
+            <p className="flex items-start gap-1 text-lg"><En vi={vi}>{en}</En><span className="-mt-1.5"><Say text={en} size="sm" /></span></p>
+            <p className="text-soft">{vi}</p>
+          </li>
+        ))}
+      </ol>
+      <div className="mt-5 flex flex-wrap gap-2">
+        {next ? <button type="button" className="btn btn-main" onClick={() => setN(n + 1)}>Thêm một ý: {next[0]?.toLowerCase()}</button> : null}
+        {next ? <button type="button" className="btn btn-line" onClick={() => setN(layers.length)}>Hiện hết</button> : null}
+        <button type="button" className="btn btn-line" onClick={() => speakWithDevice(layers.slice(0, n).map((l) => l[1]).join(" "), "build")}>{n === 1 ? "Nghe câu này" : `Nghe ${n} câu liền`}</button>
+      </div>
+      {!next && note ? <p className="mt-5">{note}</p> : null}
+      <section aria-labelledby={`you-${it.head[0]}`} className="mt-9 border-t border-line pt-6">
+        <h2 id={`you-${it.head[0]}`} className="text-2xl">Tới lượt bạn</h2>
+        <p className="mt-1 text-soft">Trả lời cùng câu hỏi bằng chuyện của chính bạn, đi qua từng lớp như trên. Giữ cách nối câu, thay nội dung.</p>
+        <div className="mt-4"><Recorder id={`build-${it.head[0]}`} maxSeconds={part === "1" ? 60 : 120} /></div>
+      </section>
+    </article>
+  );
+}
+
+/** Một ý, nhiều cách nói: mỗi nhóm vài câu, có ghi sắc thái. */
+export function Ways() {
+  const state = useData<GuideSection[]>("speaking/build.json");
+  const sec = state.data?.find((s) => s.id === "cach-noi");
+  return (
+    <Page>
+      <Back to="/speaking">Luyện nói</Back>
+      <Head title="Một ý, nhiều cách nói">{sec?.note}</Head>
+      {!sec ? <LoadProblem state={state} /> : (
+        <div className="grid gap-x-12 md:grid-cols-2">
+          {sec.items.map((it, i) => (
+            <Block key={it.head[0]} id={`w${i}`} title={it.head[0]} note={it.head[1]} className="mt-9">
+              <ul className="space-y-3.5">
+                {cells(it, "=").map(([en = "", vi = "", tone = ""]) => (
+                  <li key={en} className="flex items-start gap-1">
+                    <span className="-ml-2 -mt-1.5"><Say text={en} size="sm" /></span>
+                    <div className="min-w-0"><p className="text-lg"><En vi={vi}>{en}</En></p><p className="text-soft">{vi} <span className="text-sm">· {tone}</span></p></div>
+                  </li>
+                ))}
+              </ul>
+            </Block>
+          ))}
+        </div>
+      )}
+    </Page>
   );
 }

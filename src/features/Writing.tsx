@@ -48,6 +48,7 @@ export function Writing() {
           <h2 id="parts" className="text-2xl">Tập từng phần của bài viết</h2>
           <ul className="mt-1 grid gap-x-12 md:grid-cols-2 [&>li]:border-b [&>li]:border-line">
             <Row to="/writing/y-tuong" title="Tìm ý theo chủ đề" sub="Ý chính, giải thích, ví dụ và ý phản biện" />
+            <Row to="/writing/lap-luan" title="Lập luận cho thuyết phục" sub="Đọc đề, câu chủ đề, giải thích rồi mới ví dụ, đọc bài mẫu theo đoạn" />
             <Row to="/writing/bo-cuc" title="Dựng bố cục" sub="Từng đoạn cần làm gì, cho mỗi dạng đề" />
             <Row to="/writing/cau" title="Viết câu và nối câu" sub="Sửa câu gượng thành câu rõ, rồi thành câu hay" />
             <Row to="/writing/dien-dat" title="Cách diễn đạt" sub="Nêu quan điểm, so sánh, nói về nguyên nhân, nhượng bộ" />
